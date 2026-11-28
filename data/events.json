@@ -1,5 +1,55 @@
 [
  {
+  "id": "16d12c44516d2e17",
+  "ts": "2026-11-29T01:41:30+08:00",
+  "title": "市场消息：美国地质调查局（USGS）表示，加州曼哈顿海滩（Manhattan Beach）外海发生了一场初步测定为4.7",
+  "title_zh": "",
+  "body": "级的地震。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "301ac71d50b1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2242140202991638808,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "fb34c450c239fec2",
+  "ts": "2026-11-29T01:41:22+08:00",
+  "title": "欧盟委员会主席冯德莱恩：乌克兰只有在俄罗斯为其冲突造成的损害进行赔偿后，才需要向我们还款",
+  "title_zh": "",
+  "body": "这样乌克兰就能以尽可能最有力的姿态进入和平谈判。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkainhr0280741.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 85.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "94f0139a6095",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 11392685243599959834,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
   "id": "cca8ed8c04b00cf3",
   "ts": "2026-11-29T01:38:23+08:00",
   "title": "欧盟委员会主席冯德莱恩：俄罗斯总统普京无法在战场上击垮乌克兰的抵抗，于是转而试图摧毁乌克兰的意志",
@@ -37,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "可能引发投资者对政治关联金融产品的风险担忧。",
   "cluster_id": "eddc4288dc7e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3051559481099770828,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
