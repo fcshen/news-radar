@@ -1094,16 +1094,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 55.0,
+  "score": 57.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "a75cb474810e",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 3001025083094239293,
-  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
