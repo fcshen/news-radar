@@ -62,16 +62,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.2,
+  "score": 18.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "944c9f9d33be",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2883068475875514372,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "d3fce250e2c7763c",
+  "ts": "2026-11-29T08:25:48+08:00",
+  "title": "Pilot ordered to abort landing as earthquake shakes LAX",
+  "title_zh": "达美航空洛杉矶机场降落被要求中止",
+  "body": "Air traffic controllers ordered a Delta Airlines plane to abort its landing at Los Angeles International Airport.",
+  "summary": "达美航空飞机在洛杉矶国际机场降落时，因地震被要求中止。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/pilot-ordered-to-abort-landing-as-earthquake-shakes-lax?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "49e422f5f58b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14534499261980392055,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "b9fd674b7db22330",
