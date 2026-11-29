@@ -48,6 +48,31 @@
   "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "9485fd42a24a5a00",
+  "ts": "2026-11-30T04:17:47+08:00",
+  "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+  "title_zh": "巴基斯坦西南部11名煤矿工人遭枪杀",
+  "body": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+  "summary": "巴基斯坦西南部11名煤矿工人遭武装分子杀害。",
+  "url": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6712ef09a732",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4852405403419971105,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "4aa357fbb5796a3b",
   "ts": "2026-11-30T04:17:12+08:00",
   "title": "以色列外交部：将继续就所有涉及加沙的问题与美国及和平委员会合作",
@@ -1096,17 +1121,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 71.0,
+  "score": 73.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "79de8a82f469",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 8629178518612717909,
-  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "3572ca589993b9d3",
