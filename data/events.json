@@ -38,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.1,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "107ebdf73447",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14888648771440749668,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "9adefd4d5b362465",
@@ -148,6 +149,31 @@
   "pushed": false,
   "sh": 10363626788706304,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5503a383c91dc796",
+  "ts": "2026-11-29T21:00:01+08:00",
+  "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+  "title_zh": "如何限制孩子在家使用智能手机——来自一名常春藤盟校精神病医生的看法",
+  "body": "Parents may stress over what age to give their kids a smartphone. How much screen time they get should be just as concerning, says an Ivy League psychiatrist.",
+  "summary": "常春藤盟校精神病医生指出，家长应关注孩子使用智能手机的时长。",
+  "url": "https://www.cnbc.com/make-it/2026/11/29/limit-kids-smartphone-use-home.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d5c65d6a2c52",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 614290154863071648,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
