@@ -1,5 +1,30 @@
 [
  {
+  "id": "bd1bb275fb748d0c",
+  "ts": "2026-11-29T17:44:52+08:00",
+  "title": "伊拉克国家安全顾问办公室：伊拉克国家安全顾问在德黑兰会见伊朗外长，双方讨论边境及口岸管控问题",
+  "title_zh": "伊拉克国家安全顾问办公室：伊拉克国家安全顾问在德黑兰会见伊朗外长，双方讨论边境及口岸管控问题",
+  "body": "伊拉克国家安全顾问办公室：伊拉克国家安全顾问在德黑兰会见伊朗外长，双方讨论边境及口岸管控问题。",
+  "summary": "伊拉克国家安全顾问与伊朗外长在德黑兰会面，讨论边境管控。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "中东地区地缘政治动态可能影响能源市场。",
+  "cluster_id": "6a595de04c71",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17632434147369553358,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "93cc9819d2e50c8c",
   "ts": "2026-11-29T17:44:28+08:00",
   "title": "IEA署长比罗尔表示，罗斯班克油田对英国而言不会成为改变游戏规则的因素",
@@ -1138,16 +1163,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 80.0,
+  "score": 82.0,
   "level": "L2",
   "impact": "中东地区地缘政治紧张可能影响能源市场。",
   "cluster_id": "e76836a03b98",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "中东观察AlMonitor"
   ],
   "pushed": true,
   "sh": 675962348540102976,
-  "reason": "tier=80 ent=2['saudi', 'houthi'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=2['saudi', 'houthi'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
