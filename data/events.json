@@ -1,5 +1,30 @@
 [
  {
+  "id": "48f2ede15514bdb6",
+  "ts": "2026-11-29T16:35:58+08:00",
+  "title": "乌克兰总统泽连斯基：过去一周，俄罗斯向乌克兰发射了超过1960架攻击无人机、1600多枚制导航空炸弹和8枚导弹",
+  "title_zh": "乌克兰总统泽连斯基：过去一周，俄罗斯向乌克兰发射超过1960架无人机等",
+  "body": "乌克兰总统泽连斯基：过去一周，俄罗斯向乌克兰发射了超过1960架攻击无人机、1600多枚制导航空炸弹和8枚导弹。",
+  "summary": "泽连斯基称，过去一周俄向乌发射1960余架无人机、1600多枚制导炸弹及8枚导弹。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "地缘政治紧张或影响相关板块表现",
+  "cluster_id": "1a7d18d24b59",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1675471958312529088,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "60b1c66e7c3b3073",
   "ts": "2026-11-29T16:33:31+08:00",
   "title": "瑞士就放宽武器出口举行公投，备受推崇的中立立场面临考验",
@@ -97,6 +122,31 @@
   "pushed": false,
   "sh": 6192942219974837368,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3ce6f9bf6681ec92",
+  "ts": "2026-11-29T16:30:03+08:00",
+  "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+  "title_zh": "泽连斯基称乌克兰尊重利比亚主权",
+  "body": "Speaking to Al Jazeera, Ukraine s president says recent attacks did not target Libya s people or ports.",
+  "summary": "乌克兰总统表示，近期袭击未针对利比亚人民或港口。",
+  "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "198012fef664",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4858025843942745189,
+  "reason": "tier=55 ent=3['russia', 'ukraine'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -224,6 +274,31 @@
   "pushed": false,
   "sh": 11876301432066779255,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d64ce45bfa1de6c4",
+  "ts": "2026-11-29T16:24:37+08:00",
+  "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
+  "title_zh": "卡塔尔大奖赛：诺里斯夺杆位，梅赛德斯队友安托内利失望",
+  "body": "McLaren s 2025 world champion, Lando Norris, is third fastest before Sunday s race at the Lusail International Circuit.",
+  "summary": "梅赛德斯车队安东内利在卡塔尔大奖赛中获得杆位，队友诺里斯位居第三。",
+  "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6a8938bd0b91",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 11504640968633088877,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
