@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "4cc0fdb67b798054",
+  "ts": "2026-11-30T05:13:20+08:00",
+  "title": "Egypt football fans pay tribute to victims of road tragedy",
+  "title_zh": "埃及球迷哀悼环城公路事故遇难者 阿赫利球迷朗诵古兰经经文",
+  "body": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+  "summary": "埃及阿赫利球迷在开罗环城公路事故遇难者追悼会上朗诵古兰经。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c769b7cfa629",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 49750986678372769,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "38a6499c5f23b987",
   "ts": "2026-11-30T05:12:07+08:00",
   "title": "福布斯发文：认识一下“污点30人”——这些入选“30岁以下精英”榜单的人物曾被控犯罪，从加密货币诈骗到身份盗窃，无所不包",
@@ -60,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "182c9e317b0e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2234029930135561123,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2062,18 +2088,20 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 68.0,
-  "level": "L1",
+  "score": 70.0,
+  "level": "L2",
   "impact": "",
   "cluster_id": "b5ea73372b43",
   "sources": [
    "SCMP",
-   "CNBC Top"
+   "CNBC Top",
+   "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 832796593467187460,
-  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "4136cb20d7235cd5",
