@@ -172,6 +172,31 @@
   "engine": "primary"
  },
  {
+  "id": "4e6a6686408155c3",
+  "ts": "2026-11-29T22:57:07+08:00",
+  "title": "Switzerland votes to ease strict arms export laws",
+  "title_zh": "瑞士投票放宽严格武器出口法",
+  "body": "More than 54% vote to relax rules on where weapons can be sold and how buyers can use them",
+  "summary": "瑞士超过54%选民支持放宽武器销售和使用的规则。",
+  "url": "https://www.ft.com/content/5aefef8f-a0f8-4345-8b51-3b2fd07893ef?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "372c3b6b9c19",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 2378011071505114128,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3ae885493f9a196a",
   "ts": "2026-11-29T22:55:15+08:00",
   "title": "国内新闻1. 长征六号丙遥三运载火箭发射成功",
@@ -194,6 +219,31 @@
   "pushed": false,
   "sh": 11900854160679570048,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fdd0de30f58d2052",
+  "ts": "2026-11-29T22:54:05+08:00",
+  "title": "No breakthrough in Israel unity government talks",
+  "title_zh": "以色列联合政府谈判无突破",
+  "body": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+  "summary": "内塔尼亚胡与艾森科特周日会面未达成协议，各方努力组建议会多数党",
+  "url": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d9e0148a512a",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 4581213199523657516,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1004,16 +1054,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0e4ed5371cf5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2451668104393062645,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
