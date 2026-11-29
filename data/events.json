@@ -1,5 +1,30 @@
 [
  {
+  "id": "6b3532caddbf7936",
+  "ts": "2026-11-29T18:27:45+08:00",
+  "title": "莫高义当选中共云南省委书记",
+  "title_zh": "莫高义当选中共云南省委书记",
+  "body": "中共云南省第十二届委员会第一次全体会议11月29日选举莫高义为省委书记，刘奇凡、刘洪建为省委副书记，当选为省委常委的还有陈春平、赵月霞（女）、曾艳（女）、黄祎、李保俊、徐浩、袁方、王进健、李庆元。 中共云南省第十二届纪委第一次全体会议选举黄祎为省纪委书记，周航、方志鸣（女）、彭海宝、王治安为省纪委副书记。（新华社）",
+  "summary": "莫高义当选中共云南省委书记，刘奇凡、刘洪建为省委副书记。",
+  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyki3773583.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f02766d8754b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15340969590550012774,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "3ef567d25e1c5e7a",
   "ts": "2026-11-29T18:26:11+08:00",
   "title": "俄军称摧毁三套乌克兰“海王星”导弹系统发射装置",
@@ -171,6 +196,31 @@
   "pushed": false,
   "sh": 3521874771321946116,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "d15d0708fb78feb8",
+  "ts": "2026-11-29T18:15:23+08:00",
+  "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
+  "title_zh": "菲律宾家庭寻求正义 杜特尔特国际刑事法庭审判即将开始",
+  "body": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+  "summary": "菲律宾前总统杜特尔特因涉毒品打击行动中的人权罪行，将于国际刑事法庭接受审判。",
+  "url": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3ac425ccbb03",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9868761861599812116,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -1686,17 +1736,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 82.0,
+  "score": 84.0,
   "level": "L2",
   "impact": "中东地区地缘政治紧张可能影响能源市场。",
   "cluster_id": "e76836a03b98",
   "sources": [
    "SCMP",
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": true,
   "sh": 675962348540102976,
-  "reason": "tier=80 ent=2['saudi', 'houthi'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=2['saudi', 'houthi'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
