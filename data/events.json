@@ -60,16 +60,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "可能增加市场流动性，影响融资交易策略。",
   "cluster_id": "0f079fc14bcf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6008164972062100958,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -96,6 +97,81 @@
   "pushed": false,
   "sh": 4261976613136945968,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0523308169b36da0",
+  "ts": "2026-11-29T15:13:32+08:00",
+  "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+  "title_zh": "明尼苏达市优步司机遇袭身亡",
+  "body": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
+  "summary": "51岁索马里裔优步司机遇袭后陷入昏迷，11月14日袭击事件。",
+  "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6791e134d1ba",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 15254005303606383627,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6cb08f104d780790",
+  "ts": "2026-11-29T15:13:27+08:00",
+  "title": "Real Madrid defeated by Alaves 2–1 as Jude Bellingham is sent off in La Liga",
+  "title_zh": "皇家马德里 1-2 阿拉维斯，朱德·贝尔坎姆被罚下",
+  "body": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
+  "summary": "皇家马德里在联赛中输给阿拉维斯，积分降至第三，落后巴塞罗那三分。",
+  "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c9d68ec49876",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14493146712992255684,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3184b89801b5ebac",
+  "ts": "2026-11-29T15:11:21+08:00",
+  "title": "Is there still hope for democracy in the Middle East?",
+  "title_zh": "中东民主：希望依旧？",
+  "body": "Democratic indicators may be abysmally low in the MENA region, but Arab democracy is not dead.",
+  "summary": "中东北非地区民主指标低，阿拉伯民主未死。",
+  "url": "https://www.aljazeera.com/opinions/2026/11/29/is-there-still-hope-for-democracy-in-the-middle-east?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4e493b04d9c3",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9967601532504911347,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
