@@ -1,5 +1,53 @@
 [
  {
+  "id": "88344624568b8164",
+  "ts": "2026-12-01T07:31:55+08:00",
+  "title": "加拿大能源部长霍奇森：渴望向亚洲国家出售能源",
+  "title_zh": "",
+  "body": "加拿大能源部长霍奇森：渴望向亚洲国家出售能源。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ab2e210f5faf",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4516592552591539493,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "7d41459079f80b6a",
+  "ts": "2026-12-01T07:31:26+08:00",
+  "title": "日经期货在新加坡交易所开盘下跌150点，报60010点",
+  "title_zh": "",
+  "body": "日经期货在新加坡交易所开盘下跌150点，报60010点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqrks9719578.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8c205868278b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1262074121495085871,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "fb2adb689bfe3806",
   "ts": "2026-12-01T07:30:02+08:00",
   "title": "日本10月求才求职比 1.19，预期1.19，前值1.19",
@@ -12,17 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de5f70d54303",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5082947871165120897,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "923652a1ddce74a4",
@@ -473,6 +522,31 @@
   "pushed": false,
   "sh": 3224223871864064278,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "dab8eb0497a4371b",
+  "ts": "2026-12-01T07:19:31+08:00",
+  "title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
+  "title_zh": "标普道琼斯将从指数中剔除印尼高持股集中度股票",
+  "body": "S P Dow Jones Indices will delete Indonesian stocks with high shareholder concentration from its gauges as the Southeast Asian nation steps up efforts to improve ownership transparency and stave off a potential market downgrade.",
+  "summary": "标普道琼斯将从指数中剔除印尼高持股集中度股票，以提升透明度并避免市场评级下调。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "可能影响印尼股市表现，需关注相关ETF调整",
+  "cluster_id": "081c7cc07846",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 199990720859658242,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -2942,17 +3016,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "可能影响市场对日本经济前景的预期。",
   "cluster_id": "b846bf75c26b",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6132020556323434508,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
