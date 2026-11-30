@@ -1,5 +1,105 @@
 [
  {
+  "id": "e03ea01b3bc7fc55",
+  "ts": "2026-12-01T02:30:06+08:00",
+  "title": "上海黄金交易所黄金T+D 11月30日（周一）晚盘收盘下跌0.61%报779.4元/克",
+  "title_zh": "上海黄金交易所黄金T+D 11月30日（周一）晚盘收盘下跌0.61%报779.4元/克",
+  "body": "上海黄金交易所白银T+D 11月30日（周一）晚盘收盘下跌2.38%报10220.0元/千克。",
+  "summary": "上海黄金交易所黄金T+D 11月30日收盘下跌0.61%，报779.4元/克；白银T+D下跌2.38%，报10220.0元/千克。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "黄金价格下跌可能影响相关黄金ETF和期货价格。",
+  "cluster_id": "0c4c21abcedd",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2379501634113087459,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8e2570640382b574",
+  "ts": "2026-12-01T02:30:04+08:00",
+  "title": "沙特民防部门就奈季兰可能存在的威胁发布警报",
+  "title_zh": "",
+  "body": "沙特民防部门就奈季兰可能存在的威胁发布警报。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1c7c86a635ac",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11404156010938575312,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "d5cd9bba575136f6",
+  "ts": "2026-12-01T02:30:02+08:00",
+  "title": "上期所原油期货夜盘收涨0.42%，报592.70元人民币/桶",
+  "title_zh": "",
+  "body": "沪金夜盘收跌0.43%，沪银收跌1.81%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqeus7658009.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8fb098b0d466",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 828666903691633187,
+  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "a6a6aeeff01116b2",
+  "ts": "2026-12-01T02:30:00+08:00",
+  "title": "UK National Grid Plans $15.7 Billion Investment in Power Distribution",
+  "title_zh": "英国国家电网计划2033年前投资157亿美元升级电力网络",
+  "body": "The UK’s National Grid plans to invest $15.7 billion (£12 billion) in its electricity distribution business by 2033 to strengthen and expand the electricity network connections for more than 20 million UK residents. National Grid on Monday published its ED3 business plan for its Electricity Distribution (NGED) business, covering the price control period April 2028 to March 2033. The business plan entails £12 billion of proposed investment, which would be about 50% higher compared to the previous five-year period. Around half of…",
+  "summary": "英国国家电网发布2033年前投资157亿美元升级电力网络计划，涵盖2028年4月至2033年3月的价格控制期。",
+  "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-National-Grid-Plans-157-Billion-Investment-in-Power-Distribution.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "电力基础设施投资可能影响相关设备供应商股价。",
+  "cluster_id": "515e40c1bef5",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 18394729749465664498,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e101a4082c819ce2",
   "ts": "2026-12-01T02:25:29+08:00",
   "title": "和平委员会：新加沙的安保筹备工作已进入后期阶段",
@@ -86,18 +186,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "中东地缘政治紧张可能影响能源市场。",
   "cluster_id": "a48e4b9e53cf",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2761534073140273544,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
