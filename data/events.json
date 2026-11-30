@@ -1,5 +1,54 @@
 [
  {
+  "id": "76ea9654264018f3",
+  "ts": "2026-12-01T07:03:29+08:00",
+  "title": "Anthropic(ANT.O)：今天，我们发布了一组关于格密码学的理论论文",
+  "title_zh": "Anthropic(ANT.O)：发布格密码学论文",
+  "body": "晶格密码学是一种通过极其复杂的加密方式保护数据的技术，其安全性建立在一些被认为连量子计算机也难以解决的数学问题之上。这是我们持续评估模型能力、提高密码系统抵御攻击能力的工作之一。",
+  "summary": "Anthropic发布关于格密码学的理论论文。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "766dc3c1986a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9315938843858577217,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "ba82020cc089410a",
+  "ts": "2026-12-01T07:01:35+08:00",
+  "title": "美股股指期货小幅低开 其中纳指期货跌0.1%",
+  "title_zh": "",
+  "body": "美股股指期货小幅低开，其中纳指期货跌0.1%。",
+  "summary": "",
+  "url": "http://finance.eastmoney.com/a/202612013943395773.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ed10fbf75815",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9227145768802522981,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "78baa5d96ae5929d",
   "ts": "2026-12-01T07:01:29+08:00",
   "title": "密码学专家小组CIRG：Anthropic对抗量子密码算法目前需要远超实际可行范围的计算资源，尚不足以攻破现行NIST标",
@@ -12,16 +61,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3a2bdaa68125",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12322683687281781017,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "6d934de1ba971fbf",
+  "ts": "2026-12-01T07:01:29+08:00",
+  "title": "Latest Oil Market News and Analysis for Dec. 1",
+  "title_zh": "Bloomberg Markets：最新油市新闻与分析（12月1日）",
+  "body": "Oil steadied after posting its first monthly drop since June, as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
+  "summary": "油价在连续六个月上涨后首次下跌，中东出口恢复推高全球供应过剩可能性。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.4,
+  "level": "L0",
+  "impact": "能源类ETF及期货价格可能受影响。",
+  "cluster_id": "804332032fa4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15406362435893406443,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "ca3d77c337e4f840",
@@ -194,6 +269,31 @@
   "pushed": false,
   "sh": 2190237669832031301,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c4f01636053f64cc",
+  "ts": "2026-12-01T06:55:41+08:00",
+  "title": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+  "title_zh": "特朗普关联加密货币暴跌，投资者损失达18亿美元",
+  "body": "",
+  "summary": "特朗普关联加密货币价格暴跌，投资者损失达18亿美元。",
+  "url": "https://www.channelnewsasia.com/business/trump-linked-crypto-token-plummets-investor-losses-hit-18-billion-6594071",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "c4292b1da55c",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 15622996677369557556,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
