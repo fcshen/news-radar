@@ -1,5 +1,79 @@
 [
  {
+  "id": "120172c659681106",
+  "ts": "2026-11-30T16:34:00+08:00",
+  "title": "伊朗称缴获的“星链”设备属合法战利品",
+  "title_zh": "伊朗称缴获的“星链”设备属合法战利品",
+  "body": "伊朗外交部发言人巴加埃11月30日回应有关伊朗将“星链”设备用于军事用途的报道时表示，伊方缴获的相关设备属于“合法战利品”，缴获方有权决定如何使用这些设备。巴加埃当天在例行记者会上说，敌对势力原本企图通过向伊朗运送“星链”设备制造骚乱，但这些设备最终成为伊朗的“合法战利品”。他强调，伊方不会将其用于不正当目的，但最终如何使用应由缴获方决定。美国《华盛顿邮报》11月28日爆料称，伊朗曾于3月初使用美国太空探索技术公司旗下卫星通信系统“星链”辅助攻击美军。该公司及其首席执行官马斯克29日否认相关报道，称其“一眼假”。（新华社）",
+  "summary": "伊朗外交部发言人称缴获的“星链”设备为合法战利品，否认用于军事目的。",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcii3279310.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "国际局势影响，需关注相关产业链及政策变动。",
+  "cluster_id": "93fb60ffd0d8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11917254117451352965,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "822dd9b6f25dcc7f",
+  "ts": "2026-11-30T16:33:08+08:00",
+  "title": "ACME将在坎普尔建设出口枢纽，面向美国、欧洲和南美洲",
+  "title_zh": "",
+  "body": "ACME将在坎普尔建设出口枢纽，面向美国、欧洲和南美洲。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie7984948.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f5d968c33679",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1341784213161410199,
+  "reason": "tier=55 ent=1['cme'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "29a1c58defd86121",
+  "ts": "2026-11-30T16:32:43+08:00",
+  "title": "GME数据显示，阿曼原油2027年1月官方售价计算为每桶91.01美元，较12月的每桶110.46美元下跌19.45美元",
+  "title_zh": "GME数据显示，阿曼原油2027年1月官方售价每桶91.01美元",
+  "body": "GME数据显示，阿曼原油2027年1月官方售价计算为每桶91.01美元，较12月的每桶110.46美元下跌19.45美元。",
+  "summary": "阿曼原油2027年1月官方售价为每桶91.01美元，较上月下跌19.45美元。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "原油价格下跌可能影响能源类ETF表现。",
+  "cluster_id": "ed220e887127",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6891524099628196471,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "3476ebf1c6d05bc9",
   "ts": "2026-11-30T16:32:33+08:00",
   "title": "瑞典央行金融稳定报告：瑞典金融体系有能力妥善应对干扰",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "546cc8adfafe",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7181060386983670077,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4e83f00f0e1d9381",
@@ -236,16 +311,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "740167488ac9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16466231359582036070,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=Y spread=2 burst=1"
  },
  {
   "id": "2b2cabbe08a13335",
@@ -742,6 +818,31 @@
   "pushed": false,
   "sh": 15009454032495301395,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4669a0c082c81103",
+  "ts": "2026-11-30T16:24:08+08:00",
+  "title": "AI “杀死”新人",
+  "title_zh": "AI “杀死”新人",
+  "body": "【AI “杀死”新人】美国白领岗位比预期少了150万，职场新人最先感受到寒意。近日，美国研究机构Burning Glass Institute与RAISE US联合发布报告。报告显示，按此前的增长轨迹推算，美国金融、保险、信息及专业服务四大白领行业，总就业人数比预期少了约150万。",
+  "summary": "美国Burning Glass Institute与RAISE US报告称，金融、保险等行业白领岗位比预期少150万。",
+  "url": "http://finance.eastmoney.com/a/202611303942865590.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "AI发展可能影响金融行业就业，需关注相关ETF和期货产品表现。",
+  "cluster_id": "e0486f8e786e",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5836701436418588674,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -11334,16 +11435,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "52502113393d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 752111065812590248,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "412156ff028459b4",
