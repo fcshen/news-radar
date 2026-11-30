@@ -1,5 +1,55 @@
 [
  {
+  "id": "9d2a27811dc833af",
+  "ts": "2026-11-30T20:25:31+08:00",
+  "title": "加息共识已接近打满，国际金今早冲高又现回落，今晚汤哥顺姐开播，聊聊这份共识里还剩哪些看点>>>",
+  "title_zh": "加息共识已接近打满，国际金今早冲高又现回落，今晚汤哥顺姐开播，聊聊这份共识里还剩哪些看点>>>",
+  "body": "加息共识已接近打满，国际金今早冲高又现回落，今晚汤哥顺姐开播，聊聊这份共识里还剩哪些看点>>>",
+  "summary": "加息预期升温，国际金价冲高回落，今晚有专家讨论加息共识。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "市场关注加息预期对金价影响，可能影响相关金融产品价格。",
+  "cluster_id": "ab5117253e41",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5094179457738114248,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e40b87057f8bda6a",
+  "ts": "2026-11-30T20:25:15+08:00",
+  "title": "Nissan to sell Mexico plant to VinFast, holding off Chinese rivals",
+  "title_zh": "日产将出售墨西哥工厂给VinFast，推迟中国竞争对手",
+  "body": "",
+  "summary": "日产计划将墨西哥工厂出售给VinFast，暂缓对中国竞争对手的出售。",
+  "url": "https://asia.nikkei.com/business/automobiles/nissan-to-sell-mexico-plant-to-vinfast-holding-off-chinese-rivals",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "86ccf6f17e03",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 9418682845677985333,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0067b9ddfd4e64e6",
   "ts": "2026-11-30T20:23:59+08:00",
   "title": "Adobe Analytics预测，美国消费者预计在“赛博星期一”的线上消费将达到152亿至157亿美元，高于最初预测的",
@@ -62,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "9e757d7edb0b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1589826713981961728,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "126b2368d9f2942f",
@@ -233,17 +284,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "人工智能概念股可能受关注。",
   "cluster_id": "ced88333e97c",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4505679881935339429,
-  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1671,6 +1723,31 @@
   "pushed": false,
   "sh": 9701653691148161005,
   "reason": "tier=80 ent=1['byd'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "fe43b1307d32a3da",
+  "ts": "2026-11-30T20:02:34+08:00",
+  "title": "Bond Investors Stick With Spain After Conservative Election Win",
+  "title_zh": "债券投资者在保守党选举胜利后继续投资西班牙",
+  "body": "Big bond investors are sticking with Spanish debt after the election, betting they will continue to outperform regional peers despite the change in government.",
+  "summary": "大债券投资者在西班牙选举后继续投资该国债券。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/bond-investors-stick-with-spain-after-conservative-election-win",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "欧洲债券市场动态可能影响相关ETF表现。",
+  "cluster_id": "932a63d1b721",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5181547190913042758,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
