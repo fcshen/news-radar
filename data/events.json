@@ -1,5 +1,29 @@
 [
  {
+  "id": "02bc2448af368021",
+  "ts": "2026-12-01T04:51:03+08:00",
+  "title": "标普500指数期货涨1.00%，现报7381.500点",
+  "title_zh": "",
+  "body": "道琼斯指数期货涨0.41%，现报51029.130点；纳斯达克指数期货涨1.72%，现报27225.580点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b8f246c0a86a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9711524490575874563,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d4facf8b27b55911",
   "ts": "2026-12-01T04:49:22+08:00",
   "title": "美国银行：随着全球回填储油设施，预计2027年石油溢价将达为10-20美元",
@@ -60,16 +84,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "b316908c6ce3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3756216775398696648,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "4b3702c352a9ae2e",
@@ -109,17 +134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0dc0ccd3b98b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5696594617984656193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b2707cf36e6822a1",
@@ -159,16 +185,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3556957f7151",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13837877348090194017,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4b80b500b1e4b76b",
@@ -293,6 +320,31 @@
   "pushed": false,
   "sh": 2340845627615374602,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6f5fbe59d059884a",
+  "ts": "2026-12-01T04:38:40+08:00",
+  "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+  "title_zh": "肯尼亚保护主义者被捕，搜查发现枪支、象牙和皮革",
+  "body": "Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.",
+  "summary": "肯尼亚Ol Pejeta保护地CEO Justin Heath被捕，搜查发现非法物品。",
+  "url": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f5fe6e5a5392",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10268244565394197833,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
