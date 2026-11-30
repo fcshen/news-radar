@@ -1,5 +1,29 @@
 [
  {
+  "id": "1112ad68b5b9115f",
+  "ts": "2026-12-01T00:55:32+08:00",
+  "title": "美国能源信息署（EIA）数据显示，9月份美国原油产量增加2万桶/日，达到1399.1万桶/日，8月份数据经修正后增加60",
+  "title_zh": "",
+  "body": "00桶/日，达到1397.1万桶/日。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e8270f1fcc42",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14520749824852798263,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "070b2bf5dd58c153",
   "ts": "2026-12-01T00:54:48+08:00",
   "title": "美国能源信息署：美国8月石油产量修正为增加6000桶/日至1397.1万桶/日",
@@ -36,16 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "018ee7814300",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 8001485622109860155,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "52bc3edf94f6cc62",
@@ -70,6 +96,31 @@
   "pushed": false,
   "sh": 4232380542490047405,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c759dac93b635e90",
+  "ts": "2026-12-01T00:52:53+08:00",
+  "title": "C.H. Robinson Worldwide files updated financials related to pending RXO merger",
+  "title_zh": "C.H. Robinson Worldwide 更新与 RXO 并购相关财务报告",
+  "body": "",
+  "summary": "C.H. Robinson Worldwide 更新了与 RXO 并购相关的财务报告。",
+  "url": "https://www.investing.com/news/sec-filings/ch-robinson-worldwide-files-updated-financials-related-to-pending-rxo-merger-93CH-5056437",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能影响相关公司股价及并购预期。",
+  "cluster_id": "463a06a826a7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 333267472216235680,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "c81000ba663c14de",
@@ -110,16 +161,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "欧洲股市表现或影响投资者情绪。",
   "cluster_id": "b24d37578c20",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11602421054370947680,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -670,6 +722,31 @@
   "pushed": false,
   "sh": 13648960733036412695,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "82dfd5a1cf4f616f",
+  "ts": "2026-12-01T00:36:52+08:00",
+  "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
+  "title_zh": "Targa收购Kinetik，耗资133亿美元，提振二叠纪天然气处理",
+  "body": "",
+  "summary": "Targa宣布以133亿美元收购Kinetik，扩大二叠纪地区天然气处理业务。",
+  "url": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "能源行业并购活动可能影响相关ETF和期货价格。",
+  "cluster_id": "689311e51ba6",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15597166899066610646,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "6f37852431d068ed",
