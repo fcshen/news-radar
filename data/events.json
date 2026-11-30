@@ -1,5 +1,31 @@
 [
  {
+  "id": "e376584b753aaef7",
+  "ts": "2026-11-30T22:21:58+08:00",
+  "title": "科创50一个月涨超22%",
+  "title_zh": "科创50一个月涨超22%",
+  "body": "今天（11月30日）是11月的最后一个交易日，A股全市场成交金额超2.3万亿元，近5000只个股上涨，超200只个股涨停。截至收盘，上证指数涨1.89%，深证成指涨3.14%，创业板指涨4.02%。科创50指数涨5.63%。主要指数月线探底回升，集体收阳，其中科创50指数11月涨幅超22%，年线转涨。市场成交量也有所放大，沪深两市单日成交额重回2万亿元。 市场人士分析，近期政策“组合拳”密度提高：从用好用足互换便利、股票回购增持再贷款两项结构性货币政策工具，到创新推出主动ETF，再到调整融资保证金比例、创业板引入做市商制度、推出新一批降费措施，指向的都是增量资金和市场流动性，为市场回暖提供坚实支撑。（央视财经）",
+  "summary": "11月科创50指数涨超22%，市场成交量放大，主要指数月线收阳。",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapuez3158301.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 76.2,
+  "level": "L2",
+  "impact": "可能吸引增量资金，关注科创板块ETF表现。",
+  "cluster_id": "371987608ae2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 9715096177736434696,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "94680b1b629f6644",
   "ts": "2026-11-30T22:20:18+08:00",
   "title": "北京将更新改造1.4万公里地下管网",
@@ -233,16 +259,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5c7165f786f3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9917311209533498883,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -406,16 +433,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能提升苹果品牌形象，间接影响相关科技股表现。",
   "cluster_id": "0eb119435a5d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10570234772684342392,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1056,17 +1084,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fe3c211763e9",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12620810707397649755,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "5fda938cb368bb44",
@@ -2816,16 +2845,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "12b841920af6",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 5776389908984366418,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "aebd2f5dd5ecc17e",
@@ -13143,17 +13173,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "986cabe5c902",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3925458777451713246,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "0f870c827af61b2e",
