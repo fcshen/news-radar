@@ -1,5 +1,30 @@
 [
  {
+  "id": "2da1299347abcca2",
+  "ts": "2026-12-01T00:59:13+08:00",
+  "title": "摩根士丹利和三菱UFJ金融集团（MUFG）正在为CoreWeave Inc.银团分销一笔43亿美元的贷款，旨在帮助该公司",
+  "title_zh": "摩根士丹利、三菱UFJ金融集团分销43亿贷款助CoreWeave",
+  "body": "在避免高昂收益率的同时筹集现金。这笔为期六年的担保贷款由根据与Meta Platforms Inc.的合同部署的人工智能（AI）芯片提供支撑，预计将获得投资级评级。该贷款将为美国佐治亚州道尔顿（Dalton）一座数据中心的英伟达GPU提供资金，并预计在贷款存续期内逐步偿还。（彭博）",
+  "summary": "摩根士丹利和三菱UFJ金融集团为CoreWeave提供43亿美元贷款，支持数据中心建设。",
+  "url": "https://wallstreetcn.com/livenews/3208115",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a29d7322748f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14396426113620857694,
+  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1112ad68b5b9115f",
   "ts": "2026-12-01T00:55:32+08:00",
   "title": "美国能源信息署（EIA）数据显示，9月份美国原油产量增加2万桶/日，达到1399.1万桶/日，8月份数据经修正后增加60",
@@ -1135,16 +1160,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "aa26b3c59715",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 16277368746699000994,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1272,6 +1298,31 @@
   "pushed": false,
   "sh": 10945622597204201217,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "229b6df077509666",
+  "ts": "2026-12-01T00:30:00+08:00",
+  "title": "My husband maintains his dad’s house while his sister lives there rent-free. Can we evict her when their father dies?",
+  "title_zh": "MarketWatch：子女继承房屋问题",
+  "body": "“His sister, 50, still lives at home and has never paid for rent, utilities or groceries.”",
+  "summary": "子女中一人免费居住父亲房屋，父亲去世后能否驱逐另一子女。",
+  "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1485acbde13c",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 12444880963602174115,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
