@@ -49,6 +49,31 @@
   "engine": "primary"
  },
  {
+  "id": "84a567d45c2c30b2",
+  "ts": "2026-12-01T04:12:18+08:00",
+  "title": "US issues advisory saying China is riskier for business",
+  "title_zh": "美国发布警告：中国商业风险增加",
+  "body": "",
+  "summary": "美国发布警告，称中国商业风险上升。",
+  "url": "https://www.investing.com/news/economic-indicators/us-issues-advisory-saying-china-is-riskier-for-business-5056654",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响中资企业投资和业绩预期。",
+  "cluster_id": "f7a8cf5c76a5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15816487419333185014,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fc63377cdae27732",
   "ts": "2026-12-01T04:12:11+08:00",
   "title": "比特币跌破58000美元，日内跌3.38%",
@@ -95,6 +120,31 @@
   "pushed": false,
   "sh": 462342955629044862,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "63909f51207847ab",
+  "ts": "2026-12-01T04:09:42+08:00",
+  "title": "Mizuho names top chemicals stocks",
+  "title_zh": "三井住友命名化工股龙头",
+  "body": "",
+  "summary": "三井住友公布化工行业顶级股票名单。",
+  "url": "https://www.investing.com/news/stock-market-news/mizuho-names-top-chemicals-stocks-5056649",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "化工股可能获得关注。",
+  "cluster_id": "33b5f95d48c2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9262730795057405752,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "4253851fcbbbb024",
@@ -319,6 +369,56 @@
   "pushed": false,
   "sh": 9939479883883479072,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "02f551367b7a5bf2",
+  "ts": "2026-12-01T04:00:58+08:00",
+  "title": "Opportunity Bancorp director sells $23,794 in stock",
+  "title_zh": "Opportunity Bancorp董事出售2.3794万股股票",
+  "body": "",
+  "summary": "Opportunity Bancorp董事出售2.3794万股股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/opportunity-bancorp-director-sells-23794-in-stock-93CH-5056641",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2f51876ba263",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10531835082103072004,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4f18f6c667b7f35d",
+  "ts": "2026-12-01T04:00:38+08:00",
+  "title": "ADT bondholders sought for consent on merger-related indenture changes",
+  "title_zh": "ADT 债权人寻求合并相关契约变更同意",
+  "body": "",
+  "summary": "ADT 债权人要求就合并相关债券契约变更进行投票。",
+  "url": "https://www.investing.com/news/company-news/adt-bondholders-sought-for-consent-on-mergerrelated-indenture-changes-93CH-5056640",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d4f0ea3f823f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9262859428385555105,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "e502af6d58fba897",
@@ -1162,18 +1262,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "国际资本调动，可能影响相关行业融资成本。",
   "cluster_id": "ae7add118c44",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15278179695287230049,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
