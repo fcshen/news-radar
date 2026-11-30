@@ -1,5 +1,29 @@
 [
  {
+  "id": "fd06604aa2c457f3",
+  "ts": "2026-12-01T00:19:36+08:00",
+  "title": "据乌兹别克斯坦国家统计委员会数据显示，乌兹别克斯坦10月未出口黄金",
+  "title_zh": "",
+  "body": "据乌兹别克斯坦国家统计委员会数据显示，乌兹别克斯坦10月未出口黄金。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapynu3287824.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "06ac013068fb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6073484305276606204,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "9d037c70a464a241",
   "ts": "2026-12-01T00:17:31+08:00",
   "title": "谷歌A涨5%，刷新日高",
@@ -36,17 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "33d0dab959ce",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1351766479959541092,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=4 burst=5"
  },
  {
   "id": "081d06788c8905d1",
@@ -96,6 +121,31 @@
   "pushed": false,
   "sh": 3601125102856251990,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3225f08c872ec378",
+  "ts": "2026-12-01T00:12:00+08:00",
+  "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
+  "title_zh": "民主党将恢复奥巴马医改补贴",
+  "body": "Democratic party leaders have signaled that they want to restore enhanced Obamacare subsidies. Experts said they might succeed.",
+  "summary": "民主党领导人表示将恢复增强版奥巴马医改补贴，专家称可能成功。",
+  "url": "https://www.cnbc.com/2026/11/30/obamacare-aca-subsidies-democrats-trump-republicans-2027.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "可能影响医疗相关股票及ETF表现",
+  "cluster_id": "07a20ec00c17",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 16448533845500271136,
+  "reason": "tier=80 ent=1['congress'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
