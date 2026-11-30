@@ -1,5 +1,30 @@
 [
  {
+  "id": "6e438428d862d02a",
+  "ts": "2026-12-01T02:03:17+08:00",
+  "title": "TD Cowen expects Democrats to investigate World Liberty Financial after token plunge",
+  "title_zh": "TD Cowen 预计民主党将调查 World Liberty Financial 事件",
+  "body": "\"Democrats will investigate not just retail losses but also the inner financial workings of World Liberty,\" said Jaret Seiberg of TD Cowen.",
+  "summary": "TD Cowen 预计民主党将调查 World Liberty Financial，包括零售损失和内部财务运作。",
+  "url": "https://www.theblock.co/news/business/2026-11-30-td-cowen-democrats-investigate-world-liberty-financial-wlfi-clarity-act-448119",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "可能引发市场对相关金融公司监管的担忧。",
+  "cluster_id": "52ed7883d6d6",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 7269416895051369553,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1d5b6da3fc141422",
   "ts": "2026-12-01T01:56:47+08:00",
   "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
@@ -144,10 +169,11 @@
   "sources": [
    "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6279816002056339830,
   "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "29f5139422e01200",
@@ -187,17 +213,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "富国加强大宗商品业务，可能影响相关期货价格。",
   "cluster_id": "171c1bbbe6fe",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4764678323586340390,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -10159,7 +10186,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "半导体板块波动或影响相关ETF表现。",
   "cluster_id": "5f2649dff026",
@@ -10167,11 +10194,12 @@
    "新浪财经7×24",
    "金十数据",
    "东方财富7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13845917539781984832,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
