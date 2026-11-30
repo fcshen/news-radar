@@ -182,6 +182,18 @@ keywords:
     - 汇率
     - 人民币
     - 美元指数
+    # 加密货币（新增 4 路海外源，词条不足则会被评分层直接丢弃）
+    - 比特币
+    - 以太坊
+    - 加密货币
+    - 数字货币
+    - 稳定币
+    - blockchain
+    - BTC
+    - ETH
+    - 链上
+    - 矿工
+    - 交易所被黑
 
   # 命中且无 core/sector 命中的，直接丢弃
   exclude:
@@ -212,18 +224,26 @@ keywords:
 
 # ----------------------------------------------------------
 # 渠道清单
-#   type: rss | sina | jin10 | szse | telegram | quote
+#   type: rss | sina | jin10 | szse | exchange | telegram | quote
 #   tier: official | exchange | authority | media | unverified
 #   region: cn | intl   （仅用于展示与统计，不影响流程）
 # ----------------------------------------------------------
 sources:
   # ===== 国内 · 快讯与财经媒体 =====
+  # 新浪/金十与同花顺/东财一样，快讯流里混着大量"某股涨停/某板块拉升/红盘"
+  # 的异动噪音。统一套上同款 skip 正则 + limit，只留政策/期货/宏观类，
+  # 避免把 400 条的看板窗口刷满。（金十本身期货与宏观强，规则更宽松）
   - name: 新浪财经7×24
     type: sina
     tier: media
     region: cn
     enabled: true
     interval: 30
+    limit: 25
+    skip:
+      - "^(?!.*(期货|主力合约|合约|ETF|指数|政策|央行|证监会|国务院|监管|关税|美联储|降息|加息|非农|CPI)).*(板块|概念)"
+      - "^(?!.*(期货|主力合约)).*(涨停|连板|跌停|创历史新高|股价创|红盘|翻红)"
+      - "^(A股|港股|美股|亚太|欧洲|韩国|日本).*(开盘|收盘|午评|收评|早盘)"
 
   - name: 金十数据
     type: jin10
@@ -231,6 +251,11 @@ sources:
     region: cn
     enabled: true
     interval: 30
+    limit: 25
+    # 金十以期货/宏观为主，只剥掉纯个股异动和行情播报，保留所有宏观快讯。
+    skip:
+      - "^(?!.*(期货|主力合约|合约|政策|央行|证监会|国务院|监管|关税|美联储|降息|加息|非农|CPI|PPI)).*(涨停|连板|跌停|股价创|红盘|翻红)"
+      - "^(A股|港股|美股|亚太|欧洲|韩国|日本).*(开盘|收盘|午评|收评|早盘)"
 
   # 华尔街见闻快讯：直接走它的 lives JSON 接口，不再经 RSSHub。
   # 2026-11-30 实测 rsshub.app 从海外机房 SSL 握手失败、国内超时，而
@@ -297,6 +322,59 @@ sources:
     enabled: true
     interval: 60
 
+  # ---- 国内四大期货交易所公告（一手）----
+  # 2026-11-30 云端实测：四家官网在 GitHub 海外机房可达性差异极大，
+  # 已按可达性分别选路，并全部套 skip 降噪，只留对交易有实质影响的公告。
+  # 上期所：唯一能直连的（shfe.com.cn/publicnotice/notice/ 静态页），最稳。
+  - name: 上期所公告
+    type: exchange
+    exchange: shfe
+    tier: exchange
+    region: cn
+    enabled: true
+    interval: 300
+    limit: 12
+    skip:
+      - "(培训|招募|征文|招聘|参观|座谈|党建|工会|展厅|宣传)"
+
+  # 中金所 / 郑商所：官网被 WAF 拦（502/412），走免密钥的 r.jina.ai
+  # 代理读回渲染文本。这是第三方中转，若某天失效，源会显示零产出，
+  # 但不会影响其它源——深度依赖官网直连反而会永久失败，故采用此折中。
+  - name: 中金所公告
+    type: exchange
+    exchange: cffex
+    tier: exchange
+    region: cn
+    enabled: true
+    interval: 300
+    limit: 10
+    skip:
+      - "(培训|大赛|研修|招聘|征文|宣传)"
+
+  - name: 郑商所公告
+    type: exchange
+    exchange: czce
+    tier: exchange
+    region: cn
+    enabled: true
+    interval: 300
+    limit: 10
+    skip:
+      - "(培训|分析师|征文|招聘|宣传)"
+
+  # 大商所：官网 WAF 最严（直连与代理均 412），2026-11-30 实测所有免密钥
+  # 路径都取不到，暂禁用。其重要公告（保证金/涨跌停/交割调整）会被
+  # 金十、同花顺、东财在发布后秒级转发，由那几路间接覆盖。
+  # 若日后找到可用路径，把 enabled 改 true 即可，采集器已就绪。
+  - name: 大商所公告
+    type: exchange
+    exchange: dce
+    tier: exchange
+    region: cn
+    enabled: false
+    interval: 300
+    limit: 10
+
   # 上交所与巨潮的接口都要签名/特殊 Referer，历来没能稳定跑通，配置里一直
   # 是 enabled: false 的空壳。交易所公告由深交所那路覆盖，烂尾条目删掉更清楚。
   # ===== 国内 · 官方发布 =====
@@ -360,6 +438,55 @@ sources:
     enabled: true
     interval: 180
     url: "https://www.investing.com/rss/news.rss"
+
+  # ===== 加密货币 =====
+  # 4 家均为免密钥 RSS、2026-11-30 云端实测实时更新（分钟级），
+  # 标题自动译成中文。skip 剥掉价格预测/空投教程/诈骗科普等噪音，
+  # 只留监管、ETF、黑客、链上大额、主流币行情这类对市场有影响的内容。
+  # 关键词表已有"制裁/监管/关税"，加密货币自身词条见下方 sector 补充。
+  - name: CoinDesk
+    type: rss
+    tier: authority
+    region: intl
+    enabled: true
+    interval: 120
+    limit: 15
+    url: "https://www.coindesk.com/arc/outboundfeeds/rss/"
+    skip:
+      - "(?i)(price prediction|what is |guide to|how to buy|airdrop|giveaway|nft art|meme coin of the day)"
+
+  - name: Cointelegraph
+    type: rss
+    tier: media
+    region: intl
+    enabled: true
+    interval: 120
+    limit: 15
+    url: "https://cointelegraph.com/rss"
+    skip:
+      - "(?i)(price prediction|what is |guide to|how to buy|airdrop|giveaway|nft art|meme coin of the day)"
+
+  - name: Decrypt
+    type: rss
+    tier: media
+    region: intl
+    enabled: true
+    interval: 180
+    limit: 12
+    url: "https://decrypt.co/feed"
+    skip:
+      - "(?i)(price prediction|what is |guide to|how to buy|airdrop|giveaway|nft art)"
+
+  - name: The Block
+    type: rss
+    tier: media
+    region: intl
+    enabled: true
+    interval: 180
+    limit: 12
+    url: "https://www.theblock.co/rss.xml"
+    skip:
+      - "(?i)(price prediction|what is |guide to|how to buy|airdrop|giveaway|nft art)"
 
   - name: CNBC Top
     type: rss

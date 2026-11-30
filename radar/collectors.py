@@ -399,6 +399,159 @@ def fetch_wscn(src, limit=30):
     return items
 
 
+# ------------------------------------------------------------------
+# 期货交易所公告（上期所 / 郑商所 / 大商所 / 中金所）
+#
+# 背景：四家官网在 GitHub Actions 海外机房的可达性差异极大——
+#   * 上期所 shfe.com.cn：直连 200，公告列表是静态 HTML，最好抓；
+#   * 郑商所 czce.com.cn / 中金所 cffex.com.cn：官网被 WAF 拦（412/502），
+#     但 r.jina.ai 这个免密钥的网页代理能取到渲染后的文本；
+#   * 大商所 dce.com.cn：WAF 最严，直连和代理都 412，只能多路径降级试。
+# 统一由 config 里的 exchange 字段选交易所，req 走 fetch_exchange。
+# ------------------------------------------------------------------
+
+# r.jina.ai：免密钥、无需注册的公开网页读取代理，把任意网页转成 Markdown。
+# 只在官网直连失败时才用它，避免第三方服务成为单点。
+_JINA = "https://r.jina.ai/"
+
+
+def _jina_get(url, timeout=25):
+    """经 jina 代理取网页文本（Markdown）。带重试，抗限流与链路抖动。"""
+    txt = ""
+    for attempt in range(4):
+        try:
+            # jina 对完整 Chrome UA 会 403，简短 UA 反而稳定通过
+            r = requests.get(_JINA + url, timeout=timeout,
+                             headers={"User-Agent": "Mozilla/5.0"})
+            r.raise_for_status()
+            txt = r.text
+            # 412/404 时 jina 会返回带 Warning 的短文本，视为失败
+            if "Target URL returned error" in txt[:600] or "DownstreamServiceFailure" in txt[:300]:
+                raise ValueError("jina 代理取回错误页")
+            return txt
+        except Exception:
+            if attempt == 3:
+                raise
+            time.sleep(1.5 * (attempt + 1))  # 403 多为限流，退避后重试
+    return txt
+
+
+def _ann_items(pairs, base, limit, prefix=""):
+    """把 (标题, 日期字符串, 相对/绝对链接) 列表转成统一条目。"""
+    items = []
+    for title, date_s, link in pairs[:limit]:
+        title = clean_text(title)
+        if not title:
+            continue
+        url = link if link.startswith("http") else base.rstrip("/") + "/" + link.lstrip("./")
+        items.append({
+            "title": (prefix + title)[:200],
+            "body": title,
+            "url": url,
+            "ts": _parse_dt(date_s),
+            "lang": "zh",
+        })
+    return items
+
+
+def _fetch_shfe(src, limit):
+    """上期所：公告列表静态 HTML，直连即可。"""
+    base = "https://www.shfe.com.cn/publicnotice/notice/"
+    html = _get(base, headers={"Referer": "https://www.shfe.com.cn/"}).text
+    # <div class="info_item_title"> <a href="./202611/t...html" ...>标题</a> </div>
+    # <div class="info_item_date">2026-11-27</div>
+    pat = re.compile(
+        r'class="info_item_title"[^>]*>\s*<a[^>]*href="([^"]+)"[^>]*>(.*?)</a>.*?'
+        r'class="info_item_date"[^>]*>\s*([\d-]+)\s*<', re.S)
+    pairs = [(clean_text(t), d, u) for u, t, d in pat.findall(html)]
+    return _ann_items(pairs, base, limit, "上期所：")
+
+
+def _fetch_cffex(src, limit):
+    """中金所：交易所通知（最活跃），官网 502，走 jina 代理。
+
+    只取 jystz 一页：jina 公共实例对密集请求会 403，少抓一页更稳；
+    交易所公告栏目（jysgg）更新更慢，通知页已覆盖绝大多数实质公告。
+    """
+    pairs = []
+    url = "http://www.cffex.com.cn/cn/jystz.html"
+    try:
+        txt = _jina_get(url)
+    except Exception:
+        return []
+    # jina Markdown：* [标题](真实链接 "标题")[2026-11-27](列表页)
+    for m in re.finditer(
+            r'\[([^\]]{6,120})\]\((https?://[^)\s]+)[^)]*\)\[(\d{4}-\d{2}-\d{2})\]', txt):
+        title, link, date = m.group(1), m.group(2), m.group(3)
+        if "/cn/jystz/" not in link:
+            continue
+        pairs.append((title, date, link))
+    # 按日期倒序，去重
+    seen, uniq = set(), []
+    for p in sorted(pairs, key=lambda x: x[1], reverse=True):
+        if p[0] in seen:
+            continue
+        seen.add(p[0])
+        uniq.append(p)
+    return _ann_items(uniq, "http://www.cffex.com.cn/", limit, "中金所：")
+
+
+def _fetch_czce(src, limit):
+    """郑商所：官网 412，走 jina 读首页「公告通知」区。"""
+    try:
+        txt = _jina_get("http://www.czce.com.cn/")
+    except Exception:
+        return []
+    # jina Markdown：日期独占一行，下一行是标题
+    lines = [l.strip() for l in txt.splitlines() if l.strip()]
+    pairs = []
+    for i, line in enumerate(lines[:-1]):
+        if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", line) and i + 1 < len(lines):
+            title = lines[i + 1]
+            # 跳过导航/栏目名，公告标题一般 8 字以上
+            if 8 <= len(title) <= 120 and not title.startswith("["):
+                pairs.append((title, line, "http://www.czce.com.cn/"))
+    return _ann_items(pairs, "http://www.czce.com.cn/", limit, "郑商所：")
+
+
+def _fetch_dce(src, limit):
+    """大商所：WAF 最严。先试 jina 读公告列表，失败再试官网直连。"""
+    base = "http://www.dce.com.cn/"
+    list_url = base + "dce/channel/list/239.html"
+    html = ""
+    try:
+        html = _jina_get(list_url)
+    except Exception:
+        try:
+            html = _get(list_url, headers={"Referer": base}, timeout=12).text
+            if "412" in html[:500]:
+                html = ""
+        except Exception:
+            html = ""
+    if not html:
+        return []
+    # jina Markdown 里的公告链接：[标题](http://www.dce.com.cn/dce/content/...)
+    pairs = []
+    for m in re.finditer(
+            r'\[([^\]]{8,120})\]\((https?://www\.dce\.com\.cn/dce/content/[^)\s]+)\)', html):
+        title, link = m.group(1), m.group(2)
+        # 从链接路径提取年份，日期用发布日期文本或留空（_parse_dt 会退回当前时间）
+        ymd = re.search(r"/(20\d{2})/", link)
+        date = f"{ymd.group(1)}-01-01" if ymd else ""
+        pairs.append((title, date, link))
+    return _ann_items(pairs, base, limit, "大商所：")
+
+
+def fetch_exchange(src, limit=30):
+    """交易所公告统一入口，按 exchange 字段分发。"""
+    which = (src.get("exchange") or "").strip().lower()
+    fn = {"shfe": _fetch_shfe, "cffex": _fetch_cffex,
+          "czce": _fetch_czce, "dce": _fetch_dce}.get(which)
+    if not fn:
+        return []
+    return fn(src, limit)
+
+
 DISPATCH = {
     "rss": fetch_rss,
     "sina": fetch_sina,
@@ -409,6 +562,7 @@ DISPATCH = {
     "wscn": fetch_wscn,
     "telegram": fetch_telegram,
     "quote": fetch_quote,
+    "exchange": fetch_exchange,
 }
 
 
