@@ -1,5 +1,78 @@
 [
  {
+  "id": "dec4f36f260cd9c6",
+  "ts": "2026-11-30T23:41:02+08:00",
+  "title": "英国住房开发商Vistry Group Plc.自称募集大约5亿英镑（折合6.54亿美元）资金，用于巩固自身财务",
+  "title_zh": "",
+  "body": "该公司警告称，行业前景正变得暗淡，恐怕会造成亏损加剧。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3208081",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "de0dbbbb5c20",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10458145284185452294,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "07662b767ebf00fc",
+  "ts": "2026-11-30T23:39:48+08:00",
+  "title": "委内瑞拉反对派顾问：将在债务重组前对外部债务进行审计",
+  "title_zh": "",
+  "body": "委内瑞拉反对派顾问：将在债务重组前对外部债务进行审计。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "710db27d958a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3977135934785585498,
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f63d422cde129e65",
+  "ts": "2026-11-30T23:39:00+08:00",
+  "title": "Before buying cheap tech stocks, consider this warning sign",
+  "title_zh": "在购买便宜科技股前，请注意这一警示信号",
+  "body": "Tech stocks might look cheap, because analysts haven’t gotten around to cutting their estimates yet as stock prices have fallen.",
+  "summary": "科技股看似便宜，因分析师尚未下调估值。",
+  "url": "https://www.marketwatch.com/story/before-buying-cheap-tech-stocks-consider-this-warning-sign-99e87a03?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "科技股估值可能被低估，需谨慎评估。",
+  "cluster_id": "b6255a9b28f3",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 5679976674821030975,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d0ff624f2fae0563",
   "ts": "2026-11-30T23:38:11+08:00",
   "title": "Ex-teacher accused of UK sex abuse sentenced in South Africa",
@@ -37,17 +110,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3f62d8face47",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 193169414489302698,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "42ac150d6b36a568",
@@ -626,6 +700,31 @@
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
+  "id": "ee1b4fff9a8eafee",
+  "ts": "2026-11-30T23:22:27+08:00",
+  "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
+  "title_zh": "伊朗安全部门人事变动 暗示最高领袖权力集中",
+  "body": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
+  "summary": "伊朗安全委员会新增职位，情报部面临改革。",
+  "url": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4fed4c24a09",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5718630122802457229,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c55c9e28536e68e3",
   "ts": "2026-11-30T23:21:31+08:00",
   "title": "杜特尔特在国际刑事法院出庭 对全部指控表示不认罪",
@@ -648,6 +747,31 @@
   "pushed": false,
   "sh": 11045304746780145742,
   "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "968ea78473f4e8e4",
+  "ts": "2026-11-30T23:20:40+08:00",
+  "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
+  "title_zh": "也门冲突各方在交火中更接近和平吗？",
+  "body": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don t see peace on the horizon.",
+  "summary": "胡塞武装提议与沙特阿拉伯停火，分析师不认为和平在望。",
+  "url": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "f5fb1a350470",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2585904617241434743,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
