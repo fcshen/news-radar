@@ -1,5 +1,79 @@
 [
  {
+  "id": "4351315f2088a770",
+  "ts": "2026-12-01T01:00:43+08:00",
+  "title": "英伟达宣布在以色列大规模建设人工智能基础设施，与本地及全球合作伙伴Crusoe、Highrise AI、Nebius和S",
+  "title_zh": "",
+  "body": "DS AI共同推进。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapyny9895242.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aa284ec65b93",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7400516640267756136,
+  "reason": "tier=55 ent=2['英伟达', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ed716caa3fbd2e67",
+  "ts": "2026-12-01T01:00:00+08:00",
+  "title": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
+  "title_zh": "IEA警告：严寒冬季或推高欧洲能源账单",
+  "body": "The boss of the global energy watchdog has warned that a harsh winter in Europe could drive energy bills “even higher” next year. Fatih Birol, the head of the International Energy Agency (IEA), said that the energy system is unlikely to “go back where it was” following the Iran war and its closure of the Strait of Hormuz, which has taken a hammer blow to global energy markets. Energy bills in the UK are set to soar by 26 per cent in January after energy regulator Ofgem hikes its price cap from £1,723 to…",
+  "summary": "IEA警告欧洲严寒冬季可能推高能源账单，英国能源账单预计明年1月上涨26%。",
+  "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "欧洲能源价格上涨可能影响相关能源类ETF表现。",
+  "cluster_id": "b858023e1a91",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 3838000584596131080,
+  "reason": "tier=55 ent=2['IEA', 'iea'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a3e9548310bc934d",
+  "ts": "2026-12-01T00:59:44+08:00",
+  "title": "报道：CoreWeave启动与Meta挂钩的43亿美元贷款出售",
+  "title_zh": "报道：CoreWeave启动与Meta挂钩的43亿美元贷款出售",
+  "body": "摩根士丹利和三菱UFJ金融集团（MUFG）正在为CoreWeave Inc.银团分销一笔43亿美元的贷款，旨在帮助该公司在避免高昂收益率的同时筹集现金。这笔为期六年的担保贷款由根据与Meta Platforms Inc.的合同部署的人工智能（AI）芯片提供支撑，预计将获得投资级评级。该贷款将为美国佐治亚州道尔顿（Dalton）一座数据中心的英伟达GPU提供资金，并预计在贷款存续期内逐步偿还。",
+  "summary": "CoreWeave启动43亿美元贷款，以Meta合同AI芯片为担保，用于数据中心GPU资金。",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapynx3118389.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0e55a001196d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12677402014756761175,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2da1299347abcca2",
   "ts": "2026-12-01T00:59:13+08:00",
   "title": "摩根士丹利和三菱UFJ金融集团（MUFG）正在为CoreWeave Inc.银团分销一笔43亿美元的贷款，旨在帮助该公司",
@@ -37,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "e8270f1fcc42",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14520749824852798263,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "070b2bf5dd58c153",
@@ -85,18 +160,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "018ee7814300",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8001485622109860155,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "52bc3edf94f6cc62",
@@ -5596,16 +5672,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "期货市场涨跌可能影响相关行业股票表现。",
   "cluster_id": "f8f9a9c0da11",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11746590791877233021,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
