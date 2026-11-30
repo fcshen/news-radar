@@ -1,5 +1,104 @@
 [
  {
+  "id": "51311ec43d42ce00",
+  "ts": "2026-11-30T10:38:14+08:00",
+  "title": "澳交所：已知悉与Austraclear相关的用户角色问题",
+  "title_zh": "",
+  "body": "澳交所：已知悉与Austraclear相关的用户角色问题。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstp3241200.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3962a9762c05",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14395789198179598976,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e9e0e011ea654ab3",
+  "ts": "2026-11-30T10:37:38+08:00",
+  "title": "Scholars hail peace dividend from Xi-Trump-Putin meeting",
+  "title_zh": "学者称赞习近平-特朗普-普京会晤带来和平红利",
+  "body": "Welcome to Open Dialogue, a series from the South China Morning Post where we bring together leading voices to discuss the stories and subjects occupying international headlines. In this edition, we invited an influential US political scientist, a world-renowned economist and one of China’s best-known public intellectuals to analyse the first-of-its-kind trilateral summit between Chinese President Xi Jinping, Russian President Vladimir Putin and US President Donald Trump, who met on the...",
+  "summary": "《南华早报》邀请专家分析习近平、普京和特朗普首次三边峰会。",
+  "url": "https://www.scmp.com/plus/news/china/diplomacy/article/3376225/scholars-hail-peace-dividend-xi-trump-putin-meeting",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e4002feacbc6",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 6468444706750644052,
+  "reason": "tier=80 ent=2['putin', 'trump'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "adecd728ece264c4",
+  "ts": "2026-11-30T10:36:39+08:00",
+  "title": "布伦特净多仓降至13万手，投机空头加仓创三月新高",
+  "title_zh": "",
+  "body": "欧佩克+周末会议暗示内部裂痕进一步扩大，防过剩的机制正在松动，市场却已把过剩定价完毕......",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236389",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c858e9515cd2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5360643694349168475,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "997b2ec8790cbe87",
+  "ts": "2026-11-30T10:36:35+08:00",
+  "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+  "title_zh": "尼fty指数与印度波动率指数同步上涨，自2023年12月以来首次",
+  "body": "The Nifty and India’s volatility index have been rising together more closely than at any time since December 2023.",
+  "summary": "尼fty指数与印度波动率指数自2023年12月以来首次同步上涨。",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/nifty-bulls-hedge-bets-as-india-rate-hike-ai-trade-revival-risks-loom",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 81.0,
+  "level": "L2",
+  "impact": "可能影响新兴市场资产波动",
+  "cluster_id": "7c486ef00a33",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 8786886769968041599,
+  "reason": "tier=80 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "bb9ed59ed32ba31d",
   "ts": "2026-11-30T10:34:59+08:00",
   "title": "英伟达重磅大会召开在即，黄仁勋或缺席",
@@ -287,16 +386,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关婴幼儿用品行业生产及销售。",
   "cluster_id": "68e5498d9073",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4804765116282655448,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -3667,18 +3767,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6a1bbbf0776f",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10297410815763436511,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "ddcfcf51cdaa8982",
