@@ -1,5 +1,54 @@
 [
  {
+  "id": "efa31f982231f1c3",
+  "ts": "2026-11-30T11:14:49+08:00",
+  "title": "中证500 +2.45% 报 6468.39",
+  "title_zh": "",
+  "body": "中证500（sh000905）当前 6468.39，涨跌幅 +2.45%，触及 ±2.4% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000905/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0009",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 17196828105944206179,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
+  "id": "82de4006765e2771",
+  "ts": "2026-11-30T11:14:17+08:00",
+  "title": "继上周五上涨20%后，武汉精测电子集团股份有限公司周一继续大涨，涨幅一度达20%",
+  "title_zh": "",
+  "body": "继上周五上涨20%后，武汉精测电子集团股份有限公司周一继续大涨，涨幅一度达20%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstr0053786.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e8efe30d1851",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8278305277799062609,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
   "id": "ad39ed92822a8e1d",
   "ts": "2026-11-30T11:12:54+08:00",
   "title": "华为亮相第九届中国教育技术创新发展与应用成果大会",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9974c90b8c4f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9442165554356469281,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -37,15 +87,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "583ec589be30",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14363708851109546689,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "36a0144e966829b0",
+  "ts": "2026-11-30T11:11:50+08:00",
+  "title": "AI热潮推高光网络设备价格 有运营商等交付最久得等一年半",
+  "title_zh": "AI热潮推高光网络设备价格 RETN 警告交付周期最长达18个月",
+  "body": "【AI热潮推高光网络设备价格 有运营商等交付最久得等一年半】当地时间 27 日，据外媒 The Register 报道，网络运营商 RETN 发出警告称，AI 基础设施建设热潮正推高光网络设备价格，交货周期最长已达到 18 个月。",
+  "summary": "网络运营商 RETN 警告，AI 基础设施建设推高光网络设备价格，交货周期最长达18个月。",
+  "url": "http://finance.eastmoney.com/a/202611303942676895.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "光通信设备相关公司股价或受影响",
+  "cluster_id": "efc428434f2b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5548898171313619960,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -88,17 +164,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "电力行业相关个股可能受益。",
   "cluster_id": "0605d323077e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8681623989090882793,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -214,18 +291,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0c4e42fdd081",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2812546528561156688,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "46be37fd41ba34f4",
@@ -265,16 +343,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "黄金价格波动可能影响相关ETF和期货产品表现。",
   "cluster_id": "1cb98e190f41",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1811889612096238663,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -364,17 +443,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 66.2,
+  "score": 68.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "7aa2a01727d9",
   "sources": [
    "金十数据",
-   "行情异动"
+   "行情异动",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12226833332250285739,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "cb920ef180dca255",
@@ -838,17 +918,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "电商行业相关公司业绩可能受影响。",
   "cluster_id": "b635f5cfb771",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1421686477669300843,
-  "reason": "tier=55 ent=2['京东', '拼多多'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['京东', '拼多多'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -990,17 +1071,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "港股创新药ETF可能受利好影响，关注相关个股表现。",
   "cluster_id": "74ac28282a42",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12584994745368291430,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3878,16 +3960,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c9ad10d37f18",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1009767448602203436,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "8781bf0fe8b713a5",
