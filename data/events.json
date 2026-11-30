@@ -1,5 +1,79 @@
 [
  {
+  "id": "f7d032766a08a6d1",
+  "ts": "2026-12-01T00:28:20+08:00",
+  "title": "美国驻北约大使：目前看来前景似乎不那么乐观",
+  "title_zh": "",
+  "body": "我们将继续努力，直到达成协议。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapynx3101553.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4271924f1011",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13085295901379853743,
+  "reason": "tier=55 ent=1['北约'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "519898fd6a3d0d50",
+  "ts": "2026-12-01T00:28:01+08:00",
+  "title": "美国驻北约大使：将继续努力推动俄乌达成协议",
+  "title_zh": "",
+  "body": "美国驻北约大使：将继续努力推动俄乌达成协议。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapynu3291240.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d0193f35299d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6405462340110519242,
+  "reason": "tier=55 ent=1['北约'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8b4f3a09a55fd468",
+  "ts": "2026-12-01T00:25:31+08:00",
+  "title": "纳斯达克100指数涨幅扩大至1.3%",
+  "title_zh": "",
+  "body": "纳斯达克100指数涨幅扩大至1.3%，创盘中高点。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261201/c682379115.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "53559769af65",
+  "sources": [
+   "同花顺7×24",
+   "金十数据",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13407288903421413052,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
   "id": "6bba3abf4b02000c",
   "ts": "2026-12-01T00:24:43+08:00",
   "title": "美国：上周日在霍尔木兹海峡袭击伊朗无人设备",
@@ -12,16 +86,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 52.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "45bd1c0f2a6e",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17625211432719079916,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "60c7401bf889d9d0",
+  "ts": "2026-12-01T00:23:42+08:00",
+  "title": "Why Copper Is Heading for Its Worst Month Since 2011",
+  "title_zh": "Bloomberg Markets：铜价将迎2011年以来最大月跌幅",
+  "body": "Copper is headed for its biggest monthly decline since September 2011 due to several forces coming under pressure at once, including enthusiasm over AI spending and expectations for US rates. Frank Monkam has more on \"Bloomberg Open Interest.\" (Source: Bloomberg)",
+  "summary": "铜价因AI投资热情和美利率预期等因素，将迎来2011年9月以来的最大月跌幅。",
+  "url": "https://www.bloomberg.com/news/videos/2026-11-30/why-copper-is-heading-for-its-worst-month-since-2011-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "可能影响铜相关ETF和期货价格。",
+  "cluster_id": "1e00a5317478",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15020711498232201508,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "0efb6b3157e50f87",
@@ -61,18 +162,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0b9ecc78f90d",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12501849770839419009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
+ },
+ {
+  "id": "50cb05d2986ed5b1",
+  "ts": "2026-12-01T00:21:19+08:00",
+  "title": "Steady US Job Growth Keeps Fed’s Focus on Inflation",
+  "title_zh": "诺亚研究：美国就业市场稳健，美联储关注通胀",
+  "body": "The US job market in November likely extended a stretch of solid hiring in the wake of robust economic activity, allowing the Federal Reserve to focus squarely on efforts aimed at squeezing inflation. Jeremy Schwartz, Senior US Economist at Nomura, gives his outlook for the US job market and the Fed's inflation fight ahead of November data out Friday. (Source: Bloomberg)",
+  "summary": "美国11月就业市场稳健，美联储聚焦通胀。",
+  "url": "https://www.bloomberg.com/news/videos/2026-11-30/steady-us-job-growth-keeps-fed-s-focus-on-inflation-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 73.0,
+  "level": "L2",
+  "impact": "美联储通胀政策可能影响市场流动性。",
+  "cluster_id": "c7dcc9a2d94b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 655789435979852977,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "e2d09fbd9405a050",
