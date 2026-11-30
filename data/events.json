@@ -1,5 +1,56 @@
 [
  {
+  "id": "660645ecf52655f3",
+  "ts": "2026-12-01T05:00:00+08:00",
+  "title": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
+  "title_zh": "胡塞武装通过阿曼向沙特提交新和平提议",
+  "body": "The renewed Houthi ballistic missile and drone assaults on Saudi cities and territory have been raging for months, resulting in significant loss of blood and treasure for the Saudis, also as the Riyadh-backed government in Yemen struggles to maintain ground. On Monday a Houthi spokesman confirmed to Al Jazeera that the group has presented a peace proposal to end the conflict, with Oman mediating for Saudi Arabia. The proposal was submitted directly to Omani mediators. Crucially, \"The proposal includes a comprehensive ceasefire on land, sea and…",
+  "summary": "胡塞武装向沙特提交和平提议，阿曼担任调解。",
+  "url": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "f1ac63391ffd",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 263300094936265336,
+  "reason": "tier=55 ent=2['saudi', 'houthi'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "449e7ff13a119071",
+  "ts": "2026-12-01T04:58:44+08:00",
+  "title": "知情人士透露，英伟达首席执行官黄仁勋本周将不会出席在华盛顿举行的公司 GTC 活动的公开活动",
+  "title_zh": "知情人士透露，英伟达CEO黄仁勋将缺席GTC活动",
+  "body": "知情人士透露，英伟达首席执行官黄仁勋本周将不会出席在华盛顿举行的公司 GTC 活动的公开活动。",
+  "summary": "英伟达CEO黄仁勋将不出席华盛顿GTC活动。",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqmau9740891.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7e0e5e30d23a",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 3632976457861699693,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9845927702b61ced",
   "ts": "2026-12-01T04:57:59+08:00",
   "title": "法国总统马克龙：（对美国总统特朗普）不要“干预”法国选举",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1271029d14b8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13805920617068776470,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "755fd790eb008844",
@@ -144,6 +196,31 @@
   "pushed": false,
   "sh": 11726831464954830985,
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "b0ba4b30bffc5b83",
+  "ts": "2026-12-01T04:54:48+08:00",
+  "title": "Poland’s president blocks bid to ease restrictions on abortion",
+  "title_zh": "波兰总统阻挠放宽堕胎限制法案",
+  "body": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one",
+  "summary": "波兰总统否决堕胎放宽法案，允许胎儿异常情况堕胎及协助堕胎合法化。",
+  "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "55909b441b4f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4719988503276980229,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "04891a5fba460b39",
@@ -1963,16 +2040,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 44.0,
+  "score": 46.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "9d96d47b193c",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 1524867301022910784,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
