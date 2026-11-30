@@ -1,5 +1,79 @@
 [
  {
+  "id": "54c123f477c668a2",
+  "ts": "2026-11-30T11:24:43+08:00",
+  "title": "中证1000 +3.62% 报 6199.46",
+  "title_zh": "",
+  "body": "中证1000（sh000852）当前 6199.46，涨跌幅 +3.62%，触及 ±3.6% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0008",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 16859146093833986806,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
+  "id": "7628607f9b310651",
+  "ts": "2026-11-30T11:24:13+08:00",
+  "title": "拉特群岛附近发生7.2级左右地震",
+  "title_zh": "",
+  "body": "中国地震台网自动测定：11月30日11时07分在拉特群岛附近（北纬51.69度，东经176.73度）发生7.2级左右地震，最终结果以正式速报为准。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261130/c682343783.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "815551aff1d0",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 1333332188261193418,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "91372c1254393b82",
+  "ts": "2026-11-30T11:23:17+08:00",
+  "title": "多只创业板ETF、科创50ETF持续拉升",
+  "title_zh": "多只创业板ETF、科创50ETF持续拉升",
+  "body": "科创50指数、创业板综指持续拉升。创业板ETF广发、创业板ETF天弘，科创50ETF易方达、科创50ETF广发等多只ETF涨近2%，早盘一度跌超2%。",
+  "summary": "创业板ETF、科创50ETF涨近2%，部分一度跌超2%。",
+  "url": "https://news.10jqka.com.cn/20261130/c682343746.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "创业板、科创板块交易活跃度提升。",
+  "cluster_id": "94843dee3735",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 12621215377714350403,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "144805cf140e68b4",
   "ts": "2026-11-30T11:21:36+08:00",
   "title": "截至11月30日，广东省新增11款已完成登记的生成式人工智能服务，累计已完成119款生成式人工智能服务登记",
@@ -150,6 +224,31 @@
   "engine": "primary"
  },
  {
+  "id": "7a58192f998ef56c",
+  "ts": "2026-11-30T11:20:06+08:00",
+  "title": "第二届新时代党的基层组织建设研讨会在京举办",
+  "title_zh": "第二届新时代党的基层组织建设研讨会在京举办",
+  "body": "中新网北京11月30日电 中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党组织代表、校内外师生代表七十余人参会。",
+  "summary": "中国人民大学举办第二届新时代党的基层组织建设研讨会。",
+  "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d3809c205749",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 12712972454002564472,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "884f5782a131d554",
   "ts": "2026-11-30T11:19:55+08:00",
   "title": "特朗普：西班牙有机会再次伟大",
@@ -187,16 +286,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "磷化铟项目进展可能影响相关产业链公司股价。",
   "cluster_id": "12a151fd9290",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1253585436980400612,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -223,6 +323,30 @@
   "sh": 17986212785378960975,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "d9f20b17494e7cfb",
+  "ts": "2026-11-30T11:18:20+08:00",
+  "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+  "title_zh": "",
+  "body": "作者：齐琦",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbe264790eff",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 6462691949352222070,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "830d9b3d9b8796e6",
@@ -334,17 +458,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d605c05ab034",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10224566113014292991,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "7c79a40feecda671",
@@ -369,6 +494,31 @@
   "pushed": false,
   "sh": 454520047674404755,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f5c5b4e8370996eb",
+  "ts": "2026-11-30T11:16:23+08:00",
+  "title": "Six AI picks up 50%+ since entry - December’s list drops tomorrow",
+  "title_zh": "Six AI涨超50% - 12月名单明日揭晓",
+  "body": "",
+  "summary": "Six AI自进入以来涨幅超50%，12月名单明日公布。",
+  "url": "https://www.investing.com/news/stock-market-news/six-ai-picks-up-50-since-entry--decembers-list-drops-tomorrow-5054876",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能引发相关股票短期波动。",
+  "cluster_id": "4366cfa760de",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4630767786398855240,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "362974dd213480ad",
@@ -645,6 +795,31 @@
   "pushed": false,
   "sh": 9736262553510066192,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "607ec8c2bffabcc2",
+  "ts": "2026-11-30T11:10:58+08:00",
+  "title": "Why is Meituan stock gaining today?",
+  "title_zh": "美团股票今日上涨原因",
+  "body": "",
+  "summary": "美团股票今日上涨，市场猜测可能与业绩报告或行业利好消息有关。",
+  "url": "https://www.investing.com/news/stock-market-news/why-is-meituan-stock-gaining-today-93CH-5054869",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响相关股票及ETF表现",
+  "cluster_id": "05e1b9fc79fe",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15034230131106054688,
+  "reason": "tier=55 ent=1['meituan'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1191,17 +1366,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "新能源车产业链相关公司受益",
   "cluster_id": "a8dd2f195c7b",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 9798887787446403824,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
