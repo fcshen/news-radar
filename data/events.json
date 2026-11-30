@@ -136,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c6d6d8dfaa4a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11200101256829163298,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "16cc7fccfe08b30c",
@@ -546,6 +547,31 @@
   "pushed": false,
   "sh": 7178368548477038713,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "12b6696b036440f5",
+  "ts": "2026-12-01T05:07:11+08:00",
+  "title": "Nine nations sign charter for world’s first global defence bank",
+  "title_zh": "九国签署全球首支国防银行宪章",
+  "body": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.",
+  "summary": "加拿大倡导成立国防银行，筹集约40-70亿美元支持成员国国防项目。",
+  "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "55841ddc9793",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9608097615637063846,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
