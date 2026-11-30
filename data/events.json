@@ -1,5 +1,30 @@
 [
  {
+  "id": "a41ca9a726c0968e",
+  "ts": "2026-11-30T12:26:20+08:00",
+  "title": "印度股市上涨，有望创六年来最佳单月表现",
+  "title_zh": "印度股市上涨，有望创六年来最佳单月表现",
+  "body": "金十数据11月30日讯，印度股市周一上涨，有望录得2020年4月以来最佳单月表现。全球人工智能交易热潮出现逆转、企业季度业绩强劲以及油价回落，推动外资创纪录流入印度股市。印度Nifty 50指数盘中涨幅扩大至1%；16个主要板块全部上涨。11月以来，Nifty 50指数和Sensex指数分别累计上涨约12%和13%，表现优于亚洲及其他新兴市场股指。本月，外国投资者创纪录地买入价值163.9亿美元的印度股票。随着全球人工智能交易热潮退潮，印度股市年初至今的外资净流出规模因此收窄至150亿美元。Choice Wealth首席投资策略官迪拉杰·高尔表示：“总体而言，在外资创纪录买入的推动下，11月对印度市场而言意义重大。我们坚信，只要印度国内经济基本面和企业盈利保持稳健，印度将继续成为全球人工智能交易热潮逆转的主要受益者之一。”",
+  "summary": "印度股市上涨，外资流入创纪录，Nifty 50指数和Sensex指数累计上涨约12%和13%。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "外资流入印度股市可能影响全球资金流向，需关注其对相关市场的影响。",
+  "cluster_id": "77c7a1c555e7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11174331218297297422,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "35957fc5ca56b422",
   "ts": "2026-11-30T12:25:29+08:00",
   "title": "摩根大通将对马来西亚股票的评级调整为中性",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关公司股价及行业板块表现。",
   "cluster_id": "704962e1f798",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12191749440413981159,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -184,17 +210,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响半导体设备板块，需关注相关产业链公司动态。",
   "cluster_id": "e492177c8e3d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15879155835842300317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -2216,17 +2243,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "科技股可能受益，关注云计算和人工智能板块动态。",
   "cluster_id": "a802cbab3107",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5869675814554245831,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
