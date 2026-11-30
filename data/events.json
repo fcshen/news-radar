@@ -1,5 +1,55 @@
 [
  {
+  "id": "736d0ab9a53ab38f",
+  "ts": "2026-11-30T09:23:55+08:00",
+  "title": "金饰克价涨破1100元",
+  "title_zh": "",
+  "body": "30日，老凤祥黄金足金饰品重新涨破1100元/克，报1103元/克，较上个交易日大涨11元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmr3290249.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d01dd904eb4e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4860081506188214306,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "cae8a9eba85637e5",
+  "ts": "2026-11-30T09:23:50+08:00",
+  "title": "澳大利亚家庭消费近乎停滞，加息压力逐步显现",
+  "title_zh": "澳大利亚家庭消费近乎停滞，加息压力逐步显现",
+  "body": "金十数据11月30日讯，上个月，在橄榄球锦标赛的支撑下，澳大利亚家庭支出勉强实现增长，但整体已几近停滞。这表明，在澳洲联储今年五次加息后，国内需求开始显现放缓迹象。澳大利亚统计局周一公布的数据显示，澳大利亚家庭支出环比增长0.1%，较上月修正后的0.5%明显放缓，也低于市场0.3%的预期中值。负责人罗伯特·尤因表示：“10月份，家庭在几乎所有类别上的支出都出现下降。”唯一的亮点出现在“娱乐与文化”以及餐饮领域，这主要归功于各类体育赛事。为了重新控制通胀，澳洲联储本月初将借贷成本上调至4.85%，创18年来新高。多数经济学家和交易员预计，澳洲联储的紧缩周期已见顶，并将在12月政策会议上维持利率不变。",
+  "summary": "澳大利亚家庭支出环比增长0.1%，低于预期，家庭支出放缓。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "可能影响澳元汇率及资源类ETF表现。",
+  "cluster_id": "5afd0e4b13e6",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17396159381480763314,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "942db697d2f5c0db",
   "ts": "2026-11-30T09:23:18+08:00",
   "title": "日本10年期国债收益率上升5个基点至2.69%",
@@ -92,11 +142,12 @@
   "impact": "",
   "cluster_id": "74e82d4990ea",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 3321142445139303156,
-  "reason": "tier=55 ent=4['央行', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=4['央行', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "tries": 1
  },
  {
@@ -291,16 +342,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "高铁建设进展可能影响相关基建股表现。",
   "cluster_id": "8177721661cd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 18232749013021690387,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
