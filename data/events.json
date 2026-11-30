@@ -1,5 +1,54 @@
 [
  {
+  "id": "8873b4639bf3479d",
+  "ts": "2026-11-30T12:48:41+08:00",
+  "title": "同业活期存款利率将下调",
+  "title_zh": "同业活期存款利率将下调",
+  "body": "从多位银行业人士处了解到，近期根据监管部门自律要求，同业活期存款利率将由1.4%左右下调至1.25%左右，下调幅度约15个基点，相关要求自12月1日开始执行。“增量12月1日执行，存量也要整改。”某股份行机构业务部人士对界面新闻记者表示，“我们会和客户沟通，看客户意愿，客户同意调降就继续存，不同意可能就转走了。”（界面）",
+  "summary": "监管部门要求同业活期存款利率自12月1日起下调约15个基点。",
+  "url": "https://news.10jqka.com.cn/20261130/c682347971.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响银行间资金成本，间接影响市场流动性。",
+  "cluster_id": "5dfa5eb6a131",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 369341020972282697,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "54982a9e98e6d6ed",
+  "ts": "2026-11-30T12:48:21+08:00",
+  "title": "俄罗斯通讯社称，俄军袭击了乌克兰苏梅州和罗夫诺州的变电站",
+  "title_zh": "",
+  "body": "俄罗斯通讯社称，俄军袭击了乌克兰苏梅州和罗夫诺州的变电站。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8aa0100267d2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9917350087197690317,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f1a315fa26ebe421",
   "ts": "2026-11-30T12:47:48+08:00",
   "title": "陈刚当选中共广西壮族自治区党委书记",
@@ -72,6 +121,31 @@
   "pushed": false,
   "sh": 5048996439563046866,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "79305e3c37a67796",
+  "ts": "2026-11-30T12:45:44+08:00",
+  "title": "澳大利亚央行警告：AI为澳金融体系带来的风险日益增长",
+  "title_zh": "澳大利亚央行警告：AI为澳金融体系带来的风险日益增长",
+  "body": "【澳大利亚央行警告：AI为澳金融体系带来的风险日益增长】据路透社报道，澳大利亚金融体系面临的运营风险正在加大。澳大利亚央行金融稳定部副主管克莱尔 · 努恩当地时间 30 日在演讲中指出，AI 技术进步助长了网络攻击，可能引发更大范围的金融压力。她特别提到，AI 及更广泛的技术进步让网络攻击越来越容易实施。",
+  "summary": "澳大利亚央行指出，AI技术进步助长网络攻击，可能引发金融压力。",
+  "url": "http://finance.eastmoney.com/a/202611303942720418.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "可能影响金融科技和网络安全板块表现。",
+  "cluster_id": "1046917bf5a4",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6928888076413558793,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -413,17 +487,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能提升企业规则运用和风险应对能力。",
   "cluster_id": "eade4afbd1c8",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 653948841982641110,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3454,16 +3529,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 40.8,
+  "score": 42.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "a69387c18c8a",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 423312025577626993,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
