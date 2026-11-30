@@ -60,17 +60,68 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "efae51dbab1e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10880616122411002938,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "6f1bac7b20b0c440",
+  "ts": "2026-11-30T23:44:28+08:00",
+  "title": "康方生物公布依沃西授权合作伙伴SUMMIT海外最新业务进展",
+  "title_zh": "康方生物公布依沃西授权合作伙伴SUMMIT海外最新业务进展",
+  "body": "【康方生物公布依沃西授权合作伙伴SUMMIT海外最新业务进展】11月30日，康方生物在港交所公告，公司已关注到Summit Therapeutics Inc.（纳斯达克股份代号：SMMT）（Summit）于2026年11月30日刊发有关依沃西联合化疗对比帕博利珠联合化疗，用于一线治疗鳞状NSCLC。",
+  "summary": "康方生物公告，其授权合作伙伴Summit Therapeutics发布依沃西临床试验进展。",
+  "url": "http://finance.eastmoney.com/a/202611303943278244.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "依沃西临床试验进展可能影响康方生物股价及市场对其产品的预期。",
+  "cluster_id": "be81058b3120",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14202174575010766637,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "12b34ed05acae47d",
+  "ts": "2026-11-30T23:42:47+08:00",
+  "title": "Nvidia Introduces New Compliance Measures Amid Congressional Scrutiny",
+  "title_zh": "英伟达面临国会审查，推出新合规措施",
+  "body": "The chipmaker will hire a chief compliance officer and begin requiring overseas chip buyers to track the location of its technology.",
+  "summary": "英伟达将聘请首席合规官，并要求海外芯片买家追踪其技术位置。",
+  "url": "https://www.nytimes.com/2026/11/30/business/nvidiia-compliance-officer-chips.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e6936a805f50",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 4651201427111481060,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d5e0c03d2d5a5ba5",
@@ -168,6 +219,31 @@
   "pushed": false,
   "sh": 5679976674821030975,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4e7a047c626f37c4",
+  "ts": "2026-11-30T23:38:37+08:00",
+  "title": "Apple taps news publishers to power responses from Siri AI",
+  "title_zh": "苹果与新闻出版商合作，为Siri AI提供响应",
+  "body": "",
+  "summary": "苹果公司将新闻出版商内容用于Siri AI的响应功能。",
+  "url": "https://www.channelnewsasia.com/business/apple-taps-news-publishers-power-responses-siri-ai-6593461",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响人工智能和语音识别技术相关股票表现。",
+  "cluster_id": "84b437d4b178",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 117132794863683661,
+  "reason": "tier=55 ent=1['apple'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
