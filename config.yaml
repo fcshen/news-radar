@@ -232,13 +232,22 @@ sources:
     enabled: true
     interval: 30
 
+  # 华尔街见闻快讯：直接走它的 lives JSON 接口，不再经 RSSHub。
+  # 2026-11-30 实测 rsshub.app 从海外机房 SSL 握手失败、国内超时，而
+  # api-one.wallstcn.com 已不解析；旧域名 api-one-wscn.awtmt.com 仍可用，
+  # 采集器两个域名都会试。global + a-stock 两个频道合并去重。
   - name: 华尔街见闻
-    type: rss
+    type: wscn
     tier: media
     region: cn
     enabled: true
     interval: 60
-    url: "https://rsshub.app/wallstreetcn/live/global"
+    limit: 20
+    channels: ["global-channel", "a-stock-channel"]
+    skip:
+      - "^(?!.*(期货|主力合约|合约|ETF|指数|政策|央行|证监会|国务院|监管|关税)).*(板块|概念)"
+      - "^(?!.*(期货|主力合约)).*(涨停|连板|跌停|创历史新高|股价创)"
+      - "^(A股|港股|美股|亚太|欧洲|韩国|日本).*(开盘|收盘|午评|收评|早盘)"
 
   # 财新的 RSS 仍返回 200 但内容为空（付费墙），改用中新网财经
   - name: 中新网财经
@@ -249,14 +258,36 @@ sources:
     interval: 180
     url: "https://www.chinanews.com.cn/rss/finance.xml"
 
-  # 第一财经的接口返回网页而非 RSS，解析不出条目，改用人民网财经
-  - name: 人民网财经
-    type: rss
-    tier: authority
+  # 同花顺 7×24：A股与期货最快的快讯之一（实测 0 分钟内），
+  # 但它混着大量"某板块拉升／某股涨停"的异动噪音，用 skip 正则剔掉，
+  # limit 只保留 20 条，避免把看板窗口刷满。
+  - name: 同花顺7×24
+    type: ths
+    tier: media
     region: cn
     enabled: true
-    interval: 180
-    url: "http://www.people.com.cn/rss/finance.xml"
+    interval: 30
+    limit: 20
+    # 规则用负向前瞻写成"除非…否则"：期货/ETF/指数/政策类即便提到板块也保留。
+    # 实测 40 条里剥掉 12 条纯异动，留下 PMI、央行逆回购、期货主力大涨这类。
+    skip:
+      - "^(?!.*(期货|主力合约|合约|ETF|指数|政策|央行|证监会|国务院|监管|关税)).*(板块|概念)"
+      - "^(?!.*(期货|主力合约)).*(涨停|连板|跌停|创历史新高|股价创)"
+      - "^(A股|港股|美股|亚太|欧洲|韩国|日本).*(开盘|收盘|午评|收评|早盘)"
+
+  # 东方财富 7×24：覆盖面最广的国内快讯（实测 0.1 小时内），
+  # 同样有异动噪音，规则同上。
+  - name: 东方财富7×24
+    type: em
+    tier: media
+    region: cn
+    enabled: true
+    interval: 60
+    limit: 20
+    skip:
+      - "^(?!.*(期货|主力合约|合约|ETF|指数|政策|央行|证监会|国务院|监管|关税)).*(板块|概念)"
+      - "^(?!.*(期货|主力合约)).*(涨停|连板|跌停|创历史新高|股价创)"
+      - "^(A股|港股|美股|亚太|欧洲|韩国|日本).*(开盘|收盘|午评|收评|早盘)"
 
   # ===== 国内 · 交易所与监管（一手） =====
   - name: 深交所公告
@@ -266,65 +297,69 @@ sources:
     enabled: true
     interval: 60
 
-  - name: 上交所公告
-    type: rss
-    tier: exchange
-    region: cn
-    enabled: false
-    interval: 60
-    url: ""
-
-  - name: 巨潮资讯
-    type: rss
-    tier: exchange
-    region: cn
-    enabled: false
-    interval: 60
-    url: ""
-
+  # 上交所与巨潮的接口都要签名/特殊 Referer，历来没能稳定跑通，配置里一直
+  # 是 enabled: false 的空壳。交易所公告由深交所那路覆盖，烂尾条目删掉更清楚。
   # ===== 国内 · 官方发布 =====
-  # 中国政府网的 pushinfo RSS 已下线（404），且全站无可用 RSS。
-  # 改用人民网时政，覆盖国常会/部委通稿；但注意这是转载而非原文，等级下调为权威媒体。
-  - name: 人民网时政
+  # 人民网的两个 RSS（财经、时政）内容冻结在 2025-06-05，一年多没更新，
+  # 表现为"能打开但零产出"，已删除。改用中新网的时政/国际 RSS 覆盖
+  # 国常会、部委通稿与外部环境；注意这是转载而非原文，等级为权威媒体。
+  - name: 中新网时政
     type: rss
     tier: authority
     region: cn
     enabled: true
     interval: 300
-    url: "http://www.people.com.cn/rss/politics.xml"
+    url: "https://www.chinanews.com.cn/rss/china.xml"
 
+  - name: 中新网国际
+    type: rss
+    tier: media
+    region: cn
+    enabled: true
+    interval: 300
+    url: "https://www.chinanews.com.cn/rss/world.xml"
+
+  # 国家统计局：RSS 本身是活的，但连续 5 天一条都没进过库。本地直连能抓到 30 条，
+  # 说明它只对境内 IP 开放——GitHub 机房（境外）取不到。同样的宏观数据由
+  # 同花顺/东方财富/见闻在发布后几秒内转发，这里关掉，避免长期挂着"零产出"。
+  # 若哪天改成境内服务器跑，把它打开即可。
   - name: 国家统计局
     type: rss
     tier: official
     region: cn
-    enabled: true
+    enabled: false
     interval: 600
     url: "https://www.stats.gov.cn/sj/zxfb/rss.xml"
 
   # ===== 海外 · 通讯社与主流媒体 =====
-  - name: Reuters
-    type: rss
-    tier: authority
-    region: intl
-    enabled: true
-    interval: 60
-    url: "https://www.reuters.com/arc/outboundfeeds/rss/?outputType=xml"
-
-  - name: WSJ Markets
+  # Reuters 官方 RSS 已于 2026 年彻底下线（outboundfeeds 全 404），
+  # Google News 的 site: 代理虽然能取到条目，但链接指向 news.google.com，
+  # 国内手机打不开，不符合"不开 VPN 也能读"的要求，故不采用。
+  # 用 Bloomberg 的市场 RSS 补上国际通讯社视角。
+  - name: Bloomberg Markets
     type: rss
     tier: authority
     region: intl
     enabled: true
     interval: 120
-    url: "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"
+    url: "https://feeds.bloomberg.com/markets/news.rss"
 
-  - name: WSJ World
+  # WSJ 的两路 RSS 内容冻结在 2025-01-27（一年多没更新），已删除。
+  - name: BBC Business
     type: rss
     tier: authority
     region: intl
     enabled: true
+    interval: 120
+    url: "https://feeds.bbci.co.uk/news/business/rss.xml"
+
+  - name: Investing.com
+    type: rss
+    tier: media
+    region: intl
+    enabled: true
     interval: 180
-    url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml"
+    url: "https://www.investing.com/rss/news.rss"
 
   - name: CNBC Top
     type: rss
@@ -341,6 +376,15 @@ sources:
     enabled: true
     interval: 180
     url: "https://www.cnbc.com/id/20910258/device/rss/rss.html"
+
+  # 亚洲视角：新加坡 CNA 商业版，实测更新到分钟级，英文但标题会翻译
+  - name: CNA Business
+    type: rss
+    tier: media
+    region: intl
+    enabled: true
+    interval: 180
+    url: "https://www.channelnewsasia.com/api/v1/rss-outbound-feed?_format=xml&category=6936"
 
   - name: MarketWatch
     type: rss

@@ -252,7 +252,7 @@ function applyDeepLink(){
     const box=document.createElement("div");
     box.className="empty";
     box.style.margin="8px 4px";
-    box.innerHTML="<b>这条消息已不在最近 300 条里</b><br>可能已被更新的消息顶出窗口<br>"
+    box.innerHTML="<b>这条消息已不在最近更新的列表里</b><br>可能已被更新的消息顶出窗口<br>"
       + "<a href=\"#\" onclick=\"location.reload();return false\">刷新试试</a>";
     $("list").prepend(box);
     return;

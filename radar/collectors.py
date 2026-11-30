@@ -293,14 +293,143 @@ def fetch_quote(src, limit=20):
     return items
 
 
+# ------------------------------------------------------------------
+# 同花顺 7×24（A股/期货快讯，行业异动偏多，靠 config 的 skip 正则压噪音）
+# ------------------------------------------------------------------
+def fetch_ths(src, limit=30):
+    size = int(src.get("fetch_size") or 40)
+    url = ("https://news.10jqka.com.cn/tapp/news/push/stock/"
+           f"?page=1&tag=&track=website&pagesize={size}")
+    data = _get(url).json()
+    if str(data.get("code")) not in ("1", "200", "0"):
+        return []
+    items = []
+    for e in ((data.get("data") or {}).get("list") or []):
+        text = clean_text(e.get("title") or "")
+        if not text:
+            continue
+        body = clean_text(e.get("digest") or e.get("short") or "")
+        try:
+            ts = datetime.fromtimestamp(int(e.get("ctime") or 0), TZ)
+        except (TypeError, ValueError):
+            ts = datetime.now(TZ)
+        items.append({
+            "title": text[:200],
+            "body": body or text,
+            "url": e.get("url") or "https://news.10jqka.com.cn/",
+            "ts": ts,
+            "lang": "zh",
+        })
+    return items
+
+
+# ------------------------------------------------------------------
+# 东方财富 7×24（102 = 全部快讯）
+# ------------------------------------------------------------------
+def fetch_em(src, limit=50):
+    size = int(src.get("fetch_size") or 50)
+    url = ("https://newsapi.eastmoney.com/kuaixun/v1/"
+           f"getlist_102_ajaxResult_{size}_1_.html")
+    txt = _get(url).text
+    m = re.search(r"ajaxResult\s*=\s*(\{.*\})", txt, re.S)
+    if not m:
+        return []
+    data = json.loads(m.group(1))
+    items = []
+    for e in (data.get("LivesList") or []):
+        title = clean_text(e.get("title") or "")
+        body = clean_text(e.get("digest") or e.get("short") or "")
+        if not title and not body:
+            continue
+        if not title:
+            title, body = split_title(body)
+        items.append({
+            "title": title[:200],
+            "body": body or title,
+            "url": e.get("url_w") or e.get("url_m") or "https://kuaixun.eastmoney.com/",
+            "ts": _parse_dt(e.get("showtime")),
+            "lang": "zh",
+        })
+    return items
+
+
+# ------------------------------------------------------------------
+# 华尔街见闻 快讯（global / a-stock 多频道合并）
+# 注意：api-one.wallstcn.com 已不可解析，旧域名 awtmt.com 仍可用，
+# 故两个域名都试一遍。
+# ------------------------------------------------------------------
+WSCN_HOSTS = ("api-one-wscn.awtmt.com", "api-one.wallstcn.com")
+
+
+def fetch_wscn(src, limit=30):
+    channels = src.get("channels") or ["global-channel"]
+    seen, items = set(), []
+    for ch in channels:
+        data = None
+        for host in WSCN_HOSTS:
+            try:
+                data = _get(f"https://{host}/apiv1/content/lives"
+                            f"?channel={ch}&client=pc&limit=30").json()
+                break
+            except Exception:
+                continue
+        if not data:
+            continue
+        for e in ((data.get("data") or {}).get("items") or []):
+            iid = str(e.get("id") or "")
+            if iid and iid in seen:
+                continue
+            text = clean_text(e.get("content_text") or "")
+            if not text:
+                continue
+            if iid:
+                seen.add(iid)
+            title, body = split_title(text)
+            try:
+                ts = datetime.fromtimestamp(int(e.get("display_time") or 0), TZ)
+            except (TypeError, ValueError):
+                ts = datetime.now(TZ)
+            items.append({
+                "title": title[:200],
+                "body": body or text,
+                "url": e.get("uri") or "https://wallstreetcn.com/livenews",
+                "ts": ts,
+                "lang": "zh",
+            })
+    return items
+
+
 DISPATCH = {
     "rss": fetch_rss,
     "sina": fetch_sina,
     "jin10": fetch_jin10,
     "szse": fetch_szse,
+    "ths": fetch_ths,
+    "em": fetch_em,
+    "wscn": fetch_wscn,
     "telegram": fetch_telegram,
     "quote": fetch_quote,
 }
+
+
+def _apply(src, items):
+    """按配置裁剪：skip 正则剔除噪音，limit 限制每源条数。
+
+    为什么要这个：快讯类源（同花顺/东财）大部分是"某板块拉升、某某涨停"的
+    异动噪音，全收会把看板 300 条的窗口挤满，把真正的宏观消息顶出去。
+    """
+    if not items:
+        return items
+    pats = src.get("skip") or []
+    if pats:
+        rexes = [re.compile(p) for p in pats]
+        items = [i for i in items
+                 if not any(r.search(i.get("title") or "") for r in rexes)]
+    try:
+        lim = int(src.get("limit") or 0)
+    except (TypeError, ValueError):
+        lim = 0
+    return items[:lim] if lim > 0 else items
 
 
 def collect(src):
@@ -309,7 +438,7 @@ def collect(src):
         return [], f"未知类型 {src.get('type')}"
     try:
         t0 = time.time()
-        items = fn(src)
+        items = _apply(src, fn(src))
         return items, f"{len(items)} 条 / {time.time()-t0:.1f}s"
     except Exception as exc:  # 单源失败不影响整体
         return [], f"失败 {type(exc).__name__}: {str(exc)[:80]}"

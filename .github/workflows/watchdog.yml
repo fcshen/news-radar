@@ -58,6 +58,13 @@ jobs:
         run: |
           echo "滞后 ${{ steps.chk.outputs.mins }} 分钟 · 停摆=${{ steps.chk.outputs.stale }} · 需告警=${{ steps.chk.outputs.alert }} · 库内 ${{ steps.chk.outputs.total }} 条"
 
+      # 逐个源体检：2026-11-30 查出 6 个源"能打开但零产出"（内容冻结在一年前、
+      # RSS 已下线、或从机房连不上），它们不报错也不影响整体，只能靠主动统计发现。
+      # 只出 warning，不让任务变红——新加的源第一轮本来就没历史。
+      - name: 体检各来源产出
+        continue-on-error: true
+        run: python tools/source_health.py --days 2
+
       - name: 停摆则自己接管采集
         if: steps.chk.outputs.stale == '1'
         env:

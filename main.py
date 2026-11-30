@@ -21,7 +21,7 @@ from radar import collectors, notify, translate
 from radar.config import load_config
 from radar.dedupe import fingerprint, simhash, find_cluster_by_title
 from radar.score import apply_score
-from radar.store import Store, is_future, make_event, now, iso
+from radar.store import Store, is_future, make_event, now, iso, atomic_write
 
 ROOT = Path(__file__).resolve().parent
 STOP = False
@@ -277,10 +277,25 @@ def run_round(cfg, store, dry_run=False, verbose=True):
         pushed += _push(push_queue)
 
     if rest:
-        _run_batch(rest)
+        # 一轮最多做这么多次 AI 摘要。新源接入后的首轮可能一次灌进上百条
+        # （回溯 60 分钟），全量排队会把一轮拖到几分钟，30 秒的采集节奏就断了。
+        # 只挑分数最高的若干条去摘要，其余保留原文——宁可少一段摘要，
+        # 也不能让推送和入库卡在摘要上。
+        AI_PER_ROUND = 15
+        rest.sort(key=lambda e: -(e.get("score") or 0))
+        _run_batch(rest[:AI_PER_ROUND])
         added += store.add_events(rest)
 
     pushed += sweep_unpushed(cfg, store, dry_run=dry_run)
+
+    # 记录每个源最后一次抓取的结果，供 tools/source_health.py 显示"为什么零产出"。
+    # 光统计条目数只能看出"没出东西"，看不出是被墙、还是接口改版、还是 RSS 停了。
+    try:
+        status = {src["name"]: {"st": str(st)[:80], "n": len(items), "at": iso(now())}
+                  for src, items, st in results}
+        atomic_write(store.dir / "source_status.json", status, compact=True)
+    except Exception:
+        pass
 
     if verbose and skipped_future:
         print(f"  （跳过 {skipped_future} 条时间未到的预发布条目）")

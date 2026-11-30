@@ -102,7 +102,7 @@ class Store:
     # （900+ 条、约 900KB），在移动网络下首屏要等十几秒，故另出一份精简版。
     FEED_FIELDS = ("id", "ts", "title", "title_zh", "summary", "url", "source",
                    "tier", "region", "lang", "level", "impact", "alts")
-    FEED_LIMIT = 300
+    FEED_LIMIT = 400
     BODY_CAP = 220
 
     def build_feed(self, limit=None):
