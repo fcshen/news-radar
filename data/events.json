@@ -110,18 +110,69 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "民营企业加大基础研究投入可能提升行业创新，影响相关板块表现。",
   "cluster_id": "7b375f54471b",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 711008251989826060,
-  "reason": "tier=55 ent=2['腾讯', '宁德时代'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['腾讯', '宁德时代'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8267fb22b9d81f00",
+  "ts": "2026-11-30T13:24:13+08:00",
+  "title": "中国AI大模型周调用量环比增长49.28%已达美国的11.9倍，人工智能ETF天弘标的指数涨近3%，估值低于近三年近98%的时间",
+  "title_zh": "中国AI大模型周调用量环比增49.28%，天弘AIETF涨近3%",
+  "body": "【中国AI大模型周调用量环比增长49.28%已达美国的11.9倍，人工智能ETF天弘标的指数涨近3%，估值低于近三年近98%的时间】盘面上，两市低开高走，人工智能板块上涨。相关ETF方面，人工智能ETF天弘（561460）标的指数盘中涨2.92%，成交额达1947.25万元；换手率达0.58%。成分股中，拓维信息、光迅科技涨停，均胜电子、瑞芯微、芯原股份、深信服、奥比中光-W涨超5%，浪潮信息、中科星图、中科曙光等多股跟涨。",
+  "summary": "中国AI大模型周调用量环比增长49.28%，天弘AIETF涨近3%，成交额1947.25万元。",
+  "url": "http://finance.eastmoney.com/a/202611303942736881.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "AI板块可能受提振，相关ETF表现活跃。",
+  "cluster_id": "4e785e30a577",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16241401388122147563,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "457ecf61dda2216b",
+  "ts": "2026-11-30T13:23:48+08:00",
+  "title": "华为链领涨！昇腾海外商用与鸿蒙生态共振，软件ETF再度拉升！冲击两连阳",
+  "title_zh": "华为链领涨！昇腾海外商用与鸿蒙生态共振，软件ETF再度拉升！冲击两连阳",
+  "body": "【华为链领涨！昇腾海外商用与鸿蒙生态共振，软件ETF再度拉升！冲击两连阳】11月30日午后，软件板块持续走高！拓维信息、润和软件两连板，软件ETF招商（159899）标的指数涨超3%，成份股科大讯飞、金山办公涨超1%，深信服涨超8%。",
+  "summary": "软件板块上涨，拓维信息、润和软件两连板，软件ETF涨超3%，科大讯飞、金山办公涨超1%，深信服涨超8%。",
+  "url": "http://finance.eastmoney.com/a/202611303942736743.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "软件ETF及相关个股可能受提振",
+  "cluster_id": "9846236d8dbd",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17553368726736746666,
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2111,16 +2162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "可能影响市场对日本央行未来政策预期。",
   "cluster_id": "21bb58b746ed",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 10238851187029854532,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
