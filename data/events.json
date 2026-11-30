@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "de4fbf2ca886d161",
+  "ts": "2026-12-01T05:36:00+08:00",
+  "title": "Micron’s stock took a beating in November. Here’s how December could change its fortunes.",
+  "title_zh": "美光科技11月股价受挫，12月可能扭转局势",
+  "body": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+  "summary": "美光科技准备发布财报及大规模回购计划。",
+  "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "美光科技股价波动可能影响相关芯片ETF表现。",
+  "cluster_id": "fc363ea758b2",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4719916326324639905,
+  "reason": "tier=80 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f98852a2ff8b110e",
   "ts": "2026-12-01T05:34:18+08:00",
   "title": "新兴市场股票指数连跌三个月，创2024年以来最长连跌月数",
@@ -37,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "202db2ee3f9f",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18137364272868727816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "e8f4bdf46c4e4e37",
@@ -62,16 +88,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "芯片供应链或受影响，英伟达股价波动可能加剧。",
   "cluster_id": "00a1bda49acc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2034580183892370819,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
