@@ -1,5 +1,31 @@
 [
  {
+  "id": "60c2c155c030c1f6",
+  "ts": "2026-12-01T02:16:39+08:00",
+  "title": "美联储在固定利率逆回购操作中总计接纳了19个对手方的2.42亿美元",
+  "title_zh": "",
+  "body": "美联储在固定利率逆回购操作中总计接纳了19个对手方的2.42亿美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 97.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "c59805eccbea",
+  "sources": [
+   "金十数据",
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 9825692089738921542,
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
   "id": "8e4956cce84e3d30",
   "ts": "2026-12-01T02:16:09+08:00",
   "title": "周一（11月30日），美联储隔夜逆回购协议（RRP）使用规模为2.42亿美元（交易对手19家），上个交易日报3.5亿美元",
@@ -23,6 +49,30 @@
   "sh": 11567492265408520806,
   "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "c67486dd7b4e441c",
+  "ts": "2026-12-01T02:15:42+08:00",
+  "title": "乌克兰总统泽连斯基：我们就安全保障的具体方案、内容及实施方式进行了深入探讨",
+  "title_zh": "",
+  "body": "这是我们首次与格林凯维奇将军及欧方就此议题进行此类讨论；此次会晤是我们与美国总统特使长期合作的一部分。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "84753c648505",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12827981119096112201,
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "bafb506e8410f880",
@@ -589,16 +639,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "263daa80e5e6",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 6279816002056339830,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
