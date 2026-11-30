@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "中东地缘政治紧张可能影响能源市场。",
   "cluster_id": "a48e4b9e53cf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2761534073140273544,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -88,17 +89,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "02e6511f358c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11567492265408520806,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "c67486dd7b4e441c",
