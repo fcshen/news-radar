@@ -12,16 +12,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 56.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "原油投机情绪变化可能影响期货价格。",
   "cluster_id": "ec300484a71a",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7235742474953487242,
-  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=28 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=28 sev=0 pct=0 op=N spread=4 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "75d3611521b5b77d",
+  "ts": "2026-12-01T04:32:59+08:00",
+  "title": "United States Natural Gas Fund files monthly account statement for October",
+  "title_zh": "美国天然气基金发布10月月度账单",
+  "body": "",
+  "summary": "美国天然气基金发布10月月度账单，披露资金流向。",
+  "url": "https://www.investing.com/news/sec-filings/united-states-natural-gas-fund-files-monthly-account-statement-for-october-93CH-5056686",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "25db26367957",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7369126741284727929,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -71,6 +98,31 @@
   "pushed": false,
   "sh": 9852885510276077651,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "cf7afec19a62d674",
+  "ts": "2026-12-01T04:30:04+08:00",
+  "title": "Brazil stocks higher at close of trade; Bovespa up 0.93%",
+  "title_zh": "巴西股市收盘上涨；Bovespa指数上涨0.93%",
+  "body": "",
+  "summary": "巴西Bovespa指数收盘上涨0.93%",
+  "url": "https://www.investing.com/news/stock-market-news/brazil-stocks-higher-at-close-of-trade-bovespa-up-093-5056672",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "巴西股市上涨可能影响相关投资情绪",
+  "cluster_id": "077b27826d81",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7767769930388144443,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -126,6 +178,56 @@
   "engine": "primary"
  },
  {
+  "id": "875632dcef2c61ae",
+  "ts": "2026-12-01T04:26:42+08:00",
+  "title": "DHS to Sign Security Agreements in Chile as Cooperation Deepens",
+  "title_zh": "美国国土安全部与智利签署安全协议",
+  "body": "Chile will sign a series of security-related agreements with the US Department of Homeland Security on Tuesday, the latest sign of deepening bilateral cooperation on safety and border enforcement.",
+  "summary": "智利与美国国土安全部签署一系列安全协议，加强双边安全和边境执法合作。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/dhs-to-sign-security-agreements-in-chile-as-cooperation-deepens",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "64142a194900",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 122742885572316788,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9d9ede0246722017",
+  "ts": "2026-12-01T04:26:25+08:00",
+  "title": "Two pairs trades to watch: memory vs. AI and two banks at the same P/E",
+  "title_zh": "两大对冲交易：存储器对AI及同市盈率的两家银行",
+  "body": "",
+  "summary": "Investing.com报道关注存储器与AI行业对比交易，以及两家市盈率相同的银行。",
+  "url": "https://www.investing.com/news/stock-market-news/two-pairs-trades-to-watch-memory-vs-ai-and-two-banks-at-the-same-pe-93CH-5056670",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "相关行业及银行股票可能受关注，需关注业绩对比及市场情绪。",
+  "cluster_id": "0cb855e22f36",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16214502380739628499,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7a577e16e1d539a8",
   "ts": "2026-12-01T04:26:02+08:00",
   "title": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
@@ -148,6 +250,56 @@
   "pushed": false,
   "sh": 6066465527443133173,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "22105d4337221168",
+  "ts": "2026-12-01T04:24:25+08:00",
+  "title": "Oil falls and marks first monthly loss since June on Middle East exports",
+  "title_zh": "油价下跌，中东出口创六个月来首月亏损",
+  "body": "",
+  "summary": "油价下跌，中东出口连续两个月亏损，创六个月来首月亏损。",
+  "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "能源板块可能承压，关注相关ETF表现。",
+  "cluster_id": "9246c19d7cfb",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9229948041274816945,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6255d04c05507f62",
+  "ts": "2026-12-01T04:21:18+08:00",
+  "title": "Key economic data to watch the week of Nov 30–Dec 4, 2026",
+  "title_zh": "11月30日至12月4日关键经济数据展望",
+  "body": "",
+  "summary": "Investing.com发布11月30日至12月4日关键经济数据展望。",
+  "url": "https://www.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5056669",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "数据可能影响市场情绪和预期。",
+  "cluster_id": "9e6d3c162fd7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11348545545142919707,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
