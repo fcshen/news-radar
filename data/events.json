@@ -1,5 +1,53 @@
 [
  {
+  "id": "04b15dd68c211520",
+  "ts": "2026-11-30T23:52:44+08:00",
+  "title": "穆迪将波音的评级展望从稳定调整为正面",
+  "title_zh": "",
+  "body": "穆迪将波音的评级展望从稳定调整为正面。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapuez3212778.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 47.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8d9f48f7eb3d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6126991313469727547,
+  "reason": "tier=55 ent=1['波音'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "78761d547377bf5a",
+  "ts": "2026-11-30T23:52:28+08:00",
+  "title": "因增值税恢复征收，赞比亚柴油价格自12月1日起上涨10.8%",
+  "title_zh": "",
+  "body": "因增值税恢复征收，赞比亚柴油价格自12月1日起上涨10.8%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5dfdf9694ea0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3215091069806594650,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
   "id": "cc49f434ba05f7b6",
   "ts": "2026-11-30T23:49:13+08:00",
   "title": "派拓网络PANW涨幅扩大至10%，刷新日高",
@@ -110,16 +158,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "acd72c9eba04",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6414683026567072634,
-  "reason": "tier=55 ent=2['央行', '委内瑞拉'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '委内瑞拉'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "81a79b97f28ca904",
@@ -470,6 +520,31 @@
   "pushed": false,
   "sh": 1246002468399810643,
   "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f3b6e28910bbd533",
+  "ts": "2026-11-30T23:34:30+08:00",
+  "title": "China Seeks Closer Ties With Taiwan Opposition After Election",
+  "title_zh": "中国选举后寻求与台湾反对派加强联系",
+  "body": "China called for closer communication with Taiwan’s opposition parties after tightly fought local elections delivered a setback to its goal of reunification.",
+  "summary": "中国呼吁与台湾反对派加强沟通，当地选举对统一目标造成挫折。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-seeks-closer-ties-with-taiwan-opposition-after-election",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6abe28ffdca7",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16420294694565301908,
+  "reason": "tier=80 ent=1['taiwan'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a038ce316bf6060b",
