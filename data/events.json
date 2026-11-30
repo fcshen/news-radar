@@ -1,5 +1,54 @@
 [
  {
+  "id": "b1453c005caffcec",
+  "ts": "2026-11-30T20:19:44+08:00",
+  "title": "Outgoing hospital chief hopes Hong Kong learned lessons after ‘regrettable’ Covid row",
+  "title_zh": "香港医院管理局前主席：政府未能听取建议是遗憾",
+  "body": "The outgoing chairman of Hong Kong’s Hospital Authority has recalled how the organisation disagreed with the government’s initial policy of admitting every Covid-19 patient to public hospitals during the pandemic, describing the authorities’ failure to heed its advice as “regrettable”. Henry Fan Hung-ling, who stepped down on Monday after seven years as chairman of the body that manages the city’s public hospitals, described the fifth wave of the pandemic in 2022 as one of the biggest challenges...",
+  "summary": "香港医院管理局前主席表示，政府未能听取其在疫情期间将所有新冠患者送入公立医院的建议是遗憾。",
+  "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376321/outgoing-hospital-chief-hopes-hong-kong-learned-lessons-after-regrettable-covid-row",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "333eec514ada",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 10455942443918526272,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5d43b6acdda64662",
+  "ts": "2026-11-30T20:18:40+08:00",
+  "title": "VISTRY股价延续跌势，累计下跌70%",
+  "title_zh": "",
+  "body": "VISTRY股价延续跌势，累计下跌70%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkappwy7868531.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4cdc4afee85",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5889008997140343690,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
   "id": "7e8f2e89cd581dcc",
   "ts": "2026-11-30T20:17:05+08:00",
   "title": "我国发布伦理指引规范智能机器人研发",
@@ -12,17 +61,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "人工智能相关企业或受影响",
   "cluster_id": "988b5f28d73d",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16078133241919612949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -38,16 +89,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "公司停牌或影响股价短期波动。",
   "cluster_id": "a3277ec10f10",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13310445017876284876,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
