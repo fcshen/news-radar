@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "2bdff7d236f98cff",
+  "ts": "2026-12-01T01:39:41+08:00",
+  "title": "市场消息：亚马逊(AMZN.O)正凭借其人工智能（AI）芯片发起攻势，旨在挑英伟达(NVDA.O)的市场主导地位",
+  "title_zh": "市场消息：亚马逊(AMZN.O)正凭借其人工智能（AI）芯片发起攻势，旨在挑英伟达(NVDA.O)的市场主导地位",
+  "body": "市场消息：亚马逊(AMZN.O)正凭借其人工智能（AI）芯片发起攻势，旨在挑英伟达(NVDA.O)的市场主导地位。",
+  "summary": "亚马逊推出AI芯片，挑战英伟达市场地位。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "AI芯片领域竞争加剧，可能影响相关产业链公司表现。",
+  "cluster_id": "6e4bb50a98ba",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7277867165224962120,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0b47a6ddd3aced3e",
   "ts": "2026-12-01T01:39:01+08:00",
   "title": "八国外长呼吁巴勒斯坦举行选举",
@@ -70,6 +95,31 @@
   "pushed": false,
   "sh": 7753786104230343844,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c7548ae49f9b567d",
+  "ts": "2026-12-01T01:37:30+08:00",
+  "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+  "title_zh": "Mike Khouw：Costco近10年回报超700%，下周财报前买入",
+  "body": "Costco shares are historically expensive as they head into earnings. But options are comparatively cheap.",
+  "summary": "Costco股价进入财报季历史性昂贵，期权相对便宜。",
+  "url": "https://www.cnbc.com/2026/11/30/costco-has-returned-more-than-700percent-in-the-past-10-years-mike-khouw-is-buying-it.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能引发投资者对Costco的关注，影响相关行业ETF表现。",
+  "cluster_id": "078cd4bbbb79",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 560284939135768115,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "87f4f9891471a454",
