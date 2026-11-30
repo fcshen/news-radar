@@ -1,5 +1,30 @@
 [
  {
+  "id": "742466917e48b5b1",
+  "ts": "2026-12-01T06:24:00+08:00",
+  "title": "近日，高盛、摩根大通、瑞银、摩根士丹利等外资机构陆续发布2027年中国股票市场策略展望",
+  "title_zh": "高盛等外资机构发布2027年中国股市策略展望",
+  "body": "展望来年，外资机构普遍认为，中国资产风险回报不断改善，企业盈利增长以及更合理的估值有望支撑市场结构性机会。与此同时，经历大幅调整的AI科技板块被认为已具备较高安全边际，而“均衡配置”与“杠铃策略”成为外资机构不约而同的关注点。（上证报）",
+  "summary": "高盛、摩根大通等外资机构发布2027年中国股市策略展望，看好中国资产风险回报。",
+  "url": "https://wallstreetcn.com/livenews/3208213",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 54.6,
+  "level": "L1",
+  "impact": "外资机构策略或影响市场情绪和投资偏好。",
+  "cluster_id": "d8b0bdbd3ad6",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 16600715494027254681,
+  "reason": "tier=55 ent=2['高盛', '摩根士丹利'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6c3c82e23ca1e27f",
   "ts": "2026-12-01T06:23:12+08:00",
   "title": "路易威登CEO彼得罗·贝卡里将卸任，由其副手接替",
@@ -159,16 +184,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "英伟达管理层变动可能影响公司战略和业绩预期",
   "cluster_id": "ea527777c4d0",
   "sources": [
-   "Decrypt"
+   "Decrypt",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 1514730271204545547,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -194,6 +220,56 @@
   "pushed": false,
   "sh": 1819082630362568134,
   "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "afdbc114885ca84c",
+  "ts": "2026-12-01T06:19:00+08:00",
+  "title": "首批T类份额落地 基金投顾迈入发展新阶段",
+  "title_zh": "首批T类份额落地 基金投顾迈入发展新阶段",
+  "body": "【首批T类份额落地 基金投顾迈入发展新阶段】首批面向基金投顾服务参与者的T类份额“蜂拥而至”。11月30日，千余条与T类份额相关的基金公告披露。易方达基金、富国基金、南方基金、中欧基金等基金公司，在监管部门要求的11月30日“截止日”前，扎堆为旗下存量产品增设T类份额，部分公司的增设数量甚至过百。",
+  "summary": "易方达、富国等基金公司增设T类份额，T类份额相关基金公告超千条。",
+  "url": "http://finance.eastmoney.com/a/202612013943330176.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "基金投顾服务参与者投资策略或受影响。",
+  "cluster_id": "30e7cf24bac1",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14215064753589278816,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "523efea939fd6fb5",
+  "ts": "2026-12-01T06:18:35+08:00",
+  "title": "Fed’s Bowman to Finalize Basel Plan Soon in Win for Wall Street",
+  "title_zh": "美联储鲍曼将很快完成巴塞尔计划",
+  "body": "The Federal Reserve’s top bank cop expects to soon finalize major capital plans for Wall Street lending giants, in a move that could potentially unleash billions of dollars for lending, share buybacks and dividends.",
+  "summary": "美联储最高银行监管官员预计将很快完成华尔街大型贷款机构的重大资本计划。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "可能增加华尔街资金，影响相关金融产品价格。",
+  "cluster_id": "f067c8043305",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1983551424502607329,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
