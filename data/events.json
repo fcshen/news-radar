@@ -1,5 +1,79 @@
 [
  {
+  "id": "3c9ba4cbe2cbc839",
+  "ts": "2026-11-30T10:49:07+08:00",
+  "title": "上海杨浦推出算力补贴政策",
+  "title_zh": "上海杨浦发布游戏电竞产业扶持政策",
+  "body": "上海市杨浦区发布《推动游戏电竞产业高质量发展支持政策》。细则16条，2026年12月2日起施行，有效期三年。这是2026年4月游戏“沪十条”公布之后，首个区级专项产业扶持政策。政策扶持涵盖六个部分：培育游戏电竞产业集群、鼓励原创作品和IP转化、推动“游戏电竞+”融合发展、鼓励创新和研发应用、强化产业生态服务保障和加强游戏电竞产教融合。补贴政策方面，提到了算力补贴：“对租用智能算力用于研发应用的游戏电竞企业，给予最高30%的租金补贴”。还有人才租房补贴“最高每月8000元”。相关奖励50万-1500万不等。（澎湃）",
+  "summary": "上海杨浦区发布游戏电竞产业扶持政策，包括算力补贴和人才租房补贴。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能刺激相关产业链公司股价表现",
+  "cluster_id": "e0696f57ab49",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2615503972823003544,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "14a5a094252b1b4f",
+  "ts": "2026-11-30T10:47:52+08:00",
+  "title": "李彦宏、崔珊珊退出百度云计算技术山西公司",
+  "title_zh": "李彦宏、崔珊珊退出百度云计算技术山西公司",
+  "body": "天眼查App显示，近日，百度云计算技术（山西）有限公司发生工商变更，李彦宏卸任董事，崔珊珊卸任法定代表人、经理，沈抖接任法定代表人、董事、经理。",
+  "summary": "李彦宏、崔珊珊退出百度云计算技术山西公司董事及管理职位。",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstr0028181.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "百度云计算业务变动可能影响相关产业链公司股价。",
+  "cluster_id": "6668186fc4a9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5165691241196857733,
+  "reason": "tier=55 ent=1['百度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cb6ebb3525bbd475",
+  "ts": "2026-11-30T10:47:29+08:00",
+  "title": "胡塞武装：我们使用适当武器击落一架沙特敌方的“扫描鹰”型侦察无人机，当时该无人机正在也门焦夫省上空执行敌对任务",
+  "title_zh": "",
+  "body": "自局势升级以来，也门武装部队已成功击落9架该型号无人机。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d063274c6adb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4648296904665341969,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "80b86896b0e9461d",
   "ts": "2026-11-30T10:46:30+08:00",
   "title": "中国燃气涨逾10% 公司净利润超预期、花旗上调其评级至中性",
@@ -37,18 +111,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "机构资金流入可能稳定市场情绪。",
   "cluster_id": "5ba9f6c9a74f",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13174023017167069260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -217,16 +292,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关文化娱乐板块投资情绪。",
   "cluster_id": "80ae086d6864",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 16842116957965613292,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -465,17 +541,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "机器人概念股可能受提振",
   "cluster_id": "d5434e1f3030",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12047117857982795661,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1788,17 +1865,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b90471c6900e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13039881675818821849,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "35973a37a4f4c294",
