@@ -1,5 +1,30 @@
 [
  {
+  "id": "04d81a66ca59e8f8",
+  "ts": "2026-12-01T03:25:19+08:00",
+  "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+  "title_zh": "OPEC+会议分歧，油价料首月下跌",
+  "body": "Brent and WTI are on track to fall sharply in November, ending a four-month run of monthly gains.",
+  "summary": "OPEC+会议出现分歧，布伦特和WTI油价11月预计下跌，结束四个月连涨。",
+  "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.0,
+  "level": "L2",
+  "impact": "能源类ETF和期货价格可能受影响",
+  "cluster_id": "03208f613dbd",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 15061770271771786909,
+  "reason": "tier=80 ent=2['OPEC', 'opec'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "993667542c25c68f",
   "ts": "2026-12-01T03:22:38+08:00",
   "title": "美国民主党人预计将对美国总统特朗普家族的世界自由金融公司加密货币展开调查，该加密货币一周内暴跌69%",
@@ -17,11 +42,12 @@
   "impact": "可能影响加密货币市场情绪，需关注相关ETF及期货产品表现。",
   "cluster_id": "7c9bcc1ace38",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 765540947314922811,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=14 sev=15 pct=12 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=14 sev=15 pct=12 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
