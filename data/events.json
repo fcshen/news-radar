@@ -1,5 +1,30 @@
 [
  {
+  "id": "2cbda730a18c5373",
+  "ts": "2026-12-01T04:19:53+08:00",
+  "title": "钯金期货日内跌1%，现报882.05美元/盎司",
+  "title_zh": "",
+  "body": "钯金期货日内跌1%，现报882.05美元/盎司。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqeuv3076541.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "73a20aa2bb7b",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 4922267763035384513,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "050830e9c644cc6e",
   "ts": "2026-12-01T04:19:02+08:00",
   "title": "美国众议院民主党领导人Jeffries：共和党的股票交易禁令方案仍然是不合适的",
@@ -12,16 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ce7f734c0316",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1894895752201815088,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "c97df9b872ce8798",
@@ -74,6 +101,31 @@
   "engine": "primary"
  },
  {
+  "id": "624f18d25730dc42",
+  "ts": "2026-12-01T04:14:34+08:00",
+  "title": "A Play For Samsung’s Ecosystem: xETFs’ Wu",
+  "title_zh": "xETFs’ Wu：布局三星生态系统",
+  "body": "Johnny Wu, CEO of xETFs, joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” They discuss the xETFs Samsung Group ETF (ticker: SMNG) and how he aims to provide easier access to Korean stocks for US investors. (Source: Bloomberg)",
+  "summary": "xETFs CEO Johnny Wu 在 Bloomberg ETF IQ 节目中讨论 xETFs 三星集团ETF（SMNG），旨在为美国投资者提供更便捷的韩国股市投资途径。",
+  "url": "https://www.bloomberg.com/news/videos/2026-11-30/a-play-for-samsung-s-ecosystem-xetfs-wu-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "可能增加韩国股市相关ETF的关注度",
+  "cluster_id": "80cbee06fcf4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9350422843702511568,
+  "reason": "tier=80 ent=1['samsung'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f7e8fc28bb3c1c09",
   "ts": "2026-12-01T04:13:12+08:00",
   "title": "美国众议院民主党领袖杰弗里斯：（谈英伟达）我们需要有效的出口管制",
@@ -121,6 +173,31 @@
   "pushed": false,
   "sh": 5906275935920048789,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c4d8e055c2f6b3da",
+  "ts": "2026-12-01T04:12:41+08:00",
+  "title": "US Gasoline Demand Dipped During Peak Driving Season, EIA Says",
+  "title_zh": "美国能源信息署：夏季高峰期汽油需求下降",
+  "body": "Gasoline demand fell during the US’s peak summer driving season compared to last year, indicating drivers modified their fuel buying habits as prices soared amid the US-Iran war.",
+  "summary": "美国夏季高峰期汽油需求较去年下降，价格上涨导致驾驶者改变购买习惯。",
+  "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-gasoline-demand-dipped-during-peak-driving-season-eia-says",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.1,
+  "level": "L1",
+  "impact": "可能影响成品油相关股票和期货价格。",
+  "cluster_id": "c4324c09b668",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9518671276904294804,
+  "reason": "tier=80 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
