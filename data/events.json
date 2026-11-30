@@ -1,5 +1,30 @@
 [
  {
+  "id": "34fdd4fd218ecdbb",
+  "ts": "2026-12-01T07:51:26+08:00",
+  "title": "‘Is it because I am a Chinese woman?’: flier questions removal from first class",
+  "title_zh": "美联航乘客质疑因种族和国籍被降舱",
+  "body": "A Chinese passenger has questioned whether she was targeted over her race and nationality after American Airlines crew allegedly forced her and an Indian man out of the first-class cabin due to another passenger having a broken seat. Video from the plane’s cabin shows staff threatening to call the police when she pushed back against the downgrade and demanded clearer communication. In a social media post shared on Friday, the passenger, who described herself as a Chinese woman in her 20s, said...",
+  "summary": "中国女乘客质疑美联航以座位损坏为由将其与印度男性乘客从头等舱降舱，称服务人员威胁报警。",
+  "url": "https://www.scmp.com/news/china/article/3376359/it-because-i-am-chinese-woman-flier-questions-removal-first-class",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2c1a974b08f2",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9260669151844016302,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "542fcc571754f2f3",
   "ts": "2026-12-01T07:50:23+08:00",
   "title": "日本三季度企业资本支出同比 5.4%，预期 4.3%，前值 1.6%",
@@ -97,6 +122,31 @@
   "pushed": false,
   "sh": 8374125275940315431,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=Y spread=0 burst=4"
+ },
+ {
+  "id": "96217965bb33f6b0",
+  "ts": "2026-12-01T07:48:57+08:00",
+  "title": "从提出构想到试验分析，AI 已能自主推进化学发现",
+  "title_zh": "从提出构想到试验分析，AI 已能自主推进化学发现",
+  "body": "【从提出构想到试验分析，AI 已能自主推进化学发现】长久以来，科学研究一直遵循这套模式：一名科学家或是一支研究团队提出假说，再开展一系列实验，验证这个假说是否成立。如今，人工智能也能完成这套流程，至少大部分环节可以做到。",
+  "summary": "人工智能在化学研究中可自主提出假说并验证。",
+  "url": "http://finance.eastmoney.com/a/202612013943524867.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI技术进步可能影响相关科技股表现。",
+  "cluster_id": "696c5f5121a5",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2421894017615793242,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "55f084d619bc4184",
@@ -4597,16 +4647,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.0,
+  "score": 25.7,
   "level": "L0",
   "impact": "高端PCB相关企业股价或受提振",
   "cluster_id": "35249e1bdc98",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17190463168672204577,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
