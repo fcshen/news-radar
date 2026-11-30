@@ -514,32 +514,84 @@ def _fetch_czce(src, limit):
     return _ann_items(pairs, "http://www.czce.com.cn/", limit, "郑商所：")
 
 
+def _dce_clean_title(title):
+    """剥离大商所标题里的日期前缀，如 `30 2026/10 ` / `10/30 2026年 `。"""
+    title = clean_text(title)
+    # 形如 "30 2026/10 关于..." 或 "10/30 2026年 关于..."
+    title = re.sub(r"^\d{1,2}\s+20\d{2}/\d{1,2}\s+", "", title)
+    title = re.sub(r"^\d{1,2}/\d{1,2}\s+20\d{2}年\s*", "", title)
+    return title.strip()
+
+
+def _parse_dce_date(title, link):
+    """从标题前缀或链接路径解析公告日期，解析不出返回空串（_parse_dt 退回当前）。"""
+    # 标题前缀："30 2026/10 ..." → 2026-10-30；"10/30 2026年 ..." → 2026-10-30
+    m = re.match(r"^(\d{1,2})\s+(20\d{2})/(\d{1,2})\s", title)
+    if m:
+        return f"{m.group(2)}-{int(m.group(3)):02d}-{int(m.group(1)):02d}"
+    m = re.match(r"^(\d{1,2})/(\d{1,2})\s+(20\d{2})年", title)
+    if m:
+        return f"{m.group(3)}-{int(m.group(1)):02d}-{int(m.group(2)):02d}"
+    # 链接路径没有月日，只能给年份占位；真实月日靠上面两种前缀
+    y = re.search(r"/(20\d{2})/", link)
+    return f"{y.group(1)}-01-01" if y else ""
+
+
 def _fetch_dce(src, limit):
-    """大商所：WAF 最严。先试 jina 读公告列表，失败再试官网直连。"""
+    """大商所：官网 WAF 最严（直连/完整头/公告子页全 412），
+    但 jina 代理读**首页**能拿到渲染后的公告区（公告子页仍 412）。
+
+    实测 2026-11-30：jina 首页缓存含 15 条业务公告（ywggytz），
+    其中的保证金/交割/规则调整正是要抓的。缓存比实时首页滞后约一个月，
+    但：① dedupe 会自动去重，不会重复推送；② 最新公告由金十/同花顺/东财
+    秒级转发覆盖，这里主要补历史公告。多路径降级：首页 → 列表 → 直连。
+    """
     base = "http://www.dce.com.cn/"
-    list_url = base + "dce/channel/list/239.html"
     html = ""
-    try:
-        html = _jina_get(list_url)
-    except Exception:
+    # 路径 1（已验证可用）：jina 读首页
+    for url in (base, base + "dce/channel/list/239.html"):
         try:
-            html = _get(list_url, headers={"Referer": base}, timeout=12).text
-            if "412" in html[:500]:
-                html = ""
+            txt = _jina_get(url)
+            if "ywggytz" in txt:
+                html = txt
+                break
         except Exception:
-            html = ""
+            continue
+    # 路径 2（兜底）：官网直连
+    if not html:
+        try:
+            txt = _get(base + "dce/channel/list/239.html",
+                       headers={"Referer": base}, timeout=12).text
+            if "412" not in txt[:500]:
+                html = txt
+        except Exception:
+            pass
     if not html:
         return []
-    # jina Markdown 里的公告链接：[标题](http://www.dce.com.cn/dce/content/...)
-    pairs = []
+
+    items_all, seen = [], set()
+    # 业务公告通知 / 新闻 / 媒体，按优先级都收，只保留"关于…公告/通知"类
     for m in re.finditer(
-            r'\[([^\]]{8,120})\]\((https?://www\.dce\.com\.cn/dce/content/[^)\s]+)\)', html):
-        title, link = m.group(1), m.group(2)
-        # 从链接路径提取年份，日期用发布日期文本或留空（_parse_dt 会退回当前时间）
-        ymd = re.search(r"/(20\d{2})/", link)
-        date = f"{ymd.group(1)}-01-01" if ymd else ""
-        pairs.append((title, date, link))
-    return _ann_items(pairs, base, limit, "大商所：")
+            r'\[([^\]]{8,140})\]\((https?://www\.dce\.com\.cn/dce/content/[^)\s]+)\)', html):
+        raw_title, link = m.group(1), m.group(2)
+        title = _dce_clean_title(raw_title)
+        # 只留实质公告：关于…的公告/通知，或市场风险提示函
+        if not (title.startswith("关于") or "提示函" in title or "风险提示" in title):
+            continue
+        if title in seen:
+            continue
+        seen.add(title)
+        date = _parse_dce_date(raw_title, link)
+        # jina 缓存滞后，公告真实日期远早于回补窗口；用采集时刻当 ts 才能
+        # 进库（否则 60 分钟回溯会把它当历史文章丢掉）。真实日期留在标题，
+        # dedupe 按标题/URL 去重，不会重复推送。
+        item = _ann_items([(title, date, link)], base, 1, "")
+        if item:
+            item[0]["ts"] = datetime.now(TZ)
+            date_tag = date if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", date) else ""
+            item[0]["title"] = f"大商所：{date_tag + ' ' if date_tag else ''}{title}"
+            items_all.extend(item)
+    return items_all[:limit]
 
 
 def fetch_exchange(src, limit=30):
