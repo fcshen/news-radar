@@ -1,5 +1,103 @@
 [
  {
+  "id": "6cbf2be69a607c82",
+  "ts": "2026-11-30T09:39:41+08:00",
+  "title": "创业板指跌1.03%，现报2418.671点",
+  "title_zh": "",
+  "body": "上证指数涨0.05%，现报3608.118点；深证成指跌0.18%，现报10794.849点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c0c36bf52bbb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10185676012908251776,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "4cb3eb53e315e76a",
+  "ts": "2026-11-30T09:39:15+08:00",
+  "title": "通信工程板块走强，中嘉博创3连板",
+  "title_zh": "",
+  "body": "通信工程板块走强，中嘉博创3连板，中贝通信2连板、润建股份、普天科技等跟涨。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmr3305374.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15c7d1eaaccf",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 148658743823417820,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "2f5fa464520004c6",
+  "ts": "2026-11-30T09:38:59+08:00",
+  "title": "文化传媒板块局部走高，三人行、新华传媒触及涨停",
+  "title_zh": "",
+  "body": "文化传媒板块局部走高，三人行、新华传媒触及涨停，荣信文化、龙版传媒、返利科技跟涨。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmr3304980.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f01c365192bb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6787820656136039688,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ee963c6a024323a8",
+  "ts": "2026-11-30T09:37:13+08:00",
+  "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
+  "title_zh": "日本银行：核心通胀可能于2027年超过3%",
+  "body": "",
+  "summary": "日本银行预测2027年核心通胀可能超过3%",
+  "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 85.0,
+  "level": "L2",
+  "impact": "可能影响日元汇率及通胀相关资产表现",
+  "cluster_id": "d2820d491a29",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": true,
+  "sh": 13784069261964699940,
+  "reason": "tier=80 ent=1['bank of japan'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "1d5c04f0a39267af",
   "ts": "2026-11-30T09:37:04+08:00",
   "title": "软件开发板块走高，格尔软件、法本信息涨停",
@@ -109,16 +207,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "696a53843c80",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 13932237875388361961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "838d2563b8de1c23",
@@ -230,16 +329,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "半导体设备板块或受提振",
   "cluster_id": "e679e80fb863",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 18385556627509898312,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -279,16 +379,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "消费电子板块短期可能吸引资金关注。",
   "cluster_id": "9d67896aa65e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1627005822039376964,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -953,17 +1054,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "市场情绪可能受开盘表现影响，投资者需关注后续走势。",
   "cluster_id": "97326648e571",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "行情异动"
   ],
   "pushed": false,
   "sh": 12370702729513083564,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
