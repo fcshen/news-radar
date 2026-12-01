@@ -1,5 +1,30 @@
 [
  {
+  "id": "5016138c09187cc9",
+  "ts": "2026-12-01T08:55:35+08:00",
+  "title": "低温降雪 保加利亚电力交通受影响",
+  "title_zh": "低温降雪 保加利亚电力交通受影响",
+  "body": "当地时间11月30日，保加利亚仍处在寒冷天气和降雪中。恶劣天气导致该国多地停电、交通中断，数百人被困在机场、火车站以及公路上。索非亚机场方面称，机场当天恢复了入境航班，但有数十架航班延误或取消，一些航班被转移至其他机场。此前一天，由于寒冷天气和地面积雪，该机场暂停了所有夜间入境航班。此外，大雪还导致该国几个地区数百个社区停电。铁路交通也受到影响，部分铁路线路暂停运营。而由于供电中断，一列载有约200名乘客的火车在一个偏远的火车站停留了数个小时。（央视）",
+  "summary": "保加利亚遭遇低温降雪，多地停电、交通中断，航班延误或取消。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "能源和交通板块可能受影响",
+  "cluster_id": "2be50166816a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 724134397289863876,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "22ea5df89d9fff7c",
   "ts": "2026-12-01T08:53:45+08:00",
   "title": "长信科技：为H客户提供手机、可穿戴、NB和PAD中高端显示模组产品",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "华为合作可能提升长信科技业绩预期。",
   "cluster_id": "c30b1d1b2efb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2991236579055870680,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -196,6 +222,31 @@
   "pushed": false,
   "sh": 17112144653779609756,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "6079571a50e26163",
+  "ts": "2026-12-01T08:48:30+08:00",
+  "title": "Lawmakers in Chile vote down impeachment bid against justice minister",
+  "title_zh": "智利议员否决对司法部长Fernando Rabat的弹劾提案",
+  "body": "Minister Fernando Rabat has been accused of violating a 2022 law that bars sentence reductions for child sexual abuse.",
+  "summary": "智利司法部长Rabat因违反禁止对儿童性侵减刑的法律，遭弹劾提案，但被否决。",
+  "url": "https://www.aljazeera.com/news/2026/12/1/lawmakers-in-chile-vote-down-impeachment-bid-against-justice-minister?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e216093bf422",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1343639910798754404,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -449,6 +500,31 @@
   "pushed": false,
   "sh": 16617725083498225321,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4"
+ },
+ {
+  "id": "7d90ae8f9aeadbfd",
+  "ts": "2026-12-01T08:43:23+08:00",
+  "title": "How remote surgery could transform access to healthcare in Nigeria",
+  "title_zh": "尼日利亚远程手术开启西非医疗新可能",
+  "body": "Nigeria’s telerobotic surgery opens new possibilities for expanding access to specialist healthcare across West Africa.",
+  "summary": "尼日利亚开展远程机器人手术，扩大西非地区专科医疗服务。",
+  "url": "https://www.aljazeera.com/news/2026/12/1/how-remote-surgery-could-transform-access-to-healthcare-in-nigeria?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c2a8e3b28d8a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10499157533224733109,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "a610b41069aeca77",
@@ -772,6 +848,31 @@
   "pushed": false,
   "sh": 9234508176274542623,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "af6c92b9337f2d28",
+  "ts": "2026-12-01T08:35:12+08:00",
+  "title": "Danantara’s Report Leaves Some Analysts Seeking More Details",
+  "title_zh": "丹纳特拉报告引发分析师寻求更多细节",
+  "body": "Indonesian state investment agency Danantara, a bellwether for broader global investor sentiment toward the Southeast Asian country’s economic governance, has left some analysts searching for more information about its balance sheet, credit risks and investment performance.",
+  "summary": "印尼国家投资机构丹纳特拉报告引发分析师对其资产负债表、信用风险和投资业绩的更多关注。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-01/danantara-s-report-leaves-some-analysts-seeking-more-details",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "印尼经济治理受关注，可能影响相关投资情绪。",
+  "cluster_id": "3948c148ea97",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2584933335745485091,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "fcc9da4b4f4378c6",
