@@ -1,5 +1,31 @@
 [
  {
+  "id": "4b306a690622c61d",
+  "ts": "2026-12-01T12:54:26+08:00",
+  "title": "火山引擎：推出新一代豆包语音合成模型Seed TTS 3.0",
+  "title_zh": "火山引擎：发布Seed TTS 3.0语音合成模型",
+  "body": "火山引擎发文称，今天，我们推出新一代豆包语音合成模型Seed TTS 3.0。围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持80+情感控制标签，提供1000+官方音色，覆盖100+语种与17种中文方言。",
+  "summary": "火山引擎发布Seed TTS 3.0语音合成模型，支持多情感、音色和语种。",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzym3001011.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ee3f044199a9",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16162310885913976942,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "239e3ac6f6f6636e",
   "ts": "2026-12-01T12:52:08+08:00",
   "title": "2026深圳全球招商大会将于12月4日举行",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能吸引外资关注，影响相关行业板块表现。",
   "cluster_id": "72505047e721",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 48326224437903309,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -415,16 +442,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "科技板块可能受益，需关注市场救市措施效果。",
   "cluster_id": "5522969993d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 613325436720189058,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -8634,17 +8662,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5d0af8cd5393",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4066120645148913454,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
