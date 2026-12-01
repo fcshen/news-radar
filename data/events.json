@@ -1,5 +1,30 @@
 [
  {
+  "id": "88d8f955e076565d",
+  "ts": "2026-12-02T06:12:48+08:00",
+  "title": "宝马将支付2360万美元以解决美国方面的指控，此前该汽车制造商被指在为其X7车型定制车顶行李架时逃避了应缴的关税",
+  "title_zh": "宝马将支付2360万美元以解决美国方面的指控，此前该汽车制造商被指在为其X7车型定制车顶行李架时逃避了应缴的关税",
+  "body": "宝马将支付2360万美元以解决美国方面的指控，此前该汽车制造商被指在为其X7车型定制车顶行李架时逃避了应缴的关税。",
+  "summary": "宝马因X7车顶行李架关税问题，将支付2360万美元和解。",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuis9403459.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "897a79e280dd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3453715180037918134,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b54de81773f6f6d9",
   "ts": "2026-12-02T06:09:05+08:00",
   "title": "周二（12月1日）纽约尾盘，标普500股指期货最终涨0.84%，道指期货涨0.36%，纳斯达克100股指期货涨1.62%",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 14159680276891239331,
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b6c0c7e29b0442a8",
+  "ts": "2026-12-02T06:08:46+08:00",
+  "title": "Lengthy Outages Hit Insurers Allstate and Prudential",
+  "title_zh": "安联和保德信保险系统长时间中断",
+  "body": "The companies have not commented on the causes of disruptions affecting online access to pension accounts, life insurance policies and other critical financial systems.",
+  "summary": "安联和保德信保险在线服务出现长时间中断，影响养老金账户、人寿保险等。",
+  "url": "https://www.nytimes.com/2026/12/01/business/outages-allstate-prudential.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d3d3054d9bb2",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 12831980318302763751,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "f13f0df3a9846b3b",
@@ -317,11 +367,13 @@
   "cluster_id": "cf38b0cb6358",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9455747347007149681,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=6 burst=1",
   "engine": "primary",
   "tries": 1
  },
