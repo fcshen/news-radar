@@ -1,5 +1,77 @@
 [
  {
+  "id": "c70ac55756496481",
+  "ts": "2026-12-01T08:05:39+08:00",
+  "title": "韩国芯片股盘初上涨，SK海力士股价上涨3%",
+  "title_zh": "",
+  "body": "韩国芯片股盘初上涨，SK海力士股价上涨3%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqrks9745367.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7ea14a736c02",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1285898116129399515,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=4"
+ },
+ {
+  "id": "8b7918373cce8c3a",
+  "ts": "2026-12-01T08:05:19+08:00",
+  "title": "Coinbase将参加高盛金融服务会议",
+  "title_zh": "",
+  "body": "Coinbase将参加高盛金融服务会议。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqrkn7551661.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4419b497db89",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13171230505065314569,
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "4fb8526dd6ee44bd",
+  "ts": "2026-12-01T08:04:30+08:00",
+  "title": "SK海力士韩股盘初涨3%，三星电子涨1.7%",
+  "title_zh": "",
+  "body": "SK海力士韩股盘初涨3%，三星电子涨1.7%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d820e384dfca",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5533492405291725523,
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=4"
+ },
+ {
   "id": "017d6eeea9611746",
   "ts": "2026-12-01T08:02:23+08:00",
   "title": "华泰证券研报称，11月以来，市场持续调整中成长有所承压，银行等高股息方向在市场调整阶段相对抗跌，中期分红兑现也为银行股提",
@@ -49,6 +121,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4"
  },
  {
+  "id": "068a41e7faaa0c2f",
+  "ts": "2026-12-01T08:02:18+08:00",
+  "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery",
+  "title_zh": "Bloomberg Markets：金价持稳，加息预期抵消股市反弹",
+  "body": "Gold held a moderate decline as a boost from an ongoing equities rally lost steam, with traders looking ahead to US jobs data that will shape the Federal Reserve’s interest-rate path beyond December.",
+  "summary": "金价小幅下跌，股市反弹动力减弱，交易者关注美国就业数据以判断美联储加息路径。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.0,
+  "level": "L1",
+  "impact": "美联储加息预期影响黄金及股市表现",
+  "cluster_id": "3a8e2f841f71",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 6944130415416121175,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e047a5a3a13c4292",
   "ts": "2026-12-01T08:01:44+08:00",
   "title": "日韩股市开盘涨跌互现",
@@ -61,16 +158,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9d459fbbd316",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7542278637435233250,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "231122d515aa58e1",
@@ -232,7 +330,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "79b22926a580",
@@ -240,11 +338,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9877129088643801525,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=8 burst=4"
  },
  {
   "id": "23feffda1e192405",
@@ -284,16 +383,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "707f234fd7e2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4949922844529821621,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4"
  },
  {
   "id": "6dd05c4e2ef99299",
