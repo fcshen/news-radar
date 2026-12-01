@@ -1,5 +1,54 @@
 [
  {
+  "id": "11ad12d4fa6e13d3",
+  "ts": "2026-12-01T09:13:26+08:00",
+  "title": "韩国总统李在明呼吁采取措施缓解高利率带来的影响",
+  "title_zh": "",
+  "body": "韩国总统李在明呼吁采取措施缓解高利率带来的影响。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3208272",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "50e32dcaa62a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3230254282148699858,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "16b07afe9d05e15a",
+  "ts": "2026-12-01T09:12:43+08:00",
+  "title": "1. 两部门公布对部分腿式机器人相关物项实施出口管制的决定",
+  "title_zh": "1. 两部门公布对部分腿式机器人相关物项实施出口管制的决定",
+  "body": "2. Anthropic CEO：已将下一代模型的预训练时间至少推迟六周。3. 密码学专家小组CIRG：Anthropic发现针对后量子密码问题的新型量子攻击算法，但尚未威胁现行标准4. 消息人士称伊拉克考虑暂停欧佩克成员资格或退出该组织。5. 特朗普称以色列组建稳定政府前不宜再打击伊朗。6. 景顺纳指科技ETF溢价43.27%，12月1日开盘临停一小时。7. 嘉实、易方达纳指ETF溢价均超21%，深市多只同类产品临停。8. 富国纳指ETF溢价19.24%，基金保留申请午后临停权利。9. 易方达、汇添富美国50 ETF溢价均超11%，12月1日开盘临停。10. 博时标普500 ETF临停至10:30，华夏同类产品公告溢价9.08%。11. 纳指100 ETF高溢价延伸至场外，汇添富联接基金T类暂停申购和定投。12. 汇添富纳指生物科技ETF溢价约7.4%，12月2日起暂停申购。",
+  "summary": "两部门决定对部分腿式机器人相关物项实施出口管制。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "可能影响相关产业链出口和研发进度。",
+  "cluster_id": "ccf1e571f56c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5046944793241075109,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "44905715aece27f4",
   "ts": "2026-12-01T09:11:37+08:00",
   "title": "迈克生物：公司美国子公司正常运营，暂无产品销售",
@@ -113,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "188acb1eb0e9",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2750820353723638499,
-  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "89f655305f75a09d",
@@ -163,16 +213,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "行业发展趋势可能影响相关产业链投资。",
   "cluster_id": "60420e08ac64",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 451822730780920425,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -198,6 +249,31 @@
   "pushed": false,
   "sh": 4812692929380693113,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "39e78e20e4bbc27b",
+  "ts": "2026-12-01T09:08:03+08:00",
+  "title": "美国银行：全球补充石油储备或使2027年油价每桶增加10至20美元",
+  "title_zh": "美国银行：全球补充石油储备或使2027年油价每桶增加10至20美元",
+  "body": "【美国银行：全球补充石油储备或使2027年油价每桶增加10至20美元】12月1日消息，美国银行预计，各国为补充美伊冲突期间消耗的石油储备，2027年将每日向库存中补充约100万桶原油，为油价带来每桶10至20美元的溢价。该行全球大宗商品及衍生品研究主管弗朗西斯科·布兰奇表示，补库存需求将占明年全球原油需求预计增量300万桶/日的约三分之一。",
+  "summary": "美国银行预计，2027年全球补库存将每日增加约100万桶原油，推高油价10至20美元/桶。",
+  "url": "http://finance.eastmoney.com/a/202612013943759045.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "国际油价上涨可能影响能源类ETF及期货价格。",
+  "cluster_id": "87ac66e0772c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 117462619438285513,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -7994,17 +8070,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a8d51c7bf693",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 247422989254492876,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "08dc1073af2c0228",
