@@ -1,5 +1,54 @@
 [
  {
+  "id": "dd484f2f4698bc76",
+  "ts": "2026-12-01T21:49:48+08:00",
+  "title": "腾讯要让全员用混元",
+  "title_zh": "腾讯要让全员用混元",
+  "body": "市场消息称，腾讯拟自12月1日起大面积推广混元HY4，非技术岗位外部大模型额度传压至总额度的10%，2027年起全体员工默认使用混元模型，调用外部模型须额外申请。记者已向腾讯方面寻求置评，截至发稿暂未获得回复。（科创板日报）",
+  "summary": "腾讯计划推广混元HY4模型，2027年起全体员工默认使用。",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarxcw7361745.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "腾讯技术投入增加，或影响相关AI概念股表现。",
+  "cluster_id": "082808af4260",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1036127064410292556,
+  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fa1617314c8b15f0",
+  "ts": "2026-12-01T21:48:43+08:00",
+  "title": "英伟达CEO黄仁勋在周二闭门听证会前发表声明",
+  "title_zh": "",
+  "body": "英伟达CEO黄仁勋在周二闭门听证会前发表声明。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5bbc865352ce",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8585643141374417403,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "4391e5f9e1e63f2d",
   "ts": "2026-12-01T21:47:19+08:00",
   "title": "中国铁建总裁裴岷山与中国电信总经理刘桂清举行会谈",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 14807381397288069999,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2a7efe0e3f26abd2",
+  "ts": "2026-12-01T21:47:00+08:00",
+  "title": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+  "title_zh": "资深投资者Zulauf警告：纳指或暴跌50%，AI收益放缓",
+  "body": "Longtime investor Felix Zulauf sees a big melt-up for stocks coming , before a bigger crash. A slowdown in AI earnings is part of this.",
+  "summary": "资深投资者Felix Zulauf预测股市将先涨后跌，AI收益放缓是原因之一。",
+  "url": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "投资者需关注AI相关股票及科技板块风险。",
+  "cluster_id": "3a077dd918d0",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 10151762073591262940,
+  "reason": "tier=80 ent=1['nasdaq'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=12 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -906,16 +980,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "32fc2f43522a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10677738818846221332,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5b893566a3bbfee3",
@@ -1818,17 +1893,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e8f2d3b512e1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2634546940978455094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "860a1ec1725ea172",
