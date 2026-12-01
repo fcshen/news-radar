@@ -1,5 +1,29 @@
 [
  {
+  "id": "b6dee19cef47a705",
+  "ts": "2026-12-02T05:20:20+08:00",
+  "title": "迈威尔科技集团(MRVL.O)美股盘后跌超4%",
+  "title_zh": "",
+  "body": "迈威尔科技集团(MRVL.O)美股盘后跌超4%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9e0e260217c0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17530259304887679964,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=1"
+ },
+ {
   "id": "d177483367457263",
   "ts": "2026-12-02T05:20:01+08:00",
   "title": "提醒：北京时间05:30，美国石油协会（API）将发布行业版原油库存周报，非API会员最早可在04:32前后获得数据详情",
@@ -87,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8afa6a91e23a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1848803241004197318,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "17426694072c1340",
@@ -270,6 +295,31 @@
   "pushed": false,
   "sh": 14295531744143987544,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "54d78bfcf433040e",
+  "ts": "2026-12-02T05:10:35+08:00",
+  "title": "Chile Central Bank Chief Says She’ll Resign in February",
+  "title_zh": "智利央行行长将于2月辞职",
+  "body": "Chile central bank chief Rosanna Costa submitted her resignation and will leave the post on February 3, the monetary authority said in a statement Tuesday.",
+  "summary": "智利央行行长Rosanna Costa将于2月3日辞职。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-01/chile-central-bank-chief-says-she-ll-resign-in-february",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bf97453828e6",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10714327698594228404,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -557,16 +607,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "9e57797e9839",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8244934647521071214,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "5115120a82c06638",
