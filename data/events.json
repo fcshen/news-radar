@@ -1,5 +1,53 @@
 [
  {
+  "id": "789bb39d01f33982",
+  "ts": "2026-12-01T13:30:42+08:00",
+  "title": "荷兰中央统计局公布，荷兰10月零售销售额同比增长3.4%，低于修正后9月3.7%的增幅",
+  "title_zh": "",
+  "body": "荷兰中央统计局公布，荷兰10月零售销售额同比增长3.4%，低于修正后9月3.7%的增幅。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e401b2ce00ac",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12523328225413941950,
+  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a8779fb37b6fe5f3",
+  "ts": "2026-12-01T13:30:04+08:00",
+  "title": "中证500指数期货连续主力合约日内跌1%，现报6451.60点",
+  "title_zh": "",
+  "body": "中证500指数期货连续主力合约日内跌1%，现报6451.60点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzym3027644.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "64a4de12d9f1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9685630994457887597,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "90d9f69ca71ee183",
   "ts": "2026-12-01T13:27:31+08:00",
   "title": "澳交所：影响AUSTRACLEAR用户的问题已解决",
@@ -46,6 +94,31 @@
   "pushed": false,
   "sh": 14850170554865611550,
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "affc905dd3eadf28",
+  "ts": "2026-12-01T13:26:21+08:00",
+  "title": "搜狐张朝阳谈关注流：逆算法的方式更有吸引力",
+  "title_zh": "搜狐张朝阳谈关注流：逆算法的方式更有吸引力",
+  "body": "【搜狐张朝阳谈关注流：逆算法的方式更有吸引力】在近日举行的2026关注流舞蹈盛典上，搜狐创始人、董事局主席兼首席执行官张朝阳说，当下算法推荐平台占据主流，但用户的需求是多元的。整天跟算法打交道，人是需要经常换换口味的。关注流，恰恰提供了这种替换。这种逆算法的方式更有吸引力。",
+  "summary": "张朝阳在舞蹈盛典上表示，关注流提供与算法推荐不同的用户体验。",
+  "url": "http://finance.eastmoney.com/a/202612013943961274.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "关注流概念可能影响互联网公司投资策略。",
+  "cluster_id": "09e02e7b14c4",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2750615218839923532,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "e94b9066c1ef8444",
@@ -134,16 +207,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关智能机器人及AI概念股表现。",
   "cluster_id": "bfb492ed403f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10533759713450773354,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -3555,17 +3629,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bf32ea4dbfae",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9458898974629636124,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "c61dc9ccc42806c4",
@@ -7016,16 +7091,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fdc119626f1f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16031203437028649599,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "83f8d2af9d37bb6a",
