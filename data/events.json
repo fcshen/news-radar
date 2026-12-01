@@ -1,5 +1,81 @@
 [
  {
+  "id": "239e3ac6f6f6636e",
+  "ts": "2026-12-01T12:52:08+08:00",
+  "title": "2026深圳全球招商大会将于12月4日举行",
+  "title_zh": "2026深圳全球招商大会12月4日举行",
+  "body": "据深视新闻，12月1日，深圳市政府新闻办举行2026深圳全球招商大会新闻发布会。从会上获悉，2026深圳全球招商大会将于12月4日在深圳国际交流中心举行。截至目前，预计主会场活动将有来自40个国家和地区的超900家企业和机构参加，其中世界500强企业和跨国公司超200家，央企、国企约100家。",
+  "summary": "2026深圳全球招商大会12月4日举行，预计900家企业和机构参会。",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyh7528089.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能吸引外资关注，影响相关行业板块表现。",
+  "cluster_id": "72505047e721",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 48326224437903309,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6560654cbbe5243f",
+  "ts": "2026-12-01T12:51:33+08:00",
+  "title": "伊拉克每桶原油让利30美元，油价一个月跌去两成，看着像价格战已经开打，但沙特老大哥还在打圆场，这场降价抢客谁会先停手，谁",
+  "title_zh": "伊拉克每桶原油让利30美元，油价一个月跌去两成，看着像价格战已经开打，但沙特老大哥还在打圆场，这场降价抢客谁会先停手，谁",
+  "body": "可能把局面搅乱？这又还能压住油价多久？点击查看油市最新拆解...",
+  "summary": "伊拉克原油降价，油价一个月跌两成。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "国际油价波动或影响能源类ETF表现。",
+  "cluster_id": "a01be66769ca",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7104408006441814266,
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1ff88a2ec49e1ef0",
+  "ts": "2026-12-01T12:50:03+08:00",
+  "title": "“出口管制”同时进军海外 20万块英伟达GPU为何落子以色列",
+  "title_zh": "“出口管制”同时进军海外 20万块英伟达GPU为何落子以色列",
+  "body": "【“出口管制”同时进军海外 20万块英伟达GPU为何落子以色列】英伟达11月30日宣布，与本地及全球合作伙伴Crusoe、Highrise AI、Nebius和SDS AI合作，将于2030年前在以色列大规模建设AI基础设施，分阶段将超20万块英伟达GPU，以及CPU、Quantum-X800 InfiniBand、Spectrum-X以太网网络及软件部署在AI工厂中。",
+  "summary": "英伟达与合作伙伴在以色列建设AI基础设施，部署20万块GPU等设备。",
+  "url": "http://finance.eastmoney.com/a/202612013943952927.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 91.2,
+  "level": "L2",
+  "impact": "英伟达投资可能影响相关产业链公司业绩预期。",
+  "cluster_id": "1361d83ee4c4",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 7402344257448872236,
+  "reason": "tier=55 ent=2['英伟达', '以色列'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "78532315d80240dc",
   "ts": "2026-12-01T12:48:44+08:00",
   "title": "Xi Jinping meets foreign leaders: tracker, November 2026",
@@ -288,17 +364,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "广联达业绩或受BIM轻量化引擎销售增长影响。",
   "cluster_id": "207ceb8c9aae",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8235123115027499038,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -700,6 +777,31 @@
   "pushed": false,
   "sh": 9050691028604266760,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "1b97c9ae886f37ab",
+  "ts": "2026-12-01T12:30:00+08:00",
+  "title": "Bitcoin, Ethereum appear safe from Anthropic result, TD Cowen sees Democrats probing World Liberty, and more",
+  "title_zh": "比特币、以太坊或免受Anthropic结果影响，TD Cowen预期民主党调查World Liberty",
+  "body": "In today's newsletter, Bitcoin and Ethereum appear safe from Anthropic's forthcoming result, cryptographer says; TD Cowen expects Democrats to probe World Liberty Financial; and more.",
+  "summary": "比特币和以太坊不受Anthropic结果影响，TD Cowen预期民主党调查World Liberty。",
+  "url": "https://www.theblock.co/newsletters/the-daily/2026-11-30-bitcoin-ethereum-anthropic-democrats-world-liberty-more-crypto-news-448147",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "可能影响加密货币市场情绪。",
+  "cluster_id": "4542c6460d61",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 18260271807045178700,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b59f88159cc97b37",
