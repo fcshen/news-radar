@@ -1,5 +1,55 @@
 [
  {
+  "id": "742a181023baedca",
+  "ts": "2026-12-01T09:20:25+08:00",
+  "title": "从半导体产业链获悉，中国半导体设备公司北方华创，目前手握约850亿元订单，但因缺少关键零部件如MFC（质量流量控制器）、",
+  "title_zh": "从半导体产业链获悉，中国半导体设备公司北方华创，目前手握约850亿元订单，但因缺少关键零部件如MFC（质量流量控制器）、",
+  "body": "大同特殊钢、传感器等，订单难以交付。中微公司，拓荆科技等都面临类似的大订单却无法交付问题。这些材料和器件，过去都是由日本和美国进口，但是现在全球半导体设备需求旺盛，应用材料、ASML等海外巨头已经将他们的产能全部锁定，所以造成了这些零部件和材料极度短缺。",
+  "summary": "北方华创等半导体设备公司订单受关键零部件短缺影响，交付困难。",
+  "url": "https://wallstreetcn.com/livenews/3208274",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "半导体设备行业或受影响，关注相关公司业绩及供应链变化。",
+  "cluster_id": "0207e0288a87",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11882449812589013611,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5226a98cb4bb0d5d",
+  "ts": "2026-12-01T09:19:40+08:00",
+  "title": "华信永道投资成立智能科技公司，含卫星遥感数据业务",
+  "title_zh": "华信永道投资成立智能科技公司，含卫星遥感数据业务",
+  "body": "企查查APP显示，近日，华信长光星图智能科技（北京）有限公司成立，经营范围包含：人工智能应用软件开发；卫星技术综合应用系统集成；卫星遥感数据处理等。企查查股权穿透显示，该公司由华信永道旗下吉林省永道长光星图智能科技有限公司全资持股。（人民财讯）",
+  "summary": "华信长光星图智能科技成立，主营人工智能、卫星技术及数据处理。",
+  "url": "https://news.10jqka.com.cn/20261201/c682388650.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "卫星遥感技术公司成立，或影响相关产业链投资。",
+  "cluster_id": "3451d3003eaa",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 2765119084826477894,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2925ef7997ffe79e",
   "ts": "2026-12-01T09:18:32+08:00",
   "title": "中信期货：美元指数延续偏强运行，对白银形成压制",
@@ -25,6 +75,30 @@
   "engine": "primary"
  },
  {
+  "id": "5850989b28b664f3",
+  "ts": "2026-12-01T09:18:03+08:00",
+  "title": "韩国总统李在明：韩国央行上周已将基准利率从3%上调至3.25%，由于经济增长预期被大幅上调，此次利率调整对于稳定通胀而言",
+  "title_zh": "",
+  "body": "是不可避免的。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "df6afbb326fd",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7861822798824716250,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "e1e2c06a4be20747",
   "ts": "2026-12-01T09:17:57+08:00",
   "title": "深蓝汽车：11月销量超3万辆",
@@ -37,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ffcbb4f985d6",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16485280976089728717,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "468657266091a9fb",
@@ -1179,6 +1254,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "592f0712a7a2d6b0",
+  "ts": "2026-12-01T09:00:00+08:00",
+  "title": "India Rebound Sets IPO Market on Course for Record December Rush",
+  "title_zh": "印度股市反弹推动IPO市场，12月交易活跃",
+  "body": "A rebound in Indian stocks is prompting companies and their bankers to accelerate initial public offerings, with a fresh wave of deals heading to the market in December.",
+  "summary": "印度股市反弹，公司加速IPO，12月市场交易活跃。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-rebound-sets-ipo-market-on-course-for-record-december-rush",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能吸引外资关注印度市场，间接影响相关ETF表现。",
+  "cluster_id": "dbd9da584985",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15397074104670914734,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "f3be239fa1521a05",
