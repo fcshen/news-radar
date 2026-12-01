@@ -1,5 +1,55 @@
 [
  {
+  "id": "b0715b1bd647636e",
+  "ts": "2026-12-02T01:06:24+08:00",
+  "title": "国际铜夜盘收涨0.9%，沪铜收涨1.07%，沪铝收涨0.45%，沪锌收跌0.31%，沪铅收涨0.36%，沪镍收涨2.42",
+  "title_zh": "国际铜夜盘收涨0.9%，沪铜收涨1.07%，沪铝收涨0.45%，沪锌收跌0.31%，沪铅收涨0.36%，沪镍收涨2.42%，沪锡收涨1.22%，氧化铝夜盘收跌0.38%，铝合金收涨0.1%，不锈钢夜盘收涨1.23%",
+  "body": "%，沪锡收涨1.22%。 氧化铝夜盘收跌0.38%，铝合金收涨0.1%。 不锈钢夜盘收涨1.23%。",
+  "summary": "国际及国内有色金属期货价格多数上涨，沪镍涨幅最大。",
+  "url": "https://wallstreetcn.com/livenews/3208837",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "有色金属价格波动可能影响相关行业股票及期货价格。",
+  "cluster_id": "2b65c636b952",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14829299015100997671,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f45b982133e8c694",
+  "ts": "2026-12-02T01:05:48+08:00",
+  "title": "CoreWeave首席财务官表示，基于当前业务发展趋势，预计该公司在2028年上半年及全年均将实现调整后净利润转正",
+  "title_zh": "CoreWeave首席财务官：预计2028年实现净利润转正",
+  "body": "CoreWeave首席财务官表示，基于当前业务发展趋势，预计该公司在2028年上半年及全年均将实现调整后净利润转正。",
+  "summary": "CoreWeave预计2028年上半年及全年调整后净利润转正。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "可能影响相关行业及ETF业绩预期",
+  "cluster_id": "7532c86eb8c5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4356244941841738025,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6da4e16efee8d3bf",
   "ts": "2026-12-02T01:04:37+08:00",
   "title": "马斯克：总会有人去崇拜人工智能或者超级智能",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2cb134f8b34f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13179615463156765516,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "00f69c35741e926e",
@@ -36,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "AI设备需求或增加，关注相关产业链公司动态。",
   "cluster_id": "c37144e38ff4",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8507370655457476616,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -87,17 +139,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "特斯拉销量增长可能影响相关产业链公司业绩预期",
   "cluster_id": "095d41138af2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14147622874605424141,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -137,16 +190,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6badf67b67b1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10291698828053186921,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "d7ef4d2b512b8c86",
@@ -196,6 +250,31 @@
   "pushed": false,
   "sh": 13974762713442168834,
   "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f57e1fa34ede62c9",
+  "ts": "2026-12-02T01:01:59+08:00",
+  "title": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
+  "title_zh": "消息人士：日本政府考虑删除武器出口文件中核相关表述",
+  "body": "据日本方面12月1日消息，一名政府相关人士11月30日透露，日本政府正考虑从“防卫装备转移三原则”的序言中删除“坚持‘无核三原则’”的相关表述。",
+  "summary": "日本政府考虑从防卫装备转移三原则中删除无核三原则表述。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741040.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响日本国防相关企业及出口政策。",
+  "cluster_id": "ac7810f4c6e8",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 7939256547038146006,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2944d27d7f891bab",
@@ -15031,16 +15110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "中东地区地缘政治风险可能影响相关能源和金融资产价格。",
   "cluster_id": "587d3de61007",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 7481527181333396,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
