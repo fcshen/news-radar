@@ -1,5 +1,54 @@
 [
  {
+  "id": "7a1b8accaacce66d",
+  "ts": "2026-12-02T04:16:33+08:00",
+  "title": "法国总理勒科尔尼：我们需要及时制定预算，也就是说在圣诞节之前",
+  "title_zh": "",
+  "body": "这是避免金融危机前景和进行公正总统竞选的前提。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "293ac5aebd8b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6001780045831807492,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "5723b9c0cec6b9b0",
+  "ts": "2026-12-02T04:16:20+08:00",
+  "title": "Trump touts US space tests after report of Chinese anti-satellite weapon",
+  "title_zh": "特朗普称美在太空测试领先，关注中国反卫星武器测试",
+  "body": "US President Donald Trump has said Washington is “looking” into reports of a Chinese anti-satellite weapon test, while stressing that the United States is also conducting tests in space. “We’re leading in space right now because of Space Force. We very intelligently created Space Force in my first term, and we’re leading in space over China and Russia right now,” said Trump. “And we’re testing a lot of things in space also.” Trump’s acknowledgement that the US is monitoring China’s weapons test...",
+  "summary": "特朗普表示美国正在关注中国反卫星武器测试，同时强调美国在太空的测试活动。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3376492/trump-touts-us-space-tests-after-report-chinese-anti-satellite-weapon",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "可能影响太空相关板块表现",
+  "cluster_id": "d1af7617b409",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 16985929629391473749,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fe76a73ee9c1b853",
   "ts": "2026-12-02T04:16:02+08:00",
   "title": "Anthropic Found a Way to Break Cryptography. Here’s Why Nobody’s Panicking",
@@ -37,18 +86,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d094c2099aa2",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4100270825849499844,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "a6b20dc7d2f64628",
@@ -63,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de02b3a80750",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8759363301967170030,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "c8841b498bbf9485",
@@ -122,6 +173,31 @@
   "pushed": false,
   "sh": 6163160246315024712,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "51242e3787e3230d",
+  "ts": "2026-12-02T04:13:08+08:00",
+  "title": "Performance Shipping earnings beat by $0.30, revenue topped estimates",
+  "title_zh": "Performance Shipping 盈利超预期，收入超预期",
+  "body": "",
+  "summary": "Performance Shipping 盈利超出预期，收入高于市场预估。",
+  "url": "https://www.investing.com/news/earnings/performance-shipping-earnings-beat-by-030-revenue-topped-estimates-5059492",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "航运股可能受益，关注相关ETF表现。",
+  "cluster_id": "c8b2e68315d5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16658579279529189727,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -224,6 +300,31 @@
   "engine": "primary"
  },
  {
+  "id": "7c23ea736757d3d5",
+  "ts": "2026-12-02T04:10:57+08:00",
+  "title": "Celldex at Evercore ISI HealthCONx: barzolvolimab launch plan takes shape",
+  "title_zh": "Celldex在Evercore ISI HealthCONx：barzolvolimab上市计划成形",
+  "body": "",
+  "summary": "Celldex在健康会议上公布barzolvolimab上市计划。",
+  "url": "https://www.investing.com/news/transcripts/celldex-at-evercore-isi-healthconx-barzolvolimab-launch-plan-takes-shape-93CH-5059487",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "生物制药板块可能受关注。",
+  "cluster_id": "8d2aee954c55",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7292937482548381338,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9dcda8f0ee509dc8",
   "ts": "2026-12-02T04:09:26+08:00",
   "title": "美国众议院交通与基础设施委员会的立法者们就政府提出的501亿美元空中交通管制现代化改造资金申请，向联邦航空管理局（FAA",
@@ -245,6 +346,31 @@
   ],
   "pushed": false,
   "sh": 16719610208850100816,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "59a0106f79ffc77a",
+  "ts": "2026-12-02T04:08:26+08:00",
+  "title": "Obsidian Therapeutics at Piper Sandler conference: melanoma push gains ground",
+  "title_zh": "Obsidian Therapeutics 在 Piper Sandler 会议：黑色素瘤推进取得进展",
+  "body": "",
+  "summary": "Obsidian Therapeutics 在 Piper Sandler 会议中，其黑色素瘤推进项目取得积极进展。",
+  "url": "https://www.investing.com/news/transcripts/obsidian-therapeutics-at-piper-sandler-conference-melanoma-push-gains-ground-93CH-5059486",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "医药股可能受关注",
+  "cluster_id": "427f060bd4aa",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9331848587140645014,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
@@ -273,6 +399,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
  },
  {
+  "id": "cbb18064041d1260",
+  "ts": "2026-12-02T04:08:04+08:00",
+  "title": "Strong software earnings could lift sector sentiment, with Salesforce as the bellwether",
+  "title_zh": "Salesforce强劲软件业绩或提振行业情绪",
+  "body": "",
+  "summary": "Salesforce等软件公司业绩强劲，可能提升行业整体情绪。",
+  "url": "https://www.investing.com/news/stock-market-news/strong-software-earnings-could-lift-sector-sentiment-with-salesforce-as-the-bellwether-93CH-5059484",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "软件行业相关ETF和个股可能受益",
+  "cluster_id": "e66f8bcd1852",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 12265026051843402905,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8cb4cb8c3911354f",
   "ts": "2026-12-02T04:07:34+08:00",
   "title": "沙特国防大臣：沙特阿拉伯与卡塔尔签署防务合作协议",
@@ -297,6 +448,31 @@
   "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "92adb65172fbf9bb",
+  "ts": "2026-12-02T04:07:33+08:00",
+  "title": "AMD’s Waymo deal: strategic credibility win but limited near-term earnings impact",
+  "title_zh": "AMD与Waymo合作：战略信誉提升但短期盈利影响有限",
+  "body": "",
+  "summary": "AMD与Waymo达成合作，旨在开发自动驾驶技术。",
+  "url": "https://www.investing.com/news/stock-market-news/amds-waymo-deal-strategic-credibility-win-but-limited-nearterm-earnings-impact-93CH-5059483",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能提升AMD在自动驾驶领域的竞争力，短期对相关板块影响有限。",
+  "cluster_id": "f4d838f61f09",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1682583599795484554,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6d8aa24c2aa5c0ac",
   "ts": "2026-12-02T04:07:04+08:00",
   "title": "CD&R’s Cornerstone Eyes Chapter 11 to Execute Restructuring Plan",
@@ -319,6 +495,81 @@
   "pushed": false,
   "sh": 5410741542123339953,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "135ae410e238b0b6",
+  "ts": "2026-12-02T04:07:03+08:00",
+  "title": "Marvell earnings: key metrics to watch ahead of the print",
+  "title_zh": "Marvell 盈利：发布前关注的关键指标",
+  "body": "",
+  "summary": "Marvell 将于近日发布财报，投资者关注营收和利润表现。",
+  "url": "https://www.investing.com/news/stock-market-news/marvell-earnings-key-metrics-to-watch-ahead-of-the-print-93CH-5059482",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "科技股业绩影响相关ETF表现。",
+  "cluster_id": "92c31694f8ab",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9681901433398567448,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ca22101f7335dd4f",
+  "ts": "2026-12-02T04:06:56+08:00",
+  "title": "Xeris Biopharma at Piper Sandler conference: growth built on Recorlev",
+  "title_zh": "Xeris Biopharma在Piper Sandler会议上：基于Recorlev的增长",
+  "body": "",
+  "summary": "Xeris Biopharma在Piper Sandler会议上讨论基于Recorlev的增长策略。",
+  "url": "https://www.investing.com/news/transcripts/xeris-biopharma-at-piper-sandler-conference-growth-built-on-recorlev-93CH-5059481",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0c2474ce7fc1",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15636811278056245411,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "bc5087f12581079a",
+  "ts": "2026-12-02T04:06:41+08:00",
+  "title": "Arcturus at Citi annual healthcare conference: 2027 data loom",
+  "title_zh": "Arcturus参加Citi年度医疗保健会议：2027年数据展望",
+  "body": "",
+  "summary": "Arcturus在Citi年度医疗保健会议上讨论2027年数据展望。",
+  "url": "",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "371b0868329c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11485247328910703244,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
