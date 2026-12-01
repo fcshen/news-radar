@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e844d373a914",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12313242263830149222,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "ab685e8afa555b4c",
@@ -36,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "239bc17c176d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9022565649388688265,
-  "reason": "tier=55 ent=3['英伟达', '商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=3['英伟达', '商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4185308a54e46e8e",
@@ -60,16 +62,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "贵金属期货下跌可能影响相关ETF和黄金概念股表现",
   "cluster_id": "5b6b535c3807",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6016823192095557413,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2f367b1540cf1159",
+  "ts": "2026-12-02T06:04:11+08:00",
+  "title": "周三（12月2日）重点关注财经事件和经济数据",
+  "title_zh": "周三（12月2日）重点关注财经事件和经济数据",
+  "body": "【周三（12月2日）重点关注财经事件和经济数据】①08:30 澳大利亚第三季度GDP年率；②15:30 瑞士11月CPI月率； ③16:40 欧洲央行行长拉加德发表讲话； ④18:00 欧元区10月失业率； ⑤21:15 美国11月ADP就业人数； ⑥23:30 美国至11月27日当周EIA原油库存、EIA战略石油储备库存。",
+  "summary": "澳大利亚GDP、瑞士CPI、欧洲央行行长讲话、欧元区失业率、美国ADP就业人数、EIA原油库存等数据将公布。",
+  "url": "http://finance.eastmoney.com/a/202612023944629834.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "数据公布可能影响市场情绪和预期，需关注相关数据对A股、ETF、期货的影响。",
+  "cluster_id": "b8bad45cf0a4",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2921173350995020659,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
