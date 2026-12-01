@@ -1,5 +1,30 @@
 [
  {
+  "id": "90396719e745373f",
+  "ts": "2026-12-02T07:41:01+08:00",
+  "title": "美国民主党议员拟调查马斯克及DOGE削弱消费者金融保护局的行为",
+  "title_zh": "美国民主党议员拟调查马斯克及DOGE削弱消费者金融保护局的行为",
+  "body": "美国众议员Maxine Waters计划调查马斯克及政府效率部(DOGE)在削弱消费者金融保护局过程中所扮演的角色，显示民主党即将于明年1月掌控国会之际的政策优先事项。Waters周二在一场有关消费者金融保护局现状的听证会上，向该机构前员工询问，2025年初DOGE人员进驻该机构总部时，马斯克是否允许其私人企业的员工解雇该机构人员，并获取消费者个人信息。“我们将调查他，”这位加利福尼亚州民主党议员在听证会上表示。Waters自2013年以来一直是众议院金融服务委员会的民主党最高级别成员，目前有望出任这一重要委员会的主席。",
+  "summary": "美国民主党议员Maxine Waters计划调查马斯克及DOGE在削弱消费者金融保护局过程中的角色。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "可能影响加密货币市场情绪，间接影响相关ETF表现。",
+  "cluster_id": "7e4bf5608fa8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16279764711468166962,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "6761464e42d1fb65",
   "ts": "2026-12-02T07:39:35+08:00",
   "title": "AMD与Waymo达成多年期战略合作",
@@ -47,6 +72,31 @@
   "pushed": false,
   "sh": 1875018238709837256,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "b8f494575cecae08",
+  "ts": "2026-12-02T07:39:12+08:00",
+  "title": "金十数据整理：每日科技要闻速递（12月2日）",
+  "title_zh": "金十数据整理：每日科技要闻速递（12月2日）",
+  "body": "人工智能：1. OpenAI的200亿美元融资遇阻，上市计划推迟至明年上半年。2. 据悉OpenAI今年现金消耗预计高达450亿美元，较此前预测增加80%。3. 亚马逊AWS发布代码缺陷检测服务Project C2。4. 英伟达连发15篇文章，提及与SpaceX合作部署太空计算。5. 英伟达及合作伙伴计划在美国生产最高5000亿美元AI基础设施。6. DeepSeek开源生产级昇腾推理代码。7. 苹果正探索通过AI聊天机器人销售其产品。其他：1. 亚马逊推出“探索实验室”以加速材料研发。2. 据悉腾讯将砍掉亏损业务买芯片。3. 福特计划2028年年中前停止德国整车生产。",
+  "summary": "OpenAI融资遇阻，亚马逊AWS发布新服务，英伟达与SpaceX合作。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "AI概念股可能受关注，关注相关产业链动态。",
+  "cluster_id": "59ca77f86b71",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 45828014455015249,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -489,16 +539,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "福建外贸增长可能影响相关出口企业业绩，需关注相关行业和公司动态。",
   "cluster_id": "53360dca070a",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1512080092141779720,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -5207,17 +5258,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "黄金价格波动可能影响相关ETF和期货产品表现",
   "cluster_id": "a8de7dbefaeb",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5795943005510550520,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
