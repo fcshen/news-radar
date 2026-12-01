@@ -26,6 +26,56 @@
   "tries": 1
  },
  {
+  "id": "34375be4d2c4d1a0",
+  "ts": "2026-12-01T12:05:16+08:00",
+  "title": "Canadian government detects suspected AI-assisted cyberattack",
+  "title_zh": "加拿大政府发现疑似AI协助网络攻击",
+  "body": "The Canadian government said Monday it had detected unauthorised activity in its networks apparently involving artificial intelligence tools, warning that some public websites and services may temporarily go offline. The Office of the Chief Information Officer said the activity was detected over the past several weeks. Any shutdowns would be precautionary while security patches are installed, it said. Foreign Affairs Minister Anita Anand said Canada’s foreign ministry discovered a breach...",
+  "summary": "加拿大政府发现网络异常活动，涉及AI工具，部分网站和服务可能暂时关闭。",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3376374/canadian-government-detects-suspected-ai-assisted-cyberattack",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "b9fe7782c69b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 8302835213847183935,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a1e172444fd64010",
+  "ts": "2026-12-01T12:04:47+08:00",
+  "title": "亚马逊AWS发布代码缺陷检测服务Project C2",
+  "title_zh": "亚马逊AWS发布代码缺陷检测服务Project C2",
+  "body": "金十数据12月1日讯，亚马逊(AMZN.O)周一在拉斯维加斯举行的年度AWS大会上发布了一项新的代码缺陷检测服务。这是亚马逊在大会上公布的多项消息之一。大会原本聚焦云计算，如今已成为展示AI项目的平台，展出内容包括升级版计算机芯片和AI智能体服务。AWS表示，这项名为Project C2的新服务只需一条简单的提示，就能查找企业现有代码中的缺陷或错误。AWS说：“即使是代码中隐藏最深的缺陷，它也能找出来。它正在发现大语言模型找不到的问题。”AWS称，Project C2已在22个开源项目中发现约800个软件缺陷。此前，AWS已在内部测试这项服务，目前正向更多用户开放，但范围仍然有限。",
+  "summary": "亚马逊AWS发布代码缺陷检测服务Project C2，可检测现有代码中的缺陷。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "技术进步可能影响相关软件企业股价。",
+  "cluster_id": "b66b78c8d5f6",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2873908433835879552,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "32b9437e93ba4ba0",
   "ts": "2026-12-01T12:04:29+08:00",
   "title": "深圳体育产业冲刺1100亿元，35家“小巨人”数量居全国第一",
@@ -51,6 +101,31 @@
   "engine": "primary"
  },
  {
+  "id": "2688054a265a48b8",
+  "ts": "2026-12-01T12:04:25+08:00",
+  "title": "一箭三星 力箭一号运载火箭首次海上机动发射成功",
+  "title_zh": "一箭三星 力箭一号运载火箭首次海上机动发射成功",
+  "body": "中新社北京12月1日电 (记者 马帅莎 王坚)据中国商业航天公司中科宇航消息，北京时间12月1日9时49分，中国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统01组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。此次任务是力箭一号运载火箭首次成功实施海上机动发射。",
+  "summary": "中国太原卫星发射中心使用力箭一号遥十七运载火箭，成功发射天罡系统01组卫星，进入预定轨道。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740527.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3bd878c6d3ee",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 4945209982986553905,
+  "reason": "tier=80 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2284c222fd0d4487",
   "ts": "2026-12-01T12:03:24+08:00",
   "title": "理想汽车：11月新一代理想MEGA交付量超过3000辆",
@@ -63,17 +138,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "理想汽车交付量增长，可能影响相关产业链及市场预期。",
   "cluster_id": "dc2479eaea1c",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15010497582759707824,
-  "reason": "tier=55 ent=1['理想汽车'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['理想汽车'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -297,6 +373,31 @@
   "pushed": false,
   "sh": 16618824138821849931,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2f28ec9b8c39f588",
+  "ts": "2026-12-01T12:00:05+08:00",
+  "title": "中国最高法发布典型案例 涉及严惩涉老电信网络诈骗",
+  "title_zh": "中国最高法发布典型案例 涉及严惩涉老电信网络诈骗",
+  "body": "中新社北京12月1日电 (记者 张素)中国最高人民法院12月1日发布5件老年人权益保护典型案例，其中包括严惩披着“空气币”等新概念外衣的涉老电信网络诈骗。",
+  "summary": "最高法发布5件老年人权益保护典型案例，包括严惩涉老电信网络诈骗。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740525.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fd5fe041369f",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 9471822257541128302,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -13130,16 +13231,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "AI技术发展或影响相关科技公司股价。",
   "cluster_id": "485dbb85a93d",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9516570580377948495,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
