@@ -1,5 +1,80 @@
 [
  {
+  "id": "1fc697e9a4e70519",
+  "ts": "2026-12-01T20:00:13+08:00",
+  "title": "‘Tech for good’: China launches nationwide AI education campaign in schools",
+  "title_zh": "中国启动全国AI教育运动",
+  "body": "China has launched a nationwide artificial intelligence (AI) education drive for schoolchildren with the aim of fostering innovative minds. China’s Ministry of Education has unveiled a framework to boost AI literacy among primary and secondary school pupils and build an education system “geared towards the intelligent era”, according to a notice posted on the ministry’s website on Monday. The framework sets out specific training goals tailored to three distinct stages: primary, junior secondary...",
+  "summary": "中国教育部推出AI教育框架，旨在提升小学生和初中生AI素养。",
+  "url": "https://www.scmp.com/news/china/science/article/3376430/tech-good-china-launches-nationwide-ai-education-campaign-schools",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "31be15f4f9f1",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 15690465931939974614,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "268b77e7b9c0fc58",
+  "ts": "2026-12-01T20:00:02+08:00",
+  "title": "中创股份：持股5%以上股东高新投与鲁信新能源签署《股份转让协议》，拟以17.68元/股转让公司1058.82万股股份，占",
+  "title_zh": "中创股份：高新投与鲁信新能源签署股份转让协议",
+  "body": "总股本12.45%，总价款1.87亿元。转让后高新投不再持股，鲁信新能源持股12.45%，双方同受鲁信集团控制。",
+  "summary": "高新投拟以17.68元/股转让1058.82万股给鲁信新能源，鲁信新能源持股12.45%。",
+  "url": "https://wallstreetcn.com/livenews/3208656",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "鲁信新能源持股比例上升，可能影响公司治理结构。",
+  "cluster_id": "b7ea6ad650ee",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4821922671696822602,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "2e2f85c34dcd7702",
+  "ts": "2026-12-01T19:58:54+08:00",
+  "title": "法国总统马克龙表示，他正在“等待澄清”，以确认英伟达首席执行官黄仁勋是否对美国构成安全风险",
+  "title_zh": "",
+  "body": "马克龙表示，就法国而言，我认为黄仁勋不存在任何安全风险。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarsvy2979413.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dfaf1fd572e4",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18408576207180280893,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=3"
+ },
+ {
   "id": "ca2faf2bae2c59a6",
   "ts": "2026-12-01T19:58:48+08:00",
   "title": "NYMEX钯金主力合约涨超2%",
@@ -512,11 +587,12 @@
   "impact": "可能对公司业绩及股价产生影响",
   "cluster_id": "aebdfff7215f",
   "sources": [
-   "深交所公告"
+   "深交所公告",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5835998191554042181,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -856,16 +932,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "可能提振投资者信心，影响公司股价。",
   "cluster_id": "84cbee54cb7d",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1219522353257605539,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1383,17 +1460,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "公司业绩有望提升，关注订单履行风险。",
   "cluster_id": "ff77475c8052",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13906551663730235841,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -1720,6 +1798,31 @@
   "pushed": false,
   "sh": 1352554524364507876,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "5b2183becb2ea7b7",
+  "ts": "2026-12-01T19:37:12+08:00",
+  "title": "莲花控股公告，2026年11月27日、11月30日、12月1日连续三个交易日内日收盘价格涨幅偏离值累计达到20%",
+  "title_zh": "莲花控股公告，2026年11月27日、11月30日、12月1日连续三个交易日内日收盘价格涨幅偏离值累计达到20%",
+  "body": "截至2026年9月30日，公司货币资金总额10.45亿元，其中受限制货币资金4.00亿元、募集资金2.50亿元；同时公司存在较大规模对外借款，截至2026年第三季度末有息负债11.13亿元，较2025年末增长2.53亿元。公司于近期大额采购服务器，截至目前采购总金额达20.11亿元。为保障服务器采购业务，公司近期签订4.20亿元融资租赁合同，将对公司日常资金周转带来一定压力。 公司服务器设备租赁业务收入占比较小且对公司未来经营业绩的影响存在不确定性。截至2026年9月30日，公司服务器设备租赁业务实现营业收入1.16亿元，占公司营业总收入4.00%，规模占比极小。新签订服务器租赁合同尚未对公司营业收入产生重大影响，公司开展服务器设备租赁业务需要承担较多的财务费用，对于公司未来经营业绩和资金状况的影响存在不确定性。",
+  "summary": "莲花控股连续三日收盘价涨幅偏离20%，货币资金受限，对外借款增加，大额采购服务器。",
+  "url": "https://wallstreetcn.com/livenews/3208643",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "公司财务状况及服务器业务影响股价，需关注财务风险。",
+  "cluster_id": "4dd4e9a601ed",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 16196726600049271640,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -3342,17 +3445,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "可能影响远方信息和纽迈分析股价。",
   "cluster_id": "b36ff4459a3e",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17353055820399780417,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -3468,16 +3572,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6f0b044babc9",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 10610324245702217640,
-  "reason": "tier=55 ent=1['north korea'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['north korea'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -3668,17 +3773,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响公司股权结构和股价波动。",
   "cluster_id": "c687d16be665",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14044363332801545556,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -4200,6 +4306,31 @@
   "pushed": false,
   "sh": 5782771458526037075,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "43020a3f20b15311",
+  "ts": "2026-12-01T19:09:02+08:00",
+  "title": "东阳光：宜昌药业股份拟自本公告披露之日起6个月内通过上海证券交易所允许的方式（包括但不限于集中竞价交易、大宗交易等）增持",
+  "title_zh": "东阳光：宜昌药业股份拟增持A股",
+  "body": "公司A股股份，增持金额不低于5亿元人民币（含），不高于10亿元人民币。（含）",
+  "summary": "宜昌药业拟6个月内增持A股，金额5-10亿人民币。",
+  "url": "https://wallstreetcn.com/livenews/3208632",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "可能引发市场对宜昌药业股价的关注。",
+  "cluster_id": "6a4e70eecc43",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2500784192090958702,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -5238,16 +5369,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "可能引发投资者关注，需关注公司财务状况及退市风险。",
   "cluster_id": "35becd7e4131",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 13183172715033564436,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=8 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=8 pct=12 op=N spread=2 burst=3",
   "engine": "primary",
   "tries": 1
  },
