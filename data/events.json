@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "能源价格波动可能影响相关行业投资。",
   "cluster_id": "8cab34de10dd",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10785814480171846532,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -146,6 +147,32 @@
   "pushed": false,
   "sh": 86859609561009716,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5a87d621d7c4c72a",
+  "ts": "2026-12-01T14:21:17+08:00",
+  "title": "摩尔线程薛岩松：公司联合合作伙伴打造AI Token工厂 已承接头部模型厂商实际业务",
+  "title_zh": "摩尔线程薛岩松：公司联合合作伙伴打造AI Token工厂 已承接头部模型厂商实际业务",
+  "body": "【摩尔线程薛岩松：公司联合合作伙伴打造AI Token工厂 已承接头部模型厂商实际业务】摩尔线程董事会秘书及财务负责人薛岩松在业绩会上表示，TSP（词元服务商）作为专门提供相关算力及Token服务的新型服务商，既可以提供推理服务，也可以建设训练基础设施，为模型公司提供训练算力。“这一模式扩大了GPU的采购主体，使需求不再仅集中于少数大型CSP。 公司联合合作伙伴打造高品质的AI Token工厂，通过PD分离异构推理方案，探索更高效率的算力服务模式。",
+  "summary": "摩尔线程联合合作伙伴打造AI Token工厂，承接头部模型厂商业务。",
+  "url": "http://finance.eastmoney.com/a/202612013943979737.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "AI算力需求增加，相关产业链公司受益。",
+  "cluster_id": "4a2c2cb54277",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14276524686154910123,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -550,6 +577,31 @@
   "pushed": false,
   "sh": 12882105813419447000,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b53897e009b334a7",
+  "ts": "2026-12-01T14:15:00+08:00",
+  "title": "Top UK Fund Goes Defensive on AI Risks After Beating Peers",
+  "title_zh": "英国顶级基金因AI风险防御，超越同行",
+  "body": "A $2.2 billion UK equity fund that has beaten most peers this year is turning defensive for 2027, bracing for volatility fueled by concerns over the vast borrowing behind the AI buildout.",
+  "summary": "英国一22亿美元股票基金因AI扩张背后的巨额借贷担忧，转为防御性策略。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-uk-fund-goes-defensive-on-ai-risks-after-beating-peers",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "AI相关投资或受影响，需关注相关ETF表现。",
+  "cluster_id": "25e539c954f1",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7721220169861680889,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
