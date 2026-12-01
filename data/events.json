@@ -37,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "宇树科技股价波动，关注相关产业链公司动态。",
   "cluster_id": "81bf3df89b16",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7362063566214346524,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -123,6 +124,32 @@
   "pushed": false,
   "sh": 5053679409989796479,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "b97ee50b100a6634",
+  "ts": "2026-12-01T11:22:05+08:00",
+  "title": "孙宏斌瞄向新赛道：成立融创算力科技有限公司，尚无落地项目",
+  "title_zh": "孙宏斌瞄向新赛道：成立融创算力科技有限公司，尚无落地项目",
+  "body": "【孙宏斌瞄向新赛道：成立融创算力科技有限公司，尚无落地项目】12月1日记者获悉，融创中国（01918.HK）正在初步探索算力新业务，但目前尚无落地项目，该消息也获得了内部人士的确认。据了解，目前该业务仍处于较为初步的阶段，还未有实质性的业务开展，包括公司以及人员组织架构均未有具体信息。",
+  "summary": "融创中国成立算力科技公司，目前无具体落地项目。",
+  "url": "http://finance.eastmoney.com/a/202612013943921181.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "融创业务拓展可能影响相关产业链公司股价。",
+  "cluster_id": "6159617aabaa",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3544629455736337699,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
  },
  {
   "id": "70adf9d217cb75fe",
@@ -211,17 +238,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "数据管理标准提升，或影响相关企业数据应用能力。",
   "cluster_id": "60f6f3bd5e1e",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4329963514892591143,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1141,16 +1169,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "港股内房股涨势可能影响相关A股、ETF表现",
   "cluster_id": "f6b74ebf452e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1021419920274845628,
-  "reason": "tier=55 ent=1['万科'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['万科'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
