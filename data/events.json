@@ -1,5 +1,29 @@
 [
  {
+  "id": "82310d6262b07e9a",
+  "ts": "2026-12-02T00:39:53+08:00",
+  "title": "行业组织NRF表示，今年约有2.2亿人在（美国感恩节相关的）“网络购物周”期间网购",
+  "title_zh": "",
+  "body": "行业组织NRF表示，今年约有2.2亿人在（美国感恩节相关的）“网络购物周”期间网购。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3208820",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e568ca92270e",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9140675027297765229,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "f218e84910f21716",
   "ts": "2026-12-02T00:37:13+08:00",
   "title": "美国总统特朗普就英伟达干预事件表态：我们阻止了市场崩盘",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "17c988218ea1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13743374963021237512,
-  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "aa3efe454813110d",
@@ -121,6 +146,31 @@
   "pushed": false,
   "sh": 9128651034932432139,
   "reason": "tier=55 ent=4['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fe27caaa287b66fd",
+  "ts": "2026-12-02T00:35:23+08:00",
+  "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+  "title_zh": "Anthropic宣称在加密技术上取得理论突破",
+  "body": "Amid rumors that Anthropic had cracked the encryption codes that secure communications and data online, the A.I. giant announced only a “theoretical” breakthrough.",
+  "summary": "Anthropic宣布在加密技术上取得理论突破，但仅限于理论层面。",
+  "url": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "82462f1ca360",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 10329010710366486562,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "c69f2eefaf5d1adc",
@@ -284,18 +334,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "8e356caa0a75",
   "sources": [
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1073978052596398856,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "2c23faa5392e7ef6",
