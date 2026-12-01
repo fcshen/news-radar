@@ -1,5 +1,79 @@
 [
  {
+  "id": "679090cf3ec14c06",
+  "ts": "2026-12-02T02:25:42+08:00",
+  "title": "雅保申请调解以避免智利锂矿罢工",
+  "title_zh": "",
+  "body": "雅保申请调解以避免智利锂矿罢工",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e8bcc19be968",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7243583554393842310,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d7807d3eaf006aa1",
+  "ts": "2026-12-02T02:25:27+08:00",
+  "title": "英国紧急服务部门正在应对有关美国军队使用的剑桥郡皇家空军基地出现可疑包裹的报告",
+  "title_zh": "",
+  "body": "英国紧急服务部门正在应对有关美国军队使用的剑桥郡皇家空军基地出现可疑包裹的报告。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasitv2783522.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "925e514a2f6b",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17633658680708436371,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "b3f0fc83e3814f9e",
+  "ts": "2026-12-02T02:24:07+08:00",
+  "title": "雪佛龙(CVX.N)11月委内瑞拉原油出口量达到创纪录的32.5万桶/日，贸易商出口量降至30.9万桶/日",
+  "title_zh": "雪佛龙(CVX.N)11月委内瑞拉原油出口量创纪录",
+  "body": "雪佛龙(CVX.N)11月委内瑞拉原油出口量达到创纪录的32.5万桶/日，贸易商出口量降至30.9万桶/日。",
+  "summary": "雪佛龙11月委内瑞拉原油出口量达32.5万桶/日，贸易商出口量降30.9万桶/日。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "委内瑞拉原油出口增加或影响国际油价。",
+  "cluster_id": "59bdeb157eed",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17654387383713800095,
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "48dfbff5c9e1733e",
   "ts": "2026-12-02T02:23:32+08:00",
   "title": "航运数据显示，委内瑞拉11月石油出口降至96.9万桶/日，为2月以来最低月度均值",
@@ -12,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2d702ead2b11",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10448898473236246442,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "9ca9f6568ccea9f6",
@@ -258,16 +333,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "2c2d7e88df48",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11567201994340848230,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "06b1e0c228a1820a",
