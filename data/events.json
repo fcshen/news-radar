@@ -1,5 +1,31 @@
 [
  {
+  "id": "4921daafc866bfd3",
+  "ts": "2026-12-02T03:31:29+08:00",
+  "title": "桑坦德银行美国业务首席执行官莱利：包括地缘政治在内的多项因素令人对美国消费需求的持续性感到担忧",
+  "title_zh": "桑坦德银行美国业务首席执行官莱利：包括地缘政治在内的多项因素令人对美国消费需求的持续性感到担忧",
+  "body": "桑坦德银行美国业务首席执行官莱利：包括地缘政治在内的多项因素令人对美国消费需求的持续性感到担忧。",
+  "summary": "桑坦德银行美国业务首席执行官表示，地缘政治等因素令其对美国消费需求持续担忧。",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkaspzu9454287.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "美国消费需求不确定性可能影响相关出口企业业绩",
+  "cluster_id": "03105ce31321",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8056666536215486376,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "d63ad3e8fdcd97e9",
   "ts": "2026-12-02T03:30:57+08:00",
   "title": "WTI 1月原油期货收报86.41美元/桶",
@@ -12,17 +38,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "能源类ETF及期货价格可能受影响",
   "cluster_id": "f44c976a0b9d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15445842555642565443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -122,6 +149,56 @@
   "pushed": false,
   "sh": 15536962585766385973,
   "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6dab135c8d14e662",
+  "ts": "2026-12-02T03:26:48+08:00",
+  "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+  "title_zh": "Cypherpunk 与 8M 数据中心交易，将 Zcash 矿业带回本土",
+  "body": "The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate.",
+  "summary": "Cypherpunk 在田纳西建立首个全资采矿点，目标获得 Zcash 网络算力的 25%。",
+  "url": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e7f8f9f96712",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 2335183786541438336,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "37a80b58ce1d3f6d",
+  "ts": "2026-12-02T03:24:52+08:00",
+  "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+  "title_zh": "特朗普移民政策致经济放缓人口减少，CNBC Top报告称",
+  "body": "U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
+  "summary": "CNBC Top报告指出，特朗普移民政策导致美国GDP增长减少0.2个百分点。",
+  "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.4,
+  "level": "L0",
+  "impact": "可能影响美国经济及市场情绪。",
+  "cluster_id": "e363218b27ba",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 271632856340581467,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
