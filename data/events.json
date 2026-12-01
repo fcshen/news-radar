@@ -1,5 +1,31 @@
 [
  {
+  "id": "ab85a27548eadaea",
+  "ts": "2026-12-02T05:16:41+08:00",
+  "title": "美国总统特朗普特朗普：我们支持伊拉克总理阿里・扎伊迪在伊拉克全境维护国家权威、遏制伊拉克石油走私、根除腐败，并将所有武器",
+  "title_zh": "美国总统特朗普：支持伊拉克总理扎伊迪维护国家权威",
+  "body": "统一交由国家管控。我们支持扎伊迪总理建设一个团结、繁荣、强大、自主作出政治决策的伊拉克。",
+  "summary": "特朗普支持扎伊迪总理在伊拉克维护国家权威、遏制走私、根除腐败，统一管控武器。",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkaspzu9502316.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "伊拉克局势影响地区稳定，可能影响相关能源出口和地缘政治。",
+  "cluster_id": "eaaa566a47e3",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4245992740685859084,
+  "reason": "tier=55 ent=2['阿里', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a2669a53dbf36b4a",
   "ts": "2026-12-02T05:15:18+08:00",
   "title": "富时A50期指连续夜盘收涨0.04%，报13044点",
@@ -122,6 +148,31 @@
   "engine": "primary"
  },
  {
+  "id": "85db29608f0ab06f",
+  "ts": "2026-12-02T05:12:02+08:00",
+  "title": "Marvell forecasts quarterly revenue above estimates",
+  "title_zh": "Marvell 预计季度营收超预期",
+  "body": "",
+  "summary": "Marvell 预计本季度营收将超过市场预期。",
+  "url": "https://www.channelnewsasia.com/business/marvell-forecasts-quarterly-revenue-above-estimates-6597436",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "可能提振相关芯片股表现。",
+  "cluster_id": "cc7daf1c57c0",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 5128488964711176465,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5cbe236ed76a5a51",
   "ts": "2026-12-02T05:11:03+08:00",
   "title": "迈威尔科技(MRVL.O)2027财年Q3营收31.55亿美元，上年同期20.74亿美元，市场预期31.57亿美元",
@@ -134,16 +185,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "半导体行业相关ETF或个股可能受此消息影响。",
   "cluster_id": "80ae8ce4a87e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14295531744143987544,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -208,17 +260,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "81f28a965668",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16195921040880153298,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "6aa11e9147db5abb",
