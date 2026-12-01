@@ -1,5 +1,29 @@
 [
  {
+  "id": "ea616a646dc5815e",
+  "ts": "2026-12-01T13:04:05+08:00",
+  "title": "日本央行行长植田和男将于12月24日在经团联活动上发表讲话",
+  "title_zh": "",
+  "body": "日本央行行长植田和男将于12月24日在经团联活动上发表讲话。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyn9785343.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7097da41527b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 433421737580634779,
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "bb1aed38da4c5510",
   "ts": "2026-12-01T13:01:56+08:00",
   "title": "据英国《金融时报》：OpenAI投资者对其估值和现金需求的疑虑日益加深",
@@ -12,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cf23f8159bf9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 12004486163207350357,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "dbbfce1784725b31",
@@ -160,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "eb1a7e3bc907",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13943854262561690133,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "1f7029cd1abac06c",
@@ -324,6 +351,31 @@
   "pushed": false,
   "sh": 48326224437903309,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "37d10a4c40d434b3",
+  "ts": "2026-12-01T12:51:49+08:00",
+  "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+  "title_zh": "前叙利亚将军因涉2013年化学袭击被捕",
+  "body": "Bassam al-Hassan, a former Syrian major general wanted by France has been arrested.",
+  "summary": "前叙利亚将军Bassam al-Hassan因与2013年化学袭击有关，被法国逮捕。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "71004bc63103",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5841960684586962116,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -790,17 +842,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "或影响全球市场对印度经济前景的预期。",
   "cluster_id": "5ac939dcb09a",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 14993079045587774530,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
