@@ -1,5 +1,105 @@
 [
  {
+  "id": "84901d77d5b285ec",
+  "ts": "2026-12-03T02:07:01+08:00",
+  "title": "Mizuho Trust, Nasdaq to help match Japan companies with overseas investors",
+  "title_zh": "三井住友信托、纳斯达克助日本公司对接海外投资者",
+  "body": "",
+  "summary": "三井住友信托与纳斯达克合作，旨在帮助日本公司吸引海外投资者。",
+  "url": "https://asia.nikkei.com/business/finance/mizuho-trust-nasdaq-to-help-match-japan-companies-with-overseas-investors",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "可能增加日本公司股票在海外市场的流通性。",
+  "cluster_id": "86ac3e62dbfb",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 2715040233124031761,
+  "reason": "tier=80 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "32404551ad92fff5",
+  "ts": "2026-12-03T02:06:55+08:00",
+  "title": "特朗普提名的联邦通信委员会人选遭到共和党参议员蒂利斯搁置",
+  "title_zh": "",
+  "body": "特朗普提名的联邦通信委员会人选遭到共和党参议员蒂利斯搁置。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9264213.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "270fa6c102a0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1769610280157270140,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "051b33fba4c79db5",
+  "ts": "2026-12-03T02:05:47+08:00",
+  "title": "Boone：欧洲央行面临的核心挑战是让通胀率稳定在2%",
+  "title_zh": "",
+  "body": "Boone：欧洲央行面临的核心挑战是让通胀率稳定在2%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0772212.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 63.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "575aef4b266d",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4726932585484787749,
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "00bc01038130a693",
+  "ts": "2026-12-03T02:05:00+08:00",
+  "title": "MeiraGTx stock rises after EU marketing application for eye disease therapy",
+  "title_zh": "MeiraGTx 股价上涨 欧盟提交眼部疾病疗法上市申请",
+  "body": "",
+  "summary": "MeiraGTx 股价上涨，欧盟提交眼部疾病疗法上市申请。",
+  "url": "https://www.investing.com/news/stock-market-news/meiragtx-stock-rises-after-eu-marketing-application-for-eye-disease-therapy-5062243",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "医药ETF可能受提振",
+  "cluster_id": "f41f244e907d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15004850496877974611,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7bffbeb6404579b2",
   "ts": "2026-12-03T02:03:28+08:00",
   "title": "Meta Platforms(META.O)：为AI约会助手推出测验、语音对话和长期记忆功能",
@@ -37,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b615b3fbebb4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6343188005023914662,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "2d8c6e63223c187d",
@@ -122,6 +223,81 @@
   "pushed": false,
   "sh": 9784094592339032642,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "991564e5a4503562",
+  "ts": "2026-12-03T02:01:34+08:00",
+  "title": "Glass House Brands stock drops 9% amid leadership changes",
+  "title_zh": "Glass House Brands 股价因领导层变动下跌 9%",
+  "body": "",
+  "summary": "Glass House Brands 股价下跌 9%，因公司领导层变动。",
+  "url": "https://www.investing.com/news/stock-market-news/glass-house-brands-stock-drops-9-amid-leadership-changes-5062242",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能影响相关概念股表现",
+  "cluster_id": "9fcc63bd48a3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4941716153093135570,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1fef389ac7fabb6a",
+  "ts": "2026-12-03T02:01:28+08:00",
+  "title": "Vir Biotechnology officer sells $5,221 in common stock",
+  "title_zh": "Vir Biotechnology高管出售5221美元普通股",
+  "body": "",
+  "summary": "Vir Biotechnology高管出售5221美元公司普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/vir-biotechnology-officer-sells-5221-in-common-stock-93CH-5062241",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7746c464c8ae",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10563915720137963331,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "dbc6ce521115abf0",
+  "ts": "2026-12-03T02:01:19+08:00",
+  "title": "European shares end at two-week high on defence boost",
+  "title_zh": "欧洲股市收于两周高点，受国防股提振",
+  "body": "",
+  "summary": "欧洲股市收盘上涨，主要受国防股推动。",
+  "url": "https://www.investing.com/news/economy-news/european-shares-muted-after-rally-with-fed-outlook-in-focus-5060600",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "国防板块可能受提振，关注相关ETF表现。",
+  "cluster_id": "4a304006c2c5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4107928342535097604,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "bb14c8e770816d2b",
@@ -257,7 +433,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0ef7c1f713a5",
@@ -265,11 +441,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5366556304504540440,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "417413fa64d06fed",
@@ -3934,16 +4111,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "f75bc44473d5",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 4719720884184834138,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
