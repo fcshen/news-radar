@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f552cdf1aae8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15233204510693608032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f3e95c3a26e805c6",
@@ -284,18 +285,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "90f8f0da298a",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2809291579382261534,
-  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "757daf429fb417a4",
@@ -310,18 +312,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "AI领域投资增加，可能影响相关ETF表现。",
   "cluster_id": "688d90304302",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7361569301840881176,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -624,6 +627,31 @@
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
+  "id": "83b6c1fcfa2b51cf",
+  "ts": "2026-12-02T23:04:02+08:00",
+  "title": "Lula Set to Name Rui Costa as Brazil’s Mines and Energy Minister",
+  "title_zh": "卢拉将任命若昂·科斯塔为巴西矿产能源部长",
+  "body": "President Luiz Inácio Lula da Silva is set to name Rui Costa as his mines and energy chief, putting him in charge of Brazil’s push to develop its critical minerals industry.",
+  "summary": "巴西总统卢拉将任命若昂·科斯塔为矿产能源部长，负责推动关键矿产行业发展。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/lula-set-to-name-rui-costa-as-brazil-s-mines-and-energy-minister",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "巴西矿产能源政策变动可能影响相关行业投资。",
+  "cluster_id": "b78c59202157",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 857584086704770105,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a17860068efb9b59",
   "ts": "2026-12-02T23:03:00+08:00",
   "title": "中国医疗集团：应收账款账面总额1.28亿元 近期新增回款52.78万元",
@@ -773,6 +801,31 @@
   "pushed": false,
   "sh": 6546846050815865796,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=4 burst=5"
+ },
+ {
+  "id": "513b0a65cd7ed202",
+  "ts": "2026-12-02T23:02:07+08:00",
+  "title": "Fitch Says South Africa Needs Reforms to Expand Islamic Finance Sector",
+  "title_zh": "Fitch称南非需改革以扩大伊斯兰金融领域",
+  "body": "South Africa could tap Islamic finance to diversify its funding sources and deepen its markets, but weak domestic demand, limited investment products and regulatory gaps are constraining issuance, Fitch Ratings said.",
+  "summary": "Fitch表示，南非可通过伊斯兰金融多元化资金来源并深化市场，但国内需求弱、投资产品有限和监管缺口制约了发行。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/south-africa-faces-hurdles-to-islamic-finance-growth-fitch-says",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "52163e1b0359",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10805111989690403761,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4f2659ea88bd96df",
