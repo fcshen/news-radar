@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
+  "id": "01faa33ff2435faf",
+  "ts": "2026-12-03T07:52:34+08:00",
+  "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+  "title_zh": "英伟达律师Tim Teter证词与CEO黄仁勋相矛盾，Mast议员称",
+  "body": "",
+  "summary": "Nvidia律师Tim Teter在证词中与CEO黄仁勋陈述相矛盾，Mast议员指出。",
+  "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "833686701e98",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 6093290366104349923,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "30526881f1e29325",
   "ts": "2026-12-03T07:51:19+08:00",
   "title": "教育领域顶层规划出炉 12只教育股有望受益",
@@ -164,16 +189,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "可能影响美国国防政策及国际关系。",
   "cluster_id": "9104ebed61f6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12999069414339377716,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -200,6 +226,31 @@
   "pushed": false,
   "sh": 1754423108245299233,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "35184515a5951fab",
+  "ts": "2026-12-03T07:49:12+08:00",
+  "title": "Commerce Sec Lutnick says ’nothing to hide’ amid Nvidia-China scandal",
+  "title_zh": "美国商务部官员卢特尼克称在英伟达中国丑闻中‘无隐瞒’",
+  "body": "",
+  "summary": "美国商务部官员卢特尼克表示，在英伟达中国丑闻中，没有隐瞒信息。",
+  "url": "https://www.investing.com/news/stock-market-news/commerce-sec-lutnick-says-nothing-to-hide-amid-nvidiachina-scandal-5062922",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d05201a1b5a8",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1076065239336159327,
+  "reason": "tier=55 ent=2['nvidia', 'sec '] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "1151d34f7c3b628f",
@@ -375,6 +426,56 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
+  "id": "643c46708aaa26f1",
+  "ts": "2026-12-03T07:47:02+08:00",
+  "title": "Earnings call transcript: Descartes posts record Q3 2026 results as AI push gains traction",
+  "title_zh": "Descartes发布2026年第三季度财报，AI推动业绩增长",
+  "body": "",
+  "summary": "Descartes发布2026年第三季度财报，实现创纪录业绩，AI业务增长显著。",
+  "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-descartes-posts-record-q3-2026-results-as-ai-push-gains-traction-93CH-5062920",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI概念股可能受益",
+  "cluster_id": "bc520ccd9660",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5269704636691949790,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "4bf95c409c54b16a",
+  "ts": "2026-12-03T07:45:56+08:00",
+  "title": "Powerus president Brett Velicovich buys $7,625 in company stock",
+  "title_zh": "Powerus总裁Brett Velicovich购买7,625美元公司股票",
+  "body": "",
+  "summary": "Powerus总裁Brett Velicovich购买价值7,625美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/powerus-president-brett-velicovich-buys-7625-in-company-stock-93CH-5062918",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "公司高管增持可能提振市场信心。",
+  "cluster_id": "19ab010a2a1e",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9265311950232372928,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "5aa25932b310ec5b",
   "ts": "2026-12-03T07:43:55+08:00",
   "title": "日元跌破160后一度逼近162，片山皋月据报将与贝森特举行线上会谈，双方可能释放不愿容忍日元过度贬值的信号",
@@ -421,6 +522,31 @@
   "pushed": false,
   "sh": 1951612222165465266,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "567b63210445153e",
+  "ts": "2026-12-03T07:42:34+08:00",
+  "title": "American Eagle’s denim weakness clouds holiday forecast, shares slide 10%",
+  "title_zh": "美国鹰牛仔裤业务疲软，假日预期受影响，股价下跌10%",
+  "body": "",
+  "summary": "美国鹰牛仔裤业务疲软，假日预期受影响，股价下跌10%",
+  "url": "https://www.investing.com/news/stock-market-news/american-eagles-denim-weakness-clouds-holiday-forecast-shares-slide-10-5062909",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能影响相关服装行业股票表现",
+  "cluster_id": "8070c8161776",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7030618667065787665,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -523,6 +649,31 @@
   "engine": "primary"
  },
  {
+  "id": "e0bdbab908102fad",
+  "ts": "2026-12-03T07:39:31+08:00",
+  "title": "Salesforce Q3 FY27 slides: record results, AI surge, shares sink on outlook",
+  "title_zh": "Salesforce Q3 FY27：业绩创新高，AI增长，股价因展望下跌",
+  "body": "",
+  "summary": "Salesforce第三季度业绩创新高，AI业务增长，但展望不佳导致股价下跌。",
+  "url": "https://www.investing.com/news/company-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5062908",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "可能影响相关科技股表现",
+  "cluster_id": "ae59b201902e",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16835943124892711060,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "812627fbb726cf10",
   "ts": "2026-12-03T07:39:12+08:00",
   "title": "中金：展望2027年贵金属修复机会或仍待利率拐点",
@@ -599,6 +750,31 @@
   "pushed": false,
   "sh": 13932254742001826784,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "0c212d7f77247083",
+  "ts": "2026-12-03T07:37:29+08:00",
+  "title": "Honda turns to India for EV growth after scrapping US plans",
+  "title_zh": "本田取消美国计划后转向印度发展电动汽车",
+  "body": "",
+  "summary": "本田取消美国电动汽车计划，转而寻求印度市场增长。",
+  "url": "https://www.investing.com/news/stock-market-news/honda-turns-to-india-for-ev-growth-after-scrapping-us-plans-5062131",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "电动汽车行业可能受影响，关注相关产业链公司动态。",
+  "cluster_id": "35a11d2e58c7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8877585672272866500,
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -1462,16 +1638,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 58.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "可能影响英伟达股价及相关产业链公司表现。",
   "cluster_id": "417d746ac840",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13057077251524530535,
-  "reason": "tier=55 ent=2['英伟达', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['英伟达', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -3740,16 +3917,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响房地产相关板块，需关注政策对行业影响。",
   "cluster_id": "1e66d27989fb",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 7501794660776976065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
