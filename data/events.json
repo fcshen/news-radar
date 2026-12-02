@@ -1,5 +1,30 @@
 [
  {
+  "id": "fc844f1c4f76f6fe",
+  "ts": "2026-12-02T12:56:44+08:00",
+  "title": "美国总统特朗普：美国取得的卓越成就全部归功于我",
+  "title_zh": "美国总统特朗普：美国取得的卓越成就全部归功于我",
+  "body": "金十数据12月2日讯，美国总统特朗普当地时间深夜发帖：“由于关税政策，流入美国的资金比历史上任何时候都多。工厂、工业设施和企业正以前所未有的数量和速度在美国开设。一旦外国工厂投产，这些产品就不再需要缴纳关税。目前就业岗位和企业正在以前所未有的规模回流美国。我们国家的财政和就业数据创下历史最佳纪录，这一切都归功于关税，也归功于我。关税威胁本身对于美国与外国进行贸易以外领域的谈判也至关重要，例如战争与和平问题。我已经解决了8场战争，其中5场是仅仅因为提及关税就得以解决的。不要让那些愚蠢的人用荒谬的反关税言论蒙骗你们。事实就是如此，我们的国家再次受到尊重，而且受到的尊重前所未有！”",
+  "summary": "特朗普称关税政策使资金流入美国，工厂和企业回流，就业和财政数据创新高。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "关税政策可能影响全球贸易格局，需关注相关行业和公司动态。",
+  "cluster_id": "ba77b2c46066",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14915033316070827242,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "950173ea70192faa",
   "ts": "2026-12-02T12:55:04+08:00",
   "title": "当地时间12月1日，智利国防部长费尔南多·巴罗斯就涉马尔维纳斯群岛（简称马岛，英国称福克兰群岛）的航班争议作出回应，否认",
@@ -73,6 +98,31 @@
   "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=36 sev=15 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "5099d59b1f84776d",
+  "ts": "2026-12-02T12:53:28+08:00",
+  "title": "台民众盼参与载人航天 国台办表示“期待共圆梦想”",
+  "title_zh": "台民众盼参与载人航天 国台办表示“期待共圆梦想”",
+  "body": "中新社北京12月2日电 (记者 陈建新 徐雪莹)中外航天员近日联手叩问苍穹后，有台湾民众期盼参与大陆载人航天工程，国务院台办发言人朱凤莲12月2日回应，期待两岸同胞一起摘星揽月，探索浩瀚宇宙，共圆航天梦想。",
+  "summary": "台湾民众希望参与大陆载人航天，国台办表示期待两岸共圆航天梦。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741260.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 40.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a152b3568811",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 6363024306447975508,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "97368ac61f1683a3",
@@ -8994,16 +9044,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "可能影响司法程序和产权保护，间接影响市场信心。",
   "cluster_id": "dd6570c3ce1b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 8980116237041184999,
-  "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
