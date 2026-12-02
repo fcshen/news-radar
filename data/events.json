@@ -62,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "af3e885bdcc8",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 126325864160848506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=4"
  },
  {
   "id": "5e40f15fc1193adc",
@@ -97,6 +98,31 @@
   "pushed": false,
   "sh": 17301381609398532249,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "3d4f043a45208da2",
+  "ts": "2026-12-02T08:41:07+08:00",
+  "title": "社论丨让长钱不仅“拿得住”，还“值得拿”",
+  "title_zh": "社论丨让长钱不仅“拿得住”，还“值得拿”（东方财富7×24）",
+  "body": "【社论丨让长钱不仅“拿得住”，还“值得拿”】鼓励和引导中长期资金入市仅是起点，更重要的是“让这些钱留得住、敢长投”，如此才能“不断壮大中长期投资力量”，中长期资金从“资金工具”定位升级到资本市场的“生态基石”。如果只有资金进来，而考核机制、投资行为、专业能力没有同步适配，“壮大”就缺乏可持续性。",
+  "summary": "鼓励引导中长期资金入市，强调资金留驻与长期投资。",
+  "url": "http://finance.eastmoney.com/a/202612023944651739.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能提升市场长期投资信心",
+  "cluster_id": "3a849f9bc744",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2601608272015439120,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "b4a36aad3d893fa5",
@@ -162,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "环保板块可能受关注",
   "cluster_id": "549c147743d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10676038420155636454,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -919,17 +946,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7665b8fe8e82",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16729396642327621159,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -2235,16 +2263,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ec7c4edf924d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10148100375745667698,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=2 burst=4"
  },
  {
   "id": "8d25e29abce9b0af",
