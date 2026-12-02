@@ -1,5 +1,55 @@
 [
  {
+  "id": "cb8a627f1be22509",
+  "ts": "2026-12-03T06:48:20+08:00",
+  "title": "Lutnick signals he’s OK with public Senate hearing: ‘I have nothing to hide’",
+  "title_zh": "卢特尼克表示接受公开参议院听证会：'我没有什么要隐藏的'",
+  "body": "Commerce Secretary Howard Lutnick will sit for a sworn Senate interview Dec. 17 on Nvidia chip exports and potential diversion to China.",
+  "summary": "美国商务部长霍华德·卢特尼克将于12月17日接受参议院宣誓质询，涉及英伟达芯片出口及潜在转至中国。",
+  "url": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 54.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "f8393ade7273",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 38156972202573825,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "bfa156fda4137854",
+  "ts": "2026-12-03T06:46:05+08:00",
+  "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+  "title_zh": "OpenAI GPT-6.2 Astra 五小时破解英国最严黑客挑战",
+  "body": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours.",
+  "summary": "OpenAI最新模型GPT-6.2在五小时内破解了英国政府最严黑客挑战。",
+  "url": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e4501c2bcfc5",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 56084496362272995,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e8487e05915ad60f",
   "ts": "2026-12-03T06:44:16+08:00",
   "title": "主要股票指数年末定期调样在即，相关指数基金将迎来新一轮投资组合调整",
@@ -73,6 +123,30 @@
   "sh": 2815055371269642438,
   "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "f10123ded2e4383e",
+  "ts": "2026-12-03T06:41:24+08:00",
+  "title": "美国新泽西州发生枪击致多人死亡 枪手已被击毙",
+  "title_zh": "",
+  "body": "中新网12月3日电 据美媒2日报道，美国新泽西州发生枪击事件，造成1名警员和2名儿童死亡，枪手已被警方击毙。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741740.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b70428910857",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 6673370673041296771,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "0c4c37b714c48f17",
@@ -1876,6 +1950,31 @@
   "pushed": false,
   "sh": 12248374255250804574,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "755c5d10e290b936",
+  "ts": "2026-12-03T05:56:13+08:00",
+  "title": "加拿大标普/TSX综合指数收涨1.19%，报35408.14点，绝大部分时间持续高位震荡、并收于日高附近，多伦多盘初显著",
+  "title_zh": "加拿大标普/TSX综合指数收涨1.19%，报35408.14点，绝大部分时间持续高位震荡、并收于日高附近，多伦多盘初显著",
+  "body": "上涨。 加拿大股指连续六个交易日上涨，这段时期累计涨幅达到4.26%。",
+  "summary": "加拿大标普/TSX指数连续六日上涨，累计涨幅4.26%，收盘高位震荡。",
+  "url": "https://wallstreetcn.com/livenews/3209641",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "加拿大股市上涨可能影响全球风险偏好，间接影响A股及期货市场。",
+  "cluster_id": "c87c93391a3d",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1066032527612151239,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6a52172747c7c9c6",
