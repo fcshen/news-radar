@@ -1,5 +1,78 @@
 [
  {
+  "id": "52f34afc623a8c7e",
+  "ts": "2026-12-03T06:09:31+08:00",
+  "title": "美国众议院民主党领袖杰弗里斯：商务部长卢特尼克需公开回答众议院质询",
+  "title_zh": "",
+  "body": "美国众议院民主党领袖杰弗里斯：商务部长卢特尼克需公开回答众议院质询。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhr2336079.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "75c679a55b0c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6381413513083143569,
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "0fbe8ec808412644",
+  "ts": "2026-12-03T06:08:45+08:00",
+  "title": "法庭记录显示，美国联邦贸易委员会与多个州政府已向法院申请阻止工装租赁头部企业信塔斯（Cintas）收购同类企业优尼福斯特",
+  "title_zh": "",
+  "body": "（Unifirst）。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhr2335571.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6db805a07172",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10727279515163681298,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "ffe10c1161efd079",
+  "ts": "2026-12-03T06:04:48+08:00",
+  "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+  "title_zh": "CoinShares：比特币或维持在6万至9万美元区间，直至通胀缓解",
+  "body": "The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding.",
+  "summary": "CoinShares预计比特币鲸鱼买家活动将保持低迷至2027年末，资产代币化将持续扩张。",
+  "url": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "比特币价格波动可能影响相关ETF表现。",
+  "cluster_id": "5c6675815bc4",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 2242528235343591296,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "4729674b1d5ca5ff",
   "ts": "2026-12-03T06:04:33+08:00",
   "title": "金十数据整理：中东局势跟踪（12月3日）",
@@ -6370,17 +6443,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "b893903b31d5",
   "sources": [
-   "Decrypt"
+   "Decrypt",
+   "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 16793172473149466539,
-  "reason": "tier=55 ent=1['intel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['intel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "7ca834c32c871a43",
