@@ -1,5 +1,105 @@
 [
  {
+  "id": "5c32a8e065e10d68",
+  "ts": "2026-12-02T12:54:03+08:00",
+  "title": "日本政府经济财政咨询会议成员Toshihiro Nagahama：日本政府可能考虑修订与日本央行联合发表的声明，该声明承",
+  "title_zh": "",
+  "body": "诺实现摆脱通缩的目标。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e12211317f70",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14893006418144999928,
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fc55b855a2ed4824",
+  "ts": "2026-12-02T12:53:45+08:00",
+  "title": "美国总统特朗普：我已经解决了8场战争，其中5场是仅仅因为提及关税就得以解决的",
+  "title_zh": "美国总统特朗普：我已经解决了8场战争，其中5场是仅仅因为提及关税就得以解决的",
+  "body": "不要让那些愚蠢的人用荒谬的反关税言论蒙骗你们。事实就是如此，我们的国家再次受到尊重，而且受到的尊重前所未有！",
+  "summary": "特朗普称提及关税解决5场战争，称美国受尊重。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "关税政策变动可能影响全球贸易，需关注相关行业动态。",
+  "cluster_id": "eb43fe7d7079",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 6511144920235090435,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=36 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "97368ac61f1683a3",
+  "ts": "2026-12-02T12:53:16+08:00",
+  "title": "美国总统特朗普：就业岗位和企业正在以前所未有的规模回流美国",
+  "title_zh": "",
+  "body": "我们国家的财政和就业数据创下历史最佳纪录，这一切都归功于关税，也归功于我。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6c4012ada192",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3962608804930780956,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f52e28a5fd784aef",
+  "ts": "2026-12-02T12:53:04+08:00",
+  "title": "美国总统特朗普：很多国家过去都在占美国的便宜，并对美国征收极高、甚至难以承受的关税",
+  "title_zh": "美国总统特朗普：很多国家过去都在占美国的便宜，并对美国征收极高、甚至难以承受的关税",
+  "body": "多年来，美国一直被认为是由一群“愚蠢”的人管理的。全世界都在通过关税及其他手段“扼杀”我们，美国的就业岗位不断流失，整个产业都在萎缩和遭到破坏——但这一切已经结束，情况正在发生彻底逆转！",
+  "summary": "特朗普称多国曾占美国便宜，对美征收高关税。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "可能影响全球贸易政策，需关注相关行业及汇率变动。",
+  "cluster_id": "5040e3ecc7b7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 4521077012327458474,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "3a32ff8ef5d75373",
   "ts": "2026-12-02T12:52:35+08:00",
   "title": "特朗普：一旦这些领导人的企业开业，设施建成后，这些在美国制造的产品将立即不征收关税",
@@ -12,16 +112,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 79.2,
+  "score": 81.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "28c6ddd5bda2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 4531125909719991520,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "732e9231f05c24de",
+  "ts": "2026-12-02T12:52:27+08:00",
+  "title": "美国总统特朗普：由于关税政策，流入美国的资金比历史上任何时候都多",
+  "title_zh": "",
+  "body": "工厂、工业设施和企业正以前所未有的数量和速度在美国开设，因为外国企业和国家不愿支付我对它们征收的关税。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "2143e9df42d2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 1783067799871340606,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "44ae534fe179d95a",
+  "ts": "2026-12-02T12:50:22+08:00",
+  "title": "美媒：黄仁勋接受约12小时闭门质询 再次致歉",
+  "title_zh": "",
+  "body": "中新网12月2日电 据美联社报道，当地时间12月1日，英伟达首席执行官黄仁勋在美国国会山结束了一场长达约12小时的闭门质询。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-02/10741265.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ff61d6c969a0",
+  "sources": [
+   "中新网国际"
   ],
   "pushed": false,
-  "sh": 4531125909719991520,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5"
+  "sh": 16206903536094308627,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "499accde5e0ff325",
@@ -73,6 +224,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "71e85050dfa57ff4",
+  "ts": "2026-12-02T12:48:32+08:00",
+  "title": "国台办回应日媒询问“九合一”选举结果",
+  "title_zh": "国台办回应日媒询问“九合一”选举结果",
+  "body": "中新网12月2日电 12月2日，国务院台办举行例行新闻发布会。有日本记者问，四年前，台湾“九合一”选举后，国台办表示，选举结果反映了岛内主流民意。请问国台办是否认为此次“九合一”选举结果反映了岛内主流民意？",
+  "summary": "国台办在例行新闻发布会上回应日本记者关于“九合一”选举结果的提问。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741264.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 28.4,
+  "level": "L0",
+  "impact": "可能影响两岸关系，进而影响相关投资情绪。",
+  "cluster_id": "50fe50f29db1",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3082615723155492180,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f5594d10a34ec35f",
   "ts": "2026-12-02T12:48:26+08:00",
   "title": "高铁电气：明年交付高峰预计集中在下半年",
@@ -96,6 +272,31 @@
   "pushed": false,
   "sh": 14644215809332768653,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "756921c0d34f62eb",
+  "ts": "2026-12-02T12:47:00+08:00",
+  "title": "行云科技：近一月内公司采购了国产高端服务器 并合规采购交付了部分海外高端算力服务器",
+  "title_zh": "行云科技：近一月内公司采购了国产高端服务器 并合规采购交付了部分海外高端算力服务器",
+  "body": "【行云科技：近一月内公司采购了国产高端服务器 并合规采购交付了部分海外高端算力服务器】行云科技在投资者关系活动中表示，公司借助全球跨境供应链渠道优势，构建了服务器多元供应链体系，算力业务发展迅速。公司始终坚持合规经营底线，算力资源均通过合规商业渠道持续采购，当前阶段公司算力供应链保障稳定，算力相关业务有序推进。近一月内，公司采购了国产高端服务器，并合规采购交付了部分海外高端算力服务器。",
+  "summary": "行云科技近一月采购国产及海外高端服务器，合规交付部分海外算力服务器。",
+  "url": "http://finance.eastmoney.com/a/202612023945220383.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "服务器采购可能影响相关产业链公司股价。",
+  "cluster_id": "d7c61f771834",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4690020809491047722,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -275,6 +476,30 @@
   "pushed": false,
   "sh": 12283132261531643975,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "99a9d45beac17703",
+  "ts": "2026-12-02T12:42:52+08:00",
+  "title": "张耀光同志逝世",
+  "title_zh": "",
+  "body": "新华社北京12月2日电 中央办公厅秘书局原干部、原胡耀邦同志处机要秘书张耀光同志(副部长级)，因病于2026年11月25日在北京逝世，享年99岁。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741262.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7a906dd9680f",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 84473842660509716,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "db9304d8b3eb5bb3",
@@ -2149,17 +2374,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e1e7e50eb1f8",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 17480961941450335279,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
