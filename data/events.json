@@ -12905,7 +12905,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "3aabf38a614c",
@@ -12913,11 +12913,12 @@
    "同花顺7×24",
    "金十数据",
    "东方财富7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17081238870539692578,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=8 burst=5"
  },
  {
   "id": "23e1715ca6b4db79",
@@ -13129,16 +13130,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "94077dfa30ab",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 16641529548434384674,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=38 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=38 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "fd84705bc37ce056",
