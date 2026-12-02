@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "85344cfa1f53",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5619996190565204747,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "704a0028b4f32a80",
@@ -61,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "地缘政治紧张或影响相关板块表现。",
   "cluster_id": "fc6dfca7fafa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15713369046692977633,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -161,16 +164,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e6eb2582054d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 356045557594497594,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "8a1bad7bd0b630f2",
@@ -2292,6 +2296,31 @@
   "pushed": false,
   "sh": 75313866963771046,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e880618b6d08e7cb",
+  "ts": "2026-12-02T23:37:12+08:00",
+  "title": "Warren Buffett Made Investing Look Easy, Micklethwait Says",
+  "title_zh": "巴菲特投资成功秘诀解析，Micklethwait分享观点",
+  "body": "Bloomberg News Editor-in-Chief John Micklethwait joins Bloomberg Open Interest to break down why Warren Buffett was so successful and if there will ever be anyone else like him. He explains how Buffett stuck to his principles and remained very modest. (Source: Bloomberg)",
+  "summary": "彭博新闻主编Micklethwait分析巴菲特成功原因，强调其坚持原则和谦逊。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-s-secret-to-investing-success-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.8,
+  "level": "L0",
+  "impact": "可能引发投资者对投资原则和谦逊态度的思考。",
+  "cluster_id": "7a541f4773f5",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 29959520170010643,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
