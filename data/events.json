@@ -1,5 +1,30 @@
 [
  {
+  "id": "169fefea3d3df071",
+  "ts": "2026-12-03T04:09:48+08:00",
+  "title": "Nvidia’s top lawyer questioned by US Congress as Jensen Huang returns to Capitol Hill",
+  "title_zh": "英伟达CEO黄仁勋回国会，公司总法律顾问接受质询",
+  "body": "Scrutiny of Jensen Huang and Nvidia continued for a second day on Wednesday, with the company’s general counsel facing US House lawmakers as Huang returned to Capitol Hill. A day after Huang’s marathon interview, Nvidia General Counsel Tim Teter sat for a similar closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China. Huang told lawmakers on Tuesday that Teter was responsible for export-control compliance, customer due diligence and dealings...",
+  "summary": "英伟达总法律顾问Tim Teter接受美国国会质询，涉及出口控制、客户尽职调查等。",
+  "url": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "dbccfcfb624e",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 6277989803859643507,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "01cab7d8dd5b8edb",
   "ts": "2026-12-03T04:05:47+08:00",
   "title": "远程医疗平台LifeStance Health披露数据泄露事件，股价跌近10%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2614003eed42",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5121203250390953625,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1"
  },
  {
   "id": "ff029b9a9781d177",
@@ -422,6 +448,31 @@
   "pushed": false,
   "sh": 8788561867514717785,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6dd54fc8cef6c113",
+  "ts": "2026-12-03T03:52:31+08:00",
+  "title": "Citadel Securities’ Rubner Says Rout Primed Stocks for a Rebound",
+  "title_zh": "Citadel Securities：市场动荡为美股反弹做准备",
+  "body": "The speed and scale of November’s “historic unwind” has created an unusually favorable setup for US stocks heading into the final month of the year, according to Citadel Securities’ Scott Rubner.",
+  "summary": "Citadel Securities的Rubner表示，11月的“历史性平仓”速度和规模为美国股市年终最后一个月创造了异常有利的布局。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/citadel-securities-rubner-says-rout-primed-stocks-for-a-rebound",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.9,
+  "level": "L0",
+  "impact": "美股市场情绪可能影响A股及ETF表现。",
+  "cluster_id": "cd936d04a4b1",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4955685376742164122,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
