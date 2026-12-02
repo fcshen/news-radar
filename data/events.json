@@ -1,5 +1,104 @@
 [
  {
+  "id": "2d449498b524ec07",
+  "ts": "2026-12-03T04:52:05+08:00",
+  "title": "国际油价2日上涨",
+  "title_zh": "国际油价2日上涨",
+  "body": "截至当天收盘，纽约商品交易所1月交货的轻质原油期货价格上涨58美分，收于每桶86.99美元，涨幅为0.67%；2月交货的伦敦布伦特原油期货价格上涨54美分，收于每桶95.33美元，涨幅为0.57%。",
+  "summary": "纽约商品交易所轻质原油期货价格上涨，伦敦布伦特原油期货价格亦涨。",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhv0561324.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "国际油价上涨可能影响能源相关ETF及期货价格。",
+  "cluster_id": "4fd16e305091",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9896205654912609855,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ef0fdbd9bbf71255",
+  "ts": "2026-12-03T04:52:05+08:00",
+  "title": "据纽约时报：据直接了解冲突情况的美国官员称，美国和伊朗在霍尔木兹海峡的冲突已达到夏季以来的最高强度，美军遭受的损失比五角",
+  "title_zh": "",
+  "body": "大楼公布的要大。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "cd06c84f520d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6169530413049160892,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "614756dc7ac5ea0d",
+  "ts": "2026-12-03T04:51:38+08:00",
+  "title": "美国媒体：美国军方每天拦截约十几架伊朗无人机",
+  "title_zh": "",
+  "body": "美国媒体：美国军方每天拦截约十几架伊朗无人机。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhn6485755.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b0624d7a8e56",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2071729296828408583,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "7e8c46ed790889db",
+  "ts": "2026-12-03T04:51:18+08:00",
+  "title": "墨西哥驻美大使：美国与墨西哥达成一项临时贸易协议“始终存在可能”，以便美国总统特朗普总统和墨西哥总统辛鲍姆总统在二十国集",
+  "title_zh": "",
+  "body": "团峰会上签署。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhv0561106.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe04c0a329dd",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11240381029607034629,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "0bd86bc89615329e",
   "ts": "2026-12-03T04:50:07+08:00",
   "title": "墨西哥经济部长：只要美国降低232条款关税，且未来301条款关税豁免仍在讨论范围内，就有达成协议的空间",
@@ -12,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "关税变动可能影响相关行业出口，需关注相关产业链公司表现。",
   "cluster_id": "2986a0089516",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8704758097903478754,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -416,6 +516,31 @@
   ],
   "pushed": false,
   "sh": 123501550063946804,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "cd58e395aac7dc39",
+  "ts": "2026-12-03T04:39:07+08:00",
+  "title": "Colombia Seeks Tax Increases to Avoid ‘Unprecedented’ Crisis",
+  "title_zh": "哥伦比亚寻求增税避免‘前所未有’危机",
+  "body": "Colombia’s government is seeking to raise taxes on companies and middle-class workers to curb borrowing and avert a full-blown fiscal crisis.",
+  "summary": "哥伦比亚政府寻求对公司和中产阶级工人增税，以遏制借贷和避免全面财政危机。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/colombia-unveils-plan-to-raise-taxes-to-fend-off-fiscal-crisis",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响新兴市场国家投资情绪",
+  "cluster_id": "8b3668c06819",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9319678269467961858,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
