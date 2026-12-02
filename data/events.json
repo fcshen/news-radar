@@ -1,5 +1,30 @@
 [
  {
+  "id": "df8b0e17561f91fe",
+  "ts": "2026-12-03T07:42:20+08:00",
+  "title": "金十数据整理：每日科技要闻速递（12月3日）",
+  "title_zh": "金十数据整理：每日科技要闻速递（12月3日）",
+  "body": "人工智能：1. Meta接近与Crux AI达成数十亿美元芯片租赁协议，同时接近与谷歌云敲定算力协议。2. 字节跳动发布Seedance Space，并称其为全球首个沉浸视频生成模型。3. 美民主党参议员拟宣布AI构成国家紧急状态，呼吁立即采取行动。4. Perplexity：10月底至11月初，一名攻击者操控由大语言模型驱动的自主智能体对公司的基础设施发动攻击，以窃取云服务和人工智能服务的访问凭证。5. OpenAI已与AI初创公司Cowboy Labs进行洽谈，考虑进行收购。其他：1. 美国众议院情报委员会要求黄仁勋在12月9日作证。2. 我国首艘全自主巡航AI探鱼无人艇正式发布。3. 特朗普与黄仁勋或将于周五同台出席台积电工厂奠基仪式。4. 我国成功发射迪迩六号、迪迩十一号空间试验器组合体。5. 乘联分会：特斯拉11月在中国销售了85729辆中国制造的汽车。6. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。7. iPhone Duo屏幕开裂问题持续 苹果维修零部件供应告急。8. 黄仁勋惊喜现身GTC，谈及太空AI系统KyberGalax，并希望英伟达推动美国再工业化。9. 据The Information：马斯克旗下Terafab项目原计划于2027年年中启动芯片生产，但目前面临延期。",
+  "summary": "Meta与Crux AI芯片租赁协议、字节跳动发布沉浸视频生成模型、美民主党参议员提议AI国家紧急状态、Perplexity遭AI攻击、OpenAI洽谈收购Cowboy Labs、美国众议院情报委员会要求黄仁勋作证、我国首艘AI探鱼无人艇发布、特朗普与黄仁勋出席台积电奠基仪式、我国发射迪迩空间试验器、特斯拉11月中国销量、马斯克推进SpaceX与特斯拉合并、iPhone Duo屏幕问题、黄仁勋谈太空AI系统、Terafab项目延期。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "AI技术发展或影响相关产业链，需关注相关公司动态。",
+  "cluster_id": "4828c37e540a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2351671162181404501,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "7fd3ff4e2bffd576",
   "ts": "2026-12-03T07:41:55+08:00",
   "title": "美国众议院外交事务委员会主席马斯特：英伟达的执行副总裁Teter在作证时表现得极其坦率",
@@ -112,17 +137,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "科技股相关ETF和期货可能受市场盈利预期下调影响，波动可能加大。",
   "cluster_id": "9a887f128534",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15117465406591371995,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -9556,18 +9582,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e44e3aaa786b",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1533040934538986792,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "0a9cef00089d268d",
