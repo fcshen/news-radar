@@ -1,5 +1,80 @@
 [
  {
+  "id": "2f0c412df1bd8940",
+  "ts": "2026-12-03T01:51:41+08:00",
+  "title": "Russian strikes on Ukraine leave 17 dead, with Germany embassy hit",
+  "title_zh": "俄罗斯对乌克兰发动无人机和导弹袭击，造成17人死亡",
+  "body": "Russia launched drone and missile attacks on Ukraine on Wednesday that killed at least 17 people, including eight in the capital Kyiv and its suburbs, officials said. The capital’s historic centre and the German embassy were among the areas hit. Moscow has intensified its aerial bombardment of Ukraine as winter sets in, launching repeated strikes on the country’s energy network and other critical infrastructure, like major bridges. The strikes come as US-led efforts to broker a peace deal remain...",
+  "summary": "俄罗斯袭击乌克兰，造成至少17人死亡，包括首都基辅及其周边地区。",
+  "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376630/russian-strikes-ukraine-leave-17-dead-germany-embassy-hit",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 79.0,
+  "level": "L2",
+  "impact": "地缘政治紧张，可能影响全球市场情绪。",
+  "cluster_id": "545f3035983c",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 8119795309401923622,
+  "reason": "tier=80 ent=2['russia', 'ukraine'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3d054b5b86813def",
+  "ts": "2026-12-03T01:51:05+08:00",
+  "title": "LME期铜收涨92美元，报12358美元/吨",
+  "title_zh": "",
+  "body": "LME期铝收涨4美元，报2836美元/吨。 LME期锌收跌34美元，报3548美元/吨。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3209573",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "40e17939610b",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 147532338310539366,
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "d5fb52f7011c9bb4",
+  "ts": "2026-12-03T01:50:46+08:00",
+  "title": "据媒体报道，沙特军队使用战斗机、导弹和火炮对也门四个省份的部分地区进行了打击",
+  "title_zh": "",
+  "body": "据媒体报道，沙特军队使用战斗机、导弹和火炮对也门四个省份的部分地区进行了打击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsz0767121.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "110b11236bde",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5035301719961969048,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "661f31972872b2dc",
   "ts": "2026-12-03T01:48:00+08:00",
   "title": "欧洲央行管委布鲁纳迈尔：政府可能越来越倾向于施压欧洲央行",
@@ -12,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "58e6b4ae6264",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 932053181587697748,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6a16669ce3f0028d",
@@ -46,6 +122,56 @@
   "pushed": false,
   "sh": 7798184028430432422,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0dfd638465c7506b",
+  "ts": "2026-12-03T01:46:34+08:00",
+  "title": "AI chatbots, BNPL and a gadget frenzy: Inside Thanksgiving's 2026 shopping boom",
+  "title_zh": "2026年感恩节购物热潮：AI聊天机器人、分期付款和设备狂热内幕",
+  "body": "",
+  "summary": "2026年感恩节购物季，AI聊天机器人、分期付款和设备购买热潮显著。",
+  "url": "https://www.channelnewsasia.com/business/ai-chatbots-bnpl-and-gadget-frenzy-inside-thanksgivings-2026-shopping-boom-6600051",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "消费电子股可能受益，关注相关ETF表现。",
+  "cluster_id": "2db735b76dea",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 4690310105414350570,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "72303a34bc4fa406",
+  "ts": "2026-12-03T01:45:18+08:00",
+  "title": "Kalshi Blocks Sports Betting by Users Under 21 in New York",
+  "title_zh": "Kalshi禁止纽约州21岁以下用户进行体育博彩",
+  "body": "The state became the first to win a concession from the prediction market to limit sports betting for those aged 18 to 20 amid an escalating legal battle.",
+  "summary": "在法律斗争不断升级之际，该州成为首个从预测市场获得特许权，限制18至20岁人群参与体育博彩的州。",
+  "url": "https://www.nytimes.com/2026/12/02/business/kalshi-sports-betting-new-york.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6d2a20f4eab",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 1992453889526415684,
+  "reason": "与市场无关",
+  "engine": "template"
  },
  {
   "id": "fad2eeb8c2e804ed",
