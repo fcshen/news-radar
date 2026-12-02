@@ -1,5 +1,78 @@
 [
  {
+  "id": "eb9679981d9749b6",
+  "ts": "2026-12-03T01:02:00+08:00",
+  "title": "欧洲央行管委穆兰：建立真正的欧洲财政部早已迫在眉睫",
+  "title_zh": "",
+  "body": "欧洲央行管委穆兰：建立真正的欧洲财政部早已迫在眉睫。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "227623345517",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3323024760778650364,
+  "reason": "tier=55 ent=3['央行', '财政部'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "62b223264e9653d4",
+  "ts": "2026-12-03T01:00:21+08:00",
+  "title": "英镑兑美元跌0.1%，报1.3001，创2025年4月份以来新低",
+  "title_zh": "",
+  "body": "英镑兑美元跌0.1%，报1.3001，创2025年4月份以来新低。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9231830.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6088885416ae",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9253296726120416069,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5cb88e247882a4a0",
+  "ts": "2026-12-03T01:00:00+08:00",
+  "title": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
+  "title_zh": "英国央行副行长警告：伊朗战争能源冲击可能引发第二次加息",
+  "body": "The Bank of England’s deputy governor has warned that the central bank may have to raise interest rates for a second time later this month, despite the inflationary impact of the Iran war being “weaker than expected”. Sarah Breeden told a conference in London that a further move to tighten monetary policy “was in play but not assured” amid a barrage of conflicting economic data from the Middle East conflict. “The longer the energy shock lasts, the greater the inflationary pressure in the pipeline,” she…",
+  "summary": "英国央行副行长表示，尽管伊朗战争通胀影响弱于预期，但可能再次加息。",
+  "url": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 90.2,
+  "level": "L2",
+  "impact": "能源市场波动或影响相关行业股价。",
+  "cluster_id": "a6ecdd3dab2b",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 9729274659548174364,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8f28837b3d9344a8",
   "ts": "2026-12-03T00:59:04+08:00",
   "title": "法国央行行长穆兰表示支持欧盟联合举债用于项目建设",
@@ -12,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.4,
+  "score": 52.1,
   "level": "L1",
   "impact": "",
   "cluster_id": "cbe5bf960cf2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7394093363814851186,
-  "reason": "tier=55 ent=2['央行', '欧盟'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧盟'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "73e0d87cb1c24652",
@@ -36,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "外围股市上涨可能提振市场情绪。",
   "cluster_id": "2069829ba26c",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9245057778802897104,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -145,6 +220,31 @@
   "pushed": false,
   "sh": 8385642269287927037,
   "reason": "tier=80 ent=1['north korea'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3edeaf0360ca09b6",
+  "ts": "2026-12-03T00:54:05+08:00",
+  "title": "UnitedHealth Says It Will Limit Coverage Changes, Speed Payments",
+  "title_zh": "联合健康集团：将限制保险规则变更并加快医生支付",
+  "body": "UnitedHealth Group Inc. aims to limit how often it changes insurance coverage rules and speed up payments to doctors in an effort to improve its relationship with medical providers, the company’s insurance chief said Wednesday.",
+  "summary": "联合健康集团计划限制保险规则变更频率，并加快向医生支付款项。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/unitedhealth-says-it-will-limit-coverage-changes-speed-payments",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "医疗行业相关股票可能受影响",
+  "cluster_id": "b98f48dcfbfa",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10150475562696272579,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -419,6 +519,31 @@
   "pushed": false,
   "sh": 13846646908254994439,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5fc87d41a2e7dd78",
+  "ts": "2026-12-03T00:45:41+08:00",
+  "title": "Iraq’s Khor Mor Gas Field Seen Restarting in Days After Attack",
+  "title_zh": "伊拉克库尔德地区Khur Mor天然气田预计在袭击后几天重启",
+  "body": "Iraq’s Khor Mor natural gas field is expected to resume production in the coming days after a drone strike halted operations more than three weeks ago, according to an official from the country’s semi-autonomous Kurdistan region.",
+  "summary": "伊拉克Khur Mor天然气田在袭击后预计将恢复生产。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/iraq-s-khor-mor-gas-field-seen-restarting-in-days-after-attack",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "伊拉克天然气生产恢复可能影响相关能源股票和期货价格。",
+  "cluster_id": "7ed6a6deeb57",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 285847065031608353,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -5837,16 +5962,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "相关期货品种价格变动可能影响相关A股和ETF表现。",
   "cluster_id": "b2b59360996c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9558892627733308520,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=4 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=4 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
