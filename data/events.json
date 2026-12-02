@@ -38,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "cd06c84f520d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6169530413049160892,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "614756dc7ac5ea0d",
@@ -62,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b0624d7a8e56",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2071729296828408583,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "7e8c46ed790889db",
@@ -210,16 +212,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9966c7fea7a5",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8988797566703329181,
-  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "bc026917c1aa0e81",
@@ -470,6 +473,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "d2daec4b1de84e99",
+  "ts": "2026-12-03T04:42:27+08:00",
+  "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+  "title_zh": "CrowdStrike和Palo Alto：投资时机未晚，考虑3个层级",
+  "body": "Cybersecurity is needed now more than ever, and Wall Street is taking notice.",
+  "summary": "网络安全需求增加，华尔街关注CrowdStrike和Palo Alto。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "网络安全概念股可能受益",
+  "cluster_id": "5e93a2e08f83",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2596291391885531317,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1b87ca32e60d63ff",
   "ts": "2026-12-03T04:42:06+08:00",
   "title": "Dollar pinned at near 21-month high, yen consolidates in intervention territory",
@@ -542,6 +570,31 @@
   "pushed": false,
   "sh": 9319678269467961858,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2e137de44c9c515a",
+  "ts": "2026-12-03T04:37:33+08:00",
+  "title": "Rubio: Russia-Ukraine war could spread across the globe",
+  "title_zh": "Rubio：俄乌战争可能蔓延至北约领土",
+  "body": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
+  "summary": "美国国务卿马科·卢比奥警告，俄乌战争可能扩散至北约领土。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "地缘政治风险增加",
+  "cluster_id": "591abdc852e2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14430964051357975139,
+  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
