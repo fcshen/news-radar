@@ -1,5 +1,80 @@
 [
  {
+  "id": "b4d562d206429890",
+  "ts": "2026-12-02T14:48:17+08:00",
+  "title": "机构：3Q26全球前五大NAND Flash品牌商营收季增25.2%，AI需求成核心引擎",
+  "title_zh": "机构：3Q26全球前五大NAND Flash品牌商营收季增25.2%，AI需求成核心引擎",
+  "body": "根据TrendForce集邦咨询最新存储器产业研究，2026年第三季全球已上市NAND Flash厂商中，前五大厂商合计营收逾862.5亿美元，季增幅达25.2%。成长动能主要来自AI推理架构演进与Agentic AI应用普及，带动KV Cache与检索数据库对高速TLC及大容量QLC Enterprise SSD的刚性需求，AI服务器的稳健需求抵消消费性应用的下滑影响。",
+  "summary": "TrendForce：3Q26全球前五大NAND Flash厂商营收增25.2%，AI需求推动。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "NAND Flash厂商股价可能受AI需求增长影响",
+  "cluster_id": "75797b0911cd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11818219536261405802,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "476bd031152be8d4",
+  "ts": "2026-12-02T14:47:56+08:00",
+  "title": "福建省数字人民币交易金额超8700亿元",
+  "title_zh": "福建省数字人民币交易金额超8700亿元",
+  "body": "从人民银行福建省分行获悉，截至10月末，全省数字人民币累计交易金额8765.11亿元，交易规模位居全国前列。据介绍，自2022年3月福州、厦门开展数字人民币业务以来，全省数字人民币工作持续“扩面、增量、提质”。截至今年10月末，全省累计开通数字人民币支付商户门店82.78万个，开立个人钱包1405.63万个、对公钱包60.03万个。据了解，2026年末数字人民币业务将扩展至福建全省。",
+  "summary": "福建省数字人民币交易额达8765.11亿元，商户门店和个人钱包数量增加。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "数字货币推广可能影响支付行业相关公司业绩。",
+  "cluster_id": "b91dc197e8fb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7918305809803664384,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c3f3a83517351b56",
+  "ts": "2026-12-02T14:46:29+08:00",
+  "title": "Indonesia awaits clarity after Israel approves limited Gaza force mission, minister says",
+  "title_zh": "印尼等待以色列批准加沙地带有限军事行动协议详情",
+  "body": "By Stanley WidiantoJAKARTA, Dec 2 (Reuters) - Indonesia is awaiting clarity about the agreement signed by Israel's caretaker government that paves the way for the initial deployment of a multinational force to Gaza, its foreign minister told Reuters on Wednesday when asked about the status of its deployment plans.• Arrmanatha Nasir, Indonesia's foreign minister, said in a text message that Indonesia is awaiting clarity on the contents of the agreement signed by Israel",
+  "summary": "印尼外长表示，印尼等待了解以色列与多国签署的加沙地带有限军事行动协议的具体内容。",
+  "url": "https://www.al-monitor.com/originals/2026/12/indonesia-awaits-clarity-after-israel-approves-limited-gaza-force-mission",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "167cef8ceb2e",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 2748396467089886555,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "754a3f5cb8ddf614",
   "ts": "2026-12-02T14:45:33+08:00",
   "title": "天富龙：第二增长曲线方面，将把高性能新材料作为重点布局方向",
@@ -37,16 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "5c1d1bd3fafc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6053333578280268632,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "fee4b6fdb1018ee6",
@@ -371,6 +448,31 @@
   "engine": "primary"
  },
  {
+  "id": "b0e41862d24f9085",
+  "ts": "2026-12-02T14:42:18+08:00",
+  "title": "Zara owner Inditex reports strong start to peak season trading",
+  "title_zh": "Inditex 报告旺季交易强劲开局",
+  "body": "",
+  "summary": "Inditex，Zara 的母公司，报告旺季交易强劲开局。",
+  "url": "https://www.investing.com/news/stock-market-news/zara-owner-inditex-reports-strong-start-to-peak-season-trading-5060442",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "服装零售业表现可能影响相关ETF和个股表现。",
+  "cluster_id": "d510d9e105f2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2455308637818553398,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "bd886659dd16fa75",
   "ts": "2026-12-02T14:41:36+08:00",
   "title": "星展：下调万洲国际今明两年盈利预测，维持“买入”评级",
@@ -419,6 +521,56 @@
   "pushed": false,
   "sh": 2370601075714772891,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2b1cd60d1d0b13c5",
+  "ts": "2026-12-02T14:40:55+08:00",
+  "title": "花旗：从12月到明年4月韩国核心通胀率可能升至3%左右",
+  "title_zh": "花旗：12月-明年4月韩核心通胀率或升至3%",
+  "body": "【花旗：从12月到明年4月韩国核心通胀率可能升至3%左右】花旗集团经济学家Jin-Wook Kim表示，从12月到明年4月，韩国核心通胀率可能升至3%左右；核心通胀预计将保持黏性，因为高企的生产者价格正滞后传导至消费端，需求侧的通胀压力也持续存在。",
+  "summary": "花旗预计12月至明年4月韩国核心通胀率将升至3%左右。",
+  "url": "http://finance.eastmoney.com/a/202612023945284342.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "韩国通胀预期上升或影响韩资股及出口相关ETF表现。",
+  "cluster_id": "1004fc57deb7",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11707193553232974845,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4892704955de8b16",
+  "ts": "2026-12-02T14:40:49+08:00",
+  "title": "Stifel initiates Alaunos Therapeutics stock with Buy on PH pipeline potential",
+  "title_zh": "斯蒂费尔对阿拉诺斯疗法股票给予买入评级，基于其PH管线潜力",
+  "body": "",
+  "summary": "斯蒂费尔对阿拉诺斯疗法股票给予买入评级，看好其PH管线潜力。",
+  "url": "https://www.investing.com/news/analyst-ratings/stifel-initiates-alaunos-therapeutics-stock-with-buy-on-ph-pipeline-potential-93CH-5060446",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "医药ETF可能受关注，相关概念股或受提振。",
+  "cluster_id": "f987acb8e194",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9286785342339139805,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -848,6 +1000,31 @@
   "engine": "primary"
  },
  {
+  "id": "77968d51b560aaff",
+  "ts": "2026-12-02T14:35:00+08:00",
+  "title": "Cooper Companies stock rating cut by Stifel on CVI market share concerns",
+  "title_zh": "Cooper Companies 股票评级因CVI市场份额担忧被Stifel下调",
+  "body": "",
+  "summary": "Stifel下调Cooper Companies股票评级，因CVI市场份额担忧。",
+  "url": "https://www.investing.com/news/analyst-ratings/cooper-companies-stock-rating-cut-by-stifel-on-cvi-market-share-concerns-93CH-5060440",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关医疗设备ETF表现",
+  "cluster_id": "433a59e3e883",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10089501398225147969,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b6697e3c8879af96",
   "ts": "2026-12-02T14:34:48+08:00",
   "title": "中国代表：国际社会应为实现巴以持久和平采取行动",
@@ -1145,6 +1322,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "009b9328741685ca",
+  "ts": "2026-12-02T14:31:24+08:00",
+  "title": "Siemens and ALSO sign deal to target €125 bln IoT market",
+  "title_zh": "西门子与ALSO签署协议，瞄准1250亿欧元物联网市场",
+  "body": "",
+  "summary": "西门子与ALSO达成协议，共同开发物联网市场。",
+  "url": "https://www.investing.com/news/stock-market-news/siemens-and-also-sign-deal-to-target-125-bln-iot-market-93CH-5060438",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "物联网概念股可能受益",
+  "cluster_id": "242b590761ff",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 418501622188364281,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "95a09bd4bf109f89",
   "ts": "2026-12-02T14:31:17+08:00",
   "title": "近几周来，防范“美联储抗通胀决心导致经济增长脱轨、政策被迫迅速逆转”风险的押注激增",
@@ -1346,6 +1548,31 @@
   "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "1509a0a0b7c0370f",
+  "ts": "2026-12-02T14:29:01+08:00",
+  "title": "MTU Aero Engines stock rating cut by JPMorgan on GTF engine repair costs",
+  "title_zh": "MTU Aero Engines 股票评级因GTF发动机维修成本被摩根大通下调",
+  "body": "",
+  "summary": "摩根大通下调MTU Aero Engines股票评级，因GTF发动机维修成本增加。",
+  "url": "https://www.investing.com/news/analyst-ratings/mtu-aero-engines-stock-rating-cut-by-jpmorgan-on-gtf-engine-repair-costs-93CH-5060429",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "航空股可能受影响，关注相关ETF和期货表现。",
+  "cluster_id": "f3b9173cf55c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13564633348662628399,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "91cd7ecb7b4ff328",
   "ts": "2026-12-02T14:28:57+08:00",
   "title": "捷昌驱动：空心杯电机总成、机器人旋转模组已实现小批量量产",
@@ -1369,6 +1596,31 @@
   "pushed": false,
   "sh": 8075592708355572750,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cc5377a98ddf4926",
+  "ts": "2026-12-02T14:28:52+08:00",
+  "title": "Bitcoin falls below $60k as Dec recovery stalls on rate hike jitters",
+  "title_zh": "比特币跌破6万美元，12月复苏受加息担忧影响停滞",
+  "body": "",
+  "summary": "比特币价格跌破6万美元，12月复苏停滞，市场对加息担忧加剧。",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-falls-below-60k-as-dec-recovery-stalls-on-rate-hike-jitters-5060428",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "d828bb3ee592",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14798171211271509541,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
