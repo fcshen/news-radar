@@ -1,5 +1,54 @@
 [
  {
+  "id": "1c693eea8a1bd6a6",
+  "ts": "2026-12-02T19:20:14+08:00",
+  "title": "罗马尼亚央行：11月外汇储备增至609.8亿欧元",
+  "title_zh": "",
+  "body": "罗马尼亚央行：11月外汇储备增至609.8亿欧元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatvuy6896768.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "124aa40f7031",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14997013514433904639,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "b50b210ff61c9c0b",
+  "ts": "2026-12-02T19:19:21+08:00",
+  "title": "美国财政部：在“经济弃儿行动”下，财政部已对超过280个目标实施制裁，其中包括超过250名个人和30艘船只",
+  "title_zh": "",
+  "body": "美国的外国合作伙伴也采取了公开和非公开的果断行动。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "f7baec5d0456",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 16862648339235148976,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "8b1a76386a26268b",
   "ts": "2026-12-02T19:18:17+08:00",
   "title": "维斯塔斯在罗马尼亚和德国获得141兆瓦风电订单",
@@ -85,16 +134,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 48.7,
-  "level": "L0",
+  "score": 50.4,
+  "level": "L1",
   "impact": "",
   "cluster_id": "15ac2575a879",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2558405510058553477,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=3"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=3"
  },
  {
   "id": "9404436a91a63732",
@@ -10591,7 +10641,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "科技创新领域企业受益，相关板块可能受提振。",
   "cluster_id": "6300d3630329",
@@ -10599,11 +10649,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11955544805966453298,
-  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary"
  },
  {
