@@ -1,5 +1,29 @@
 [
  {
+  "id": "4e64c81699d28f80",
+  "ts": "2026-12-02T10:53:07+08:00",
+  "title": "金十图示：2026年12月02日（周三）港A科技互联网公司市值排名TOP 50一览",
+  "title_zh": "",
+  "body": "金十图示：2026年12月02日（周三）港A科技互联网公司市值排名TOP 50一览",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cab2befb5757",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4649761896754174923,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "fb526d5de5f62b67",
   "ts": "2026-12-02T10:51:26+08:00",
   "title": "银座股份：已布局即时零售等新业态 新业务尚处培育期",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司新业务发展可能影响业绩预期。",
   "cluster_id": "792e863dbbd8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4812880556193893441,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2619,16 +2644,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "锂电池板块可能受影响",
   "cluster_id": "58e8a61d014f",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12559150013550307079,
-  "reason": "tier=55 ent=2['比亚迪', '宁德时代'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['比亚迪', '宁德时代'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=8 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
