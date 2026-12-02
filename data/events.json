@@ -1,5 +1,105 @@
 [
  {
+  "id": "3319448e3fe0aed2",
+  "ts": "2026-12-03T04:36:58+08:00",
+  "title": "Honda debuts first India-made EV, planning exports to other Asian markets",
+  "title_zh": "本田推出首款印度产电动车，计划出口至其他亚洲市场",
+  "body": "",
+  "summary": "本田在印度推出首款电动车，计划出口至亚洲其他市场。",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/honda-debuts-first-india-made-ev-planning-exports-to-other-asian-markets",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "电动车出口可能影响相关产业链公司业绩。",
+  "cluster_id": "f39195c00376",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 702405413248346144,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "fef38defdb39bd1b",
+  "ts": "2026-12-03T04:36:04+08:00",
+  "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+  "title_zh": "Perplexity 阻挡了使用自身 AI 的自主黑客攻击",
+  "body": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren't as fortunate, according to its own investigation.",
+  "summary": "AI 搜索公司称其安全控制阻止了自动攻击，但两家其他公司不幸中招。",
+  "url": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6c7f5c1ef197",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 1162149485413273938,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c7a7b8212f0879cd",
+  "ts": "2026-12-03T04:35:04+08:00",
+  "title": "Expect Pause In New Data Center Builds: Grippi",
+  "title_zh": "Evercore Kristy Grippi 讨论数据中心建设暂停：Bloomberg Markets",
+  "body": "Kristy Grippi, head of equity capital markets at Evercore, joins Dani Burger on “Bloomberg Deals.” They discuss the massive IPOs in 2026, the pipeline for 2027, and industrials. (Source: Bloomberg)",
+  "summary": "Evercore Kristy Grippi 在 Bloomberg Deals 讨论数据中心建设暂停。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-02/expect-pause-in-new-data-center-builds-grippi-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a2f3ba84b23c",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3186038352709696076,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d3f19184fe3904c5",
+  "ts": "2026-12-03T04:34:32+08:00",
+  "title": "亚马逊：西雅图港卫星工厂预计于2028年投入运营",
+  "title_zh": "",
+  "body": "亚马逊：西雅图港卫星工厂预计于2028年投入运营。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhs9058124.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 18.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "197bdb2d1097",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1677527041721036425,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
+ },
+ {
   "id": "23ff6bc30053e917",
   "ts": "2026-12-03T04:33:14+08:00",
   "title": "亚马逊：亚马逊将在普吉特海湾地区投资近20亿美元，支持超过1400个工作岗位",
@@ -12,16 +112,45 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1a95bff6523f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16276765185624033880,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1"
+ },
+ {
+  "id": "e50c9a81d6e67b4c",
+  "ts": "2026-12-03T04:33:00+08:00",
+  "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+  "title_zh": "Nvidia CEO 黄仁勋面临周四参议院公开质询",
+  "body": "Rules around access to advanced U.S. chips have been debated for years, and Huang’s testimony could drive momentum to implement more, experts say.",
+  "summary": "美国先进芯片访问规则长期争议，黄仁勋证词可能推动实施更多规定。",
+  "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 67.0,
+  "level": "L1",
+  "impact": "芯片行业政策变动可能影响相关A股、ETF及期货表现。",
+  "cluster_id": "97a8af29e176",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 6701765697540672749,
+  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "752984b1bf049338",
@@ -47,6 +176,31 @@
   "pushed": false,
   "sh": 8635111284782311832,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "5fa7ec0df1b7ae86",
+  "ts": "2026-12-03T04:31:03+08:00",
+  "title": "Virtu Scraps Sale of Brokerage Unit After Weighing Offers From PE Banks",
+  "title_zh": "Virtu Financial 取消经纪业务出售计划",
+  "body": "Virtu Financial Inc. has opted against offloading its agency brokerage arm, Virtu Execution Services, following a sale process conducted by Morgan Stanley, according to people with knowledge of the situation.",
+  "summary": "Virtu Financial决定不出售其经纪业务Virtu Execution Services。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/virtu-scraps-sale-of-brokerage-unit-after-weighing-offers-from-pe-banks",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c9b29fc5566b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16370034905969139293,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "8293fa5f0dd4fad4",
@@ -150,6 +304,31 @@
   "engine": "primary"
  },
  {
+  "id": "71949d952468e0e4",
+  "ts": "2026-12-03T04:25:21+08:00",
+  "title": "Suspected arson attacks gut two mosques in Texas",
+  "title_zh": "德克萨斯州两座清真寺疑似纵火被毁",
+  "body": "An official from one of the mosques estimated more than $1m in damage had been done.",
+  "summary": "德克萨斯州两座清真寺发生纵火，造成超过100万美元损失。",
+  "url": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5bfa0aa97163",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4196413280868641684,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8249333b10facf1c",
   "ts": "2026-12-03T04:25:19+08:00",
   "title": "哥伦比亚拟逐步取消柴油价格补贴",
@@ -247,6 +426,31 @@
   "pushed": false,
   "sh": 17496273953609255544,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b32a9a67fb6ef8c4",
+  "ts": "2026-12-03T04:21:50+08:00",
+  "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
+  "title_zh": "基辅市长警告：俄罗斯转向攻击乌克兰城市",
+  "body": "Kyiv Mayor Vitali Klitschko says Russia is trying to destroy Ukraine from within.",
+  "summary": "基辅市长 Klitschko 称俄罗斯试图从内部摧毁乌克兰。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 86.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "63ab09f2f047",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3055714910371368096,
+  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=2 conv=0 combo=37 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -733,16 +937,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.0,
+  "score": 58.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "dbccfcfb624e",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 6277989803859643507,
-  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -843,6 +1048,31 @@
   "pushed": false,
   "sh": 9322948761181733722,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "31b2817bb261bf03",
+  "ts": "2026-12-03T04:01:47+08:00",
+  "title": "The coffee culture bringing people together in eastern Sudan",
+  "title_zh": "东苏丹咖啡文化聚人心",
+  "body": "In eastern Sudan, ‘jabana’ coffee is a tradition that brings people together, including those displaced by war.",
+  "summary": "东苏丹‘贾巴纳’咖啡传统，吸引包括战争流离失所者在内的民众聚集。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "55a68fdeae1c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1436999861703099010,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -7644,16 +7874,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 61.0,
+  "score": 63.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "e68355afe5e7",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 4314825632995126021,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
