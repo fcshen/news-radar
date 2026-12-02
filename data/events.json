@@ -1,5 +1,29 @@
 [
  {
+  "id": "8f28837b3d9344a8",
+  "ts": "2026-12-03T00:59:04+08:00",
+  "title": "法国央行行长穆兰表示支持欧盟联合举债用于项目建设",
+  "title_zh": "",
+  "body": "法国央行行长穆兰表示支持欧盟联合举债用于项目建设。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaunsw9231156.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 50.4,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "cbe5bf960cf2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7394093363814851186,
+  "reason": "tier=55 ent=2['央行', '欧盟'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "73e0d87cb1c24652",
   "ts": "2026-12-03T00:57:11+08:00",
   "title": "欧洲主要股指集体收涨 德国DAX30指数涨1%",
@@ -48,6 +72,30 @@
   "sh": 12293494226616779579,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "de3d135560eda8b7",
+  "ts": "2026-12-03T00:56:44+08:00",
+  "title": "英镑兑美元GBP/USD失守1.30，日内跌幅0.12%",
+  "title_zh": "",
+  "body": "英镑兑美元GBP/USD失守1.30，日内跌幅0.12%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2ac0364c9c7a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4632933751161438473,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "bc5ca4c3f7b8a8db",
@@ -335,16 +383,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 59.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1ac55783e4da",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15008530029686733914,
-  "reason": "tier=55 ent=2['美联储', '委内瑞拉'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['美联储', '委内瑞拉'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "8cae5fca5152c9c6",
@@ -908,16 +958,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
+  "score": 50.0,
+  "level": "L1",
   "impact": "",
   "cluster_id": "529912198ddf",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 9405300043110979675,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2898,6 +2949,31 @@
   "pushed": false,
   "sh": 9259551717195610112,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a605618a2f79c66c",
+  "ts": "2026-12-02T23:59:58+08:00",
+  "title": "马斯克的Terafab被传“进度赶不上雄心” 或需英特尔工厂救急代工",
+  "title_zh": "马斯克的Terafab被传“进度赶不上雄心” 或需英特尔工厂救急代工",
+  "body": "【马斯克的Terafab被传“进度赶不上雄心” 或需英特尔工厂救急代工】据当地媒体周三援引知情人士报道，马斯克推动打造世界最大芯片厂Terafab的进度已经出现延误迹象。特斯拉最近也与合作伙伴英特尔进行了谈判，涉及由英特尔的工厂来生产特斯拉AI芯片。",
+  "summary": "马斯克Terafab项目进度延误，特斯拉与英特尔谈判代工AI芯片。",
+  "url": "http://finance.eastmoney.com/a/202612023945797386.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "芯片行业动态或影响相关公司股价。",
+  "cluster_id": "13b3e353ada8",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7797333555658752488,
+  "reason": "tier=55 ent=1['英特尔'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
