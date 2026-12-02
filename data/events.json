@@ -1,5 +1,30 @@
 [
  {
+  "id": "48c061a1ecfdcd3a",
+  "ts": "2026-12-03T02:17:48+08:00",
+  "title": "California Judge Likely to Rule Against Tesla in Racism Case",
+  "title_zh": "加州法官可能判定特斯拉歧视案胜诉",
+  "body": "A judge indicated he was likely to find that the company tolerated abusive behavior and discrimination at its factory in the San Francisco Bay Area.",
+  "summary": "加州法官可能判定特斯拉在其旧金山湾区工厂容忍歧视行为。",
+  "url": "https://www.nytimes.com/2026/12/02/business/tesla-california-racism-verdict.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "87902e739e12",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 1451718234841549192,
+  "reason": "tier=80 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b593d0aa731357a2",
   "ts": "2026-12-03T02:17:44+08:00",
   "title": "美联储在固定利率逆回购操作中总计接纳了17个对手方的8.76亿美元",
@@ -85,17 +110,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 85.2,
+  "score": 87.2,
   "level": "L2",
   "impact": "美债融资成本上升可能影响全球金融市场，需关注其对A股、ETF及期货市场的影响。",
   "cluster_id": "9ae3ce9da0d4",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 17200606829502342699,
-  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
