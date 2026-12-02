@@ -1,5 +1,103 @@
 [
  {
+  "id": "c84d1d0c2c6ae1ac",
+  "ts": "2026-12-02T23:50:58+08:00",
+  "title": "北约秘书长：必须正视现实，我们正面临俄方愈发危险的行动，例如侵犯领空",
+  "title_zh": "",
+  "body": "北约秘书长：必须正视现实，我们正面临俄方愈发危险的行动，例如侵犯领空。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkauhku6775178.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "85ab01ac954d",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4839336103515590767,
+  "reason": "tier=55 ent=1['北约'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "0ea13b4f3aac50df",
+  "ts": "2026-12-02T23:50:27+08:00",
+  "title": "Citadel战术交易基金11月上涨2.3%，今年以来累计收益率达到29.9%",
+  "title_zh": "",
+  "body": "股票基金11月上涨3%；Wellington Fund上涨0.1%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f57a64b64ea8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14310181011320612535,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "944f7ccf642c2157",
+  "ts": "2026-12-02T23:49:33+08:00",
+  "title": "美国能源信息署（EIA）：美国墨西哥湾沿岸炼厂开工率最新一周升至历史新高",
+  "title_zh": "",
+  "body": "美国能源信息署（EIA）：美国墨西哥湾沿岸炼厂开工率最新一周升至历史新高。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6bb2ff18caa6",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1208118407961567761,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a0d73ca676a3be24",
+  "ts": "2026-12-02T23:49:14+08:00",
+  "title": "英伟达首席执行官表示，美国有机会将制造业回流",
+  "title_zh": "",
+  "body": "英伟达首席执行官表示，美国有机会将制造业回流。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkauhmc0850203.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.5,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d535a509291c",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4393554536220676440,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
   "id": "3854ad8de7085da9",
   "ts": "2026-12-02T23:49:04+08:00",
   "title": "俄罗斯总统普京正在莫斯科与亚美尼亚总理帕希尼扬举行会晤",
@@ -36,17 +134,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "日元贬值可能影响出口企业，需关注相关ETF表现。",
   "cluster_id": "90f2776ccaf2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9853825218596289760,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "d99bc1d5ad35eb77",
@@ -170,6 +270,31 @@
   "pushed": false,
   "sh": 16810748664223134719,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "9f3e3de88694ef44",
+  "ts": "2026-12-02T23:45:23+08:00",
+  "title": "高盛资管称2027年投资风险资产门槛提高 青睐短期美英国债",
+  "title_zh": "高盛资管称2027年投资风险资产门槛提高 青睐短期美英国债",
+  "body": "【高盛资管称2027年投资风险资产门槛提高 青睐短期美英国债】高盛资产管理认为，2027年华尔街承担风险的门槛将进一步提高。现金和政府债券所能提供的回报，抬高了投资者对AI、私募市场等领域的回报要求。",
+  "summary": "高盛资管预计2027年风险资产门槛提升，看好短期美英国债。",
+  "url": "http://bond.eastmoney.com/a/202612023945788662.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能提高A股市场对风险资产的预期回报要求。",
+  "cluster_id": "a01fae9f1fd5",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9738893740294333378,
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5f97b3468ed8527b",
@@ -14893,17 +15018,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 46.0,
+  "score": 48.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "386db514b5f5",
   "sources": [
    "BBC Business",
-   "Financial Times"
+   "Financial Times",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 1329001763108641947,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
