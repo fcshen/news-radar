@@ -1,5 +1,30 @@
 [
  {
+  "id": "0019ecfab5eb1ee2",
+  "ts": "2026-12-03T01:06:03+08:00",
+  "title": "Bitcoin Slips Below $60K as Extreme Fear Persists and Fed Rate Hike Looms",
+  "title_zh": "比特币跌破6万美元，极端恐慌持续，美联储加息临近",
+  "body": "Bitcoin slipped below $60,000 as Treasury yields climbed above 5%, while onchain data suggests that investors may be approaching capitulation without a clear sign of a sustained recovery just yet.",
+  "summary": "比特币价格跌破6万美元，美债收益率上升，链上数据暗示投资者可能接近崩溃，但无持续复苏迹象。",
+  "url": "https://decrypt.co/384419/bitcoin-price-slips-extreme-fear-persists-fed-rate-hike-looms",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.2,
+  "level": "L2",
+  "impact": "可能影响加密货币市场情绪",
+  "cluster_id": "ea823dd08136",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 16239264832138800877,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "eb9679981d9749b6",
   "ts": "2026-12-03T01:02:00+08:00",
   "title": "欧洲央行管委穆兰：建立真正的欧洲财政部早已迫在眉睫",
@@ -347,6 +372,31 @@
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
+  "id": "3b893bf59088a8ee",
+  "ts": "2026-12-03T00:51:44+08:00",
+  "title": "Corn and Wheat Gain as New Month Draws Investors to Commodities",
+  "title_zh": "Bloomberg Markets：玉米和大麦价格上涨，新月份吸引投资者进入大宗商品",
+  "body": "Corn and wheat ticked higher in Chicago on signals that crop supplies are set to tighten, and as the fresh month brought investors into many commodities.",
+  "summary": "芝加哥玉米和大麦价格上涨，因作物供应紧张信号，新月份吸引投资者进入大宗商品市场。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/corn-and-wheat-gain-as-new-month-draws-investors-to-commodities",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "农产品价格波动可能影响相关ETF和期货价格。",
+  "cluster_id": "b7ae986968b9",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15563422256029356413,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2e0a5ec7656ca624",
   "ts": "2026-12-03T00:50:42+08:00",
   "title": "调查显示，美国能源信息署（EIA）将于周四发布的库存数据显示，上周美国天然气库存预计减少230亿立方英尺",
@@ -483,18 +533,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1ac55783e4da",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15008530029686733914,
-  "reason": "tier=55 ent=2['美联储', '委内瑞拉'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['美联储', '委内瑞拉'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "8cae5fca5152c9c6",
@@ -519,6 +570,31 @@
   "pushed": false,
   "sh": 13846646908254994439,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8830a538a30f6224",
+  "ts": "2026-12-03T00:46:45+08:00",
+  "title": "Russian Gasoline Prices Jump Most in 3 Months as Refineries Hit",
+  "title_zh": "俄罗斯汽油价格三连涨，炼油厂遭乌克兰袭击",
+  "body": "Russia’s gasoline prices at the pump registered the steepest weekly increase in three months, with Ukrainian attacks on refineries forcing filling stations across the country to return to rationing.",
+  "summary": "俄罗斯汽油价格单周上涨幅度为三个月最高，炼油厂遭乌克兰袭击，加油站实施配给。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/russian-gasoline-prices-jump-most-in-3-months-as-refineries-hit",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "俄油价格波动可能影响相关能源股及期货价格。",
+  "cluster_id": "3312fdd3b8d9",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 17506453773965126380,
+  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
