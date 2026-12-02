@@ -1,5 +1,55 @@
 [
  {
+  "id": "30b39996a756a0fb",
+  "ts": "2026-12-03T03:18:03+08:00",
+  "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+  "title_zh": "Bernie Sanders 称 AI 为‘国家紧急情况’，要求禁止超级智能",
+  "body": "The Vermont senator wants to halt advanced AI development and permanently outlaw superintelligence, as some of the industry's biggest names acknowledge the risks of building machines smarter than humans.",
+  "summary": "美国参议员桑德斯呼吁暂停高级AI发展，永久禁止超级智能。",
+  "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "b893903b31d5",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 16793172473149466539,
+  "reason": "tier=55 ent=1['intel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6575e0c28a7faf7d",
+  "ts": "2026-12-03T03:16:52+08:00",
+  "title": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门",
+  "title_zh": "据福克斯新闻：众议院议长约翰逊表示，共和党人正准备于下周提出一项新的国会股票交易禁令法案，该法案还将适用于行政和司法部门",
+  "body": "——此前的法案因力度不够且未涵盖政府其他部门，遭到两党反对。约翰逊表示，在将新法案提交全院表决前，他需要先与议员们讨论其中的条款。当被问及是否认为特朗普总统会签署一项涵盖行政部门的法案，他回答“会”。",
+  "summary": "众议院议长约翰逊称共和党将提出新的股票交易禁令法案，涵盖行政部门。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "可能引发市场对监管政策变化的关注。",
+  "cluster_id": "3084fa7789d9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3861883906995929572,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "22bfa9134220dafb",
   "ts": "2026-12-03T03:16:30+08:00",
   "title": "消息人士称，埃克森美孚在签署谅解备忘录后考察委内瑞拉大型重油项目",
@@ -12,17 +62,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b4f7d35c677d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7063902649139757474,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "08baebec7ad6de83",
+  "ts": "2026-12-03T03:15:34+08:00",
+  "title": "Warren Buffett Didn’t Need His Name on a Building",
+  "title_zh": "沃伦·巴菲特：无需以建筑纪念自己",
+  "body": "He was one of the most munificent donors, but believed that you could give away your money without having to build a monument to yourself.",
+  "summary": "沃伦·巴菲特是慷慨捐赠者，但认为捐赠金钱无需建立个人纪念碑。",
+  "url": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "777be5332d28",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 12204833072880681000,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "62133a91d9610c5f",
@@ -111,17 +187,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "92a9a72b6e25",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5730884471904616738,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "ee8dda0b84a6d436",
