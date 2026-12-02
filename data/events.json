@@ -1,5 +1,30 @@
 [
  {
+  "id": "275c3f48e8fe51d6",
+  "ts": "2026-12-03T00:06:01+08:00",
+  "title": "Pakistan plans to send first cargo train to Russia in January",
+  "title_zh": "巴基斯坦计划1月向俄罗斯发送首列货运列车",
+  "body": "",
+  "summary": "巴基斯坦计划于1月向俄罗斯发送首列货运列车。",
+  "url": "https://asia.nikkei.com/politics/international-relations/pakistan-plans-to-send-first-cargo-train-to-russia-in-january",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "934b9084d7d2",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 87487317714274644,
+  "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "fab450b776630a36",
   "ts": "2026-12-03T00:03:04+08:00",
   "title": "俄罗斯年初至今消费者价格在11月30日当周上涨6.92%",
@@ -157,16 +182,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3013d50f1463",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16496296365206429574,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "4a810add7327c849",
@@ -181,16 +207,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "da13cbdc82b4",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 935541947529700275,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6c4755a13495a297",
@@ -255,16 +282,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "46b7532e8669",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5853904459824227602,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "e91b0198954a2584",
@@ -4088,7 +4116,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 55.5,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4a9ffa2559f1",
@@ -4096,11 +4124,12 @@
    "金十数据",
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6546846050815865796,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=6 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=8 burst=5"
  },
  {
   "id": "513b0a65cd7ed202",
