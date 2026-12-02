@@ -1,5 +1,29 @@
 [
  {
+  "id": "bf0cbef6ee0b19b9",
+  "ts": "2026-12-03T06:18:51+08:00",
+  "title": "美国众议院情报常设特别委员会主席要求英伟达首席执行官黄仁勋出席保密听证会",
+  "title_zh": "",
+  "body": "美国众议院情报常设特别委员会主席要求英伟达首席执行官黄仁勋出席保密听证会。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkauxhr2341464.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "07145c2f7075",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6366522886924335097,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "64c216d167ccb5ca",
   "ts": "2026-12-03T06:18:17+08:00",
   "title": "国际长线资本增配中国资产 聚焦AI与先进制造",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "外资增配可能提振相关板块表现。",
   "cluster_id": "c8f3c30d54bf",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5862316657769463390,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -637,11 +662,12 @@
   "cluster_id": "9d078245dbf6",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9401573723279394353,
-  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -5540,16 +5566,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "私募加仓可能带动市场情绪，需关注市场流动性变化。",
   "cluster_id": "92aa614e4579",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11742279996257973564,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
