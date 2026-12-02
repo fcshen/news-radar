@@ -1,5 +1,29 @@
 [
  {
+  "id": "d5224abc9d7aceab",
+  "ts": "2026-12-02T08:38:24+08:00",
+  "title": "韩国将在不增发韩国国债的情况下，将2027年预算净增4.1万亿韩元",
+  "title_zh": "",
+  "body": "韩国将在不增发韩国国债的情况下，将2027年预算净增4.1万亿韩元。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0be8d06b6422",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 605187099086584219,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "1016fc0773234db1",
   "ts": "2026-12-02T08:35:59+08:00",
   "title": "1. 据Mysteel，卫星数据显示，2026年11月23日-11月29日期间，澳大利亚、巴西七个主要港口铁矿石库存总量",
@@ -37,17 +61,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 21.5,
+  "score": 23.2,
   "level": "L0",
   "impact": "稀土相关股票和期货可能受益于供需缺口扩大。",
   "cluster_id": "6556852f621b",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9678798821791958401,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "5df5cec4f42fe208",
+  "ts": "2026-12-02T08:34:00+08:00",
+  "title": "盛松成：科技和消费是我国经济发展的主要方向",
+  "title_zh": "盛松成：科技和消费是我国经济发展的主要方向",
+  "body": "【盛松成：科技和消费是我国经济发展的主要方向】中国首席经济学家论坛研究院院长、中欧陆家嘴国际金融研究院高级学术顾问盛松成以《科技和消费是我国经济发展的主要方向》为题发表主题演讲。盛松成指出，“十五五”时期仍须坚持以经济建设为中心，以高质量发展为主题，推动经济实现质的有效提升和量的合理增长；科技与消费是两大关键方向，要以高质量发展的确定性应对各种不确定性，推动科技创新和产业创新深度融合，更好发挥超大规模市场优势、促进投资消费良性循环。",
+  "summary": "盛松成强调科技和消费为我国经济发展关键方向。",
+  "url": "http://finance.eastmoney.com/a/202612013944390824.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "科技股和消费相关板块可能受益。",
+  "cluster_id": "842f7d964890",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3482701975993260547,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -349,6 +399,31 @@
   "pushed": false,
   "sh": 2365519060989424459,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+ },
+ {
+  "id": "9b5500de2219c911",
+  "ts": "2026-12-02T08:28:59+08:00",
+  "title": "Mercado Pago Secures Approval for Banking License in Argentina",
+  "title_zh": "Mercado Pago 获阿根廷央行数字银行牌照批准",
+  "body": "Mercado Pago, the fintech arm of MercadoLibre Inc., received final approval for a banking license from Argentina’s central bank, allowing it to operate as a digital bank in the country, according to a company statement on Tuesday.",
+  "summary": "Mercado Pago，MercadoLibre 旗下金融科技公司，获阿根廷央行批准数字银行牌照。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-02/mercado-pago-secures-approval-for-banking-license-in-argentina",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "06583fc210bb",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 8311230112659344076,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "7ea745026a24ff97",
@@ -3897,16 +3972,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "132a3062f830",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9247578885009211469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "fe17ced8c68a7c95",
@@ -8373,18 +8449,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "科技股表现或受提振",
   "cluster_id": "abaa61ade52f",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15189661544266650080,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -8450,18 +8527,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "黄金价格波动可能影响相关ETF和期货产品表现",
   "cluster_id": "a8de7dbefaeb",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5795943005510550520,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
