@@ -1,5 +1,30 @@
 [
  {
+  "id": "8d8907db0b7b577a",
+  "ts": "2026-12-04T06:24:06+08:00",
+  "title": "黑客利用AI入侵DoorDash窃取用户信息",
+  "title_zh": "黑客利用AI入侵DoorDash窃取用户信息",
+  "body": "金十数据12月4日讯，据加拿大广播公司报道，外卖配送平台DoorDash(DASH.N)表示，近期发生的一起网络安全事件导致部分客户个人信息遭到未经授权的访问，包括电话号码、电子邮箱地址和配送地址。DoorDash在发给客户的电子邮件中表示：“我们于11月发现，未经授权的人员利用人工智能工具获取了用户信息。我们随即展开调查，关闭了未经授权的访问渠道，并迅速修补了受影响的系统。”DoorDash称，攻击者于10月22日至11月25日期间从公司系统中窃取了相关信息。不过，公司强调，政府签发的身份证件信息、银行账户、信用卡信息及用户密码均未受到影响。",
+  "summary": "DoorDash发生网络安全事件，部分用户信息被窃取。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "可能影响DoorDash股价及消费者信心。",
+  "cluster_id": "83996529dc58",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1878336037065081402,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b142462ba1936756",
   "ts": "2026-12-04T06:20:48+08:00",
   "title": "年内证券从业者违规炒股监管函达30份",
@@ -500688,29 +500713,5 @@
   "pushed": false,
   "sh": 13420177270354779808,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "c8f56a4f81fdef39",
-  "ts": "2026-11-25T20:02:34+08:00",
-  "title": "白宫：梅拉尼娅·特朗普在俄乌冲突期间促成另外九名儿童与家人团聚",
-  "title_zh": "",
-  "body": "白宫：梅拉尼娅·特朗普在俄乌冲突期间促成另外九名儿童与家人团聚。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyeha8523848.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "52af95163081",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 6562619273577040236,
-  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
