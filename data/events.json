@@ -1,5 +1,78 @@
 [
  {
+  "id": "b723baaa529b73f6",
+  "ts": "2026-12-04T00:47:36+08:00",
+  "title": "外交部：日方应立即停止一切侵权挑衅举动",
+  "title_zh": "外交部：日方应立即停止一切侵权挑衅举动",
+  "body": "新华社北京12月3日电(记者曹嘉玥、王慧慧)外交部发言人毛宁3日在例行记者会上答问时表示，针对近期日方在海空领域的侵权挑衅行为，中方已经提出交涉，日方对此是清楚的。日方应当深刻反思纠错，立即停止一切侵权挑衅举动。",
+  "summary": "外交部发言人表示，中方已就日方侵权挑衅行为提出交涉，要求日方停止。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7c90393579a6",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 696398230025916463,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4ecd02d124ae2619",
+  "ts": "2026-12-04T00:46:57+08:00",
+  "title": "英伟达CEO黄仁勋：并不认为自己是英伟达(NVDA.O)CEO这一职位上不可替代的人选",
+  "title_zh": "",
+  "body": "英伟达CEO黄仁勋：并不认为自己是英伟达(NVDA.O)CEO这一职位上不可替代的人选。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e963c414c1ae",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1517851018060388539,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "68133e387b139a31",
+  "ts": "2026-12-04T00:46:34+08:00",
+  "title": "巴基斯坦央行：仍致力于确保联合银行采取一切必要措施解决相关问题",
+  "title_zh": "",
+  "body": "巴基斯坦央行：仍致力于确保联合银行采取一切必要措施解决相关问题。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7682dcc4c4b0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12547339992695831545,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "571dee60e58c147a",
   "ts": "2026-12-04T00:46:14+08:00",
   "title": "巴基斯坦央行：FinCEN拟议措施仅涉及UBL阿联酋分行运营，不影响该行国内银行业务",
@@ -36,16 +109,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "a3c398716950",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 16886531638971446240,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ada91f36fb1dfd42",
@@ -109,18 +183,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "中东海域安全风险上升，或影响油轮运输及能源市场。",
   "cluster_id": "0eb8098f6458",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6094218219936145797,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -1047,6 +1122,31 @@
   "pushed": false,
   "sh": 11611640876390966937,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "cfc60fdc202b5ab1",
+  "ts": "2026-12-04T00:27:23+08:00",
+  "title": "Warren Buffett Biographer Recounts Billionaire’s Humble Moments",
+  "title_zh": "沃伦·巴菲特传记作者回忆其谦逊时刻",
+  "body": "At Warren Buffett’s go-to steakhouse, Gorat’s, he once introduced his biographer to a woman whose husband, an early Berkshire Hathaway Inc. investor, had died of cancer.",
+  "summary": "巴菲特向传记作者介绍了一位已故早期伯克希尔哈撒韦投资者之妻。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/warren-buffett-biographer-recounts-billionaire-s-humble-moments",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "823d501f6d3f",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9228138175008200787,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "76a45423662f6ad5",
@@ -500181,103 +500281,5 @@
   "pushed": false,
   "sh": 1454097284896196896,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "e006ef290b919dc4",
-  "ts": "2026-11-25T16:55:40+08:00",
-  "title": "2连板百傲化学：首次回购股份99.5万股",
-  "title_zh": "",
-  "body": "金十数据11月25日讯，百傲化学公告，2026年11月25日通过集中竞价方式首次回购股份99.5万股，占总股本0.14%，回购金额1007.41万元，价格区间9.84元/股至10.47元/股。此前公司披露回购方案，拟以2亿元至3亿元回购股份，用于维护公司价值及股东权益。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d79914593807",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 41229525101913698,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "84d5383b7bbb6dc8",
-  "ts": "2026-11-25T16:55:34+08:00",
-  "title": "Meta officials meet India’s Congress party to calm social media takedown row",
-  "title_zh": "Meta高管与印度国大党会晤，以平息社交媒体下架风波",
-  "body": "Meta Platforms’ top executives in India held closed-door talks ⁠with the country’s opposition Congress party as the two sides try to defuse protests against the US firm’s content moderation practices, four people familiar with the matter have said. Meta’s Aman Jain and Natasha Jog, two key executives in India, represented the company at the meeting at Congress headquarters on ‌Tuesday, one person said. They raised concerns about protests targeting Meta’s offices and the depiction of CEO Mark...",
-  "summary": "据四位知情人士透露，Meta Platforms在印度的最高管理层与该国的反对党国大党举行了闭门会谈，双方正试图平息针对这家美国公司内容审核做法的抗议活动。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3375747/meta-officials-meet-indias-congress-party-calm-social-media-takedown-row",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "26b5ff6651ad",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 2563456579224767508,
-  "reason": "tier=80 ent=2['congress', 'india'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "c2adcedc5f68cd50",
-  "ts": "2026-11-25T16:55:32+08:00",
-  "title": "摩根士丹利将戴尔科技目标价从403美元上调至408美元",
-  "title_zh": "",
-  "body": "摩根士丹利将戴尔科技目标价从403美元上调至408美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1749014.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "53071b76ec66",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8460793024702825045,
-  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "de44bdfe73b21a3e",
-  "ts": "2026-11-25T16:55:24+08:00",
-  "title": "德科立：64×64的OCS样品开发完毕 已处于送样测试阶段",
-  "title_zh": "",
-  "body": "德科立在互动平台表示，公司OCS业务通过不同渠道给AI算力市场主要客户送样验证，目前64×64的OCS样品开发完毕，已处于送样测试阶段。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyi4213152.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ceb49cc8e24e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15729849818436904511,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
