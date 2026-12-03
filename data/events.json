@@ -1,5 +1,79 @@
 [
  {
+  "id": "1325ba4b92082dfa",
+  "ts": "2026-12-03T11:06:54+08:00",
+  "title": "A股短剧游戏板块再度大跌，芒果超媒跌超10%，文投控股、果麦文化、华是科技、华智数媒、浙文影业、大晟文化等跟跌",
+  "title_zh": "A股短剧游戏板块大跌，芒果超媒等跌超10%",
+  "body": "A股短剧游戏板块再度大跌，芒果超媒跌超10%，文投控股、果麦文化、华是科技、华智数媒、浙文影业、大晟文化等跟跌。",
+  "summary": "A股短剧游戏板块多股大跌，芒果超媒跌超10%，包括文投控股、果麦文化等。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "相关个股或板块波动可能影响相关ETF表现。",
+  "cluster_id": "8047e51e11e0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13702007515296321917,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2a4c8d9e13bc3465",
+  "ts": "2026-12-03T11:06:03+08:00",
+  "title": "住友商事首席执行官：很荣幸获得伯克希尔的认可",
+  "title_zh": "",
+  "body": "住友商事首席执行官：很荣幸获得伯克希尔的认可。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9124631.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15e5375ec145",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4706334526363963788,
+  "reason": "tier=55 ent=1['伯克希尔'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "7e97928db6bdd4e3",
+  "ts": "2026-12-03T11:05:08+08:00",
+  "title": "Italy’s Salvini calls ‘Islamic hatred’ the country’s ‘number one problem’",
+  "title_zh": "意大利萨尔维尼称‘伊斯兰仇恨’为国家头号问题",
+  "body": "Matteo Salvini attacks Islam as he rallies young League supporters ahead of next year s elections.",
+  "summary": "意大利反对派领导人萨尔维尼在集会上攻击伊斯兰教，为明年选举造势。",
+  "url": "https://www.aljazeera.com/news/2026/12/3/italys-salvini-calls-islamic-hatred-the-countrys-number-one-problem?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3c5a577e3d10",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 12242332644256903697,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "24c892714bf8003d",
   "ts": "2026-12-03T11:04:53+08:00",
   "title": "奥尼电子：搭建双轨算力供应链体系 已获得华为昇腾APN资质",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "AI算力概念股或受关注",
   "cluster_id": "7e2767e2d184",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12799635558900289,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -87,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能提升公司业绩预期，影响相关产业链投资。",
   "cluster_id": "c48f036d767a",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12323408718982701076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
