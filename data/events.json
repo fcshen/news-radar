@@ -1,5 +1,104 @@
 [
  {
+  "id": "7533667456d2b13c",
+  "ts": "2026-12-04T05:16:55+08:00",
+  "title": "马斯克在股东大会上发表演讲",
+  "title_zh": "",
+  "body": "马斯克在股东大会上发表演讲。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 9.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e1146eb7d72",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2787961976296491616,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "0883e7959304547c",
+  "ts": "2026-12-04T05:16:25+08:00",
+  "title": "3M公司：AWS将迅速部署至3万名员工，亚马逊云科技（AWS）被指定为战略代理式AI提供商及首选云服务商",
+  "title_zh": "3M公司：AWS将迅速部署至3万名员工，亚马逊云科技（AWS）被指定为战略代理式AI提供商及首选云服务商",
+  "body": "3M公司：AWS将迅速部署至3万名员工，亚马逊云科技（AWS）被指定为战略代理式AI提供商及首选云服务商。",
+  "summary": "3M公司将AWS部署至3万名员工，AWS成为其战略AI提供商及首选云服务商。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafw9851211.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "科技股可能受益，关注云计算及AI相关ETF表现。",
+  "cluster_id": "aefb57ef2039",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3230079129678142425,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "1843b85dae64b449",
+  "ts": "2026-12-04T05:16:02+08:00",
+  "title": "'Code Red': Coinbase CEO Orders Employees to Accelerate Post-Quantum Protections",
+  "title_zh": "Coinbase CEO 命令员工加速量子防护",
+  "body": "Coinbase is making quantum-resistant security its top priority after a U.S. intelligence warning rattled crypto markets, despite CEO Brian Armstrong saying customer assets face no immediate threat from recent discoveries.",
+  "summary": "Coinbase 首要任务转向量子防护，CEO 称客户资产无即时威胁。",
+  "url": "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "加密货币市场可能受影响",
+  "cluster_id": "4b18475364b4",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 1277655420015529424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "f079fad6425a4f91",
+  "ts": "2026-12-04T05:15:41+08:00",
+  "title": "特斯拉股东重选埃隆·马斯克和JB·斯特劳贝尔进入董事会",
+  "title_zh": "",
+  "body": "特斯拉股东重选埃隆·马斯克和JB·斯特劳贝尔进入董事会。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr2004361.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e9459916128a",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9055864766910809956,
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "ebd8719256012402",
   "ts": "2026-12-04T05:15:08+08:00",
   "title": "富时A50期指连续夜盘收跌0.06%，报12885点",
@@ -12,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0919cfdc7e79",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13540869157685381090,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "261e9b9025d51dd5",
@@ -36,17 +136,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b550815d56bf",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 471496582727231334,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "d5266c8604e52d2e",
@@ -71,6 +173,31 @@
   "pushed": false,
   "sh": 9415549687851467295,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a6ab5ee73e17cb27",
+  "ts": "2026-12-04T05:13:16+08:00",
+  "title": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
+  "title_zh": "特朗普称美联储主席致电称赞强劲经济",
+  "body": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
+  "summary": "特朗普称美联储主席致电，称赞美国经济强劲。",
+  "url": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 75.0,
+  "level": "L2",
+  "impact": "美联储加息预期或影响市场情绪。",
+  "cluster_id": "119735f6349d",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 1032908171421190663,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -137,16 +264,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d243cb9510da",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12109128651620238520,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "b621379e44b9258b",
@@ -236,16 +364,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "4a5ff1c0f997",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8517103645599590009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "3a39d7306ca3356c",
@@ -286,16 +415,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "274f495b8cdd",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7134762593346779001,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "5955f8580c16cb03",
@@ -500489,125 +500619,5 @@
   "pushed": false,
   "sh": 14353596750793509369,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "a4cdaadf21fcd3eb",
-  "ts": "2026-11-25T19:24:36+08:00",
-  "title": "道琼斯指数期货跌1.00%，现报49558.000点",
-  "title_zh": "",
-  "body": "标普500指数期货跌1.67%，现报7097.182点；纳斯达克指数期货跌2.60%，现报25592.155点。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5de1a7289188",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9502666656799326251,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "caaa183f48304137",
-  "ts": "2026-11-25T19:24:28+08:00",
-  "title": "金龙鱼(300999)：金龙鱼：关于为子公司赊销业务提供担保的公告",
-  "title_zh": "",
-  "body": "金龙鱼(300999)：金龙鱼：关于为子公司赊销业务提供担保的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-25/a5f05d44-6957-445d-8e0b-e50119004b72.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a11b8e82c97a",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 14679896557349992803,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "ef05782a6454871b",
-  "ts": "2026-11-25T19:24:06+08:00",
-  "title": "2026年全国智慧农业现场推进会在河北雄安召开",
-  "title_zh": "",
-  "body": "11月23—24日，农业农村部在河北雄安新区召开全国智慧农业现场推进会，研究部署“人工智能+”农业重点工作。农业农村部党组成员、副部长潘文博出席会议并讲话。 会议指出，要深入学习领会习近平总书记关于“三农”工作的重要论述和重要指示精神，贯彻落实党中央、国务院关于实施“人工智能+”行动的决策部署，全面推进“人工智能+”农业发展，加快培育农业新质生产力，为加快农业农村现代化提供新动能。 会议强调，今年是“十五五”开局之年，要大力发展智慧农业，加快“人工智能+”农业技术创新、应用场景拓展和产业生态营造，赋能农业科研范式变革、生产经营方式转变、管理服务模式创新。要加快培育高价值应用场景，着力推动农业人工智能技术落地转化；加力破解落地应用的堵点卡点，着力夯实农业人工智能发展底座；激发农业人工智能发展的内生动力，着力构建健康规范的产业生态。（农业农村部）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyeha8502338.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "95ecf97665f3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9924626683601916775,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "134f40bf666d191c",
-  "ts": "2026-11-25T19:22:38+08:00",
-  "title": "沙特国防部：沙特国防大臣与巴林国防最高委员会秘书长通电话",
-  "title_zh": "",
-  "body": "双方在通话中讨论了胡塞武装对沙特发动的恐怖袭击，以及伊朗对巴林实施的恶意袭击，并强调将相互声援，支持两国为维护自身安全与稳定所采取的一切措施。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4df5b03734c1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6041176987644332125,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "2642cbf8c2374e90",
-  "ts": "2026-11-25T19:22:15+08:00",
-  "title": "珠免集团：拟购买免税公司49%股权 股票明起复牌",
-  "title_zh": "",
-  "body": "珠免集团(600185.SH)公告称，公司筹划以发行股份及支付现金方式购买珠海投资控股持有的免税公司26%股权及珠海康格投资持有的免税公司23%股权并募集配套资金，预计构成重大资产重组。公司股票自2026年11月26日开市起复牌。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1725049.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2e8de397263e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 12157862072324804047,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=3"
  }
 ]
