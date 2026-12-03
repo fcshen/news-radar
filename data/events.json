@@ -1,5 +1,79 @@
 [
  {
+  "id": "e8bfbdca7b3f79b5",
+  "ts": "2026-12-03T11:13:53+08:00",
+  "title": "1. 韩国工程院称该国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+  "title_zh": "1. 韩国工程院称韩国存储半导体领先幅度只剩两到三年，中国正快速追赶",
+  "body": "2. 马斯克推进SpaceX与特斯拉合并，与英特尔洽谈AI芯片代工。3. 集邦发布三季度服务器DRAM排名，SK海力士营收增幅居首。4. 三大DRAM厂商转向阵列下外围电路，集邦称短期增量仍靠新厂。5. 全球前五大NAND厂商营收环比增25.2%，铠侠重返第三。6. SK海力士拟明年1月发布新版HBF规范，谷歌与闪迪参与制定。7. 国民技术发布超低功耗MCU N32L033。8. CFM称渠道和OEM固态硬盘同步走弱，部分SATA型号领跌。9. CFM称六种容量eMMC全线下调，128GB报价周跌7.69%。10. AMD警告内存短缺或制约服务器业务增长，内存供应紧张可能持续至2030年。11. 机构：第三季度全球前五大NAND Flash品牌商营收季增25.2，AI需求成核心引擎。",
+  "summary": "韩国工程院预测存储半导体领先优势将缩短至两到三年，中国追赶迅速。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "存储半导体行业动态可能影响相关A股、ETF及期货表现。",
+  "cluster_id": "7d8accf83abb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5342480983715244682,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2dfebf788bd94f7b",
+  "ts": "2026-12-03T11:13:32+08:00",
+  "title": "住友商事：人工智能与租赁业务将成为未来三年利润增长的主要驱动力",
+  "title_zh": "",
+  "body": "住友商事：人工智能与租赁业务将成为未来三年利润增长的主要驱动力。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwr0541017.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bfc8a34cb2b5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4787402421222721742,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "dbd9329262604f6d",
+  "ts": "2026-12-03T11:12:45+08:00",
+  "title": "俄罗斯下卡姆斯克工业区遭无人机袭击",
+  "title_zh": "",
+  "body": "俄罗斯下卡姆斯克工业区遭无人机袭击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwh6465082.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8bb87d9d83e8",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 905594611960154260,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "87ad8e10ae069c08",
   "ts": "2026-12-03T11:12:21+08:00",
   "title": "宁德时代独家战略投资华天航空动力A轮融资",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "宁德时代股价波动，航空动力产业链相关公司受关注。",
   "cluster_id": "e13467466885",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12513449725093592716,
-  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -47,6 +122,31 @@
   "pushed": false,
   "sh": 15037941750885061454,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "8f3396e4f89cee80",
+  "ts": "2026-12-03T11:12:09+08:00",
+  "title": "屏幕开裂、铰链凸起、外壳错位！苹果首款折叠屏手机遭遇多重质量投诉，但门店缺屏幕、缺配件，连替换机也不一定有",
+  "title_zh": "屏幕开裂、铰链凸起、外壳错位！苹果首款折叠屏手机遭遇多重质量投诉，但门店缺屏幕、缺配件，连替换机也不一定有",
+  "body": "屏幕开裂、铰链凸起、外壳错位！苹果首款折叠屏手机遭遇多重质量投诉，但门店缺屏幕、缺配件，连替换机也不一定有。",
+  "summary": "苹果首款折叠屏手机发布后，出现屏幕开裂、铰链凸起等问题，门店配件短缺。",
+  "url": "https://xnews.jin10.com/details/236721",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "苹果供应链问题可能影响相关供应商股价。",
+  "cluster_id": "291a78e13211",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16753579970951403097,
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "db39d0f3a1ba6b4c",
@@ -85,15 +185,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "医药股可能受关注。",
   "cluster_id": "ee1fda009fdb",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3029475782575004080,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3aee50b234aa1bda",
+  "ts": "2026-12-03T11:09:13+08:00",
+  "title": "巴拉圭前第一夫人涉嫌参与非法敛财及洗钱遭法院软禁",
+  "title_zh": "巴拉圭前第一夫人涉嫌非法敛财洗钱遭软禁",
+  "body": "中新社北京12月3日电 巴拉圭亚松森消息：巴拉圭一名法官当地时间2日下令，对前第一夫人莱蒂西亚·奥坎波斯(Leticia Ocampos)实施软禁并佩戴电子脚镣，同时冻结其全部银行账户与资产。奥坎波斯涉嫌参与其丈夫、巴拉圭前总统圣地亚哥·培尼亚的敛财和洗钱案件。",
+  "summary": "巴拉圭前第一夫人莱蒂西亚·奥坎波斯被法院软禁，涉嫌参与其丈夫的敛财和洗钱案件。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741828.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ae8d811a764c",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 10418165346831631390,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -120,6 +246,31 @@
   "pushed": false,
   "sh": 4657777552652223789,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "78e71db7558702a5",
+  "ts": "2026-12-03T11:07:35+08:00",
+  "title": "“车带蜂群”组合、无人战车 中国航展亮点抢先看",
+  "title_zh": "“车带蜂群”组合、无人战车 中国航展亮点抢先看",
+  "body": "第十六届中国航展将于12月7日至13日在广东珠海举办。眼下，智能化装备普遍受到关注。总台军事观察员魏东旭在本届中国航展筹备现场就看到了可搭载蜂群无人机的无人战车，这套“车带蜂群”的组合将如何在战场上发挥“1+1＞2”的威力？一起去看一看。",
+  "summary": "第十六届中国航展将于12月7日至13日在珠海举办，展出可搭载蜂群无人机的无人战车。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741863.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能引发军工板块关注。",
+  "cluster_id": "2088040ca268",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 5404749648743441141,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "1325ba4b92082dfa",
