@@ -1,5 +1,105 @@
 [
  {
+  "id": "2be6f249a77835fc",
+  "ts": "2026-12-04T05:13:01+08:00",
+  "title": "美国得克萨斯州环境质量委员会（TCEQ）正遭遇网络安全故障，导致其关键运营和通信连续第二天陷入瘫痪",
+  "title_zh": "美国得克萨斯州环境质量委员会（TCEQ）遭遇网络安全故障",
+  "body": "此次事件导致该机构的空气排放门户网站和网站瘫痪，使能源交易员和应急管理部门无法获取有关炼油厂和其他设施有毒物质泄漏的关键数据。 该机构正与得州网络司令部、州长办公室以及得州信息资源部合作应对此次网络事件，尽管出现瘫痪，包括调查和许可审查在内的核心职能仍在继续。",
+  "summary": "TCEQ关键运营和通信连续两天瘫痪，影响有毒物质泄漏数据获取。",
+  "url": "https://wallstreetcn.com/livenews/3210284",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响能源交易和应急管理部门决策。",
+  "cluster_id": "7ba67627995a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13640443466796087952,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e0b5cfbfdbb1f1f8",
+  "ts": "2026-12-04T05:10:39+08:00",
+  "title": "韩国量子计算公司与韩电 KDN 签署谅解备忘录，面向关键能源基础设施推进量子安全与量子计算应用",
+  "title_zh": "韩国量子计算公司与韩电KDN签署谅解备忘录，面向关键能源基础设施推进量子安全与量子计算应用",
+  "body": "韩国量子计算公司与韩电 KDN 签署谅解备忘录，面向关键能源基础设施推进量子安全与量子计算应用。",
+  "summary": "韩国量子计算公司与韩电KDN签署备忘录，合作推进量子安全与计算应用。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr2001630.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "量子技术发展或影响相关产业链",
+  "cluster_id": "d4cc17fa2f10",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7184572559633194915,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "981418b46cc0c050",
+  "ts": "2026-12-04T05:10:17+08:00",
+  "title": "特斯拉委员会尚未就与SpaceX合并作出决定",
+  "title_zh": "",
+  "body": "特斯拉董事长登霍尔姆称，特斯拉委员会尚未就与SpaceX合并作出决定。（财联社）",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261204/c682524471.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d243cb9510da",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 12109128651620238520,
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "090a17f0ac552ab4",
+  "ts": "2026-12-04T05:08:56+08:00",
+  "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+  "title_zh": "特朗普：在与美联储会议前接到沃什的电话",
+  "body": "Trump said the pair discussed the economy and the labor market.",
+  "summary": "特朗普表示在与美联储会议前接到沃什的电话，两人讨论了经济和劳动力市场。",
+  "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+  "source": "CNBC Economy",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4c5502aab521",
+  "sources": [
+   "CNBC Economy"
+  ],
+  "pushed": false,
+  "sh": 14020987527234947673,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9dd3f97e3410f713",
   "ts": "2026-12-04T05:06:31+08:00",
   "title": "Bitcoin drops 12% as quantum security worries grow",
@@ -61,17 +161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "",
   "cluster_id": "143c27739ffd",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4383514605139531660,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "e31800005825b7ca",
@@ -343,6 +444,31 @@
   "pushed": false,
   "sh": 1279129642595418112,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6351552b83632368",
+  "ts": "2026-12-04T05:00:00+08:00",
+  "title": "Japanese Households Snap Up Government Bonds as Yields Rise",
+  "title_zh": "日本家庭抢购政府债券，收益率上升",
+  "body": "For years, Japanese savers had little reason to buy government bonds. Now, with yields near their highest in a generation, households are piling in.",
+  "summary": "日本家庭因收益率上升大量购买政府债券。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-03/japanese-households-snap-up-government-bonds-as-yields-rise",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "日元可能走强，影响出口型A股和ETF。",
+  "cluster_id": "91500d2e31b9",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14186696026285191732,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -500479,127 +500605,6 @@
   ],
   "pushed": false,
   "sh": 18021085357585169437,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "eee6af9a6b7d8ab4",
-  "ts": "2026-11-25T19:19:43+08:00",
-  "title": "上海浦东发布数智赋能十大样本 加快前沿技术落地制造一线",
-  "title_zh": "",
-  "body": "中新网上海11月25日电 (记者 李姝徵)2026浦东新区数智赋能年度活动25日在上海举行。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-25/10737712.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d4aa5f9ea3de",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 97059403903323233,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "3f271554af817f33",
-  "ts": "2026-11-25T19:19:37+08:00",
-  "title": "柏楚电子：实控人唐晔捐赠股份完成过户 权益变动触及1%",
-  "title_zh": "",
-  "body": "柏楚电子公告称，公司控股股东、实控人唐晔为支持上海交通大学教育事业发展，向上海交通大学教育发展基金会无偿捐赠公司股份，因公司2026年6月实施每10股转增4股的资本公积转增股本方案，捐赠股份数量由100万股调整为140万股，占公司总股本的0.34%。2026年11月24日，上述股份完成非交易过户登记。过户完成后，唐晔及其一致行动人合计持股比例由64.31%降至63.97%，权益变动触及1%整数倍。本次捐赠不会导致公司控制权变更，受赠方自过户完成之日起6个月内不得转让该部分股份。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyeha8499944.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bc8f0f9cf0f2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10702876785104983520,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "fb8d37afa2408d11",
-  "ts": "2026-11-25T19:18:57+08:00",
-  "title": "市场消息：消息人士称，哈萨克斯坦对欧佩克+石油产能评估结果不满，希望获得更高配额数字",
-  "title_zh": "",
-  "body": "市场消息：消息人士称，哈萨克斯坦对欧佩克+石油产能评估结果不满，希望获得更高配额数字。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "48b63ee13969",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3912940984709726128,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "dd0a5a707e5c9e06",
-  "ts": "2026-11-25T19:18:53+08:00",
-  "title": "希音首席财务官：我们在第三季度完成了2.64亿份订单，而一年前为2.72亿份",
-  "title_zh": "",
-  "body": "希音首席财务官：我们在第三季度完成了2.64亿份订单，而一年前为2.72亿份。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1723115.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "439775c7d6d2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17879281227315854120,
-  "reason": "tier=55 ent=1['希音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "a19ecd5ca7a07861",
-  "ts": "2026-11-25T19:17:43+08:00",
-  "title": "浙农股份：拟使用不超50亿元闲置自有资金进行投资理财",
-  "title_zh": "",
-  "body": "11月25日，浙农股份发布公告，公司于2026年11月25日召开第五届董事会第二十五次会议，审议通过了《关于公司2027年度使用闲置自有资金进行投资理财的议案》，2027年度公司及下属控股企业拟使用总额度不超过50亿元（含）的闲置自有资金开展投资理财业务。该议案尚需提交公司2026年第三次临时股东会审议。投资方式主要投向安全性高、流动性好、风险较低的银行理财等，不得投资股票或其他高风险收益类产品。额度使用期限为自公司2026年第三次临时股东会审议通过之日起至下一年度审议该事项的股东会召开之日止（不超过12个月）。资金来源为闲置自有资金，不涉及使用募集资金或银行信贷资金。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefx9395389.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "23af756c38e8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17364956004395412808,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
