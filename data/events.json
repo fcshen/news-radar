@@ -1,5 +1,79 @@
 [
  {
+  "id": "4e60866fd212c42d",
+  "ts": "2026-12-04T05:23:33+08:00",
+  "title": "周四（12月3日），美股行业ETF多数收涨，半导体ETF涨3.02%，全球科技股指数ETF涨1.93%，科技行业ETF涨",
+  "title_zh": "周四（12月3日），美股行业ETF多数收涨，半导体ETF涨3.02%，全球科技股指数ETF涨1.93%，科技行业ETF涨",
+  "body": "1.84%，网络股指数ETF涨0.26%，银行业ETF跌2.04%，区域银行ETF跌2.09%。",
+  "summary": "美股多数行业ETF上涨，半导体、科技股ETF涨幅显著。",
+  "url": "https://wallstreetcn.com/livenews/3210291",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "科技股ETF表现可能影响相关A股及ETF表现。",
+  "cluster_id": "eb55cf698a13",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10774794655034535943,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "85c90ae003bfae26",
+  "ts": "2026-12-04T05:21:34+08:00",
+  "title": "增长空间巨大 日本家庭趁收益率上升加大国债购买力度",
+  "title_zh": "增长空间巨大 日本家庭趁收益率上升加大国债购买力度",
+  "body": "金十数据12月4日讯，多年来，日本储户几乎没有购买国债的动力。但如今，随着国债收益率升至一代人以来的高位附近，越来越多的日本家庭开始涌入国债市场。11月，日本面向个人投资者发行的国债规模激增至2.03万亿日元（约合126亿美元），创2006年以来单月最高纪录。今年前11个月，个人国债发行总额达到10.3万亿日元，为2003年有相关数据以来同期最高水平。长期以来，在通胀低迷、利率接近零的数十年间，日本家庭更倾向于储蓄而非投资，积累了全球规模最大的现金和存款资产之一。目前，日本家庭持有的现金和存款总额达到1132万亿日元，而其持有的日本国债仅占国债总额的2.2%，即21.9万亿日元，意味着家庭投资者在国债市场仍有相当大的增长空间。",
+  "summary": "日本家庭国债购买激增，11月发行额创2006年最高，总额达10.3万亿日元。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "日本国债需求增加，可能影响全球债市及日元汇率。",
+  "cluster_id": "95a89326dfca",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18173527501661604686,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "80a4ba49b3b3b05b",
+  "ts": "2026-12-04T05:20:59+08:00",
+  "title": "美国参议院Gallego发函给CFPB、货币监理署（OCC）、联邦存款保险公司（FDIC）、以及美联储理事鲍曼",
+  "title_zh": "",
+  "body": "Gallego要求各监管部门在AI越狱问题上保护美国银行业的消费者。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3210290",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "931c6f36f852",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10815539054970639346,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "6793cbccd5b824d8",
   "ts": "2026-12-04T05:18:14+08:00",
   "title": "加拿大总理卡尼：在达成对美协议方面将不惜花费必要的时间",
@@ -12,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4671fa383d07",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14518687102226843908,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "3f075f44358f554f",
@@ -136,17 +211,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e9459916128a",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9055864766910809956,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "ebd8719256012402",
@@ -848,6 +924,31 @@
   "pushed": false,
   "sh": 374610769086939199,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "052ad5c64a3be9dc",
+  "ts": "2026-12-04T04:57:44+08:00",
+  "title": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批",
+  "title_zh": "特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批",
+  "body": "【特朗普签署能源审批改革法案 美国重大基建项目有望告别漫长审批】美国能源基础设施建设迎来重大政策调整。当地时间周四，美国总统特朗普正式签署《两党美国可负担性与就业法案》(BAAJA)，通过压缩联邦审批时间、简化环境审查程序以及限制项目许可被撤销的情形，为能源和基础设施项目建设扫清障碍。",
+  "summary": "特朗普签署能源审批改革法案，简化基建项目审批流程。",
+  "url": "http://finance.eastmoney.com/a/202612043946969336.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "美国基建项目加速，或影响相关产业链出口。",
+  "cluster_id": "bad422fa1900",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 175794609741914998,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -500527,102 +500628,5 @@
   "pushed": false,
   "sh": 14575012469482193584,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "cfdc007b738a6a96",
-  "ts": "2026-11-25T19:28:46+08:00",
-  "title": "最新报告：全球天然气市场格局将迎来重要拐点",
-  "title_zh": "",
-  "body": "由中国石化集团经济技术研究院有限公司、北京大学能源研究院、睿咨得能源共同编著的《中国油气与新能源产业发展报告（2026）》指出，“十五五”时期，全球天然气市场将进入新一轮市场格局重构。随着美国及中东地区新增产能的集中释放，全球市场将由“十四五”末的紧平衡态势逐步转向阶段性宽松，但这种宽松更多体现为总量层面的供给改善，区域错配、阶段性趋紧以及外部扰动等深层矛盾和不确定因素仍将存在。与此同时，全球天然气需求重心将进一步向亚洲转移，欧洲整体需求虽趋于平稳，但对LNG的依赖仍将维持较高水平。在此背景下，全球天然气贸易格局正由过去相对固定、相对单一的区域间流动，逐步转向资源灵活性与可选择性增强、多枢纽联动、多节点配置、网络协同强化的新阶段。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1728024.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5371dbe0a101",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3628852455831788619,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "b34fb4ef19648787",
-  "ts": "2026-11-25T19:28:10+08:00",
-  "title": "标普将赛诺菲的AA评级列入负面信用观察名单，此前该公司宣布了一项补充性收购",
-  "title_zh": "",
-  "body": "标普将赛诺菲的AA评级列入负面信用观察名单，此前该公司宣布了一项补充性收购。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1727782.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3b515ea9cfc6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6135195773058937481,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "fabdc6fb1387a2c9",
-  "ts": "2026-11-25T19:27:46+08:00",
-  "title": "韩国外长：今天，在首尔与阿曼外交大臣会面",
-  "title_zh": "",
-  "body": "这是自2000年以来，阿曼外交大臣时隔26年再次访韩。双方就如何在能源、基础设施等传统领域的合作，拓展至可再生能源、氢能、港口与物流、国防工业，以及促进两国双向人员交流等未来增长领域进行了讨论。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a097b3838410",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6493292951310671170,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "bac0af6b19d44bf2",
-  "ts": "2026-11-25T19:27:16+08:00",
-  "title": "伊朗副总统称不惧美国封锁 将采取措施稳物价",
-  "title_zh": "",
-  "body": "伊朗第一副总统穆罕默德·礼萨·阿雷夫25日说，伊朗不惧怕美国海上封锁，伊朗政府正采取措施遏制物价上涨。路透社援引阿雷夫的话报道，除沿波斯湾的南部边境外，伊朗其他边境口岸的货物卸载和清关量显著增加，表明伊朗“不惧敌方海上封锁”。他表示，伊朗目前战略物资储备充足，供应丰富。但他未提及具体数据。阿雷夫还表示，政府计划在至少三个月内确保基本生活物资价格稳定。伊朗统计中心数据显示，该国10月消费价格同比上涨88.7%，年均通胀率升至76.8%，其中食品和饮料价格同比上涨112.6%。伊朗总统佩泽希齐扬同日说，政府将把更多财政预算用于帮助贫困人口。（新华社）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyeha8503807.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ae8ef5762af7",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 4102962000348255806,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=3"
  }
 ]
