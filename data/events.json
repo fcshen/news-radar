@@ -1,5 +1,29 @@
 [
  {
+  "id": "44d18e99797defb1",
+  "ts": "2026-12-04T03:11:44+08:00",
+  "title": "据Semafor报道，特朗普提名的司法部以及全球媒体相关人选遭到共和党方面搁置",
+  "title_zh": "",
+  "body": "据Semafor报道，特朗普提名的司法部以及全球媒体相关人选遭到共和党方面搁置。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkawvxu8866001.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15bc6f7c11ae",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4362802703365043561,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "8dd56b2aef6f2a03",
   "ts": "2026-12-04T03:08:29+08:00",
   "title": "在岸人民币兑美元（CNY）北京时间03:00收报6.6618元，较周三夜盘收盘跌11点",
@@ -45,6 +69,31 @@
   ],
   "pushed": false,
   "sh": 2667561830612319626,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ec4f73c0cdee907d",
+  "ts": "2026-12-04T03:04:01+08:00",
+  "title": "Ethiopia’s PM Abiy Ahmed to become president amid constitutional overhaul",
+  "title_zh": "埃塞俄比亚总理阿比·艾哈迈德将成总统，宪法将改革",
+  "body": "Ethiopia will adopt a presidential system in 2027, to replace the current parliamentary republic.",
+  "summary": "埃塞俄比亚将于2027年实行总统制，取代现有议会共和制。",
+  "url": "https://www.aljazeera.com/news/2026/12/3/ethiopias-pm-abiy-ahmed-to-become-president-amid-constitutional-overhaul?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e981cbd71682",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9259623939774450229,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
@@ -500418,53 +500467,5 @@
   "pushed": false,
   "sh": 4066906184730274153,
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "581584d0e569abc6",
-  "ts": "2026-11-25T18:15:42+08:00",
-  "title": "陕西旅游：控股股东提议回购公司股份",
-  "title_zh": "",
-  "body": "陕西旅游公告称，公司于2026年11月25日收到控股股东陕西旅游集团有限公司的回购股份提议，拟以自有资金通过集中竞价交易方式回购公司A股股份，回购资金总额不低于2000万元、不高于4000万元，回购价格不高于董事会审议通过回购方案前30个交易日公司股票交易均价的150%，回购期限为董事会审议通过回购方案之日起3个月内。回购股份用于维护公司价值及股东权益，将在披露回购结果暨股份变动公告12个月后3年内出售，未售出部分予以注销。陕旅集团提议前6个月内无买卖公司股份行为，回购期间无增减持计划。本次回购尚需履行审批程序，存在不确定性。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1808674.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "82cb0d1b4efc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 4675860454858508839,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "9274e71ec1de0c2c",
-  "ts": "2026-11-25T18:15:39+08:00",
-  "title": "*ST航图：披露多项风险事项 存在终止上市风险",
-  "title_zh": "",
-  "body": "*ST航图公告称，公司股票近期价格波动较大，存在多项风险：预计年底前无法完成重整程序，目前处于预重整阶段，证监会立案事项尚无结论性意见，或导致不具备重整条件。公司已被实施退市风险警示，2026年前三季度营收7688.04万元，同比下降80.90%，净亏损4.61亿元，期末归母净资产-11.16亿元，若2026年年报触及相关指标，股票将被终止上市。公司还触及多项其他风险警示情形，债务风险较高，宏图转债存在兑付风险。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxye8585060.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d02ecc4b87df",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 5187024936415569938,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
