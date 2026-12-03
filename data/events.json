@@ -1,5 +1,81 @@
 [
  {
+  "id": "e4b9296a372fa7c7",
+  "ts": "2026-12-04T06:14:14+08:00",
+  "title": "俄外长：网传的英法领导人通话记录“是真实的”",
+  "title_zh": "俄外长：英法领导人通话记录“是真实的”",
+  "body": "俄罗斯外交部3日发布消息说，俄外长拉夫罗夫当天在回答媒体提问时表示，俄方有充分理由认为，此前在网络流传的英法领导人通话记录“是真实的”。拉夫罗夫说，这份记录涉及英国首相伯纳姆与法国总统马克龙今年10月16日的通话。据拉夫罗夫转述，马克龙在通话中提出，应让乌克兰冲突至少持续至2029年；伯纳姆也称，乌克兰“在任何情况下”都应战斗到2029年。马克龙还提出，如果举行谈判，应拖延谈判进程，直至欧洲方面能够在谈判中设置条件，伯纳姆对此表示赞同。（新华社）",
+  "summary": "俄外长称英法领导人通话记录真实，涉及持续乌克兰冲突至2029年。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpp1907468.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "地缘政治紧张或影响市场情绪。",
+  "cluster_id": "604b3e94bfba",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7067282681023578890,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "fe93171caf1b4c00",
+  "ts": "2026-12-04T06:13:44+08:00",
+  "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+  "title_zh": "马克·库班称加密货币迷失方向，智能合约失败",
+  "body": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+  "summary": "马克·库班表示加密货币未能通过智能合约推出新应用，目前被DeFi、投机和迷因币主导。",
+  "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "加密货币市场情绪可能受影响",
+  "cluster_id": "976d3ee3a040",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 10298207412456895114,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "371c03f1c9fab7db",
+  "ts": "2026-12-04T06:13:26+08:00",
+  "title": "DoorDash客户数据遭入侵",
+  "title_zh": "DoorDash客户数据遭入侵",
+  "body": "金十数据12月4日讯，据加拿大广播公司：美国外卖平台DoorDash称，在一次借助人工智能手段实施的网络安全入侵事件中，其客户个人数据遭到访问及窃取。",
+  "summary": "美国外卖平台DoorDash客户数据被入侵窃取。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "可能影响网络安全概念股表现。",
+  "cluster_id": "edd8d5ee909b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11331955762772928317,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c3e0b7704654864e",
   "ts": "2026-12-04T06:10:02+08:00",
   "title": "Upbit parent co-founder tenders resignation over regulatory hurdles",
@@ -87,16 +163,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 42.0,
+  "score": 44.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "0703d72aa6d4",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "NYT Business"
   ],
   "pushed": false,
   "sh": 4722102158426195056,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -266,11 +343,12 @@
   "cluster_id": "05aa28643e1e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9455756144241088049,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -500630,77 +500708,5 @@
   "pushed": true,
   "sh": 5026117715583143883,
   "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "cc89fbf6440f4ff9",
-  "ts": "2026-11-25T20:00:46+08:00",
-  "title": "美国至11月20日当周MBA抵押贷款购买指数 151.6，前值137.6",
-  "title_zh": "",
-  "body": "美国至11月20日当周MBA抵押贷款购买指数 151.6，前值137.6。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "905f23ab4c94",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9343163431828883151,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "faeb774a25538a8c",
-  "ts": "2026-11-25T20:00:21+08:00",
-  "title": "蔚来李斌谈算力：现在卡很贵也买不到，租卡更符合经营模式",
-  "title_zh": "",
-  "body": "2026蔚来创新科技日举行。会后，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与新浪科技等媒体进行对话。谈及算力，李斌表示：“目前主要还得以租（算力）卡为主，因为我们的需求是有波峰波谷，现在卡又很贵，也买不到，所以总的来说还是租卡更符合我们经营的。”对于正在实行的CBU机制是否有效果，李斌也表示：“CBU机制对毛利肯定毫无疑问是有改善的。哪些技术在保障用户体验的情况下还能节约一些成本，我们就按照这个技术去投了。”（新浪科技）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1745806.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7837a591d134",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16418326953384891596,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "0611332089d2471e",
-  "ts": "2026-11-25T20:00:19+08:00",
-  "title": "极星汽车控股第三季度净亏损 4.03 亿美元",
-  "title_zh": "",
-  "body": "极星汽车控股第三季度净亏损 4.03 亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyeha8522181.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "beb308b901ab",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14035123166973027614,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
