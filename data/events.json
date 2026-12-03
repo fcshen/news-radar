@@ -1,5 +1,54 @@
 [
  {
+  "id": "649d3bfc02d8e5db",
+  "ts": "2026-12-03T09:25:48+08:00",
+  "title": "天广实上市首日开盘大涨超53%",
+  "title_zh": "",
+  "body": "天广实上市首日开盘涨53.69%，现报85.53元，该股发行价为55.65元。北京天广实生物技术股份有限公司的主营业务是大分子生物药的研发与产业化。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f6dd47503dc8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6639586999785554004,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a77f577d48c4923c",
+  "ts": "2026-12-03T09:25:27+08:00",
+  "title": "截至11月，上海今年一、二手房成交规模已超去年全年水平",
+  "title_zh": "截至11月，上海今年一、二手房成交规模已超去年全年水平",
+  "body": "来自上海市房地产交易中心的统计数据显示，今年11月，上海一、二手住房累计成交244万平方米、2.77万套，环比分别增加6%、6%，同比分别增加18%、19%；1～11月，合计成交2501万平方米、28万套，同比分别增加10%、13%，成交面积、套数均已超过去年全年水平。12月3日，记者从上海市房管局获悉，今年11月以来，本市持续推进《关于贯彻落实〈关于完善商品住房销售制度的通知〉的实施意见》等政策平稳落地，并加强面上政策支持，促进稳市场、稳预期，成交活跃度明显提升，市场总体延续向好态势。（澎湃新闻）",
+  "summary": "上海11月一、二手房成交环比增6%，同比增18%，累计成交面积超去年全年。",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwh6376425.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "房地产市场活跃度提升，可能影响相关地产股及金融产品表现。",
+  "cluster_id": "046d8a434d23",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6944158444705203913,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3feedf461c9f9ed7",
   "ts": "2026-12-03T09:22:53+08:00",
   "title": "尽管美债收益率走高，但通胀同步攀升，抵消了名义利率上升带来的部分紧缩效果",
@@ -36,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2a8af2dcae19",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16694000170164905461,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "88b0efe6aa6f0442",
@@ -219,11 +269,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 3272973551643223590,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=8 burst=5",
   "tries": 1
  },
  {
@@ -437,7 +488,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fa658f1bcb59",
@@ -446,11 +497,12 @@
    "金十数据",
    "华尔街见闻",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 1038419465754702371,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=10 burst=5"
  },
  {
   "id": "abc8fc210582c288",
@@ -3109,17 +3161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fe45f74a1237",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9788616982626829163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "2cd93309a6a11497",
