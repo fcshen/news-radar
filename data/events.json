@@ -1,5 +1,29 @@
 [
  {
+  "id": "c43630186055267b",
+  "ts": "2026-12-03T19:52:56+08:00",
+  "title": "蒙特利尔银行：将Salesforce(CRM.N)目标价从285美元下调至200美元",
+  "title_zh": "",
+  "body": "蒙特利尔银行：将Salesforce(CRM.N)目标价从285美元下调至200美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a211da59e0d7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3560278263950231271,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "c03cb7c913e55e74",
   "ts": "2026-12-03T19:52:19+08:00",
   "title": "我国国际安全执法合作取得扎实成效",
@@ -61,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e760051ab047",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9904936475771896291,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "8623cada201a4a10",
@@ -2294,6 +2319,31 @@
   "engine": "primary"
  },
  {
+  "id": "9f4bc9cad84a0457",
+  "ts": "2026-12-03T19:26:56+08:00",
+  "title": "Sudan welcomes UAE’s Quad exit, calls for end to ‘interference’ in affairs",
+  "title_zh": "阿联酋退出四国集团，苏丹欢迎，呼吁结束干涉",
+  "body": "Sudan says Abu Dhabi’s withdrawal would allow Khartoum to engage more positively with the group s remaining members.",
+  "summary": "苏丹欢迎阿联酋退出四国集团，称将积极与剩余成员互动。",
+  "url": "https://www.aljazeera.com/news/2026/12/3/sudan-welcomes-uaes-quad-exit-calls-for-end-to-interference-in-affairs?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1580de35926b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 15262316012781522367,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "13026999bfcf7ce6",
   "ts": "2026-12-03T19:26:47+08:00",
   "title": "印度和以色列将于周日开启第三轮自由贸易谈判",
@@ -2820,6 +2870,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=24 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "00c6f98757a0518d",
+  "ts": "2026-12-03T19:21:51+08:00",
+  "title": "North Korea’s taekwondo added to UNESCO’s Intangible Cultural Heritage list",
+  "title_zh": "朝鲜跆拳道列入联合国教科文组织非物质文化遗产名录",
+  "body": "The North Korean version of the martial art has emphasised its traditional martial arts roots.",
+  "summary": "朝鲜跆拳道被列入联合国教科文组织非物质文化遗产名录。",
+  "url": "https://www.aljazeera.com/sports/2026/12/3/north-koreas-taekwondo-added-to-unescos-intangible-cultural-heritage-list?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "33b8cdd0e72a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1272126877767555073,
+  "reason": "tier=55 ent=1['north korea'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "f65b9d10ec62fba4",
@@ -5256,16 +5331,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 18.9,
+  "score": 20.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "f3d57c55a942",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4554187766188530350,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3"
  },
  {
   "id": "a5ab56d06cf931eb",
@@ -5760,16 +5836,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 59.0,
+  "score": 61.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "e9e603fbc656",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 838165414220340229,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
