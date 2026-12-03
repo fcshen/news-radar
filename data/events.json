@@ -1,5 +1,54 @@
 [
  {
+  "id": "c2ad8122ccbc90b1",
+  "ts": "2026-12-03T14:02:37+08:00",
+  "title": "苏丹西部一处联合国设施遭无人机袭击",
+  "title_zh": "苏丹西部联合国设施遭无人机袭击",
+  "body": "当地时间12月3日，联合国负责苏丹地区人道主义事务协调的官员丹尼斯·布朗发表声明称，苏丹西部南达尔富尔州首府尼亚拉市的一处联合国设施2日夜间遭遇无人机袭击。声明表示，袭击发生时，设施内有多名联合国及非政府组织工作人员。声明强调，人道主义工作人员在苏丹开展工作，旨在减轻战争给当地民众带来的苦难，他们绝不应成为攻击目标。保护平民和人道主义工作人员不仅是一项基本原则，也是一项法律义务。声明没有提及此次袭击是否造成人员伤亡。（央视新闻）",
+  "summary": "联合国苏丹尼亚拉设施遭无人机袭击，未提伤亡。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8b96abacb33c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11101510395344314084,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "299300a2c640d57a",
+  "ts": "2026-12-03T14:01:52+08:00",
+  "title": "赛峰集团将以每股47欧元的价格收购Theon公司70.1%的股权",
+  "title_zh": "",
+  "body": "赛峰集团将以每股47欧元的价格收购Theon公司70.1%的股权。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunf2217279.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d02ae9ad16e6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5683373989670811976,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
   "id": "663a4cc7b546aa07",
   "ts": "2026-12-03T14:00:12+08:00",
   "title": "EU and US revive China talks with roles reversed under Trump",
@@ -113,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "半导体行业相关ETF和个股可能受益",
   "cluster_id": "10c2da85d636",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8741843806265295368,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2129,17 +2179,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "蔚来新车发布可能影响相关产业链公司股价。",
   "cluster_id": "80978f9812c6",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11257452144157516351,
-  "reason": "tier=55 ent=2['蔚来', 'nio'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['蔚来', 'nio'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
