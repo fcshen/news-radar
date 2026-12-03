@@ -1,5 +1,54 @@
 [
  {
+  "id": "d8cf5f881438d27f",
+  "ts": "2026-12-03T12:15:41+08:00",
+  "title": "英飞凌与欧菲光iToF 3D视觉方案落地启元人形机器人",
+  "title_zh": "英飞凌与欧菲光iToF 3D视觉方案落地启元人形机器人",
+  "body": "近日，英飞凌与欧菲光在3D视觉领域取得新的业务进展。基于英飞凌REAL3™ iToF技术打造的3D视觉感知方案，已成功应用于人形机器人，并正式搭载于全新发布的启元人形机器人，助力其实现更加精准、可靠的空间感知。",
+  "summary": "英飞凌与欧菲光合作，其3D视觉方案应用于启元人形机器人。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关机器人产业链公司股价。",
+  "cluster_id": "d7fe20394149",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8282910895843116205,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b950ba558f81c516",
+  "ts": "2026-12-03T12:14:36+08:00",
+  "title": "摩根大通将施耐德电气目标价从310欧元下调至240欧元",
+  "title_zh": "",
+  "body": "摩根大通将施耐德电气目标价从310欧元下调至240欧元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6370321.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce63d1f984de",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6231311245237558748,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f295c4fb743ca8d6",
   "ts": "2026-12-03T12:13:50+08:00",
   "title": "博雷顿：签订战略合作框架协议，拟在莫桑比克合作投资最多8亿美元",
@@ -261,16 +310,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de1488ba5f57",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5622051690228259531,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -446,6 +496,31 @@
   "sh": 17647354274172773645,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "6a4a83bc54e46b14",
+  "ts": "2026-12-03T12:02:44+08:00",
+  "title": "Asian stocks rise as Korea, Taiwan rally; Nvidia probe clouds AI trade",
+  "title_zh": "受韩国、台湾股市上涨的推动，亚洲股市走高；英伟达调查给人工智能板块蒙上阴影",
+  "body": "",
+  "summary": "",
+  "url": "https://www.investing.com/news/stock-market-news/asian-stocks-rise-as-korea-taiwan-rally-nvidia-probe-clouds-ai-trade-5063189",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "82aa773d0e81",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 85994823850546241,
+  "reason": "tier=55 ent=2['nvidia', 'taiwan'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
  },
  {
   "id": "31de15f93f6220f0",
@@ -6166,16 +6241,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "电动汽车行业可能受益",
   "cluster_id": "b934b4362577",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 1288541201274256673,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
