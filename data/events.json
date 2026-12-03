@@ -1,5 +1,54 @@
 [
  {
+  "id": "90f51cef249fe190",
+  "ts": "2026-12-03T15:06:23+08:00",
+  "title": "必和必拓、伦丁矿业批准阿根廷87亿美元铜矿项目",
+  "title_zh": "必和必拓、伦丁矿业批准阿根廷87亿美元铜矿项目",
+  "body": "必和必拓与伦丁矿业批准阿根廷一处铜矿项目的一期工程，投资额达87亿美元。两家企业称，该项目有望成为全球最重要的铜原料基地之一，铜广泛用于电动车与数据中心。两家矿企于2025年联手收购加拿大勘探公司Filo，共同开发位于阿根廷圣胡安省与智利阿塔卡马地区边境的何塞玛丽亚和菲洛德尔索尔铜矿。项目一期名为Vicuña，将开采何塞玛丽亚矿段，并配套建设基础设施，为二、三期开发菲洛德尔索尔矿段做准备。必和必拓此前曾评价，菲洛德尔索尔是过去三十年间全球最重要的铜矿发现之一。企业方面表示，如果全部开发完成，Vicuña有望跻身全球铜、金产量前五的矿山，预估开采周期超70年。",
+  "summary": "必和必拓与伦丁矿业批准阿根廷铜矿项目，投资87亿美元。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "铜矿项目可能影响铜价及相关产业链。",
+  "cluster_id": "ed063f3398ae",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7658268008544326215,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "41452f6d61c36cae",
+  "ts": "2026-12-03T15:05:43+08:00",
+  "title": "中国地震台网正式测定：12月03日15时01分在云南西双版纳州景洪市（北纬22.21度，东经100.98度）发生3.0级",
+  "title_zh": "",
+  "body": "地震，震源深度10千米。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1b8e51696ec2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18364534577081891709,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "0cc59dba74c241fc",
   "ts": "2026-12-03T15:05:39+08:00",
   "title": "世界气象组织：有记录以来最强厄尔尼诺预计持续至2027年3月",
@@ -17,7 +66,8 @@
   "impact": "可能影响全球气候和海洋生态系统，需关注相关行业影响。",
   "cluster_id": "1f7f15d519da",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16377053493486568162,
@@ -358,17 +408,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f419ecfb4134",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3415878448923251767,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b3bf2601ea5509de",
@@ -408,16 +459,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "d3966d6f70aa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 330298422404813852,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "7e7e1865ae760b24",
@@ -1163,6 +1215,31 @@
   "pushed": false,
   "sh": 12398411288234450960,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1bcca98ffaef4644",
+  "ts": "2026-12-03T14:47:16+08:00",
+  "title": "2PointZero, Goldman Sachs on Cross-Border M&A",
+  "title_zh": "2PointZero、高盛谈跨境并购",
+  "body": "Samia Bouazza, CEO, 2PointZero Group and Matt McClure, Global Co-Head, Investment Banking, Goldman Sachs discuss cross-border dealmaking, valuations and acquisition strategy with Bloomberg’s David Ingles at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
+  "summary": "2PointZero集团CEO Bouazza和高盛全球投资银行部负责人McClure在东京2026年Bloomberg Invest活动上讨论跨境并购、估值和收购策略。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-03/2pointzero-goldman-sachs-on-cross-border-m-a-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "fbdf3344591e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3434088385887115172,
+  "reason": "tier=80 ent=1['goldman'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
