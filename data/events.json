@@ -1,5 +1,103 @@
 [
  {
+  "id": "51b57b94e0ae7eb4",
+  "ts": "2026-12-03T20:38:49+08:00",
+  "title": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead",
+  "title_zh": "比特币承压，加密市场一领域突进",
+  "body": "",
+  "summary": "比特币价格下跌，加密货币市场某领域表现强劲。",
+  "url": "https://www.coindesk.com/daybook-us/2026/12/03/as-bitcoin-wilts-there-s-one-crypto-market-sector-that-s-forging-ahead",
+  "source": "CoinDesk",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "加密货币市场动态可能影响相关ETF表现。",
+  "cluster_id": "01d64bafd80a",
+  "sources": [
+   "CoinDesk"
+  ],
+  "pushed": false,
+  "sh": 14504392685189716491,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "37d9e95fda9f6d97",
+  "ts": "2026-12-03T20:38:22+08:00",
+  "title": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
+  "title_zh": "金正恩访华聚焦经济：天津之行关注城市发展和生活水平",
+  "body": "North Korean leader Kim Jong-un has revived the economic focus of his earlier trips to China during his first state visit to the country, touring Tianjin in an itinerary spotlighting urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning told a press conference on Thursday afternoon that Kim’s visit had concluded. Before returning home, Kim toured Tianjin – one of China’s four provincial-level municipalities and the country’s largest northern port city – from...",
+  "summary": "朝鲜领导人金正恩在其首次国事访问期间，重点关注经济议题，访问天津，行程聚焦城市发展和生活水平。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9e129cd61c32",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 11382401669421763876,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9196eadf2b1d3c5a",
+  "ts": "2026-12-03T20:38:05+08:00",
+  "title": "加沙地带卫生部门表示，由于缺乏运行和维护所需的柴油燃料，中央急救站的主发电机已停止工作",
+  "title_zh": "",
+  "body": "加沙地带卫生部门表示，由于缺乏运行和维护所需的柴油燃料，中央急救站的主发电机已停止工作。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1a6f610c814b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4325746712608244085,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "b75c272b7545ac41",
+  "ts": "2026-12-03T20:37:48+08:00",
+  "title": "马斯克正推动特斯拉与SpaceX的潜在合并，但特斯拉接近195倍的远期市盈率令交易定价受到质疑",
+  "title_zh": "",
+  "body": "分析人士警告称这可能大幅摊薄SpaceX股东的每股收益。点击查看",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236800",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9367e48dd89e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7784292080032323328,
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "107ad1a521439d1e",
   "ts": "2026-12-03T20:37:21+08:00",
   "title": "2026药品医疗器械创新生态大会在京召开",
@@ -361,16 +459,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6b1dd8107c0f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5950880937778461448,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1"
  },
  {
   "id": "cb39cd7ef0395cb3",
@@ -2837,16 +2936,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "24f3070804a1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 4953132673999963457,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
