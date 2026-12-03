@@ -1,5 +1,30 @@
 [
  {
+  "id": "7a89fa3ba0917adc",
+  "ts": "2026-12-04T04:09:30+08:00",
+  "title": "市场消息：OpenAI、Anthropic 披露的信息触发美国加密安全预警",
+  "title_zh": "",
+  "body": "市场消息：OpenAI、Anthropic 披露的信息触发美国加密安全预警。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafw9829097.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eff3787c96db",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6088487420689633045,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "25f2e6f47202b016",
   "ts": "2026-12-04T04:07:06+08:00",
   "title": "Trump may have to go through Xi or Putin to reach Kim",
@@ -900,6 +925,31 @@
   "pushed": false,
   "sh": 4667854131803877438,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "17ff5c4dc784c591",
+  "ts": "2026-12-04T03:30:42+08:00",
+  "title": "据知情人士透露，Alphabet Inc.下自动驾驶公司Waymo正洽谈为一次员工股票出售筹集资金，该交易将使这家自动驾",
+  "title_zh": "据知情人士透露，Alphabet Inc.下自动驾驶公司Waymo正洽谈为一次员工股票出售筹集资金，该交易将使这家自动驾驶汽车公司的估值达到约1400亿美元。",
+  "body": "驶汽车公司的估值达到约1400亿美元。黑石集团和红杉资本正在洽谈联合牵头此次要约收购。该公司正考虑为此次要约筹集约5亿美元资金，但他们表示，目前相关努力仍处于早期阶段，融资金额可能会发生变化。此次要约尚未正式启动，谈判仍在进行中，因此其他交易细节也可能发生变动。这一估值较Waymo在2月份创下的估值仅小幅增长；当时该公司筹集了160亿美元资金，投后估值达到1260亿美元。（彭博）",
+  "summary": "Waymo洽谈员工股票出售融资，估值或达1400亿美元。",
+  "url": "https://wallstreetcn.com/livenews/3210254",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "自动驾驶行业投资情绪可能受影响。",
+  "cluster_id": "2fb48c536672",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12897742029506465850,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6b41843086855d05",
@@ -500475,53 +500525,5 @@
   "pushed": false,
   "sh": 5105507483388538329,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "d98b353754d55202",
-  "ts": "2026-11-25T18:51:16+08:00",
-  "title": "China promises to help Thailand and Myanmar fight Mekong basin pollution",
-  "title_zh": "中国承诺帮助泰国和缅甸治理湄公河流域污染",
-  "body": "China pledged on Wednesday to work with Thailand and Myanmar to tackle river pollution along the border between the two Southeast Asian nations. Residents in northern Thailand are facing potential water shortages and supply disruptions due to unregulated gold and rare earth mining upstream in northeastern Myanmar that has severely contaminated some tributaries of the Mekong with unsafe levels of arsenic. Bangkok asked Beijing to help close down the mines during talks between the three countries...",
-  "summary": "",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3375773/china-promises-help-thailand-and-myanmar-fight-mekong-basin-pollution",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ed0c94da3d51",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9690846115102780735,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "f5a98887aa265636",
-  "ts": "2026-11-25T18:51:13+08:00",
-  "title": "泰国称美国初步产能过剩关税料较高 但并非最终税率",
-  "title_zh": "",
-  "body": "泰国商务部周三表示，泰国预计美国本周将在针对工业产能过剩问题的调查后设定一个可能较高的初步关税税率，不过该税率不会立即生效，在最终确定前仍可能调整。在最终关税税率确定前，初步税率仍有待进一步审议。在最终关税税率确定前，初步税率仍有待进一步审议。泰国商务部在声明中表示：“初步税率可能较高，在最终审议阶段仍可调整”。泰国政府将争取一个能使泰国出口商品相对于地区竞争对手而言有竞争力的最终关税税率。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyi4290177.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "e3e24b3a8bf5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 1899292358824489546,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=3"
  }
 ]
