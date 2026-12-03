@@ -1,5 +1,30 @@
 [
  {
+  "id": "6271d27ec2f2212e",
+  "ts": "2026-12-04T06:06:54+08:00",
+  "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+  "title_zh": "英伟达CEO参议院听证会：各方反应及特朗普评论",
+  "body": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+  "summary": "Nvidia CEO Huang在参议院听证会中受到两党参议员严厉对待，特朗普在社交媒体上表扬黄。",
+  "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0703d72aa6d4",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4722102158426195056,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0271f553bb85d516",
   "ts": "2026-12-04T06:05:37+08:00",
   "title": "根据彭博社汇编的数据，截至12月3日，发行规模已达约1300亿美元，超过了去年986亿美元的纪录",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "贵金属期货上涨可能提振相关ETF表现。",
   "cluster_id": "fc543634f226",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14087627560761165569,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -221,6 +247,31 @@
   "pushed": false,
   "sh": 16892368888960860345,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d8a39dc49faedc77",
+  "ts": "2026-12-04T06:00:02+08:00",
+  "title": "周五（12月4日）重点关注财经事件和经济数据",
+  "title_zh": "周五（12月4日）重点关注财经事件和经济数据",
+  "body": "【周五（12月4日）重点关注财经事件和经济数据】①15:45 法国10月工业产出月率；②18:00 欧元区10月零售销售月率；③21:30 美国11月季调后非农就业人口、11月失业率，加拿大11月就业人数。",
+  "summary": "法国、欧元区及美加两国将公布工业产出、零售销售、非农就业等数据。",
+  "url": "http://finance.eastmoney.com/a/202612043946983595.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "数据可能影响市场对经济前景的预期，进而影响相关资产价格。",
+  "cluster_id": "10b51104f0b1",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2885284191960851739,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -4375,17 +4426,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 90.0,
+  "score": 92.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "19599932645b",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "Decrypt"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9101728061837632087,
-  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "25f2e6f47202b016",
@@ -500646,53 +500699,5 @@
   "pushed": true,
   "sh": 6067239033180205404,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=12 op=N spread=0 burst=3"
- },
- {
-  "id": "934f3de63ce0dc17",
-  "ts": "2026-11-25T19:59:52+08:00",
-  "title": "浙江海港发布“十五五”发展规划 锻造港航供应链硬核力量",
-  "title_zh": "",
-  "body": "中新网杭州11月25日电(奚金燕)25日，浙江省海港集团、宁波舟山港集团在杭州召开新闻发布会，正式对外发布集团“十五五”发展规划。规划立足新时期发展机遇与挑战，迭代发展定位、明确阶段目标与实施路径，目标到2027年基本建成世界一流强港、世界一流企业。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-25/10737730.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0b79e6c11a32",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 3630992099610283191,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "6de9ba5040f89b8b",
-  "ts": "2026-11-25T19:59:43+08:00",
-  "title": "百时美施贵宝公司：POETYK SLE-1 试验达到 SRI-4 主要终点和关键次要终点",
-  "title_zh": "",
-  "body": "百时美施贵宝公司：POETYK SLE-1 试验达到 SRI-4 主要终点和关键次要终点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1745544.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "40b74f920880",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14836599965085676474,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
