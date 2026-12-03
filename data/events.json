@@ -1,5 +1,55 @@
 [
  {
+  "id": "cb44b348701473f2",
+  "ts": "2026-12-03T15:32:42+08:00",
+  "title": "Is winter gone? Hong Kong swelters through its hottest December day on record",
+  "title_zh": "香港创下12月最高气温记录",
+  "body": "Hong Kong recorded a sweltering maximum temperature of 28.9 degrees Celsius (84.02 Fahrenheit) on Thursday, the highest for December since records began, the city’s weather forecaster has said. According to the Hong Kong Observatory’s latest weather bulletin, winds are weak and conditions along the Guangdong coast are mainly fine. “Until 1.30pm, the maximum temperature recorded at the Observatory was 28.9 degrees, the highest on record for December,” the forecaster said. An easterly airstream...",
+  "summary": "香港12月4日气温达28.9摄氏度，创历史新高。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e0740b791844",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 16718343270075683433,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "34e88c060f9c5950",
+  "ts": "2026-12-03T15:32:20+08:00",
+  "title": "港府：正考虑完善AI相关法律法规，已初步检视超600条现行法例",
+  "title_zh": "港府：正考虑完善AI相关法律法规，已初步检视超600条现行法例",
+  "body": "12月2日，香港科技大学联同清华大学及新加坡国立大学举办“2026人工智能合作与治理国际论坛”。香港特别行政区政府律政司司长林定国致辞时表示，今年3月至今，跨部门工作小组已完成超过600条现行法例初步检视，政府正考虑立法或修例完善AI（人工智能）相关法律法规。法律改革委员会会就打击利用AI进行犯罪活动的问题开展独立研究，律政司亦会成立专责小组，研究有关保障未成年人使用社交媒体（包括与AI互动）的安全，以及涉及AI产品引致意外或造成损害的法律责任问题。",
+  "summary": "香港律政司初步检视超600条现行法例，考虑完善AI相关法律法规。",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunm0430991.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "AI行业监管加强可能影响相关企业合规成本。",
+  "cluster_id": "6508b7213c69",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5485364713232665441,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e7693d7e56885068",
   "ts": "2026-12-03T15:31:34+08:00",
   "title": "退役军人事务部：推动央企吸纳退役军人就业工作常态化制度化",
@@ -23,6 +73,30 @@
   "sh": 10424436964448666133,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "4e8492bffeb67829",
+  "ts": "2026-12-03T15:30:57+08:00",
+  "title": "宏观窗口期内极度敏感，黄金等待非农数据驱动变盘",
+  "title_zh": "",
+  "body": "美日连续上涨触发干预警报，欧元正面临“滞胀”危机?",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236731",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ffd41670ee44",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1415286531613944189,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "bb3c95af27de123d",
@@ -135,16 +209,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响中尼双边贸易，间接影响相关行业及企业业绩",
   "cluster_id": "126d0b81abe7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17943777718427814273,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -307,16 +382,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b6adf6878b67",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11379993259781974380,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
