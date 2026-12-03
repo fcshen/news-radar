@@ -1,5 +1,56 @@
 [
  {
+  "id": "f3c725e98366c699",
+  "ts": "2026-12-04T03:57:37+08:00",
+  "title": "美国总统特朗普：今早接到美联储主席沃什的电话",
+  "title_zh": "",
+  "body": "美国总统特朗普：今早接到美联储主席沃什的电话。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "948d82b2cd76",
+  "sources": [
+   "金十数据",
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1924254196127114680,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "221746cabb471fba",
+  "ts": "2026-12-04T03:57:00+08:00",
+  "title": "Nvidia’s Jensen Huang is battling to defend his stewardship over the AI ecosystem. And here’s how exposed the S&P 500 really is.",
+  "title_zh": "英伟达黄仁勋捍卫AI生态领导权，标普500受影响",
+  "body": "Roughly $4 out of every $10 in the S P 500 is riding directly on the AI buildout, according to one estimate",
+  "summary": "据估计，标普500中约40-70%的资金直接投资于AI建设。",
+  "url": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.0,
+  "level": "L1",
+  "impact": "AI相关投资可能影响相关ETF和个股表现。",
+  "cluster_id": "015ebdd3c5ef",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 5153631059679051859,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f883eb34a7c06a38",
   "ts": "2026-12-04T03:55:00+08:00",
   "title": "美国总统特朗普正准备签署两党《美国可负担性与就业法案》，使其正式成为法律",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能影响美国基建投资，间接影响相关行业股票表现。",
   "cluster_id": "b1e3a8e477db",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5115024808125804482,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -500461,53 +500513,5 @@
   "pushed": false,
   "sh": 9398240978219289225,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "a8426b1ecf83daca",
-  "ts": "2026-11-25T18:37:22+08:00",
-  "title": "券商启动创业板做市交易前期准备",
-  "title_zh": "",
-  "body": "金十数据11月25日讯，创业板引入做市商制度渐行渐近。近日，记者自券商处获悉，交易所加速推进创业板引入做市商相关工作，已取得证券做市交易业务资格的证券公司已在积极筹备创业板做市交易业务。有华南券商人士表示，公司已收到相关通知，根据《深圳证券交易所创业板股票做市交易业务细则（征求意见稿）》做好相关业务和技术准备。目前主要先指定做市业务牵头负责人和联络人，启动做市交易业务实施方案制定，并着手技术系统改造与联调测试准备。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "22bfb067d1bd",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3479673520785794,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "4171f83d9322bd5c",
-  "ts": "2026-11-25T18:35:27+08:00",
-  "title": "白俄罗斯总统卢卡申科：欧洲的安全架构不能没有俄罗斯",
-  "title_zh": "",
-  "body": "白俄罗斯总统卢卡申科：欧洲的安全架构不能没有俄罗斯。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c34c44a73d31",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4466851736210561601,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
