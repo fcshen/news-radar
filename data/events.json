@@ -1,5 +1,80 @@
 [
  {
+  "id": "7eb67bbebbfa2726",
+  "ts": "2026-12-04T04:11:44+08:00",
+  "title": "据英国金融时报：OpenAI、Anthropic(ANT.O)与美国政府就相关披露的加密应对措施进行了合作",
+  "title_zh": "据英国金融时报：OpenAI、Anthropic(ANT.O)与美国政府合作应对加密披露",
+  "body": "据英国金融时报：OpenAI、Anthropic(ANT.O)与美国政府就相关披露的加密应对措施进行了合作。",
+  "summary": "OpenAI、Anthropic与美国政府合作，应对加密披露措施。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响加密货币相关行业政策及市场情绪。",
+  "cluster_id": "7b1dd430e914",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9095618570207488721,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "588050c42d82e1ef",
+  "ts": "2026-12-04T04:11:34+08:00",
+  "title": "比特币短线拉升",
+  "title_zh": "",
+  "body": "比特币短线拉升。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr1978959.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d18041bd8c6c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9626542080474097001,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "be281765d745258d",
+  "ts": "2026-12-04T04:11:01+08:00",
+  "title": "市场消息：OpenAI 和 Anthropic 的相关研究结论并未攻破 RSA-2048 加密算法",
+  "title_zh": "市场消息：OpenAI 和 Anthropic 相关研究未攻破 RSA-2048 加密算法",
+  "body": "市场消息：OpenAI 和 Anthropic 的相关研究结论并未攻破 RSA-2048 加密算法。",
+  "summary": "OpenAI 和 Anthropic 研究未攻破 RSA-2048 加密算法。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8755200.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8a2256174313",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 363811528616935105,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7a89fa3ba0917adc",
   "ts": "2026-12-04T04:09:30+08:00",
   "title": "市场消息：OpenAI、Anthropic 披露的信息触发美国加密安全预警",
@@ -12,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "eff3787c96db",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6088487420689633045,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "25f2e6f47202b016",
@@ -2684,16 +2760,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 55.0,
+  "score": 57.0,
   "level": "L1",
   "impact": "可能影响预测市场相关产品在 A 股、ETF、期货市场的合规性。",
   "cluster_id": "267c6959c497",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "The Block"
   ],
   "pushed": false,
   "sh": 9581547653343613724,
-  "reason": "tier=80 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -500453,77 +500530,5 @@
   "pushed": false,
   "sh": 12175324589345496524,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "e096dcfaac684374",
-  "ts": "2026-11-25T18:52:27+08:00",
-  "title": "安培龙(301413)：安培龙：关于2027年度开展套期保值金融衍生品业务的可行性报告",
-  "title_zh": "",
-  "body": "安培龙(301413)：安培龙：关于2027年度开展套期保值金融衍生品业务的可行性报告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-25/83a62a03-11ff-41c6-b901-24e210cd135a.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "14631f56e7b1",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 16763234217993787541,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "9acac6dd0ca269af",
-  "ts": "2026-11-25T18:52:11+08:00",
-  "title": "安培龙(301413)：安培龙：关于使用自有资金支付募投项目部分款项及发行费用并以募集资金等额置换的公告",
-  "title_zh": "",
-  "body": "安培龙(301413)：安培龙：关于使用自有资金支付募投项目部分款项及发行费用并以募集资金等额置换的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-25/ee1109ee-cc4a-4aa2-9eb7-cf1eda3554b7.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "23f7a8ec1b00",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 15323154911445668142,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "fa4c23952321a728",
-  "ts": "2026-11-25T18:51:57+08:00",
-  "title": "华东重机：股票交易严重异常波动 提示相关风险",
-  "title_zh": "",
-  "body": "华东重机公告称，公司股票连续10个交易日（2026年11月12日至11月25日）收盘价格涨幅偏离值累计超100%，属于股票交易严重异常波动情形。近期已触发2次异常波动，当前或存在市场情绪过热、非理性炒作风险。截至2026年11月25日，公司滚动市盈率为100.70倍，显著高于所属通用设备制造业35.93倍的行业滚动市盈率，存在估值回落风险。经核查，公司日常经营正常，不存在应披露未披露重大事项，控股股东及实控人在异动期间未买卖公司股票。公司主营业务为集装箱装卸设备，芯片设计及解决方案业务尚处培育阶段，2026年上半年该业务营收1759.98万元，占比约2.32%，净亏损203.30万元，与全年3000万元净利润承诺差距较大，且产品非算力相关领域。公司正在推进2.92亿元定增事项，已获证监会同意注册批复。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxye8611312.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "41404b9474aa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5105507483388538329,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
