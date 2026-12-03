@@ -12,16 +12,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 76.2,
+  "score": 78.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "ce9bfc7c2221",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 3777555551544967187,
+  "reason": "tier=55 ent=2['白宫', 'SEC'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "33205552bc7a4a7a",
+  "ts": "2026-12-04T01:36:00+08:00",
+  "title": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+  "title_zh": "施瓦布李·安·桑德斯：美联储加息步伐或影响2027年股市回报",
+  "body": "Schwab’s chief investment strategist explains why the economy is vulnerable if AI spending slows, why the S P 500 hides much deeper losses in the average stock and how to rebalance.",
+  "summary": "施瓦布首席投资策略师分析经济易受AI支出放缓影响，指出标普500平均股隐藏更深亏损，并讨论再平衡方法。",
+  "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "美联储加息预期影响市场情绪，需关注相关板块表现。",
+  "cluster_id": "8edcab54bbab",
+  "sources": [
+   "MarketWatch"
   ],
   "pushed": false,
-  "sh": 3777555551544967187,
-  "reason": "tier=55 ent=2['白宫', 'SEC'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+  "sh": 1716997677835946499,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "53662e2325e75bac",
@@ -500319,29 +500346,5 @@
   "sh": 4308314317605411872,
   "reason": "tier=80 ent=1['north korea'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "template"
- },
- {
-  "id": "7482de941faa0a68",
-  "ts": "2026-11-25T17:24:45+08:00",
-  "title": "久日新材：获中信银行天津分行最高2.25亿元回购专项贷款承诺",
-  "title_zh": "",
-  "body": "久日新材公告称，公司此前审议通过股份回购方案，拟使用1.50亿元-2.50亿元以集中竞价方式回购股份，回购价格不超30元/股，回购期限为董事会审议通过之日起3个月内，回购股份用于维护公司价值及股东权益。近日公司取得中信银行天津分行出具的贷款承诺函，该行拟提供不超过2.25亿元专项贷款用于公司回购股票，贷款期限不超过3年，具体贷款事项以正式签订的贷款合同为准。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxye8547576.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "538f71edbb16",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2395012725032426275,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
