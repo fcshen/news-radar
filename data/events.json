@@ -1,5 +1,78 @@
 [
  {
+  "id": "3d2b47bdfa048804",
+  "ts": "2026-12-04T03:44:38+08:00",
+  "title": "伊朗议会议长卡利巴夫：伊朗与邻国被一个地区和共同命运所束缚，安全与经济发展密不可分",
+  "title_zh": "",
+  "body": "伊朗欢迎任何反映各国合法关切的区域安全举措，并准备共同建设。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbb68c630014",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18219932068165175357,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a3798394b44ceb4a",
+  "ts": "2026-12-04T03:44:24+08:00",
+  "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+  "title_zh": "通用电气Vernova股价上涨：CEO暗示订单强劲，缓解软银持股担忧",
+  "body": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+  "summary": "通用电气Vernova股价上涨，CEO表示订单强劲，缓解投资者对软银持股的担忧。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "可能提振相关行业ETF表现，期货市场关注订单情况。",
+  "cluster_id": "06b030f2617b",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 7721153485574888816,
+  "reason": "tier=80 ent=1['softbank'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6dded9b222a4d6de",
+  "ts": "2026-12-04T03:42:46+08:00",
+  "title": "美国总统特朗普：雪佛龙首席执行官在委内瑞拉的工作做得很好",
+  "title_zh": "",
+  "body": "美国总统特朗普：雪佛龙首席执行官在委内瑞拉的工作做得很好。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafs8744992.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a18058a0605a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17491139744123689288,
+  "reason": "tier=55 ent=2['委内瑞拉', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "05f065b772dbd10d",
   "ts": "2026-12-04T03:41:46+08:00",
   "title": "乌克兰能源部长表示，过去三天内俄军对乌克兰目标发动了40次袭击，反复打击导致修复工作受阻",
@@ -12,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "de451a5b95f2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14569342227669816774,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "3209a56902c60aec",
@@ -86,17 +160,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3d58a4eff5dc",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 7175225531577682512,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "81d2809e886fbb17",
@@ -147,6 +222,31 @@
   "pushed": false,
   "sh": 9654654976303727831,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4182fc15cf89971f",
+  "ts": "2026-12-04T03:37:42+08:00",
+  "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+  "title_zh": "挪威取消诺贝尔和平奖主席连任，破125年传统",
+  "body": "Norway’s ruling party declined to renominate Nobel Peace Prize chair for a second term, breaking a 125-year tradition.",
+  "summary": "挪威执政党拒绝再次提名诺贝尔和平奖主席连任，打破125年惯例。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce6c09bc816d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9798895933094638769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -236,17 +336,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "47859d752834",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5335085438254760293,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "e1ea59e0578c8974",
@@ -500400,103 +500502,5 @@
   "pushed": false,
   "sh": 10319699965734690211,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "5ea90f099ab6f1b9",
-  "ts": "2026-11-25T18:32:47+08:00",
-  "title": "星展银行新加坡人民币清算行业务正式启动",
-  "title_zh": "",
-  "body": "11月25日，星展银行宣布，其新加坡人民币清算行业务已正式启动，并在新加坡完成全球首批由外资人民币清算行开展的人民币贸易融资交易。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxye8595894.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "706ba298fb6d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6344442857046869315,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "ac816cc4cc9444ea",
-  "ts": "2026-11-25T18:32:36+08:00",
-  "title": "阿根廷米莱的关键盟友表示，除非经济改善，否则连任面临风险",
-  "title_zh": "",
-  "body": "阿根廷米莱的关键盟友表示，除非经济改善，否则连任面临风险。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1819399.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2512888e146d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8542548988504602075,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3"
- },
- {
-  "id": "c5d162558f976419",
-  "ts": "2026-11-25T18:32:24+08:00",
-  "title": "以色列法院要求总检察长重新考虑针对总理的其他指控",
-  "title_zh": "",
-  "body": "以色列法院要求总检察长重新考虑针对总理的其他指控。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1819252.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "c4b306f0c1a1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 7198150669979691071,
-  "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "4e545c0e67b9c1ec",
-  "ts": "2026-11-25T18:32:13+08:00",
-  "title": "巴基斯坦KSE-100指数初步收跌0.2%，报178187.30点",
-  "title_zh": "",
-  "body": "巴基斯坦KSE-100指数初步收跌0.2%，报178187.30点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1819112.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f65260560c6f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14307743278381231305,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
