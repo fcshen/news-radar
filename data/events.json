@@ -1,5 +1,53 @@
 [
  {
+  "id": "9306815dbf29cd12",
+  "ts": "2026-12-04T05:03:54+08:00",
+  "title": "Anthropic收涨8.3%，创收盘历史新高",
+  "title_zh": "",
+  "body": "Anthropic收涨8.3%，创收盘历史新高。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3210279",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "63355419cb49",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17025235306465765203,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
+  "id": "15e7edc74e46767a",
+  "ts": "2026-12-04T05:02:47+08:00",
+  "title": "Anthropic股价上涨8.3%，收于历史新高",
+  "title_zh": "",
+  "body": "Anthropic股价上涨8.3%，收于历史新高。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafr1997495.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6ca53f33f957",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5873186579446080272,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
   "id": "5150be3ac84e7a4c",
   "ts": "2026-12-04T05:01:12+08:00",
   "title": "市场消息：瑞萨电子拟斥资约 700 亿日元收购液晶厂商夏普位于三重县的工厂",
@@ -236,16 +284,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "29cf436540d2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 587140551209441760,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "08aa9639291e8a4c",
@@ -7611,16 +7660,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "欧洲国债收益率波动或影响全球债市情绪。",
   "cluster_id": "afa1625fc66f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3080034251355713795,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -500545,53 +500595,5 @@
   "pushed": false,
   "sh": 9514296879236563284,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "e6baf44bc9c58f5d",
-  "ts": "2026-11-25T19:13:41+08:00",
-  "title": "Boss直聘(BZ.N)将回购至多5亿美元股票",
-  "title_zh": "",
-  "body": "Boss直聘(BZ.N)将回购至多5亿美元股票。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5293a69c8411",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13982477690631185990,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "910d33f9ab42420b",
-  "ts": "2026-11-25T19:13:33+08:00",
-  "title": "中国有色集团与华为签署战略合作框架协议",
-  "title_zh": "",
-  "body": "据华为消息，中国有色矿业集团有限公司（简称“中国有色集团”）与华为技术有限公司（简称“华为”）在东莞签署战略合作框架协议。根据协议，双方将在供应链、数智化转型顶层设计、产业智能化、人工智能等领域探索合作，联合开展前沿科技领域关键技术攻关与企业标准制定，培养复合型数智化人才，携手推动行业数智化发展。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyefz1720098.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "911b96c0bad8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6934563264160352425,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
