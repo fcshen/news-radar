@@ -1,5 +1,55 @@
 [
  {
+  "id": "67c9f6746f5a3264",
+  "ts": "2026-12-04T04:58:32+08:00",
+  "title": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
+  "title_zh": "瑞萨电子拟收购关闭的夏普液晶工厂生产AI服务器芯片",
+  "body": "",
+  "summary": "瑞萨电子计划收购夏普关闭的液晶工厂，用于生产AI服务器芯片。",
+  "url": "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "半导体设备需求或增",
+  "cluster_id": "6b64a895aaa1",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 374610769086939199,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a73432dd4a2148b7",
+  "ts": "2026-12-04T04:56:25+08:00",
+  "title": "受巴西财政担忧拖累，拉美股市延续跌势",
+  "title_zh": "受巴西财政担忧拖累，拉美股市延续跌势",
+  "body": "追踪拉丁美洲股票和货币的 MSCI 明晟指数周四有望连续第三个交易日走低；此前有报道显示巴西限制公共支出的举措已被搁置一旁，受巴西市场下跌拖累，拉美资产承压。MSCI明晟拉美股票指数跌1.9%，拉美货币指数跌1.1%，两大指数均触及一周低点。据当地报纸《圣保罗州报》（Estadao）报道，巴西总统卢拉已搁置与经济团队就遏制教育和医疗支出增长措施展开的讨论。受此消息影响，巴西Bovespa指数下跌1%，巴西雷亚尔兑美元汇率下跌1.5%。",
+  "summary": "巴西限制公共支出举措搁置，拉美股市及货币指数下跌。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxafw9843039.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "拉美股市波动可能影响相关投资情绪。",
+  "cluster_id": "7d4e55d602d8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9548688861830544076,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "52958b9fb415b19c",
   "ts": "2026-12-04T04:51:42+08:00",
   "title": "追踪拉丁美洲股票和货币的 MSCI 明晟指数周四有望连续第三个交易日走低",
@@ -1054,6 +1104,31 @@
   "engine": "primary"
  },
  {
+  "id": "ab70638640233774",
+  "ts": "2026-12-04T04:11:57+08:00",
+  "title": "Jensen Huang says AI chips likely were smuggled into China in brutal Senate hearing",
+  "title_zh": "在参议院的严厉听证会上，黄仁勋表示人工智能芯片很可能被走私到中国",
+  "body": "The Nvidia boss faces an intense grilling from US lawmakers over AI chip smuggling, his extramarital affair with an alleged Chinese spy, and national security concerns.",
+  "summary": "Nvidia的老板正面临美国议员的严厉质询，事关AI芯片走私、他与一名涉嫌为中国间谍的女性的婚外情以及国家安全问题。",
+  "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ddf68f2f53e5",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 650062611655568497,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "template"
+ },
+ {
   "id": "7eb67bbebbfa2726",
   "ts": "2026-12-04T04:11:44+08:00",
   "title": "据英国金融时报：OpenAI、Anthropic(ANT.O)与美国政府就相关披露的加密应对措施进行了合作",
@@ -1271,16 +1346,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "能源项目投资增加，可能影响相关行业ETF表现。",
   "cluster_id": "70169d293e2c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13131573767897915755,
-  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -500513,77 +500589,5 @@
   "pushed": false,
   "sh": 6322459460417467143,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "f27e134842651e91",
-  "ts": "2026-11-25T19:08:43+08:00",
-  "title": "华新科技：控股子公司拟参设存储封测公司",
-  "title_zh": "",
-  "body": "华新科技(301265.SZ)公告称，公司控股子公司海南慧镕拟与张勇团队及关联人张旭然共同出资设立慧镕封测，注册资本5000万元。公司控股子公司海南慧镕从事存储芯片再制造业务，目前已具备存储颗粒拆解与再制造能力，本次投资存储芯片封装与测试项目，是公司补齐存储产业链封装测试环节的关键举措，有利于提升公司在存储芯片领域的产业完整性与业务自主性。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5a4797dc8b3d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5858759402982308780,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "c60323fea13d8d9a",
-  "ts": "2026-11-25T19:07:46+08:00",
-  "title": "洋河股份：经销商库存得到有效去化 主导产品价格企稳",
-  "title_zh": "",
-  "body": "洋河股份在投资者关系活动中表示，公司围绕“稳价盘、去库存、促动销”，经营导向向动销开瓶转变，目前渠道库存较低，经销商库存得到有效去化，市场库存日趋合理，部分市场经销商库存已调控在一个月左右。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "46e803d72cc5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3191971332559702996,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "4dd7e8bf4758bab7",
-  "ts": "2026-11-25T19:07:37+08:00",
-  "title": "市场消息：消息人士称，波兰已就于乌克兰上空击落导弹一事向北约进行询问",
-  "title_zh": "",
-  "body": "市场消息：消息人士称，波兰已就于乌克兰上空击落导弹一事向北约进行询问。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "c8edef2359dd",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 6226295757099161140,
-  "reason": "tier=55 ent=2['乌克兰', '北约'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3"
  }
 ]
