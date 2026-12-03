@@ -1,5 +1,31 @@
 [
  {
+  "id": "cdabb39ca0aafad3",
+  "ts": "2026-12-04T03:21:50+08:00",
+  "title": "美国国家安全局要求AI公司限制密码学研究",
+  "title_zh": "美国国家安全局要求AI公司限制密码学研究",
+  "body": "金十数据12月4日讯，据外媒援引知情人士报道，美国国家安全局（NSA）近几周要求OpenAI和Anthropic暂停密码学研究，并将后续相关工作严格限制在一个与NSA密切协调的小型专门团队内，反映出该机构对人工智能可能威胁现有加密技术的担忧正在加剧。NSA近期还自行利用AI对现有密码标准进行压力测试，相关测试结果受到严格保密。该机构同时敦促企业加快采用能够抵御未来量子计算攻击的加密技术。报道指出，NSA担忧先进AI模型可能发现互联网广泛使用的加密标准存在重大漏洞。一旦相关能力成熟，可能危及大量加密通信。12月1日，已有报道称，OpenAI首席研究官MarkChen近日告诉公司研究人员，停止利用公司的AI技术来解决可能破坏密码学的数学或算法问题。美国8家大型科技公司联合此前也呼吁加快采用抗量子密码技术。",
+  "summary": "美国NSA要求OpenAI和Anthropic暂停密码学研究，限制相关研究。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能影响加密技术相关企业及产品研发。",
+  "cluster_id": "fdc98b15bf84",
+  "sources": [
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17130656715359323683,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "75aa57851df341ce",
   "ts": "2026-12-04T03:20:56+08:00",
   "title": "惠誉预计2027年北美杠杆融资前景将恶化",
@@ -160,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d5dafb80c9e5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16531911027970381616,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "325cc6368495bd66",
@@ -7447,16 +7474,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e6ec11ea131b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4505243836539540929,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5ec70e09ce4b743a",
@@ -500448,29 +500476,5 @@
   "pushed": false,
   "sh": 4696111945045841516,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "b1ecc84aff347702",
-  "ts": "2026-11-25T18:19:10+08:00",
-  "title": "逸仙电商第三季度营收8.85亿元同比下降11.4% 护肤业务收入增长22.3%",
-  "title_zh": "",
-  "body": "逸仙电商（YSG）公布2026年第三季度未经审计财务业绩。期内实现净收入8.845亿元人民币，同比下降11.4%；毛利6.936亿元，同比下降11.1%；毛利率为78.4%，上年同期为78.2%；净亏损1.29亿元，上年同期净亏损7040万元；非GAAP净亏损6770万元，上年同期为5150万元。分业务看，护肤品牌收入6.001亿元，同比增长22.3%，占总收入的67.8%，上年同期为49.2%；彩妆品牌收入同比下降44.2%。公司表示，收入下降主要受彩妆业务收入下滑影响，护肤业务增长部分抵消了这一影响。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizxxyc1810608.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7ba326c3a4a6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14482446764715144363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=3"
  }
 ]
