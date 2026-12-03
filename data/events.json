@@ -74,6 +74,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "b247a79956d2588c",
+  "ts": "2026-12-04T05:23:53+08:00",
+  "title": "Twitch names Discord chairman Stephen Gillett as CEO",
+  "title_zh": "Twitch任命Discord董事长Stephen Gillett为CEO",
+  "body": "",
+  "summary": "Twitch宣布任命Discord董事长Stephen Gillett为公司CEO。",
+  "url": "https://www.channelnewsasia.com/business/twitch-names-discord-chairman-stephen-gillett-ceo-6603456",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b2049f2fcc61",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 5274560780187212373,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "4e60866fd212c42d",
   "ts": "2026-12-04T05:23:33+08:00",
   "title": "周四（12月3日），美股行业ETF多数收涨，半导体ETF涨3.02%，全球科技股指数ETF涨1.93%，科技行业ETF涨",
@@ -949,6 +974,31 @@
   "pushed": false,
   "sh": 9456050859490700379,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0febcc4ad4678416",
+  "ts": "2026-12-04T05:03:22+08:00",
+  "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+  "title_zh": "黄仁勋接受质询：Nvidia CEO 受到两党参议员严厉对待",
+  "body": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+  "summary": "Nvidia CEO 黄仁勋在国会接受质询，受到两党参议员严厉对待，特朗普在社交媒体上赞扬黄仁勋。",
+  "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "fa7e2237acf6",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4939395203017487473,
+  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1841,16 +1891,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "加密技术相关股票波动可能增加",
   "cluster_id": "2f386d6fbcf0",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 7889000400805793101,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -500590,54 +500641,5 @@
   "pushed": false,
   "sh": 1459624782881713985,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "7289b6263d228877",
-  "ts": "2026-11-25T19:32:16+08:00",
-  "title": "伊拉克国家电视台称，联邦最高法院已裁定，巴格达可以部署军队以保卫伊拉克的国际边境，包括库尔德斯坦地区的边境",
-  "title_zh": "",
-  "body": "伊拉克国家电视台称，联邦最高法院已裁定，巴格达可以部署军队以保卫伊拉克的国际边境，包括库尔德斯坦地区的边境。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a5e89f0b8e96",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13688424850679838155,
-  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "ff3b8bb7161c38eb",
-  "ts": "2026-11-25T19:32:07+08:00",
-  "title": "Hong Kong audit watchdog urges faster recovery of HK$131m defaulted student loans",
-  "title_zh": "香港审计监管机构敦促加快追回1.31亿港元逾期未还的学生贷款",
-  "body": "Hong Kong’s audit watchdog has urged the government to speed up efforts to recover more than HK$131 million in defaulted student loans, after finding that nearly 10,000 cases were in arrears, with legal action yet to begin in almost half of them. But the agency responsible for handling the loans for post-secondary and tertiary students defended the situation, saying it related to a five-year period during and after the Covid-19 pandemic, when the government offered supportive measures that put...",
-  "summary": "香港审计署敦促政府加快追讨逾1.31亿港元逾期未还的学生贷款，此前审计署发现近1万笔贷款逾期未还，其中近一半的案件尚未提起法律诉讼。",
-  "url": "https://www.scmp.com/news/hong-kong/education/article/3375768/hong-kong-audit-watchdog-urges-faster-recovery-hk131m-defaulted-student-loans",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 58.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ab5656149966",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 10177067033764912915,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
