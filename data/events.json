@@ -1,5 +1,30 @@
 [
  {
+  "id": "1bc74b84d021bb6d",
+  "ts": "2026-12-04T06:55:32+08:00",
+  "title": "China vows to engage both US parties in Congress as chip curbs loom",
+  "title_zh": "中国承诺与美国国会两大政党接触，芯片限制临近",
+  "body": "A senior Chinese diplomat said on Thursday that Beijing will reach out to both major political parties in the US Congress to “explain the logic” of better ties between the two countries, even as lawmakers plan to pass multiple China-related bills this month. “We will go to the Capitol Hill, and we will talk to the newly elected congressmen, congresswomen and senators to explain the logic of our two countries, why we should get along with each other,” said Qiu Wenxing, the deputy chief of mission...",
+  "summary": "中国外交官表示将接触美国国会两大政党，解释改善关系的逻辑。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.0,
+  "level": "L1",
+  "impact": "中美关系紧张可能影响科技股表现。",
+  "cluster_id": "bcb813560068",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 2554072779869540054,
+  "reason": "tier=80 ent=1['congress'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "102cb9728a5542b3",
   "ts": "2026-12-04T06:53:47+08:00",
   "title": "研发卡壳，日本“芯片国家队”推迟出货",
@@ -708,16 +733,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "能源板块或受提振",
   "cluster_id": "d3fca00a428e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16313411059510163327,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -500729,29 +500755,5 @@
   "pushed": false,
   "sh": 3780947071632076236,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "08f9a60a4e7d56ea",
-  "ts": "2026-11-25T20:19:34+08:00",
-  "title": "据两名印度政府高级官员透露，印度目前并不打算积极推进与英国的双边投资协定谈判",
-  "title_zh": "",
-  "body": "由于双方在税收问题及国际仲裁准入机制上存在分歧，谈判已陷入停滞。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "80f5ea018453",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1189288776115862542,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
