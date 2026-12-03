@@ -1,5 +1,54 @@
 [
  {
+  "id": "f2b2768628f66939",
+  "ts": "2026-12-03T12:32:33+08:00",
+  "title": "巴基斯坦KSE-100指数下跌1%，至175,264.50",
+  "title_zh": "",
+  "body": "巴基斯坦KSE-100指数下跌1%，至175,264.50。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2287881.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9d4d9ba219d4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14022875800496057834,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "7c6ebda43f1e6f1b",
+  "ts": "2026-12-03T12:32:15+08:00",
+  "title": "Nvidia's General Counsel contradicts CEO Jensen Huang before Congress",
+  "title_zh": "英伟达法务总监国会证词与CEO黄仁勋意见相左",
+  "body": "",
+  "summary": "Nvidia法务总监在国会作证时，其观点与CEO黄仁勋存在分歧。",
+  "url": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+  "source": "CoinDesk",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "0dd5d9876e9e",
+  "sources": [
+   "CoinDesk"
+  ],
+  "pushed": false,
+  "sh": 6126959692661136483,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ed23817eb21f12d7",
   "ts": "2026-12-03T12:30:59+08:00",
   "title": "中国石油天然气集团公司研究部门表示，由于人口达峰和经济结构调整削弱需求增长，中国石油需求将在2026-2030年期间见顶",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 11783196269751953541,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "c50c95b6a7624a5c",
+  "ts": "2026-12-03T12:30:26+08:00",
+  "title": "中科天塔完成3亿元A轮系列融资",
+  "title_zh": "中科天塔完成3亿元A轮系列融资",
+  "body": "【中科天塔完成3亿元A轮系列融资】近日，西安中科天塔科技股份有限公司宣布完成A++轮融资，融资金额3亿元。本轮融资由建信投资领投，中银资产、西安财金、长安汇通、中信建投资本跟投。本轮所募资金，将主要用于新一代星载激光通信终端产线建设及“华山”大模型的研发升级，进一步提升星载激光通信终端的产品研发及量产交付能力，持续优化“华山”大模型性能，推进配套算力迭代更新。中科天塔是中国科学院西安光学精密机械研究所在商业航天领域打造的产业化平台。",
+  "summary": "中科天塔完成3亿元A++轮融资，资金用于产线建设和模型研发。",
+  "url": "http://finance.eastmoney.com/a/202612033946404812.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关航天产业链公司股价。",
+  "cluster_id": "c52fca63ba45",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16627840632911871026,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2917a7a5103f1987",
@@ -61,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响公司通信业务板块表现。",
   "cluster_id": "5bb1e0503be6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5551124235519584724,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -111,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "汽车产业链相关股票可能受益",
   "cluster_id": "6e1c8de6e01c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14141303658330984468,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -161,16 +237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c65923d8ae17",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7406913331185216490,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c13f63a8737dbedd",
@@ -613,16 +690,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ce63d1f984de",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6231311245237558748,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f295c4fb743ca8d6",
