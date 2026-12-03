@@ -1,5 +1,30 @@
 [
  {
+  "id": "b3c5fcbc80009951",
+  "ts": "2026-12-04T00:22:22+08:00",
+  "title": "黄仁勋：与英伟达一名资深员工发生了婚外情，这名员工仍然在岗",
+  "title_zh": "",
+  "body": "我违反了英伟达的行为准则。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3210186",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "71aa022435e1",
+  "sources": [
+   "华尔街见闻",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15785721839816672049,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "eb044cd3a6d7dd20",
   "ts": "2026-12-04T00:21:04+08:00",
   "title": "开云集团首席执行官：我们计划在产品上投入更多资金以确保质量",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c49292551ab2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11411350732538680717,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ce20d2dbe3bc9910",
@@ -1971,6 +1997,31 @@
   "pushed": false,
   "sh": 2324082737080345417,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bfa20f532e7e3d37",
+  "ts": "2026-12-03T23:53:12+08:00",
+  "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
+  "title_zh": "贝内特要求适得其反，内塔尼亚胡未来成疑",
+  "body": "Netanyahu may be running out of political lifelines, but Israeli opposition still faces hurdles.",
+  "summary": "内塔尼亚胡政治支持减少，以色列反对派面临挑战。",
+  "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8ee2b33f64b4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1406755853846261057,
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -500184,53 +500235,5 @@
   "pushed": false,
   "sh": 10671072224726581098,
   "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0a7fcffb236ff682",
-  "ts": "2026-11-25T16:47:28+08:00",
-  "title": "当AI模型本身也可能被攻击者利用，企业是否愿意向模型提供商购买安全服务？这将成为OpenAI必须面对的商业考验",
-  "title_zh": "",
-  "body": "当AI模型本身也可能被攻击者利用，企业是否愿意向模型提供商购买安全服务？这将成为OpenAI必须面对的商业考验。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236016",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a98ffc19c7a7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15088158999265296990,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "37191ff0c59cb708",
-  "ts": "2026-11-25T16:47:26+08:00",
-  "title": "中国广核：台山3号机组开始全面建设",
-  "title_zh": "",
-  "body": "金十数据11月25日讯，中国广核公告，公司子公司中广核台山第二核电有限公司的台山3号机组已于2026年11月25日进行核反应堆主厂房第一罐混凝土浇筑，即该机组于该日开始全面建设，进入土建施工阶段。台山3号机组采用华龙一号核电技术，单台装机容量为1200MW。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aa0092722ca7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15555014386842657491,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
