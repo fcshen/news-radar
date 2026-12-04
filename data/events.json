@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4aec7b1bb003",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 108705689007702153,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "241452e69215b331",
+  "ts": "2026-12-05T01:26:03+08:00",
+  "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+  "title_zh": "特朗普和肯尼迪推翻FDA科学家关于产品安全决定",
+  "body": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
+  "summary": "特朗普和肯尼迪干预FDA，推翻科学家关于产品安全决定。",
+  "url": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "95e9f8ceff16",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 12397838790225271213,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "e9462cfd7645d701",
@@ -99,6 +125,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
+  "id": "e36a630cf6e7ac5a",
+  "ts": "2026-12-05T01:23:08+08:00",
+  "title": "Jefferies names top picks in U.S. machinery sector for 2027",
+  "title_zh": "Jefferies发布2027年美国机械行业首选股",
+  "body": "",
+  "summary": "Jefferies发布2027年美国机械行业股票推荐名单。",
+  "url": "https://www.investing.com/news/stock-market-news/jefferies-names-top-picks-in-us-machinery-sector-for-2027-5067782",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2786de434e8f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11228578542792182465,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "47a29851fa79e406",
   "ts": "2026-12-05T01:21:33+08:00",
   "title": "美国参议院民主党成员们敦促货币监理署（OCC）、商品期货交易委员会（CFTC）调查World Liberty Finan",
@@ -145,6 +196,31 @@
   "pushed": false,
   "sh": 9740748303978632346,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "503e0316c96caeca",
+  "ts": "2026-12-05T01:19:14+08:00",
+  "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+  "title_zh": "华尔街受挫，英伟达、OpenAI推升AI疑虑",
+  "body": "",
+  "summary": "英伟达和OpenAI引发市场对AI的担忧，华尔街股市下跌。",
+  "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "科技股可能承压，关注AI相关ETF表现。",
+  "cluster_id": "56298729b821",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8954776328251520094,
+  "reason": "tier=55 ent=3['OpenAI', 'nvidia'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "9d8b81f7dc616043",
@@ -371,6 +447,81 @@
   "engine": "primary"
  },
  {
+  "id": "b4d0e3a7c1dbfc1d",
+  "ts": "2026-12-05T01:12:57+08:00",
+  "title": "Large-cap dividend stocks with yields above 3%",
+  "title_zh": "大型股息股票收益率超3%：Investing.com",
+  "body": "",
+  "summary": "Investing.com报道，大型股息股票收益率超过3%。",
+  "url": "https://www.investing.com/news/stock-market-news/largecap-dividend-stocks-with-yields-above-3-93CH-5067773",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "可能吸引寻求稳定收益的投资者关注。",
+  "cluster_id": "8c5805879dbf",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3287863684945464498,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "442585e1a5686d22",
+  "ts": "2026-12-05T01:12:51+08:00",
+  "title": "Blackstone’s $74.5 billion private credit fund sees fewer withdrawal requests",
+  "title_zh": "黑石74.5亿美元私募信贷基金撤资请求减少",
+  "body": "",
+  "summary": "黑石74.5亿美元私募信贷基金撤资请求减少，规模达74.5亿美元。",
+  "url": "https://www.investing.com/news/stock-market-news/blackstones-745-billion-private-credit-fund-sees-fewer-withdrawal-requests-5067515",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "可能反映市场对私募信贷基金信心增强。",
+  "cluster_id": "096413e3a3da",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2762081224065639668,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "dc81c2a64c6e1e16",
+  "ts": "2026-12-05T01:12:38+08:00",
+  "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
+  "title_zh": "委内瑞拉石油合约将审查，若反对派胜选可能改变",
+  "body": "",
+  "summary": "顾问称，若委内瑞拉反对派赢得选举，石油合约将进行审查。",
+  "url": "https://www.investing.com/news/commodities-news/venezuela-oil-contracts-will-be-reviewed-and-could-be-changed-if-opposition-wins-election-adviser-says-5067772",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.7,
+  "level": "L0",
+  "impact": "委内瑞拉石油政策变动可能影响国际油价。",
+  "cluster_id": "b44d8df31485",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9250693944114626723,
+  "reason": "tier=55 ent=1['venezuela'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "570efd180ab2648c",
   "ts": "2026-12-05T01:11:35+08:00",
   "title": "Gemini：我们确信椭圆曲线密码体系并未被攻破",
@@ -470,6 +621,31 @@
   "pushed": false,
   "sh": 13337216168328686411,
   "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f001da87d19ba16a",
+  "ts": "2026-12-05T01:10:28+08:00",
+  "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
+  "title_zh": "美国就业数据意外下降，金价反弹",
+  "body": "",
+  "summary": "美国就业数据意外下降，金价回升。",
+  "url": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "或提振黄金ETF需求",
+  "cluster_id": "40566b4fe1da",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7147858924868663617,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3886,16 +4062,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.1,
+  "score": 57.8,
   "level": "L1",
   "impact": "",
   "cluster_id": "36439a921f43",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 23935449056176339,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -4642,16 +4819,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响市场对经济前景的信心。",
   "cluster_id": "9029f9e3c5f5",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "Cointelegraph"
   ],
   "pushed": false,
   "sh": 862726019714128942,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502116,177 +502294,5 @@
   "pushed": false,
   "sh": 2537950900459848116,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "22d09b441c368991",
-  "ts": "2026-11-27T10:23:53+08:00",
-  "title": "新西兰总理：执政联盟各方需寻求共识",
-  "title_zh": "",
-  "body": "新西兰总理：执政联盟各方需寻求共识。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhk7845177.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ebd0af8358d4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6391560975172564239,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "cf5f3d1f35b92cbb",
-  "ts": "2026-11-27T10:23:32+08:00",
-  "title": "南向资金净买入额达10亿港元",
-  "title_zh": "",
-  "body": "南向资金净买入额达10亿港元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhk7844839.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "de341869d98b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14634798872866859241,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "82377b693a5abc81",
-  "ts": "2026-11-27T10:23:23+08:00",
-  "title": "宝马新世代i3正式上市",
-  "title_zh": "",
-  "body": "11月27日，宝马中国宣布，新世代BMW i3正式上市，大订通道同步开启。新车提供三款配置，全国统一价为24.99万-31.99万元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhq5580667.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "44f76e122ac9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8963481696952259959,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d6c8ac283a73895f",
-  "ts": "2026-11-27T10:23:02+08:00",
-  "title": "新西兰总理拉克森：要是重新举行大选，新西兰人民可不会感谢我们",
-  "title_zh": "",
-  "body": "新西兰总理拉克森：要是重新举行大选，新西兰人民可不会感谢我们。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a912510a60ff",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10052189209536639747,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2747282746acbb3d",
-  "ts": "2026-11-27T10:22:57+08:00",
-  "title": "沃尔玛中国在深圳成立沃小智科技公司 注册资本2.1亿",
-  "title_zh": "沃尔玛中国在深成立沃小智科技 注册资本2.1亿",
-  "body": "天眼查App显示，近日，深圳沃小智科技有限公司成立，法定代表人为蒋旭，注册资本2.1亿元人民币，经营范围包括信息技术咨询服务、计算机软硬件及辅助设备零售、计算机软硬件及外围设备制造等。股东信息显示，该公司由沃尔玛（中国）投资有限公司全资持股。",
-  "summary": "沃尔玛中国在深圳成立沃小智科技公司，注册资本2.1亿，经营范围包括信息技术咨询等。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhi1067801.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "沃尔玛投资科技公司可能影响相关产业链公司股价。",
-  "cluster_id": "718bb4782d16",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4929329077010393718,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d1e4cc20913d8796",
-  "ts": "2026-11-27T10:22:46+08:00",
-  "title": "紫金矿业在龙岩成立新工业公司 注册资本4亿",
-  "title_zh": "紫金矿业在龙岩成立新工业公司 注册资本4亿",
-  "body": "天眼查App显示，近日，龙岩紫金工业有限公司成立，法定代表人为周建辉，注册资本4亿元人民币，经营范围含金属材料制造、非金属矿物制品制造、选矿等。股东信息显示，该公司由紫金矿业旗下福建省金璞矿业投资有限公司全资持股。",
-  "summary": "紫金矿业在龙岩成立新公司，注册资本4亿，涉金属材料制造等。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhq5580132.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "紫金矿业投资布局或影响公司股价及行业板块表现。",
-  "cluster_id": "32390cdc70bf",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5650600333869662767,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c98bcdefd27ee9ff",
-  "ts": "2026-11-27T10:22:33+08:00",
-  "title": "小鹏机器人广州车展登台演讲：希望卖车方面自己可以像人类一样好",
-  "title_zh": "小鹏机器人广州车展登台演讲：希望卖车方面自己可以像人类一样好",
-  "body": "11月27日，在2026广州车展上，何小鹏邀请小鹏高阶通用人形机器人IRON以“发布会发言人”身份登台演讲。演讲中，IRON表示，希望在卖车这件事上，自己可以做得像人类一样好。广州车展期间，小鹏IRON将在导购、导览和社交互动等环节中，展现多模态交互能力。按计划，小鹏IRON将于2027年下半年全球上市。",
-  "summary": "小鹏高阶通用人形机器人IRON在广州车展登台演讲，计划2027年下半年全球上市。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhp3251048.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "小鹏汽车技术进步可能影响汽车行业及相关产业链。",
-  "cluster_id": "02a459fb3b4e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4756459017273754628,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
