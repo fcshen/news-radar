@@ -1,5 +1,29 @@
 [
  {
+  "id": "0c1878aa6cece1ce",
+  "ts": "2026-12-05T06:36:21+08:00",
+  "title": "沙特领导的联军称，拦截并摧毁了也门胡塞武装向利雅得地区发射的弹道导弹",
+  "title_zh": "",
+  "body": "沙特领导的联军称，拦截并摧毁了也门胡塞武装向利雅得地区发射的弹道导弹。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrvm5136837.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e4897ef7de8a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10435486116483140,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "ced3f2e9984016f6",
   "ts": "2026-12-05T06:34:50+08:00",
   "title": "11月份中国大宗商品价格指数同比上涨15.5%",
@@ -159,17 +183,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "75c99d5580ad",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15346717323804012013,
-  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "3315c1dffd8874cc",
@@ -502377,31 +502402,6 @@
   "pushed": false,
   "sh": 1963644154550964053,
   "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "4977473e10dfcecd",
-  "ts": "2026-11-28T08:00:08+08:00",
-  "title": "Myanmar’s Asean exit talk: a pariah pushes back",
-  "title_zh": "缅甸退出东盟讨论：被孤立的缅甸反击",
-  "body": "For five years, one name card has been missing from the grand circular table at the Association of Southeast Asean Nations biannual leaders’ summit: Min Aung Hlaing. As president of Myanmar, he should by diplomatic convention sit alongside the 10 other leaders of the Southeast Asian bloc at its regular get-togethers. Yet Asean has kept Myanmar at arm’s length ever since the coup that Min Aung Hlaing led as army chief in February 2021. At its latest summit in Manila this month, Myanmar was...",
-  "summary": "缅甸自2021年政变以来被东盟孤立，本月东盟峰会未邀请缅甸领导人。",
-  "url": "https://www.scmp.com/week-asia/politics/article/3376067/myanmars-asean-exit-talk-pariah-pushes-back",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1364f21fa27c",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 7412894874471084315,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
