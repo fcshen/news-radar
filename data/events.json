@@ -1,5 +1,54 @@
 [
  {
+  "id": "81d0aadddf5ddeb7",
+  "ts": "2026-12-04T20:17:51+08:00",
+  "title": "金价跌离上方密集区后，快速穿过筹码稀疏地带，随后在低位回升至主峰上方",
+  "title_zh": "",
+  "body": "白银的主峰仍在高处，眼下离银价更近的是反弹刚刚越过的低位次峰。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236913",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "810f2ff7f5e7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16865544318453732915,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "156cff779f5ffee6",
+  "ts": "2026-12-04T20:17:10+08:00",
+  "title": "马斯克惊叹中国机器人量产能力",
+  "title_zh": "马斯克惊叹中国机器人量产能力",
+  "body": "北京时间12月4日，特斯拉公司CEO埃隆·马斯克在公司2026年度股东大会提问环节，回应有关机器人制造的提问时再次谈到中国。马斯克说，目前他不知道中国以外有哪家公司能把机器人量产规模做上去；就他所了解的情况，能够把制造规模做上去的选手基本都在中国。他同时表示：“我想说清楚，我非常欣赏中国。”“中国非常了不起。我推荐大家去中国看看，那是个很棒的国家。中国非常擅长制造。很重要的一点是，制造业在中国很受重视。” （央视财经）",
+  "summary": "马斯克在特斯拉股东大会上称赞中国机器人量产能力，称中国在此领域领先全球。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayqim5146325.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "机器人相关产业链或受关注",
+  "cluster_id": "d606a7a7f116",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7037960915616964588,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6ad38e5c30a23370",
   "ts": "2026-12-04T20:16:55+08:00",
   "title": "印度央行取消对外国证券投资者投资公司债券的15%投资上限",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 67.2,
+  "score": 69.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1e3c4d3bb797",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 18398671758727608883,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=12 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=12 op=N spread=2 burst=1"
  },
  {
   "id": "a2ddb0c6531b2fb1",
@@ -36,16 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "可能影响成品油相关产业链及期货价格。",
   "cluster_id": "1bfaef6d13a9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6675973426774655929,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -251,6 +303,30 @@
   "engine": "primary"
  },
  {
+  "id": "a20a5639925066ce",
+  "ts": "2026-12-04T20:13:45+08:00",
+  "title": "富国银行小幅下调埃克森美孚目标价至188美元",
+  "title_zh": "",
+  "body": "富国银行将埃克森美孚（XOM.N）目标价从189美元下调至188美元。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612043947882742.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2c60d847807f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14117358080342250457,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "6a88832cc8fc9e2e",
   "ts": "2026-12-04T20:13:40+08:00",
   "title": "How Warren Buffett Forced a Rethink Within Japan’s Trading Houses",
@@ -339,17 +415,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "国企改革或影响相关板块表现",
   "cluster_id": "b480e2473d33",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17279018486679499416,
-  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -501969,81 +502046,5 @@
   "pushed": false,
   "sh": 14126332356445640217,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "b352a4d614099bca",
-  "ts": "2026-11-26T19:38:20+08:00",
-  "title": "*ST闻泰：闻泰转债转股价格向下修正为18元/股",
-  "title_zh": "*ST闻泰：闻泰转债转股价格向下修正为18元/股",
-  "body": "*ST闻泰公告，公司此前披露因股票收盘价触发“闻泰转债”转股价格向下修正条款，董事会提议并获2026年第三次临时股东会审议通过向下修正转股价格。本次董事会确定将“闻泰转债”转股价格由18.36元/股向下修正为18元/股，自2026年11月30日起生效；“闻泰转债”于2026年11月27日停止转股，2026年11月30日起恢复转股。",
-  "summary": "*ST闻泰将闻泰转债转股价格由18.36元/股修正为18元/股，自2026年11月30日起生效。",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inkaaifa8201215.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "闻泰转债价格波动可能影响相关ETF和期货合约价格。",
-  "cluster_id": "528371e3ca7b",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 4631188161063240730,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "3acd1a972abcbbba",
-  "ts": "2026-11-26T19:38:20+08:00",
-  "title": "LeBron James becomes oldest NBA player to post triple-double as 76ers win",
-  "title_zh": "勒布朗·詹姆斯成NBA最老三双先生，76人击败热火",
-  "body": "James posted 25 points, 12 assists and 10 rebounds as Philadelphia snapped Miami s seven-game winning streak.",
-  "summary": "勒布朗·詹姆斯在76人队对阵热火比赛中，成为NBA最老三双先生，贡献25分、12助攻和10篮板。",
-  "url": "https://www.aljazeera.com/sports/2026/11/26/lebron-james-nba-oldest-player-triple-double-philadelphia-76ers?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ba6afd75682b",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9397025976218854437,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "99c24da42f44f4c9",
-  "ts": "2026-11-26T19:37:34+08:00",
-  "title": "乘联分会：皮卡的海外市场远大国内市场需求",
-  "title_zh": "乘联分会：皮卡的海外市场远大国内市场需求",
-  "body": "乘联分会发文称，皮卡的海外市场远大国内市场需求，不要指望国内市场的不切实际的预期，出海是皮卡企业高增长的唯一选择，2026年10月全国皮卡出口3.9万辆，同比增长44%，环比下降18%；2026年1-10月全国皮卡出口35.2万辆，同比增长49%，行业出口占比继续保持高位。2024年皮卡出口占皮卡总销量的45%，2025年皮卡出口达到50%，2026年累计皮卡出口达到60%，2026年10月皮卡出口达到64%，中国自主皮卡出口提升较好。",
-  "summary": "皮卡出口增长显著，2026年10月出口量同比增长44%，行业出口占比高。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "皮卡出口企业股价可能受益",
-  "cluster_id": "bf74cc5a6d92",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5092759567323401272,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
