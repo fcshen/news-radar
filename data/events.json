@@ -1,5 +1,30 @@
 [
  {
+  "id": "49ddff429045308b",
+  "ts": "2026-12-05T07:00:00+08:00",
+  "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+  "title_zh": "麻省理工锂提取方法在17种岩石中提取率超95%",
+  "body": "The production of lithium underpins the entire clean energy transition. The ‘white gold’ is essential in a wide range of clean energy tech components, but most critically is an essential ingredient in the batteries that are enabling the advance of electrification at a global scale. Lithium-ion batteries power electric vehicles, grid-scale energy storage, and smaller solar-plus-battery energy systems that are currently taking off in emerging economies. The problem is that lithium production itself is a resource-intensive and dirty business.…",
+  "summary": "麻省理工开发锂提取方法，在多种岩石中提取率高达95%。",
+  "url": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "锂电池产业链可能受益",
+  "cluster_id": "2da8773fbee4",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 13982480583781300239,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "49df96144291f671",
   "ts": "2026-12-05T06:57:46+08:00",
   "title": "市场消息：一架F-16战机在伊朗附近坠毁，飞行员由无人艇救起",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "94cb16d74591",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3380439052349921625,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "6db147a0bfda9c7c",
@@ -2503,9 +2529,10 @@
   "sources": [
    "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 12233878017033208649,
-  "reason": "tier=55 ent=2['俄罗斯', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['俄罗斯', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=1",
+  "tries": 1
  },
  {
   "id": "de9ad3368bc20331",
@@ -2527,10 +2554,11 @@
   "sources": [
    "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1415717442012744893,
   "reason": "tier=80 ent=1['trump'] pred=3 conv=0 combo=36 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "32e5308120b993bd",
@@ -502383,29 +502411,5 @@
   "sh": 7925739962707029898,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "d50e116c154d9ed7",
-  "ts": "2026-11-28T08:26:31+08:00",
-  "title": "美国联邦存款保险公司：第一公民银行将承接破产银行的资产",
-  "title_zh": "",
-  "body": "美国联邦存款保险公司：第一公民银行将承接破产银行的资产。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkaftxs5177803.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ea41b792d613",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15060571720242305453,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=4"
  }
 ]
