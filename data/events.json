@@ -1,5 +1,30 @@
 [
  {
+  "id": "215f91b2a456f6f7",
+  "ts": "2026-12-04T14:17:23+08:00",
+  "title": "加密货币下跌；比特币下跌3.3%，至51,938.23美元；以太坊下跌4.8%，至1,557美元",
+  "title_zh": "加密货币下跌；比特币下跌3.3%，至51,938.23美元；以太坊下跌4.8%，至1,557美元",
+  "body": "加密货币下跌；比特币下跌3.3%，至51,938.23美元；以太坊下跌4.8%，至1,557美元。",
+  "summary": "比特币和以太坊价格下跌。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "加密货币波动可能影响相关概念股表现。",
+  "cluster_id": "cb8fd56b312c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14302243015152954363,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "345ce46cd0b2104b",
   "ts": "2026-12-04T14:16:05+08:00",
   "title": "汇丰：将意大利油企埃尼集团目标价从27欧元下调至26欧元",
@@ -261,16 +286,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "港交所交易时段调整可能影响相关市场交易活跃度。",
   "cluster_id": "e1ad81ac4338",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 813520206587680388,
-  "reason": "tier=55 ent=1['港交所'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['港交所'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -311,16 +337,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "89d605993f97",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4285641086578797130,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "eff84bf8a44e42ce",
@@ -371,6 +398,31 @@
   "pushed": false,
   "sh": 3235734557234811118,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "05122bcd0658eaae",
+  "ts": "2026-12-04T14:12:00+08:00",
+  "title": "学大教育：借助数字化工具提升获客与运营效率，以支撑多业务、多区域的运营协同",
+  "title_zh": "学大教育：借助数字化工具提升获客与运营效率，以支撑多业务、多区域的运营协同",
+  "body": "【学大教育：借助数字化工具提升获客与运营效率，以支撑多业务、多区域的运营协同】学大教育在投资者关系活动中表示，公司坚持稳健经营、以质为先的策略，依托品牌积累与口碑转介绍机制持续巩固生源基础，通过标准化教研与师资培养体系保障教学质量稳定，借助数字化工具提升获客与运营效率，对运营效率不达预期的网点及时进行优化整合，推动资源向优质区域和成长性业务倾斜。在职能后台层面，公司持续推进财务、人力、采购等职能体系的数字化与流程标准化改造，逐步构建集团化共享服务能力，以支撑多业务、多区域的运营协同，降低单位业务的管理成本。",
+  "summary": "学大教育通过数字化工具提升获客和运营效率，优化网点，推进职能后台数字化。",
+  "url": "http://finance.eastmoney.com/a/202612043947597884.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响公司业绩和股价表现",
+  "cluster_id": "1acec9b92652",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7409552907576969660,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -501615,55 +501667,5 @@
   "pushed": true,
   "sh": 7915577992619930226,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=N spread=2 burst=4"
- },
- {
-  "id": "35483d738d978f56",
-  "ts": "2026-11-26T08:50:12+08:00",
-  "title": "韩国央行加息25个基点 符合市场预期",
-  "title_zh": "",
-  "body": "韩国央行将基准利率从 3.00%上调至3.25%，预估为3.25%。",
-  "summary": "韩国央行将基准利率从 3.00%上调至3.25%，预估为3.25%。",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizzmzm1387284.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 93.2,
-  "level": "L3",
-  "impact": "",
-  "cluster_id": "f48142a14a40",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 232229109498008699,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=4",
-  "engine": "template",
-  "tries": 1
- },
- {
-  "id": "d86aa19a782d564a",
-  "ts": "2026-11-26T08:50:06+08:00",
-  "title": "韩国至11月26日央行利率决定 3.25%，预期3.25%，前值3.00%",
-  "title_zh": "",
-  "body": "韩国至11月26日央行利率决定 3.25%，预期3.25%，前值3.00%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "557df3f45980",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 16436954632447911674,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=N spread=0 burst=4"
  }
 ]
