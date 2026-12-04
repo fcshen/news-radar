@@ -1,5 +1,30 @@
 [
  {
+  "id": "d55f743736e67f05",
+  "ts": "2026-12-04T10:11:41+08:00",
+  "title": "中方呼吁加强海员安全保护 共同维护海洋秩序",
+  "title_zh": "中方呼吁加强海员安全保护 共同维护海洋秩序",
+  "body": "中国常驻联合国代表傅聪3日在“保护受武装冲突影响的海员”安理会高级别公开辩论会上发言，呼吁国际社会加强海员安全保护，共同维护海洋秩序。（新华社）",
+  "summary": "中国常驻联合国代表在安理会高级别辩论会上呼吁加强海员安全保护。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "国际航运安全影响相关行业",
+  "cluster_id": "2094f0c584a2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15884286799383580393,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8a0215a247ce132c",
   "ts": "2026-12-04T10:09:34+08:00",
   "title": "12月4日，2026数智科技生态大会在广州举办",
@@ -48,6 +73,30 @@
   "sh": 12788735184885509642,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "2d7d923850d51c80",
+  "ts": "2026-12-04T10:08:42+08:00",
+  "title": "全球央行增配黄金之际，IMF提醒：黄金并非没有缺陷的安全资产，更不是能抵御一切风险的“货币护身符”",
+  "title_zh": "",
+  "body": "黄金存在五大认知误区，盲目追逐上涨可能付出高昂代价。点击查看",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236824",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8a80cad120eb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4695815958484798305,
+  "reason": "tier=55 ent=3['央行', 'IMF'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "f7dfd7a227aae327",
@@ -112,17 +161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "科技股及云计算板块可能受关注。",
   "cluster_id": "8aaffcbb8903",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 15046988705222178505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -284,16 +334,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "人工智能板块可能受关注",
   "cluster_id": "80d6d1ba25dd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17358710416406331436,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -357,16 +408,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "988182ab7f31",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2652819471462417012,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "443ae177b8353c59",
@@ -381,16 +433,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "科技股表现或受影响",
   "cluster_id": "9110182eedda",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18053682811672027382,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -542,6 +595,31 @@
   "pushed": false,
   "sh": 13709029354058835302,
   "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f0ad89e952307d5c",
+  "ts": "2026-12-04T10:02:11+08:00",
+  "title": "开盘半小时两市放量超300亿 预计全天成交超1.8万亿",
+  "title_zh": "开盘半小时两市放量超300亿 预计全天成交超1.8万亿",
+  "body": "【开盘半小时两市放量超300亿 预计全天成交超1.8万亿】据财数据显示，开盘半小时，沪深两市成交额突破5700亿，较上一日此时放量超300亿 ，预计全天成交金额超1.8万亿。",
+  "summary": "开盘半小时沪深两市成交额突破5700亿，较昨日同期增300亿，预计全天成交超1.8万亿。",
+  "url": "http://stock.eastmoney.com/a/202612043947476156.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "市场活跃度提升，可能影响交易情绪。",
+  "cluster_id": "ad2f9dee3bcf",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2613802703113736704,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1082,18 +1160,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "626514cd2848",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17430217407234972392,
-  "reason": "tier=55 ent=1['世界银行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['世界银行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -4320,17 +4399,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "be5484b9ec27",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 143778607941321352,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "564c79942593d873",
@@ -501029,77 +501109,5 @@
   "pushed": true,
   "sh": 593428557918799257,
   "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "1ad32a871a408c28",
-  "ts": "2026-11-25T23:30:45+08:00",
-  "title": "美国至11月20日当周EIA车用汽油总产量引伸需求数据 962.8万桶/日，前值966.69万桶/日",
-  "title_zh": "",
-  "body": "美国至11月20日当周EIA车用汽油总产量引伸需求数据 962.8万桶/日，前值966.69万桶/日。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2ec6289212d6",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15041378190490658569,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2d2d10a79d561c78",
-  "ts": "2026-11-25T23:30:25+08:00",
-  "title": "Eastern Libya leader Haftar visits Erdogan in Turkey as ties thaw",
-  "title_zh": "",
-  "body": "Khalifa Haftar, leader of the eastern half of divided Libya, met President Recep Tayyip Erdogan in Ankara on Wednesday on his first formal visit to Turkey, the presidency said. The meeting marks a thaw between the longtime rivals. Turkey backed the Tripoli-based, UN-recognised government against Haftar's eastern forces during Libya's civil war, but Ankara has in recent years sought to deepen ties with power brokers across the divided country.",
-  "summary": "",
-  "url": "https://www.al-monitor.com/originals/2026/11/eastern-libya-leader-haftar-visits-erdogan-turkey-ties-thaw",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 61.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ac17f443d8c7",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": true,
-  "sh": 1393045250954424133,
-  "reason": "tier=80 ent=1['turkey'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5e8e3fab53a21422",
-  "ts": "2026-11-25T23:30:00+08:00",
-  "title": "Oil Jumps Over 2% as Saudi Arabia Downs Drones Over Ras Tanura",
-  "title_zh": "",
-  "body": "Oil prices climbed on Wednesday after Yemen's Houthis claimed a strike on Saudi Arabia's Ras Tanura refinery, the kingdom's largest, and Saudi Arabia said it had shot down four drones over the site. As of 10:16 a.m. ET, Brent crude traded at $93.60 per barrel, up $2.20 or 2.41%, and West Texas Intermediate traded at $83.51, up $1.46 or 1.78%. Saudi-led coalition spokesman Turki Al-Maliki said air defenses destroyed four drones over Ras Tanura on Wednesday morning, and that fragments fell from the interceptions with no injuries in an initial assessment.…",
-  "summary": "",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Jumps-Over-2-as-Saudi-Arabia-Downs-Drones-Over-Ras-Tanura.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 77.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "8a4b2119574b",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 2122614310021768530,
-  "reason": "tier=55 ent=1['saudi'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
