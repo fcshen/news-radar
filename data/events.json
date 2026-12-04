@@ -1,5 +1,30 @@
 [
  {
+  "id": "3a95c9682fe92fed",
+  "ts": "2026-12-05T05:18:12+08:00",
+  "title": "据美国证券交易委员会文件，加拿大帝国商业银行已提交初步招股说明书，拟发行300亿美元证券",
+  "title_zh": "",
+  "body": "据美国证券交易委员会文件，加拿大帝国商业银行已提交初步招股说明书，拟发行300亿美元证券。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "973fce229b0a",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 566699743226691904,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "7a46f4182f236a45",
   "ts": "2026-12-05T05:15:46+08:00",
   "title": "MODEXUS股价盘后涨幅扩大至62%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "671c29fd799b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1312399833924952984,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1"
  },
  {
   "id": "284f72f883d2bbdf",
@@ -48,6 +74,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "8234615d0f742cef",
+  "ts": "2026-12-05T05:15:14+08:00",
+  "title": "Lula e Milei levam sua rivalidade para um Mercosul em crise",
+  "title_zh": "Lula与Milei将竞争带入危机中的Mercosul",
+  "body": "Daniel Carvalho conta como Lula e Milei levam sua rivalidade para um Mercosul em crise. Com edição e produção de Mariana Lumy. (Source: Bloomberg)",
+  "summary": "巴西政治人物Lula和Milei在Mercosul内部竞争加剧。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/lula-e-milei-levam-rivalidade-para-um-mercosul-em-crise-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3261a6254344",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14090263720378515385,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c3a4c6f17f461199",
   "ts": "2026-12-05T05:14:33+08:00",
   "title": "美国国务院：批准向卡塔尔出售潜在的 AIM-9X 响尾蛇 Block II 导弹，估计价值 4.32 亿美元",
@@ -71,6 +122,31 @@
   "pushed": false,
   "sh": 6228082381366277928,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d05ced58e9de5e98",
+  "ts": "2026-12-05T05:14:28+08:00",
+  "title": "Baseball, Buffett, & Silas Lapham: Must-Read Books",
+  "title_zh": "彭博 Markets：必读书籍推荐",
+  "body": "Bloomberg’s David Westin joins Scarlet Fu and Tom Keene discuss their must-read book on this week’s edition of “Bloomberg Money.” They discuss “The Investing Mind: A Guide to the Principles and Processes of Successful Investing” by Michael J. Mauboussin, “Inside the Owner’s Box: Conversations on Power and Leadership in Sports” by David M. Rubenstein, and “The Rise of Silas Lapham” by William Dean Howells. (Source: Bloomberg)",
+  "summary": "彭博David Westin与Scarlet Fu和Tom Keene讨论必读投资书籍。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/baseball-buffett-silas-lapham-must-read-books-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "164ecc626d96",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15882945967564833294,
+  "reason": "与市场无关",
   "engine": "primary"
  },
  {
@@ -502290,79 +502366,5 @@
   "pushed": false,
   "sh": 15661492176356795791,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d3d0d81b9bd62fd2",
-  "ts": "2026-11-27T16:26:04+08:00",
-  "title": "联盛化学：公司的产品暂时没有直接供应给晶圆厂",
-  "title_zh": "",
-  "body": "联盛化学：公司的产品暂时没有直接供应给晶圆厂。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwc1142141.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ded74ca3a084",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2307470223502313515,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "7717935114e69a29",
-  "ts": "2026-11-27T16:25:34+08:00",
-  "title": "传小米AI眼镜2代或将于12月中旬发布，客服回应",
-  "title_zh": "传小米AI眼镜2代或将于12月中旬发布，客服回应",
-  "body": "有报道称，小米AI眼镜2代或将于12月中旬与小米18标准版手机同步发布，并于当天上市开售。报道称，小米AI眼镜2代包括Q95 Pro、Q 95Pro多色版本、Q95显示版本。针对此事，小米客服表示，目前没有收到相关通知。2025年6月，小米发布第一代小米AI眼镜，主打第一视角拍摄和小爱同学语音交互‌，标准版首发价1999元。（新浪科技）",
-  "summary": "小米AI眼镜2代或与小米18标准版手机同步发布，客服未确认。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwc1141760.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "04fa088b9900",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9460093520239990634,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "95acfb5993b00978",
-  "ts": "2026-11-27T16:24:44+08:00",
-  "title": "新风光：控股股东及部分股东自愿承诺24个月内不减持公司股份",
-  "title_zh": "新风光：控股股东及部分股东自愿承诺24个月内不减持公司股份",
-  "body": "11月27日，新风光发布公告称，公司收到控股股东山东能源集团及股东汶上开元集团出具的《关于不减持新风光电子科技股份有限公司A股股份的通知》。山东能源集团持股7494.14万股，持股比例38.39%；汶上开元集团持股887.71万股，持股比例4.55%。两股东均承诺自2026年11月27日起未来24个月内，除因同一控制下国有股权无偿划转外，不以其他任何方式转让或减持公司股票。",
-  "summary": "新风光控股股东及部分股东承诺未来24个月内不减持股份。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwk5600192.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能短期稳定股价，影响有限。",
-  "cluster_id": "14b8274ac576",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4622045458106567468,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
