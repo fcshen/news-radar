@@ -1,5 +1,54 @@
 [
  {
+  "id": "2c691778967c09b2",
+  "ts": "2026-12-04T11:35:07+08:00",
+  "title": "美国地质调查局：阿拉斯加乌纳拉斯卡以南122公里处发生5.1级地震",
+  "title_zh": "",
+  "body": "美国地质调查局：阿拉斯加乌纳拉斯卡以南122公里处发生5.1级地震。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "442307f22106",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6461001223598838178,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0a5a77fd4544c740",
+  "ts": "2026-12-04T11:34:10+08:00",
+  "title": "离岸人民币同业拆息利率多数续跌，隔夜拆息创一周新低",
+  "title_zh": "离岸人民币同业拆息利率多数续跌，隔夜拆息创一周新低",
+  "body": "金十数据12月4日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周五显示：主要期限利率多数续跌；其中隔夜Hibor跌13个基点至1.28364%，创11月27日以来新低。一周期Hibor小跌至1.42485%，两周期Hibor跌至1.43606%；一年期Hibor则小涨至1.84303%，创3月30日以来新高。点击链接查看历史数据>>",
+  "summary": "离岸人民币同业拆息多数下跌，隔夜拆息达一周新低。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响人民币汇率及跨境资金流动。",
+  "cluster_id": "58a03913d5a4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9262208508959920363,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "98f84b0f0dc44a29",
   "ts": "2026-12-04T11:33:51+08:00",
   "title": "ETF两市成交额报4181.09亿元，较昨日午盘放量831.1亿元",
@@ -37,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "273ae45328d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1678024911031936942,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "f3469f949e53986a",
@@ -160,15 +210,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能提升公司业绩预期，关注相关产业链股票表现。",
   "cluster_id": "c12266b310d1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1388344031798563728,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5c78c317653f8247",
+  "ts": "2026-12-04T11:31:59+08:00",
+  "title": "勇毅前行开新局——2026年中国经济回望丨加快建设先进制造业集群 拓展中国制造新优势",
+  "title_zh": "勇毅前行开新局——2026年中国经济回望丨加快建设先进制造业集群 拓展中国制造新优势",
+  "body": "今年是“十五五”开局之年。今年以来，在以习近平同志为核心的党中央坚强领导下，各地区各部门靠前发力、主动作为，有效应对内外风险挑战，我国经济顶压前行，保持向新向优向好发展态势，展现出强大韧性和活力，“十五五”开局良好。《新闻联播》从今天开始推出系列报道《勇毅前行开新局——2026年中国经济回望》。首先来看：我国加快打造具有国际竞争力的先进制造业集群，把分散的单点优势汇聚成体系新动能，不断巩固拓展中国制造新优势。",
+  "summary": "2026年中国经济开局良好，加快先进制造业集群建设。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742527.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "先进制造业集群发展或带动相关板块投资。",
+  "cluster_id": "27e76a704e33",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 15028681671538933710,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -195,6 +271,31 @@
   "pushed": false,
   "sh": 13053598766089922983,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "77a781c71f32690f",
+  "ts": "2026-12-04T11:31:10+08:00",
+  "title": "美国前NASA承包商承认盗窃月球探测车车轮 最高面临10年监禁",
+  "title_zh": "美国前NASA承包商承认盗窃月球探测车车轮 最高面临10年监禁",
+  "body": "【美国前NASA承包商承认盗窃月球探测车车轮，最高面临10年监禁】当地时间12月3日，美国得克萨斯州南区联邦检察官办公室发布公告称，28岁的前美国空军预备役人员、前NASA承包商克里斯托弗·加西亚（Christopher Garcia）承认盗窃政府财产罪。加西亚于2025年6月将一枚来自NASA VIPER月球探测车项目的车轮挂在Facebook Marketplace上，标价2000美元。NASA员工发现后向约翰逊航天中心有关部门举报，执法人员随后确认了卖家身份。该车轮估值超过4万美元。",
+  "summary": "前NASA承包商承认盗窃月球探测车轮，估值超4万美元。",
+  "url": "http://finance.eastmoney.com/a/202612043947524431.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1e96a6a66c79",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8504092880552605227,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -501199,103 +501300,5 @@
   "pushed": true,
   "sh": 857708354664984903,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "9e0b66ad32e1a594",
-  "ts": "2026-11-26T03:00:04+08:00",
-  "title": "恒指期货夜盘收涨1.00%，报22141.24点，高水175.23点",
-  "title_zh": "",
-  "body": "恒指期货夜盘收涨1.00%，报22141.24点，高水175.23点。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0c9795d04963",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1675713413996675268,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "dc25d11b0e9c973c",
-  "ts": "2026-11-26T03:00:00+08:00",
-  "title": "Could Russia’s Secret Space Weapon Knock Out Starlink?",
-  "title_zh": "俄罗斯的秘密太空武器能否摧毁星链？",
-  "body": "Reports emerged on November 23 that Russia is planning the launch of a nuclear-armed satellite, named Sputnik-S, into space “at any time in the coming weeks\" after years of storing the alleged weapon in the Moscow region. That claim was swiftly denied by the Kremlin amid increasing unease over the militarization of space. Tomas Nagy, a senior research fellow at GLOBSEC, a Slovakia-based security think tank, told RFE/RL that evidence of Russia developing a space-capable nuclear weapon remains patchy, but if such a weapon has been developed,…",
-  "summary": "",
-  "url": "https://oilprice.com/Geopolitics/Europe/Could-Russias-Secret-Space-Weapon-Knock-Out-Starlink.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ebe41b7c7d31",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 5684229533392027745,
-  "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "86d3f78948a3231c",
-  "ts": "2026-11-26T02:59:26+08:00",
-  "title": "World reacts to Trump’s new tariffs as US stocks tumble",
-  "title_zh": "随着美国股市暴跌，世界对特朗普的新关税做出反应",
-  "body": "The new levies come after an eight-month investigation launched by the United States Trade Representative.",
-  "summary": "新关税是在美国贸易代表办公室发起为期八个月的调查之后出台的。",
-  "url": "https://www.aljazeera.com/economy/2026/11/25/world-reacts-to-trumps-new-tariffs-as-us-stocks-tumble?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "25f2dafebf25",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 2446565239189194805,
-  "reason": "tier=55 ent=1['trump'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0cf3a7db9b4df80a",
-  "ts": "2026-11-26T02:55:23+08:00",
-  "title": "At least 30 killed in Egypt vehicle fire, health ministry says",
-  "title_zh": "埃及卫生部称，车辆起火事故造成至少30人死亡",
-  "body": "An additional 15 were injured in blaze of fire after vehicle carrying petroleum products flipped on a major road.",
-  "summary": "",
-  "url": "https://www.aljazeera.com/news/2026/11/25/at-least-30-killed-in-egypt-vehicle-fire-health-ministry-says?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d8e63944a34b",
-  "sources": [
-   "Al Jazeera",
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 1468165444503436948,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  }
 ]
