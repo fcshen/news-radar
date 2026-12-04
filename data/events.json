@@ -67,11 +67,12 @@
   "cluster_id": "0a322b04864a",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 7767222756201287082,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -273,10 +274,11 @@
   "sources": [
    "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6164341039982444707,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "fe99b0acb3957836",
@@ -492,16 +494,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 37.6,
+  "score": 39.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "5f731ecaea85",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5722058280831225354,
-  "reason": "tier=55 ent=2['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "a849d2a61ba4c67a",
@@ -902,6 +905,31 @@
   "pushed": false,
   "sh": 16950972757709427761,
   "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "b51be6530c4c95e7",
+  "ts": "2026-12-05T00:10:06+08:00",
+  "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Weigh on Investors",
+  "title_zh": "英伟达股价受影响：OpenAI担忧及10-Q报告延迟",
+  "body": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker’s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
+  "summary": "英伟达股价下跌，因季度财报延迟及OpenAI增长不及预期引发担忧。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "芯片股波动，关注相关ETF表现",
+  "cluster_id": "48bf7cc503a1",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 17847031301040106605,
+  "reason": "tier=80 ent=3['OpenAI', 'nvidia'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "85d153545df5fc50",
@@ -502240,31 +502268,6 @@
   "pushed": false,
   "sh": 7876304438546400080,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7c7453fb12016b71",
-  "ts": "2026-11-27T09:57:05+08:00",
-  "title": "Humanoids beware! Japan prefers smarter factory machines",
-  "title_zh": "日本青睐智能工厂机器，人形机器人需警惕",
-  "body": "",
-  "summary": "日本倾向于使用智能工厂机器，而非人形机器人。",
-  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/humanoids-beware!-japan-prefers-smarter-factory-machines",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b438441f7e5d",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 6011423421195507993,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
