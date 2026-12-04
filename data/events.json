@@ -1,5 +1,29 @@
 [
  {
+  "id": "53a12603df117805",
+  "ts": "2026-12-04T12:50:11+08:00",
+  "title": "印度央行行长：将向银行体系提供充足流动性",
+  "title_zh": "",
+  "body": "将宣布更多措施。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1889c55cae27",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11675934379667155684,
+  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "eb193b700938e19d",
   "ts": "2026-12-04T12:49:57+08:00",
   "title": "Momenta获颁长沙自动驾驶汽车测试号牌",
@@ -12,17 +36,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "自动驾驶概念股可能受益",
   "cluster_id": "9f16f9b6daa6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13133662067213239616,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "15e22646d24481ff",
+  "ts": "2026-12-04T12:49:47+08:00",
+  "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+  "title_zh": "华为警告未出现在黄仁勋参议院发言中，芯片审查加剧",
+  "body": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page statement prepared for his appearance before the Senate Banking Committee also left out his previous comparison between the global race for artificial intelligence infrastructure and the competition...",
+  "summary": "黄仁勋在参议院听证会上的发言中未提及美国出口管制可能加强华为的警告。",
+  "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 79.0,
+  "level": "L2",
+  "impact": "芯片行业监管加强，可能影响相关企业业绩预期。",
+  "cluster_id": "fb2790cb8236",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 5731640268380548261,
+  "reason": "tier=80 ent=1['huawei'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "a0eabee9b749d86f",
@@ -133,17 +184,92 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能影响光伏板块投资策略。",
   "cluster_id": "81d50f253dcd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12002214342319794698,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d2e9817011a250b1",
+  "ts": "2026-12-04T12:46:00+08:00",
+  "title": "星宸科技：底层视觉、AI处理器等属于平台型IP 具备极高复用价值",
+  "title_zh": "星宸科技：底层视觉、AI处理器等属于平台型IP 具备极高复用价值",
+  "body": "【星宸科技：底层视觉、AI处理器等属于平台型IP 具备极高复用价值】21财经12月4日电，星宸科技在互动平台表示，公司秉持长期主义研发思路，持续沉淀技术积累，坚持关键核心IP自主研发。底层视觉、AI处理器等属于平台型IP，具备极高复用价值，可面向“感知+计算+连接”多类场景持续迭代打磨。随着技术底座不断夯实、技术资产持续丰富，可形成突出的规模与成本优势。",
+  "summary": "星宸科技强调自主研发底层视觉、AI处理器等平台型IP，具备高复用价值。",
+  "url": "http://finance.eastmoney.com/a/202612043947543192.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "公司技术积累可能影响相关产业链投资。",
+  "cluster_id": "d3131ada845b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 579560750292705482,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fb20bbbd676bb9d9",
+  "ts": "2026-12-04T12:45:47+08:00",
+  "title": "格式塔科技完成超3亿元人民币Pre-A轮融资",
+  "title_zh": "格式塔科技完成超3亿元人民币Pre-A轮融资",
+  "body": "【格式塔科技完成超3亿元人民币Pre-A轮融资】格式塔科技（Gestala）宣布完成超3亿元人民币Pre-A轮融资。本轮由鸿瑞达投资领投，京东关联基金、顺禧基金、松青资本等头部机构参与，老股东典实资本持续加码。华兴资本担任独家财务顾问。在成立不到一年的时间内，格式塔科技连续完成三轮融资，累计融资金额近9亿元人民币。格式塔科技正推进第一代超声波脑机接口产品研发、临床转化准备及产业化建设，并同步开展超声运动解码以及大脑基础模型研究。",
+  "summary": "格式塔科技完成超3亿Pre-A轮融资，由鸿瑞达投资领投。",
+  "url": "http://finance.eastmoney.com/a/202612043947543080.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响相关科技板块投资情绪。",
+  "cluster_id": "967f569918b6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9133789569830892586,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "5d0f231c47ae1bff",
+  "ts": "2026-12-04T12:45:03+08:00",
+  "title": "钯金期货日内跌2% 现报934美元/盎司",
+  "title_zh": "",
+  "body": "【钯金期货日内跌2%，现报934美元/盎司】钯金期货日内跌2%，现报934美元/盎司。",
+  "summary": "",
+  "url": "http://finance.eastmoney.com/a/202612043947542823.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a6b87a802f75",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4902846264792361797,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "d531520690214484",
@@ -635,18 +761,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "2761c90fcfcb",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 867244542168734833,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "d4d23f2d102bfe0a",
@@ -501318,130 +501445,5 @@
   "pushed": true,
   "sh": 951612917137084492,
   "reason": "tier=80 ent=2['nvidia', 'ustr'] pred=0 conv=0 combo=8 rel=24 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d62fa0d4e17e9413",
-  "ts": "2026-11-26T06:10:57+08:00",
-  "title": "委内瑞拉国家石油公司与西门子能源签署电力系统合作协议",
-  "title_zh": "",
-  "body": "委内瑞拉国家石油公司与西门子能源签署电力系统合作协议。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyzmr1527127.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "572a872c530e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17339156326020049506,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "6e0ae3f6ed114977",
-  "ts": "2026-11-26T06:07:22+08:00",
-  "title": "穆迪：鉴于公司对首席执行官领导力的高度依赖，英伟达仍面临关键人物风险，同时存在更广泛的公司治理担忧",
-  "title_zh": "",
-  "body": "穆迪：鉴于公司对首席执行官领导力的高度依赖，英伟达仍面临关键人物风险，同时存在更广泛的公司治理担忧。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyzms8301505.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fa6b9db503bb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7611977886743163370,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "91a831c8e2d4de4e",
-  "ts": "2026-11-26T06:07:07+08:00",
-  "title": "穆迪：英伟达面临的监管与政府审查压力仍处于高位，可能分散管理层业务精力",
-  "title_zh": "",
-  "body": "穆迪：英伟达面临的监管与政府审查压力仍处于高位，可能分散管理层业务精力。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyzms8301360.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ec877cb9d128",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14580567010180433040,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c01964c865222969",
-  "ts": "2026-11-26T06:06:47+08:00",
-  "title": "穆迪：Aa1评级及稳定展望反映英伟达异常强劲的竞争和财务状况",
-  "title_zh": "",
-  "body": "穆迪：Aa1评级及稳定展望反映英伟达异常强劲的竞争和财务状况。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyzmr1524781.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cdfd1a8f90be",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7007738075034321848,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "792791dd91a87f23",
-  "ts": "2026-11-26T06:06:32+08:00",
-  "title": "穆迪对英伟达的评级和稳定展望也考虑了新出口管制规则对先进半导体销售的潜在影响",
-  "title_zh": "",
-  "body": "穆迪对英伟达的评级和稳定展望也考虑了新出口管制规则对先进半导体销售的潜在影响。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyzmv3930963.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7bfae445f531",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 8474910204019114491,
-  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=Y spread=2 burst=1"
  }
 ]
