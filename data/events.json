@@ -75,6 +75,31 @@
   "engine": "primary"
  },
  {
+  "id": "81b4ae09670c5046",
+  "ts": "2026-12-04T11:49:28+08:00",
+  "title": "武契奇所属政党决定不参加本月举行的塞总统选举",
+  "title_zh": "武契奇所属政党决定不参加本月举行的塞总统选举",
+  "body": "中新社北京12月4日电 贝尔格莱德消息：塞尔维亚前总统武契奇所属塞尔维亚前进党当地时间3日在贝尔格莱德召开会议，经表决一致决定，不参加将于本月27日举行的总统选举。",
+  "summary": "塞尔维亚前进党决定不参加本月27日总统选举。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742593.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 17.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2bcc5ddcdcbd",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 7830805498561121304,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "81e736aa013861e3",
   "ts": "2026-12-04T11:47:55+08:00",
   "title": "OpenAI回应营收增长放缓：广告业务快速扩张，正开拓网络安全等新商业机会",
@@ -1516,17 +1541,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "8623565b3d05",
   "sources": [
    "新浪财经7×24",
-   "行情异动"
+   "行情异动",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10369187235462730444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "b2e10d84a2e2b82b",
@@ -3950,17 +3976,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8628d8cbe4b5",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11603102833170059793,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "7ae0884bd9625589",
@@ -501299,29 +501326,5 @@
   "pushed": true,
   "sh": 1532694622061340038,
   "reason": "tier=55 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "407d9af58a72ef00",
-  "ts": "2026-11-26T03:16:00+08:00",
-  "title": "Why macro investor Raoul Pal says the dollar is the signal to watch for stocks and crypto",
-  "title_zh": "宏观投资者Raoul Pal为何表示美元是观察股票和加密货币的信号",
-  "body": "Real Vision CEO Raoul Pal explains how liquidity moves stocks and crypto, why he does not expect a recession in 2027 and how emotion cost him in 2009",
-  "summary": "",
-  "url": "https://www.marketwatch.com/story/why-macro-investor-raoul-pal-says-the-dollar-is-the-signal-to-watch-for-stocks-and-crypto-d36f3c49?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "34489c2a03d2",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 15192442157913761779,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=1"
  }
 ]
