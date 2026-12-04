@@ -1,5 +1,56 @@
 [
  {
+  "id": "b030d55c43e8758c",
+  "ts": "2026-12-04T23:14:17+08:00",
+  "title": "据Markit数据，甲骨文5年期信用违约互换扩大至新高，上升21.27个基点，报384.87",
+  "title_zh": "据Markit数据，甲骨文5年期信用违约互换扩大至新高，上升21.27个基点，报384.87",
+  "body": "据Markit数据，甲骨文5年期信用违约互换扩大至新高，上升21.27个基点，报384.87。",
+  "summary": "甲骨文5年期信用违约互换扩大至新高，上涨21.27个基点。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "企业信用风险上升，可能影响相关金融产品估值。",
+  "cluster_id": "7687e826c42e",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 1207463335239745659,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "290ae2a539db20a7",
+  "ts": "2026-12-04T23:14:10+08:00",
+  "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
+  "title_zh": "香港考虑为医疗机构提供免费网络安全扫描",
+  "body": "Hong Kong’s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record system, after a series of data breaches involving the sector. The Privacy Commissioner for Personal Data (PCPD) also said on Friday that the number of potential victims in a data breach that affected the Hong Kong Metropolitan University had spiked to more than 670,000 from the initial...",
+  "summary": "香港卫生当局考虑为使用其医疗记录系统的医疗机构提供免费网络安全扫描，以识别数字漏洞。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c289acb4b1e1",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 8662106957622788191,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "69c363a55abc1a7c",
   "ts": "2026-12-04T23:13:08+08:00",
   "title": "巴西总统卢拉：巴西已多次提出呼吁；我们别无选择，只能与其他伙伴逐一谈判",
@@ -136,17 +187,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "1dc7fd48a13d",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14293104015830866671,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=6 burst=5"
  },
  {
   "id": "61c6bf1d6fc4afa7",
@@ -502183,56 +502236,5 @@
   "sh": 14557394324481720983,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
- },
- {
-  "id": "0eadcef6d53ed71d",
-  "ts": "2026-11-27T08:46:27+08:00",
-  "title": "IAEA working with Russia, Ukraine on ceasefire to repair power link at Zaporizhzhia nuclear plant",
-  "title_zh": "IAEA与俄乌合作，在扎波罗热核电站修复电力连接",
-  "body": "Nov 26 (Reuters) - The UN nuclear watchdog said on Thursday it was working with Russia and Ukraine to arrange a new local ceasefire at the Russian-held Zaporizhzhia nuclear power plant, following another loss of offsite power.Russian forces seized the Zaporizhzhia plant, Europe's largest with six reactors, in the first weeks of Moscow's February 2022 invasion of Ukraine.Each side has since routinely accused the other of military activity that jeopardises nuclear safety.The plant generates no power, but needs electricity to keep nuclear fuel cool in its reactors.",
-  "summary": "联合国核监督机构协助俄乌在扎波罗热核电站安排停火，以修复电力连接。",
-  "url": "https://www.al-monitor.com/originals/2026/11/iaea-working-russia-ukraine-ceasefire-repair-power-link-zaporizhzhia-nuclear",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "",
-  "cluster_id": "6af223404564",
-  "sources": [
-   "中东观察AlMonitor",
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 839132264109359777,
-  "reason": "tier=80 ent=2['russia', 'ukraine'] pred=1 conv=0 combo=32 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "7fa6985c19167b25",
-  "ts": "2026-11-27T08:45:19+08:00",
-  "title": "沐邦高科在上海暂停交易",
-  "title_zh": "",
-  "body": "沐邦高科在上海暂停交易。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacqyn7870801.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4439ac2eb382",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4737662769552430383,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=4"
  }
 ]
