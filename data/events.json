@@ -1,5 +1,32 @@
 [
  {
+  "id": "397f96b7cd721ca2",
+  "ts": "2026-12-05T00:32:26+08:00",
+  "title": "经济学家料美联储4个月内至少加息两次 无人预测下周上调50个基点",
+  "title_zh": "经济学家料美联储4个月内至少加息两次 无人预测下周上调50个基点",
+  "body": "调查发现，经济学家预计美联储将在四个月内至少再加息两次，因为持续的通胀会迫使决策层试图抑制经济中推高价格的部分需求。几乎所有受访的经济学家都认为，美联储将在12月8日至9日的会议上将利率上调0.25个百分点到4%至4.25%的区间。他们还预计，美国央行将在3月再次加息，之后当年内按兵不动。几个月前他们的看法大相径庭，当时美联储观察人士还认为利率将维持在3.5%至3.75%直到2027年底。然而，决策层在9月的会议上进行了2023年以来的首次加息，且很多官员表示还需要进一步收紧才能推动通胀率回归其2%的目标。“高通胀显然是压倒性的关切，也是美联储关注的重点，” Prestige Economics首席经济学家Jason Schenker在提交的答复中表示。其他多数受访者也同意这一观点。近80%的人表示，通胀风险主要偏向上行。同时多数经济学家认为劳动力市场大致处于平衡状态。略过半数的受访者表示，他们认为市场参与者对美联储行动背后的原因有清晰或较为清晰的理解。不到三分之一的人则说，较为或非常不清晰。",
+  "summary": "经济学家预计美联储四个月内至少加息两次，通胀压力促使加息。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxq2066724.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "美联储加息预期增强，可能影响风险偏好和资产价格。",
+  "cluster_id": "0a322b04864a",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 7767222756201287082,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "aacea070e39217a2",
   "ts": "2026-12-05T00:31:21+08:00",
   "title": "英国股市再创收盘历史新高",
@@ -403,6 +430,31 @@
   "reason": "tier=55 ent=2['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "a849d2a61ba4c67a",
+  "ts": "2026-12-05T00:16:53+08:00",
+  "title": "Benjamin Netanyahu, the man who finally may be leaving power in Israel",
+  "title_zh": "本雅明·内塔尼亚胡：以色列可能离任的领导人",
+  "body": "Haunted by October 7, the Gaza war and domestic division, Israel s longest-serving leader faces his toughest reckoning.",
+  "summary": "以色列总理内塔尼亚胡面临执政挑战，受加沙战争和国内分歧困扰。",
+  "url": "https://www.aljazeera.com/news/2026/12/4/benjamin-netanyahu-the-man-who-finally-may-be-leaving-power-in-israel?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "cb1150c7abd2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1262544914330234788,
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "cc031c4db87b75ce",
   "ts": "2026-12-05T00:16:52+08:00",
   "title": "英伟达：黄仁勋正留在圣克拉拉专注工作",
@@ -551,6 +603,31 @@
   "pushed": false,
   "sh": 9020400741308783670,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "1aa989cefab25678",
+  "ts": "2026-12-05T00:15:28+08:00",
+  "title": "Woman accused of $100m Medicare fraud extradited to US from Vietnam",
+  "title_zh": "女子从越南引渡至美面临1亿美元医保欺诈指控",
+  "body": "Emylee Thai had been on the run since 2022 and is now back in Houston to face federal healthcare fraud charges.",
+  "summary": "女子Emylee Thai自2022年起逃亡，现被引渡至美国面临联邦医保欺诈指控。",
+  "url": "https://www.aljazeera.com/news/2026/12/4/woman-accused-of-100m-medicare-fraud-extradited-to-us-from-vietnam?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3e7487ed92b5",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5452335448685159172,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5e96fbf2488f77c4",
@@ -502190,80 +502267,5 @@
   "pushed": false,
   "sh": 336429164658963287,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "dffd3eb11c719af5",
-  "ts": "2026-11-27T09:55:50+08:00",
-  "title": "减速器板块短线拉升，爱仕达涨停",
-  "title_zh": "",
-  "body": "减速器板块短线拉升，爱仕达涨停，光洋股份、旭升集团、五洲新春、飞亚达、步科股份等纷纷走高。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhk7817436.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e3f869e437c4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10897841848525739247,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "e212ca88dad0dae0",
-  "ts": "2026-11-27T09:54:21+08:00",
-  "title": "格恩半导体启动IPO辅导",
-  "title_zh": "格恩半导体启动IPO辅导",
-  "body": "证监会网站披露，格恩半导体（安徽）股份有限公司（简称“格恩半导体”）于2026年11月26日在安徽证监局办理辅导备案登记，拟首次公开发行股票并上市，辅导券商为国泰海通证券。公开资料显示，格恩半导体成立于2021年8月，是一家专业从事氮化镓激光芯片研发与生产的高新技术企业。公司聚焦化合物半导体细分领域，致力于高性能、高功率、高可靠性半导体光电芯片的核心技术开发与产业化。股东方面，格恩半导体控股股东为阚宏柱，合计控制公司54.5623%股份对应的表决权。",
-  "summary": "格恩半导体拟首次公开发行股票，辅导券商为国泰海通证券。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhi1039522.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "可能引发相关半导体板块关注。",
-  "cluster_id": "b0bc053d6487",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 1078284175040734079,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6c2cde604887383f",
-  "ts": "2026-11-27T09:54:18+08:00",
-  "title": "奔驰（中国）与北京奔驰拟设合营企业，采购乘用车零部件并内部供应给北京奔驰",
-  "title_zh": "奔驰（中国）与北京奔驰拟设合营企业，采购乘用车零部件并内部供应给北京奔驰",
-  "body": "11月27日，据国家市场监督管理总局网站，梅赛德斯-奔驰（中国）投资有限公司与北京奔驰汽车有限公司新设合营企业案进入公示期，公示期为2026年11月27日至2026年12月6日。根据经营者集中简易案件公示表，梅赛德斯-奔驰（中国）投资有限公司（“奔驰（中国）”）与北京奔驰汽车有限公司（“北京奔驰”）签署合资合同，奔驰（中国）与北京奔驰将在北京市设立一家合营企业，采购乘用车零部件并内部供应给北京奔驰。交易后，奔驰（中国）与北京奔驰将分别持有合营企业70%和30%的股权并共同控制合营企业。",
-  "summary": "奔驰（中国）与北京奔驰将设立合营企业，采购零部件内部供应。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhq5556828.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "汽车零部件供应链变化可能影响相关供应商。",
-  "cluster_id": "caef5088df47",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1259295483755990285,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
