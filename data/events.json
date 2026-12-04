@@ -1,5 +1,54 @@
 [
  {
+  "id": "f098ca585085f7b0",
+  "ts": "2026-12-05T05:56:12+08:00",
+  "title": "英伟达正在调查前高管杰伊·普里与超微电脑高管之间的关系",
+  "title_zh": "",
+  "body": "英伟达正在调查前高管杰伊·普里与超微电脑高管之间的关系。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4907694.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "330254749ebb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7419362243872437840,
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "cbaeee262485651a",
+  "ts": "2026-12-05T05:53:37+08:00",
+  "title": "Nvidia says quarterly earnings filing will be delayed",
+  "title_zh": "英伟达：季度财报公布将延迟",
+  "body": "",
+  "summary": "英伟达宣布其季度财报公布将延迟。",
+  "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.7,
+  "level": "L0",
+  "impact": "可能影响相关芯片股表现。",
+  "cluster_id": "3ec69865d11d",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 1164379618900515227,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "dd019811d60c6508",
   "ts": "2026-12-05T05:52:29+08:00",
   "title": "穆迪：稳定展望反映丹麦Aaa评级不存在显著下行压力",
@@ -161,18 +210,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "6007267b5cc8",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8167522001209472941,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "f227e9465eff5267",
@@ -1476,6 +1526,31 @@
   "pushed": false,
   "sh": 9302568375494379370,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
+  "id": "85fce32367a64d41",
+  "ts": "2026-12-05T05:13:36+08:00",
+  "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+  "title_zh": "特朗普捍卫黄仁勋：Nvidia CEO国会受审后",
+  "body": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+  "summary": "美国总统称芯片为世界最强大武器，称黄仁勋必须得到保护。",
+  "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "09a0ec4f62c3",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 4865986981387099237,
+  "reason": "tier=80 ent=3['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "4b0465b4bb393a2f",
@@ -502321,79 +502396,5 @@
   "pushed": false,
   "sh": 5640121139884907024,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "868cda450e416057",
-  "ts": "2026-11-28T01:27:26+08:00",
-  "title": "惠誉评级：欧洲、中东和非洲电信行业展望为中性，因自由现金流改善；长期风险可能影响市场情绪",
-  "title_zh": "",
-  "body": "惠誉评级：欧洲、中东和非洲电信行业展望为中性，因自由现金流改善；长期风险可能影响市场情绪。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "02389d0e212c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1080860073104965004,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "ffc3798130490e3b",
-  "ts": "2026-11-28T01:27:23+08:00",
-  "title": "US tech stocks rise in latest market swing",
-  "title_zh": "美科技股最新市场波动中上涨",
-  "body": "All-powerful AI trade has been eclipsed by wild moves in a market struggling to price future earnings",
-  "summary": "美国科技股在市场波动中上涨，AI交易影响减弱。",
-  "url": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "可能影响科技股ETF表现。",
-  "cluster_id": "5c778fe7e809",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 4742773313127074848,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1cf35ae6ca724d50",
-  "ts": "2026-11-28T01:26:02+08:00",
-  "title": "美官员称美国空军云计算平台遭黑客入侵",
-  "title_zh": "美官员称美国空军云计算平台遭黑客入侵",
-  "body": "当地时间11月27日，央视记者获悉，一名美国官员证实，美国空军的云计算平台遭黑客入侵，此次网络安全事件可能导致敏感军事信息泄露。目前，官方尚未透露入侵发生的具体时间及其造成的实际影响。美国空军发言人表示，国防部不会就特定网络和系统的安全状况、漏洞或运行状态发表评论。发言人同时称，空军正持续采取措施保护部门信息、系统和任务能力，确保关键作战资产的安全、韧性和可用性仍是首要任务。近期，美国联邦机构接连发生网络安全事件。本周早些时候，知情人士称，联邦调查局（FBI）用于联邦、州和地方执法机构之间共享重要信息的国家犯罪信息中心（NCIC）近期遭到入侵。约两个月前，联邦调查局与荷兰国家警察还逮捕了一个网络犯罪组织的负责人。该组织涉嫌从联邦调查局数据库中窃取员工信息。目前尚不清楚上述几起网络安全事件之间是否存在关联。（央视新闻）",
-  "summary": "美国空军云计算平台遭黑客入侵，可能泄露敏感军事信息。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkafazy5385498.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响网络安全概念股表现。",
-  "cluster_id": "b358f9df5df9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4986949563065804051,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
