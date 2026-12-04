@@ -1,5 +1,29 @@
 [
  {
+  "id": "d2f00280c7903c92",
+  "ts": "2026-12-04T23:08:40+08:00",
+  "title": "非农报告释放矛盾信号，强化市场对CPI关注度",
+  "title_zh": "",
+  "body": "特朗普对黄仁勋支持松动，对共和党的控制力减弱；OpenAI年化收入低于目标近20%，铠侠拟回购股份超预期.....",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236928",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2960bd7992b0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7245202326158373982,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "40ce766232e3b0de",
   "ts": "2026-12-04T23:07:14+08:00",
   "title": "白宫国家经济委员会主任哈塞特：职位空缺数意外高于预期",
@@ -12,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "68b87040d218",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16582964124107179331,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "df926c3a74415041",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cf38b97ba7bb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4054385966304519649,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -3190,16 +3217,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "可能影响美联储政策预期，进而影响市场利率和风险偏好。",
   "cluster_id": "1202fb88b284",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 5495851276952812995,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502207,29 +502235,5 @@
   "sh": 16605297922047085843,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "1ece6c3c88ec09ee",
-  "ts": "2026-11-27T08:40:04+08:00",
-  "title": "餐厨废油何以冲上云霄？每天“吃”掉千吨“地沟油”，产出清洁绿色航空燃料",
-  "title_zh": "",
-  "body": "每天“吃”掉千吨“地沟油”，产出清洁绿色航空燃料",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-27/10738502.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "87e6cf13ed1a",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11603673576502239195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
