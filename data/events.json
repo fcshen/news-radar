@@ -1,5 +1,54 @@
 [
  {
+  "id": "bc21cfcff31b7b68",
+  "ts": "2026-12-04T13:18:51+08:00",
+  "title": "现货白银日内大跌4%，现报44.08美元/盎司",
+  "title_zh": "",
+  "body": "现货黄金跌超1.5%，日内跌超60美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4a1407d5595f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 96805821350107852,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "73256baee7616b4c",
+  "ts": "2026-12-04T13:18:30+08:00",
+  "title": "Cathay Pacific Airways launches direct flights between Hong Kong and Harbin",
+  "title_zh": "国泰航空开通香港至哈尔滨直飞航线",
+  "body": "Hong Kong’s flag carrier Cathay Pacific Airways will launch direct flights to Harbin, known as China’s “ice city”, as the group expands its mainland network to 27 destinations. The airline announced on Friday that the service would operate four times a week between Hong Kong International Airport and Harbin Taiping International Airport from January 8 next year, using Airbus A321neo aircraft. Lavinia Lau Hoi-zee, Cathay’s chief customer and commercial officer, said the new service would create...",
+  "summary": "国泰航空宣布将于明年1月8日起，每周四次直飞哈尔滨，使用空客A321neo飞机。",
+  "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376819/cathay-pacific-airways-launches-direct-flights-between-hong-kong-and-harbin",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9cc2d4621c22",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 13332462710955467107,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "351279c593317b71",
   "ts": "2026-12-04T13:16:26+08:00",
   "title": "亚马逊印度跨境电商累计出口额达270亿美元",
@@ -37,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ddf871e7287e",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16897444771524817520,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
   "id": "94d3c1140afa1d00",
@@ -501450,53 +501500,5 @@
   "pushed": false,
   "sh": 11365869393057767011,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "4112750dfed7b29a",
-  "ts": "2026-11-26T07:18:32+08:00",
-  "title": "Financier Todd Boehly strikes deal for Lukoil assets",
-  "title_zh": "金融家托德·博利（Todd Boehly）就卢克石油（Lukoil）资产达成交易",
-  "body": "Shares in the Russian oil company have been frozen since Moscow’s full-scale invasion of Ukraine in 2022",
-  "summary": "自2022年莫斯科对乌克兰发动全面入侵以来，这家俄罗斯石油公司的股份一直被冻结。",
-  "url": "https://www.ft.com/content/643dc287-d112-4715-bdf1-aa49b98a4af7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 64.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "237fa19e85e3",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": true,
-  "sh": 10536247195021228694,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "98057a3352681cb2",
-  "ts": "2026-11-26T07:18:22+08:00",
-  "title": "巴基斯坦航天官员人民日报撰文：一次具有里程碑意义的“太空握手”",
-  "title_zh": "",
-  "body": "神舟二十四号航天员乘组25日顺利进驻“天宫”，来自巴基斯坦的航天员穆罕默德·齐尚·阿里成为首个到访中国“天宫”的外籍航天员。航天合作是巴中全天候战略合作伙伴关系在航天领域落地落实的又一成功范例，双方合作稳步推进，充分彰显了中国积极开展国际合作、愿与国际社会分享航天发展成果的开放姿态。此次航天合作，再次印证了巴中“铁杆友谊”的深厚根基与两国伙伴关系的紧密程度。展望未来，期待巴中双方在联合科研、技术共享、装备制造等领域深化合作，持续推进深空探测和载人航天任务走深走实，携手探索浩瀚宇宙，让巴中航天合作更好造福两国人民。（人民日报）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizzftp1439816.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "347d46157cc8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1010866655695743976,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
