@@ -1,5 +1,55 @@
 [
  {
+  "id": "e803e48c44d3054b",
+  "ts": "2026-12-05T01:57:28+08:00",
+  "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+  "title_zh": "就业市场停滞不前，劳动力减少与招聘放缓",
+  "body": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
+  "summary": "11月雇主裁员，失业率下降，显示即使就业增长疲软，劳动力供应依然紧张。",
+  "url": "https://www.nytimes.com/2026/12/04/business/economy/heres-the-latest.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "劳动力市场紧缩可能影响消费和经济增长预期",
+  "cluster_id": "7b5f2d83b9ad",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 9601780328851053784,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "99dd1da7aaeda3e5",
+  "ts": "2026-12-05T01:56:36+08:00",
+  "title": "据美国财经媒体Semafor：Hugging Face CEO称黄仁勋风波不会影响与英伟达(NVDA.O)的交易",
+  "title_zh": "据美国财经媒体Semafor：Hugging Face CEO称黄仁勋风波不会影响与英伟达(NVDA.O)的交易",
+  "body": "据美国财经媒体Semafor：Hugging Face CEO称黄仁勋风波不会影响与英伟达(NVDA.O)的交易。",
+  "summary": "Hugging Face CEO表示黄仁勋风波不影响与英伟达交易",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "英伟达股价波动可能影响相关ETF表现",
+  "cluster_id": "77cc7f72d1ff",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4980437645289513531,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b0507b64741a16b9",
   "ts": "2026-12-05T01:55:55+08:00",
   "title": "市场消息：Hugging Face首席执行官表示，黄仁勋相关风波不会影响交易",
@@ -36,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "南共市机制改革可能影响区域贸易，间接影响相关出口企业。",
   "cluster_id": "3448e3255c05",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7476689688183043851,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502264,54 +502315,5 @@
   "sh": 9216414901942339664,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "fed3486d0114a05c",
-  "ts": "2026-11-27T10:37:11+08:00",
-  "title": "印尼证交所因控股股东数据不准确对五家公司实施制裁",
-  "title_zh": "印尼证交所因控股股东数据不准确对五家公司实施制裁",
-  "body": "金十数据11月27日讯，印度尼西亚证券交易所周五表示，已对五家公司实施制裁，原因是这些公司未能就控股股东数据存在的差异作出澄清或更正。印尼证交所补充称，相关公司未能在月度股权持有情况报告中提交准确数据，因此受到制裁。该交易所未具体说明制裁措施的内容。",
-  "summary": "印尼证交所对五家公司因控股股东数据不准确实施制裁。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "印尼公司治理问题可能影响投资者信心。",
-  "cluster_id": "fcbe9af7c5cb",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5395485592549250038,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6faf94f60fa3f06a",
-  "ts": "2026-11-27T10:37:08+08:00",
-  "title": "现货黄金扩大涨幅，最新上涨近2%，报每盎司3,635.55美元",
-  "title_zh": "",
-  "body": "现货黄金扩大涨幅，最新上涨近2%，报每盎司3,635.55美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhi1084669.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3e88960638ce",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7598729379496558,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
