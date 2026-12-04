@@ -1,5 +1,30 @@
 [
  {
+  "id": "96d83efcb5601404",
+  "ts": "2026-12-05T00:22:59+08:00",
+  "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+  "title_zh": "美国就业率下降与招聘减少并存",
+  "body": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+  "summary": "美国人口结构变化影响劳动力市场。",
+  "url": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7bdfc73ebe3e",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 830106752148586209,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "03a590333f638d37",
   "ts": "2026-12-05T00:19:26+08:00",
   "title": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻",
@@ -12,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 78.2,
+  "score": 80.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "88df4b985bf2",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 2045870681197986113,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=1 combo=40 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=1 combo=40 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "tries": 1
  },
  {
@@ -49,6 +75,30 @@
   "sh": 3931583756123537204,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "584e7c6f7b2658a8",
+  "ts": "2026-12-05T00:18:11+08:00",
+  "title": "英伟达表示高级管理层将代表公司出席台积电亚利桑那州活动",
+  "title_zh": "",
+  "body": "英伟达表示高级管理层将代表公司出席台积电亚利桑那州活动。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612053948136316.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5f731ecaea85",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5722058280831225354,
+  "reason": "tier=55 ent=2['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
   "id": "cc031c4db87b75ce",
@@ -502204,55 +502254,5 @@
   "pushed": false,
   "sh": 3570213569126262258,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "e80a03e8cde9c332",
-  "ts": "2026-11-27T09:44:32+08:00",
-  "title": "日媒：日本拟未来五年投入56.3万亿日元用于国防",
-  "title_zh": "日媒：日本拟未来五年投入56.3万亿日元用于国防",
-  "body": "金十数据11月27日讯，据日本《朝日新闻》报道，日本政府正在考虑将2027财年至此后五年间的国防支出定为56.3万亿日元（约合3530亿美元），低于国防部门官员所寻求的水平。针对这一报道，日本财务大臣片山皋月周五表示，国防支出应根据日本的防务需求确定，而不是依据预先设定的数字目标。据报道的预算数字处于日本财务省官员此前提出的50万亿至60万亿日元区间内，适用于自2027年4月开始的五年。这一数字远低于部分国防部门官员和执政党自民党议员此前设想的80万亿日元预算。他们曾在与承包商谈判时采用这一数字。据路透社测算，这一预算还将使日本无法实现将国防开支提高至GDP 2%的目标。《朝日新闻》援引多名政府消息人士报道称，日本计划向美国通报其最新考虑方案。华盛顿一直敦促包括日本在内的盟友将国防开支提高至GDP的3.5%。",
-  "summary": "日本政府计划未来五年国防支出56.3万亿日元，低于官员所求。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "日美军事合作或影响地区安全局势，对相关军工企业或带来机遇。",
-  "cluster_id": "e101b8ca4ef0",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2276445708542636166,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a8dc8d24f850ebf9",
-  "ts": "2026-11-27T09:44:13+08:00",
-  "title": "Major storm batters US on Thanksgiving holiday, disrupting flights and power",
-  "title_zh": "美国感恩节遭遇强风暴，航班和电力中断",
-  "body": "A powerful storm disrupted Thanksgiving celebrations for millions of Americans on Thursday, as New York’s famed Macy’s parade was postponed for the first time in its 100-year history. Heavy rain and strong winds from the “Nor-easter” battered the central and eastern United States, creating treacherous travel conditions during one of the country’s busiest holiday periods. As families were gathering for traditional holiday feasts, more than 900,000 homes and businesses were without power, with...",
-  "summary": "美国感恩节期间，强风暴导致航班取消，超过90万家庭和企业断电。",
-  "url": "https://www.scmp.com/news/world/united-states-canada/article/3375968/major-storm-batters-us-thanksgiving-holiday-disrupting-flights-and-power",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7920ec010cb5",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 16856205057166650592,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
