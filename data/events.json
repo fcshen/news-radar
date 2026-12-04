@@ -1,5 +1,30 @@
 [
  {
+  "id": "1f8a68f1a861e7d6",
+  "ts": "2026-12-05T02:47:33+08:00",
+  "title": "来自美国国会山的立法者们与科技企业正呼吁美国劳工部（DOL）更好地追踪并缓解人工智能（AI）对劳动力的影响，同时淡化了该",
+  "title_zh": "美国立法者呼吁DOL追踪AI对劳动力影响",
+  "body": "技术当前对大规模裁员的直接贡献。 由南达科他州共和党参议员Mike Rounds与弗吉尼亚州民主党参议员Mark Warner共同领导的“人工智能与未来工作特别工作组”（Task Force on AI and the Future of Work）建议，劳工部应在两年内创造更多入门级岗位的晋升路径，扩大AI培训规模，并收集更多有关AI对劳动力影响的数据。 批评人士指出，这些建议存在明显漏洞，例如未提及工人或工会在塑造职场AI应用方面的作用，且报告中提出的援助项目和福利在过去往往难以落地实施。",
+  "summary": "美国立法者与科技企业呼吁劳工部追踪AI对劳动力影响，建议扩大AI培训。",
+  "url": "https://wallstreetcn.com/livenews/3210848",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "AI相关行业政策变动可能影响相关ETF表现。",
+  "cluster_id": "560771e11593",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4549904107902662746,
+  "reason": "tier=55 ent=1['美国国会'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fc63c7c3da812b7b",
   "ts": "2026-12-05T02:44:59+08:00",
   "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
@@ -186,18 +211,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "可能影响海外市场情绪，需关注相关ETF表现。",
   "cluster_id": "cc15642270f0",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3909273400773858432,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=6 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "36f3da86ed0c93b1",
+  "ts": "2026-12-05T02:36:42+08:00",
+  "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
+  "title_zh": "约翰·博尔顿因处理机密文件不当被判刑六个月",
+  "body": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+  "summary": "前特朗普政府官员博尔顿因处理机密文件不当被判刑六个月。",
+  "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "31f29803d18c",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 5780028869100183746,
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -955,6 +1006,31 @@
   "pushed": false,
   "sh": 15684458029340715594,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "82e237f89bfff7e7",
+  "ts": "2026-12-05T02:14:43+08:00",
+  "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+  "title_zh": "黄仁勋国会作证后，再次离职NVIDIA的可能性上升",
+  "body": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
+  "summary": "黄仁勋在国会作证时，就与前Megaspeed高管Alice Huang的关系面临质疑。",
+  "url": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4d86a981402c",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4983344545625838679,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502262,81 +502338,6 @@
   ],
   "pushed": true,
   "sh": 10941560595000438837,
-  "reason": "tier=100 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6b612bb0cd924f2b",
-  "ts": "2026-11-27T13:00:00+08:00",
-  "title": "Notice of an Extension to a Currently Approved Information Collection: OMB Ctrl. No. 0570-0045 “Agriculture Innovation Centers”",
-  "title_zh": "美国OFAC制裁：农业创新中心信息收集延期",
-  "body": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the Rural Business-Cooperative Service's (RBCS or Agency), an agency within the United States Department of Agriculture, Rural Development, intention to request an extension to a currently approved information collection package for the Agriculture Innovation Center Demonstration Program (AIC). In accordance with the Paperwork Reduction Act of 1995, the Agency invites comments on this information collection for which it intends to request approval from the Office of Management and Budget (OMB).",
-  "summary": "美国农业部农村发展局拟延长农业创新中心示范项目信息收集期限。",
-  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24145/notice-of-an-extension-to-a-currently-approved-information-collection-omb-ctrl-no-0570-0045",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a9764daa29f7",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 1977237744700719432,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7cca035397a1beb5",
-  "ts": "2026-11-27T13:00:00+08:00",
-  "title": "Special Local Regulation; Savannah River, Savannah, GA",
-  "title_zh": "美国海岸警卫队对萨凡纳河实施临时特别地方规定",
-  "body": "The Coast Guard is establishing a temporary special local regulation (SLR) for the navigable waters of the Savannah River from the Talmadge Bridge to Eastern Wharf. This action is necessary to provide for the safety of life on these navigable waters near Savannah, GA during the Savannah Lighted Boat Parade. This regulation prohibits persons and vessels from entering the regulated area unless specifically authorized by the Captain of the Port Savannah (COTP) or their designated representative.",
-  "summary": "美国海岸警卫队对萨凡纳河实施临时特别地方规定，禁止未经授权人员及船只进入。",
-  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24144/special-local-regulation-savannah-river-savannah-ga",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0127c3c7647a",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 13246654050784859369,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "662fc78f5c97062e",
-  "ts": "2026-11-27T13:00:00+08:00",
-  "title": "Agricultural Foreign Investment Disclosure Act of 1978",
-  "title_zh": "美国农业部更新1978年农业外国投资披露法案规定",
-  "body": "On June 25, 2026, the United States Department of Agriculture (the Agency) published a proposed rule to update its regulations regarding the Agricultural Foreign Investment Disclosure Act of 1978 (AFIDA) (91 FR 38315) and requested public comment by August 10, 2026. The Agency is reopening the comment period in response to a request from stakeholders to extend the comment period to allow additional time for interested parties to review the proposed revisions and submit comments.",
-  "summary": "美国农业部发布更新1978年农业外国投资披露法案（AFIDA）规定的拟议规则，并延长公众意见征询期。",
-  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24143/agricultural-foreign-investment-disclosure-act-of-1978",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "48c30dc8a69f",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": true,
-  "sh": 2398870742069445114,
   "reason": "tier=100 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
