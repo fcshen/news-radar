@@ -1,5 +1,56 @@
 [
  {
+  "id": "03a590333f638d37",
+  "ts": "2026-12-05T00:19:26+08:00",
+  "title": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻",
+  "title_zh": "",
+  "body": "市场消息：OpenAI 在新闻机构版权诉讼中的胜诉判决被推翻。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5025736.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 78.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "88df4b985bf2",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 2045870681197986113,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=1 combo=40 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "e78dba4fa2f2b3ea",
+  "ts": "2026-12-05T00:19:11+08:00",
+  "title": "法国巴黎银行在根据强劲的市场需求上调交易规模后，即将完成其史上最大的一笔重大风险转移（SRT）交易",
+  "title_zh": "法国巴黎银行完成史上最大SRT交易",
+  "body": "据该行发言人透露，这家总部位于巴黎的贷款机构拟转移与180亿欧元（约合195亿美元）企业贷款相关的风险，高于最初与投资者讨论的155亿欧元。该交易发行的信用挂钩票据为第一损失层级提供保护，票息定于借贷基准利率之上825个基点。这笔相当于参考资产组合规模5%的SRT交易预计将在未来几天内完成。",
+  "summary": "法国巴黎银行将完成180亿欧元SRT交易，规模上调至原计划155亿欧元。",
+  "url": "https://wallstreetcn.com/livenews/3210790",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响风险偏好和信用市场情绪。",
+  "cluster_id": "9a1ee390a50a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3931583756123537204,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "cc031c4db87b75ce",
   "ts": "2026-12-05T00:16:52+08:00",
   "title": "英伟达：黄仁勋正留在圣克拉拉专注工作",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a11dd5a225c6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2758473625083363760,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "3b32d023f5cd9005",
@@ -46,6 +98,56 @@
   "pushed": false,
   "sh": 13556854139186874665,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "60190e24ea4777f4",
+  "ts": "2026-12-05T00:16:18+08:00",
+  "title": "德国拟推出67亿欧元太空防务方案",
+  "title_zh": "德国拟推出67亿欧元太空防务方案",
+  "body": "【德国拟推出67亿欧元太空防务方案】德国国防部长皮斯托里乌斯12月3日在与到访的爱沙尼亚防长马丁·赫列姆举行联合记者会时，称德国将部署更多卫星。此前一天，多家媒体披露，德国计划斥资67亿欧元打造太空战力。",
+  "summary": "德国国防部长宣布将部署更多卫星，计划投资67亿欧元打造太空战力。",
+  "url": "https://finance.eastmoney.com/a/202612053948136218.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响航天军工板块表现",
+  "cluster_id": "9482552779a0",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9079345519195117009,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f3b19aaa1c7ab36e",
+  "ts": "2026-12-05T00:16:08+08:00",
+  "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+  "title_zh": "前特朗普顾问约翰·博尔顿因保留辩护信息面临判决",
+  "body": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
+  "summary": "前特朗普顾问博尔顿因保留辩护信息面临5年监禁判决请求。",
+  "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9ebab5803379",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 5944155107280685654,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502152,104 +502254,5 @@
   "sh": 16856205057166650592,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "ec37a078924c163a",
-  "ts": "2026-11-27T09:44:02+08:00",
-  "title": "Trump says the US has ‘close to 50%’ of world’s oil",
-  "title_zh": "特朗普称美国拥有全球近50%的石油",
-  "body": "On a call to soldiers deployed to the Gulf, Donald Trump claimed that the US does not ‘need Middle East oil .",
-  "summary": "特朗普在与驻海湾士兵通话中称，美国不需要中东石油。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/11/27/trump-says-the-us-has-close-to-50-of-worlds-oil?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.1,
-  "level": "L0",
-  "impact": "可能影响全球石油市场供需预期。",
-  "cluster_id": "36f7db1fe8bc",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 139471054444169217,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=12 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e3df841a366b489a",
-  "ts": "2026-11-27T09:43:55+08:00",
-  "title": "港股物理AI板块走强，云迹(02670.HK)涨超10%，迅策(03317.HK)涨近4%，商汤(00020.HK)、地",
-  "title_zh": "港股物理AI板块走强，云迹(02670.HK)涨超10%，迅策(03317.HK)涨近4%，商汤(00020.HK)、地平线机器人(09660.HK)、优必选(09880.HK)、五一视界(06651.HK)等个股跟涨。",
-  "body": "平线机器人(09660.HK)、优必选(09880.HK)、五一视界(06651.HK)等个股跟涨。",
-  "summary": "港股物理AI板块个股普涨，云迹涨超10%，迅策涨近4%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "AI概念股可能受提振。",
-  "cluster_id": "0ab0dfbc2967",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13269681172255864766,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2a84a79c777efc29",
-  "ts": "2026-11-27T09:43:38+08:00",
-  "title": "港元兑美元升至6月以来最高水平",
-  "title_zh": "",
-  "body": "港元兑美元升至6月以来最高水平。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ca6bf395a419",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5290415114284222187,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "eb16aa6daba544d3",
-  "ts": "2026-11-27T09:43:27+08:00",
-  "title": "韩国财政部长：将保持应对态势，必要时采取市场稳定措施",
-  "title_zh": "",
-  "body": "韩国财政部长：将保持应对态势，必要时采取市场稳定措施。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhq5547160.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "be512271222c",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 5349234814350842007,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
