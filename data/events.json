@@ -1,5 +1,30 @@
 [
  {
+  "id": "7524bdf0dedf8df3",
+  "ts": "2026-12-05T03:11:26+08:00",
+  "title": "OpenAI在周四发给员工的备忘录中要求团队优先拉动短期营收增长，而非单纯扩大用户规模，为预计于明年开展的上市夯实财务表",
+  "title_zh": "OpenAI在周四发给员工的备忘录中要求团队优先拉动短期营收增长，而非单纯扩大用户规模，为预计于明年开展的上市夯实财务表",
+  "body": "现。一份备忘录显示，OpenAI 总裁格雷格·布罗克曼表示，上市筹备阶段公司将不再把用户量作为核心指标，转而采用“时间折现收入”作为首要衡量标准，该指标一般指未来收入的现值。布罗克曼要求所有员工在推进项目前，直接评估项目对收入的影响。",
+  "summary": "OpenAI总裁布罗克曼要求团队优先关注短期营收增长，以备上市。",
+  "url": "https://wallstreetcn.com/livenews/3210853",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "可能影响相关AI概念股短期表现",
+  "cluster_id": "89497ada3b93",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5788861285248563850,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2a7dd4bc65809b91",
   "ts": "2026-12-05T03:08:03+08:00",
   "title": "OpenAI在IPO前要求员工以营收为“北极星”目标",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1b07dfb61389",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2942750658953067088,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "edd6fa2bfc11f3cc",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "44097716ef0c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13718709969494542463,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "fe00fb6cd3692ddb",
@@ -502313,31 +502340,5 @@
   "sh": 3261668248039231078,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "c5f84494e1639c88",
-  "ts": "2026-11-27T15:09:53+08:00",
-  "title": "Western sanctions on Israeli settlers serve to shield the Israeli state",
-  "title_zh": "西方制裁以色列定居者旨在保护以色列国",
-  "body": "The settler takeover in Jericho exposes the inadequacy of sanctions targeting only settlers and their organisations.",
-  "summary": "杰里科定居者接管事件暴露仅针对定居者和其组织的制裁不足。",
-  "url": "https://www.aljazeera.com/opinions/2026/11/27/western-sanctions-on-israeli-settlers-serve-to-shield-the-israeli-state?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "eb7c8703689b",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 638997847408461053,
-  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
  }
 ]
