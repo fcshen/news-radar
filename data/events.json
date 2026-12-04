@@ -1,5 +1,30 @@
 [
  {
+  "id": "ba9ebbfd3f2a6ca8",
+  "ts": "2026-12-05T05:20:42+08:00",
+  "title": "China AI companies scramble for domestic chips as US clamps down",
+  "title_zh": "中国AI公司抢购国内芯片，美国加强限制",
+  "body": "",
+  "summary": "中国人工智能公司积极寻求国内芯片供应，应对美国制裁。",
+  "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.0,
+  "level": "L0",
+  "impact": "AI相关股票可能受供需变化影响。",
+  "cluster_id": "af1eb7a35e41",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 968682879214027871,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "3a95c9682fe92fed",
   "ts": "2026-12-05T05:18:12+08:00",
   "title": "据美国证券交易委员会文件，加拿大帝国商业银行已提交初步招股说明书，拟发行300亿美元证券",
@@ -162,17 +187,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "55f7bbc5c2e5",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4418300211430411612,
-  "reason": "tier=55 ent=1['SEC'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['SEC'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "80e8bdb78dfcb56d",
@@ -502342,29 +502368,5 @@
   "sh": 79527597998882881,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "1a493f6262517613",
-  "ts": "2026-11-27T16:26:28+08:00",
-  "title": "国科恒泰(301370)：国科恒泰：关于累计非重大诉讼、仲裁进展情况的公告",
-  "title_zh": "",
-  "body": "国科恒泰(301370)：国科恒泰：关于累计非重大诉讼、仲裁进展情况的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-27/1aa65778-b3e9-4a70-8b55-ae06bbfda48f.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "08190b208975",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 15661492176356795791,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
