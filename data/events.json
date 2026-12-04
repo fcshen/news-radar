@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb14b3b99a983df4",
+  "ts": "2026-12-04T10:16:12+08:00",
+  "title": "马斯克2026年中期选举政治捐款接近5亿美元，力挺共和党候选人多数落败",
+  "title_zh": "马斯克2026年中期选举政治捐款近5亿美元，力挺共和党候选人多数落败",
+  "body": "金十数据12月4日讯，全球首富埃隆·马斯克在2026年美国中期选举中的政治捐款接近5亿美元。上月投票日前的最后几天，他又追加4100万美元，用于支持共和党候选人。根据美国联邦选举委员会最新披露的申报文件，马斯克向候选人及政治委员会捐款总额达到4.86亿美元，使其成为本轮选举周期最大的政治捐款人。这一金额比他在2024年大选中的捐款多出近2亿美元。随着各政治委员会继续提交截至美国东部时间午夜的筹款报告，最终金额可能在周四晚间进一步增加。然而，尽管投入巨额资金，马斯克取得的选举成果有限。在他捐款至少10万美元支持的40名候选人中，只有两人赢得选举。",
+  "summary": "马斯克2026年中期选举捐款近5亿美元，支持共和党候选人，多数落败。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 17.7,
+  "level": "L0",
+  "impact": "可能影响美国政治环境，间接影响相关行业政策。",
+  "cluster_id": "4793c26e03b4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16542020999013760638,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "741be7cde0cd6c08",
   "ts": "2026-12-04T10:15:35+08:00",
   "title": "追觅开启复工复产，计划以销售回款支付供应商欠款",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "家电行业供应链或受影响",
   "cluster_id": "ae76a6681941",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7232109354502584831,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -87,18 +113,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "手机销售影响相关产业链公司业绩预期。",
   "cluster_id": "ebe0b6bd5f33",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17728488258892491213,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -114,16 +141,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "公司业绩或受原料业务增长影响。",
   "cluster_id": "7df630cece4f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7862348010595517860,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7205,16 +7233,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8e1358d4af82",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4891407094781340886,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "35e488d96d319ac1",
@@ -501100,30 +501129,5 @@
   "pushed": false,
   "sh": 16969475774804380689,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a5b54adc769e880b",
-  "ts": "2026-11-25T23:36:09+08:00",
-  "title": "英国央行官员曼恩表示，经济韧性表明政策尚未具有限制性",
-  "title_zh": "",
-  "body": "英国央行官员曼恩表示，经济韧性表明政策尚未具有限制性。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizyqvw8390045.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.1,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "e048cecfdff2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 11532654035354981828,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5"
  }
 ]
