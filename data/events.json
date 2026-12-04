@@ -1,5 +1,54 @@
 [
  {
+  "id": "1e8783abcde5ed63",
+  "ts": "2026-12-04T09:40:37+08:00",
+  "title": "苹果连续主力合约日内跌4%，现报5148.00元",
+  "title_zh": "",
+  "body": "苹果连续主力合约日内跌4%，现报5148.00元。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6e21ef7fc35",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12428287981544901193,
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ef0fa328dd9ac8a8",
+  "ts": "2026-12-04T09:39:13+08:00",
+  "title": "A股创业板指盘初涨超1%，深证成指涨0.7%，上证指数涨0.33%，量子科技、数据安全、CPO等板块涨幅居前",
+  "title_zh": "A股创业板指盘初涨超1%，深证成指涨0.7%，上证指数涨0.33%，量子科技、数据安全、CPO等板块涨幅居前",
+  "body": "A股创业板指盘初涨超1%，深证成指涨0.7%，上证指数涨0.33%，量子科技、数据安全、CPO等板块涨幅居前。",
+  "summary": "创业板指、深证成指、上证指数盘初均上涨，量子科技等板块领涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "相关板块ETF可能受益，期货相关合约可能受市场情绪影响。",
+  "cluster_id": "ad0d947ed8b2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12457451411909445170,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "06e5e0f0b1fb181c",
   "ts": "2026-12-04T09:38:22+08:00",
   "title": "创业板指涨超1%，沪指涨0.3%，深成指涨0.62%，量子科技、网络安全、半导体、算力硬件等方向领涨，沪深京三市上涨个股",
@@ -22,6 +71,30 @@
   "pushed": false,
   "sh": 17143728202462078758,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "347a0cc6421c9898",
+  "ts": "2026-12-04T09:38:19+08:00",
+  "title": "港股大模型“双雄”走高 MINIMAX-W一度涨超40%",
+  "title_zh": "",
+  "body": "港股大模型“双雄”走高，MINIMAX-W一度涨超40%，现涨超30%；智谱涨超10%。",
+  "summary": "",
+  "url": "http://finance.eastmoney.com/a/202612043947452813.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3ef021c3be45",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16226557981647222078,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
  },
  {
   "id": "fd444f90449a92ae",
@@ -61,16 +134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响牙膏相关上市公司业绩预期。",
   "cluster_id": "95c083da3539",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 155314107281817443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -2336,18 +2411,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "期货市场波动可能影响相关行业股票及ETF表现",
   "cluster_id": "1d59ecac0b0c",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 18311714384177105005,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=2 burst=4",
-  "engine": "primary"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=4 burst=4",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "d7577b8bd5f69f67",
@@ -500965,79 +501042,5 @@
   "reason": "tier=55 ent=2['央行', '英国央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "template",
   "tries": 1
- },
- {
-  "id": "7ec39b2f60d04acc",
-  "ts": "2026-11-25T22:41:16+08:00",
-  "title": "巴拉圭外长：巴西总统卢拉将于12月4日会见巴拉圭新总统",
-  "title_zh": "",
-  "body": "巴拉圭外长：巴西总统卢拉将于12月4日会见巴拉圭新总统。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8495690.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d3d2301402f6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2616084939244178444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "98c4509f6409d86f",
-  "ts": "2026-11-25T22:41:04+08:00",
-  "title": "加息预期与股市抛售双重施压，金价跌破3500美元",
-  "title_zh": "",
-  "body": "金十数据11月25日讯，随着股市抛售潮持续蔓延，加之关键通胀数据进一步强化了市场对美联储继续加息的预期，现货黄金价格失守3500美元/盎司关口，最低跌至3460美元/盎司。近期黄金跌势明显加速，上周金价累计暴跌近9%，目前有望连续第三个月下跌，且月跌幅均超过6%。华侨银行策略师Christopher Wong近日表示：“目前，实际收益率居高不下以及美元保持坚挺，仍是黄金面临的主要逆风。金价若要实现更持久的反弹，可能需要更明确的通胀降温证据，同时实际收益率有所回落，市场对美联储进一步收紧货币政策的预期也需要缓和。”Public Gold Bullion SG Pte全球业务负责人Chirag Sheth表示：“市场目前已经到了任何消息都会被解读为利空的地步。眼下，市场可能正在关注新一轮关税的到来。每当市场情绪如此悲观时，金价都有存在下跌5%左右的可能。”他同时指出，金价走弱也将吸引长期投资者入场。",
-  "summary": "金十数据11月25日讯，随着股市抛售潮持续蔓延，加之关键通胀数据进一步强化了市场对美联储继续加息的预期，现货黄金价格失守3500美元/盎司关口，最低跌至3460美元/盎司。近期黄金…",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 88.2,
-  "level": "L3",
-  "impact": "",
-  "cluster_id": "2b9d56305cb8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 13914857999700566690,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "template",
-  "tries": 1
- },
- {
-  "id": "b539f2ede5668d2f",
-  "ts": "2026-11-25T22:40:20+08:00",
-  "title": "博通股价跌至2025年7月以来最低水平，最新下跌6.7%",
-  "title_zh": "",
-  "body": "博通股价跌至2025年7月以来最低水平，最新下跌6.7%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpx1718742.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "429b63573631",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9446533586534012458,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
  }
 ]
