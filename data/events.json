@@ -1,5 +1,30 @@
 [
  {
+  "id": "c09b371d64625dc5",
+  "ts": "2026-12-04T10:02:29+08:00",
+  "title": "港股光通信股震荡上升，剑桥科技(06166.HK)涨超6%，罗博特科(03757.HK)、中际旭创(03308.HK)、",
+  "title_zh": "港股光通信股震荡上升，剑桥科技(06166.HK)涨超6%，罗博特科(03757.HK)、中际旭创(03308.HK)、曦智科技-P(01879.HK)",
+  "body": "曦智科技-P(01879.HK)均涨超5%，海光芯正(01191.HK)、华虹宏力(01347.HK)均涨超4%。",
+  "summary": "港股光通信股普遍上涨，多股涨幅超5%。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "光通信板块表现可能影响相关A股及ETF表现。",
+  "cluster_id": "56dcaba82cfc",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13709029354058835302,
+  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c74b311723e199a2",
   "ts": "2026-12-04T10:00:36+08:00",
   "title": "市场消息：OpenAI 11月年化收入达500亿美元",
@@ -124,6 +149,31 @@
   "engine": "primary"
  },
  {
+  "id": "57a1441f2d8b9b80",
+  "ts": "2026-12-04T09:59:12+08:00",
+  "title": "日本民众抗议政府部署远程导弹：“绝不允许”“反对战争”",
+  "title_zh": "日本民众抗议政府部署远程导弹：“绝不允许”“反对战争”",
+  "body": "中新网12月4日电 综合日媒报道，日本防卫省12月3日表示，将于11日在北海道上富良野驻屯地部署日本陆上自卫队的远程导弹“25式高速滑翔弹”，其发射装置等装备已于3日运抵该驻屯地。当天，日本民众举行抗议集会，反对政府部署远程导弹。",
+  "summary": "日本民众抗议政府部署远程导弹，防卫省已运抵装备。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742517.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "日本政治局势影响军费开支预期。",
+  "cluster_id": "edd860ae5fe7",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 17075928843302639626,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c4286123646712b4",
   "ts": "2026-12-04T09:58:47+08:00",
   "title": "港股AI次新股持续强势拉升，MINIMAX-W(00100.HK)涨超45%，智谱(02513.HK)涨超20%，迅策(",
@@ -161,16 +211,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "智能手机销量影响相关产业链公司业绩预期。",
   "cluster_id": "3af3d051fa80",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17718843969647610382,
-  "reason": "tier=55 ent=2['华为', '苹果'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['华为', '苹果'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "60b8314cd9e42b51",
+  "ts": "2026-12-04T09:58:11+08:00",
+  "title": "美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%",
+  "title_zh": "美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%",
+  "body": "【美光称存储供应紧张或延续至2028年，芯片ETF东财上涨3.11%】截至今日9:55，半导体概念走强，芯片ETF东财（159599）上涨3.11%，最新报价2.355元，成交额突破5600万元，近五日涨幅12.53%。跟踪指数成分股中，复旦微电、豪威集团、汇顶科技、芯源微、兆易创新等跟涨。",
+  "summary": "美光表示存储芯片供应紧张可能持续至2028年，芯片ETF东财上涨3.11%，成分股跟涨。",
+  "url": "http://finance.eastmoney.com/a/202612043947470983.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "存储芯片供应紧张或影响相关产业链公司股价。",
+  "cluster_id": "4a96b62aa5cb",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16510447209476924519,
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=4 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -383,17 +459,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "626514cd2848",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17430217407234972392,
-  "reason": "tier=55 ent=1['世界银行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['世界银行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -461,16 +538,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "852f1f71981f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12643170388388434948,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f709fc75ee20bad0",
@@ -500999,77 +501077,5 @@
   "pushed": true,
   "sh": 10706446596119103585,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "17aa4106732099a9",
-  "ts": "2026-11-25T23:09:47+08:00",
-  "title": "迪尔公司高管：近期农作物价格回落、投入成本高企以及农场利润率紧张，可能会放缓农业机械行业的改善步伐",
-  "title_zh": "",
-  "body": "迪尔公司高管：近期农作物价格回落、投入成本高企以及农场利润率紧张，可能会放缓农业机械行业的改善步伐。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8510070.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f1a5c17057fd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8579776318511818109,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "7dafd1481d5566d8",
-  "ts": "2026-11-25T23:09:35+08:00",
-  "title": "美核心通胀反弹强化加息预期，美股科技股感恩节前承压",
-  "title_zh": "",
-  "body": "国内多只宽基尾盘放量，神舟二十四号发射成功；科技巨头信贷违约利差飙升，日本散户融资浮亏逼近两成。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236111",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3b3da4f55154",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 10780221209815529465,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2c45d2f987bf9783",
-  "ts": "2026-11-25T23:09:26+08:00",
-  "title": "博利集团就卢克石油全球资产达成换股协议",
-  "title_zh": "",
-  "body": "根据该协议，美国将分得未来部分收益。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpv9386325.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e9422536c33d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16992580961195803522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
