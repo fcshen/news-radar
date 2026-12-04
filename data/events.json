@@ -1,5 +1,54 @@
 [
  {
+  "id": "290039e4bf9549d1",
+  "ts": "2026-12-04T11:24:45+08:00",
+  "title": "MiniMax最新模型M4利用华为昇腾、平头哥芯片训练",
+  "title_zh": "MiniMax最新模型M4利用华为昇腾、平头哥芯片训练",
+  "body": "MiniMax发布新一代大参数旗舰模型M4，总参数量达2.74万亿，单Token激活参数量为660亿，支持百万Token上下文。国内API定价为每百万Token输入5元、输出20元，缓存读取0.3元。官方称，M4是其迄今训练过的最智能模型，处于国内模型和开源模型的智能前沿。值得注意的是，MiniMax公开了M4在算力适配方面的情况，官方表示，M4在预训练、强化学习和推理等研发环节撞到了多个芯片的功耗墙，但通过架构设计，M4实现能够充分利用国产芯片，包括华为950DT和平头哥真武M890超节点。MiniMax披露，在输出速度为100 TPS的情况下，部署于华为950DT上的M4，吞吐量是部署于英伟达最先进的GB300上的Kimi-K3.1的3倍，而华为950DT的HBM容量和算力分别约为GB300的50%和13%，模型架构带来的吞吐优势，有助于以更低成本、大规模推进强化学习后训练。",
+  "summary": "MiniMax发布M4模型，参数量达2.74万亿，支持百万Token上下文，在华为芯片上表现优异。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtct5824724.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "模型性能提升可能影响相关芯片需求。",
+  "cluster_id": "b635c17f359f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16141029730023309131,
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "786dead7d97f8a89",
+  "ts": "2026-12-04T11:23:43+08:00",
+  "title": "盖茨警告，随着AI迅速发展，未来几年重大网络安全事件可能频繁出现",
+  "title_zh": "",
+  "body": "金融系统和电网将越来越依赖AI防御，一旦相关系统出现问题，贸然关闭也可能造成严重后果。点击查看",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236836",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fad59c1c9eba",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12696176152942325450,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "4c8f45a1a41c7541",
   "ts": "2026-12-04T11:22:57+08:00",
   "title": "沪深300 -1.20% 报 4011.10",
@@ -23,6 +72,30 @@
   "sh": 10516474573888242500,
   "reason": "行情触发",
   "tries": 1
+ },
+ {
+  "id": "fc40d08ff1952f83",
+  "ts": "2026-12-04T11:22:46+08:00",
+  "title": "绿氢输送打通关键一环",
+  "title_zh": "",
+  "body": "本报记者 王轶辰",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742574.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f5836bb0355a",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 1866521141226037642,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "f6682873f5998109",
@@ -174,6 +247,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "5c75f264e3476a1b",
+  "ts": "2026-12-04T11:18:00+08:00",
+  "title": "Woolworths misled customers with ’Prices Dropped’ promotions, court rules",
+  "title_zh": "Woolworths虚假促销被法院判定误导消费者",
+  "body": "",
+  "summary": "澳大利亚Woolworths因虚假“价格下降”促销被法院判定误导消费者。",
+  "url": "https://www.investing.com/news/stock-market-news/woolworths-misled-customers-with-prices-dropped-promotions-court-rules-5066042",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b17a2490d701",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7453293736001481100,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e55a95279f4ec76e",
   "ts": "2026-12-04T11:17:48+08:00",
   "title": "上证指数跌1.02%，现报3626.825点",
@@ -295,6 +393,31 @@
   "pushed": false,
   "sh": 13713688169568381039,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
+ },
+ {
+  "id": "afda3cc7731ebbbc",
+  "ts": "2026-12-04T11:16:06+08:00",
+  "title": "Streamex officer Mitchell Young Williams sells $17,574 in stock",
+  "title_zh": "Streamex高管Mitchell Young Williams出售17,574股股票",
+  "body": "",
+  "summary": "Streamex高管Mitchell Young Williams出售17,574股公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/streamex-officer-mitchell-young-williams-sells-17574-in-stock-93CH-5066041",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ca3e70f48703",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5811208298731725315,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "671635d3e35c9c4f",
@@ -820,6 +943,31 @@
   "pushed": false,
   "sh": 1011431855058513017,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bcc8a42351deff1f",
+  "ts": "2026-12-04T11:07:37+08:00",
+  "title": "Asian cybersecurity stocks gain as AI-related encryption fears spur upgrade push",
+  "title_zh": "亚洲网络安全股因AI相关加密担忧推动评级上调",
+  "body": "",
+  "summary": "亚洲网络安全股因AI相关加密担忧推动评级上调",
+  "url": "https://www.investing.com/news/stock-market-news/asian-cybersecurity-stocks-gain-as-airelated-encryption-fears-spur-upgrade-push-5066030",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "网络安全板块可能受关注",
+  "cluster_id": "86e3da666239",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10998460787337871440,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -8538,18 +8686,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7c1da33f490a",
   "sources": [
    "同花顺7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12184841341711694972,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "526c428e460a33fd",
@@ -501135,149 +501284,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=12 op=N spread=2 burst=5",
   "engine": "template",
   "tries": 1
- },
- {
-  "id": "7bea88adfe2a9ffc",
-  "ts": "2026-11-26T02:18:08+08:00",
-  "title": "道指上涨近150点，受IBM和宣伟公司股价上涨提振",
-  "title_zh": "",
-  "body": "标普500指数和纳斯达克指数收窄跌幅，最新分别下跌0.65%和1.4%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyvcx3978057.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "34bf424ea94b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6700483025520552069,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c14db74b71d0fda0",
-  "ts": "2026-11-26T02:17:54+08:00",
-  "title": "美联储在固定利率逆回购操作中总计接纳了1个对手方的3亿美元",
-  "title_zh": "",
-  "body": "美联储在固定利率逆回购操作中总计接纳了1个对手方的3亿美元。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 95.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "72e7bd6fbef5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9821166014533011146,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f065b2c33f260afc",
-  "ts": "2026-11-26T02:17:27+08:00",
-  "title": "“大空头”伯里平仓纳指看跌期权 称当前几乎全面做多",
-  "title_zh": "",
-  "body": "金十数据11月26日讯，因科技股近期大幅下跌，曾因2008年做空美国房地产市场而闻名的投资者迈克尔·伯里表示，其投资组合目前多头仓位已超过空头，且暂时几乎全面做多。他透露，已平仓纳斯达克100指数看跌期权，目前仅持有Palantir(PLTR.N)和MetLife的看跌期权，并持有约25%的现金，计划逐步投入市场。伯里还持有英伟达(NVDA.O)看涨期权，但表示计划等待市场情绪转乐观、股价接近200美元时再度做空英伟达。他认为，目前市场波动率上升，股票看跌期权价格昂贵，直接卖空股票是表达看空观点的主要方式，但风险收益并不对称。其主要持仓包括MercadoLibre、Temple&Webster和京东等公司。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5ddb11073f40",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 445823264594364606,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3feecb7f355da5f4",
-  "ts": "2026-11-26T02:16:33+08:00",
-  "title": "周三（11月25日），美联储隔夜逆回购协议（RRP）使用规模为3亿美元（交易对手1家），上个交易日报3.01亿美元",
-  "title_zh": "",
-  "body": "周三（11月25日），美联储隔夜逆回购协议（RRP）使用规模为3亿美元（交易对手1家），上个交易日报3.01亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyvcx3977336.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 95.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "db52cd419f7f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11855718203645805174,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "4962b3fcfba0fbee",
-  "ts": "2026-11-26T02:14:44+08:00",
-  "title": "Nigeria’s Tinubu pledges to bring peace to rebellion-hit border region",
-  "title_zh": "尼日利亚的蒂努布承诺为受叛乱影响的边境地区带来和平",
-  "body": "Tinubu is under pressure to convince voters that military operations in the country s northeast will deliver security.",
-  "summary": "",
-  "url": "https://www.aljazeera.com/news/2026/11/25/nigerias-tinubu-pledges-to-bring-peace-to-insurgency-hit-northeast-region?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "700e90dc10ff",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 2420370372750740517,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "41fbfe9a8c369689",
-  "ts": "2026-11-26T02:14:33+08:00",
-  "title": "伊朗外长指责以色列企图借虚假指控将美国拖入对伊战争",
-  "title_zh": "",
-  "body": "金十数据11月26日讯，伊朗外长阿拉格齐发表声明，指责以色列就伊朗制药业散布虚假信息，声称伊朗在制药厂生产和藏匿化学武器。阿拉格齐表示，以色列拒绝加入禁止核武器、化学武器和生物武器的国际公约，却指控作为《不扩散核武器条约》和《禁止化学武器公约》成员国的伊朗。他还指责以色列过去一年两次将美国拖入针对伊朗的战争，并称此次指控旨在欺骗美国，使其再次卷入一场服务于以色列利益的战争。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 91.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "fa4063c4aa18",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11430314525468599762,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=5"
  }
 ]
