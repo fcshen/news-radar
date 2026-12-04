@@ -1,5 +1,54 @@
 [
  {
+  "id": "8b7f1e1440d46ed4",
+  "ts": "2026-12-04T18:23:34+08:00",
+  "title": "特斯拉中国官网辅助驾驶产品调整",
+  "title_zh": "特斯拉中国官网辅助驾驶产品调整",
+  "body": "特斯拉中国官网的辅助驾驶产品选项出现调整。EAP（增强版自动辅助驾驶）的购买入口已从官网下架，当前仅保留售价6.4万元的“特斯拉辅助驾驶套件”，但仍标注为“待推出”状态。与此同时，今晚大量特斯拉销售人员向客户发布信息称，特斯拉辅助驾驶在中国大陆地区“开通”，符合条件的车辆完成交付并购买套件后，预计2至6周完成开通准备。",
+  "summary": "特斯拉中国官网下架EAP选项，仅保留待推出6.4万元辅助驾驶套件。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "特斯拉产品调整或影响相关产业链公司业绩预期。",
+  "cluster_id": "f2309a57ee98",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11004342071708437390,
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "8f24eba2f5359c8e",
+  "ts": "2026-12-04T18:22:21+08:00",
+  "title": "巴基斯坦总理将与伊朗总统佩泽希齐扬讨论美伊谈判事宜",
+  "title_zh": "",
+  "body": "巴基斯坦总理将与伊朗总统佩泽希齐扬讨论美伊谈判事宜。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizu5532315.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6f87a084a800",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14461677686386556681,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "afce8c0fe1d143a6",
   "ts": "2026-12-04T18:20:37+08:00",
   "title": "马斯克：关于AI/SI导致加密安全漏洞增加的问题，目前你的银行账户或加密货币没有直接风险",
@@ -172,6 +221,31 @@
   "pushed": false,
   "sh": 8954516478017173627,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "ad6f80bf1f5a094b",
+  "ts": "2026-12-04T18:18:10+08:00",
+  "title": "ST荣科(300290)：ST荣科：关于控股股东及相关方履行避免同业竞争承诺情况公告",
+  "title_zh": "",
+  "body": "ST荣科(300290)：ST荣科：关于控股股东及相关方履行避免同业竞争承诺情况公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-04/81909347-0a48-421f-9ce8-8d18a915205a.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 25,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3c506a8c604",
+  "sources": [
+   "深交所公告",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13473601460398601169,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "300cc352491ac309",
@@ -642,16 +716,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响相关公司股价及行业板块表现。",
   "cluster_id": "e52f335ed7f3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17132688971743912391,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -501822,80 +501897,5 @@
   "pushed": true,
   "sh": 4374826509213798166,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=15 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "ead0a083240ce52b",
-  "ts": "2026-11-26T17:06:52+08:00",
-  "title": "Nepal starts legal process to declare 4,000 dead 3 months after fatal floods",
-  "title_zh": "尼泊尔开始法律程序宣布4000人遇难",
-  "body": "Nepal had begun a process to legally declare dead thousands of people still missing after its catastrophic summer floods, authorities said on Thursday, three months after the disaster. A high-altitude glacier on the Nepal-China border collapsed on August 26, unleashing a torrent of water, ice, rock and debris. In Nepal, the floods killed more than 1,400 people and left over 5,500 missing. “We have started the process to declare the missing dead by verifying their details,” said Ram Bahadur KC,...",
-  "summary": "尼泊尔启动程序宣布失踪者死亡，洪水已致1400人死亡，5500人失踪。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3375910/nepal-starts-legal-process-declare-4000-dead-3-months-after-fatal-floods",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b2e1f6c6452a",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 4842711485196331068,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "d50a1bae5a5575c1",
-  "ts": "2026-11-26T17:05:45+08:00",
-  "title": "商务部：将进一步扩大二手商品流通",
-  "title_zh": "商务部：将进一步扩大二手商品流通",
-  "body": "在商务部今天举行的例行新闻发布会上，新闻发言人表示，下一步，将进一步用好全国行政事业单位、国有资产调剂共享平台，扩大二手商品调剂共享的覆盖面。发言人介绍说，近年来，商务部会同有关部门启动了二手商品流通试点工作，依托财政部全国行政事业单位、国有资产调剂共享平台，建立了跨部门、跨级次、跨地区的调剂共享机制，推动闲置设备快速筛选核验、调拨运输、落地交接，把闲置的家底用起来，让二手商品转起来。此外，“互联网+二手商品”模式日益普及，带动了二手行业从传统的“一收一卖”模式，向收购、分销，服务全链条经营的转型，二手商品的租赁、竞拍等新型业态快速发展。商务部新闻发言人何亚东：下一步，商务部将会同相关部门，继续推广试点经验，进一步用好全国行政事业单位、国有资产调剂共享平台，扩大调剂共享的覆盖面，推动二手商品流通行业高质量发展。（央视新闻）",
-  "summary": "商务部将扩大二手商品流通，依托国有资产调剂共享平台，推动二手商品租赁、竞拍等新型业态发展。",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inkaaawz8959544.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "可能促进二手商品相关产业链发展",
-  "cluster_id": "84caec633c54",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 1194248869074990594,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f970fbe8044dbd38",
-  "ts": "2026-11-26T17:05:39+08:00",
-  "title": "法国CAC指数上涨2%，至8140.22点",
-  "title_zh": "",
-  "body": "法国CAC指数上涨2%，至8140.22点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inkaaaxe8212392.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8942dddbd7a6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11678383060187297825,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
