@@ -137,17 +137,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 21.5,
+  "score": 23.2,
   "level": "L0",
   "impact": "汽车产业链相关股票和ETF可能受影响",
   "cluster_id": "8bc6838a5001",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4653708128783794334,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -200,6 +201,56 @@
   "engine": "primary"
  },
  {
+  "id": "a62343725e8d7987",
+  "ts": "2026-12-04T08:08:43+08:00",
+  "title": "Waymo洽谈员工股份出售计划 交易估值或达1400亿美元",
+  "title_zh": "Waymo洽谈员工股份出售计划 交易估值或达1400亿美元",
+  "body": "【Waymo洽谈员工股份出售计划 交易估值或达1400亿美元】12月4日，据报道，Alphabet旗下自动驾驶汽车公司Waymo正讨论为员工股份出售计划筹集资金，交易估值约为1400亿美元。黑石集团和红杉资本正洽谈共同牵头此次交易，Waymo考虑为此筹集约5亿美元，但相关讨论仍处于早期阶段，金额及其他细节可能发生变化，股份出售尚未正式启动。",
+  "summary": "Waymo讨论员工股份出售，交易估值约1400亿美元，黑石集团和红杉资本参与洽谈。",
+  "url": "http://finance.eastmoney.com/a/202612043947199240.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "自动驾驶概念股可能受关注。",
+  "cluster_id": "8cdcfef8ab89",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5084433832890205458,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "c1df7ffaf5bc8c6c",
+  "ts": "2026-12-04T08:08:06+08:00",
+  "title": "机构：今年Q3全球人形机器人出货突破1.6万台",
+  "title_zh": "机构：今年Q3全球人形机器人出货突破1.6万台",
+  "body": "【机构：今年Q3全球人形机器人出货突破1.6万台】全球人形机器人市场在2026年第三季度延续扩张态势。据Counterpoint Research人形机器人追踪数据，该季度全球人形机器人出货量突破16000台，带动2026年全年累计出货量超过38000台。驱动市场增长的动力正在发生转变：面向公园、门店、公共场所在线服务消费者的部署场景，贡献了本轮绝大部分增量。",
+  "summary": "Counterpoint Research数据显示，2026年Q3全球人形机器人出货量超1.6万台，全年累计超3.8万台。",
+  "url": "http://finance.eastmoney.com/a/202612043947196942.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "机器人相关产业链可能受益",
+  "cluster_id": "cec96a58bb34",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10404233786186909391,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "4f0675bcdac6ffbb",
   "ts": "2026-12-04T08:07:51+08:00",
   "title": "中信证券：美联储加息周期仍在上半场 配置方向仍可适度向避险资产倾斜",
@@ -212,17 +263,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L3",
   "impact": "可能引导投资者关注避险资产，影响市场风险偏好。",
   "cluster_id": "1085a397826f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 2730325384767309424,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -239,16 +291,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "关注半导体设备、国产芯片、AI硬件相关板块动态。",
   "cluster_id": "c5986951f666",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10356591615011949514,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -264,16 +317,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a494a948b11b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13011049867398718040,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=4"
  },
  {
   "id": "f2b676c0ad73d7c6",
@@ -500806,54 +500860,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=2 burst=5",
   "engine": "template",
   "tries": 1
- },
- {
-  "id": "2891d8cf16678c2e",
-  "ts": "2026-11-25T21:27:50+08:00",
-  "title": "China calls on Netherlands to help safeguard industrial and supply chains",
-  "title_zh": "中国呼吁荷兰协助维护产业和供应链",
-  "body": "China has called on the Netherlands to help safeguard supply chain stability and stabilise Beijing’s relations with the European Union during Dutch Foreign Minister Tom Berendsen’s visit to Beijing. The visit follows that of Swiss Foreign Minister Ignazio Cassis earlier this week, making the pair the first top European diplomats to visit China following the historic three-way summit between Presidents Xi Jinping, Donald Trump and Vladimir Putin in Shenzhen, where they pledged to reduce nuclear...",
-  "summary": "在中国外交部长汤姆·伯伦森（Tom Berendsen）访问北京期间，中国呼吁荷兰帮助维护供应链的稳定性，并稳定北京与欧盟的关系。",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3375796/china-calls-netherlands-help-safeguard-industrial-and-supply-chains",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7d3f71b3c3e0",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 16950224660908657961,
-  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "479b630045f547e8",
-  "ts": "2026-11-25T21:27:47+08:00",
-  "title": "惠普股价盘前上涨2.2%，此前公布季度业绩并上调股息",
-  "title_zh": "",
-  "body": "惠普股价盘前上涨2.2%，此前公布季度业绩并上调股息。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ac970cd600c4",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15184667398464384578,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
