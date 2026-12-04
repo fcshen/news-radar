@@ -1,5 +1,54 @@
 [
  {
+  "id": "e967e7d423098bf7",
+  "ts": "2026-12-04T18:53:30+08:00",
+  "title": "东方汇理首席投资官：明年全球通胀有望回落",
+  "title_zh": "东方汇理首席投资官：明年全球通胀有望回落",
+  "body": "欧洲最大资管机构东方汇理首席投资官文森特·莫蒂尔表示，明年全球通胀有望回落，将部分投资从科技股转向债券是个不错的思路。他在采访中称：“有诸多理由相信通胀会企稳，或是更早回落至2%，市场会对此感到意外。”莫蒂尔表示：“从股票、科技股再平衡转向债券市场会是一个不错的选择。”他提到，明年全球通胀缓和的驱动因素包括能源价格基数效应、存储芯片价格逐步下行、住房市场趋于平稳。他补充，消费者信心偏弱，会削弱其承受物价继续上涨的能力。",
+  "summary": "东方汇理首席投资官预计明年全球通胀将回落，建议从科技股转向债券。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizr2002140.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 25.7,
+  "level": "L0",
+  "impact": "可能影响科技股和债券市场表现。",
+  "cluster_id": "f27a77c50846",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4373945219582908432,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "5621fe98f080455a",
+  "ts": "2026-12-04T18:52:10+08:00",
+  "title": "冰川网络(300533)：冰川网络：关于涉及诉讼的公告",
+  "title_zh": "",
+  "body": "冰川网络(300533)：冰川网络：关于涉及诉讼的公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-04/011389cf-9e18-4652-9ba5-c48e6484157b.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 52,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4974b293e7fd",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 7635396987318231153,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "98dd9c784db0afc6",
   "ts": "2026-12-04T18:51:52+08:00",
   "title": "至2035年上海将全面建成海洋智能感知体系，实现灾害风险能预知",
@@ -37,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1b8ce9d02115",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17316508562974656370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "94070b4d487c972a",
@@ -111,17 +161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响地区安全局势，需关注相关板块动态。",
   "cluster_id": "e4577e24e370",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 657146449627079317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -137,17 +188,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "关注人工智能对金融政策影响，可能影响相关行业投资。",
   "cluster_id": "c988bf5e0838",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17490307532518124329,
-  "reason": "tier=55 ent=1['人民银行'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['人民银行'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -236,16 +288,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "公司股权结构变动，可能影响股价。",
   "cluster_id": "dd1a28f41ed3",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3642432480019536073,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1052,16 +1105,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0efa6496a1e4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 16246153524198377037,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -21296,16 +21350,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能引发市场对Carvana财务状况的关注。",
   "cluster_id": "31ae6f3c47c9",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "The Block"
   ],
   "pushed": false,
   "sh": 2518008521488057892,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -501882,56 +501937,5 @@
   "pushed": false,
   "sh": 2708023164759975771,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=3"
- },
- {
-  "id": "6c606b0d20bacf6c",
-  "ts": "2026-11-26T17:42:10+08:00",
-  "title": "江苏雷利(300660)：江苏雷利：关于公司控股股东、董事及高级管理人员自愿承诺不减持公司股份的公告",
-  "title_zh": "江苏雷利(300660)：江苏雷利：关于公司控股股东、董事及高级管理人员自愿承诺不减持公司股份的公告",
-  "body": "江苏雷利(300660)：江苏雷利：关于公司控股股东、董事及高级管理人员自愿承诺不减持公司股份的公告",
-  "summary": "江苏雷利控股股东、董事及高级管理人员承诺不减持股份。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-26/0185a255-086b-445c-9a62-7140657a3afb.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 56.6,
-  "level": "L1",
-  "impact": "可能稳定公司股价预期",
-  "cluster_id": "0122f4573fe1",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": true,
-  "sh": 6929348278739741992,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dc5185ba840e3a3e",
-  "ts": "2026-11-26T17:41:57+08:00",
-  "title": "中国电建：2026年1-10月新签合同额8834.22亿元 同比降7.78%",
-  "title_zh": "中国电建：2026年1-10月新签合同额8834.22亿元 同比降7.78%",
-  "body": "中国电建公告称，2026年1月至10月公司累计新签项目6227个，新签合同金额8834.22亿元，同比减少7.78%。分业务来看，能源电力业务新签合同额5638.10亿元，同比减少8.99%；水资源与环境业务新签合同额902.88亿元，同比增长0.77%；城市建设与基础设施业务新签合同额2050.12亿元，同比增长1.50%；其他业务新签合同额243.12亿元，同比减少48.13%。",
-  "summary": "中国电建2026年1-10月新签合同额8834.22亿元，同比下降7.78%，能源电力业务降幅最大。",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inkaaaxe8245941.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响公司业绩及股价表现",
-  "cluster_id": "62a824b15016",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9301552126794715141,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
