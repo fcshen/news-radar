@@ -1,5 +1,30 @@
 [
  {
+  "id": "bff4c73a6007474e",
+  "ts": "2026-12-04T16:30:09+08:00",
+  "title": "Blaming China does nothing for a world economy in need of rebalancing",
+  "title_zh": "中国加入世贸组织25年：中国与全球受益深远",
+  "body": "On December 11, 2001, China became the World Trade Organization’s 143rd member. After the 1997 Asian financial crisis, China’s decision to open up its market under WTO rules was initially considered highly risky. Inefficient state-owned enterprises had to be restructured, with huge lay-offs. China had to enforce WTO rules not just at the central governmental level, but at the provincial, city and corporate levels. Still, the benefits for China and the world have been profound. In the 25 years...",
+  "summary": "2001年中国加入世贸组织，市场开放带来深刻变化。",
+  "url": "https://www.scmp.com/opinion/china-opinion/article/3376756/blaming-china-does-nothing-world-economy-need-rebalancing",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "可能影响全球贸易格局，间接影响相关行业表现。",
+  "cluster_id": "a1ad3167fb7e",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 599512057669354154,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7a80e22f10c3c4c3",
   "ts": "2026-12-04T16:28:35+08:00",
   "title": "日本大阪府藤井寺市多栋建筑起火",
@@ -124,6 +149,30 @@
   "sh": 18136329142052419973,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "183ef93c0fa77131",
+  "ts": "2026-12-04T16:24:44+08:00",
+  "title": "从中国航展30年看人民军队跨越发展",
+  "title_zh": "",
+  "body": "新华访谈 | 从中国航展30年看人民军队跨越发展",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742808.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3c8e3b9fc8f7",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 8727481554288393933,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "ec3de525319403ab",
@@ -363,18 +412,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "云计算及数据中心相关企业受影响",
   "cluster_id": "571c242d5447",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 639930081111558438,
-  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -401,6 +451,30 @@
   "sh": 18284449273418187553,
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "346e8339e8c503a2",
+  "ts": "2026-12-04T16:22:34+08:00",
+  "title": "银行冲刺“开门红”：基层为办卡“破零”努力，有人自掏腰包完成考核",
+  "title_zh": "",
+  "body": "每经记者｜潘 婷",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742812.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "487f3fbc4fc0",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 15037131910067526952,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "bb60cc31b5314f44",
@@ -1441,17 +1515,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "公司股权变动可能影响股价及市场预期。",
   "cluster_id": "0417b2114ed6",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3528445542756802319,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -501669,81 +501744,6 @@
   "pushed": false,
   "sh": 14178994749324984690,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2ed78862dda9803a",
-  "ts": "2026-11-26T13:56:28+08:00",
-  "title": "俄罗斯任命的官员称，乌克兰无人机袭击扎波罗热地区俄控区一处公交车站，造成5人死亡、3人受伤",
-  "title_zh": "俄罗斯任命的官员称，乌克兰无人机袭击扎波罗热地区俄控区一处公交车站，造成5人死亡、3人受伤",
-  "body": "俄罗斯任命的官员称，乌克兰无人机袭击扎波罗热地区俄控区一处公交车站，造成5人死亡、3人受伤。",
-  "summary": "乌克兰无人机袭击俄控区公交车站，致5死3伤。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "f2dc1331e0fc",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 15984525559057459683,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8050b14d35afce36",
-  "ts": "2026-11-26T13:56:22+08:00",
-  "title": "鲁苏原油精品航线协同监管显效 长江扬州段原油吞吐量同比增长31.66%",
-  "title_zh": "鲁苏原油精品航线协同监管显效 长江扬州段原油吞吐量同比增长31.66%",
-  "body": "中新网扬州11月26日电 (陈菊琴 倪茗)11月26日，扬州海事局召开新闻发布会，解读其联合东营海事局出台的《原油水路运输“一件事”全链条安全监管工作方案》。方案针对鲁宁原油管道停运后东营至仪征原油水路运输保供新格局，锚定“一零六百三提升”目标，聚焦托运、承运、装卸、运输、应急五个环节，推动跨区域协同监管，共建鲁苏原油运输精品航线。",
-  "summary": "扬州海事局联合东营海事局发布原油水路运输监管方案，长江扬州段原油吞吐量增长31.66%。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738033.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "原油运输效率提升，或影响相关产业链公司业绩。",
-  "cluster_id": "9eeda8436e6a",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 14335669745842894958,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9a63c5850861d498",
-  "ts": "2026-11-26T13:55:54+08:00",
-  "title": "2026装备制造业发展大会将于12月3日至6日在苏州举办",
-  "title_zh": "2026装备制造业发展大会将于12月3日至6日在苏州举办",
-  "body": "中新网苏州11月26日电(记者 常慕城)记者从26日在苏州召开的2026装备制造业发展大会新闻发布会上获悉，大会将于12月3日至6日在苏州金鸡湖国际会议中心举办。",
-  "summary": "2026装备制造业发展大会将于12月3日至6日在苏州金鸡湖国际会议中心举办。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-26/10738031.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e96a75d32826",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17008600674110930895,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
