@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
  },
  {
+  "id": "bf9ee85e3ce45e4d",
+  "ts": "2026-12-05T05:21:33+08:00",
+  "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+  "title_zh": "英伟达股价下跌8%，Anthropic在纳斯达克100指数首日上涨",
+  "body": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Scarlet Fu, Jess Menton, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+  "summary": "英伟达股价因文件问题下跌8%，Anthropic在纳斯达克100指数首日上涨。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 87.0,
+  "level": "L2",
+  "impact": "科技股波动可能影响相关ETF表现。",
+  "cluster_id": "6bab56d2a63e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14423292737558174802,
+  "reason": "tier=80 ent=2['nvidia', 'nasdaq'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "20b870e6deeee36f",
   "ts": "2026-12-05T05:21:00+08:00",
   "title": "The winners and losers of November’s job market, in 3 charts",
@@ -136,16 +161,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "03d150382816",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2010932861949257603,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "8234615d0f742cef",
@@ -236,7 +262,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "55f7bbc5c2e5",
@@ -244,11 +270,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4418300211430411612,
-  "reason": "tier=55 ent=1['SEC'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=1['SEC'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=1"
  },
  {
   "id": "80e8bdb78dfcb56d",
@@ -502343,30 +502370,5 @@
   "pushed": false,
   "sh": 17402189262040393968,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "582a35c6a3ac93ad",
-  "ts": "2026-11-27T16:28:01+08:00",
-  "title": "民丰特纸：拟出资1000万元参与设立青岛景启基金",
-  "title_zh": "民丰特纸：拟出资1000万元参与设立青岛景启基金",
-  "body": "民丰特纸11月27日公告称，公司作为有限合伙人以自有资金认缴出资1000万元，与北京新鼎荣盛资本管理有限公司等共同投资设立青岛景启股权投资合伙企业(有限合伙)，占认缴出资总额的8.56%。基金初始募集规模1.168亿元，主要投向集成电路、芯片半导体、新能源、医疗健康等领域未上市企业股权。本次投资不构成关联交易及重大资产重组，无需提交股东会审议。基金尚需完成工商变更及备案，存在不确定性。",
-  "summary": "民丰特纸拟出资1000万元参与设立青岛景启基金，基金规模1.168亿元，主要投资集成电路等未上市企业。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwk5602544.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "可能影响公司投资布局和业绩预期",
-  "cluster_id": "3e5bf6ad36b3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 688083671575058641,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
