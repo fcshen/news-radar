@@ -1,5 +1,29 @@
 [
  {
+  "id": "07c730bf241e6f4c",
+  "ts": "2026-12-05T02:28:10+08:00",
+  "title": "美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录",
+  "title_zh": "",
+  "body": "美国法官判处前特朗普顾问约翰·博尔顿6个月监禁，因其非法保留机密记录。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6bb9ce52dfb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18372579364715554189,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "bb12ab5954fc4e57",
   "ts": "2026-12-05T02:27:09+08:00",
   "title": "美国总统特朗普：台积电将在美国投资2650亿美元",
@@ -12,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "83d64a739e1f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 7691751952844099083,
-  "reason": "tier=55 ent=2['台积电', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['台积电', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "82d13abc1f8a2db8",
@@ -502310,29 +502336,5 @@
   "sh": 104111142717281592,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "046d2ec3be498d86",
-  "ts": "2026-11-27T11:05:06+08:00",
-  "title": "日本GMO INTERNET将设立公司治理专项工作组",
-  "title_zh": "",
-  "body": "日本GMO INTERNET将设立公司治理专项工作组。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhq5615774.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "91b89bcfca09",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4733801174340557811,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
