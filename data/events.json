@@ -49,6 +49,31 @@
   "engine": "primary"
  },
  {
+  "id": "e8fd7f0b586ab8b4",
+  "ts": "2026-12-05T00:16:00+08:00",
+  "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+  "title_zh": "美债收益率下跌，但不要归咎于糟糕的就业报告",
+  "body": "The recent selloff in the stock market “does some of the Fed’s tightening for it,” one portfolio manager said. “A soft payroll number does not.”",
+  "summary": "市场抛售部分替代美联储紧缩政策，就业数据疲软非主因。",
+  "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.0,
+  "level": "L1",
+  "impact": "可能影响市场对美联储政策预期。",
+  "cluster_id": "0cdf91d4cf74",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4868514072407402446,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8046fb6a07a432ff",
   "ts": "2026-12-05T00:15:32+08:00",
   "title": "市场消息：日本第一生命保险将采用 Anthropic 的 Mythos 开展网络安全工作",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "da6ce12cd414",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9020400741308783670,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5e96fbf2488f77c4",
@@ -121,6 +147,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "8ad50892edef8eb5",
+  "ts": "2026-12-05T00:15:00+08:00",
+  "title": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
+  "title_zh": "MarketWatch：66岁老人月入4000美元利息，为何难以消费？",
+  "body": "“We live on a pension and Social Security, which is more than enough.”",
+  "summary": "66岁老人靠养老金和社会福利生活，月入4000美元利息。",
+  "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b61d61919421",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 13696852958660821932,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "93de6c2a4c32538d",
   "ts": "2026-12-05T00:13:41+08:00",
   "title": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
@@ -143,6 +194,31 @@
   "pushed": false,
   "sh": 6126796696556358679,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "48d96b789b7b1122",
+  "ts": "2026-12-05T00:13:27+08:00",
+  "title": "‘Nobody cared about him’: Trump hedges on signing new Epstein files bill",
+  "title_zh": "特朗普权衡签署爱泼斯坦文件法案：无人关心他",
+  "body": "The US president says he has no ties to Epstein as he weighs signing a measure that would give victims more leverage.",
+  "summary": "美国总统特朗普表示自己与爱泼斯坦无关联，同时考虑签署一项赋予受害者更多权力的法案。",
+  "url": "https://www.aljazeera.com/news/2026/12/4/nobody-cared-about-him-trump-hedges-on-signing-new-epstein-files-bill?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cda8c8f53a49",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 7396392772112534283,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1040,6 +1116,54 @@
   "engine": "primary"
  },
  {
+  "id": "ba07fe41b6750a42",
+  "ts": "2026-12-05T00:00:00+08:00",
+  "title": "国海证券(000750)：国海证券：国海证券股份有限公司诉讼事项进展公告",
+  "title_zh": "",
+  "body": "国海证券(000750)：国海证券：国海证券股份有限公司诉讼事项进展公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-05/2caefc39-7330-4356-baed-6b193fb9a492.pdf",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 52,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "c8c76bd1c113",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 782257922966572160,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "2557a62dd0748fe2",
+  "ts": "2026-12-05T00:00:00+08:00",
+  "title": "华西证券(002926)：华西证券：重大诉讼进展公告",
+  "title_zh": "",
+  "body": "华西证券(002926)：华西证券：重大诉讼进展公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-05/bfc87fc1-1fdb-432a-bb40-24ecf59f9ab5.pdf",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 52,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "da6394375a70",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 6382350864150431878,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "de2a65955927f04a",
   "ts": "2026-12-04T23:58:39+08:00",
   "title": "Dutch reject U.S. tweaks to ASML China curbs in Match Act, Bloomberg reports",
@@ -1126,17 +1250,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.8,
+  "score": 49.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "26f2a4d3ccab",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4331483805969044096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "9d4d4f6d8287a731",
@@ -1161,6 +1286,31 @@
   "pushed": false,
   "sh": 14910434613219377208,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bd47d2c54f814269",
+  "ts": "2026-12-04T23:55:12+08:00",
+  "title": "Eisenkot’s party insists Netanyahu must go as Israeli PM offers concessions",
+  "title_zh": "艾森科特党坚持内塔尼亚胡必须下台 以色列总理提出让步",
+  "body": "Yashar leader Gadi Eisenkot hints he s close to forming a gov t without Netanyahu, says he ll have good news in days.",
+  "summary": "以色列国防部长艾森科特暗示其党派接近组建无内塔尼亚胡的政府。",
+  "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4a11636491d0",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 8177948840042485761,
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1662,6 +1812,31 @@
   "pushed": false,
   "sh": 441499853445673993,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3033ecfd3673ac5c",
+  "ts": "2026-12-04T23:44:36+08:00",
+  "title": "Trump defends Jensen Huang after Senate grilling",
+  "title_zh": "特朗普赞扬英伟达CEO黄仁勋，称其为芯片行业‘贝比·鲁斯’",
+  "body": "US President Donald Trump praised Nvidia CEO Jensen Huang, calling him the Babe Ruth of the chip industry.",
+  "summary": "特朗普赞扬英伟达CEO黄仁勋，称其为芯片行业‘贝比·鲁斯’。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "93e5f13a0cf6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5155060562833100149,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -8501,18 +8676,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "81d178db8a0b",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2700178270731468027,
-  "reason": "tier=55 ent=4['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=4['英伟达', '台积电'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "9b6a6f4e06cb090c",
@@ -502075,178 +502251,5 @@
   "pushed": true,
   "sh": 5349234814350842007,
   "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "6137e36c7cf78003",
-  "ts": "2026-11-27T09:43:00+08:00",
-  "title": "半导体材料板块走高，华海诚科涨超10%",
-  "title_zh": "",
-  "body": "半导体材料板块走高，华海诚科涨超10%，江丰电子、和林微纳、珂玛科技、路维光电、西安奕材等跟涨。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7449fe544257",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7707204242812855932,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "6825211446bd0518",
-  "ts": "2026-11-27T09:42:42+08:00",
-  "title": "MLCC概念走强，国风新材、深圳华强双双涨停",
-  "title_zh": "",
-  "body": "MLCC概念走强，国风新材、深圳华强双双涨停，多浦乐、杰普特、利和兴、力源信息、有研粉材、风华高科等跟涨。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1b67b7569761",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2536255020501595075,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d69da1c9e94deb52",
-  "ts": "2026-11-27T09:42:12+08:00",
-  "title": "一悬挂巴拿马国旗货船在古巴附近海域沉没",
-  "title_zh": "一悬挂巴拿马国旗货船在古巴附近海域沉没",
-  "body": "当地时间11月26日，一艘悬挂巴拿马国旗的货船在古巴阿特米萨省附近海域沉没。船上载有208个集装箱和16名船员。事故发生后，古巴相关部门立即启动应急响应，成立工作组开展搜救和调查工作。目前，已找到13名船员，其中1人死亡，另有3人仍在搜救中。",
-  "summary": "一艘悬挂巴拿马国旗货船在古巴附近海域沉没，载有208个集装箱和16名船员，已找到13名船员，其中1人死亡。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacqys5676619.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e2808c2922b5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1444576388915227907,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b6790f27e8739536",
-  "ts": "2026-11-27T09:41:20+08:00",
-  "title": "Pakistan-US economic ties to grow further despite Trump's midterm setback",
-  "title_zh": "巴基斯坦-美国经济关系将进一步加强 尽管特朗普中期选举受挫",
-  "body": "",
-  "summary": "巴基斯坦与美国经济关系预计将进一步发展，尽管特朗普在中期选举中遭遇挫折。",
-  "url": "https://asia.nikkei.com/politics/international-relations/pakistan-us-economic-ties-to-grow-further-despite-trump-s-midterm-setback2",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "可能影响区域经济合作，需关注相关投资机会。",
-  "cluster_id": "7561a2208ade",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 217248709572856332,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ad95bc7c44a4a4b1",
-  "ts": "2026-11-27T09:41:18+08:00",
-  "title": "韩国财政部长：有必要全面评估经济与市场之间的风险溢出效应",
-  "title_zh": "",
-  "body": "韩国财政部长：有必要全面评估经济与市场之间的风险溢出效应。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacqyn7929910.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4d07f2c8fc94",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 7062808703903581137,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "c31d5c3e886ccd45",
-  "ts": "2026-11-27T09:41:14+08:00",
-  "title": "港股光通信股盘中拉升，华虹宏力(01347.HK)、中际旭创(03308.HK)双双涨超4%，剑桥科技(06166.HK",
-  "title_zh": "港股光通信股盘中拉升，华虹宏力(01347.HK)、中际旭创(03308.HK)涨超4%，剑桥科技(06166.HK)",
-  "body": ")、罗博特科(03757.HK)、长飞光纤光缆(06869.HK)、曦智科技-P(01879.HK)等个股跟涨。",
-  "summary": "港股光通信股盘中上涨，华虹宏力、中际旭创等个股涨幅超4%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "光通信板块或受提振。",
-  "cluster_id": "09a0a4d6a95b",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12547681141009147054,
-  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3b499b6d65a66884",
-  "ts": "2026-11-27T09:41:08+08:00",
-  "title": "新西兰行动党领袖西摩：政府组建可能相当迅速",
-  "title_zh": "",
-  "body": "新西兰行动党领袖西摩：政府组建可能相当迅速。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a451370922f0",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5983801057797627893,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
