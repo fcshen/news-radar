@@ -1,5 +1,54 @@
 [
  {
+  "id": "2114b33e9aac9c97",
+  "ts": "2026-12-04T22:47:33+08:00",
+  "title": "叙利亚国家通讯社援引外交消息人士的话报道称，叙利亚已与美国及国际调解人就叙利亚南部局势发展开启紧急沟通渠道",
+  "title_zh": "叙利亚国家通讯社：叙美开启紧急沟通渠道",
+  "body": "叙利亚国家通讯社援引外交消息人士的话报道称，叙利亚已与美国及国际调解人就叙利亚南部局势发展开启紧急沟通渠道。",
+  "summary": "叙利亚与美国就南部局势开启紧急沟通。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "中东局势影响能源价格，可能影响相关板块表现。",
+  "cluster_id": "a1414200f868",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18094573295774048305,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f8fb9d4350b4d7e8",
+  "ts": "2026-12-04T22:47:21+08:00",
+  "title": "Anthropic跌至盘中低点，跌幅5%",
+  "title_zh": "",
+  "body": "Anthropic跌至盘中低点，跌幅5%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a498204f5f69",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14259039769941856105,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
   "id": "b7e6c6b7734ba023",
   "ts": "2026-12-04T22:44:55+08:00",
   "title": "阿根廷总统米莱：担任南美南方共同市场贸易集团轮值主席的首要任务将是清除与欧盟贸易协定生效的任何障碍",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "南美与欧盟贸易关系变动可能影响相关出口企业。",
   "cluster_id": "eca1872462dc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11832817116456700165,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -246,6 +296,31 @@
   "pushed": false,
   "sh": 14338501424897542009,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "dd95086d84f90f94",
+  "ts": "2026-12-04T22:41:53+08:00",
+  "title": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+  "title_zh": "珠海奕源半导体材料产业基地二期开工 总投资约50亿元",
+  "body": "中新网珠海12月4日电 (记者 邓媛雯)珠海奕源半导体材料产业基地项目二期4日正式开工。该项目总投资约50亿元，规划建设年产50万片石英基板和40万片空白掩膜版的纵向一体化工厂，项目建成量产后，将形成规模化产供给能力，便于下游客户开展验证与批量导入，助力光刻材料产业配套体系完善。",
+  "summary": "珠海奕源半导体材料产业基地二期开工，总投资约50亿元，将形成规模化产能。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10743113.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "半导体设备相关板块可能受益",
+  "cluster_id": "b70263a8ba9b",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 10375952025800331107,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2ed8178ee2b9e810",
@@ -5729,16 +5804,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4efd0662772c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4226139957302545511,
-  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "bf79d71db49965df",
@@ -502135,82 +502211,5 @@
   "sh": 10268255951140775538,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "f38a02812d86eab4",
-  "ts": "2026-11-27T08:00:00+08:00",
-  "title": "Ukraine's Strike in Benghazi Threatens the Deal That Keeps Libya at Peace",
-  "title_zh": "乌克兰击沉俄军舰引发利比亚冲突威胁",
-  "body": "Ukraine's sinking of a Russian warship in Benghazi on November 22 is the spark that could ignite another civil war in Libya, just as Tripoli is pitching foreign oil companies at an energy summit for the $20 billion it says it needs to lift output to 2 million barrels a day. Two officers of eastern strongman Khalifa Haftar's Libyan National Army (LNA) died of their wounds on November 24, and the LNA has vowed to retaliate \"at the appropriate time and place.\" Haftar flew to Turkey the same day on his first known visit, and on November 25 his parliament…",
-  "summary": "乌克兰击沉俄战舰，引发利比亚冲突风险，利比亚寻求外资提升产量。",
-  "url": "https://oilprice.com/Geopolitics/Africa/Ukraines-Strike-in-Benghazi-Threatens-the-Deal-That-Keeps-Libya-at-Peace.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 76.2,
-  "level": "L2",
-  "impact": "利比亚局势影响能源供应，可能影响相关期货价格。",
-  "cluster_id": "54db535ea546",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": true,
-  "sh": 3696642105175496336,
-  "reason": "tier=55 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "406aa85b7551944c",
-  "ts": "2026-11-27T08:00:00+08:00",
-  "title": "NASA Wanted a 100-Kilowatt Reactor on the Moon but Is Settling for 20",
-  "title_zh": "NASA月球核反应堆规模缩减至20千瓦",
-  "body": "In August 2025, Washington promised a 100-kilowatt nuclear reactor on the Moon by 2030, ahead of China and Russia. \"We're in a race to the moon, in a race with China to the moon,\" NASA's then-interim chief Sean Duffy said, warning that whoever landed a reactor first could declare a \"keep-out zone\" around it. But the reactor NASA put out to bid on November 23 is one-fifth that size. Lunar Reactor-1 (LR-1) will generate 20 kilowatts, enough for about 16 American homes, and it will run on high-assay low-enriched uranium (HALEU), a fuel the Energy…",
-  "summary": "NASA原计划2030年在月球部署100千瓦核反应堆，现缩减至20千瓦。",
-  "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/NASA-Wanted-a-100-Kilowatt-Reactor-on-the-Moon-but-Is-Settling-for-20.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1225a7ead68d",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 12466383288174478581,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "715c883cbb6ba8de",
-  "ts": "2026-11-27T08:00:00+08:00",
-  "title": "Iran war live: Iran’s Araghchi calls deadly Kuwait attack ‘suspicious’",
-  "title_zh": "伊朗外长：科威特袭击事件可疑似为战争预谋",
-  "body": "Iran s FM Abbas Araghchi says the deadly Kuwait incident is suspicious and looks like a pre-cooked recipe for war.",
-  "summary": "伊朗外长阿拉格奇称科威特袭击事件可疑，似为战争预谋。",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/11/27/iran-war-live-irans-araghchi-calls-deadly-kuwait-attack-suspicious?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 71.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "dffaa9acd60f",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 17405269429609921032,
-  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
  }
 ]
