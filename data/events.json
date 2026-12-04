@@ -1,5 +1,29 @@
 [
  {
+  "id": "a3df40ddf4d75439",
+  "ts": "2026-12-04T12:10:14+08:00",
+  "title": "据英国《金融时报》报道，AI数据中心公司Terawulf拟发行50亿美元债券",
+  "title_zh": "",
+  "body": "据英国《金融时报》报道，AI数据中心公司Terawulf拟发行50亿美元债券。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtct5873718.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5d832d000049",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6986038369645322879,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "faaf2ff0af1f6448",
   "ts": "2026-12-04T12:08:37+08:00",
   "title": "艾森科特与盟友就尽快组阁达成一致",
@@ -23,6 +47,30 @@
   "sh": 11617057342450076056,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "89d5f2bf74512620",
+  "ts": "2026-12-04T12:08:25+08:00",
+  "title": "OpenAI第四季度收入未达内部目标，两个月来几乎停滞，不仅令其潜在上市计划面临更多压力，也让投资者重新审视整个AI产业",
+  "title_zh": "",
+  "body": "链的增长预期。点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236840",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8d14cb9d5e1b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7254075654601245020,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "49ac2c9b4c7e6cd7",
@@ -72,6 +120,31 @@
   "pushed": false,
   "sh": 11875588541592100877,
   "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5ccddbd3f0b941f7",
+  "ts": "2026-12-04T12:07:18+08:00",
+  "title": "UBS's Zuercher: Rate-Hike Cycle Nearing End",
+  "title_zh": "瑞银资管Zuercher：加息周期接近尾声",
+  "body": "UBS Global Wealth Management Co-Head of Global Asset Allocation Adrian Zuercher says global central banks are nearing the end of their interest rate-hiking cycles. Speaking to Bloomberg TV, he suggests the Fed may raise rates one more time before holding steady and potentially cutting in the second half of next year as growth slows. (Source: Bloomberg)",
+  "summary": "瑞银全球财富管理全球资产配置负责人Zuercher表示，全球央行加息周期接近尾声，美联储可能再加息一次后保持稳定，明年下半年可能降息。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/ubs-s-zuercher-rate-hike-cycle-nearing-end-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 63.0,
+  "level": "L1",
+  "impact": "美联储加息预期影响市场利率预期，可能影响A股、ETF、期货市场情绪。",
+  "cluster_id": "357bc0f41089",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 224125345800144384,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -290,17 +363,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能影响公司国际化布局及业绩增长预期。",
   "cluster_id": "821b3a7415ff",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1489845129739031820,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -501284,77 +501359,5 @@
   "pushed": true,
   "sh": 6705280550124830431,
   "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "5d0c0a4ab5b74a79",
-  "ts": "2026-11-26T04:00:00+08:00",
-  "title": "Cheaper Gasoline Won't Fix the Diesel Squeeze Hitting Freight Costs",
-  "title_zh": "汽油价格走低无法解决柴油供应紧张推高货运成本的问题",
-  "body": "Americans heading into the Thanksgiving holiday are finally getting some relief at the gasoline pump. After months of elevated prices, the national average has fallen sharply in November, dropping to approximately $3.66 per gallon as of November 21. That’s a welcome development for millions of holiday travelers, although gasoline remains considerably more expensive than it was a year ago. Diesel prices have also declined recently, but they remain much higher than gasoline. According to the Energy Information Administration (EIA), diesel averaged…",
-  "summary": "",
-  "url": "https://oilprice.com/Energy/Gas-Prices/Cheaper-Gasoline-Wont-Fix-the-Diesel-Squeeze-Hitting-Freight-Costs.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4953076bf886",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 10002746894682785991,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "e8c6fe27b55607a5",
-  "ts": "2026-11-26T04:00:00+08:00",
-  "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-  "title_zh": "监管机构宣布了消费信贷和租赁交易适用《贷款真实性法》和《消费者租赁法》的美元门槛值",
-  "body": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-  "summary": "",
-  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-  "source": "美联储",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d555d9eb3665",
-  "sources": [
-   "美联储"
-  ],
-  "pushed": false,
-  "sh": 1320721338358056446,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "1124a0d10e32dde9",
-  "ts": "2026-11-26T04:00:00+08:00",
-  "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-  "title_zh": "监管机构宣布了高价抵押贷款中小型贷款免于评估要求的美元门槛值",
-  "body": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-  "summary": "",
-  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-  "source": "美联储",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e8a4d50022b5",
-  "sources": [
-   "美联储"
-  ],
-  "pushed": false,
-  "sh": 15024010118029295860,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
