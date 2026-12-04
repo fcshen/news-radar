@@ -1,5 +1,79 @@
 [
  {
+  "id": "9ad7f6654802b3d6",
+  "ts": "2026-12-04T08:12:45+08:00",
+  "title": "白宫AI工作组要求前沿实验室年底前聘请外部安全审计机构",
+  "title_zh": "白宫AI工作组要求前沿实验室年底前聘请外部安全审计机构",
+  "body": "据报道，白宫人工智能工作组负责人周四同意，将12月31日设为前沿实验室聘请外部安全审计机构的最后期限。人工智能公司承诺在1月底前建立模型安全内部管控机制。工作组与前沿实验室达成的非约束性协议包括设定最后期限这一要求。",
+  "summary": "白宫AI工作组要求前沿实验室年底前聘请外部安全审计机构，并建立模型安全内部管控机制。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxnvn8629804.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "AI行业监管加强，可能影响相关企业合规成本。",
+  "cluster_id": "c0491f8380a6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17686067750727076721,
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8a85f1859ccb1ab1",
+  "ts": "2026-12-04T08:12:16+08:00",
+  "title": "沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应",
+  "title_zh": "",
+  "body": "沙特领导的联军称，胡塞武装对平民和民用设施的袭击将会受到严厉回应。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "fb374ee68784",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1487185210664458437,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "c9713c5d82bb5ef7",
+  "ts": "2026-12-04T08:11:21+08:00",
+  "title": "沙特领导的联军称拦截了胡塞武装向利雅得省发射的巡航导弹",
+  "title_zh": "",
+  "body": "沙特领导的联军称拦截了胡塞武装向利雅得省发射的巡航导弹。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxnvn8628553.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "06544c3a39f3",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11191950116663617,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=4"
+ },
+ {
   "id": "16b09b4941bf655a",
   "ts": "2026-12-04T08:10:17+08:00",
   "title": "华泰证券：2027年国内普钢价格中枢或承压 吨钢利润有望小幅修复",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.5,
+  "score": 34.2,
   "level": "L0",
   "impact": "关注钢企出口订单转化及央企整合情况。",
   "cluster_id": "e52fbb3f2224",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9953641582200674446,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -2015,16 +2090,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "黄金ETF增持或暗示市场对黄金的看涨情绪。",
   "cluster_id": "addf7b13921d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3831045693195444447,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -500779,80 +500855,5 @@
   "pushed": false,
   "sh": 15184667398464384578,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "5cb4241fc660fd82",
-  "ts": "2026-11-25T21:27:18+08:00",
-  "title": "专家：感知能力是机器人进入人类生活关键一步",
-  "title_zh": "",
-  "body": "中新网北京11月25日电(记者 谢艺观)“所谓自然的表达就是机器人离你很近的时候，要看着舒服。它能够近距离进入人的生活、被人们接纳，这很重要。这也是机器人进入人类生活的最后一步。”",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-25/10737801.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "59417cfb135e",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 9648631656932250784,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "ad80b2ed3bfaa462",
-  "ts": "2026-11-25T21:25:55+08:00",
-  "title": "OpenAI已采取缓解措施，ChatGPT各项服务正在恢复",
-  "title_zh": "",
-  "body": "OpenAI已采取缓解措施，ChatGPT各项服务正在恢复。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8449930.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cb343f808088",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 529140696729602330,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "605be923f8deab58",
-  "ts": "2026-11-25T21:25:53+08:00",
-  "title": "印度加速黄金储备回流，国内持有比例升至84%",
-  "title_zh": "",
-  "body": "金十数据11月25日讯，印度央行数据显示，尽管黄金在外汇储备中的整体占比有所下降，但该行进一步增加了存放在印度国内的黄金储备。截至9月底，该行黄金储备总量达到880.52公吨，其中740.13公吨（占84%）存放在印度国内，其余140.39公吨存放于英国央行和国际清算银行。过去两年来，受地缘政治风险上升影响，印度持续将海外黄金储备转回国内，国内持有比例已从今年3月的77%升至84%。与此同时，黄金占印度外汇储备总额的比重有所下降，从六个月前的16.7%降至9月底的14.38%。",
-  "summary": "金十数据11月25日讯，印度央行数据显示，尽管黄金在外汇储备中的整体占比有所下降，但该行进一步增加了存放在印度国内的黄金储备。截至9月底，该行黄金储备总量达到880.52公吨，其中…",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 82.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "fce2a138f685",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 4040109421894625281,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "template",
-  "tries": 1
  }
 ]
