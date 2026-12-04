@@ -1,5 +1,103 @@
 [
  {
+  "id": "47a15ef1c8faa56c",
+  "ts": "2026-12-04T10:41:44+08:00",
+  "title": "创业板指跌1.00%，现报2439.840点",
+  "title_zh": "",
+  "body": "上证指数跌0.56%，现报3643.657点；深证成指跌0.83%，现报10943.670点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "16b103b3367e",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13615446130494868067,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "38aea50600139261",
+  "ts": "2026-12-04T10:41:38+08:00",
+  "title": "中证500股指期货（IC）主力合约回落至6500点下方，日内跌0.85%",
+  "title_zh": "",
+  "body": "中证1000股指期货（IM）主力合约向下触及6200点，日内跌1.37%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f8f613468af8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3317582835638851889,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fbf446e7359ac41b",
+  "ts": "2026-12-04T10:41:08+08:00",
+  "title": "中证1000 -1.20% 报 6239.89",
+  "title_zh": "",
+  "body": "中证1000（sh000852）当前 6239.89，涨跌幅 -1.20%，触及 ±1.2% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0008",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 12314875512924340662,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
+  "id": "084b627c44fd56c4",
+  "ts": "2026-12-04T10:40:20+08:00",
+  "title": "长鑫科技涨超4%，成交额超100亿元",
+  "title_zh": "",
+  "body": "长鑫科技涨超4%，成交额超100亿元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtcn9857590.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f5702b37f63c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18173066223120831773,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "dfa36d9fa5191fab",
   "ts": "2026-12-04T10:40:07+08:00",
   "title": "菲律宾股市下跌1.1%，至5582点",
@@ -12,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6d9fdc49c507",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13982060820765676294,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "3e9a3e4052a2417d",
@@ -355,17 +454,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "391ac02f9344",
   "sources": [
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7413814026134371058,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "14423f614b60243f",
@@ -531,18 +631,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6609f1f5ffb5",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9768382710752487037,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "a0ac3989b6b1c95d",
@@ -683,16 +784,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "锂电池产业链相关个股或期货价格波动可能加大",
   "cluster_id": "f1ad92f45e40",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11468296849410796590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -501081,101 +501183,5 @@
   "pushed": false,
   "sh": 1726567438121449328,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "50f0e2731c740f0a",
-  "ts": "2026-11-26T00:30:40+08:00",
-  "title": "440亿美元美债拍卖前，美国国债7年期收益率为4.698%",
-  "title_zh": "",
-  "body": "440亿美元美债拍卖前，美国国债7年期收益率为4.698%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyqvw8414222.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e69a56669c68",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9457195123850237935,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "db751d9b9f91837d",
-  "ts": "2026-11-26T00:30:27+08:00",
-  "title": "In boost for Netanyahu, judges question corruption trial charges",
-  "title_zh": "对内塔尼亚胡有利的消息：法官对腐败案的指控提出质疑",
-  "body": "Judges in the long-running corruption trial of Israeli caretaker Prime Minister Benjamin Netanyahu handed his defence a major boost on Wednesday in recommending the prosecution drop one of the cases in which he is accused of bribery. The recommendations, which came as Israel's longest-serving prime minister fights for his political survival, were immediately cheered by Netanyahu's right-wing allies who demanded the trial be brought to an end.",
-  "summary": "在以色列看守总理本雅明·内塔尼亚胡（Benjamin Netanyahu）旷日持久的腐败案审理中，法官于周三向其辩护团队提供了重大助力，建议检方撤销其中一项贿赂指控。",
-  "url": "https://www.al-monitor.com/originals/2026/11/boost-netanyahu-judges-question-corruption-trial-charges",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "1d603a205fc6",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": true,
-  "sh": 15408133100516447604,
-  "reason": "tier=80 ent=1['netanyahu'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3a3a645f2dd03a95",
-  "ts": "2026-11-26T00:30:27+08:00",
-  "title": "Saudi PIF looking to sell minority stake in Newcastle: report",
-  "title_zh": "据报道，沙特公共投资基金正寻求出售纽卡斯尔的少数股权",
-  "body": "The Saudi sovereign wealth fund is seeking to sell up to 25 percent of Newcastle in order to fund major infrastructure investments at the Premier League club, the Athletic reported on Wednesday. A 2021 takeover led by the Saudi Public Investment Fund (PIF) has not had the transformative effect on the Magpies' fortunes that many fans dreamed of. The club won the League Cup -- their first domestic trophy for 70 years -- in 2025, and twice secured qualification for the Champions League.",
-  "summary": "据《The Athletic》周三报道，沙特主权财富基金正寻求出售纽卡斯尔联队最多25%的股份，以资助这家英超俱乐部的大型基础设施投资。2021 年由沙特公共投资基金（PIF）主导的收购并未像许多球迷所梦想的那样，对喜鹊队的命运产生颠覆性的影响。",
-  "url": "https://www.al-monitor.com/originals/2026/11/saudi-pif-looking-sell-minority-stake-newcastle-report",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "105f8dd435d1",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": true,
-  "sh": 37205583935761952,
-  "reason": "tier=80 ent=1['saudi'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "caccaf7a1e292a9b",
-  "ts": "2026-11-26T00:30:06+08:00",
-  "title": "日本将考虑要求使用半导体等的企业实现供应链多元化，以减少对特定国家和供应商的过度依赖",
-  "title_zh": "",
-  "body": "日本将考虑要求使用半导体等的企业实现供应链多元化，以减少对特定国家和供应商的过度依赖。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyqvt9285495.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7f7be79e3b74",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8717980041451195421,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
