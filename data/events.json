@@ -1,5 +1,30 @@
 [
  {
+  "id": "835ae6095787b153",
+  "ts": "2026-12-04T11:36:46+08:00",
+  "title": "机构：长江存储NAND闪存比特出货量位居第三",
+  "title_zh": "机构：长江存储NAND闪存比特出货量位居第三",
+  "body": "根据Counterpoint Research的《2026年第三季度全球存储市场追踪报告》，三星（Samsung）以24%的比特出货量份额继续领跑，SK海力士（SK hynix）以21%紧随其后。长江存储连续两个季度位居第三，市场份额为16%，较去年同期提升近4个百分点。",
+  "summary": "长江存储NAND闪存出货量连续两个季度第三，市场份额16%，同比提升4个百分点。",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtcq9719471.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "存储芯片行业动态，或影响相关上市公司股价。",
+  "cluster_id": "43ce7d5dbaa9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15083247343403972992,
+  "reason": "tier=55 ent=1['长江存储'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2c691778967c09b2",
   "ts": "2026-12-04T11:35:07+08:00",
   "title": "美国地质调查局：阿拉斯加乌纳拉斯卡以南122公里处发生5.1级地震",
@@ -2156,16 +2181,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c1fa86ddaecd",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 4844525933034334191,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -501276,29 +501302,5 @@
   "pushed": false,
   "sh": 7526706919200147550,
   "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "812b2f8e99b5c1d3",
-  "ts": "2026-11-26T03:00:13+08:00",
-  "title": "墨西哥央行将官方比索汇率定为19.7040比索兑1美元",
-  "title_zh": "",
-  "body": "墨西哥央行将官方比索汇率定为19.7040比索兑1美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-26/detail-inizyvcu8347237.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "db68059b0a78",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 857708354664984903,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
