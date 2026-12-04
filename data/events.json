@@ -1,5 +1,31 @@
 [
  {
+  "id": "24701e3c0f097f88",
+  "ts": "2026-12-04T11:01:31+08:00",
+  "title": "隔夜shibor报1.2550%，下跌1.00个基点",
+  "title_zh": "隔夜shibor报1.2550%，下跌1.00个基点",
+  "body": "金十数据12月4日讯，隔夜shibor报1.2550%，下跌1.00个基点；7天shibor报1.2800%，下跌0.50个基点；14天shibor报1.3090%，下跌2.90个基点；1月shibor报1.3700%，下跌0.19个基点；3月shibor报1.3900%，下跌0.30个基点。",
+  "summary": "隔夜shibor利率下跌，各期限品种均有所下降。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "市场流动性预期或受影响，需关注利率变动对资金成本的影响。",
+  "cluster_id": "0e35bd82ab87",
+  "sources": [
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14134672964347011531,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f20172f2c77346f8",
   "ts": "2026-12-04T11:00:39+08:00",
   "title": "金十图示：2026年12月04日（周五）全球富豪榜",
@@ -60,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能提升先导基电业绩预期，关注半导体设备板块动态。",
   "cluster_id": "2278d2153f61",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16535968888501998713,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1539,17 +1566,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "641252709649",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14394423817834868583,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "96035a7912b0b675",
@@ -1870,17 +1898,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e3b04965ca5d",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 41495078405205601,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "0a5e4ce75a1cc8fc",
@@ -5671,17 +5700,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ad2b24f01277",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 8664327839333549272,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -501210,29 +501240,5 @@
   "pushed": false,
   "sh": 15719063884371645544,
   "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "fffdea595ee39809",
-  "ts": "2026-11-26T01:08:03+08:00",
-  "title": "Prediction markets push OpenAI IPO expectations later into 2027",
-  "title_zh": "预测市场将OpenAI的IPO预期推迟至2027年下半年",
-  "body": "Kalshi traders have cut the odds of OpenAI confirming an IPO before June 2027, as AI stocks and related markets have weakened.",
-  "summary": "随着人工智能股票和相关市场的走弱，Kalshi的交易员下调了OpenAI在2027年6月前确认IPO的赔率。",
-  "url": "https://www.cnbc.com/2026/11/25/openai-ipo-odds-2027-prediction-markets.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 55.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "29e734ecc125",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": true,
-  "sh": 12244084806684533625,
-  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
