@@ -1,5 +1,78 @@
 [
  {
+  "id": "1e570aef83941ede",
+  "ts": "2026-12-04T09:23:17+08:00",
+  "title": "期货热点追踪",
+  "title_zh": "",
+  "body": "前十月印尼棕榈油出口量同比攀升近6%、出口额激增13.6%，印尼棕榈油前十月放量增供遇上马盘高库存承压，东南亚油脂市场迎新变局？",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "84ca78f2eea6",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7976170778816062373,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "182292ef4d5aaabb",
+  "ts": "2026-12-04T09:23:15+08:00",
+  "title": "恒指低开0.34%，恒生科技指数跌0.13%",
+  "title_zh": "",
+  "body": "MINIMAX高开14.9%，携程跌3.7%，腾讯音乐跌2.2%。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3210345",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "83ea4cc6fec5",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9749484660585783757,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "cbbe6487bdc04f11",
+  "ts": "2026-12-04T09:22:25+08:00",
+  "title": "菲律宾称11月通胀数据表明价格压力正在缓解",
+  "title_zh": "",
+  "body": "菲律宾称11月通胀数据表明价格压力正在缓解。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxnvn8696929.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6f39bef240e8",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3286109989781346169,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "ff6c234df9f875b3",
   "ts": "2026-12-04T09:22:14+08:00",
   "title": "中国央行公开市场操作当日实现净回笼2280亿元 本周净回笼10710亿元",
@@ -51,6 +124,31 @@
   "engine": "primary"
  },
  {
+  "id": "f382fdd111fb209b",
+  "ts": "2026-12-04T09:21:48+08:00",
+  "title": "智谱高开7%，华虹、中芯国际涨超2%",
+  "title_zh": "智谱高开7%，华虹、中芯国际涨超2%",
+  "body": "MiniMax周四发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。MiniMax表示，公司开发了一种全新基础架构，能在不同硬件生态系统中释放更多算力，使其模型在华为昇腾950DT加速器上的运行效率，高于许多在英伟达GB300处理器上运行的规模较小的开放权重模型。",
+  "summary": "MiniMax发布新一代M4模型，称在编程和智能体任务等领域表现优异。",
+  "url": "https://wallstreetcn.com/livenews/3210344",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "人工智能概念股可能受提振",
+  "cluster_id": "0861d5943086",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12589501521606975197,
+  "reason": "tier=55 ent=1['中芯国际'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e333096caa695e40",
   "ts": "2026-12-04T09:21:05+08:00",
   "title": "港股大模型股大幅高开，MINIMAX-W高开14.93%",
@@ -88,18 +186,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 99.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "a3eee1220a07",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 3290988520843863590,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=6 burst=5",
   "tries": 1
  },
  {
@@ -188,16 +287,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响人工智能和软件行业相关ETF表现。",
   "cluster_id": "0d64488e1584",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10746589264019197792,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -226,6 +326,31 @@
   "engine": "primary"
  },
  {
+  "id": "d5a91ad911468e17",
+  "ts": "2026-12-04T09:19:36+08:00",
+  "title": "今起中东部大范围雨雪上线 南方“先暖后冷”前后温差极大",
+  "title_zh": "今起中东部大范围雨雪上线 南方“先暖后冷”前后温差极大",
+  "body": "【今起中东部大范围雨雪上线 南方“先暖后冷”前后温差极大】据中国天气网，今天（4日）开始，中东部地区的天气将迎来转折，雨雪天气将明显增多增强，同时南方地区将经历“欲抑先扬”的气温走势。明后两天，南方部分地区的最高气温有望突破12月极值，6日后中东部地区大部将先后降温6℃至8℃，部分地区降温或超14℃，前后冷暖反差极大。",
+  "summary": "中东部雨雪增多，南方气温先升后降，温差大。",
+  "url": "http://finance.eastmoney.com/a/202612043947440054.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响农业、能源需求，需关注相关板块动态。",
+  "cluster_id": "9558ca345cef",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2240996326155947414,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "7bba150d432f8768",
   "ts": "2026-12-04T09:19:16+08:00",
   "title": "中国民用航空局局长宋志勇会见阿曼民航局局长",
@@ -238,16 +363,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5e644daf362a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14486114219810732673,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -312,8 +438,8 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "汇率变动可能影响跨境投资和外贸企业成本。",
   "cluster_id": "b1f7bd114bbb",
   "sources": [
@@ -321,11 +447,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 5346110860067202593,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary"
  },
  {
@@ -500864,127 +500991,5 @@
   "pushed": false,
   "sh": 4954101485308249719,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "97029e18d0309014",
-  "ts": "2026-11-25T22:12:42+08:00",
-  "title": "聚焦新兴领域知识产权保护！第二十三届上海知识产权国际论坛开幕",
-  "title_zh": "",
-  "body": "以“新兴领域知识产权保护”为主题的第二十三届上海知识产权国际论坛今天（11月25日）开幕。国家知识产权局局长陈福利、上海市市长朱忠明、世界知识产权组织（WIPO）副总干事申长雨出席开幕式并致辞。陈福利表示，国家知识产权局深入贯彻落实习近平主席关于知识产权工作的重要指示论述精神和党中央、国务院决策部署，从完善制度保障和加强技术供给双向发力，持续强化新兴领域知识产权保护，取得积极成效。新形势下，要进一步加快构建新兴领域知识产权保护制度，探索有助于新兴产业发展壮大的知识产权治理路径，深度参与世界知识产权组织框架下的全球治理，构建共建共享共赢的创新生态，让知识产权更好成为前沿科技的“助推器”、未来产业的“动力源”。希望与会嘉宾深入探讨新兴领域知识产权保护的新思路新举措，让创新创造更好造福各国人民。（上海发布）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8479866.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d66fcaf051a8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4724448373456318585,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "fe691b293f592089",
-  "ts": "2026-11-25T22:11:59+08:00",
-  "title": "沃什希望美联储更多观察市场指标来判断经济走势，但英伟达事件显示，市场定价同样可能剧烈波动，如何从中识别长期趋势成为他的政",
-  "title_zh": "",
-  "body": "策难题。点击查看...",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236108",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "e78b47fb94df",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 1182049825009048779,
-  "reason": "tier=55 ent=2['英伟达', '美联储'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "83ee0ac856a5865d",
-  "ts": "2026-11-25T22:11:24+08:00",
-  "title": "惠誉评级：英国短期抵押贷款产品可能损害未来超额利差票据",
-  "title_zh": "",
-  "body": "惠誉评级：英国短期抵押贷款产品可能损害未来超额利差票据。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8478811.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eac4c72af5fc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11686672463497537180,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "e6e0b5b86fa0287a",
-  "ts": "2026-11-25T22:11:15+08:00",
-  "title": "波兰官员表示将在乌克兰边境设立禁飞区",
-  "title_zh": "",
-  "body": "波兰官员表示将在乌克兰边境设立禁飞区。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpx1702296.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.5,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cbd793aa9e11",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1353036486502123001,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
- },
- {
-  "id": "3642f77ed4ac3fa8",
-  "ts": "2026-11-25T22:10:55+08:00",
-  "title": "伦铜日内跌超2.00%，现报11640.00美元/吨",
-  "title_zh": "",
-  "body": "伦铜日内跌超2.00%，现报11640.00美元/吨。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "61828e3eff69",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 36987250932247139,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
