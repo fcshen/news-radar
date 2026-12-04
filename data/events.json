@@ -1,5 +1,29 @@
 [
  {
+  "id": "645c7f86b6f9dc88",
+  "ts": "2026-12-05T04:14:41+08:00",
+  "title": "基辅市长援引初步信息称，俄罗斯对基辅的袭击造成一人死亡",
+  "title_zh": "",
+  "body": "基辅市长援引初步信息称，俄罗斯对基辅的袭击造成一人死亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazffp8628318.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c80dc1a9acd8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6414657542531569917,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "ead4fcb3cd5f4040",
   "ts": "2026-12-05T04:13:55+08:00",
   "title": "特朗普：必须小心，不能让超级智能“太”超级",
@@ -172,6 +196,31 @@
   "engine": "primary"
  },
  {
+  "id": "02adb5c500d7a020",
+  "ts": "2026-12-05T04:05:19+08:00",
+  "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
+  "title_zh": "伊朗举办 ECO 峰会，多国官员与会",
+  "body": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
+  "summary": "伊朗在冲突、制裁、通胀和美海军封锁中举办 ECO 峰会，10 国高级官员与会。",
+  "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1bbb8f2fdb25",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 17088005658757142064,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "83354c7c0a2de64e",
   "ts": "2026-12-05T04:01:41+08:00",
   "title": "台积电CEO确认计划将对美投资增加1000亿美元",
@@ -235,17 +284,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "97ab9da9cba6",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6279122933166230904,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "9fc82b2251d4b9cf",
+  "ts": "2026-12-05T04:00:08+08:00",
+  "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+  "title_zh": "Anthropic和OpenAI系统易受中国国家黑客攻击",
+  "body": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+  "summary": "审查发现，实验室缺乏足够的防护措施，无法抵御旨在窃取模型权重和其他敏感研究成果的复杂网络攻击",
+  "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7fe1352916cb",
+  "sources": [
+   "Financial Times",
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 13573266706081873503,
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "template"
  },
  {
   "id": "669d3908cc2d6774",
@@ -502275,81 +502351,6 @@
   "pushed": false,
   "sh": 7566571551119910991,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4aa5dfd4a5070559",
-  "ts": "2026-11-27T16:01:22+08:00",
-  "title": "安联锐视：就货款被侵占提起诉讼，涉案金额1.75亿元",
-  "title_zh": "安联锐视：就货款被侵占提起诉讼，涉案金额1.75亿元",
-  "body": "安联锐视公告，公司作为原告就合法财产被恶意侵占一事向广东省珠海市中级人民法院提起诉讼，法院已于2026年9月24日立案，尚未开庭。公司2018年起与被告一思望通讯有限公司建立供货关系，被告一获悉公司被美国财政部OFAC列入SDN清单后，拒绝支付178批已到期货款共计2077.58万美元，并拒不返还占有的公司产品。公司诉请判令被告一偿还等额货款2077.58万美元（按汇率1:7.17折算为148962790.30元）及资金占用利息2652.45万元，以上共计1.75亿元，并判令被告四深圳英飞拓科技股份有限公司等承担连带责任。",
-  "summary": "安联锐视就货款被侵占向法院提起诉讼，涉案金额1.75亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaefwe7898047.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "公司财务状况或受影响，需关注后续进展。",
-  "cluster_id": "551363b0a7f2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1761975886083269637,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=31 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4d4834057673e9f0",
-  "ts": "2026-11-27T16:00:55+08:00",
-  "title": "Jakarta or Nusantara? State agency U-turn clouds Indonesia’s capital move",
-  "title_zh": "印尼新首都项目存疑，Nusantara计划受影响",
-  "body": "Indonesia is sending mixed signals about its new capital project, with its official commitment to making Nusantara the country’s political capital by 2028 sitting uneasily alongside funding constraints and shifting institutional priorities. Nusantara, widely seen as the signature legacy project of President Prabowo Subianto’s predecessor Joko Widodo, has also become caught up in signs of a widening rift between the two men. Analysts say the project’s uncertain future reflects its reliance on...",
-  "summary": "印尼新首都Nusantara项目面临资金限制和机构优先级变动。",
-  "url": "https://www.scmp.com/week-asia/politics/article/3376028/jakarta-or-nusantara-state-agency-u-turn-clouds-indonesias-capital-move",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "98e0811aa3b2",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 2816092612961901027,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d25b59243235fb25",
-  "ts": "2026-11-27T16:00:29+08:00",
-  "title": "长安汽车(000625)：长安汽车：中信证券股份有限公司关于重庆长安汽车股份有限公司信息披露负责人发生变动的受托管理事务临时报告",
-  "title_zh": "长安汽车(000625)：中信证券关于长安汽车信息披露负责人变动",
-  "body": "长安汽车(000625)：长安汽车：中信证券股份有限公司关于重庆长安汽车股份有限公司信息披露负责人发生变动的受托管理事务临时报告",
-  "summary": "中信证券受托管理长安汽车信息披露负责人变动",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-27/012e384f-010a-4700-b844-1d91bd6b3c19.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响投资者对长安汽车信息披露的信任度",
-  "cluster_id": "5fce65cb10d2",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 15296336679356403623,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
