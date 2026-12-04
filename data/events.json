@@ -1,5 +1,30 @@
 [
  {
+  "id": "3a4612c0cc6b576e",
+  "ts": "2026-12-05T02:52:06+08:00",
+  "title": "Osaka Expo failed to save records on building cost hikes: audit",
+  "title_zh": "大阪世博会未记录建筑成本上涨：审计报告",
+  "body": "",
+  "summary": "大阪世博会审计发现未记录建筑成本上涨。",
+  "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f1a9852fcf7a",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 5130282442416885668,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1f8a68f1a861e7d6",
   "ts": "2026-12-05T02:47:33+08:00",
   "title": "来自美国国会山的立法者们与科技企业正呼吁美国劳工部（DOL）更好地追踪并缓解人工智能（AI）对劳动力的影响，同时淡化了该",
@@ -239,16 +264,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 49.0,
-  "level": "L0",
+  "score": 51.0,
+  "level": "L1",
   "impact": "",
   "cluster_id": "31f29803d18c",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 5780028869100183746,
-  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -554,6 +580,31 @@
   "pushed": false,
   "sh": 9806150484972420624,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "42ce3b9c5b49907e",
+  "ts": "2026-12-05T02:25:37+08:00",
+  "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+  "title_zh": "垃圾债收益率超18%，CCC级以下压力增大",
+  "body": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+  "summary": "CCC级以下垃圾债收益率超过18%，信用利差扩大，高等级BB级债务表现更稳健。",
+  "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能影响风险偏好，对高收益债基金投资产生影响",
+  "cluster_id": "8501cd4f62fd",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 17005665816831410172,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "95e29b3dc4bac5a4",
@@ -1983,17 +2034,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ed8e09c89f82",
   "sources": [
    "Investing.com",
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 17931205189001361462,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502289,56 +502341,6 @@
   "pushed": false,
   "sh": 12374651966225127441,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ff7d2e40dacec44",
-  "ts": "2026-11-27T13:00:00+08:00",
-  "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
-  "title_zh": "美国OFAC制裁：加勒比海渔业；东南数据、评估与审查；公开会议",
-  "body": "The Southeast Data Assessment and Review (SEDAR) 103 assessment process of Caribbean Alternate Assessment Methods will consist of a Development Workshop, a series of Assessment Webinars, and a Review Workshop. See SUPPLEMENTARY INFORMATION.",
-  "summary": "美国OFAC将举行加勒比海渔业数据评估和审查的公开会议。",
-  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24151/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aefe4dbb329d",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 11265547982423795416,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "854a2f7206529a42",
-  "ts": "2026-11-27T13:00:00+08:00",
-  "title": "Heightened Import Disclosures for Supply Chain Visibility; Extension of Comment Period",
-  "title_zh": "美国海关边境保护局延长供应链透明度提案评论期",
-  "body": "This document announces that U.S. Customs and Border Protection (CBP) will extend the comment period for an additional 45 days for interested parties to submit comments on the advance notice of proposed rulemaking (ANPRM) regarding supply chain visibility. The ANPRM was published in the Federal Register on September 2, 2026, with comments due on or before December 1, 2026. To allow for as much public participation as possible in the formulation of a Notice of Proposed Rulemaking, CBP is extending the comment period to January 15, 2027.",
-  "summary": "美国海关边境保护局将延长供应链透明度提案的评论期至2027年1月15日。",
-  "url": "https://www.federalregister.gov/documents/2026/11/27/2026-24149/heightened-import-disclosures-for-supply-chain-visibility-extension-of-comment-period",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "51e8df176ef3",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": true,
-  "sh": 10941560595000438837,
-  "reason": "tier=100 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
