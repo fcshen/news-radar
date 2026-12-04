@@ -1,5 +1,29 @@
 [
  {
+  "id": "9d4f0cf5a0929af7",
+  "ts": "2026-12-05T05:31:07+08:00",
+  "title": "加拿大承诺向魁北克省的帕卡（PACCAR）工厂提供最高580万加元资金支持",
+  "title_zh": "",
+  "body": "加拿大承诺向魁北克省的帕卡（PACCAR）工厂提供最高580万加元资金支持。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5228663.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "905ae7c2f07a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2196519926502296051,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "46798a204d977a45",
   "ts": "2026-12-05T05:30:30+08:00",
   "title": "法拉第未来收到纳斯达克退市决定，计划请求举行听证会，同时继续专注于推进三大战略支柱",
@@ -12,16 +36,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 72.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "c5b506564e57",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2426811629797772985,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=1 conv=0 combo=26 rel=14 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=1 conv=0 combo=26 rel=14 sev=8 pct=0 op=N spread=4 burst=1",
+  "tries": 1
  },
  {
   "id": "6f9d48d2312957ec",
@@ -46,6 +73,31 @@
   "pushed": false,
   "sh": 11467664744400815134,
   "reason": "tier=100 ent=1['federal reserve'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "28d0e7ce85fb7168",
+  "ts": "2026-12-05T05:28:22+08:00",
+  "title": "Peru Boosts Cash Aid as El Niño and Fuel Shock Squeeze Families",
+  "title_zh": "秘鲁总统增加现金援助应对厄尔尼诺和能源成本飙升",
+  "body": "President Keiko Fujimori is ramping up cash handouts to Peruvian families hit by El Niño and soaring energy costs.",
+  "summary": "秘鲁总统宣布增加对受厄尔尼诺和能源价格上涨影响的家庭现金援助。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-04/peru-boosts-cash-aid-as-el-nino-and-fuel-shock-squeeze-families",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "南美经济波动可能影响相关资源类ETF表现。",
+  "cluster_id": "232d3fa66d41",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 17426777393604669851,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502329,54 +502381,5 @@
   "pushed": false,
   "sh": 13867970113886835168,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "e31794fa75057956",
-  "ts": "2026-11-27T16:32:06+08:00",
-  "title": "在岸人民币兑美元收盘报6.6544",
-  "title_zh": "",
-  "body": "11月27日消息，在岸人民币兑美元收盘报6.6544，较上一交易日上涨56点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkaenea7792366.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c63242a58eee",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6058226716409660963,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c20cf4f2f006f99e",
-  "ts": "2026-11-27T16:31:33+08:00",
-  "title": "美团(03690.HK)：2026年Q3收入为人民币1,156亿元，同比增长21.6%",
-  "title_zh": "",
-  "body": "美团(03690.HK)：2026年Q3收入为人民币1,156亿元，同比增长21.6%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "9fd2bb6e2fbf",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 867879722384143974,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=0 burst=1"
  }
 ]
