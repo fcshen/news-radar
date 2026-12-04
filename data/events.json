@@ -1,5 +1,30 @@
 [
  {
+  "id": "f0ab6b5e8f4e2a33",
+  "ts": "2026-12-05T05:36:29+08:00",
+  "title": "据称三星拟斥资150亿美元收购美国数据中心冷却设备商",
+  "title_zh": "三星拟150亿美元收购Modexus",
+  "body": "金十数据12月5日讯，据知情人士透露，三星电子正就以约150亿美元现金收购美国数据中心冷却系统制造商Modexus Solutions进行深入谈判，交易最快可能于下周宣布。Modexus增长最快的业务是为大型科技企业建设数据中心提供重型冷却系统。若交易达成，将成为韩国企业规模最大的海外收购案，也将是AI数据中心基础设施领域又一笔大型交易。此次收购有望帮助三星扩大在美国及亚洲的数据中心冷却市场布局，与大金、LG电子及维谛技术等竞争对手展开竞争。不过，知情人士提醒，交易尚未最终敲定，时间可能变化，谈判也存在破裂的可能。",
+  "summary": "三星与Modexus就150亿美元收购进行谈判，Modexus为数据中心冷却设备制造商。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "数据中心设备商收购可能影响相关产业链公司股价。",
+  "cluster_id": "b93245a78a67",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2229868317457146478,
+  "reason": "tier=55 ent=1['三星'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "dd7bbd7f581624d7",
   "ts": "2026-12-05T05:36:16+08:00",
   "title": "市场消息：YouTube将停止为AI生成的音乐支付订阅版权费",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1c33f8b470d2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2232645456916642416,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "6b810ee32259890f",
@@ -502358,29 +502384,5 @@
   "sh": 14765557227781923438,
   "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "61b42122ddfe6440",
-  "ts": "2026-11-27T16:33:46+08:00",
-  "title": "中国燃气：上半年天然气销量177.2亿立方米；上半年营收384.2亿港元",
-  "title_zh": "",
-  "body": "中国燃气：上半年天然气销量177.2亿立方米；上半年营收384.2亿港元。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8c8e5a31ab8c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14161083289968126817,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
