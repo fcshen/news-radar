@@ -1,5 +1,54 @@
 [
  {
+  "id": "0a3208f4be36d317",
+  "ts": "2026-12-05T01:30:32+08:00",
+  "title": "Hezbollah supporters, Lebanese troops face off in Beirut",
+  "title_zh": "黎巴嫩贝鲁特：真主党支持者与军队对峙",
+  "body": "Skirmishes broke out again between Hezbollah supporters and security forces in Beirut on Friday as the Iran-backed group vowed to keep up pressure on the government over a widening crackdown. Hundreds of Hezbollah supporters took to the streets for a fourth straight day to protest a government decision to send a case involving the seizure of a shipment of Hezbollah explosives to Lebanon's judiciary.",
+  "summary": "真主党支持者在贝鲁特与安全部队发生冲突，抗议政府将涉及扣押真主党爆炸物案件提交司法。",
+  "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-lebanese-troops-face-beirut",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "a1493936bbc7",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 1351281703713706869,
+  "reason": "tier=80 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2a705281b889d689",
+  "ts": "2026-12-05T01:28:21+08:00",
+  "title": "美国参议员坎特韦尔请求与商务部长卢特尼克于12月17日举行联合小组听证会",
+  "title_zh": "",
+  "body": "美国参议员坎特韦尔请求与商务部长卢特尼克于12月17日举行联合小组听证会。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4a5d8901482b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2940713691113592020,
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "d4cabd14322f56e1",
   "ts": "2026-12-05T01:26:27+08:00",
   "title": "世界经济论坛：联席主席拉里・芬克与安德烈・霍夫曼将在过渡期间继续任职",
@@ -23,6 +72,31 @@
   "pushed": false,
   "sh": 108705689007702153,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "8a1e11d56c1afbdf",
+  "ts": "2026-12-05T01:26:09+08:00",
+  "title": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判",
+  "title_zh": "巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判",
+  "body": "【巴基斯坦总理：愿邀请美伊再赴伊斯兰堡谈判】据巴基斯坦媒体报道，巴基斯坦总理夏巴兹4日在伊朗首都德黑兰出席第18届中西亚经济合作组织（中西亚经合组织）峰会并发表讲话时说，巴方愿再次邀请美国和伊朗代表前往巴首都伊斯兰堡举行谈判，以缓和地区紧张局势。",
+  "summary": "巴基斯坦总理夏巴兹表示愿邀请美伊代表在伊斯兰堡谈判，以缓和地区紧张局势。",
+  "url": "https://finance.eastmoney.com/a/202612053948146970.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "地区紧张局势影响能源市场，可能影响相关ETF表现。",
+  "cluster_id": "1a6142ae5b25",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6073739128175612744,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "241452e69215b331",
@@ -62,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2c1096bc994c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 60744383628116672,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ad7aa801364b92c2",
@@ -502221,78 +502296,5 @@
   "sh": 316814032594886792,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "fd885b6a8ef7c3a0",
-  "ts": "2026-11-27T10:24:38+08:00",
-  "title": "全新红旗H9今日正式上市 32.98万元起",
-  "title_zh": "全新红旗H9今日正式上市 32.98万元起",
-  "body": "中国一汽红旗品牌全新红旗H9正式上市，指导价32.98万元起。新车集红旗豪华底蕴与华为乾崑前沿智能于一身，以国车安全、东方气度、时代智慧诠释“新时代的中国豪华”。全新红旗H9作为红旗9系旗舰矩阵的又一力作，红旗品牌郑重承诺保价保值（无忧保价礼：官方保价至2027年5月31日；安心保值礼：3年内换购红旗产品，至高可享9折保值回购），此举尽显中国汽车品牌新能源旗舰车型的格局与风范，重塑中国豪华9系旗舰的新标准。",
-  "summary": "红旗品牌全新红旗H9上市，售价32.98万元起，承诺保值。",
-  "url": "https://finance.sina.cn/7x24/2026-11-27/detail-inkacvhi1069612.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "汽车股可能受关注。",
-  "cluster_id": "c1be9eee0a42",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4064093683008274639,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e92cc0b37aa87cc3",
-  "ts": "2026-11-27T10:24:26+08:00",
-  "title": "国内品牌金饰价格持稳",
-  "title_zh": "",
-  "body": "金十数据11月26日讯，今日国内黄金饰品价格对比显示，品牌足金饰品较昨日变化不大，报价在1063-1078元/克区间内。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "704390db596f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3024971902783514943,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "6fb4a386987c894b",
-  "ts": "2026-11-27T10:24:12+08:00",
-  "title": "惠誉维持赞比亚“B-”评级，展望稳定",
-  "title_zh": "",
-  "body": "惠誉维持赞比亚“B-”评级，展望稳定。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7f15089acdcb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2537950900459848116,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  }
 ]
