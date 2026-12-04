@@ -1,5 +1,55 @@
 [
  {
+  "id": "93de6c2a4c32538d",
+  "ts": "2026-12-05T00:13:41+08:00",
+  "title": "Japan insurer Daiichi Life to deploy Anthropic's Mythos for cybersecurity",
+  "title_zh": "日本保险公司大都会生命采用Anthropic的Mythos进行网络安全",
+  "body": "",
+  "summary": "日本保险公司大都会生命将使用Anthropic的Mythos技术加强网络安全。",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-insurer-daiichi-life-to-deploy-anthropic-s-mythos-for-cybersecurity",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cfdb0663e79e",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 6126796696556358679,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ca0b03fd1d9ab32c",
+  "ts": "2026-12-05T00:12:48+08:00",
+  "title": "市场消息：加拿大便利店巨头Couche-Tard正就收购美国连锁便利店Cumberland Farms进行独家谈判",
+  "title_zh": "市场消息：加拿大便利店巨头Couche-Tard正就收购美国连锁便利店Cumberland Farms进行独家谈判",
+  "body": "市场消息：加拿大便利店巨头Couche-Tard正就收购美国连锁便利店Cumberland Farms进行独家谈判。",
+  "summary": "加拿大Couche-Tard与Cumberland Farms收购谈判。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkayyxf5022866.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "国际便利店行业并购可能影响相关产业链。",
+  "cluster_id": "78953e97aab2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10838059984409892704,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "77a4a1a2713bac91",
   "ts": "2026-12-05T00:11:23+08:00",
   "title": "外交部亚洲司司长沈敏娟会见新任巴基斯坦驻华大使阿萨德",
@@ -37,17 +87,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "9e142fd1e52c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16950972757709427761,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "85d153545df5fc50",
+  "ts": "2026-12-05T00:09:13+08:00",
+  "title": "US Jobs Unexpectedly Decline, Extending Stretch of Choppy Hiring",
+  "title_zh": "美国就业人数意外下降，延续今年招聘不稳定",
+  "body": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion. Nonfarm payrolls fell by 6,000 last month, while the unemployment rate edged down to 4% — the lowest in almost two years. Nicole Bachaud, Chief Economist at ZipRecruiter, reacts to jobs and discusses her 2027 outlook. (Source: Bloomberg)",
+  "summary": "美国11月非农就业人数意外减少，失业率降至近两年最低。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-jobs-decline-extending-stretch-of-choppy-hiring-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "经济扩张放缓可能影响市场信心",
+  "cluster_id": "bab234772248",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3098624824086784373,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b2b644e9e0b47f1a",
@@ -928,16 +1004,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.1,
+  "score": 47.8,
   "level": "L0",
   "impact": "",
   "cluster_id": "26f2a4d3ccab",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4331483805969044096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "9d4d4f6d8287a731",
@@ -502173,78 +502250,5 @@
   "sh": 10662875170484874301,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "3069fc521493dbf2",
-  "ts": "2026-11-27T09:39:56+08:00",
-  "title": "A股光刻胶板块走强，格林达涨超7%，国风新材、兴业股份、佳先股份、西陇科学等个股跟涨",
-  "title_zh": "",
-  "body": "A股光刻胶板块走强，格林达涨超7%，国风新材、兴业股份、佳先股份、西陇科学等个股跟涨。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2747b34d2db7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1022423389168056608,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
- },
- {
-  "id": "76d4ed09322da933",
-  "ts": "2026-11-27T09:39:41+08:00",
-  "title": "网络安全板块走强 天源迪科、天亿马20%涨停",
-  "title_zh": "",
-  "body": "网络安全板块走强，天源迪科、天亿马20%涨停，浙大网新、中电鑫龙等涨停。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fb6b5e8fc7ea",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13273646576536493304,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "42233c0c2af6e8da",
-  "ts": "2026-11-27T09:39:20+08:00",
-  "title": "韩国称外汇和债券市场总体保持稳定",
-  "title_zh": "",
-  "body": "韩国称外汇和债券市场总体保持稳定。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fe035aa8405a",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5836819745038463257,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
