@@ -1,5 +1,81 @@
 [
  {
+  "id": "91652e1e69b0fa4c",
+  "ts": "2026-12-04T09:15:29+08:00",
+  "title": "2026年12月4日银行间外汇市场人民币汇率中间价",
+  "title_zh": "2026年12月4日银行间外汇市场人民币汇率中间价",
+  "body": "美元/人民币报6.7050，下调（人民币升值）2点； 欧元/人民币报7.2255，下调192点；港元/人民币报0.85596，上调1.3点； 英镑/人民币报8.6661，下调332点；澳元/人民币报4.4241，下调128点； 加元/人民币报4.6815，下调124点；100日元/人民币报4.1600，下调68点； 人民币/俄罗斯卢布报12.4106，下调525点；新西兰元/人民币报3.6010，下调263点； 人民币/林吉特报0.62342，上调10点；瑞士法郎/人民币报7.8431，下调369点； 新加坡元/人民币报5.1625，下调40点。",
+  "summary": "人民币对美元等货币汇率多数下调，港元、林吉特等少数货币上调。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "汇率变动可能影响跨境资金流动，需关注相关行业和公司业绩。",
+  "cluster_id": "53ded81c3879",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13835854110446512144,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f8f7af846966030b",
+  "ts": "2026-12-04T09:15:25+08:00",
+  "title": "人民币兑美元中间价报6.7050，较上日调高2点",
+  "title_zh": "人民币兑美元中间价报6.7050，较上日调高2点",
+  "body": "人民币兑美元中间价报6.7050，较上日调高2点。 注：人民币中间价由中国外汇交易中心于每日银行间外汇市场开盘前向所有银行间外汇市场做市商询价，并将全部做市商报价作为人民币对美元汇率中间价的计算样本，去掉最高和最低报价后，将剩余做市商报价加权平均得到。人民币汇率中间价是即期银行间外汇交易市场和银行挂牌汇价的最重要参考指标。",
+  "summary": "人民币兑美元中间价调高2点至6.7050。",
+  "url": "https://news.10jqka.com.cn/20261204/c682531926.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "汇率变动可能影响跨境投资和外贸企业成本。",
+  "cluster_id": "b1f7bd114bbb",
+  "sources": [
+   "同花顺7×24",
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5346110860067202593,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3f2b7dd825fb8a7b",
+  "ts": "2026-12-04T09:14:40+08:00",
+  "title": "黄仁勋个人丑闻和国会调查持续发酵，英伟达内部气氛逐渐降温",
+  "title_zh": "",
+  "body": "公司正向部分员工发放归属期仅两年的特别股票奖励，并提前兑现另一项股权奖励，以降低人才流失风险。点击查看",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236821",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "94f07d0392f2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5337694463512023373,
+  "reason": "tier=55 ent=1['英伟达'] pred=2 conv=0 combo=31 rel=6 sev=8 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "d3fca21fa786b9e2",
   "ts": "2026-12-04T09:12:25+08:00",
   "title": "1. 隔夜美股网络安全股集体大涨，F5涨约18%",
@@ -112,18 +188,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f836151fda81",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1142083482697034090,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=4"
  },
  {
   "id": "11bd20ca8ac31a7e",
@@ -1975,16 +2053,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "宁德时代股价可能受影响，投资者需关注相关评级变动。",
   "cluster_id": "4765081dc02c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16242817550398850736,
-  "reason": "tier=55 ent=2['宁德时代', '摩根士丹利'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['宁德时代', '摩根士丹利'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -2049,16 +2128,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 40.2,
+  "score": 41.9,
   "level": "L0",
   "impact": "特斯拉人形机器人量产可能影响相关产业链公司股价。",
   "cluster_id": "0201f9d8c26f",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8792003327182890788,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -500888,81 +500968,6 @@
   ],
   "pushed": false,
   "sh": 3476206688664903023,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "836d00df997805cb",
-  "ts": "2026-11-25T22:03:18+08:00",
-  "title": "US proposes new 20% tariffs on China a week after Trump-Xi summit",
-  "title_zh": "",
-  "body": "The United States has proposed additional tariffs on 14 economies, including China, just a week after Chinese President Xi Jinping’s meeting with his US counterpart Donald Trump in the southern Chinese city of Shenzhen. The new tariffs proposed on Wednesday range from 15 to 20 per cent and result from a Section 301 investigation into excess industrial capacity in manufacturing sectors. US Trade Representative Jamieson Greer told CNBC that the new duties would exclude goods proposed for tariff...",
-  "summary": "",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3375801/us-proposes-new-20-tariffs-china-week-after-trump-xi-summit",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 100.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "282292f98154",
-  "sources": [
-   "SCMP",
-   "MarketWatch"
-  ],
-  "pushed": true,
-  "sh": 9991642660164852812,
-  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "template",
-  "tries": 1
- },
- {
-  "id": "76389d5626ead015",
-  "ts": "2026-11-25T22:03:12+08:00",
-  "title": "嘉信理财提交混合证券储架注册申请",
-  "title_zh": "",
-  "body": "嘉信理财提交混合证券储架注册申请。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykqc4135265.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ccc371a33a1f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12578297829146923805,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "75a4db92bec182a7",
-  "ts": "2026-11-25T22:03:00+08:00",
-  "title": "拜耳授予翰森制药的里程碑付款最高可达31亿美元",
-  "title_zh": "",
-  "body": "拜耳授予翰森制药的里程碑付款最高可达31亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-25/detail-inizykpy8472739.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7427c2980e6e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16376460475834545614,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
