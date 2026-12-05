@@ -1,5 +1,30 @@
 [
  {
+  "id": "64bc6b927d2c4446",
+  "ts": "2026-12-05T23:30:23+08:00",
+  "title": "Trump says pilot rescued after F-16 lost near Iran",
+  "title_zh": "特朗普称F-16飞行员被救，状况良好",
+  "body": "US President Donald Trump said on Friday the pilot of an F-16 was recovered and is in \"great shape\" after the warplane was lost near Iran. The pilot is \"in good shape -- great shape actually,\" Trump told reporters, adding that it was unclear what caused the loss of the aircraft. \"We don't know exactly yet. Could have been hit or it could have been some kind of a problem with the plane itself, but maybe he was hit, you know, if you shoot enough, every once in a while you hit something,\" Trump said.",
+  "summary": "美国总统特朗普表示，F-16飞行员在伊朗附近失踪后被救出，身体状况良好。",
+  "url": "https://www.al-monitor.com/originals/2026/12/trump-says-pilot-rescued-after-f-16-lost-near-iran",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.5,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8c612705f28d",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 504408193624845084,
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "93e52aaac293e055",
   "ts": "2026-12-05T23:27:07+08:00",
   "title": "Mitsubishi, Sega and Tomy to launch US capsule toy business",
@@ -502742,31 +502767,6 @@
   "pushed": false,
   "sh": 8571678234497929023,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "9447da105f535a60",
-  "ts": "2026-11-30T03:30:23+08:00",
-  "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
-  "title_zh": "以色列“犹太恐怖主义”辩论",
-  "body": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
-  "summary": "加沙地带关注度下降，西岸暴力事件增多，以色列媒体讨论‘犹太恐怖主义’。",
-  "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "58bd2c543803",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 846905681272375307,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
