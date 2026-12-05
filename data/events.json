@@ -76,6 +76,32 @@
   "reason": "tier=55 ent=2['财政部', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
+  "id": "b53faa2ac647b650",
+  "ts": "2026-12-05T18:09:05+08:00",
+  "title": "谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256",
+  "title_zh": "谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256",
+  "body": "【谷歌、火狐浏览器制造商Mozilla将弃用加密算法P-256】谷歌与火狐浏览器制造商Mozilla宣布，将弃用椭圆曲线加密算法P-256。报道称，该加密算法基于椭圆曲线密码学，利用椭圆曲线的数学特性保护数据免受窃听或冒充。谷歌运营着Chrome浏览器，该公司在一篇博客文章中表示，自2027年3月15日起，Chrome将不再信任证书链中含使用P-256密钥的根证书或中间CA密钥的站点，并向用户显示整页警告。",
+  "summary": "谷歌和Mozilla宣布弃用P-256加密算法，Chrome浏览器自2027年3月15日起不再信任含该算法的证书。",
+  "url": "https://finance.eastmoney.com/a/202612053948427031.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响网络安全和加密技术相关股票表现",
+  "cluster_id": "dcf037c943b2",
+  "sources": [
+   "东方财富7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 6230181002796162066,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "d366c437ea4adb54",
   "ts": "2026-12-05T18:07:46+08:00",
   "title": "印度财政部长：私营部门投资正在回升",
@@ -720,7 +746,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能提升行业反诈能力，间接影响相关企业业绩。",
   "cluster_id": "0c37097b0ccc",
@@ -728,11 +754,12 @@
    "新浪财经7×24",
    "金十数据",
    "东方财富7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 739393110307431524,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary"
  },
  {
@@ -502653,29 +502680,5 @@
   "sh": 16672607313492230201,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "1d381c4201a422c4",
-  "ts": "2026-11-29T17:19:26+08:00",
-  "title": "胡塞武装称，沙特阿拉伯袭击了也门荷台达省的拉斯伊萨港",
-  "title_zh": "",
-  "body": "胡塞武装称，沙特阿拉伯袭击了也门荷台达省的拉斯伊萨港。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakyke8554467.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "283cacd58704",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 109143383203500491,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3"
  }
 ]
