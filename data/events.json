@@ -1,5 +1,55 @@
 [
  {
+  "id": "2c3cc03ba444fecd",
+  "ts": "2026-12-05T09:09:24+08:00",
+  "title": "沈海高速一隧道发生事故致22死",
+  "title_zh": "沈海高速一隧道发生事故致22死",
+  "body": "记者从相关部门了解到，12月4日23时50分许，沈海高速A道1874公里400米处吉坑隧道内（福建省宁德福鼎市至霞浦县方向）一重型半挂牵引车起火发生事故，导致后方车辆和人员被困。经搜救，目前发现现场26名人员被困，其中22人确认已无生命体征，4人被送往医院救治。（北青报）",
+  "summary": "沈海高速吉坑隧道发生重型半挂牵引车火灾，22人死亡，4人受伤。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1737592.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3a59b89d1f82",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10885459805538319165,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8126b40f3e6c2414",
+  "ts": "2026-12-05T09:08:12+08:00",
+  "title": "在近期的震荡行情中，公募基金持续加大逆势布局力度",
+  "title_zh": "在近期的震荡行情中，公募基金持续加大逆势布局力度",
+  "body": "多只次新基金快速建仓，部分存量基金则积极调仓，显著增配科技板块。从资金流向看，12月4日，多只宽基ETF成交大幅放量，大资金进场信号显现。具体来看，中金产业趋势混合基金成立于11月10日，截至12月3日，该基金净值为0.9826元。根据其净值走势，11月20日该基金净值跌至0.8225元，11月30日净值升至1.0558元，表明该基金在成立后快速买入，并且仓位很高。后续，新基金的建仓步伐有望进一步提速。（上海证券报）",
+  "summary": "公募基金近期逆势加仓，次新基金快速建仓，科技板块增配明显。",
+  "url": "https://wallstreetcn.com/livenews/3210941",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "公募基金动作可能引导市场关注科技板块，ETF及期货相关产品可能受影响。",
+  "cluster_id": "0130af04f40c",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10611138425947039004,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "72bf60d0b84f1425",
   "ts": "2026-12-05T09:07:00+08:00",
   "title": "美国总统特朗普：与历史上每一个伟大强国一样，我们深知美国的未来取决于我们保护对国家安全至关重要的商业、领土和资源的能力",
@@ -110,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e1102ae2d030",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4249379029575546216,
-  "reason": "tier=55 ent=2['印度', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=2['印度', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "faed7d1372da1b5b",
@@ -209,16 +260,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "030cbfc71760",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 733016036688888942,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "767ee9da044fb216",
@@ -4568,17 +4620,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bb849c3daa4f",
   "sources": [
    "Investing.com",
-   "NYT Business"
+   "NYT Business",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 8000080554940436169,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502386,57 +502439,6 @@
   "pushed": false,
   "sh": 2677539562759137890,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cee675ac7c33e006",
-  "ts": "2026-11-28T21:48:09+08:00",
-  "title": "香港：将于明年首季正式启用“香港黄金中央清算系统”",
-  "title_zh": "香港：明年首季启用“香港黄金中央清算系统”",
-  "body": "据上证报，11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，在黄金与大宗商品领域，香港正进行全链条战略布局。香港正全速推进2028年内将黄金仓储容量拓展至超越2000吨的目标，并将于明年首季正式启用“香港黄金中央清算系统”。香港将于今年内公布以人民币计价、实物交收的黄金期货合约细节。（上证报）",
-  "summary": "香港明年首季启用黄金中央清算系统，拓展黄金仓储容量目标超2000吨。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzsv0438006.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "或增加黄金市场流动性，影响相关ETF和期货产品交易。",
-  "cluster_id": "647177d523cb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1733643793073899504,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "67a59fddf526c4a4",
-  "ts": "2026-11-28T21:46:46+08:00",
-  "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-  "title_zh": "伯克希尔哈撒韦旗下PacifiCorp面临奥勒冈州高等法院审查野火索赔",
-  "body": "Berkshire Hathaway's PacifiCorp and attorneys for thousands of plaintiffs are welcoming a decision by Oregon's Supreme Court to widen its review of a 2023 lower court trial in which a jury awarded more than one billion in damages over four wildfires in 2020.",
-  "summary": "奥勒冈州最高法院扩大对2023年下级法院审判的审查，该审判中陪审团判决2020年四起野火索赔超过10亿美元。",
-  "url": "https://www.cnbc.com/2026/11/28/berkshire-utility-wildfire-claims.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.9,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2df7a19aa5eb",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 7319589645356687097,
-  "reason": "tier=80 ent=1['berkshire'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
