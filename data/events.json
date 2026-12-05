@@ -37,17 +37,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能提升行业反诈能力，间接影响相关企业业绩。",
   "cluster_id": "0c37097b0ccc",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 739393110307431524,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "55cef996ae76133d",
+  "ts": "2026-12-05T17:34:43+08:00",
+  "title": "长三角多地创下12月最高气温纪录",
+  "title_zh": "长三角多地创下12月最高气温纪录",
+  "body": "中新网杭州12月5日电(记者 王逸飞)5日，长三角地区气温继续冲高。据江浙沪皖气象部门消息，当日三省一市有多地刷新12月上旬乃至12月的最高气温纪录。",
+  "summary": "长三角多地刷新12月最高气温纪录。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743371.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响能源需求及部分行业生产。",
+  "cluster_id": "07f2aa17c3a5",
+  "sources": [
+   "中新网时政",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 93801556011469137,
+  "reason": "与市场无关",
   "engine": "primary"
  },
  {
@@ -4396,16 +4423,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "中东地区紧张局势可能影响能源市场。",
   "cluster_id": "c42bdcdd9cf5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3756594145977278005,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502650,31 +502678,6 @@
   "pushed": false,
   "sh": 11876301432066779255,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d64ce45bfa1de6c4",
-  "ts": "2026-11-29T16:24:37+08:00",
-  "title": "Qatar GP: Russell on pole ahead of frustrated Mercedes teammate Antonelli",
-  "title_zh": "卡塔尔大奖赛：诺里斯夺杆位，梅赛德斯队友安托内利失望",
-  "body": "McLaren s 2025 world champion, Lando Norris, is third fastest before Sunday s race at the Lusail International Circuit.",
-  "summary": "梅赛德斯车队安东内利在卡塔尔大奖赛中获得杆位，队友诺里斯位居第三。",
-  "url": "https://www.aljazeera.com/sports/2026/11/29/qatar-gp-russell-on-pole-ahead-of-frustrated-mercedes-teammate-antonelli?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6a8938bd0b91",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 11504640968633088877,
-  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
