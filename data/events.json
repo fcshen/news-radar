@@ -1,5 +1,30 @@
 [
  {
+  "id": "c7527e3310780b7c",
+  "ts": "2026-12-05T17:22:26+08:00",
+  "title": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对",
+  "title_zh": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对",
+  "body": "我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫在昨晚及整个上午都遭到了袭击。不幸的是，此次袭击造成了四人死亡。",
+  "summary": "乌克兰总统表示弹道导弹难以应对，基辅和卡尼夫遭袭击，四人死亡。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930188.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "地缘政治紧张，或影响相关军工股表现。",
+  "cluster_id": "d9c00180bf1d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9408629250256953344,
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "20750e6569d91a43",
   "ts": "2026-12-05T17:18:50+08:00",
   "title": "欧洲称已做好准备与俄罗斯举行和谈",
@@ -264,17 +289,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响网络安全相关行业和科技股表现。",
   "cluster_id": "7c11a7c86cf5",
   "sources": [
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 18127207143199818260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502643,31 +502669,6 @@
   "pushed": false,
   "sh": 10947640307864997063,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "18d77d0a950365c3",
-  "ts": "2026-11-29T16:00:12+08:00",
-  "title": "In Malaysia, strangers sleep side by side – for art",
-  "title_zh": "马来西亚：陌生人共同睡眠艺术装置",
-  "body": "At a former sawmill in the Malaysian city of Ipoh, mats and mattresses were laid out for an art installation that invited visitors to lie down together and, if they could, fall asleep. The Tidur Lambak installation, which means “communal sleeping” in Malay, aimed to recreate a common Malaysian childhood experience: bedding down on the floor with cousins and other relatives at family gatherings. It is a custom closely linked to balik kampung, the tradition of returning to one’s home town,...",
-  "summary": "马来西亚怡保市一废弃锯木厂举办艺术装置，邀请游客共同躺下，尝试入睡。",
-  "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3376078/malaysia-strangers-sleep-side-side-art",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b31d2bdcf354",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 11345321448884044014,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
