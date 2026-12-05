@@ -87,19 +87,46 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能促进相关设备制造商和运营商股价波动。",
   "cluster_id": "44758ad0b083",
   "sources": [
    "中新网财经",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 904353122173256650,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "0cea39980ad1d562",
+  "ts": "2026-12-05T20:31:31+08:00",
+  "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+  "title_zh": "也门胡塞武装袭击沙特红海港口，联军空袭萨那",
+  "body": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+  "summary": "胡塞武装向沙特发射多架无人机，联军空袭也门萨那。",
+  "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 91.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "673b7a57dc8b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 4631745777574894082,
+  "reason": "tier=55 ent=3['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=39 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "19344cf484e7d6f4",
@@ -502707,29 +502734,5 @@
   "pushed": false,
   "sh": 6631747838087464,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "62e89778992bfd16",
-  "ts": "2026-11-29T22:14:19+08:00",
-  "title": "约旦最高上诉法院维持对致命教堂袭击事件肇事者的死刑判决",
-  "title_zh": "",
-  "body": "约旦最高上诉法院维持对致命教堂袭击事件肇事者的死刑判决。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3dd27d75068a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1753003839073448386,
-  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
  }
 ]
