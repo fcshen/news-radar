@@ -1,5 +1,55 @@
 [
  {
+  "id": "ace8603f5d8a7305",
+  "ts": "2026-12-05T14:12:04+08:00",
+  "title": "巴基斯坦总理夏巴兹·谢里夫谴责分离主义武装分子对该国西南部一处采矿项目发动的袭击，并表示解救被扣押人员是当前最高优先事项",
+  "title_zh": "巴基斯坦总理谴责采矿项目袭击",
+  "body": "巴基斯坦总理夏巴兹·谢里夫谴责分离主义武装分子对该国西南部一处采矿项目发动的袭击，并表示解救被扣押人员是当前最高优先事项。",
+  "summary": "巴基斯坦总理谴责西南部采矿项目袭击，称解救被扣押人员为最高优先。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8127425.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "43dc3d15427e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8751632236500755669,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b6295cbc41833dc3",
+  "ts": "2026-12-05T14:11:42+08:00",
+  "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+  "title_zh": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+  "body": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么？答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究：研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。",
+  "summary": "DeepSeek V4.1-Flash采用Loop Transformer，降低全局KV缓存占用至1/36.8。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8318539.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "技术进步可能提升相关金融模型效率。",
+  "cluster_id": "328eecc20cd0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7850273758124680605,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2d366eb6d427ad51",
   "ts": "2026-12-05T14:11:21+08:00",
   "title": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么",
@@ -502546,55 +502596,5 @@
   "pushed": false,
   "sh": 15883817591826813505,
   "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d5d4d7a17fa01e7c",
-  "ts": "2026-11-29T09:45:43+08:00",
-  "title": "生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作",
-  "title_zh": "生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作",
-  "body": "11月24日至26日，生态环境部部长黄润秋赴山西省、陕西省调研生态环境保护工作。 严厉打击监测机构弄虚作假是规范环境监测行业秩序、提升监测数据质量的重要举措。黄润秋先后来到山西博枫检测技术有限公司、陕西国联质通环境检测技术有限公司、榆林市银盾机动车检测有限公司等检验检测机构，实地查看实验室采样记录、原始数据台账和样品分析检测报告，详细询问机构人员资质、数据质控以及开展问题自查和整改等情况。他指出，第三方监测机构是生态环境监测体系的重要组成部分，要强化法治意识，坚守法律底线和职业操守，依法依规开展监测，做到采样真实、分析规范、记录完整、报告可信。要进一步加强问题自查，扎实开展集中整改，实现问题清零见底，坚决杜绝未开展采样或实验分析直接出具监测报告、篡改仪器数据、伪造原始监测记录等弄虚作假行为。要加强行业自身管理，提升监测机构专业水平，推动监测行业规范运行。",
-  "summary": "生态环境部部长黄润秋调研山西、陕西环保工作，强调打击监测机构弄虚作假。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "环境监测行业规范或影响相关企业合规成本。",
-  "cluster_id": "ee1f2eaa7e46",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14680339338425473169,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e20d2e3fc20b9167",
-  "ts": "2026-11-29T09:44:50+08:00",
-  "title": "高管称一汽大众绝不造速成车",
-  "title_zh": "高管称一汽大众绝不造速成车",
-  "body": "“ID.AURA T6目前只是初战告捷，我们内部非常清醒。”一汽-大众（商务）副总经理、销售公司总经理王胜利在广州车展上对记者表示，如果到明年9月，T6的订单和交付仍能保持月销1万辆以上，才敢说这款车真正立住了。王胜利强调，一汽-大众绝不造“速成车”，但在全体系能力提升上一直在加速奔跑。ID.AURA T6是新平台打造的首款电动车，第二款纯电轿车ID.AURA L5也将推向市场。他还表示，T6和L5未来会尽快走向海外，未来大众“中国制造”的产品会有很多走向海外市场。“全球同步”是下一步的目标，目前很多新车型在研发阶段就同步考虑并推进海外法规认证。（第一财经）",
-  "summary": "一汽-大众副总经理王胜利表示，ID.AURA T6订单和交付保持月销1万辆以上才敢说立住，强调不造速成车。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinn8721254.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "一汽-大众电动车销量或影响相关产业链公司业绩。",
-  "cluster_id": "b5f11f84933b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 534420973573922816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
