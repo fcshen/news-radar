@@ -25,6 +25,30 @@
   "engine": "primary"
  },
  {
+  "id": "8dbe97bb66b6f39e",
+  "ts": "2026-12-05T08:46:16+08:00",
+  "title": "台积电(TSM.N)表示，其在亚利桑那州的正式投资额仍为2650亿美元",
+  "title_zh": "",
+  "body": "台积电(TSM.N)表示，其在亚利桑那州的正式投资额仍为2650亿美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f21eeaad5771",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7671309260260933751,
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=4"
+ },
+ {
   "id": "1b6f20fbe54af524",
   "ts": "2026-12-05T08:46:02+08:00",
   "title": "US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot",
@@ -186,16 +210,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "30dc686a2cb9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8697806177257123064,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "39dc6949ef37b542",
@@ -502399,30 +502425,5 @@
   "pushed": false,
   "sh": 722365019268626581,
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "16d6019867256475",
-  "ts": "2026-11-28T21:07:53+08:00",
-  "title": "福建首条直飞非洲客运航线在厦门开通",
-  "title_zh": "福建首条直飞非洲客运航线在厦门开通",
-  "body": "中新社厦门11月28日电 (吴冠标)厦门航空MF807航班28日从厦门高崎国际机场起飞，搭载200余名旅客飞往埃塞俄比亚首都亚的斯亚贝巴。这标志着福建首条直飞非洲的定期客运航线正式开通。",
-  "summary": "厦门航空开通厦门至亚的斯亚贝巴直飞航线。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739416.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能促进福建与非洲的贸易往来。",
-  "cluster_id": "c613f634bca4",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 6964009511236049696,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
