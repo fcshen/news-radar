@@ -1,5 +1,53 @@
 [
  {
+  "id": "6e89ba5a1b17dab0",
+  "ts": "2026-12-05T21:57:59+08:00",
+  "title": "也门胡塞武装发言人表示，该武装袭击了沙特阿拉伯法拉桑岛上的多个目标",
+  "title_zh": "",
+  "body": "也门胡塞武装发言人表示，该武装袭击了沙特阿拉伯法拉桑岛上的多个目标。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "01de628e6f77",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1397335590731994821,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "15f9c9fe5769901c",
+  "ts": "2026-12-05T21:57:50+08:00",
+  "title": "沙特联军：将在萨那地区发布疏散警告",
+  "title_zh": "",
+  "body": "沙特联军：将在萨那地区发布疏散警告。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4ee11283c70f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2540048329079106597,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "a01c5547ca49a415",
   "ts": "2026-12-05T21:52:30+08:00",
   "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -357,16 +405,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "加密货币市场波动可能影响相关ETF表现。",
   "cluster_id": "b36615388d2e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8063511676844273838,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502720,53 +502769,5 @@
   "sh": 9693588616551129192,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "c527a70704a4afdf",
-  "ts": "2026-11-30T00:00:00+08:00",
-  "title": "丰元股份(002805)：丰元股份：独立董事候选人声明与承诺(刘涛)",
-  "title_zh": "",
-  "body": "丰元股份(002805)：丰元股份：独立董事候选人声明与承诺(刘涛)",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/f4f5f66b-152b-4a92-bf98-bd562ce9fc6e.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7b40610aac03",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 9567239643203078468,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "885106d5278d6780",
-  "ts": "2026-11-30T00:00:00+08:00",
-  "title": "丰元股份(002805)：丰元股份：关于董事会换届选举的公告",
-  "title_zh": "",
-  "body": "丰元股份(002805)：丰元股份：关于董事会换届选举的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/e182ced8-8fb2-4c52-af3a-adb13d5c6c2e.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bc27700cfff1",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 14178643620763011400,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
