@@ -62,16 +62,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "英伟达高管变动可能影响公司股价及行业预期。",
   "cluster_id": "9529fa54e469",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7546108320299456522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "43f737c2c8f3090f",
+  "ts": "2026-12-05T08:08:14+08:00",
+  "title": "World’s biggest mining companies lose $617 billion in three months as copper joins the rout",
+  "title_zh": "全球最大矿业公司三个月内蒸发6170亿美元，铜价暴跌",
+  "body": "Tudor Jones and Druckenmiller were out of copper stocks before the fall. The miners themselves are still signing off on multibillion-dollar projects, even as three months of selling wipe $617 billion off the industry's 50 biggest names.",
+  "summary": "全球最大矿业公司三个月内市值蒸发6170亿美元，铜价暴跌。",
+  "url": "https://www.mining.com/worlds-biggest-mining-companies-lose-617-billion-in-three-months-as-copper-joins-the-rout/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.2,
+  "level": "L0",
+  "impact": "铜价下跌可能影响相关A股市值和期货合约价格。",
+  "cluster_id": "85c4ae2d8c4b",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 6189298555404763533,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502393,31 +502419,6 @@
   "pushed": false,
   "sh": 6490298592029043712,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a997a0b6368e391c",
-  "ts": "2026-11-28T17:12:58+08:00",
-  "title": "土耳其将重新开放26只被冻结的投资基金",
-  "title_zh": "土耳其将重新开放26只被冻结的投资基金",
-  "body": "土耳其资本市场委员会表示，在9月份因该国基金行业动荡而暂停交易的26只投资基金将重新开放。这些基金自9月17日起暂停申购和赎回，将于11月30日重新开放申购和赎回，可通过TEFAS基金平台及其他分销渠道进行。重新开放的包括Bulls Portfoy管理的九只基金，包括其股票基金、黄金基金和多元资产基金。由A1 Capital Portfoy和Pardus Portfoy管理的另外17只基金也将恢复交易。",
-  "summary": "土耳其26只投资基金自9月17日起暂停交易，将于11月30日重新开放。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahrca7336225.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "可能影响土耳其市场流动性及投资者情绪。",
-  "cluster_id": "c52e58c67b8a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12670757020703620617,
-  "reason": "tier=55 ent=1['土耳其'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
