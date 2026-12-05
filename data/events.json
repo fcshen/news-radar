@@ -1,5 +1,30 @@
 [
  {
+  "id": "a361dc88d4b490b2",
+  "ts": "2026-12-05T08:29:45+08:00",
+  "title": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
+  "title_zh": "本周末南方气温将大面积创新高 华北黄淮等地将现雨雪转换",
+  "body": "本周末（12月5日至6日），华北、黄淮等地部分地区将遭遇同期少见的强降雪和强降雨，冻雨、强对流等天气也将轮番来袭。同时，在显著偏强的副热带高压及暖湿气流的助推下，南方地区的暖热天气也将达到极致，极端性显著。之后，随着冷空气南下，南方多地将迎来断崖式降温，冷暖形势逆转。",
+  "summary": "本周末华北黄淮等地将出现强降雪降雨，南方气温创新高，随后南方降温。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响农业、能源、交通等行业，需关注相关板块动态。",
+  "cluster_id": "fe840bc2fced",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 165636831953973181,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "8ea740d04d52b8a6",
   "ts": "2026-12-05T08:28:56+08:00",
   "title": "全球最大白银ETF--iShares Silver Trust持仓较上日减少56.13吨，当前持仓量为15544.29吨",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "可能影响能源和航运板块，需关注相关公司动态。",
   "cluster_id": "540610fc872e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10814190411090650668,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -161,16 +187,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "中东地区紧张局势影响能源供应，可能影响相关期货价格。",
   "cluster_id": "d7e1bd1c27fc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6798412946849002274,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -423,6 +450,31 @@
   "pushed": false,
   "sh": 5787139131979515504,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "cc3b05ef9be1a8c8",
+  "ts": "2026-12-05T08:15:11+08:00",
+  "title": "US pilot rescued after F-16 fighter jet downed near Iran",
+  "title_zh": "美国飞行员在霍尔木兹海峡附近被救，特朗普确认事件发生",
+  "body": "Donald Trump confirmed incident near Strait of Hormuz but did not say if the plane had been shot down",
+  "summary": "美国飞行员在霍尔木兹海峡附近被救，特朗普确认事件发生，未明确是否被击落",
+  "url": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "36650afa394c",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 14342036082253511454,
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502374,55 +502426,6 @@
   "pushed": false,
   "sh": 4572808525414075795,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e6bd522f8db24d44",
-  "ts": "2026-11-28T20:17:21+08:00",
-  "title": "伊拉克库尔德斯坦民主党与库尔德斯坦爱国联盟同意通过对话解决分歧",
-  "title_zh": "",
-  "body": "伊拉克库尔德斯坦民主党与库尔德斯坦爱国联盟同意通过对话解决分歧。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7b59180b1fff",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4726258459131416042,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d5844d730a53973d",
-  "ts": "2026-11-28T20:17:18+08:00",
-  "title": "UK charity honouring WWII veteran to be disbanded after financial controversy",
-  "title_zh": "英国二战老兵慈善机构因财务争议申请解散",
-  "body": "A charity set up by the family of a British World War II veteran who raised tens of millions of pounds by walking laps of his garden during the coronavirus pandemic has applied to be disbanded, two years after the country’s charity watchdog found “repeated” financial misconduct. An application to have the charitable company created in honour of Captain Tom Moore removed appeared on Friday on the register of Companies House, the official UK government executive agency that maintains the public...",
-  "summary": "英国二战老兵家庭设立的慈善机构，因财务不当行为被申请解散。",
-  "url": "https://www.scmp.com/news/world/europe/article/3376142/uk-charity-honouring-wwii-veteran-be-disbanded-after-financial-controversy",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "0758b33dffb5",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 6602882395406145852,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
