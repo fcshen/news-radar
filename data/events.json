@@ -99,6 +99,31 @@
   "engine": "primary"
  },
  {
+  "id": "6b49308a7f29687d",
+  "ts": "2026-12-06T03:24:53+08:00",
+  "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
+  "title_zh": "美国通过枪决处决福特胡德枪手哈桑",
+  "body": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+  "summary": "美国军事法庭以枪决方式处决哈桑，为自1945年以来首次。",
+  "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "99934c1c2af4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14355353800041213014,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "db21b551ca466f47",
   "ts": "2026-12-06T03:17:13+08:00",
   "title": "伊朗革命卫队公共关系办公室通报称，发现并控制了一架美军“海盗”型水面无人机",
@@ -725,17 +750,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "afb6c5071e4d",
   "sources": [
    "Investing.com",
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 1259832383978691137,
-  "reason": "tier=55 ent=1['ustr'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['ustr'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502749,31 +502775,6 @@
   "pushed": false,
   "sh": 15044087840742898525,
   "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "15d515cb4d436995",
-  "ts": "2026-11-30T07:10:40+08:00",
-  "title": "节能降碳“开关”在供应商手里 企业工作重心从厂内转到链上",
-  "title_zh": "节能降碳“开关”在供应商手里 企业工作重心从厂内转到链上",
-  "body": "近期，多个省份2026年度绿色制造名单进入公示阶段，今年新增的“绿色供应链领航企业”名单位列其中。在申报推荐条件里，建立健全绿色采购管理制度，是企业一项重要考评指标。与此同时，在国内外政策引导、下游客户要求、绿色消费价值传导等多重因素影响下，越来越多上市公司把绿色采购嵌入日常经营。记者采访了解到，绿色采购落地，对企业供应链管理能力提出较高要求。供应商数据质量参差不齐、供应链体系繁杂，企业推进绿色采购，还需要破解数据核验、成本管控等难点，对企业的管理与决策能力形成考验。（中国证券报）",
-  "summary": "绿色制造名单公示，绿色供应链领航企业入选，企业需提升绿色采购管理能力。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3655628.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "绿色供应链或成企业竞争力新指标，关注相关产业链企业表现。",
-  "cluster_id": "d8961e827fe1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2387238900462611554,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
