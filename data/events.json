@@ -1,5 +1,55 @@
 [
  {
+  "id": "ac392b17f6532593",
+  "ts": "2026-12-05T08:49:47+08:00",
+  "title": "特朗普称美军F-16战机坠毁原因不明",
+  "title_zh": "特朗普称美军F-16战机坠毁原因不明",
+  "body": "金十数据12月5日讯，当地时间12月4日，美国总统特朗普就美军F-16战斗机坠毁一事表示，目前尚不清楚该战机是被击中还是自身出现故障，飞行员安然无恙。特朗普称，“我们还不知道具体发生了什么，不知道是被击中还是飞机出了问题”，但飞行员“状态很好，实际上非常好”。此外，特朗普在接受采访时还称，飞行员已经被接回。",
+  "summary": "美国总统特朗普表示美军F-16战机坠毁原因不明，飞行员无恙。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "军事动态可能影响军工板块表现。",
+  "cluster_id": "29c8c6a7c648",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3449577744259034440,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "45f658d2d8c77ecb",
+  "ts": "2026-12-05T08:46:40+08:00",
+  "title": "联合国粮农组织发起募资倡议应对厄尔尼诺冲击",
+  "title_zh": "联合国粮农组织发起募资倡议应对厄尔尼诺冲击",
+  "body": "【联合国粮农组织发起募资倡议应对厄尔尼诺冲击】当地时间4日，联合国粮食及农业组织在罗马发布《2027年全球应急响应和韧性建设募资倡议》，呼吁筹集29.9亿美元（约合人民币200亿元），帮助54个国家和地区的8000万人。",
+  "summary": "联合国粮农组织发布募资倡议，筹集资金应对厄尔尼诺冲击。",
+  "url": "https://finance.eastmoney.com/a/202612053948370098.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "可能影响农业相关板块表现。",
+  "cluster_id": "fa439d30a143",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17605246646652160656,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "22f2845769aa7cc8",
   "ts": "2026-12-05T08:46:33+08:00",
   "title": "江苏省碳达峰碳中和工作推进会议召开 强调扎实推动能源绿色转型",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "可能影响新能源、节能环保相关板块表现",
   "cluster_id": "044859d54147",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2317235536789885536,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -73,6 +124,56 @@
   "reason": "tier=80 ent=1['hormuz'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "f0b137d84420e62a",
+  "ts": "2026-12-05T08:45:42+08:00",
+  "title": "Avista chairman Scott Morris sells $680,000 in company stock",
+  "title_zh": "Avista董事长Scott Morris出售68万美元公司股票",
+  "body": "",
+  "summary": "Avista董事长Scott Morris出售价值68万美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/avista-chairman-scott-morris-sells-680000-in-company-stock-93CH-5068397",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cdd6e730a8cd",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10584322209193187378,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "a902458d67fafe71",
+  "ts": "2026-12-05T08:45:40+08:00",
+  "title": "Saba Capital buys $13,037 in Gabelli Healthcare & WellnessRx",
+  "title_zh": "Saba Capital买入13.037万股Gabelli Healthcare & WellnessRx",
+  "body": "",
+  "summary": "Saba Capital购买13.037万股Gabelli Healthcare & WellnessRx。",
+  "url": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-13037-in-gabelli-healthcare--wellnessrx-93CH-5068396",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ee7c1ab1e76c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1494823066729852732,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "a250f279f789684b",
@@ -509,17 +610,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3f40088ddd90",
   "sources": [
    "新浪财经7×24",
-   "中新网时政"
+   "中新网时政",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4719551440639027955,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "81e1a088de0c027a",
@@ -2467,16 +2569,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "364b3f622edd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3661063437224984,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "f175eb692b32764e",
@@ -502326,104 +502429,5 @@
   "pushed": false,
   "sh": 9791456612627179170,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
- },
- {
-  "id": "f75d32bede54830f",
-  "ts": "2026-11-28T21:13:05+08:00",
-  "title": "香港：吸引更多大湾区龙头企业在港设立企业财资中心",
-  "title_zh": "香港：吸引更多大湾区龙头企业在港设立企业财资中心",
-  "body": "11月28日，香港财经事务及库务局副局长陈浩濂在第八届粤港澳大湾区金融发展论坛上致辞时表示，香港资本市场正是大湾区科创与先进制造业企业接轨国际资本、实现全球化布局的最佳跳板。2025年香港首次公开招股IPO的集资总额排名全球第一。2026年前10个月，已有共121只新股在港上市，IPO总额约4039亿港元，按年上升超过八成，排名全球第二、亚洲第一。截至2026年10月底，在香港上市的广东省企业有超过350家，市值达超过66000亿港元。陈浩濂称，香港继续从制度与基建双管齐下推动新股市场发展：制度上，香港继续通过“科企专线”为内地科技企业提供一站式上市支援，今年已进一步优化“同股不同权”架构企业来港上市的规定，并将会修订特专科技公司上市制度以及精简招股章程披露要求；基建上，港交所正筹备推出现货市场“T+1”结算周期，进一步提升市场效率与竞争力。陈浩濂称，香港正致力于打造大湾区实体产业的“国际财资与供应链管理中心”。香港特区政府已完成检讨企业财资中心的税务宽减措施，并将于明年上半年提交修订条例草案，吸引更多大湾区龙头企业在港设立企业财资中心，统筹其全球资金调配与风险管理。（上证报）",
-  "summary": "香港资本市场助力大湾区企业接轨国际资本，2026年IPO总额亚洲第一，香港优化上市制度，推动市场发展。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzsv0419526.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能吸引内地企业赴港上市，影响相关行业ETF表现。",
-  "cluster_id": "cd1417ee263b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 903517190508888729,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5d298c5a8882843b",
-  "ts": "2026-11-28T21:12:56+08:00",
-  "title": "Bootleg alcohol poisonings in Iran see dozens dead and badly injured",
-  "title_zh": "伊朗假酒中毒事件致数十人死亡和严重受伤",
-  "body": "A spate of alcohol poisonings in Iran has led to deaths and serious injuries including blindness.",
-  "summary": "伊朗发生假酒中毒事件，造成数十人死亡和严重伤害。",
-  "url": "https://www.aljazeera.com/news/2026/11/28/bootleg-alcohol-poisonings-in-iran-see-dozens-dead-and-badly-injured?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "edeb62a8f685",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 11465999142273761131,
-  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c598b0cfe243f2f9",
-  "ts": "2026-11-28T21:12:38+08:00",
-  "title": "16 years after Sandy Hook school massacre, US court case targets assault weapons ban",
-  "title_zh": "美国法院案件针对攻击性武器禁令",
-  "body": "In a country of frequent ⁠mass shootings, the December 14, 2012, massacre at Sandy Hook Elementary School in Newtown, Connecticut, has stood out. A ⁠lone gunman fired 154 rounds in under five minutes, killing 20 first-grade schoolchildren, aged six and seven, and six adults. Connecticut lawmakers quickly responded to the deadliest junior school shooting in US history by extending the state’s ban on what it refers to as “assault weapons” to include the AR-15 and other semi-automatic rifles like...",
-  "summary": "2012年桑迪胡克小学枪击案后，美国一法院案件针对攻击性武器禁令。",
-  "url": "https://www.scmp.com/news/world/united-states-canada/article/3376146/16-years-after-sandy-hook-school-massacre-us-court-case-targets-assault-weapons-ban",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ced7c31daee8",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 5984898123603388780,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f4c46a6cec020380",
-  "ts": "2026-11-28T21:09:32+08:00",
-  "title": "欧盟准备对插电式混合动力汽车实施临时灵活性措施",
-  "title_zh": "",
-  "body": "欧盟准备对插电式混合动力汽车实施临时灵活性措施。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzsw7194013.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3f7193d8161d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 722365019268626581,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
