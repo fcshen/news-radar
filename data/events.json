@@ -1,5 +1,54 @@
 [
  {
+  "id": "7b67a7d7288d5f7c",
+  "ts": "2026-12-06T03:30:26+08:00",
+  "title": "Hezbollah vows to protest Lebanon govt 'indefinitely' as violence flares",
+  "title_zh": "真主党誓言无限期抗议黎巴嫩政府",
+  "body": "Hezbollah supporters hit the streets for a fifth day on Saturday after their chief Naim Qassem vowed the movement would keep up protests \"indefinitely\" against Lebanon's government, which is cracking down on the Iran-backed group. As Beirut saw fresh skirmishes, Prime Minister Nawaf Salam said more than 80 soldiers and security forces were hurt in clashes since Tuesday, when the government decided to refer a case involving seized explosives belonging to Hezbollah to a top judicial body.",
+  "summary": "真主党誓言无限期抗议黎巴嫩政府，政府打击伊朗支持的真主党，冲突导致士兵和安保人员受伤。",
+  "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-vows-protest-lebanon-govt-indefinitely-violence-flares",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "aad868c6ec56",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 55351967006211078,
+  "reason": "tier=80 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ed787bab1a7a015b",
+  "ts": "2026-12-06T03:29:32+08:00",
+  "title": "伊朗代理石油部长：我们减少了9%到10%的汽油消费",
+  "title_zh": "",
+  "body": "不久的将来，汽油供需失衡将得到解决。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3f7dcefc43a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10721738959040589462,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
   "id": "c2c34901a010b438",
   "ts": "2026-12-06T03:26:21+08:00",
   "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -651,16 +700,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "afb6c5071e4d",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 1259832383978691137,
-  "reason": "tier=55 ent=1['ustr'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['ustr'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502725,56 +502775,5 @@
   "sh": 9609886581418856651,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
- },
- {
-  "id": "7226ba13e13377db",
-  "ts": "2026-11-30T07:09:45+08:00",
-  "title": "券业并购提速 地域资源整合主线突出",
-  "title_zh": "券业并购提速 地域资源整合主线突出",
-  "body": "11月下旬以来，多个证券行业并购重组案例迎来关键推进节点。东方证券收购上海证券100%股权于日前完成标的资产过户，上海证券正式成为其全资子公司；东吴证券收购东海证券83.68%股份也获上交所并购重组审核委员会审议通过。近年来，券业并购重组持续推进，以国泰海通、中金“三合一”为代表的头部机构整合，以及依照地域分布推进的区域整合逐渐成为两条清晰的行业主线。在业内人士看来，券商并购重组已从规模扩张转向追求功能协同，整合质量与协同兑现正在成为检验每一单并购成败的核心变量。（经济参考报）",
-  "summary": "东方证券收购上海证券，东吴证券收购东海证券股份获通过，券业并购重组持续推进。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3315950.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "券业并购可能影响市场结构和竞争格局。",
-  "cluster_id": "fe2fcb3e0dfb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1111044656579893965,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "979c5f412c9d1722",
-  "ts": "2026-11-30T07:09:43+08:00",
-  "title": "申万宏源：油价周期性涨价压力缓解 中长期底部仍有抬升",
-  "title_zh": "申万宏源：油价周期性涨价压力缓解 中长期底部仍有抬升",
-  "body": "申万宏源发布研报称，成品油库存达到历史低位后，目前原油价格本质上是对成品油价格的回归。近两季看通航与停产退出节奏，决定近端实货溢价回吐速度；2027年看斜率，海湾复产叠加非OPEC增产推动供需转松，价格中枢逐季下移；中长期看底部，剩余产能与战略储备两端缓冲均薄，中枢抬升至75美元/桶。价格预期方面，该行维持2026年四季度布伦特中枢90美元/桶，2027年逐季下行，中长期中枢75美元/桶。该水平高于2025年平均水平，即价格中枢较冲突前系统性抬升，难以回落至冲突前水平。柴油裂解回落至常态以下、期限结构由倒挂转为正价差、馏分油库存底部稳定上行，可作为中枢下移的三大验证指标。",
-  "summary": "申万宏源研报指出，原油价格回归成品油价格，预计2027年供需转松，价格中枢逐季下移。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3315929.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 75.2,
-  "level": "L2",
-  "impact": "油价变动可能影响能源相关股票和期货价格。",
-  "cluster_id": "e3f720f0220b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 8216764150388741429,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
  }
 ]
