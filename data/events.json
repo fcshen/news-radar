@@ -1,5 +1,80 @@
 [
  {
+  "id": "3d49ad720900c01d",
+  "ts": "2026-12-05T09:20:23+08:00",
+  "title": "我国非化石能源加快增长，正逐步成为能源供应主体",
+  "title_zh": "我国非化石能源加快增长，正逐步成为能源供应主体",
+  "body": "到2035年，煤炭、油气、非化石能源将形成“三足鼎立”格局；到2060年，终端电气化率提升到62%，电力成为终端用能的主要形态。（央视新闻）",
+  "summary": "我国非化石能源增长加速，预计2035年与煤炭、油气三足鼎立，2060年电力成终端用能主要形态。",
+  "url": "https://wallstreetcn.com/livenews/3210945",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "能源结构调整或影响相关行业投资。",
+  "cluster_id": "b6b2409c447e",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13183558169102224447,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5e1d8290023f35b9",
+  "ts": "2026-12-05T09:19:56+08:00",
+  "title": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
+  "title_zh": "AI、量子计算发展速度超预期 渣打将2027至2030年比特币价格预期砍半",
+  "body": "渣打银行下调2027至2030年比特币价格预期，称AI与量子计算带来持仓风险 渣打银行将其2027年至2030年的比特币价格预测下调一半，理由是人工智能与量子计算的发展速度超出预期，会对比特币持仓构成风险。 该行数字资产研究全球主管杰弗里·肯德里克在周五的一份报告中表示，目前预计比特币今年年底价格为60000美元，此前预期为100000美元。2027、2028、2029、2030年的修正后年终目标价分别为100000美元、150000美元、200000美元、250000美元，均为原先预测值的一半。 本次下调之际，受加密安全风险警示再度发酵影响，比特币价格从约60000美元跌至50000美元下方。美国国家安全局周三敦促国家安全系统运营方加快切换至后量子密码体系。 肯德里克称，市场的担忧大多源于对人工智能和量子计算实际风险范围的误解。 肯德里克表示：人工智能与量子相关风险威胁的是老式比特币钱包，而非区块链本身。",
+  "summary": "渣打银行下调2027-2030年比特币价格预期，称AI与量子计算风险。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwav4788209.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "数字货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "9f96e3533eb8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3391967204311455777,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ec46086e03ede7fa",
+  "ts": "2026-12-05T09:18:51+08:00",
+  "title": "美国非农新增就业意外负增长，12月美联储还能顺利加息吗",
+  "title_zh": "",
+  "body": "一图读懂11月美国非农就业报告",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 98.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "1ee1a474d883",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 12014001383619305178,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "57f64c1a9a1d15f3",
   "ts": "2026-12-05T09:16:32+08:00",
   "title": "当地时间12月4日，法国和英国在巴黎联合举办会议，商讨进一步打击俄罗斯“影子舰队”的措施，乌克兰、波兰、西班牙等约40个",
@@ -88,16 +163,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3a59b89d1f82",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10885459805538319165,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -1666,16 +1742,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "军工业相关股票可能受关注",
   "cluster_id": "ac46d834846a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5340388641512701681,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502371,79 +502448,5 @@
   "pushed": false,
   "sh": 9677956105732451400,
   "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "37398b819224e8d0",
-  "ts": "2026-11-28T22:00:01+08:00",
-  "title": "AI data center boom strains construction labor across the U.S.",
-  "title_zh": "美国AI数据中心建设热潮影响建筑劳动力",
-  "body": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-  "summary": "CNBC探访德克萨斯州阿比林，探讨AI数据中心建设对当地经济的正面和负面影响。",
-  "url": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "数据中心建设或影响相关产业链公司业绩。",
-  "cluster_id": "7b7ed7acc6d2",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 14796378804422267073,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "524ad213e38f1003",
-  "ts": "2026-11-28T21:59:04+08:00",
-  "title": "Taiwan elections: KMT loses 25-year hold on Hsinchu tech hub in magistrate vote",
-  "title_zh": "台湾选举：国民党失去新竹科技重镇",
-  "body": "Kuomintang candidate Hsu Hsin-ying lost the Hsinchu county magistrate election on Saturday, failing to retain the main opposition party’s administrative helm against Cheng Chao-fang, the challenger from Taiwan’s ruling Democratic Progressive Party. The KMT had maintained continuous leadership in Hsinchu county since 2001, losing the stronghold of the northern hi-tech hub area, just 30 minutes by high-speed rail from Taipei. The Hsinchu Science Park is home to around 600 tech firms in the...",
-  "summary": "国民党候选人徐欣莹在新竹县县长选举中败给民进党候选人郑昭平，结束自2001年起对新竹县的连续领导。",
-  "url": "https://www.scmp.com/news/china/politics/article/3376147/taiwan-elections-kmt-loses-25-year-hold-hsinchu-tech-hub-magistrate-vote",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 61.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "fd4ae8f4f4ae",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 2046131802970935008,
-  "reason": "tier=80 ent=1['taiwan'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ce9523e03914dc3",
-  "ts": "2026-11-28T21:58:58+08:00",
-  "title": "沙特阿拉伯发布吉赞地区潜在危险警报",
-  "title_zh": "",
-  "body": "沙特阿拉伯发布吉赞地区潜在危险警报。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzsw7219494.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c9ba305667b7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11630406731905465418,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
