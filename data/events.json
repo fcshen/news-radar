@@ -1,5 +1,30 @@
 [
  {
+  "id": "624953e2753d848a",
+  "ts": "2026-12-05T10:55:50+08:00",
+  "title": "英伟达CEO黄仁勋称 白宫曾向他索要宴会厅项目的捐赠",
+  "title_zh": "英伟达CEO黄仁勋称 白宫曾向他索要宴会厅项目的捐赠",
+  "body": "金十数据12月5日讯，据CNBC，黄仁勋在一次闭门听证会上表示，白宫曾就为白宫宴会厅项目提供捐赠一事，与英伟达(NVDA.O)方面取得了联系。他提到，特朗普政府并未提出具体的捐赠金额，而是“列举了其他人曾采取的捐赠方式供参考”。黄仁勋表示，2500万美元的捐赠金额是由英伟达董事会决定的。他说：“白宫是美国的象征，也是我们的国家中枢。能够为翻新白宫贡献一份力量，造福后代，我深感荣幸。”",
+  "summary": "英伟达CEO黄仁勋透露白宫曾联系其捐赠宴会厅项目，捐赠金额由董事会决定。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "可能影响英伟达企业形象及投资者情绪。",
+  "cluster_id": "8721233cc1d3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9742645873315660103,
+  "reason": "tier=55 ent=2['英伟达', '白宫'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c73d96b8c0b7683c",
   "ts": "2026-12-05T10:54:23+08:00",
   "title": "钟南山称声音形象被AI复刻，呼吁重视AI伪造风险",
@@ -88,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能促进中捷经贸合作，影响相关行业投资。",
   "cluster_id": "8f5b07eb7523",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6415510555485639592,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502468,31 +502494,5 @@
   "pushed": false,
   "sh": 10510939006272579952,
   "reason": "tier=55 ent=4['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "ec86df45a3e6c6ac",
-  "ts": "2026-11-29T01:37:52+08:00",
-  "title": "特朗普家族支持的World Liberty金融产品隔夜暴跌约50%",
-  "title_zh": "特朗普家族支持World Liberty金融产品隔夜暴跌约50%（World Liberty Financial）",
-  "body": "金十数据11月29日讯，由特朗普家族支持的World Liberty Financial旗下金融产品隔夜价值缩水约50%，凸显了与政治人物存在关联的资产项目所面临的剧烈价格波动风险。该产品自2025年9月开始交易以来，累计跌幅已超过90%。周六上午，其价格约为0.018美元，低于前一日的0.039美元。从周五晚间持续至周六凌晨的抛售潮，成为特朗普关联资产遭遇的最剧烈单日跌幅之一。与此同时，外界对特朗普家族日益深入参与相关金融资产领域的关注也在升温。路透社6月曾报道称，与特朗普有关联的相关项目已为特朗普家族创造数十亿美元收益，而许多外部投资者却遭受了巨额损失。",
-  "summary": "World Liberty Financial产品隔夜暴跌约50%，累计跌幅超90%，外界关注特朗普家族金融资产。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "可能引发投资者对政治关联金融产品的风险担忧。",
-  "cluster_id": "eddc4288dc7e",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3051559481099770828,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
