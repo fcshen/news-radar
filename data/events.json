@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能提升行业反诈能力，间接影响相关企业业绩。",
   "cluster_id": "0c37097b0ccc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 739393110307431524,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -96,6 +97,31 @@
   "pushed": false,
   "sh": 9333904883322128906,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "31656535dc3d4e1d",
+  "ts": "2026-12-05T17:32:50+08:00",
+  "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
+  "title_zh": "币安推出1000万美元计划应对AI加密威胁",
+  "body": "",
+  "summary": "币安启动1000万美元计划，旨在帮助加密货币应对AI加密威胁。",
+  "url": "https://www.channelnewsasia.com/business/binance-launches-10-million-program-help-crypto-prepare-ai-driven-encryption-threats-6606686",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "加密货币相关ETF可能受关注。",
+  "cluster_id": "50cc1fba73b2",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 713539615753144325,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -502649,31 +502675,6 @@
   "pushed": false,
   "sh": 11504640968633088877,
   "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ad6fd58dad3dcf27",
-  "ts": "2026-11-29T16:20:17+08:00",
-  "title": "塞内加尔总统：塞中合作助力改善农村供水条件",
-  "title_zh": "塞内加尔总统：塞中合作助力改善农村供水条件",
-  "body": "法耶在坦巴昆达大区昆彭图姆市举行的仪式上致辞说，感谢中地海外集团等合作伙伴为塞内加尔发展提供支持，这是“塞内加尔与中国成功合作的成果”。（环球网）",
-  "summary": "塞内加尔总统感谢中地海外集团等合作伙伴支持塞内加尔发展。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "30a14876f53c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3884343886911497954,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
