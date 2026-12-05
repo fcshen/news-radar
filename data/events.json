@@ -1,5 +1,30 @@
 [
  {
+  "id": "f1a414baf965a720",
+  "ts": "2026-12-06T05:16:55+08:00",
+  "title": "以军总参谋长立场转变，支持条件有利时美以联合打击伊朗",
+  "title_zh": "以军总参谋长立场转变，支持条件有利时美以联合打击伊朗",
+  "body": "以军总参谋长埃亚尔·扎米尔已改变对重启对伊朗军事行动的立场，目前支持在作战条件有利的情况下实施美以联合打击。扎米尔认为以色列敏感的政治局势不应再决定军事行动的时机。他的支持仍以美国参与为前提。以色列高级安全官员已形成共识，军事情报局局长什洛米·宾德尔、摩萨德局长罗曼·戈夫曼和空军司令奥梅尔·蒂什勒也支持联合打击。消息人士称，扎米尔曾在以色列选举前提出担忧，认为拟议的军事行动可能在政治敏感时期引发与伊朗的对峙。",
+  "summary": "以军总参谋长扎米尔支持在有利条件下美以联合打击伊朗，以色列高级安全官员达成共识。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccqnx7957194.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "中东地区紧张局势可能影响能源市场。",
+  "cluster_id": "818363012a30",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3042744936186719185,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "48c51dd11edd22db",
   "ts": "2026-12-06T05:13:14+08:00",
   "title": "SpaceX：猎鹰9号一级火箭已在无人回收船上着陆",
@@ -169,6 +194,31 @@
   "pushed": false,
   "sh": 5946427747983437947,
   "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "1df1d2ecbd284d6e",
+  "ts": "2026-12-06T04:52:02+08:00",
+  "title": "Man United fans block team bus, delaying Coventry match",
+  "title_zh": "曼联球迷阻拦球队大巴，推迟对阵科文特里比赛",
+  "body": "Man United fans blocked the team’s bus from leaving the training ground, delaying their match against Coventry City.",
+  "summary": "曼联球迷阻拦球队大巴，导致对阵科文特里比赛推迟。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/man-united-fans-block-team-bus-delaying-coventry-match?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "12a0237230e8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1789392906867845591,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502735,54 +502785,5 @@
   "pushed": false,
   "sh": 12076934710188971937,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "708d5389f3f0945d",
-  "ts": "2026-11-30T07:50:04+08:00",
-  "title": "日本10月零售销售年率 3.6%，预期2.7%，前值由2.30%修正为2.40%",
-  "title_zh": "",
-  "body": "日本10月零售销售年率 3.6%，预期2.7%，前值由2.30%修正为2.40%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "355831fbf8a2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5052971348998753599,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=4"
- },
- {
-  "id": "67ec43d58ad25b43",
-  "ts": "2026-11-30T07:49:40+08:00",
-  "title": "传RSA2048加密算法或已被AI攻破？马斯克：有听说过",
-  "title_zh": "传RSA2048加密算法或已被AI攻破？马斯克：有听说过",
-  "body": "金十数据11月30日讯，针对“有一家前沿AI实验室攻破了RSA-2048”的传闻，马斯克回复称，其从好几个人那里听说过这件事，但并未提供更多细节。RSA-2048（2048位密钥长度的RSA）目前仍在公钥密码学和电子商务相关场景中被广泛使用，是实际部署中最常见的RSA密钥长度之一。另据卫报28日报道，理论计算机科学家斯科特·阿伦森表示，从多个可靠渠道获悉的“确凿传闻”显示，主流前沿AI实验室手中很可能已握有密码学领域的重大成果。此外，Anthropic软件工程师SteveWeis当地时间周日发布一个网址，该网站介绍，其成立目的是审查密码分析领域的重大进展，并协助应对相关事件。网页挂出了一份由21位顶级密码学领域学者组成的名单，网站的声明还挂着一行字：即将发布的声明。舆论走向恐慌后，Weis发文澄清称，这是一个独立的密码学审查组织，不是Anthropic的附属机构。自己转发纯粹是因为认同他们的目标，绝没有故意释放模糊暗示的意思。",
-  "summary": "马斯克表示听说过AI攻破RSA-2048的传闻，RSA-2048在密码学和电子商务中广泛使用。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能影响网络安全和加密技术行业，间接影响相关企业股价。",
-  "cluster_id": "403e75d38205",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5128082816779736734,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
