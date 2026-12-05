@@ -1,5 +1,54 @@
 [
  {
+  "id": "2d366eb6d427ad51",
+  "ts": "2026-12-05T14:11:21+08:00",
+  "title": "把DeepSeek V4.1-Flash爆改成最近大火的Loop Transformer，会发生什么",
+  "title_zh": "把DeepSeek V4.1-Flash爆改成Loop Transformer，会发生什么",
+  "body": "答案是：同样循环8轮，每个token的全局KV占用，只有此前的1/36.8！ 这一结果，就来自加州大学圣迭戈分校、清华大学和南京大学等机构的最新研究： 研究中，团队在DeepSeek V4.1-Flash的架构上，把编码器里的18层圈成一个循环块，用同一组权重连续跑了8轮。 这样一来，不仅每个Token的全局KV缓存占用降到了传统方案的1/36.8，还让同一台机器的并发承载能力大幅提升。（量子位）",
+  "summary": "DeepSeek V4.1-Flash架构升级，采用Loop Transformer，降低全局KV缓存占用至1/36.8。",
+  "url": "https://wallstreetcn.com/livenews/3210979",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5311f4099836",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6268802318447928489,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b50ea6ff1a99c2cd",
+  "ts": "2026-12-05T14:10:57+08:00",
+  "title": "美国地质调查局消息，南东太平洋海隆发生6.1级地震",
+  "title_zh": "",
+  "body": "美国地质调查局消息，南东太平洋海隆发生6.1级地震。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8126914.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f2b6888f9cee",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16063257642295957833,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "3b7e94c2b92b72fc",
   "ts": "2026-12-05T14:09:49+08:00",
   "title": "“易中天”本周失血近200亿元",
@@ -640,16 +689,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响区域政治稳定性，间接影响相关投资情绪。",
   "cluster_id": "410c7ee06299",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11603529950869596716,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502545,56 +502595,6 @@
   "pushed": false,
   "sh": 534420973573922816,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0c84115b294f4995",
-  "ts": "2026-11-29T09:42:37+08:00",
-  "title": "山西省政府与中国移动举行工作会谈 唐登杰卢东亮会见陈忠岳一行",
-  "title_zh": "山西省政府与中国移动举行工作会谈 唐登杰卢东亮会见陈忠岳一行",
-  "body": "11月27日，山西省委书记唐登杰，省委副书记、省长卢东亮在太原会见了中国移动通信集团有限公司党组书记、董事长陈忠岳一行，就加快推动新一代通信网建设、深化数字经济领域合作等进行深入交流。卢东亮主持省政府与中国移动的工作会谈。副省长徐朝锋，中国移动党组副书记、董事牟相军参加。（山西日报）",
-  "summary": "山西省政府与中国移动就新一代通信网建设、数字经济合作进行会谈。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能推动相关通信设备、网络建设类公司股价表现。",
-  "cluster_id": "5bd0e3522f01",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15939728782115473437,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bafd0f07ec67feb0",
-  "ts": "2026-11-29T09:42:18+08:00",
-  "title": "美媒：美军引爆近5吨含铅爆炸物引发多方担忧，美环保署公布初步检测结果",
-  "title_zh": "美媒：美军引爆含铅爆炸物 环保署公布初步结果",
-  "body": "据美国有线电视新闻网（CNN）报道，美国陆军25日上午在艾奥瓦州东南部米德尔敦一家弹药厂内引爆近5吨用于制造起爆药的叠氮化铅，引发多方担忧。美国环境保护署28日凌晨宣布，对现场周边区域开展的首批初步检测结果显示，公共供水系统中未发现铅含量升高。(环球网)",
-  "summary": "美军引爆近5吨含铅爆炸物，环保署初步检测供水系统未现铅含量升高。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinh6755279.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2e930b014d33",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4861737123443457952,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
