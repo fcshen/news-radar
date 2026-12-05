@@ -1,5 +1,53 @@
 [
  {
+  "id": "bd77f375d98604c4",
+  "ts": "2026-12-05T13:29:52+08:00",
+  "title": "Transnet：Transnet港口码头周五在其集装箱码头的一个操作系统中检测到恶意软件",
+  "title_zh": "",
+  "body": "网络威胁发生后，没有数据受到影响，德班门户码头未受影响。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4687051.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ae141f86c9c8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17098976796305570408,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5b37385855f0734f",
+  "ts": "2026-12-05T13:29:42+08:00",
+  "title": "南非运输网络公司：遭遇网络威胁后未发生数据泄露，德班门户码头未受影响",
+  "title_zh": "",
+  "body": "南非运输网络公司：遭遇网络威胁后未发生数据泄露，德班门户码头未受影响。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "86f94199f867",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5607300131388412731,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "5dcfbc55c2810697",
   "ts": "2026-12-05T13:27:56+08:00",
   "title": "盖茨基金会设立首尔办公室",
@@ -262,17 +310,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fe62c6f87ac0",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7334182895622611230,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "956bd0deaf406130",
@@ -502537,56 +502586,6 @@
   "pushed": false,
   "sh": 15892722375647145776,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "3e07e90af39e5739",
-  "ts": "2026-11-29T08:05:09+08:00",
-  "title": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
-  "title_zh": "AI或已在密码学领域取得重大突破 专家警告全球安全风险",
-  "body": "多位顶尖专家认为，前沿人工智能（AI）公司可能已经在密码学领域取得尚未公开的重大突破，而这些突破最快可能在几个月内动摇银行和政府机构的安全基石。著名理论计算机科学家斯科特·阿伦森（Scott Aaronson）对媒体透露，有“得到多方可靠消息佐证的传闻”称，强大的AI模型已在一些存在数十年、涉及全球秘密信息加密方式的数学难题上取得突破性进展。",
-  "summary": "AI公司可能在密码学领域取得突破，专家警告安全风险。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能影响金融信息安全，需关注相关行业动态。",
-  "cluster_id": "f05fe1ebdfb2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3541384831816033809,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e62cd26427cabe0d",
-  "ts": "2026-11-29T08:01:10+08:00",
-  "title": "江苏为公共数据供给划“硬杠杠”：不得在授权运营和开放机制外向市场提供公共数据",
-  "title_zh": "江苏为公共数据供给划“硬杠杠”：不得在授权运营和开放机制外向市场提供公共数据",
-  "body": "从省数据局了解到，《江苏省公共数据资源开发利用责任制规定（试行）》（以下简称《规定》）近期已正式印发，自2027年1月1日起施行，有效期至2028年12月31日，实行公共数据资源开发利用责任制。《规定》统筹数据发展和安全，实行“有业务必有数据、有数据必供开发”。没有法律、行政法规以及国务院决定明确规定的，不得拒绝共享；不得擅自终止或者变更已供给的公共数据，不得擅自通过增设条件等方式阻碍、影响开发利用；不得在授权运营和开放机制外向市场提供公共数据。相关单位和个人在公共数据资源开发利用工作过程中泄露、出售或非法向他人提供知悉的个人隐私、个人信息、商业秘密、保密商务信息的，或玩忽职守、滥用职权、徇私舞弊的，将依法给予处分；涉嫌犯罪的，移送司法机关依法追究刑事责任。",
-  "summary": "江苏发布《规定》，要求公共数据不得在授权外向市场提供，违规将受处分。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakcei0042219.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "可能影响数据相关企业业务合规性，需关注政策对数据服务行业的影响。",
-  "cluster_id": "e859437ff78d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 985592912952910105,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
