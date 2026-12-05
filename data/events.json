@@ -1,5 +1,30 @@
 [
  {
+  "id": "0f915e8f24485837",
+  "ts": "2026-12-05T17:24:35+08:00",
+  "title": "印度航运部长表示，一艘悬挂印度国旗的原油油轮在阿联酋富查伊拉锚地遭到不明抛射物袭击，印度航运部长表示",
+  "title_zh": "印度航运部长：印度国旗油轮在阿联酋遭袭",
+  "body": "，油轮上所有33名印度籍船员均安全无恙，无人受伤。印度当局正在密切关注事态发展，并与船舶管理公司保持联系。",
+  "summary": "印度国旗油轮在阿联酋遭不明抛射物袭击，33名印度籍船员无恙。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 49.5,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e5d8033e4fe7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18195444071799880015,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=22 sev=8 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "c7527e3310780b7c",
   "ts": "2026-12-05T17:22:26+08:00",
   "title": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "地缘政治紧张，或影响相关军工股表现。",
   "cluster_id": "d9c00180bf1d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9408629250256953344,
-  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -391,16 +417,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "463cb7c320d8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9371437016579834662,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502644,31 +502671,6 @@
   "pushed": false,
   "sh": 4890927075547810369,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e4972b4cb93a96f2",
-  "ts": "2026-11-29T16:01:46+08:00",
-  "title": "Spain votes in snap election dominated by housing and immigration issues",
-  "title_zh": "西班牙举行住房与移民问题主导的紧急选举",
-  "body": "Polls open in high-stakes general election that could bring the far right into the national government.",
-  "summary": "西班牙举行紧急选举，关注住房与移民议题。",
-  "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "84e9c8839675",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 10947640307864997063,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
