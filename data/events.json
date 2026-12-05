@@ -1,5 +1,30 @@
 [
  {
+  "id": "252d441491053b45",
+  "ts": "2026-12-05T09:48:09+08:00",
+  "title": "亚马逊将Trainium3 UltraServer性能提升至多1.8倍",
+  "title_zh": "亚马逊将Trainium3 UltraServer性能提升至多1.8倍",
+  "body": "据SemiAnalysis，不到10天，亚马逊将Trainium3 UltraServer的性能提升至多1.8倍，得益于面向外部客户采用的宽专家并行（EP）方案，其每美元性能现已优于GB300 NVL72、B300和MI355。",
+  "summary": "亚马逊Trainium3 UltraServer性能提升至多1.8倍，采用宽专家并行方案。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1766768.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "云计算设备供应商股价可能受影响。",
+  "cluster_id": "30b3615dd39b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13970907367816071953,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "bc5b62fbe99f72cc",
   "ts": "2026-12-05T09:46:24+08:00",
   "title": "谈及对科技公司的监管 加州州长纽森：我昨晚真的要崩溃 只想让孩子放下那该死的手机",
@@ -4485,16 +4510,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "0a16c5203e24",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "The Block"
   ],
   "pushed": false,
   "sh": 4952103734388369941,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502438,31 +502464,6 @@
   "pushed": false,
   "sh": 14229706964602664329,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "edc1c55774893d89",
-  "ts": "2026-11-28T22:34:57+08:00",
-  "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-  "title_zh": "尼古拉斯·尤德与教育部对抗获胜，恢复学生贷款豁免信用",
-  "body": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-  "summary": "尼古拉斯·尤德在教育部削减其PSLF计数后，通过记录付款并寻求议员帮助，成功恢复信用。",
-  "url": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bae644ff5be9",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 8003189758313194996,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
