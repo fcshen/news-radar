@@ -336,16 +336,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 19.8,
+  "score": 21.5,
   "level": "L0",
   "impact": "分析师评选变动可能影响市场对分析师评价的参考。",
   "cluster_id": "71e2be0f104f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12873852106566199083,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -763,17 +764,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f5e29dd34d29",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9997779684507379362,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "39f15e93a42493a4",
