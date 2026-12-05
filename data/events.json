@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0e90edf5ee2d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5444163403674210382,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "cfba41090d3874a6",
@@ -520,6 +521,31 @@
   "pushed": false,
   "sh": 10079245711005546871,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3e9f7fda94db80b3",
+  "ts": "2026-12-05T16:01:58+08:00",
+  "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+  "title_zh": "冈比亚总统选举，现任总统巴罗领先",
+  "body": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
+  "summary": "冈比亚总统选举，现任总统巴罗领先民调。",
+  "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "105b6aae727b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 325436518264679634,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502626,29 +502652,5 @@
   "sh": 2315358651578729358,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "5bc123c4990c8341",
-  "ts": "2026-11-29T13:49:13+08:00",
-  "title": "萨博公司：乌克兰价值4.5亿欧元的订单将于2027年交付",
-  "title_zh": "",
-  "body": "萨博公司：乌克兰价值4.5亿欧元的订单将于2027年交付。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakpup3876832.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "09fc8d9afac3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14292872900990044013,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
