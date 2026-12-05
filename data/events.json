@@ -1,5 +1,29 @@
 [
  {
+  "id": "42d5095d3c13d187",
+  "ts": "2026-12-05T15:34:56+08:00",
+  "title": "据伊朗国家媒体：伊朗革命卫队海军称其夜间俘获了一艘美国无人艇",
+  "title_zh": "",
+  "body": "据伊朗国家媒体：伊朗革命卫队海军称其夜间俘获了一艘美国无人艇。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e2d30433c2f0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3814782632626157313,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "86138cbbb705bfcd",
   "ts": "2026-12-05T15:34:01+08:00",
   "title": "鸿海：仍需密切关注全球政治和经济环境波动的影响",
@@ -186,16 +210,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bc9603c4dfb9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9608424389322371697,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "9c295df0517ef03a",
@@ -502604,31 +502629,6 @@
   "pushed": false,
   "sh": 6109731474747902702,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "981218ad91723155",
-  "ts": "2026-11-29T12:00:19+08:00",
-  "title": "Hong Kong to use AI to bolster cyber defences amid wave of hacking incidents",
-  "title_zh": "香港将利用AI加强网络安全防御",
-  "body": "Hong Kong authorities will review the cybersecurity of major infrastructure facilities using artificial intelligence following a series of hacking incidents in the city over the past few months. Secretary for Security Chris Tang Ping-keung said the critical infrastructure security office and the force’s cyber security and technology crime bureau were stepping up risk-prevention efforts, including using AI to scan for and eliminate system loopholes. “We have noticed a rise in data leaks over the...",
-  "summary": "香港政府将利用AI审查关键基础设施网络安全，应对近期黑客攻击。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376163/hong-kong-use-ai-bolster-cyber-defences-amid-wave-hacking-incidents",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "可能影响网络安全板块表现",
-  "cluster_id": "e4f85b3892b4",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1887787112228716569,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
