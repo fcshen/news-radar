@@ -1,5 +1,102 @@
 [
  {
+  "id": "da21eb4f2e8d07d1",
+  "ts": "2026-12-05T08:56:25+08:00",
+  "title": "黄仁勋称，他的妻子并不知道他的婚外情",
+  "title_zh": "",
+  "body": "黄仁勋称，他的妻子并不知道他的婚外情。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3210929",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2b068bda19fb",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2260969898553560905,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "4a232dca420e6a28",
+  "ts": "2026-12-05T08:55:34+08:00",
+  "title": "特朗普：我们不需要加拿大的木材、石油和汽车",
+  "title_zh": "",
+  "body": "特朗普：我们不需要加拿大的木材、石油和汽车。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwcm1727320.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "be475d06b92d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13442947246519432481,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "9941b30d23d62324",
+  "ts": "2026-12-05T08:54:52+08:00",
+  "title": "特朗普：收回边境是我们收回本半球、坦率地说，也是收回我们国家的第一步——因为如果我没有当选，我们的国家就完了",
+  "title_zh": "特朗普：收回边境是我们收回本半球、坦率地说，也是收回我们国家的第一步——因为如果我没有当选，我们的国家就完了",
+  "body": "特朗普：收回边境是我们收回本半球、坦率地说，也是收回我们国家的第一步——因为如果我没有当选，我们的国家就完了。",
+  "summary": "特朗普强调边境安全是国家复兴的关键。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazwca5003559.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2eaf0daa65f0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3035112601987411661,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "2868150657d21465",
+  "ts": "2026-12-05T08:54:33+08:00",
+  "title": "美国总统特朗普：（谈委内瑞拉）拜登的外交官们开了一场持续两小时的会议，结果却什么也没谈成",
+  "title_zh": "",
+  "body": "我们打了一场持续48分钟的战争，然后就接管了那个国家。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d4ca13f28d12",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18147258876581697866,
+  "reason": "tier=55 ent=3['委内瑞拉', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "de0c143d44948d43",
   "ts": "2026-12-05T08:53:34+08:00",
   "title": "美国总统特朗普谈委内瑞拉：650亿桶石油属于美国，因为我们接管了委内瑞拉",
@@ -111,16 +208,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "军事动态可能影响军工板块表现。",
   "cluster_id": "29c8c6a7c648",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3449577744259034440,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -216,11 +314,12 @@
   "impact": "",
   "cluster_id": "5267e2de089f",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": true,
   "sh": 10371130065871969486,
-  "reason": "tier=80 ent=1['hormuz'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=80 ent=1['hormuz'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -502327,105 +502426,6 @@
   "pushed": false,
   "sh": 14331561621957381762,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "30b2efc1c6db8ed5",
-  "ts": "2026-11-28T21:24:06+08:00",
-  "title": "日本多家食品企业拟涨价 最高涨20%",
-  "title_zh": "日本多家食品企业拟涨价 最高涨20%（明治控股、可果美、万字、纪文食品）",
-  "body": "日本多家食品企业计划明年第一季度上调产品价格，最大涨幅达到20%。涨价时间恰逢日本政府计划明年4月开始下调食品消费税税率。据共同社28日报道，计划涨价的企业包括明治控股有限公司。这家日本主要食品生产商计划上调34种奶酪、黄油和油脂产品价格，涨幅从大约3%至9%。另外，24款冰激凌的价格将上涨大约5%至12%。可果美公司计划提高409种产品的价格，包括番茄酱等酱料类，最大涨幅为13.1%。万字公司也将上调番茄酱等58种产品的价格，幅度从5%至15%不等。纪文食品公司一系列产品将涨价，其中以鱼酱产品为主，涨幅最大达到20%。报道说，此轮食品涨价发生在中东紧张局势导致原材料等生产成本上涨之时，而且预计会对日本政府下调食品消费税税率的效果产生不利影响，使民众生活负担难以减轻。",
-  "summary": "日本食品企业计划明年第一季度涨价，涨幅最高达20%，包括明治、可果美等。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzta9217202.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "或影响相关食品股及原材料期货价格。",
-  "cluster_id": "4be2abe9dd03",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10201153048869435274,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "903285e1deebac9b",
-  "ts": "2026-11-28T21:24:03+08:00",
-  "title": "德国地质学研究中心：堪察加东海岸附近发生6.4级地震",
-  "title_zh": "",
-  "body": "德国地质学研究中心：堪察加东海岸附近发生6.4级地震。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzta9217167.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a42a953fa944",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1751674028660393325,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "0ea5725de23170a2",
-  "ts": "2026-11-28T21:23:55+08:00",
-  "title": "据俄新社：俄罗斯外交部发言人扎哈罗娃表示，联合国需要进行一次彻底改革",
-  "title_zh": "",
-  "body": "据俄新社：俄罗斯外交部发言人扎哈罗娃表示，联合国需要进行一次彻底改革。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "119b3eb5e56b",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6353837912915689970,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "a65ab2557d4318b0",
-  "ts": "2026-11-28T21:22:33+08:00",
-  "title": "Adobe Analytics：昨日，个人护理产品的线上销售额（与2026年10月的平均销售水平相比）飙升了306%",
-  "title_zh": "Adobe Analytics：昨日，个人护理产品线上销售额飙升306%",
-  "body": "Adobe Analytics：昨日，个人护理产品的线上销售额（与2026年10月的平均销售水平相比）飙升了306%。",
-  "summary": "Adobe Analytics数据显示，个人护理产品线上销售额较2026年10月平均水平增长306%。",
-  "url": "https://finance.sina.cn/7x24/2026-11-28/detail-inkahzsv0424063.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响相关消费类ETF和个股表现。",
-  "cluster_id": "b945c768cc43",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7137435799337456151,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
