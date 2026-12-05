@@ -62,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bb4e4b800ac3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9273705079243210004,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "493538325909e741",
@@ -1122,6 +1123,31 @@
   "pushed": false,
   "sh": 8132339266257771,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5"
+ },
+ {
+  "id": "7aeae2c163a04d24",
+  "ts": "2026-12-05T21:06:29+08:00",
+  "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+  "title_zh": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+  "body": "After graduating from college, Kira Bella set off to travel the world. She's since settled in Japan, started a business and bought a house.",
+  "summary": "Kira Bella在日本农村以1.2万美元购买了一座废弃房屋。",
+  "url": "https://www.cnbc.com/make-it/2026/12/05/rural-japan-akiya-house-kira-bella.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15e6bf49a5bf",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 492094818267202659,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "60d7bb29bb3cf1c2",
@@ -502742,29 +502768,5 @@
   "pushed": false,
   "sh": 14178643620763011400,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c16afb75b0a4f1c6",
-  "ts": "2026-11-30T00:00:00+08:00",
-  "title": "丰元股份(002805)：丰元股份：第六届董事会第二十五次会议决议公告",
-  "title_zh": "",
-  "body": "丰元股份(002805)：丰元股份：第六届董事会第二十五次会议决议公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/d38c0e07-15b3-48b2-8dd2-c0e87624ba6b.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf5af9ff895c",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 16052000328036749644,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
