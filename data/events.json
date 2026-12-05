@@ -37,16 +37,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "中东地区局势可能影响能源市场。",
   "cluster_id": "44a031323ea4",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 12672529792376219908,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "949cdefcc92ed5b4",
+  "ts": "2026-12-05T15:01:20+08:00",
+  "title": "Expedia chief legal officer sells $894,030 in company stock",
+  "title_zh": "Expedia 首席法务官出售价值 894,030 美元公司股票",
+  "body": "",
+  "summary": "Expedia 首席法务官出售 894,030 美元公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/expedia-chief-legal-officer-sells-894030-in-company-stock-93CH-5068664",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "07e9d4dbb77d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10634556114347811424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0dad8114533934c7",
+  "ts": "2026-12-05T15:01:15+08:00",
+  "title": "Star Equity Holdings CEO sells $57,060 in preferred stock",
+  "title_zh": "Star Equity Holdings CEO 卖出 57,060 美元优先股",
+  "body": "",
+  "summary": "Star Equity Holdings 首席执行官出售了价值 57,060 美元的优先股。",
+  "url": "https://www.investing.com/news/insider-trading-news/star-equity-holdings-ceo-sells-57060-in-preferred-stock-93CH-5068663",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能引发市场对公司管理层信心的关注。",
+  "cluster_id": "59c54ca11d0f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1346866771572998738,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -186,16 +237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "59dabf8c72cb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10840823660104192864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -271,6 +323,31 @@
   "pushed": false,
   "sh": 5866581731714683125,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "95d08e0c8a0d16f2",
+  "ts": "2026-12-05T14:47:35+08:00",
+  "title": "Bitcoin languishes below $45k as security fears shake institutional confidence",
+  "title_zh": "比特币价格跌破4.5万美元，安全担忧动摇机构信心 Investing.com",
+  "body": "",
+  "summary": "比特币价格跌破4.5万美元，机构对安全担忧加剧。",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-languishes-below-45k-as-security-fears-shake-institutional-confidence-5068655",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "33e56a1bbf1d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14536901918133643341,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -566,16 +643,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d745b70e88e5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1589973013094346790,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502534,82 +502612,6 @@
   "pushed": false,
   "sh": 2554844080899546704,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ec6bfbf75ae33c3b",
-  "ts": "2026-11-29T10:42:40+08:00",
-  "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
-  "title_zh": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
-  "body": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针对性措施。目前，农业农村部已发布《应对超强厄尔尼诺强化农业防灾减灾技术意见》，指导各地抢抓冬前窗口期，提前研判、主动应对，千方百计培育冬前壮苗；分区域分类型推进冬春田管，落实落细高产栽培技术措施，全力夯实明年夏粮生产基础。（央视新闻）",
-  "summary": "世界气象组织报告称，厄尔尼诺事件持续增强，预计12月达最强，将影响我国气候及农业生产。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0015913.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响农业相关板块及期货价格",
-  "cluster_id": "52a3e6e7186d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4112749281506118183,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "38a7870e950430e7",
-  "ts": "2026-11-29T10:41:49+08:00",
-  "title": "赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元",
-  "title_zh": "赣江至赣南1000千伏交流输变电工程开工建设 总投资超72亿元",
-  "body": "据江西发布，11月28日，江西新型电网建设重点项目——赣江至赣南1000千伏交流输变电工程开工建设。作为“十五五”时期华中区域首个核准并开工的特高压交流线路工程，该工程是华中特高压交流“日”字形环网向南延伸的重要一纵，也是“目”字形环网升级的首个落地项目。工程项目核准总投资72.18亿元，计划2028年底建成投运。工程投运后，江西电网向赣州地区最大输电能力将由现在的320万千瓦提升至650万千瓦，供电能力实现翻倍，有效支撑腾格里直流电力入赣消纳，拓宽赣南本地风电、光伏电力北送通道，进一步完善华中区域特高压交流网架，提升区域内省间电力互济能力。",
-  "summary": "赣江至赣南1000千伏交流输变电工程开工，总投资72.18亿元，2028年底投运。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0015324.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "电网建设或影响电力设备、新能源板块。",
-  "cluster_id": "a4a9e885e56c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12317830465322283354,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5e612ea24198ee64",
-  "ts": "2026-11-29T10:38:03+08:00",
-  "title": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
-  "title_zh": "“一带一路”能源合作伙伴关系合作网络智库和“人工智能+能源”工作组正式成立",
-  "body": "为顺应全球能源治理体系和技术变革趋势，回应成员国务实合作诉求，“一带一路”能源合作伙伴关系秘书处发起成立智库和“人工智能+能源”工作组，旨在通过加强智库交流和“人工智能+能源”技术联合研究，助力成员国提升能源治理能力，促进能源技术创新。此前，“一带一路”能源合作伙伴关系合作网络已成立绿色能源、互联互通（电力）、油气、智慧能源（创新）、绿色金融、高校（青年）和国际传播7个工作组。智库和“人工智能+能源”工作组成立后，合作网络工作组数量已达9个，将有助于汇聚更多专业力量、调动更多行业资源，推动“一带一路”能源合作迈向更高质量发展新阶段。",
-  "summary": "“一带一路”能源合作伙伴关系秘书处成立智库和“人工智能+能源”工作组，旨在提升能源治理能力。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakinf0013086.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "能源合作技术创新可能影响相关行业。",
-  "cluster_id": "18fa066eb8f6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8516598598292528755,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
