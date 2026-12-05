@@ -98,6 +98,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "1b0c9cd9fafde283",
+  "ts": "2026-12-06T05:11:39+08:00",
+  "title": "Iran’s national identity in the face of the US-Israeli War",
+  "title_zh": "伊朗民族身份面对美以战争",
+  "body": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+  "summary": "伊朗学者探讨美以战争中的民族统一问题。",
+  "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "52fe100890ce",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 848987271013148682,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "96ac4fa8feb5463b",
   "ts": "2026-12-06T05:09:29+08:00",
   "title": "澳大利亚财政部长查默斯表示，澳大利亚将于12月11日发布年中经济与财政展望预算更新",
@@ -502761,30 +502786,5 @@
   "pushed": false,
   "sh": 18147093947715215545,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "a25b6b818860d3dd",
-  "ts": "2026-11-30T07:50:41+08:00",
-  "title": "亿道信息(001314)：亿道信息：关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（上会稿）修订说明的公告",
-  "title_zh": "亿道信息(001314)：亿道信息：关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（上会稿）修订说明的公告",
-  "body": "亿道信息(001314)：亿道信息：关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（上会稿）修订说明的公告",
-  "summary": "亿道信息发布关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书修订说明。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/13bfdf42-4d41-4500-9dd4-bd922a1c83b3.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响亿道信息股价及行业板块表现。",
-  "cluster_id": "f1106831bdc6",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 10868771764996036636,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
