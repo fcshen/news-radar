@@ -74,6 +74,31 @@
   "engine": "primary"
  },
  {
+  "id": "bdda8e77760e3bb5",
+  "ts": "2026-12-05T22:54:31+08:00",
+  "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
+  "title_zh": "巴西最高法院考虑减刑法案",
+  "body": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
+  "summary": "巴西最高法院考虑减刑2023年1月政府袭击案被告的刑罚。",
+  "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "35297e450ba2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2469877966814576931,
+  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c84c023759573100",
   "ts": "2026-12-05T22:47:13+08:00",
   "title": "巴基斯坦宣布再解救301人，俾路支省一处矿场遭袭后获释人质总数升至1251人",
@@ -629,18 +654,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "f531fabfa8cd",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14456935366170728865,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "4c9b5d7db1582b21",
@@ -502745,29 +502771,5 @@
   "pushed": false,
   "sh": 5713855259610187072,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "e7aa3b1b48576340",
-  "ts": "2026-11-30T03:00:00+08:00",
-  "title": "神二十三飞船顺利撤离，3名航天员即将返回地球",
-  "title_zh": "",
-  "body": "（央视新闻）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkamvpu3830066.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "85b297330398",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1911156456087538600,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
