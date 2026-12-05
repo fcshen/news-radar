@@ -1,5 +1,30 @@
 [
  {
+  "id": "b193b64998d93815",
+  "ts": "2026-12-05T12:37:37+08:00",
+  "title": "Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations",
+  "title_zh": "特朗普力推1.5万亿美元国防预算应对中国等",
+  "body": "US President Donald Trump on Friday doubled down on his US$1.5 trillion defence budget request for the 2027 financial year, justifying it as a countermeasure against China as he compared his second presidential term to the “revolution” presided over by former president Ronald Reagan. During his keynote speech opening the Reagan National Defence Forum, Trump said that while the US has the “strongest military in the history of the world” with cutting-edge weapons systems, its defence industrial...",
+  "summary": "特朗普要求批准2027财年1.5万亿美元国防预算，称其为应对中国的措施。",
+  "url": "https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "可能影响国防相关股票及军工ETF表现。",
+  "cluster_id": "876707853a15",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 106682362536428574,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "978692bf48864103",
   "ts": "2026-12-05T12:36:19+08:00",
   "title": "日本前外相：日本是导致日中关系恶化的责任方",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "日中关系影响两国经济合作，可能对相关行业产生间接影响。",
   "cluster_id": "b4fd7d1ab06c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16066401898639391732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2427,17 +2453,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "汽车行业创新产品准入标准提高，可能影响相关企业研发和产品上市周期。",
   "cluster_id": "6057304e3c2d",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 9331601639537411971,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502545,30 +502572,5 @@
   "pushed": false,
   "sh": 6306264297443969364,
   "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "a35e997b6f690186",
-  "ts": "2026-11-29T06:13:58+08:00",
-  "title": "德专家提议“对华出售大众”引关注",
-  "title_zh": "德专家提议“对华出售大众”引关注",
-  "body": "德国基尔世界经济研究所所长莫里茨·舒拉里克就大众汽车集团的未来提出了一条建议，引起广泛关注。在德国联邦经济部、德国工业联合会和德国金属工业工会于柏林联合举行的一场产业会议上，舒拉里克提议：“只要我们还能拿到些什么，把沃尔夫斯堡的某家大集团卖给中国人就不是个坏主意。” 他解释说，站在德国的角度，对这家公司的未来最重要的是“价值创造和生产留在这里”，而生产线最终属于谁则是次要问题。据报道，舒拉里克的这番话令参会者议论纷纷。大众汽车集团驻柏林代表处负责人米夏埃尔·扬森就在会场。（参考消息）",
-  "summary": "德国基尔世界经济研究所所长提议将大众汽车集团出售给中国。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaiwws4432450.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "大众汽车集团股权变动可能影响相关产业链公司股价。",
-  "cluster_id": "ce0072ab77c4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17330059962011200040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
