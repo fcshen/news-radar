@@ -1,5 +1,30 @@
 [
  {
+  "id": "0fea8a9f7e84565a",
+  "ts": "2026-12-05T12:06:17+08:00",
+  "title": "Hong Kong accountant institute hacked, data of 110,000 current, ex-members leaked",
+  "title_zh": "香港会计师公会数据泄露，11万会员信息外泄",
+  "body": "The personal data of 110,000 current and former members of the Hong Kong Institute of Certified Public Accountants has been leaked in a cybersecurity breach, the latest in a spate of recent attacks which one lawmaker said could lead to more scams. Legislators also called for legal amendments that would strengthen data protection, on top of existing proposals by authorities, including the provision of free one-off security scans to help eligible companies and institutions identify vulnerabilities...",
+  "summary": "香港会计师公会11万会员数据在网络安全事件中泄露。",
+  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376954/hong-kong-accountant-institute-hacked-data-110000-current-ex-members-leaked",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "98236aefe625",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 5760628469030780461,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0f05150032699368",
   "ts": "2026-12-05T12:03:25+08:00",
   "title": "币安创始人赵长鹏表示：比特币将继续存在",
@@ -137,18 +162,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能推动相关科技股表现",
   "cluster_id": "85606cfd0737",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 691475186346893559,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502525,30 +502551,5 @@
   "sh": 1677951030768414526,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "0d94f4f4bbd54256",
-  "ts": "2026-11-29T04:35:28+08:00",
-  "title": "阿根廷政府表示，将对另外五家实体实施制裁，因其持有福克兰群岛石油公司的股份",
-  "title_zh": "",
-  "body": "阿根廷政府表示，将对另外五家实体实施制裁，因其持有福克兰群岛石油公司的股份。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkaisqu4535093.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.7,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "500808f3ad58",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7246185446095673950,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=Y spread=2 burst=1"
  }
 ]
