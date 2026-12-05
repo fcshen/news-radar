@@ -1,5 +1,30 @@
 [
  {
+  "id": "c52383dc62067655",
+  "ts": "2026-12-05T17:27:05+08:00",
+  "title": "电商开售口服GLP-1减肥药，一盒价格666元起步",
+  "title_zh": "电商开售口服GLP-1减肥药，一盒价格666元起步",
+  "body": "金十数据12月5日讯，12月5日，国内首个获批用于体重管理的口服GLP-1类药物穆优达（奥氟格列隆）已在一些电商平台，如天猫、美团买药等进行预售。前一天，12月4日，礼来中国宣布，奥氟格列隆在中国正式启动商业供货，首批药品将陆续供应至全国各地的医疗机构、药品零售机构，以及符合国家许可和监管要求的电商平台，患者可凭医生处方，通过上述合规渠道购买药品。从电商平台上看，奥氟格列隆有四个规格，分别为0.8mg、2.5mg、5.5mg、9mg，一盒按照30片来算，价格分别为666元、888元、1065元、1491元。",
+  "summary": "国内首个口服GLP-1减肥药穆优达在电商平台开售，价格666元起。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "减肥药市场动态可能影响相关医药股表现。",
+  "cluster_id": "c70ed5acd9a9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2504584327257967466,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "0f915e8f24485837",
   "ts": "2026-12-05T17:24:35+08:00",
   "title": "印度航运部长表示，一艘悬挂印度国旗的原油油轮在阿联酋富查伊拉锚地遭到不明抛射物袭击，印度航运部长表示",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 18195444071799880015,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=22 sev=8 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "39a82ccbe176d7af",
+  "ts": "2026-12-05T17:24:14+08:00",
+  "title": "“一国两制”的成功实践学术研讨会举行 学者建言高水平法治护航",
+  "title_zh": "“一国两制”的成功实践学术研讨会举行 学者建言高水平法治护航",
+  "body": "中新网北京12月5日电 (记者 张素)3日至4日，“统筹推进国内法治与涉外法治——‘一国两制’的成功实践”学术研讨会在北京举行。",
+  "summary": "“一国两制”成功实践学术研讨会在北京举行，学者建言法治护航。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743363.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "可能影响区域稳定和经济发展预期。",
+  "cluster_id": "9bbdde2c4ea8",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 10695070334187258061,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -63,17 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "国际局势缓和可能影响能源及农产品价格。",
   "cluster_id": "a0bc46026761",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3011231635974357958,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -1323,16 +1374,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 52.0,
+  "score": 54.0,
   "level": "L1",
   "impact": "国际油价波动可能影响能源类ETF表现。",
   "cluster_id": "cb8f408e0f21",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 14262375838150987128,
-  "reason": "tier=80 ent=1['saudi'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=1['saudi'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -5233,16 +5285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de6e98f7776d",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 4719551440639027955,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502619,58 +502672,6 @@
   "pushed": false,
   "sh": 8387775800512096182,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f553f980cd84363a",
-  "ts": "2026-11-29T16:11:15+08:00",
-  "title": "光弘科技：已在惠州大亚湾和深圳坪山为算力相关业务预留较大空间",
-  "title_zh": "光弘科技：已在惠州大亚湾和深圳坪山为算力相关业务预留较大空间",
-  "body": "光弘科技在互动平台表示，随着算力时代硬件需求的不断提升，尤其是国产算力产业链的发展，公司正大力推动算力相关业务的产能建设。公司已在惠州大亚湾和深圳坪山为相关业务预留了较大的空间，但可以预见，随着客户产品品类和订单量的增加，未来两到三年内，公司仍需更大的场地方可满足客户日益增长的需求。为此，公司正积极评估在区内新设生产场地的可行性，以保障客户订单的实现。",
-  "summary": "光弘科技为算力业务预留空间，评估新设生产场地。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuap0606694.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "算力产业链相关公司或受益",
-  "cluster_id": "78510a84393d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13742112630662004882,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "64fbbe9f09515c4d",
-  "ts": "2026-11-29T16:05:34+08:00",
-  "title": "巴勒斯坦：若条件允许愿将大选提前至2027年上半年",
-  "title_zh": "巴勒斯坦：若条件允许愿将大选提前至2027年上半年",
-  "body": "当地时间29日，巴勒斯坦外交和侨民事务部发表声明说，巴方坚定致力于在2027年9月同步举行立法委员会选举和总统选举，重塑巴勒斯坦民主合法性并巩固国家机构与政治体制统一。声明同时表示，若必要条件得以创造、阻碍选举的现实障碍得以清除，巴方愿将大选提前至2027年上半年举行。（央视新闻）",
-  "summary": "巴勒斯坦表示，若条件允许，愿将大选提前至2027年上半年举行。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bd3421b6cebb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4890927075547810369,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
