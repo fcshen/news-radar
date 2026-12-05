@@ -1,5 +1,30 @@
 [
  {
+  "id": "24b81e1328ec18a0",
+  "ts": "2026-12-05T19:32:33+08:00",
+  "title": "日本民众抗议本国在北海道部署远程导弹",
+  "title_zh": "日本民众抗议北海道部署远程导弹",
+  "body": "金十数据12月5日讯，据日本共同社5日报道，日本市民团体当天在北海道上富良野町举行抗议活动，反对日本将在当地部署远程导弹“25式高速滑翔弹”。报道说，抗议者手举写有“不允许部署”等字样的横幅，前往日本陆上自卫队上富良野驻屯地，向自卫队相关负责人递交请愿书，要求取消在该地部署远程导弹。据日媒此前报道，日本将于11日在上富良野驻屯地部署“25式高速滑翔弹”，其发射装置等装备已于3日运抵该驻屯地。该型导弹射程达数百公里，能以超音速滑翔飞行，用于打击地面目标，被日本政府视为所谓“反击能力”。日本防卫省正推进对该型导弹的升级，拟将其射程延长至约2000公里。",
+  "summary": "日本民众在北海道抗议部署远程导弹，日本政府计划升级导弹射程。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "可能影响地区安全局势，需关注相关军工企业动态。",
+  "cluster_id": "5f5a4e537d88",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8636159087718865930,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "b89b38943c12436e",
   "ts": "2026-12-05T19:32:13+08:00",
   "title": "据俄新社：乌克兰袭击卢甘斯克地区俄控部分，造成三人死亡",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "da744e78939f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4478126374999341836,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502692,31 +502718,6 @@
   "pushed": false,
   "sh": 14899005052261918806,
   "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "93aeb06509ef7389",
-  "ts": "2026-11-29T19:26:00+08:00",
-  "title": "Reconstruction: How America rewrote the end of slavery",
-  "title_zh": "重写奴隶制终结：美国内战后自由被剥夺",
-  "body": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
-  "summary": "Al Jazeera报道，Nikole Hannah-Jones探讨美国内战后黑人自由被剥夺的历史。",
-  "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dc9f98ef2c80",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 10036425915462330609,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
