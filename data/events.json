@@ -1,5 +1,31 @@
 [
  {
+  "id": "8cc7c5ee3a684ec7",
+  "ts": "2026-12-05T16:52:45+08:00",
+  "title": "卡塔尔能源大臣：由于霍尔木兹海峡通行受阻导致设备无法运入卡塔尔，卡塔尔能源公司北田西项目的建设将推迟",
+  "title_zh": "卡塔尔能源大臣：霍尔木兹海峡受阻，北田西项目推迟",
+  "body": "卡塔尔能源大臣：由于霍尔木兹海峡通行受阻导致设备无法运入卡塔尔，卡塔尔能源公司北田西项目的建设将推迟。",
+  "summary": "卡塔尔能源大臣称，霍尔木兹海峡受阻导致北田西项目设备无法运入，建设推迟。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanyp4671419.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "可能影响能源设备相关产业链及卡塔尔能源出口。",
+  "cluster_id": "a43a56d897c9",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18320012950723613100,
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "764e4489f32b4b08",
   "ts": "2026-12-05T16:51:38+08:00",
   "title": "卡塔尔能源部长卡比：作为卡塔尔能源北方油田扩建项目的一部分，三列新的天然气生产线将于2027年投产",
@@ -61,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "51010170eabf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15468682453303734813,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "5bb49ac35241bc2e",
@@ -169,6 +196,31 @@
   "pushed": false,
   "sh": 18346115108334026511,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "1da703ba057d1494",
+  "ts": "2026-12-05T16:48:46+08:00",
+  "title": "VOGUE回应求职大学生被挂：员工张某某被停职",
+  "title_zh": "VOGUE回应求职大学生被挂：员工张某某被停职",
+  "body": "【VOGUE回应求职大学生被挂：员工张某某被停职】@VOGUE服饰与美容微博消息，康仕广告（上海）有限公司发布关于员工违规行为的声明：我司发现，员工张某某存在一系列严重违规行为，已违反公司的员工行为准则。我司高度重视，已第一时间对其作出停职处理，并将依据公司制度对其进行处分。我司感谢广大公众的监督和关注。",
+  "summary": "VOGUE员工张某某因违规行为被停职。",
+  "url": "https://finance.eastmoney.com/a/202612053948422343.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7a18583e3c94",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2873250992698312789,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "8eb112991b863142",
@@ -306,18 +358,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "核能安全事件影响全球能源市场，可能影响相关能源股表现。",
   "cluster_id": "1024c78ac723",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15156944714220005281,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502614,54 +502667,5 @@
   "sh": 16179839412172907466,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "940bdb4af8580395",
-  "ts": "2026-11-29T15:29:45+08:00",
-  "title": "大湾区枢纽建设提速 南沙站迎来关键施工节点",
-  "title_zh": "大湾区枢纽建设提速 南沙站迎来关键施工节点",
-  "body": "11月28日，深江铁路广州南沙站项目迎来新进展，首块承轨层板混凝土浇筑顺利完成，这标志着站房主体施工从下部结构转入承轨层以上施工新阶段。（新华社）",
-  "summary": "深江铁路广州南沙站首块承轨层板混凝土浇筑完成，站房主体施工进入新阶段。",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuap0578652.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "南沙站建设进展可能影响相关基建类股票表现。",
-  "cluster_id": "7a8ae738aaa4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2411626105888905304,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "affb9ae56cc4e6d9",
-  "ts": "2026-11-29T15:20:05+08:00",
-  "title": "印度称大众汽车在12亿美元税务纠纷中提供的竞争对手数据“片面/零散”",
-  "title_zh": "",
-  "body": "印度称大众汽车在12亿美元税务纠纷中提供的竞争对手数据“片面/零散”。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-29/detail-inkakuah8625527.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bc92ea5aa538",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16961210968642182980,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
