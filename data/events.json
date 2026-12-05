@@ -1,5 +1,29 @@
 [
  {
+  "id": "3dbd1af058c683fe",
+  "ts": "2026-12-05T23:39:23+08:00",
+  "title": "美国总统特朗普之子埃里克·特朗普加入一家专注于“特殊机会”投资的纽约对冲基金",
+  "title_zh": "",
+  "body": "美国总统特朗普之子埃里克·特朗普加入一家专注于“特殊机会”投资的纽约对冲基金。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcccwn4629551.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b2c76af57909",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18062836275575862312,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "35a65c410f373a8f",
   "ts": "2026-12-05T23:36:16+08:00",
   "title": "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练",
@@ -605,16 +629,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "中东地区局势紧张，可能影响能源市场。",
   "cluster_id": "619e0c5ef356",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13836035847151398121,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502744,29 +502769,5 @@
   "sh": 452452575388155019,
   "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "a8b9e4881b218980",
-  "ts": "2026-11-30T03:34:54+08:00",
-  "title": "华尔街日报：委内瑞拉临时总统罗德里格斯的支持率从1月份的37%降至17%",
-  "title_zh": "",
-  "body": "华尔街日报：委内瑞拉临时总统罗德里格斯的支持率从1月份的37%降至17%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "841ee10614d2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9227735500586003784,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=1"
  }
 ]
