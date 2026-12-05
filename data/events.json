@@ -75,6 +75,31 @@
   "engine": "primary"
  },
  {
+  "id": "146a535883899335",
+  "ts": "2026-12-05T19:29:30+08:00",
+  "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+  "title_zh": "美国F-16战机在霍尔木兹海峡附近被击落：发生了什么？",
+  "body": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+  "summary": "美国F-16战机在伊朗水域附近被击落，报道存在冲突。",
+  "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d8d125e2e01e",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14925321674493867486,
+  "reason": "tier=55 ent=1['hormuz'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "c11f3982a31d089a",
   "ts": "2026-12-05T19:29:25+08:00",
   "title": "运河连南北 志愿耀双城：WCCO中外志愿者共赴国际志愿者日之约",
@@ -502694,30 +502719,5 @@
   "pushed": false,
   "sh": 4836406947157543318,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "63deed301e094350",
-  "ts": "2026-11-29T19:27:02+08:00",
-  "title": "以色列检方寻求暂停内塔尼亚胡审判一周，并愿就相关问题展开谈判",
-  "title_zh": "以色列检方寻求暂停内塔尼亚胡审判一周，并愿就相关问题展开谈判",
-  "body": "金十数据11月29日讯，以色列司法部在一份声明中表示，国家检察官正寻求将内塔尼亚胡的刑事审判暂停一周。此前，以色列法官在11月25日的庭审中就相关指控发表了意见并提出建议。在前总检察长阿维哈伊·曼德尔布利特完成作证后，检方将加快审查程序，随后由总检察长和国家检察官确定立场。总检察长加利·巴哈拉夫-米阿拉办公室另行发表声明称，在完成对法官意见的审查后，她和国家检察官愿意与内塔尼亚胡的辩护团队举行会谈。以色列公共广播公司Kan报道称，内塔尼亚胡的律师也表达了类似意愿。此前，以色列总统艾萨克·赫尔佐格发表声明，敦促各方在其主持下展开对话，“以达成协议并结束审判”。",
-  "summary": "以色列检方寻求暂停内塔尼亚胡审判一周，检方愿与辩护团队谈判。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "19f38b9d8834",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14899005052261918806,
-  "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
