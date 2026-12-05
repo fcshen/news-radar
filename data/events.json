@@ -1,5 +1,30 @@
 [
  {
+  "id": "dd1d50cd58485713",
+  "ts": "2026-12-05T08:06:10+08:00",
+  "title": "美国货币基金净流入创六年半新高",
+  "title_zh": "美国货币基金净流入创六年半新高",
+  "body": "LSEG Lipper数据显示，在权衡了美联储利率上升的前景以及人工智能相关科技股重新出现的波动性后，本周投资者净买入了1242.7亿美元的美国货币市场基金，创下自2020年4月22日以来的最高纪录。与此同时，美国投资公司协会（ICI）最新周度《货币市场基金资产》报告显示，本周美国货币市场基金总资产增至约8.08万亿美元，创历史纪录。（第一财经）",
+  "summary": "美国货币市场基金净流入1242.7亿美元，创2020年4月22日以来最高，总资产达8.08万亿美元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazrux4861533.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "美债吸引力上升，可能影响全球资金流向。",
+  "cluster_id": "8f46337a6836",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11205538653124344360,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "865d8dea5d8e5e0d",
   "ts": "2026-12-05T08:02:16+08:00",
   "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
@@ -12,16 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5be2e76ce915",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4520718525660235211,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "f438464da10b9d83",
@@ -502385,31 +502412,6 @@
   "pushed": false,
   "sh": 8220740685675398245,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "9c3ea037f751b202",
-  "ts": "2026-11-28T16:46:27+08:00",
-  "title": "Israeli strike killed two staff outside Gaza clinic, MSF says",
-  "title_zh": "MSF：加沙地带诊所外遭以色列空袭，两名员工死亡",
-  "body": "GENEVA, Nov 28 (Reuters) - Medical charity Médecins Sans Frontièreshas voiced outrage after an Israeli strike killed two of its staff outside a medical clinic in Gaza late on Friday.\"Our premises were clearly marked with MSF logos, and their location had been communicated to and was known by the Israeli military,\" it said. \"We call for accountability.\"Israel's military confirmed the strike but said the two MSF staff were \"terrorists posing as humanitarian workers\".",
-  "summary": "国际医疗组织MSF表示，其在加沙地带诊所外的两名员工在以色列空袭中死亡。",
-  "url": "https://www.al-monitor.com/originals/2026/11/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.7,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "75471c7ed2a3",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 1180829361420715984,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
