@@ -24,6 +24,30 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "0ab94d5a8b43fefb",
+  "ts": "2026-12-06T04:15:33+08:00",
+  "title": "伊拉克安全媒体负责人：总理关于难民回归的指示是国家的承诺",
+  "title_zh": "",
+  "body": "伊拉克安全媒体负责人：总理关于难民回归的指示是国家的承诺。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aa7f3ef7b1c2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1217188514933023938,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "cebd1c289b1790ca",
   "ts": "2026-12-06T04:12:25+08:00",
   "title": "美国胡德堡枪击案凶手已被执行死刑",
@@ -36,16 +60,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "acd988e6bb95",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1801342573938488279,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -583,18 +608,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "99934c1c2af4",
   "sources": [
    "Al Jazeera",
    "CNBC Top",
-   "SCMP"
+   "SCMP",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 14355353800041213014,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502753,31 +502779,6 @@
   "pushed": false,
   "sh": 8706282292466808884,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e1b73bf2174b7991",
-  "ts": "2026-11-30T07:30:54+08:00",
-  "title": "亚盛医药：利沙托克拉治疗AML患者的全球注册III期临床研究完成方案计划的全部患者入组",
-  "title_zh": "亚盛医药：利沙托克拉治疗AML患者的全球注册III期临床研究完成方案计划的全部患者入组",
-  "body": "亚盛医药(06855)发布公告，本公司原创1类新药Bcl-2抑制剂利沙托克拉(研发代号：APG-2575)联合阿扎胞苷治疗老年或不适合接受标准诱导化疗的初治的急性髓系白血病(AML)患者的全球注册III期研究GLORA-3，近日已完成方案计划的全部患者入组。这是利沙托克拉全球临床开发进程中的重要里程碑。",
-  "summary": "亚盛医药利沙托克拉全球III期临床研究完成患者入组。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhct3328595.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "亚盛医药股价可能受临床研究进展影响。",
-  "cluster_id": "612ffbea284d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7061643603396798704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
