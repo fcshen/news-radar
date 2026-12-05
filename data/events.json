@@ -1,5 +1,30 @@
 [
  {
+  "id": "b92691532fcd84d7",
+  "ts": "2026-12-06T04:33:34+08:00",
+  "title": "以色列北部发生枪击事件 至少5人受伤",
+  "title_zh": "以色列北部发生枪击事件 至少5人受伤",
+  "body": "金十数据12月6日讯，当地时间5日，据以色列急救组织消息称，以色列北部城市拿撒勒附近的60号公路当天发生一起枪击事件，一辆汽车遭到枪击，造成车内5人受伤。以色列警方随后封锁拿撒勒附近60号公路路段并搜捕嫌疑人。另据以色列方面消息，除上述事件外，拿撒勒市内也发生枪击事件。",
+  "summary": "以色列北部发生枪击，5人受伤，警方搜捕嫌疑人。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "中东地区安全局势影响全球金融市场。",
+  "cluster_id": "7def0ec756c7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15398382482684651977,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "d1dbcda3d473622f",
   "ts": "2026-12-06T04:16:05+08:00",
   "title": "伊拉克政府声明：伊拉克总理与叙利亚总统强调，应加强合作以缓解局势升级和紧张",
@@ -86,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "能源价格波动可能影响相关行业及期货价格。",
   "cluster_id": "9ff914ee2929",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6383121512197468629,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502755,30 +502781,6 @@
   ],
   "pushed": false,
   "sh": 15147903675533916850,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "cc57dfd3aa54d300",
-  "ts": "2026-11-30T07:32:00+08:00",
-  "title": "日经期货在新加坡交易所开盘上涨655点，报59380点",
-  "title_zh": "",
-  "body": "日经期货在新加坡交易所开盘上涨655点，报59380点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanhcq3666570.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf4e98ee3526",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1273333078151889757,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
