@@ -1,5 +1,30 @@
 [
  {
+  "id": "5fb12204a4059128",
+  "ts": "2026-12-06T22:18:09+08:00",
+  "title": "Anthropic, OpenAI: No immediate threat from internet weaknesses shared with US",
+  "title_zh": "Anthropic, OpenAI：与美共享互联网弱点无即时威胁",
+  "body": "",
+  "summary": "Anthropic和OpenAI表示，与美国共享的互联网弱点不会立即构成威胁。",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/anthropic-openai-no-immediate-threat-from-internet-weaknesses-shared-with-us",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "40092f296b2f",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 6569581405397956434,
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2d48ee2626439bdf",
   "ts": "2026-12-06T22:12:50+08:00",
   "title": "国际货币基金组织：乌克兰将获得约16亿美元资金，但需经国际货币基金组织董事会批准",
@@ -12,16 +37,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e3b4b7e57f58",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14565230344536469695,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "3ef3df08de422c39",
+  "ts": "2026-12-06T22:12:30+08:00",
+  "title": "美国知名维权投资者卡尔·伊坎的财富减少约3.5亿美元 已跌破10亿美元",
+  "title_zh": "",
+  "body": "美国知名维权投资者卡尔·伊坎的财富减少约3.5亿美元，已跌破10亿美元。此前曾跻身全球富豪榜前25名。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612063948589276.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2881d7863e7c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16748962311703913294,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "30176406b717b711",
@@ -48,6 +98,31 @@
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "ce956b489bfedb09",
+  "ts": "2026-12-06T22:11:56+08:00",
+  "title": "Navy Chief Says China Is Watching US Iran Operations",
+  "title_zh": "海军部长称中国密切关注美伊朗行动",
+  "body": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely watching US military operations around Iran as the Navy works to rebuild its fleet. Cao also defends the military’s use of older Tomahawk missiles, addresses concerns about sailors’ mental health and discusses the challenges of Pentagon funding and his pending confirmation. (Source: Bloomberg)",
+  "summary": "美国海军部长表示中国正密切关注美军在伊朗周边的军事行动。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.4,
+  "level": "L0",
+  "impact": "中东局势影响全球能源供应，可能影响相关能源股及期货价格。",
+  "cluster_id": "f7c76564bbed",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 12265898000190697034,
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "aa2ab9cf618d34f7",
   "ts": "2026-12-06T22:10:41+08:00",
   "title": "希诺智能与腾讯云合作发布病理AI推理大模型",
@@ -70,6 +145,31 @@
   "pushed": false,
   "sh": 14150319611552228354,
   "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9c5d2e7eede86deb",
+  "ts": "2026-12-06T22:08:00+08:00",
+  "title": "Payward wins conditional OCC approval for US national trust bank",
+  "title_zh": "Payward 获得美国货币监理署有条件批准设立国家信托银行",
+  "body": "The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight.",
+  "summary": "Payward 获得美国货币监理署有条件批准设立国家信托银行，旨在建立受联邦监管的银行级托管服务。",
+  "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6803e2148b40",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 13336286390558393526,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -159,18 +259,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "081e7d0519ea",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1578774760238040298,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=6 burst=5"
  },
  {
   "id": "6392b7583aaf9b8e",
@@ -502795,109 +502896,6 @@
   "pushed": false,
   "sh": 11903198063962538734,
   "reason": "tier=55 ent=1['国常会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "be86c0ba8496eef3",
-  "ts": "2026-11-30T13:39:22+08:00",
-  "title": "碧桂园地产所持2.6亿股权被冻结",
-  "title_zh": "碧桂园地产所持2.6亿股权被冻结",
-  "body": "天眼查App显示，近日，碧桂园地产集团有限公司新增多则股权冻结信息，被执行人为该公司，股权所在企业分别为湘西碧达企业管理有限公司、湘潭碧桂园房地产开发有限公司、湖北省荆碧房地产开发有限公司，冻结股权数额2.6亿余元人民币，执行法院为山东省济南市中级人民法院，冻结期限均为三年。",
-  "summary": "碧桂园地产股权被冻结，涉及金额2.6亿，冻结期限三年。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh7998395.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 76.2,
-  "level": "L2",
-  "impact": "可能影响公司财务状况及投资者信心。",
-  "cluster_id": "d0bc7ad5c349",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 784376238807992109,
-  "reason": "tier=55 ent=1['碧桂园'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "d86cb0c76f5923c1",
-  "ts": "2026-11-30T13:39:03+08:00",
-  "title": "缅甸客车坠入山谷事故死亡人数升至24人",
-  "title_zh": "缅甸客车坠入山谷事故死亡人数升至24人",
-  "body": "据缅甸消防部门11月30日早间发布的最新消息，缅甸曼德勒省客车坠入山谷事故已导致24人死亡，14人受伤。车上共载有38名师生和工作人员。此前缅甸消防部门发布消息称，失事车辆共载有36人。（央视新闻）",
-  "summary": "缅甸曼德勒省客车坠谷，24死14伤，车上共载38人。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzm3273740.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f735d9683519",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2576725717620838968,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d219354c061af9c0",
-  "ts": "2026-11-30T13:38:45+08:00",
-  "title": "关志鸥在武汉市领导干部会议上强调 牢记嘱托真抓实干 争做高质量发展“优等生” 在奋力谱写中国式现代化湖北篇章中当先锋打头",
-  "title_zh": "关志鸥在武汉市领导干部会议上强调高质量发展",
-  "body": "11月30日上午，武汉市领导干部会议召开，宣布中共中央关于武汉市委主要负责同志职务调整的决定。省委书记关志鸥出席会议并讲话。关志鸥强调，要聚焦重点、集中发力，把武汉的比较优势转化为发展胜势。要全力推进武汉区域科创中心建设，促进科技创新、产业创新、金融创新深度融合，让科技创新活力强、科技成果转化快、创业发展环境优成为武汉最鲜明的标识。要全力推进现代化产业体系建设，加快传统产业转型升级，培育壮大新兴产业，前瞻布局未来产业，构建现代化新型基础设施体系。要全力推进武汉都市圈一体化协同融合发展，充分发挥武汉龙头牵引、辐射带动作用，推动“大光谷”品牌共建共享共用，加快打造都市圈半小时通勤圈，在区域协调发展中展现武汉担当。要全力推进超大城市现代化治理，优化城市空间布局，创新城市更新理念方式，加大长江大保护和重点湖泊生态治理力度，把教育、医疗、养老、托幼等事关百姓生活的身边事办实办好，以绣花功夫提升城市管理水平、打造幸福武汉品牌。（湖北发布）",
-  "summary": "关志鸥强调推进武汉科创中心建设、产业升级、都市圈一体化及城市现代化治理。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzp0050018.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "武汉相关产业政策或受关注",
-  "cluster_id": "094b7e57bbb3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 771173915495956497,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "145d40874d845e4b",
-  "ts": "2026-11-30T13:38:16+08:00",
-  "title": "Australian dollar set for worst month since 2013 on trade-weighted basis",
-  "title_zh": "澳大利亚元贸易加权月度表现料创2013年以来最差",
-  "body": "",
-  "summary": "澳大利亚元贸易加权月度表现预计将创2013年最差。",
-  "url": "https://www.investing.com/news/forex-news/australian-dollar-set-for-worst-month-since-2013-on-tradeweighted-basis-5054934",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "可能影响澳元计价的资产表现。",
-  "cluster_id": "ddf5cc1c574b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6134564060227846342,
-  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
