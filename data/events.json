@@ -1,5 +1,30 @@
 [
  {
+  "id": "8157c6f4b13f87d0",
+  "ts": "2026-12-07T04:45:03+08:00",
+  "title": "美国五角大楼首席发言人帕内尔：五角大楼将停用“友军误击”这一术语，停用该术语一事已征询过特朗普的意见",
+  "title_zh": "美国五角大楼将停用“友军误击”术语",
+  "body": "美国五角大楼首席发言人帕内尔：五角大楼将停用“友军误击”这一术语，停用该术语一事已征询过特朗普的意见。",
+  "summary": "美国五角大楼将停用“友军误击”术语，已征询特朗普意见。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxta6808561.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c67878466c2e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16725365796680954883,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "26f06c92fa78a3c9",
   "ts": "2026-12-07T04:36:32+08:00",
   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
@@ -195,6 +220,31 @@
   "pushed": false,
   "sh": 12106082374675063525,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "501a2290dedb32b0",
+  "ts": "2026-12-07T04:25:29+08:00",
+  "title": "How Myanmar was finally held accountable for genocide",
+  "title_zh": "如何使缅甸为种族灭绝负责",
+  "body": "Arsalan Suleman, counsel for The Gambia in the ICJ case against Myanmar, explains how the historic verdict came to be.",
+  "summary": "冈比亚在ICJ对缅甸的案件中，其律师解释了历史性裁决的由来。",
+  "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/6/how-myanmar-was-finally-held-accountable-for-genocide?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c71b37a3e5a7",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9742029539481528471,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2311,16 +2361,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "95388384d6e6",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 1263001009112619408,
-  "reason": "tier=55 ent=1['houthi'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['houthi'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502786,53 +502837,5 @@
   "sh": 288908535394805633,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "9a97744434080042",
-  "ts": "2026-11-30T14:58:19+08:00",
-  "title": "市场消息：英美资源集团以最高39亿美元出售炼钢煤业务",
-  "title_zh": "",
-  "body": "市场消息：英美资源集团以最高39亿美元出售炼钢煤业务。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c2b3b6912e89",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16666061372636799892,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a0206b1bdd3d6ef7",
-  "ts": "2026-11-30T14:58:12+08:00",
-  "title": "黄金当日无一盎司入库，实物净流出10.65万盎司，Registered还转出8001盎司",
-  "title_zh": "",
-  "body": "摩根大通和MTB合计提取10.23万盎司。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236425",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "93eb8b6ef3c9",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3515495127162596044,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
