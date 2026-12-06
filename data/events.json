@@ -1,5 +1,31 @@
 [
  {
+  "id": "d3bfd5ccdded27d9",
+  "ts": "2026-12-07T06:02:15+08:00",
+  "title": "据CME“美联储观察”：美联储12月加息25个基点的概率为96.6%",
+  "title_zh": "",
+  "body": "据CME“美联储观察”：美联储12月加息25个基点的概率为96.6%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfxte3606187.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "87142d667f13",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 9401573585823335985,
+  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=2 burst=1",
+  "tries": 1
+ },
+ {
   "id": "9dc8d97348ec408c",
   "ts": "2026-12-07T06:00:00+08:00",
   "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
@@ -1917,18 +1943,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "d67d1597dcee",
   "sources": [
    "金十数据",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17397219176685169938,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "ddeb17194222f6c0",
@@ -502808,32 +502835,5 @@
   "pushed": false,
   "sh": 7353688331606561805,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "4b2e15ab5f12d150",
-  "ts": "2026-11-30T15:05:52+08:00",
-  "title": "前10月经港珠澳大桥口岸进出口总值超3300亿元 超2025年总值",
-  "title_zh": "前10月经港珠澳大桥口岸进出口总值超3300亿元",
-  "body": "据拱北海关统计，今年前10个月，经港珠澳大桥珠海公路口岸进出口总值达3365.8亿元，同比增长32%，已超去年全年总值。目前，经该口岸进出口货物收发地已覆盖全球200多个国家和地区，外贸朋友圈稳步扩容。今年前10个月，经大桥口岸对APEC其他经济体进出口总值2459.1亿元，同比增长49.4%；对共建“一带一路”国家进出口总值1186.3亿元，同比增长58.9%，外贸活力持续涌现。",
-  "summary": "前10个月，港珠澳大桥口岸进出口总值达3365.8亿元，同比增长32%，已超去年全年总值。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "外贸增长可能提振相关行业表现。",
-  "cluster_id": "dec836c0c103",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 5850238515949793074,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
  }
 ]
