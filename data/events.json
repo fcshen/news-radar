@@ -1,5 +1,30 @@
 [
  {
+  "id": "cacb74b80ee78d6b",
+  "ts": "2026-12-06T20:33:44+08:00",
+  "title": "乌克兰总统泽连斯基：我认为美国决定不邀请我，是因为如果同时邀请我和俄罗斯，俄罗斯就不会来",
+  "title_zh": "乌克兰总统泽连斯基：我认为美国决定不邀请我，是因为如果同时邀请我和俄罗斯，俄罗斯就不会来",
+  "body": "但你看，美国总统特朗普总统没有邀请我。他邀请了俄罗斯领导人，而对方不会来。俄罗斯总统普京正在表明谁在制定政策。",
+  "summary": "乌克兰总统泽连斯基表示美国未邀请其出席活动，认为因同时邀请俄方导致俄方缺席。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7515951.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "地缘政治紧张可能影响相关板块表现",
+  "cluster_id": "a1fc350aa8d6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1305803710571061327,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b7b2dd1213e6f16d",
   "ts": "2026-12-06T20:31:54+08:00",
   "title": "12月6日，统一俄罗斯党第二十四次代表大会当天在莫斯科市举行",
@@ -187,16 +212,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "24651f5d6271",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3656415397545005466,
-  "reason": "tier=55 ent=4['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=4['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "45d838bab8f39771",
@@ -502871,30 +502897,5 @@
   "pushed": false,
   "sh": 10670511626307804017,
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "e1e4a56933585ebc",
-  "ts": "2026-11-30T12:55:31+08:00",
-  "title": "Maruwa shares jump to over 2-week high as activist ValueAct reveals 6.3% stake",
-  "title_zh": "Maruwa 股价跳升至两周高点，ValueAct 持股 6.3%",
-  "body": "",
-  "summary": "Maruwa 股价上涨，ValueAct 持有 6.3% 股份。",
-  "url": "https://www.investing.com/news/stock-market-news/maruwa-shares-jump-to-over-2week-high-as-activist-valueact-reveals-63-stake-5054901",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能引发 Maruwa 股价波动，需关注机构动向。",
-  "cluster_id": "1e8a61f5733f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1816017374889389181,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
