@@ -234,17 +234,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0e08bbec8277",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10998241961903171363,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "7f872ed4729ae52b",
@@ -393,6 +394,31 @@
   "pushed": false,
   "sh": 11947928815213486962,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "22d5d47233744f5d",
+  "ts": "2026-12-06T22:30:02+08:00",
+  "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+  "title_zh": "CNBC Top：2026届毕业生将首次偿还学生贷款",
+  "body": "Spring 2026 graduates will face their first student loan bills as repayment plans have changed and many struggle to find full-time work.",
+  "summary": "2026届毕业生将面临首次学生贷款还款，许多毕业生难以找到全职工作。",
+  "url": "https://www.cnbc.com/2026/12/06/student-loan-repayment-new-graduates.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eac7ab7b6d03",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 14237982793552194342,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502868,33 +502894,6 @@
   "pushed": false,
   "sh": 6972154550191546473,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c224b79a7c290a7d",
-  "ts": "2026-11-30T13:51:49+08:00",
-  "title": "新《城市轨道交通运营管理规定》明年3月1日起施行",
-  "title_zh": "新《城市轨道交通运营管理规定》明年3月1日起施行",
-  "body": "交通运输部今天（30日）上午举行新闻发布会。会上，交通运输部相关负责人介绍，《城市轨道交通运营管理规定》已于近日修订印发，并将从2027年3月1日起施行。据介绍，截至2026年10月底，全国共有54个城市开通运营城市轨道交通线路350条，运营里程约1.2万公里，日均客运量近1亿人次。本次修订的《城市轨道交通运营管理规定》，重点从四个方面对提升城市轨道交通运营安全和服务水平提出具体举措，包括强化运营安全风险隐患排查治理，明确运营企业要建立健全风险分级管控和隐患排查治理制度。（央视新闻）",
-  "summary": "交通运输部发布新修订的《城市轨道交通运营管理规定》，将于2027年3月1日起施行。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzm3283005.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响相关城市轨道交通设备供应商和运营企业股价。",
-  "cluster_id": "ac754d5c0ec0",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 2370817525945379714,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
