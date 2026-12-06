@@ -74,6 +74,31 @@
   "engine": "primary"
  },
  {
+  "id": "c7600593bf41d179",
+  "ts": "2026-12-07T03:46:12+08:00",
+  "title": "ECB’s Moulin says December rate hike ’probably necessary’",
+  "title_zh": "欧洲央行Moulin：12月加息可能必要",
+  "body": "",
+  "summary": "欧洲央行Moulin表示，12月加息可能成为必要措施。",
+  "url": "https://www.investing.com/news/economy-news/ecbs-moulin-says-december-rate-hike-probably-necessary-5069732",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "可能影响欧元区货币政策预期。",
+  "cluster_id": "c1529863423a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16272840812262607570,
+  "reason": "tier=55 ent=1['ecb'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "76bd671145388640",
   "ts": "2026-12-07T03:30:25+08:00",
   "title": "Schumer’s victory: The Establishment Strikes Back",
@@ -136,18 +161,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "49e5b3f0fb2e",
   "sources": [
    "Al Jazeera",
    "中东观察AlMonitor",
-   "SCMP"
+   "SCMP",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 3721556732604263457,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502809,31 +502835,6 @@
   "pushed": false,
   "sh": 3268355725625586455,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "290017a3084e1268",
-  "ts": "2026-11-30T14:50:41+08:00",
-  "title": "FTSE 100 Live: UK Stocks to Rise as Global Stock Momentum Extends",
-  "title_zh": "FTSE 100实时：英国股市因全球股市动能延续而上涨",
-  "body": "",
-  "summary": "英国FTSE 100指数因全球股市动能延续而预计上涨。",
-  "url": "https://www.bloomberg.com/news/live-blog/2026-11-30/ftse-100-live-updates-pound-gilts-oil-prices-ai-stocks-gbp-what-s-moving-uk-markets-right-now-markets-today",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "全球股市动能可能影响A股及ETF表现。",
-  "cluster_id": "0e1bf5392655",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 9291649613266421809,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
