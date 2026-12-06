@@ -24,6 +24,56 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "e9a3aac2d8364fb8",
+  "ts": "2026-12-06T21:24:40+08:00",
+  "title": "CIA Director Flags China Risks in Nvidia Scandal",
+  "title_zh": "美国中央情报局局长在英伟达丑闻中指出中国风险",
+  "body": "Atlantic staff writer Missy Ryan and Bloomberg Economics defense lead Becca Wasser join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA concerns about alleged Chinese intelligence links involving Nvidia CEO Jensen Huang and the national security implications of advanced chips. They also examine the Pentagon’s proposed $1.5 trillion defense budget, the growing role of AI in military technology and China’s reported test of a space-based weapon. (Source: Bloomberg)",
+  "summary": "《大西洋月刊》专栏作家Missy Ryan和彭博经济部国防事务负责人Becca Wasser做客《彭博周末版》，与主持人Christina Ruffini和Tim Stenovec一同讨论中央情报局对英伟达首席执行官黄仁勋涉嫌与中国情报部门有关联的担忧，以及先进芯片对国家安全的影响。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3f48ff8f35e5",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2264706569055446854,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
+ },
+ {
+  "id": "e352ae0b61ea55b1",
+  "ts": "2026-12-06T21:24:33+08:00",
+  "title": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
+  "title_zh": "晶采观察丨开局之年新兴赛道活力涌现 澎湃中国经济持强劲动能",
+  "body": "这几天，不少人在等珠海航展开幕，期待飞行表演，等候新装备亮相。这场还未启幕的蓝天盛会，背后是一股正在崛起的新力量，也串联起全年中国经济的清晰脉络。这股力量，就是中国经济的新动能：不再依靠扩张规模、铺大摊子，而是依托技术突破、持续创新与稳固的产业链，培育实实在在的新增量。",
+  "summary": "珠海航展开幕在即，展现中国经济新动能，依托技术突破和创新。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743912.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "新兴行业可能吸引资金流入，影响相关板块表现。",
+  "cluster_id": "947d97269489",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 8856219119653293289,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "22f6370dcb4a01d9",
   "ts": "2026-12-06T21:21:53+08:00",
   "title": "招商证券：春季躁动行情有望开启 关注政策定调与年初产品催化的共振",
@@ -36,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "春季躁动可能提振相关行业和板块，需关注政策及产品催化。",
   "cluster_id": "0ded3df013b9",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14411824561323256818,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502856,56 +502907,5 @@
   "pushed": false,
   "sh": 9368827016986699793,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "6a234a6d36881e85",
-  "ts": "2026-11-30T13:13:26+08:00",
-  "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
-  "title_zh": "Ripple的借贷系统获得足够投票，将利息支付引入XRP账本",
-  "body": "",
-  "summary": "Ripple借贷系统投票通过，XRP账本将实现利息支付。",
-  "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
-  "source": "CoinDesk",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a897c1a759e2",
-  "sources": [
-   "CoinDesk"
-  ],
-  "pushed": false,
-  "sh": 330417152368986296,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "096462bea03feeda",
-  "ts": "2026-11-30T13:13:06+08:00",
-  "title": "英国央行高层明年集中换届，近半数货币政策委员将离任",
-  "title_zh": "英国央行高层明年集中换届，近半数货币政策委员将离任",
-  "body": "金十数据11月30日讯，据英国金融时报报道，英国央行明年将面临高层决策者集中离任的局面。在短短一周内，负责制定利率的货币政策委员会九名成员中，将有四人离职。英国央行确认，货币政策委员会外部委员艾伦·泰勒将在现任任期于9月1日结束后不再寻求连任。英国央行首席经济学家休·皮尔本月早些时候表示，他也不会在9月5日任期结束后寻求续任。英国央行副行长戴夫·拉姆斯登正准备在9月3日第二个、也是最后一个任期结束时离职。货币政策委员会外部委员凯瑟琳·曼恩的第二个任期则将于8月31日结束。此次人事调整预示着英国货币政策将进入一个充满不确定性的时期。在英国央行9月中旬举行利率决策会议前，九人组成的货币政策委员会将有近半数成员更替。与此同时，英国政府各部门部长已开始内部讨论英国央行行长安德鲁·贝利的继任人选，其任期将于2028年3月结束。",
-  "summary": "英国央行货币政策委员会近半数成员明年将离任。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "英国央行政策不确定性增加。",
-  "cluster_id": "74b83c93164c",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 627719327058846500,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
