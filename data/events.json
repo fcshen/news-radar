@@ -1,5 +1,29 @@
 [
  {
+  "id": "b932f7d4600a5c2d",
+  "ts": "2026-12-06T19:07:12+08:00",
+  "title": "南非国家运输集团港口码头公司：最新评估仍显示，公司的网络安全系统阻止了公司数据遭到泄露",
+  "title_zh": "",
+  "body": "南非国家运输集团港口码头公司：最新评估仍显示，公司的网络安全系统阻止了公司数据遭到泄露。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1d52c0873151",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14776417162410353550,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "43d5ba8022f63b89",
   "ts": "2026-12-06T19:06:56+08:00",
   "title": "南非国家运输集团港口码头公司：独立运营的德班门户码头未受到此次事件影响，因为该码头使用独立的系统",
@@ -36,17 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "算力行业相关股票可能受关注。",
   "cluster_id": "abfae3ae411a",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8360360707631908109,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -87,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "投资者转向低波动资产，可能影响A股和ETF流动性。",
   "cluster_id": "3c8890cef293",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9051118648452666160,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -1373,18 +1399,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "可能提升市场对违规资金占用的关注，影响相关公司股价和投资者信心。",
   "cluster_id": "081ac2b5dd93",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7886798715634061828,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502879,31 +502906,6 @@
   "pushed": false,
   "sh": 13204799542944700869,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "468eb24f0b65c497",
-  "ts": "2026-11-30T12:00:30+08:00",
-  "title": "Copper Extends Gains After Last Week’s Surge From 11-Month Low",
-  "title_zh": "Bloomberg Markets：铜价自11个月低点反弹后继续上涨",
-  "body": "Copper edged higher in early trading on Monday, after big swings last week that saw prices rebound sharply in the last two sessions from an 11-month low.",
-  "summary": "铜价在周一早间交易中上涨，上周价格自11个月低点大幅反弹。",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-30/copper-extends-gains-after-last-week-s-surge-from-11-month-low",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 50.0,
-  "level": "L1",
-  "impact": "可能提振相关金属股及期货价格",
-  "cluster_id": "1c03eb7e1e33",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 4731608707342444612,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
