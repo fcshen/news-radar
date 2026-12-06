@@ -74,6 +74,31 @@
   "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "452d7820355e13d4",
+  "ts": "2026-12-07T02:15:56+08:00",
+  "title": "Progressive officer sells $645,589 in common stock",
+  "title_zh": "Progressive高管出售645,589股普通股",
+  "body": "",
+  "summary": "Progressive公司一名高管出售了价值645,589美元的普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/progressive-officer-sells-645589-in-common-stock-93CH-5069705",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6f03ce112275",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10564195818447589959,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "45115d8a1187c3e0",
   "ts": "2026-12-07T02:14:26+08:00",
   "title": "Brazil court backs law that could cut ex-president Jair Bolsonaro’s 27-year sentence",
@@ -334,16 +359,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "6405ec28149d",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 1283836456244993391,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502813,33 +502839,5 @@
   "pushed": false,
   "sh": 7390050059161707403,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "76c38a07fd54befd",
-  "ts": "2026-11-30T14:40:49+08:00",
-  "title": "千问 Qwen-Audio-3.1-Live 正式发布",
-  "title_zh": "千问 Qwen-Audio-3.1-Live 正式发布",
-  "body": "今天，Qwen-Audio-3.1-Live 正式发布。这是一款面向实时通话与任务协作的全双工实时语音模型，支持边听、边说、边办事。用户可以在模型回答时继续补充信息，模型根据新听到的内容调整回应，让交流更自然、连贯。",
-  "summary": "千问发布全双工实时语音模型Qwen-Audio-3.1-Live，支持边听边说。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8033891.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0422c5a1aabb",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 16448001345390133763,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
  }
 ]
