@@ -1,5 +1,55 @@
 [
  {
+  "id": "cd271c11c39068e0",
+  "ts": "2026-12-06T21:31:28+08:00",
+  "title": "Congress Examines Gaps in Nvidia Chip Oversight",
+  "title_zh": "国会审查英伟达芯片监管漏洞",
+  "body": "Republican Senator Mike Rounds of South Dakota tells Bloomberg This Weekend’s David Gura that he wants answers about an 18-month delay in the Commerce Department’s investigation into the potential diversion of Nvidia chips to China, as CEO Jensen Huang prepares for another congressional hearing. In the interview aired by hosts Christina Ruffini and Tim Stenovec, Rounds also discusses the national security risks of advanced chip exports and whether keeping China reliant on US technology outweighs those concerns. (Source: Bloomberg)",
+  "summary": "南达科他州共和党参议员Mike Rounds要求解释商务部调查英伟达芯片可能被转至中国的18个月延迟。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 65.0,
+  "level": "L1",
+  "impact": "芯片出口监管加强可能影响相关产业链公司业绩。",
+  "cluster_id": "3322b85a2ff6",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3908253020837064173,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "944c53bb953f3686",
+  "ts": "2026-12-06T21:30:00+08:00",
+  "title": "Tottenham Hotspur vs Arsenal – Premier League",
+  "title_zh": "托特纳姆热刺 vs 阿森纳 - 英超联赛",
+  "body": "Follow updates from the north London derby, including the build-up, analysis and live text commentary of the game.",
+  "summary": "英超联赛北伦敦德比赛事即将开始，包括赛前准备、比赛分析和实时文字报道。",
+  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/6/tottenham-hotspur-vs-arsenal-premier-league?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3473ec9d07b2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6070861404240232726,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "84e8e518b78a467c",
   "ts": "2026-12-06T21:27:38+08:00",
   "title": "中国海警局公布菲蓄意干扰我海洋调查作业现场视频",
@@ -502856,56 +502906,5 @@
   "sh": 3915090929580323600,
   "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "4e55c52155019d82",
-  "ts": "2026-11-30T13:15:29+08:00",
-  "title": "波兰航空导航服务局:波兰热舒夫机场因军用航空活动而关闭",
-  "title_zh": "",
-  "body": "波兰航空导航服务局:波兰热舒夫机场因军用航空活动而关闭。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzp0037479.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9d88d94254f6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 419105946165114759,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "81ec645fce9b6e71",
-  "ts": "2026-11-30T13:13:36+08:00",
-  "title": "澳大利亚S&P/ASX 200指数收盘上涨1.1%，至8929点",
-  "title_zh": "",
-  "body": "澳大利亚S&P/ASX 200指数收盘上涨1.1%，至8929点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzm3260070.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "07782cbd142b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9368827016986699793,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
