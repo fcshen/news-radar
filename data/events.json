@@ -36,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.7,
+  "score": 27.4,
   "level": "L0",
   "impact": "",
   "cluster_id": "a41156adcdbe",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10958686219543772329,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -325,6 +326,31 @@
   "engine": "primary"
  },
  {
+  "id": "f10ec7c8d50e6992",
+  "ts": "2026-12-06T18:30:53+08:00",
+  "title": "Viva Industries buys $120,000 in Rainmaker Worldwide stock",
+  "title_zh": "Viva Industries购入Rainmaker Worldwide股票12万美元",
+  "body": "",
+  "summary": "Viva Industries购买Rainmaker Worldwide股票价值12万美元。",
+  "url": "https://www.investing.com/news/insider-trading-news/viva-industries-buys-120000-in-rainmaker-worldwide-stock-93CH-5069583",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "58d32136af7e",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5971122785089240191,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "0bb64210c6024684",
   "ts": "2026-12-06T18:30:25+08:00",
   "title": "Israel kills Hamas military chief in Gaza",
@@ -373,6 +399,31 @@
   "pushed": false,
   "sh": 10680224081584921208,
   "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "d5c5b5e197f6ad82",
+  "ts": "2026-12-06T18:26:53+08:00",
+  "title": "Bitcoin hovers above $44k as security overhaul and mounting losses grip market",
+  "title_zh": "比特币价格徘徊在4.4万美元上方，市场面临安全升级和损失加剧",
+  "body": "",
+  "summary": "比特币价格稳定在4.4万美元左右，市场遭遇安全升级挑战和损失增加。",
+  "url": "https://www.investing.com/news/cryptocurrency-news/bitcoin-hovers-near-44k-as-security-overhaul-and-mounting-losses-grip-market-5069451",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "e44d115d9c05",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14507330699472404598,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -502858,55 +502909,5 @@
   "sh": 13952175510027411430,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e598a0a854705c20",
-  "ts": "2026-11-30T11:48:20+08:00",
-  "title": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
-  "title_zh": "汽车之家广州车展超级直播周观察：见证中国品牌向上，服务用户购车决策",
-  "body": "作为国内车市的年度收官大戏，2026广州车展如期拉开帷幕。本届广州车展以“新科技·新生活”为主题，汇集海内外多款重磅新车，也是观察国内新能源汽车技术迭代、消费市场风向最重要的窗口。",
-  "summary": "2026广州车展开幕，以新科技为主题，展示多款新车。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739993.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "汽车行业动态可能影响相关股票和ETF表现。",
-  "cluster_id": "433e77631096",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 4008393403565990548,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7b6a6b6e61afdc25",
-  "ts": "2026-11-30T11:47:06+08:00",
-  "title": "美国海啸预警系统：对于北美地区的美国和加拿大太平洋沿岸，不存在海啸威胁",
-  "title_zh": "",
-  "body": "美国海啸预警系统：对于北美地区的美国和加拿大太平洋沿岸，不存在海啸威胁。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstp3314831.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3638a28c36fb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 475892889591877425,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
