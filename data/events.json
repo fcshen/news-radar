@@ -1,5 +1,30 @@
 [
  {
+  "id": "71d21434e5db2142",
+  "ts": "2026-12-06T10:24:21+08:00",
+  "title": "受雨雪雾天气影响 多地国省干线实施封闭管控",
+  "title_zh": "受雨雪雾天气影响 多地国省干线实施封闭管控",
+  "body": "记者从交通运输部路网中心了解到，截至今早（6日）9时，因降雪及路面结冰，山西、内蒙古、辽宁、青海等4省（区）国省干线共有26个路段采取主动封闭管控措施（涉及23条高速公路）。因大雾，河北、山东、重庆、四川等4省（市）国省干线共有26个路段采取主动封闭管控措施（涉及24条高速公路），均为关闭收费站。因降雨，山西国省干线共有14个路段采取主动封闭管控措施（涉及10条高速公路），均为关闭收费站。（央视新闻）",
+  "summary": "山西、内蒙古等四省国省干线因雨雪雾天气封闭管控，涉及多条高速公路。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcefkr7709345.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响相关地区物流及运输行业，需关注相关行业股票表现。",
+  "cluster_id": "37cf2c83ae1e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13532514521249992130,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "3e54d1b927cb3d94",
   "ts": "2026-12-06T10:21:32+08:00",
   "title": "也门政府批准成立也门与沙特合资电信公司",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 4766263219267115026,
   "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "71f5713a5f3268f4",
+  "ts": "2026-12-06T10:19:56+08:00",
+  "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+  "title_zh": "黎巴嫩真主党抗议中发生冲突，80多名士兵和安保人员受伤",
+  "body": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
+  "summary": "黎巴嫩真主党抗议活动中，80多名士兵和安保人员受伤。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "41250dd1c902",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4036422471470041938,
+  "reason": "tier=55 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -719,16 +769,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "人工智能技术发展可能影响相关产业链。",
   "cluster_id": "f6a233857ffc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11116117780940808234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502737,58 +502788,6 @@
   "pushed": false,
   "sh": 17036972260851843806,
   "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d8711285872e7ef3",
-  "ts": "2026-11-30T09:31:53+08:00",
-  "title": "中证500股指期货（IC）主力合约日内涨幅扩大至1.00%，现报6375.0点",
-  "title_zh": "",
-  "body": "中证1000股指期货（IM）主力合约日内涨超2.00%，现报6078.0点。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3be626dd7d94",
-  "sources": [
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16053896788698530669,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "57a9365c50b451c5",
-  "ts": "2026-11-30T09:31:50+08:00",
-  "title": "利比亚召回驻乌克兰大使就乌袭击利港口进行磋商",
-  "title_zh": "利比亚召回驻乌克兰大使就乌袭击利港口进行磋商",
-  "body": "利比亚民族统一政府外交部29日宣布，鉴于乌克兰在利比亚东部城市班加西港口及附近海域对俄罗斯船只发动袭击，利比亚已召回驻乌克兰大使回国磋商。利比亚民族统一政府外交部在一份声明中说，代理外长塔希尔·巴奥尔在会见驻乌克兰大使时重申，利比亚反对乌克兰军队采取的行动，这些行为侵犯了利比亚主权，违背了国际法、国际公约及相关准则。(新华社)",
-  "summary": "利比亚召回驻乌克兰大使，就乌克兰袭击利比亚港口进行磋商。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "地缘政治紧张可能影响能源市场。",
-  "cluster_id": "fbe0c13739c5",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14890598100826115780,
-  "reason": "tier=55 ent=1['乌克兰'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
