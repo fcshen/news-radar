@@ -3013,17 +3013,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0a2d20b001f5",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 372645953201780912,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "d09e71d2119205f4",
@@ -3462,16 +3463,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 46.0,
+  "score": 48.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "22cbba46a490",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 17816922109944064325,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
