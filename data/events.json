@@ -1,5 +1,29 @@
 [
  {
+  "id": "196907bfbf54b4c8",
+  "ts": "2026-12-06T16:19:55+08:00",
+  "title": "中国地震台网正式测定：12月06日16时14分在新疆巴音郭楞州且末县（北纬37.10度，东经86.10度）发生3.2级地",
+  "title_zh": "",
+  "body": "震，震源深度10千米。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerxp4025306.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0083fc9beeb0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14617425351212794713,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "52a5ca73764e1173",
   "ts": "2026-12-06T16:18:08+08:00",
   "title": "日本在野党高层强调应坚持“无核三原则”",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "港股市场活跃度提升，或影响相关ETF及期货交易。",
   "cluster_id": "c052e08bc20d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17011829986176420432,
-  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502858,31 +502883,6 @@
   "pushed": false,
   "sh": 1421686477669300843,
   "reason": "tier=55 ent=2['京东', '拼多多'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0c4740c27ec70fe6",
-  "ts": "2026-11-30T11:01:08+08:00",
-  "title": "Enovis officer buys $150,000 in company stock",
-  "title_zh": "Enovis高管购买15万美元公司股票",
-  "body": "",
-  "summary": "Enovis公司高管以个人名义购买了价值15万美元的公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/enovis-officer-buys-150000-in-company-stock-93CH-5054861",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8e30c2f84e82",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1338714370402440804,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
