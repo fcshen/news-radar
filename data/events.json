@@ -74,6 +74,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "665e25c407dd2aca",
+  "ts": "2026-12-06T16:19:52+08:00",
+  "title": "North Korea hails stronger China ties following Kim’s landmark Beijing visit",
+  "title_zh": "朝鲜赞扬金正恩访华后中朝关系加强",
+  "body": "",
+  "summary": "金正恩访问北京，朝鲜称赞与中国关系加强。",
+  "url": "https://www.investing.com/news/economy-news/north-korea-hails-stronger-china-ties-following-kims-landmark-beijing-visit-5069544",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ab34fcf210b2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10160376011546035459,
+  "reason": "tier=55 ent=1['north korea'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "52a5ca73764e1173",
   "ts": "2026-12-06T16:18:08+08:00",
   "title": "日本在野党高层强调应坚持“无核三原则”",
@@ -4124,16 +4149,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "c284694884c3",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 121608808979335524,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502857,32 +502883,5 @@
   "sh": 14841350182177221482,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=0 burst=5",
   "tries": 1
- },
- {
-  "id": "1cd55bfb134234aa",
-  "ts": "2026-11-30T11:01:40+08:00",
-  "title": "引望发布智能底盘开放生态平台",
-  "title_zh": "引望发布智能底盘开放生态平台",
-  "body": "2026广州车展期间，华为引望举办智能底盘生态伙伴论坛，正式发布OpenChassis智能底盘开放生态平台。该平台可支撑车企打造自主自研的集团平台和差异化运动控制能力。",
-  "summary": "华为引望发布OpenChassis智能底盘开放生态平台，支持车企自研运动控制能力。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstk8019690.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "智能底盘技术发展或影响相关产业链公司业绩。",
-  "cluster_id": "74e269dd9670",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8048858254166100425,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
