@@ -1,5 +1,31 @@
 [
  {
+  "id": "3564b0c0a7bfb452",
+  "ts": "2026-12-06T17:46:28+08:00",
+  "title": "Lebanon's Aoun urges de-escalation after days of protests by Hezbollah supporters",
+  "title_zh": "黎巴嫩总统呼吁降级紧张局势",
+  "body": "Dec 6 (Reuters) - Lebanese President Joseph Aoun on Sunday calledfor a de-escalation after days of protests by Hezbollah supporters, in which soldiers and security personnel have been injured.The protests began on Tuesday after the government referred the caseof 13 people accused of smuggling explosives for the Iran-backed group to the Judicial Council, a court which deals with national security cases.Prime Minister Nawaf Salam said on Saturday that at least 80 soldiers and security personnel had been injured since the demonstrations began.",
+  "summary": "黎巴嫩总统呼吁平息真主党支持者抗议引发的紧张局势，已有士兵和安保人员受伤。",
+  "url": "https://www.al-monitor.com/originals/2026/12/lebanons-aoun-urges-de-escalation-after-days-protests-hezbollah-supporters",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 84.0,
+  "level": "L2",
+  "impact": "中东地区政治动荡可能影响区域经济及能源供应。",
+  "cluster_id": "504160fbbd52",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": true,
+  "sh": 14386156157041596447,
+  "reason": "tier=80 ent=1['hezbollah'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "72c4cb6a9fc28f10",
   "ts": "2026-12-06T17:43:15+08:00",
   "title": "闫俊杰：MiniMax发明了稀疏注意力机制MSA",
@@ -12,16 +38,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "AI技术进步可能影响相关科技股表现。",
   "cluster_id": "2202061db9b4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14524121095579461662,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "3307cff539d1b1aa",
+  "ts": "2026-12-06T17:42:12+08:00",
+  "title": "China finds AI training data compliance issues at over 60% of inspected firms",
+  "title_zh": "中国发现60%以上被检查企业AI训练数据合规问题",
+  "body": "",
+  "summary": "中国对AI训练数据进行检查，发现60%以上企业存在合规问题。",
+  "url": "https://www.investing.com/news/economy-news/china-finds-ai-training-data-compliance-issues-at-over-60-of-inspected-firms-5069562",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "可能影响AI相关企业及行业表现。",
+  "cluster_id": "7be09d42a724",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14496464329481891032,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=12 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -502845,55 +502897,6 @@
   "pushed": false,
   "sh": 14160931482260074864,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e6fc529ab710a2ea",
-  "ts": "2026-11-30T11:21:11+08:00",
-  "title": "太平洋海啸预警中心：下一条信息将在一小时后发布，如有需要会提前发布",
-  "title_zh": "",
-  "body": "太平洋海啸预警中心：下一条信息将在一小时后发布，如有需要会提前发布。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9dd51da12334",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6044462563898204171,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "48b448a139c2b56a",
-  "ts": "2026-11-30T11:21:06+08:00",
-  "title": "Sumitomo Mitsui DS’s Kunibe Looks to Add French Bonds After Exit",
-  "title_zh": "三井住友DS资产管理考虑年底增持法国国债",
-  "body": "Sumitomo Mitsui DS Asset Management’s Shinji Kunibe is looking to add French government bonds through the year-end, reversing a move to exit the debt earlier as he turns more constructive on the market.",
-  "summary": "三井住友DS资产管理Kunibe考虑年底增持法国政府债券，此前曾计划退出。",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-30/sumitomo-mitsui-ds-s-kunibe-looks-to-add-french-bonds-after-exit",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "可能影响欧洲债券市场情绪。",
-  "cluster_id": "44c2abbca047",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 4766602906638817300,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
