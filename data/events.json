@@ -1,5 +1,30 @@
 [
  {
+  "id": "65f2dcf41c4bc0f2",
+  "ts": "2026-12-06T14:29:33+08:00",
+  "title": "古茗回应“买一送一活动小程序卡死”：今年消费者热情更高，参与人多",
+  "title_zh": "古茗回应“买一送一活动小程序卡死”：今年消费者热情更高，参与人多",
+  "body": "12月6日，近日，茶饮品牌“古茗”开启买一送一活动，但多位消费者在社交媒体上反馈称，活动火爆，全国消费者一起挤在小程序排队购买。有网友表示，在小程序下单时，“点是没反应了，付是付不了的，点完发现根本不是买一送一的价格”，因小程序卡死，导致原本六万多人排了一个半小时，后又需要重新排两万多人。对于该情况，古茗方面向新浪财经解释称：“每年的冬季买一送一活动，今年消费者热情更高，参与人多。”",
+  "summary": "古茗买一送一活动火爆，小程序卡死，消费者排队时间长。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerxp3949324.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "消费者热情可能影响相关消费股表现。",
+  "cluster_id": "2a457c44557a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1935693850681906553,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "80a91418d278cae5",
   "ts": "2026-12-06T14:23:29+08:00",
   "title": "2 HSBC clients in Hong Kong report losing money through UK ATM withdrawals",
@@ -112,17 +137,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "可能影响日元汇率及全球股市表现",
   "cluster_id": "6f51b816c063",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7267388635965104658,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502837,32 +502864,6 @@
   "pushed": false,
   "sh": 112415333961439970,
   "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "24bdfc1189827108",
-  "ts": "2026-11-30T10:23:45+08:00",
-  "title": "澳大利亚央行：本国金融系统运营风险正在上升",
-  "title_zh": "澳大利亚央行：本国金融系统运营风险上升",
-  "body": "就在微软软件故障导致全球多家企业受影响数周之后，澳大利亚储备银行一名高管表示，澳大利亚金融系统面临的运营中断风险有所升高。金融稳定部副主任克莱尔·努恩周一在悉尼发表讲话称，随着金融体系伴随技术发展不断演变，系统之间关联性增强，愈发依赖公共基础设施与服务供应商，相关风险正在上升。",
-  "summary": "澳大利亚央行高管指出，金融系统运营中断风险因技术发展而上升。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmt0134607.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "可能影响金融科技股及依赖金融基础设施的ETF表现。",
-  "cluster_id": "2ca1f40e7641",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3930826124008125233,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
