@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "1c9792a4f96d9199",
+  "ts": "2026-12-06T12:16:01+08:00",
+  "title": "公安部网安局：生成式人工智能安全，需要我们共同维护",
+  "title_zh": "公安部网安局：生成式人工智能安全，需要我们共同维护",
+  "body": "金十数据12月6日讯，据公安部网安局消息，公安机关依照《公安机关网络空间安全监督检查办法》（公安部令第176号）的工作要求，以“全链打击、类案打击、生态治理”为导向，坚持打管衔接，对网络运营者、数据处理者、个人信息处理者等履行法律法规规定的网络安全、数据安全、信息安全义务情况开展监督检查，以防范、治理网络违法犯罪。2026年，公安部网安局组织各地公安网安部门，针对已备案登记的人工智能大模型、服务开展监督检查工作。从情况分析来看，信息安全、网络安全、数据安全三条线上暴露的短板，呈现出一种共同的底层特征：多数运营主体的防护资源仍然集中在“让模型少说错话”的层面，而对模型输出内容、数据的流转、使用，缺乏可验证的管控能力。公安部网安局提出三点建议：一是压实主体责任，厘清备案与安全的边界。二是推动制度落地，杜绝“设备空转、制度空转”。三是安全治理应坚持关口前移、系统防控。",
+  "summary": "公安部网安局开展人工智能大模型安全监督检查，指出多数运营主体防护资源集中在模型输出层面。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响人工智能相关企业合规成本和业务发展。",
+  "cluster_id": "64ad382b7a0a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15344416688716404803,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e73c11498ca22d99",
   "ts": "2026-12-06T12:15:21+08:00",
   "title": "福建省塑料行业开展供需对接活动 7个优质项目现场签约",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "塑料行业项目签约可能影响相关产业链公司股价。",
   "cluster_id": "d167b9d6cd63",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11376325850766299944,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502787,30 +502813,5 @@
   "pushed": false,
   "sh": 13009961510923210808,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "ef333bcdabd0fa88",
-  "ts": "2026-11-30T09:51:31+08:00",
-  "title": "三大指数集体翻红",
-  "title_zh": "",
-  "body": "三大指数集体翻红。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5058647ff78b",
-  "sources": [
-   "新浪财经7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 16358493002298654200,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
