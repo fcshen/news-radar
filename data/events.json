@@ -1,5 +1,30 @@
 [
  {
+  "id": "fd9579600ee3a790",
+  "ts": "2026-12-06T23:45:04+08:00",
+  "title": "沙特领导的联军称利雅得一座大楼遭袭，初步报告显示无人员伤亡",
+  "title_zh": "",
+  "body": "沙特领导的联军称利雅得一座大楼遭袭，初步报告显示无人员伤亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfpcc3723960.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "335af7895c64",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 38101727607303373,
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "388d00db75e75317",
   "ts": "2026-12-06T23:41:35+08:00",
   "title": "美国司法部长布兰奇不排除司法部后续约谈黄仁勋的可能性，称是否传唤黄仁勋由检方决定",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 1475470194516256961,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c80f3646db66571e",
+  "ts": "2026-12-06T23:41:01+08:00",
+  "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
+  "title_zh": "英伟达CEO黄仁勋面临中美双方审查",
+  "body": "Republican Senator Kevin Cramer of North Dakota tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that he has serious national security concerns about Nvidia CEO Jensen Huang’s ties to China and questions whether US officials did enough to prevent advanced chips from reaching the country. Speaking at the Reagan National Defense Forum, Cramer also discusses bipartisan scrutiny of Nvidia, the need for stronger export controls and his hopes for a defense spending agreement exceeding $1 trillion. (Source: Bloomberg)",
+  "summary": "北达科他州共和党参议员凯文·克拉默对英伟达CEO黄仁勋与中国关系表示担忧，质疑美国官员是否足够阻止先进芯片流入中国。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "英伟达股价可能受影响",
+  "cluster_id": "f278a860156b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15356205697616452687,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d6959764637ec57b",
@@ -173,6 +223,31 @@
   "pushed": false,
   "sh": 14966799607985518689,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "00485cfb508e445d",
+  "ts": "2026-12-06T23:23:21+08:00",
+  "title": "Ukraine, IMF reach staff-level deal to unlock $1.6 bln in wartime aid",
+  "title_zh": "乌克兰与国际货币基金组织达成协议，释放16亿美元战时援助",
+  "body": "",
+  "summary": "乌克兰与国际货币基金组织就16亿美元战时援助达成协议。",
+  "url": "https://www.investing.com/news/economy-news/ukraine-imf-reach-stafflevel-deal-to-unlock-16-bln-in-wartime-aid-5069666",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "可能提振市场对乌克兰经济恢复的信心。",
+  "cluster_id": "b22b05179973",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 133472225305052578,
+  "reason": "tier=55 ent=3['IMF', 'imf'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "9273ae671c9db661",
@@ -502814,81 +502889,5 @@
   "sh": 4015689594329218574,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=38 sev=8 pct=0 op=N spread=0 burst=5",
   "tries": 1
- },
- {
-  "id": "470c3a9e0f7c046b",
-  "ts": "2026-11-30T14:04:31+08:00",
-  "title": "Minerals Technologies to buy Clariant adsorbents unit for $957M",
-  "title_zh": "Minerals Technologies收购Clariant吸附剂部门，金额9.57亿美元",
-  "body": "",
-  "summary": "Minerals Technologies拟以9.57亿美元收购Clariant吸附剂部门。",
-  "url": "https://www.investing.com/news/company-news/minerals-technologies-to-buy-clariant-adsorbents-unit-for-957m-93CH-5054959",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "化工行业并购活动可能影响相关企业股价。",
-  "cluster_id": "19a54de7348b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 404460722280434821,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6baaa35aa93dbb3c",
-  "ts": "2026-11-30T14:04:30+08:00",
-  "title": "棕榈油价格料创2025年4月以来最大单月跌幅",
-  "title_zh": "棕榈油价格料创2025年4月以来最大单月跌幅",
-  "body": "金十数据11月30日讯，受全球第二大棕榈油生产国马来西亚库存增加以及需求疲软拖累，棕榈油价格有望录得19个月来最大单月跌幅。在经历此前两个交易日的上涨后，吉隆坡棕榈油期货价格回落，交投于4285林吉特/吨附近。11月以来，棕榈油价格已累计下跌8.4%。农业分析师Alvin Tai在报告中指出，作为行业风向标的马来西亚棕榈油库存，可能会在11月达到峰值，随后在明年第三季度前稳步下降。Tai写道，库存水平此前曾触及360万吨的高位，反映出2026年期间产量超过了出口量。Sunvin 集团研究主管Anilkumar Bagani表示，供应增加、需求低迷以及能源价格大幅下跌，是棕榈油本月走弱的主要原因，新的需求可能需要较长时间才能显现。",
-  "summary": "马来西亚棕榈油库存增加，需求疲软，价格有望录得19个月最大跌幅。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "棕榈油期货价格波动可能影响相关产业链企业盈利。",
-  "cluster_id": "0538fff38754",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2894364260208197992,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0f603ec0540b7375",
-  "ts": "2026-11-30T14:03:31+08:00",
-  "title": "剑指 SpaceX：印度初创公司 Astrobase 融资 7500 万美元，押注可重复使用火箭",
-  "title_zh": "剑指 SpaceX：印度 Astrobase 融资 7500 万美元",
-  "body": "【剑指 SpaceX：印度初创公司 Astrobase 融资 7500 万美元，押注可重复使用火箭】当地时间 29 日，据外媒 TechCrunch 报道，印度航天初创公司 Astrobase 获得 7,500 万美元（现汇率约合 5 亿元人民币）新一轮融资，计划开发采用 SpaceX 同款先进发动机架构的可重复使用火箭。本轮融资后，成立仅两年的 Astrobase 累计股权融资额达到 8,400 万美元（现汇率约合 5.6 亿元人民币）。",
-  "summary": "印度航天初创公司 Astrobase 获得 7500 万美元融资，开发可重复使用火箭。",
-  "url": "http://finance.eastmoney.com/a/202611303942764733.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "60c85e3dabd8",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14926970691144010753,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
