@@ -1,5 +1,53 @@
 [
  {
+  "id": "4e1d7c19ee0837df",
+  "ts": "2026-12-06T20:17:42+08:00",
+  "title": "目前天津界内高速公路全部封闭",
+  "title_zh": "",
+  "body": "（天津发布）",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a36bd8db4409",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11147335296390173161,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "e1914be2a48e5854",
+  "ts": "2026-12-06T20:17:07+08:00",
+  "title": "乌克兰总统泽连斯基：我对美国总统特朗普的建议——世界上最强大军队和经济的总统——是与普京改变战术，推动他进行谈判",
+  "title_zh": "",
+  "body": "由特朗普总统决定以何种形式进行，可以是温和的也可以是强硬的。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "24651f5d6271",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3656415397545005466,
+  "reason": "tier=55 ent=4['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "45d838bab8f39771",
   "ts": "2026-12-06T20:16:56+08:00",
   "title": "国雄资本：将在两年内投入20亿元，重仓大湾区AI与硬科技",
@@ -134,16 +182,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "航空股可能受交付计划影响",
   "cluster_id": "f96c3d6f0771",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10290232722120770048,
-  "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -283,17 +332,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响地理信息相关行业，如导航、测绘等。",
   "cluster_id": "d3daa6df2cdb",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11326648553356425355,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502842,55 +502892,6 @@
   "pushed": false,
   "sh": 2289342791921565299,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6aa0569b9d6c97f2",
-  "ts": "2026-11-30T12:50:14+08:00",
-  "title": "美元已经强了三个月，黄金和美股都在等它松手，12月加息预期打满，市场是否终于有机会改写局面",
-  "title_zh": "",
-  "body": "其实除了加不加息之外，还有一条线索，关系到这次行情能走多远，点击查看详情。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "1f09215f9fd5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4849708391091581816,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c7e3ccb651b5ef0e",
-  "ts": "2026-11-30T12:50:09+08:00",
-  "title": "不开了？“山西人的Labubu”北京首店围挡没了！网友：还等着北京限定呢",
-  "title_zh": "不开了？“山西人的Labubu”北京首店围挡没了！网友：还等着北京限定呢",
-  "body": "【不开了？“山西人的Labubu”北京首店围挡没了！网友：还等着北京限定呢】近日，不少网友发帖称，北京朝阳合生汇的佛小伴围挡已经变成其他店铺围挡。北京商报小编致电北京朝阳合生汇，工作人员表示，原本佛小伴围挡的位置确实已无佛小伴围挡，不知道这家店还开不开。",
-  "summary": "网友发现“山西人的Labubu”北京首店围挡消失，未知是否继续开业。",
-  "url": "http://finance.eastmoney.com/a/202611303942720617.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0cffb7c11468",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7900933767753996021,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
