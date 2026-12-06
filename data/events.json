@@ -1,5 +1,30 @@
 [
  {
+  "id": "670db9835bdb297c",
+  "ts": "2026-12-06T15:50:15+08:00",
+  "title": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青",
+  "title_zh": "朝鲜《劳动新闻》：以社会主义为核心的朝中友谊万古长青",
+  "body": "据朝中社6日报道，朝鲜《劳动新闻》当日发表社论说，朝鲜劳动党总书记、国务委员长金正恩日前访问中国，是具有重大意义的历史行程。以社会主义为核心的朝中友谊万古长青。社论说，朝中关系在两党两国最高领导人的往来、接触和战略引领下迎来了新的全盛期。两党两国最高领导人的亲密关系和真正的同志情谊是朝中友谊不为国际风云变幻和挑战所动摇、不断取得发展的原动力。社论说，两党沟通进一步加强，两国人民的友谊日益加深，根据共同利益加强相互支持与合作，在各领域大力推动双边关系发展。社论强调，不论国际形势如何变幻，两党、两国政府加强和发展朝中传统友谊、维护双方共同利益和良好战略环境的立场坚定不移。社论说，因友谊的传统而特殊、因共同的理念而特殊、因始终不渝的传承而特殊的朝中关系，因两党、两国人民的信赖和友谊而进一步得到巩固。（新华社）",
+  "summary": "朝鲜《劳动新闻》社论称金正恩访华意义重大，强调朝中友谊万古长青。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerym7621037.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7845fe2ac6c3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10810914005570693360,
+  "reason": "tier=55 ent=1['朝鲜'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a97d05bf32148b24",
   "ts": "2026-12-06T15:49:20+08:00",
   "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
@@ -493,16 +518,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "公司回购可能影响股价，需关注资金使用及市场情况。",
   "cluster_id": "a22b5a1ad742",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3544026685579809577,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -518,16 +544,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "迈威生物股价可能受临床试验进展影响。",
   "cluster_id": "d03f73b3b71c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3524126730846480040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -697,17 +724,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9ef876d5ecf1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9147247023612785932,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "03f5ec074fade6a8",
@@ -502850,29 +502878,5 @@
   "sh": 2456177885612799462,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "ba24425a3a66e646",
-  "ts": "2026-11-30T10:51:38+08:00",
-  "title": "中国地震台网自动测定：11月30日10时48分在新疆喀什地区塔什库尔干县附近（北纬36.15度，东经76.99度）发生4",
-  "title_zh": "",
-  "body": ".4级左右地震，最终结果以正式速报为准。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstk3563266.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e07e1df680bb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2943840094419794537,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
