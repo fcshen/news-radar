@@ -1293,17 +1293,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 71.0,
+  "score": 73.0,
   "level": "L2",
   "impact": "英伟达股价可能受影响",
   "cluster_id": "f278a860156b",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 15356205697616452687,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "984f242f8a0586d1",
@@ -1470,16 +1472,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "地缘政治风险上升，可能影响能源市场。",
   "cluster_id": "ff61d444d686",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8413072341560608996,
-  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
