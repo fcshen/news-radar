@@ -1,5 +1,30 @@
 [
  {
+  "id": "4fadb4959eefe7af",
+  "ts": "2026-12-06T12:13:04+08:00",
+  "title": "印尼东爪哇省一市场建筑坍塌致3人死亡",
+  "title_zh": "印尼东爪哇省一市场建筑坍塌致3人死亡",
+  "body": "金十数据12月6日讯，据印度尼西亚方面6日消息，该国东爪哇省一市场建筑当天凌晨发生坍塌，已造成3人死亡。消息称，事故发生于当地时间4时许，位于东爪哇省玛琅县一处市场内，一栋两层建筑发生部分坍塌。有当地居民称，事发前曾听到异常声响，随后传来一声巨响。当时市场内已有不少商贩和采购者，部分人员被埋在建筑废墟下。当地警方和消防部门等已赶赴现场展开搜救。事故具体原因仍在调查中。",
+  "summary": "印尼东爪哇省一市场建筑发生坍塌，已致3人死亡。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2953177720a5",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5659263763628095011,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "386405fb81ba23e0",
   "ts": "2026-12-06T12:08:47+08:00",
   "title": "以色列国防军和以色列国家安全总局（辛贝特）表示，已在加沙打击一名哈马斯高级恐怖分子，详情稍后公布",
@@ -261,16 +286,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "相关公司股价或受影响",
   "cluster_id": "de4d49efb34d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9306624292676027676,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502785,30 +502811,5 @@
   "pushed": false,
   "sh": 7872231090091261479,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "020916cb2f8a375f",
-  "ts": "2026-11-30T09:50:51+08:00",
-  "title": "伊朗曾利用“星链”攻击美军？ 特朗普：有可能 但咱们消息肯定是最灵通的",
-  "title_zh": "伊朗曾利用“星链”攻击美军？ 特朗普：有可能 但咱们消息肯定是最灵通的",
-  "body": "11月29日，美国总统特朗普被问到有关伊朗曾利用“星链”（攻击美军）一事，他回应称：他们有可能那么做，是的。而且别人能获取的，我们都能拿到。（参考消息）",
-  "summary": "特朗普称伊朗可能利用“星链”攻击美军，称美国消息最灵通。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "国际局势影响，需关注相关军工企业动态。",
-  "cluster_id": "2b28d090aa34",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4752980048848744016,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
