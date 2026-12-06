@@ -26,6 +26,31 @@
   "engine": "primary"
  },
  {
+  "id": "106c4cc267174a5c",
+  "ts": "2026-12-06T18:23:00+08:00",
+  "title": "证监会：今年以来督促24家公司启动关联方债务追偿、优化董事高管薪酬安排、规范募集资金使用 累计收回业绩补偿款等各类欠款2.29亿元",
+  "title_zh": "证监会：今年以来督促24家公司启动关联方债务追偿、优化董事高管薪酬安排、规范募集资金使用 累计收回业绩补偿款等各类欠款2.29亿元",
+  "body": "【证监会：今年以来督促24家公司启动关联方债务追偿、优化董事高管薪酬安排、规范募集资金使用 累计收回业绩补偿款等各类欠款2.29亿元】证监会：督促24家公司启动关联方债务追偿、优化董事高管薪酬安排、规范募集资金使用，累计收回业绩补偿款等各类欠款2.29亿元；针对高溢价、利益输送等不当关联并购风险，督促12家公司充分披露潜在风险、调整或取消可能损害中小股东权益的关联交易。",
+  "summary": "证监会督促24家公司启动关联方债务追偿等，累计收回欠款2.29亿元。",
+  "url": "https://finance.eastmoney.com/a/202612063948546218.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "可能影响公司治理和财务透明度。",
+  "cluster_id": "03df1751f9bf",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11712703425498150917,
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "490c264bbd8b36aa",
   "ts": "2026-12-06T18:22:53+08:00",
   "title": "伊朗军队地面部队司令称该国边境保持高度戒备状态",
@@ -38,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "中东地区地缘政治紧张，可能影响能源市场。",
   "cluster_id": "be6e800f4642",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3431196769161209345,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -164,17 +190,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "可能提高上市公司治理水平，影响相关公司股价和业绩预期。",
   "cluster_id": "7753472b794c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8459422206591252326,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "03421b0f0b988a35",
+  "ts": "2026-12-06T18:20:44+08:00",
+  "title": "Ukrainian drones strike Russian factory as cross-border attacks intensify",
+  "title_zh": "乌克兰无人机袭击俄罗斯工厂 跨境袭击加剧",
+  "body": "",
+  "summary": "乌克兰无人机袭击俄罗斯一工厂，跨境袭击活动加剧。",
+  "url": "https://www.investing.com/news/economy-news/ukrainian-drones-strike-russian-factory-as-crossborder-attacks-intensify-5069581",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 65.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d6357e35062f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3594606366868427060,
+  "reason": "tier=55 ent=1['russia'] pred=4 conv=0 combo=36 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -339,17 +391,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "可能提升市场对违规资金占用的关注，影响相关公司股价和投资者信心。",
   "cluster_id": "081ac2b5dd93",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7886798715634061828,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -375,6 +428,31 @@
   "pushed": false,
   "sh": 8449801098822484446,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "2b721e8bd9b326fb",
+  "ts": "2026-12-06T18:16:05+08:00",
+  "title": "Stephen Case buys $56,000 in Maui Land & Pineapple stock",
+  "title_zh": "Stephen Case 买入 Mauna Land & Pineapple 股票 56,000 美元",
+  "body": "",
+  "summary": "Stephen Case 购入 Mauna Land & Pineapple 股票，金额达 56,000 美元。",
+  "url": "https://www.investing.com/news/insider-trading-news/stephen-case-buys-56000-in-maui-land--pineapple-stock-93CH-5069579",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能引发投资者关注该股票，影响股价波动。",
+  "cluster_id": "dfd2f2b37cdc",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11368282458942612599,
+  "reason": "tier=55 ent=1['apple'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "1ca7f673bba75cca",
@@ -961,6 +1039,31 @@
   "pushed": false,
   "sh": 10890903067925973033,
   "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "b3bdbb6e6867225c",
+  "ts": "2026-12-06T17:50:53+08:00",
+  "title": "UK Homebuilder Selloff Nets Short Sellers £192 Million in a Week",
+  "title_zh": "英国家居建筑商股价暴跌，空头一周获利1.92亿英镑",
+  "body": "Short sellers profited from a rout in UK homebuilders last week, as a series of company warnings and mounting concerns over the housing market weighed on the sector.",
+  "summary": "英国家居建筑商股价因公司警告和住房市场担忧而暴跌，空头获利。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "英国家居建筑商股价波动可能影响相关行业投资情绪。",
+  "cluster_id": "649d9293f24b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 6533490205281994918,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -2175,18 +2278,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3c71df901a85",
   "sources": [
    "同花顺7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3519404973266699619,
-  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "3d321ae056acd51b",
@@ -3803,17 +3907,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "迈威生物股价可能受临床试验进展影响。",
   "cluster_id": "d03f73b3b71c",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3524126730846480040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502793,108 +502898,5 @@
   "pushed": false,
   "sh": 2068508271387865358,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "1a991556ca418131",
-  "ts": "2026-11-30T11:39:48+08:00",
-  "title": "国内首款蔬菜专业大模型正式启用，AI赋能蔬菜育种",
-  "title_zh": "国内首款蔬菜专业大模型正式启用，AI赋能蔬菜育种",
-  "body": "11月29日，我国蔬菜智能育种领域标志性成果“智远蔬菜大模型”在北京发布。为缅怀我国已故著名蔬菜学家方智远院士，该模型以其名字命名。发布会由中国农业科学院蔬菜花卉研究所主办，紧扣种业振兴战略部署，聚焦人工智能与蔬菜育种深度融合核心方向，集中展示智能育种领域重大科研攻关成果。（澎湃）",
-  "summary": "中国农业科学院发布蔬菜智能育种大模型，聚焦AI与蔬菜育种融合。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstp3306136.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响农业科技股表现。",
-  "cluster_id": "d9c1ed3b246c",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13334227496914419811,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "348791370f743e97",
-  "ts": "2026-11-30T11:39:12+08:00",
-  "title": "Japan’s Two-Year Bond Sale Demand Weaker Than 12-Month Average",
-  "title_zh": "日本两年期国债拍卖需求弱于12个月均值",
-  "body": "Japan’s two-year government bond auction on Thursday saw weaker demand than the 12-month average as investors remained wary of further yield increases amid heightened market volatility.",
-  "summary": "日本两年期国债拍卖需求低于过去12个月平均水平，投资者对进一步收益率上升持谨慎态度。",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "51533b6d9809",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 14162645951716006737,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ec79b8ff19f76749",
-  "ts": "2026-11-30T11:38:24+08:00",
-  "title": "Hong Kong arts, sports funding should yield return on investment: tourism chief",
-  "title_zh": "香港文化、体育资金应视为投资：旅游局长",
-  "body": "Hong Kong should treat public funding for arts, culture and sports as a return-generating investment rather than a traditional subsidy, the city’s tourism chief has said. Secretary for Culture, Sports and Tourism Rosanna Law Shuk-pui said on Monday that the days of funding the sectors year after year without expecting tangible or intangible results were over. Law made remarks in a keynote speech at the South China Morning Post’s Redefining Hong Kong: Culture & Sports 2026 forum in Central. “For...",
-  "summary": "香港旅游局长表示，应将公共资金用于艺术、文化和体育视为回报投资，而非传统补贴。",
-  "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376231/hong-kong-arts-sports-funding-should-yield-return-investment-tourism-chief",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ed9a364f83e4",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 324572744582004779,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "dfbfb8ea36c316a8",
-  "ts": "2026-11-30T11:38:03+08:00",
-  "title": "韩国央行：韩国半导体繁荣主要集中在三星、SK海力士",
-  "title_zh": "韩国央行：韩国半导体繁荣集中在三星、SK海力士",
-  "body": "韩国央行30日表示，韩国半导体繁荣属于集中式繁荣，主要集中在三星电子与SK海力士两家企业以及存储芯片等少数产品上。央行称，在这种结构下，半导体出口红利传导至家庭端需要较长时间，而行业下行时冲击会更快扩散。韩国央行当日发布题为《人工智能普及与全球实体供应链变化：韩国的定位与经济影响》的报告。报告显示，今年前三季度韩国上市公司营业利润同比增加473.4万亿韩元，其中三星电子和SK海力士贡献了增量中的81%，合计384.1万亿韩元，其余AI相关企业仅贡献4.5万亿韩元。",
-  "summary": "韩国央行报告称，半导体繁荣集中在三星、SK海力士，出口红利传导至家庭需时，行业下行冲击快。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstp3303898.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "韩国半导体企业业绩影响相关ETF和期货价格。",
-  "cluster_id": "b5f52ab43389",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 404210329456915066,
-  "reason": "tier=55 ent=2['三星', '央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
