@@ -1,5 +1,55 @@
 [
  {
+  "id": "ce8143aebed11965",
+  "ts": "2026-12-06T13:44:29+08:00",
+  "title": "China backs Africa’s call for greater influence on UN Security Council",
+  "title_zh": "中国支持非洲在联合国安理会获得更大影响力",
+  "body": "African countries have spent more than two decades seeking permanent seats on the United Nations Security Council, arguing that the continent should have the same powers as its existing permanent members. China is now calling for Africa to receive priority while encouraging discussion of the regional seats that countries would hold in rotation. At the Global Governance Forum in Xiongan in Hebei province in October, Chinese Foreign Minister Wang Yi said Security Council reform should prioritise...",
+  "summary": "非洲国家寻求联合国安理会常任席位超20年，中国呼吁优先考虑非洲，并讨论区域轮值席位。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377006/china-backs-africas-call-greater-influence-un-security-council",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a197bd5a41fc",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4628962790823823553,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c3a0399d4bee0671",
+  "ts": "2026-12-06T13:42:34+08:00",
+  "title": "今年1-11月海南省接待国内外游客同比增长8.7%",
+  "title_zh": "今年1-11月海南省接待国内外游客同比增长8.7%",
+  "body": "【今年1-11月海南省接待国内外游客同比增长8.7%】12月5日至6日，2026年海南省旅游发展大会在儋州海花岛召开。今年1—11月，海南全省接待国内外游客同比增长8.7%，入境游客达187.01万人次，同比增长45.2%；自贸港封关运作以来，海南省离岛免税销售额累计301.12亿元，同比增长10.9%。",
+  "summary": "海南省1-11月接待游客同比增长8.7%，入境游客增长45.2%，离岛免税销售额增长10.9%。",
+  "url": "https://finance.eastmoney.com/a/202612063948517365.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "免税销售额增长可能影响相关消费类股票表现。",
+  "cluster_id": "ac8f4bf2307e",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13871865625595053060,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0ab0ef95b9f4e71b",
   "ts": "2026-12-06T13:41:46+08:00",
   "title": "More checks on union-related leave planned after skiving civil servants exposed",
@@ -37,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "航空板块可能受关注。",
   "cluster_id": "a0d1a25d8e7c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5845527283064950741,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -140,17 +191,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "23fd3508c20e",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1991955585834954062,
-  "reason": "tier=55 ent=3['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=3['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "ee734706cde3bdbc",
@@ -407,6 +459,31 @@
   "engine": "primary"
  },
  {
+  "id": "998754eae0b72dc0",
+  "ts": "2026-12-06T13:07:05+08:00",
+  "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+  "title_zh": "澳大利亚房产拍卖遇冷，市场持续低迷",
+  "body": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
+  "summary": "澳大利亚房产市场持续低迷，连续四周拍卖房屋成交率不足一半。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "房地产市场波动可能影响相关金融产品表现。",
+  "cluster_id": "c1242df4f382",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 900882929503741056,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "713d0c8754dbda84",
   "ts": "2026-12-06T13:06:45+08:00",
   "title": "粤港澳教育界人士齐聚肇庆共商基础教育协同创新",
@@ -444,16 +521,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4aba4aa3c882",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 2293610564996738401,
-  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502777,83 +502855,5 @@
   "pushed": false,
   "sh": 6826410909989095433,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "704989fa72c84c4c",
-  "ts": "2026-11-30T10:06:41+08:00",
-  "title": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
-  "title_zh": "全面推行河长制10年来累计清理河湖库“四乱”问题31.5万个",
-  "body": "记者从国新办11月30日举行的新闻发布会上获悉，全面推行河长制10年来，我国纵深推进河湖库“清四乱”常态化规范化，累计清理整治乱占、乱采、乱堆、乱建问题31.5万个，清除阻水围堤2.1万公里，清理垃圾超1亿吨。",
-  "summary": "河长制实施10年，清理河湖库乱象31.5万个。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响环保板块表现。",
-  "cluster_id": "11785ea9dc30",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 15058158564070721797,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f54d9fe3de287ccb",
-  "ts": "2026-11-30T10:06:12+08:00",
-  "title": "广电运通：大力拓展算力基础设施建设 广电五舟是华为鲲鹏、昇腾合作伙伴",
-  "title_zh": "广电运通：大力拓展算力基础设施建设 广电五舟是华为鲲鹏、昇腾合作伙伴",
-  "body": "广电运通(002152)在接受机构调研时表示，公司依托国有控股优势，大力拓展算力基础设施建设。公司旗下广电五舟坚持多元化国产技术路线，是华为鲲鹏、昇腾双引擎合作伙伴，飞腾整机战略合作伙伴，推进与沐曦、昆仑芯、平头哥等主流国产GPU生态适配。未来将重点深耕京津冀、长三角、粤港澳大湾区，依托国家算力枢纽、超算智算集群布局，抢抓行业发展红利；在算力基础设施建设方面，公司持续推进广州人工智能公共算力中心两期项目（合计中标金额8.4亿元）、广州市数字政府“一朵云”两期项目（合计中标金额8.84亿元）、人工智能应用中试基地硬件建设项目（中标金额1.03亿元）等标杆建设。",
-  "summary": "广电运通拓展算力基础设施建设，旗下广电五舟与华为等合作，中标多个项目。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmn8103547.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "算力基础设施投资或受关注",
-  "cluster_id": "8d31e4ae66ed",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14326332294569543272,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "894a6cf61db88dd1",
-  "ts": "2026-11-30T10:05:44+08:00",
-  "title": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
-  "title_zh": "只报单价不讲总价、低价引流诱单……中消协：警惕上门维修计价陷阱",
-  "body": "近年来，上门维修领域消费纠纷呈上升趋势，其中计价环节成为消费纠纷最集中的环节，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出，侵害了消费者的知情权与公平交易权。",
-  "summary": "上门维修消费纠纷上升，计价环节问题突出，侵害消费者权益。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739895.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1eecce0aace7",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 6508417020772621580,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
