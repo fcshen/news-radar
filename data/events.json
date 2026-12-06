@@ -1,5 +1,54 @@
 [
  {
+  "id": "0609b9618b4db5a7",
+  "ts": "2026-12-07T05:02:12+08:00",
+  "title": "美军弃用“友军误击”一词，改用“目标识别错误”",
+  "title_zh": "美军弃用“友军误击”一词，改用“目标识别错误”",
+  "body": "金十数据12月7日讯，美国五角大楼发言人肖恩·帕内尔表示，所谓“友军误击（friendly fire）”，实际上一点都不“友好”。经与特朗普总统商议，从今以后，美国战争部将正式弃用“友军误击”这一术语。战场上的迷雾和混乱可能导致局势错综复杂，因此，我们有责任为奋战在前线的军人使用最准确的术语。从今以后，战争部将使用 “目标识别错误”（Incorrect Targeting） 来描述己方部队对美国或盟国军队实施攻击的事件。",
+  "summary": "美国五角大楼弃用“友军误击”，改称“目标识别错误”描述误击事件。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a017ae8ba50e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6980733864247435155,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ed738fe38ec71f4e",
+  "ts": "2026-12-07T05:01:22+08:00",
+  "title": "新西兰经济研究所：新西兰联储影子委员会建议上调利率",
+  "title_zh": "",
+  "body": "新西兰经济研究所：新西兰联储影子委员会建议上调利率。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "648f4175f685",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4162121500232284158,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "3bf7c26f39bed248",
   "ts": "2026-12-07T05:01:00+08:00",
   "title": "Asia's AI dependent markets move to defend stock prices",
@@ -37,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5d6fff5d6cd7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6948972172307767556,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "97913d3608d6cf88",
@@ -171,6 +221,31 @@
   "pushed": false,
   "sh": 16725365796680954883,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7c039188b3076d8b",
+  "ts": "2026-12-07T04:40:35+08:00",
+  "title": "US Says F-16 Fighter Downed Near Iran Was Due to Friendly Fire",
+  "title_zh": "美国称伊朗附近被击落的F-16战机为误伤",
+  "body": "The US military said Sunday that the F-16 fighter jet downed near Iran on Dec. 4 was a friendly-fire incident and not a shoot-down by Iranians as first suspected.",
+  "summary": "美国军方称12月4日伊朗附近被击落的F-16战机为友军误伤，非伊朗击落。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-says-f-16-fighter-downed-near-iran-was-due-to-friendly-fire",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5ccf3172485a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9757679550616025106,
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502760,84 +502835,5 @@
   "sh": 8303278929148576329,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2d766ad709a130e2",
-  "ts": "2026-11-30T14:59:31+08:00",
-  "title": "UBS names top luxury stocks for 2027 as Richemont, Watches of Switzerland lead",
-  "title_zh": "瑞银发布2027年奢侈品股推荐：历峰集团、瑞士手表行领先",
-  "body": "",
-  "summary": "瑞银发布2027年奢侈品股推荐，历峰集团和瑞士手表行位列其中。",
-  "url": "https://www.investing.com/news/stock-market-news/ubs-names-top-luxury-stocks-for-2027-as-richemont-watches-of-switzerland-lead-5055015",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "奢侈品股表现可能影响相关ETF和期货价格。",
-  "cluster_id": "3c03cd5146a7",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10221749224795949104,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "68b56bc8d38e39f1",
-  "ts": "2026-11-30T14:59:25+08:00",
-  "title": "美、布两油短线走低，现分别报84.14美元/桶和91.8美元/桶",
-  "title_zh": "",
-  "body": "消息面上，伊拉克寻求将该国石油日产量配额提高至590万桶。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bb59d4de55b5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4766447249377511123,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "73231b2db38b09ed",
-  "ts": "2026-11-30T14:59:22+08:00",
-  "title": "商务部：对日美韩马进口聚苯硫醚继续征收反倾销税5年",
-  "title_zh": "商务部：对日美韩马进口聚苯硫醚继续征收反倾销税5年",
-  "body": "商务部公告，裁定如果终止反倾销措施，原产于日本、美国、韩国和马来西亚的进口聚苯硫醚对中国的倾销可能继续或再度发生，对中国聚苯硫醚产业造成的损害可能继续或再度发生。根据《反倾销条例》第五十条的规定，商务部根据调查结果向国务院关税税则委员会提出继续实施反倾销措施的建议，国务院关税税则委员会根据商务部的建议作出决定，自2026年12月1日起，对原产于日本、美国、韩国和马来西亚的进口聚苯硫醚继续征收反倾销税，实施期限为5年。征收反倾销税的税率与商务部2020年第53号公告、2021年第34号公告和2022年第26号公告的规定一致。(商务部)",
-  "summary": "商务部决定对日美韩马进口聚苯硫醚继续征收反倾销税5年。",
-  "url": "https://news.10jqka.com.cn/20261130/c682352708.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 100.0,
-  "level": "L2",
-  "impact": "聚苯硫醚相关产业链公司股价或受影响。",
-  "cluster_id": "78643d8d32f9",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24",
-   "中新网财经"
-  ],
-  "pushed": true,
-  "sh": 3804186529578796935,
-  "reason": "tier=55 ent=1['商务部'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=8 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
