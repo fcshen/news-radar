@@ -124,6 +124,31 @@
   "engine": "primary"
  },
  {
+  "id": "9b43de82f1cb34f6",
+  "ts": "2026-12-06T10:35:20+08:00",
+  "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
+  "title_zh": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
+  "body": "一张看不见的“网”，连接起分散各地的算力资源；一个源自安徽花鼓灯的舞蹈动作，因网友的模仿与演绎而广为人知。“算力网”与“闪身步”，两个看似毫不相干的词语，同时出现在2026年度学科研究前沿热点词名单中。",
+  "summary": "2026年度学科研究前沿热点词包括“算力网”和“闪身步”。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eeeddd9e8d6a",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 12825155625913227177,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6633317c48a51f23",
   "ts": "2026-12-06T10:35:03+08:00",
   "title": "South Korean minister nominee apologises over ‘dirtiest’ Singaporeans comment",
@@ -568,16 +593,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2ca2936d816b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 866300386519167404,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1684,16 +1710,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b10e4a39eab5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 631635239443605633,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502763,30 +502790,5 @@
   "pushed": false,
   "sh": 3240101026733573257,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "7c0654e4a4acce24",
-  "ts": "2026-11-30T09:34:48+08:00",
-  "title": "植田和男：日本央行将在下次会议上作出“适当”的利率决定",
-  "title_zh": "植田和男：日本央行将在下次会议上作出“适当”的利率决定",
-  "body": "金十数据11月30日讯，日本央行行长植田和男周一表示，央行将在每次政策会议上作出“适当的政策决定”，包括即将于12月举行的会议，同时重点关注物价上行风险。植田和男表示：“鉴于企业行为正越来越多地转向提高工资和产品价格，加之存在各种可能推高物价的因素，将基础通胀率稳定在2%左右这一目标显得愈发重要。”",
-  "summary": "日本央行行长植田和男表示，将在下次会议上作出适当利率决定，重点关注物价上行风险。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "可能影响日元汇率及日本股市表现",
-  "cluster_id": "ca82d7553882",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5024547781400069461,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
