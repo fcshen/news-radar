@@ -1,5 +1,30 @@
 [
  {
+  "id": "72c4cb6a9fc28f10",
+  "ts": "2026-12-06T17:43:15+08:00",
+  "title": "闫俊杰：MiniMax发明了稀疏注意力机制MSA",
+  "title_zh": "闫俊杰：MiniMax发明了稀疏注意力机制MSA",
+  "body": "在2026MiniMax伙伴日上，MiniMax创始人闫俊杰表示，新发布的M4大模型应该是现在国内最好的模型。但公司内部的评分只做到了50 分，还有提升空间。他表示，MiniMax过去一年投入了大量精力，构建AI原生基建，包括集群、沙盒系统、存储系统等，以支撑大模型研发和业务应用，在国内有限的算力条件下，训练最大量级的模型。目前国内非常缺乏HBM，希望系统设计尽可能少依赖 HBM，为此MiniMax发明了稀疏注意力机制 MSA，并把KV的计算放到了SSD里。此外，Minimax很早就跑通了异构算力，不同的专家模型可以跑在不同的算力上，在强化学习方面几乎不会受到算力的困扰。",
+  "summary": "MiniMax发布M4大模型，内部评分50分，发明稀疏注意力机制MSA。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfm3942495.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "AI技术进步可能影响相关科技股表现。",
+  "cluster_id": "2202061db9b4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14524121095579461662,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "fbf616af1fc3e5a2",
   "ts": "2026-12-06T17:38:21+08:00",
   "title": "最高法：物业不作为不敢为将承担法律责任",
@@ -86,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6e548aabee4c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11861582982075101316,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -159,17 +185,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "香港经济向好可能提振相关行业信心。",
   "cluster_id": "cac3d84a5c62",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9223389879831381540,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -284,17 +311,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "数据中心扩容可能影响相关产业链公司股价。",
   "cluster_id": "c45044dbe4c9",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3249965614209414807,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502864,31 +502892,6 @@
   "pushed": false,
   "sh": 4766602906638817300,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2b8d74ae1d27d1be",
-  "ts": "2026-11-30T11:20:50+08:00",
-  "title": "自然资源部：地震可能会在震源周围引发局地海啸，但不会对我国沿岸造成影响",
-  "title_zh": "自然资源部：地震或引发局地海啸，不影响我国沿岸",
-  "body": "据自然资源部海啸预警中心初步测定，2026年11月30日11时07分（北京时间），拉特群岛[阿留申群岛]海域（51.70°N,177.01°E）发生7.2级地震，震源深度为15千米。地震确切信息以中国地震台网测定为准。自然资源部海啸预警中心根据初步地震参数判断，地震可能会在震源周围引发局地海啸，但不会对我国沿岸造成影响。自然资源部海啸预警中心将继续跟踪分析地震和海啸监测数据，并及时发布信息。",
-  "summary": "拉特群岛发生7.2级地震，震源深度15千米，可能引发局地海啸，但不会影响我国沿岸。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstk3585348.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c220ffbe73ac",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17041749654584164870,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
