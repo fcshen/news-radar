@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "37e6976472a6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 182472072660956065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -476,6 +477,31 @@
   "pushed": false,
   "sh": 3721556732604263457,
   "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=6 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6b276af26414e0f6",
+  "ts": "2026-12-07T03:28:45+08:00",
+  "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+  "title_zh": "艾森科特称以色列紧急政府成立，取代内塔尼亚胡",
+  "body": "Gadi Eisenkot had been tasked by Israel s president to form a new government after election in October.",
+  "summary": "以色列总统委托艾森科特组建新政府，取代内塔尼亚胡。",
+  "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "0794c18340db",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3766557567056161027,
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502810,33 +502836,6 @@
   "pushed": false,
   "sh": 4090018883103661597,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ea040f26fa9e0943",
-  "ts": "2026-11-30T14:54:07+08:00",
-  "title": "威星智能新一代智慧能源终端智能制造基地正式开工",
-  "title_zh": "威星智能新一代智慧能源终端智能制造基地正式开工",
-  "body": "据威星智能消息，近日，威星智能新一代智慧能源终端智能制造基地正式开工。该项目总投资约4亿元，规划建设生产车间、检测中心、智能仓储等配套建筑合计约8.8万平方米。项目建成达产后，预计新增年产约650万套智慧能源终端产品的核心产能，进一步放大智能燃气表、智能水表规模化制造能力。（人民财讯）",
-  "summary": "威星智能智能制造基地开工，投资约4亿，规划8.8万平方米。",
-  "url": "https://news.10jqka.com.cn/20261130/c682352559.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能提升公司产能，关注业绩增长预期。",
-  "cluster_id": "7e7cfc06d429",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2045630317515297097,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
