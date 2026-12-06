@@ -1,5 +1,30 @@
 [
  {
+  "id": "91d0187cef943d00",
+  "ts": "2026-12-06T20:20:02+08:00",
+  "title": "本周两融余额增幅最大：高凯技术两融余额：2.06亿元，余额增幅：126.29%，融资买入额：1.12亿元，融券卖出量：0",
+  "title_zh": "本周两融余额增幅最大：高凯技术两融余额：2.06亿元，余额增幅：126.29%，融资买入额：1.12亿元，融券卖出量：0",
+  "body": "三未信安两融余额：1.6亿元，余额增幅：125.97%，融资买入额：1.61亿元，融券卖出量：0",
+  "summary": "高凯技术、三未信安两融余额增幅显著，融资买入额高。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "部分资金流入热门股，可能影响相关股票短期波动。",
+  "cluster_id": "f6d433ac9dc2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14415704528509348223,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "4e1d7c19ee0837df",
   "ts": "2026-12-06T20:17:42+08:00",
   "title": "目前天津界内高速公路全部封闭",
@@ -21,6 +46,30 @@
   ],
   "pushed": false,
   "sh": 11147335296390173161,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "d301339ff409ab6f",
+  "ts": "2026-12-06T20:17:32+08:00",
+  "title": "美五角大楼11月告知日本其国防计划不足",
+  "title_zh": "",
+  "body": "据报道，美五角大楼11月告知日本其国防计划不足。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612063948570229.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6fb49cb79a0",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5593320548796398739,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
@@ -60,16 +109,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "AI与硬科技板块可能受益，相关上市公司股价或受提振。",
   "cluster_id": "c3586faa36c6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4547965714438656283,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -282,17 +332,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e14fdef2ac8a",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13410886976596835891,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "template"
  },
  {
@@ -909,16 +960,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "可能影响相关行业和地区板块表现",
   "cluster_id": "22a9f192b1cf",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1019802838384529406,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502841,57 +502893,5 @@
   "pushed": false,
   "sh": 9583664284861535268,
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d4fdced61282f777",
-  "ts": "2026-11-30T12:52:06+08:00",
-  "title": "日本央行行长：将在每次会议上仔细审视数据以作出政策判断",
-  "title_zh": "日本央行行长：将在每次会议上仔细审视数据以作出政策判断",
-  "body": "【日本央行行长：将在每次会议上仔细审视数据以作出政策判断】日本央行行长植田和男表示，迄今为止，加息的影响尚未完全显现；正在仔细研究各类数据，以评估过去加息对经济的影响，例如通过对小型企业的调查；将通过评估这些调查和数据的结果，来了解政策利率距离中性水平还有多远；将在每次会议上仔细审视数据以作出政策判断。",
-  "summary": "日本央行行长植田和男表示，将审视数据以评估加息影响。",
-  "url": "http://forex.eastmoney.com/a/202611303942720969.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "可能影响日本货币政策走向，需关注对日元及日股影响。",
-  "cluster_id": "3bd74b0848f4",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 3142109311104454290,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "67178553213fb515",
-  "ts": "2026-11-30T12:50:32+08:00",
-  "title": "Solar’s Long Boom Faces a Reckoning as Chinese Growth Craters",
-  "title_zh": "BloombergNEF下调全球太阳能安装预测，中国增长放缓",
-  "body": "BloombergNEF slashed its forecasts for global solar installations this year and through the end of the decade, as new power pricing rules in China weaken the world’s biggest market for panels.",
-  "summary": "BloombergNEF下调全球太阳能安装预测，中国新电力定价规则影响最大市场。",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-30/solar-s-long-boom-faces-a-reckoning-as-chinese-growth-craters",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 43.0,
-  "level": "L0",
-  "impact": "太阳能相关股票和ETF可能受影响",
-  "cluster_id": "51d1c095f448",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 2289342791921565299,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
