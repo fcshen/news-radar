@@ -1,5 +1,54 @@
 [
  {
+  "id": "a0240645978596f3",
+  "ts": "2026-12-07T07:10:32+08:00",
+  "title": "现货白银短线拉升0.4美元，报46.59美元/盎司",
+  "title_zh": "",
+  "body": "现货白银短线拉升0.4美元，报46.59美元/盎司。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "42027fb54666",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 675511227170009836,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "8ff142050bcc221b",
+  "ts": "2026-12-07T07:09:59+08:00",
+  "title": "大雾黄色预警继续：江浙沪等地部分地区有浓雾或强浓雾",
+  "title_zh": "大雾黄色预警继续：江浙沪等地部分地区有浓雾或强浓雾",
+  "body": "中央气象台12月7日06时继续发布大雾黄色预警：预计，12月7日早晨至白天，山西西北部和东南部、重庆中部、安徽东南部、江苏南部、上海、浙江北部和东南部、云南南部等地有大雾，其中，山西西北部和东南部、安徽东南部、江苏南部、上海、浙江北部和东南部、云南南部等地的部分地区有浓雾或强浓雾。此外，黄海南部和东海西北部的部分海域、长江口、杭州湾、浙江东部沿海有能见度不足1公里的大雾。",
+  "summary": "中央气象台发布大雾黄色预警，江浙沪等地部分地区有浓雾或强浓雾，部分海域和沿海能见度不足1公里。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchcyv3490948.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响交通运输，进而影响相关行业股价。",
+  "cluster_id": "67a64559aebe",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8781480911121371003,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "d88ba17e10b96555",
   "ts": "2026-12-07T07:09:38+08:00",
   "title": "脑机接口产业加速破局 产业链协同打开发展新空间",
@@ -356,17 +405,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bab462942c1b",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 35830548266255016,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "2357b14b07488417",
@@ -440,6 +490,31 @@
   "pushed": false,
   "sh": 10410153030510464705,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "4decc3f063e18406",
+  "ts": "2026-12-07T07:00:00+08:00",
+  "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+  "title_zh": "华尔街新交易周：亚洲时段开市",
+  "body": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
+  "summary": "美国主要证券交易所将实行每周五天23小时交易，周一亚洲时段开盘。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "美股市交易时间调整可能影响跨时交易策略。",
+  "cluster_id": "431f1b80832c",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 560615403027560756,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -580,17 +655,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "公司管理层变动可能影响投资者信心。",
   "cluster_id": "acb048297e5f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8072296130417037464,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -828,17 +904,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "基建板块或迎估值提升机会",
   "cluster_id": "d40c2c85aa1c",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17779278239738679380,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502743,82 +502820,6 @@
   "pushed": false,
   "sh": 14486407167838814361,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fb30a7b83cc1b1a3",
-  "ts": "2026-11-30T15:24:52+08:00",
-  "title": "12月1日起 进口小客车上牌可线上一站办理",
-  "title_zh": "12月1日起 进口小客车上牌可线上一站办理",
-  "body": "公安部日前推出一批公安交管便民利企改革新措施，将于12月1日起正式实施。群众购买进口小客车后，可通过“交管12123”App，网上一站办结所有选号上牌业务，不再需要到办事窗口办理业务。",
-  "summary": "公安部推出新措施，12月1日起进口小客车可线上办理上牌。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0003986.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能简化汽车上牌流程，间接影响汽车行业相关股票表现。",
-  "cluster_id": "b9621c678e95",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13835322600170661505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c25f4408c96ebfc0",
-  "ts": "2026-11-30T15:24:34+08:00",
-  "title": "火山引擎推出音频创作模型Seed Audio 1.5",
-  "title_zh": "火山引擎推出音频创作模型Seed Audio 1.5",
-  "body": "11月30日，火山引擎宣布，推出音频创作模型Seed Audio 1.5。Seed Audio 1.5单次生成时长从约2分钟提升至6分钟，最多支持6个声音参考。此外，该模型还支持音频分轨，可以独立输出人声、音乐、音效等轨道，并可进一步按角色或其他声音类别灵活拆分，对接专业混音流程。Seed Audio 1.5 API将于本周上线火山方舟。",
-  "summary": "火山引擎发布Seed Audio 1.5，单次生成时长提升至6分钟，支持音频分轨。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0003685.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a696238d4965",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11585531888340345935,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0003342694dcba82",
-  "ts": "2026-11-30T15:24:10+08:00",
-  "title": "英国商学院外籍生源骤减 当地许多高校入不敷出",
-  "title_zh": "英国商学院外籍生源骤减 当地许多高校入不敷出",
-  "body": "美国商学院肯定在为当前这个招生周期忧心忡忡，因为华盛顿对移民的敌意使得许多研究生项目所依赖的海外申请人望而却步。特朗普政府已提出限制国际学生人数的新规。但是，或许值得美国高校庆幸的是：它们不是在英国。自英国三年前开始实施限制移民的政策开始，当地商学院的入学外国人数量持续大幅下降。更麻烦的是，英国研究生商科项目对留学生的依赖，比美国同行以往任何时候都要严重得多。商学院所属大学又高度依赖这些项目创收。国际学生减少的影响，正在英国整个高等教育体系中回荡。",
-  "summary": "英国商学院外籍生源大幅减少，高校面临财务压力。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0003241.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "国际学生减少可能影响英国教育行业，间接影响相关中资企业投资。",
-  "cluster_id": "20bcac55aebe",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3535453268216472704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
