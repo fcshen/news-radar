@@ -110,17 +110,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "创业板个股上市，关注相关板块动态。",
   "cluster_id": "d17d974d9f0f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11828410576413777945,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -346,6 +347,31 @@
   "pushed": false,
   "sh": 12382360442435538217,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3c635370c7559c8d",
+  "ts": "2026-12-06T20:24:01+08:00",
+  "title": "Israel’s UTJ Says Key Issues Unresolved as Eisenkot Cutoff Looms",
+  "title_zh": "以色列联合犹太教党称与艾森科特的联合谈判关键问题未解决",
+  "body": "Israel’s ultra-Orthodox United Torah Judaism party said Sunday that significant issues remain unresolved in coalition talks with Gadi Eisenkot, just hours before his initial deadline to form a government expires.",
+  "summary": "以色列联合犹太教党称与国防部长艾森科特的联合谈判关键问题未解决，距其组建政府截止时间仅剩数小时。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-06/israel-s-utj-says-key-issues-unresolved-as-eisenkot-cutoff-looms",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.9,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2da40a66fb77",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 11493082501724235921,
+  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502866,31 +502892,6 @@
   ],
   "pushed": false,
   "sh": 16995958180960864659,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a6a1a1125d3902ec",
-  "ts": "2026-11-30T13:00:00+08:00",
-  "title": "Self-Regulatory Organizations; Fixed Income Clearing Corporation; Order Approving a Proposed Rule Change, as Modified by Partial Amendment No. 1, To Modify the GSD Rules To Adopt a U.S. Treasury Clear",
-  "title_zh": "美国OFAC制裁：固定收益清算公司修改规则",
-  "body": "",
-  "summary": "美国固定收益清算公司修改GSD规则，采用美国财政部清算机制。",
-  "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24299/self-regulatory-organizations-fixed-income-clearing-corporation-order-approving-a-proposed-rule",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "60a460f0c0dc",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 695638337519617156,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
