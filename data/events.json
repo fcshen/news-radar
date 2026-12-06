@@ -1,5 +1,56 @@
 [
  {
+  "id": "c67f3c53ad4cf0c9",
+  "ts": "2026-12-06T22:28:55+08:00",
+  "title": "孟加拉国报告首例猴痘确诊病例",
+  "title_zh": "孟加拉国报告首例猴痘确诊病例",
+  "body": "孟加拉国卫生部门官员6日表示，孟加拉国已确认首例猴痘感染病例，患者为一名近期从沙特阿拉伯返回的海外务工人员，目前正在医院接受隔离治疗。孟加拉国流行病学、疾病控制与研究所负责人表示，该病例已正式向世界卫生组织报告。目前相关部门正在对患者家属及密切接触者进行追踪，并将在潜伏期内持续开展健康监测。（央视新闻）",
+  "summary": "孟加拉国确认首例猴痘病例，患者为从沙特返回的务工人员。",
+  "url": "https://news.10jqka.com.cn/20261206/c682582811.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响全球疫情相关概念股表现。",
+  "cluster_id": "1b9ddca2fa93",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 6913913673652180557,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cf656ce7cf1be9dd",
+  "ts": "2026-12-06T22:26:54+08:00",
+  "title": "通威与OK GROUP正式签署100MW合作协议",
+  "title_zh": "",
+  "body": "据通威集团消息，近期，通威与OK GROUP正式签署100MW合作协议，携手推动高效光伏组件在欧洲市场的应用。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfhwc7441653.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "37d86023bbf6",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17474965697764657119,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
   "id": "d265f05eec8dc074",
   "ts": "2026-12-06T22:24:12+08:00",
   "title": "英伟达(NVDA.O)暗盘涨超5.5%",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "3b9fddfc63f9",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 7807677654444015749,
-  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "c9922a3d8441afec",
@@ -47,6 +99,32 @@
   "sh": 3640546601771485116,
   "reason": "tier=55 ent=2['纳斯达克', 'nyse'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "8c73c626ecd4690d",
+  "ts": "2026-12-06T22:23:08+08:00",
+  "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+  "title_zh": "美银美林：就业数据不佳难阻美联储加息",
+  "body": "MetLife Investment Management chief market strategist Drew Matus joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain why he expects the Federal Reserve to raise interest rates despite weaker November employment data, with at least one additional increase possible in 2027. He also discusses the economic implications of the AI boom, the risks facing consumer spending and the potential effects of expanded stock trading hours. (Source: Bloomberg)",
+  "summary": "美银美林策略师Matus预期美联储将加息，至少2027年有一次加息可能。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 85.0,
+  "level": "L2",
+  "impact": "美联储加息预期或影响市场利率及风险偏好。",
+  "cluster_id": "8f60ae55dc4b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 2870318539535564531,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "e74aa1b486f71ce4",
@@ -372,6 +450,31 @@
   "pushed": false,
   "sh": 1578774760238040298,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=8 burst=5"
+ },
+ {
+  "id": "055df867b6b37595",
+  "ts": "2026-12-06T22:03:59+08:00",
+  "title": "Former envoy to Yemen says US should be more involved",
+  "title_zh": "前美国驻也门大使：美国应更积极介入",
+  "body": "Former US envoy to Yemen says the US should ‘play a more vigorous role’ in resolving the crisis.",
+  "summary": "前美国驻也门大使建议美国在也门危机中扮演更积极角色。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/former-envoy-to-yemen-says-us-should-be-more-involved?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "31394285ec7b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 90019804500854806,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "6392b7583aaf9b8e",
@@ -502790,109 +502893,6 @@
   "pushed": false,
   "sh": 16290483490408289297,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7f6a0186b0646942",
-  "ts": "2026-11-30T13:42:53+08:00",
-  "title": "Running out of road: The rise and fall of Spain’s Pedro Sanchez",
-  "title_zh": "西班牙总理桑切斯：崛起与衰落",
-  "body": "Socialist PM turned repeated setbacks into comebacks throughout his political career - but not this time around.",
-  "summary": "西班牙社会党总理桑切斯政治生涯中多次逆转，但此次未能成功。",
-  "url": "https://www.aljazeera.com/news/2026/11/30/running-out-of-road-the-rise-and-fall-of-spains-pedro-sanchez?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fef38cdb4d7a",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9781965338591183897,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "52a43446c9a02a4d",
-  "ts": "2026-11-30T13:42:47+08:00",
-  "title": "日本12月加息已“明牌”？央行行长激进预测：明年初核心通胀或超3%",
-  "title_zh": "日本12月加息已“明牌”？央行行长激进预测：明年初核心通胀或超3%",
-  "body": "【日本12月加息已“明牌”？央行行长激进预测：明年初核心通胀或超3%】本周一，日本央行行长植田和男对外释放鹰派信号。他表示，在截至2027年3月的本财年末，日本月度核心通胀率可能将突破3%。这进一步加强了市场对于日本央行12月加息前景的预期。一旦日本核心通胀触及3%，将创下2025年11月以来最高水平。",
-  "summary": "日本央行行长预测明年初核心通胀可能超3%，市场预期12月加息。",
-  "url": "http://forex.eastmoney.com/a/202611303942742875.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 98.2,
-  "level": "L3",
-  "impact": "日元走强，影响出口型股票和期货；通胀预期增强，可能推高利率相关ETF表现。",
-  "cluster_id": "70f3bcd6fc89",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 11987177729614229688,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "8b7166008c3fe2b2",
-  "ts": "2026-11-30T13:42:28+08:00",
-  "title": "奇瑞越南合资工厂落成投产",
-  "title_zh": "奇瑞越南合资工厂落成投产",
-  "body": "据奇瑞集团消息，当地时间11月29日，奇瑞汽车与越南GELEXIMCO合资建设的GEL-O&J汽车合资工厂，在越南兴安省兴富工业园正式落成投产。工厂一二期投资3.19亿美元，设计年产能12万辆，将生产OMODA（欧萌达）、JAECOO、iCAUR品牌车型。同日，研发中心正式揭牌，半导体与机器人项目同步启动，标志着奇瑞在越南从整车制造向“制造＋研发＋高科技产业生态”体系化布局迈出关键一步。",
-  "summary": "奇瑞与越南GELEXIMCO合资工厂落成，投资3.19亿美元，年产能12万辆。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh8000102.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "奇瑞国际化布局，或影响汽车行业相关股票表现。",
-  "cluster_id": "c1b21450f762",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 695864940371432343,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "673bc929ec1cc7f0",
-  "ts": "2026-11-30T13:41:56+08:00",
-  "title": "Yemen president to continue military operations ‘until Houthis defeated’",
-  "title_zh": "也门总统：将继续军事行动至胡塞武装被击败",
-  "body": "Yemeni President Rashad al-Alimi gives updates on ongoing military operations across Marib, Taiz, Saada and Hodeidah.",
-  "summary": "也门总统拉什德·阿利米更新了在马里卜、塔伊兹、萨达和荷台达的军事行动进展。",
-  "url": "https://www.aljazeera.com/news/2026/11/30/yemen-president-to-continue-military-operations-until-houthis-defeated?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c0de092273a1",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 3581116902156849677,
-  "reason": "tier=55 ent=1['houthi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
