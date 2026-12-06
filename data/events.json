@@ -1,5 +1,30 @@
 [
  {
+  "id": "a97d05bf32148b24",
+  "ts": "2026-12-06T15:49:20+08:00",
+  "title": "Standard Chartered suspends online services in Hong Kong to improve cybersecurity",
+  "title_zh": "渣打银行香港暂停在线服务以提升网络安全",
+  "body": "Standard Chartered Bank Hong Kong has temporarily suspended its online banking services on Sunday to “implement additional security measures”, without specifying when the platform will resume. The suspension was confirmed by a spokeswoman for the bank in a reply to the South China Morning Post on Sunday. “We are in the process of restoring services as soon as possible. We apologise for any inconvenience caused to our clients,” she said, without giving a time frame for service resumption. The...",
+  "summary": "渣打银行香港周日暂停在线银行服务，未说明恢复时间。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3377014/standard-chartered-suspends-online-services-hong-kong-improve-cybersecurity",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8fd0caf0f6cf",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 1235971236190162484,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8ed93157a439cc42",
   "ts": "2026-12-06T15:46:48+08:00",
   "title": "普莱柯：获得利拉萘酯溶液新兽药注册证书",
@@ -570,17 +595,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "MiniMax业绩及研发进展可能影响相关股票表现。",
   "cluster_id": "30bdbea1cb72",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16189297006742445820,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502848,30 +502874,5 @@
   "pushed": false,
   "sh": 2943840094419794537,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "1353fc3f70ab492e",
-  "ts": "2026-11-30T10:50:46+08:00",
-  "title": "山西平遥通报“丸子加工点环境脏乱”问题：已查封并立案调查",
-  "title_zh": "山西平遥通报“丸子加工点环境脏乱”问题：已查封并立案调查",
-  "body": "近日，山西晋中平遥县一处丸子加工点被曝生产环境脏乱、涉嫌无证加工问题。11月29日，平遥县市场监督管理局发布情况通报。通报显示，经查，洪善镇北长寿村某村民利用冬闲时段，在自家院内加工萝卜丸子，加工场所环境卫生不达标，未按规定办理食品小作坊相关许可。经核查，其加工所用的面粉、食用植物油等原料均来源合法，具备供货方相关资质。目前，该局已依法责令该加工点停止生产经营，依法查封加工场所，对违法行为予以立案调查。后续将积极帮扶该村民规范生产，达到相关标准办证验收后加工生产，严把食品质量关。（央视新闻）",
-  "summary": "平遥县一丸子加工点因环境脏乱被查封，涉嫌无证加工。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanstr0031341.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "199560e1df73",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16053076381207870915,
-  "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=8 sev=15 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
