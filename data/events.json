@@ -1,5 +1,54 @@
 [
  {
+  "id": "ac2d390fcd310004",
+  "ts": "2026-12-07T00:26:28+08:00",
+  "title": "也门胡塞武装宣称对利雅得费萨里塔袭击事件负责",
+  "title_zh": "",
+  "body": "也门胡塞武装宣称对利雅得费萨里塔袭击事件负责。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "857b9132a269",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15107106485118620065,
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "41515f61b8f0e28c",
+  "ts": "2026-12-07T00:24:24+08:00",
+  "title": "乌克兰总统泽连斯基呼吁美国改变结束乌克兰冲突的策略，称俄罗斯对民用基础设施的袭击需要更严厉的制裁和增加防空物资供应",
+  "title_zh": "乌克兰总统呼吁美改变策略，增制裁防空物资",
+  "body": "乌克兰总统泽连斯基呼吁美国改变结束乌克兰冲突的策略，称俄罗斯对民用基础设施的袭击需要更严厉的制裁和增加防空物资供应。",
+  "summary": "乌克兰总统泽连斯基要求美国调整对俄策略，强调对俄民用基础设施袭击需更严厉制裁及增加防空物资。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfpcc3739625.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "地缘政治紧张或影响能源及农产品价格",
+  "cluster_id": "f347651f8175",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1591593304304816759,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=1 conv=0 combo=32 rel=40 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3e3f0f3497d06a6a",
   "ts": "2026-12-07T00:21:24+08:00",
   "title": "伊朗总统佩泽希齐扬：美国和以色列以一项借口入侵伊朗，而联合国秘书长已承认，该借口所涉事项构成伊朗在国际法下的正当权利",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "f21564c04fc4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13131599556190023514,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5127a398b7468eee",
@@ -502805,54 +502855,5 @@
   "sh": 12116581302013223230,
   "reason": "行情触发",
   "tries": 1
- },
- {
-  "id": "46b44e12af9228b9",
-  "ts": "2026-11-30T14:22:18+08:00",
-  "title": "唯品会周年庆大促11月30日晚8点开售 北方冬装消费迎来集中释放",
-  "title_zh": "唯品会周年庆大促11月30日晚8点开售 北方冬装消费迎来集中释放",
-  "body": "特卖电商唯品会消息，其年度特卖大会将于11月30日晚8点开售。活动以18周年庆为主题，衔接双12年终盛典，整体持续至12月14日早10点。",
-  "summary": "唯品会周年庆大促将于11月30日晚8点开启，持续至12月14日。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740031.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "电商促销活动可能影响相关行业销售预期。",
-  "cluster_id": "d6fff9f66a6b",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 2493786536961805077,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c62a0c8e2280d57f",
-  "ts": "2026-11-30T14:21:58+08:00",
-  "title": "中证500股指期货（IC）主力合约日内大涨4.00%，现报6560.0点",
-  "title_zh": "",
-  "body": "中证500股指期货（IC）主力合约日内大涨4.00%，现报6560.0点。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a8d73d4e215d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11403760847026586477,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5"
  }
 ]
