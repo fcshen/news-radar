@@ -1,5 +1,30 @@
 [
  {
+  "id": "52d787a235735d39",
+  "ts": "2026-12-07T05:46:31+08:00",
+  "title": "NSA限制AI密码学幕后：算力够多或已破解 曾禁用若干模型",
+  "title_zh": "NSA限制AI密码学幕后：算力够多或已破解 曾禁用若干模型",
+  "body": "金十数据12月7日讯，据Axios报道称，美国AI密码学风波从今年夏天就已经开始酝酿。当时，特朗普政府与几家前沿AI实验室进行了私下沟通。目前至少有三家美国前沿AI公司——Anthropic、OpenAI，以及在较小程度上参与其中的谷歌——向美国国家安全局（NSA）和人工智能标准与创新中心（CAISI）透露：它们在某些复杂数学领域取得的进展，远远快于预期。这些数学突破可能帮助破解现有加密技术。这些公司尚未真正破解加密技术，但认为，如果投入足够的算力，现在已经有可能做到这一点。这一消息令NSA感到震惊。值得关注的是，NSA对尚未公开发布的AI模型进行的审查，比外界所知道的更加严格，而且有时会减缓这些模型的发布进程。从某种程度上说，这就像一个秘密运行的监管体系。美国政府曾禁用或要求撤回若干AI模型。目前尚不完全清楚，美国政府为何一直对这种更严格的监管机制保持低调，但事实是，他们确实在这么做。",
+  "summary": "美国NSA限制AI密码学，多家AI公司透露数学突破可能破解加密技术。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响加密货币及网络安全相关ETF表现。",
+  "cluster_id": "23e06c064601",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10163095539085804301,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b40cee8a839a677c",
   "ts": "2026-12-07T05:46:30+08:00",
   "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
@@ -1668,16 +1693,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "d67d1597dcee",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17397219176685169938,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "ddeb17194222f6c0",
@@ -502810,31 +502836,5 @@
   "pushed": false,
   "sh": 7562498819680494272,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "75850e99ab8787c9",
-  "ts": "2026-11-30T15:02:23+08:00",
-  "title": "中国上证综指11月30日（周一）收盘上涨68.01点，涨幅：1.89%，报3674.49点",
-  "title_zh": "中国上证综指11月30日收盘上涨68.01点，涨幅：1.89%，报3674.49点",
-  "body": "中国深证成指11月30日（周一）收盘上涨339.72点，涨幅：3.14%，报11153.74点；中国沪深300指数11月30日（周一）收盘上涨51.25点，涨幅：1.26%，报4114.32点；中国创业板指数11月30日（周一）收盘上涨98.22点，涨幅：4.02%，报2542.18点；中国科创50指数11月30日（周一）收盘上涨75.75点，涨幅：5.63%，报1422.00点。",
-  "summary": "上证综指、深证成指、沪深300、创业板指数、科创50均上涨。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "市场情绪可能提振，关注相关板块表现。",
-  "cluster_id": "5ddbb9233c66",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3518318467782197273,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
