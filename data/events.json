@@ -374,6 +374,31 @@
   "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
+  "id": "501f20dd4ab99601",
+  "ts": "2026-12-06T08:31:40+08:00",
+  "title": "据湖北日报，12月5日，武汉禾元生物科技股份有限公司年产120吨重组人白蛋白产业化基地投产",
+  "title_zh": "据湖北日报，12月5日，武汉禾元生物科技股份有限公司年产120吨重组人白蛋白产业化基地投产",
+  "body": "这是全球首座百吨级植物源重组人白蛋白智能工厂，达产后年产创新药奥福民约1200万支，预计可替代我国约五分之一的人血白蛋白进口量。当天，禾元生物还与浙江贝达等经销商签订合作协议，加快建成覆盖全国的销售网络。随着产能扩充、医保准入及临床应用范围拓展，更多患者有望用得上、用得起这一国产创新药。",
+  "summary": "武汉禾元生物年产120吨重组人白蛋白基地投产，预计替代五分之一人血白蛋白进口。",
+  "url": "https://wallstreetcn.com/livenews/3211047",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "国产创新药市场潜力或提升",
+  "cluster_id": "e2fdd80ded83",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 296099475902327668,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "39f10ca406c20afb",
   "ts": "2026-12-06T08:31:07+08:00",
   "title": "CoreWeave prices $4.3 billion GPU-backed loan to fund AI expansion",
@@ -1571,16 +1596,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 29.0,
+  "score": 31.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "b7fb9ff2f84f",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 13844452322287800151,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502768,29 +502794,5 @@
   "pushed": false,
   "sh": 11752862553325152707,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "16e5301b45925bd2",
-  "ts": "2026-11-30T09:10:53+08:00",
-  "title": "美国财长贝森特：伊朗政权一心追求核武器，却让伊朗民众承受毫无价值的货币带来的负担",
-  "title_zh": "",
-  "body": "美国财长贝森特：伊朗政权一心追求核武器，却让伊朗民众承受毫无价值的货币带来的负担。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b1a5e1836a6f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15309404455379045776,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
