@@ -1,5 +1,31 @@
 [
  {
+  "id": "0416924c2ccd2c59",
+  "ts": "2026-12-06T11:33:32+08:00",
+  "title": "‘Patient’ Putin banking on another winter offensive to break Ukraine: CIA chief",
+  "title_zh": "CIA主任：普京寄望冬季攻势打破乌克兰，特朗普对伊朗施压",
+  "body": "CIA Director John Ratcliffe said on Saturday that Russia is unlikely to end its war against Ukraine this winter and US President Donald Trump is exercising “strategic patience” against Iran through economic pressure. In a rare, wide-ranging interview, the American spy chief said he personally delivered a warning of military action from Trump to Cuba’s leaders, noted that US intelligence knows exactly what Iran is doing with its nuclear programme and revealed that he does not trust the word of...",
+  "summary": "CIA主任称俄罗斯不太可能在本冬季结束对乌克兰的战争，特朗普对伊朗实施经济压力。",
+  "url": "https://www.scmp.com/news/world/russia-central-asia/article/3377000/patient-putin-banking-another-winter-offensive-break-ukraine-cia-chief",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 94.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "80594026bf10",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 2529879658157038689,
+  "reason": "tier=80 ent=2['putin', 'ukraine'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "6ee4931abbb71860",
   "ts": "2026-12-06T11:25:49+08:00",
   "title": "美媒：初步迹象显示美军误击己方F-16战机",
@@ -502772,30 +502798,5 @@
   "pushed": false,
   "sh": 13076527243096052588,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "7253d8cc64406e5d",
-  "ts": "2026-11-30T09:43:22+08:00",
-  "title": "美团盘初涨逾2% 花旗称第三季度营收超预期",
-  "title_zh": "美团盘初涨逾2% 花旗称第三季度营收超预期",
-  "body": "美团周一盘初涨约2.3%，此前花旗表示该公司第三季度收入及核心业务利润超预期，新业务大幅减亏，但净利润逊预期。花旗维持对美团的“买入”评级，并将目标价由120港元微调至121港元。分析师Alicia Yap等在报告中表示，美团将第三季度外卖利润率改善归因于行业竞争趋于理性、客单价结构优化，美团闪购在用户消费频次提升及即时零售供给扩张的支撑下保持健康增长；小象超市和Keeta均保持高速增长且运营效率持续提升。",
-  "summary": "花旗称美团第三季度收入及核心业务利润超预期，新业务减亏。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmn3632126.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "美团股价上涨可能影响相关ETF和期货产品表现。",
-  "cluster_id": "fb081bb19ab7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14416588230909240320,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
