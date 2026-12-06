@@ -1,5 +1,30 @@
 [
  {
+  "id": "abf1f78c190a3b9c",
+  "ts": "2026-12-07T01:09:14+08:00",
+  "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
+  "title_zh": "香港斥美及其它12国对中国人权声明为‘不实且偏颇’",
+  "body": "Hong Kong has slammed a joint statement on human rights in China issued by the United States and 12 other countries accusing the city of “harsh sentences” on activists, saying it contained “untrue and biased” accusations against the government’s efforts to safeguard national security and protect human rights. A government spokesman said on Sunday evening that city authorities safeguarded national sovereignty, security and development interests while also firmly adhering to the rule of law and...",
+  "summary": "香港政府回应美及其它12国关于人权问题的声明，称其指控‘不实且偏颇’。",
+  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1cc1d6d30d16",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 664806994639511581,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a081296ae4a08add",
   "ts": "2026-12-07T01:04:51+08:00",
   "title": "伊朗革命卫队：美国军方应该意识到，拥有先进设备和昂贵技术并不能为其在面对伊朗的防御能力和电子战时提供保护",
@@ -2515,17 +2540,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d5763141f906",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9517615952096225764,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "8879b18be7c47474",
@@ -502825,29 +502851,5 @@
   "sh": 7567342547504140017,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "cfb8e8aa7ddcb17d",
-  "ts": "2026-11-30T14:30:16+08:00",
-  "title": "腾讯云：随着模型版本升级与迭代，大模型服务平台 TokenHub、智能体开发平台 ADP、云开发 CloudBase 将",
-  "title_zh": "",
-  "body": "下线多款混元旧版本模型，届时不再提供相关模型的接入服务。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkanwzh3578025.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "552f8ecbf3e2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2774724776759983363,
-  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
