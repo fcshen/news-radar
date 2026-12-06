@@ -1,5 +1,56 @@
 [
  {
+  "id": "f978504e6d0a964c",
+  "ts": "2026-12-06T09:44:21+08:00",
+  "title": "下周别忘记打新！富士康“小伙伴”，来了",
+  "title_zh": "下周别忘记打新！富士康“小伙伴”，来了",
+  "body": "金十数据12月6日讯，根据目前发行安排，下周有1只新股可申购，即深交所创业板新股优邦科技，具体申购时间为12月10日。优邦科技的申购代码是301639，发行价与发行市盈率均尚未披露，参考行业市盈率为52.31倍。优邦科技的客户包括富士康、台达集团、和硕集团、立讯精密、亿纬锂能等，产品最终服务于华为、索尼、惠普、戴尔、亚马逊、中兴通讯、小鹏集团等国内外知名终端品牌。招股意向书显示，2023年至2025年及2026年上半年，优邦科技第一大客户为富士康，销售收入占主业收入的比例分别为34.87%、31.78%、26.55%及16.07%。",
+  "summary": "下周深交所创业板新股优邦科技申购，富士康为其第一大客户。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "新股申购可能影响相关板块短期波动。",
+  "cluster_id": "4d25c40b5b75",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6236078111497338924,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a2eaa04ca5d5db03",
+  "ts": "2026-12-06T09:42:25+08:00",
+  "title": "美国学者：除了内塔尼亚胡 以色列没人想重启战争",
+  "title_zh": "美国学者：除了内塔尼亚胡 以色列没人想重启战争",
+  "body": "美国著名学者、芝加哥大学教授约翰·米尔斯海默近日在接受美国一档新闻节目采访时表示，美国与伊朗均无意主动升级局势，冲突可能长期维持低烈度摩擦。谈及以色列可能的政府更替对以色列对伊政策的影响，他表示，除了内塔尼亚胡，以色列其他政治力量并不希望重启战争。（央视新闻）",
+  "summary": "美国学者米尔斯海默表示，美国与伊朗无意升级冲突，以色列除内塔尼亚胡外不希望重启战争。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccyzv4203175.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 80.2,
+  "level": "L2",
+  "impact": "中东局势影响原油价格，可能影响相关期货及能源类ETF表现。",
+  "cluster_id": "48ba225ef71d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 2210407526453872801,
+  "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "330fdb5d0168c527",
   "ts": "2026-12-06T09:41:22+08:00",
   "title": "伊朗称美军F16战机坠毁因友军误击",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "中东地区局势或受影响",
   "cluster_id": "fabc787eb458",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3303563156229680389,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -43,11 +95,12 @@
   "cluster_id": "43db2b12a856",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16288062254258072624,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -93,7 +146,8 @@
   "impact": "可能影响货运物流，进而影响相关行业股价。",
   "cluster_id": "f585b0857933",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7077018249689031395,
@@ -189,17 +243,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响相关硬件股表现。",
   "cluster_id": "7d3850f33d95",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 97968637625836786,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502737,58 +502792,5 @@
   "sh": 2033032899366714634,
   "reason": "tier=80 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "9b5429a01e813140",
-  "ts": "2026-11-30T09:25:29+08:00",
-  "title": "A股三大股指开盘涨跌不一，上证指数跌0.16%，深证成指涨0.36%，创业板指跌0.06%",
-  "title_zh": "A股三大股指开盘涨跌不一，上证指数跌0.16%，深证成指涨0.36%，创业板指跌0.06%",
-  "body": "A股三大股指开盘涨跌不一，上证指数跌0.16%，深证成指涨0.36%，创业板指跌0.06%。",
-  "summary": "今日A股三大股指开盘涨跌互现，上证指数微跌，深证成指上涨，创业板指小幅下跌。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmt0068175.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "市场情绪可能受开盘表现影响，投资者需关注后续走势。",
-  "cluster_id": "97326648e571",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "行情异动",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 12370702729513083564,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "736d0ab9a53ab38f",
-  "ts": "2026-11-30T09:23:55+08:00",
-  "title": "金饰克价涨破1100元",
-  "title_zh": "",
-  "body": "30日，老凤祥黄金足金饰品重新涨破1100元/克，报1103元/克，较上个交易日大涨11元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkannmr3290249.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d01dd904eb4e",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4860081506188214306,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
