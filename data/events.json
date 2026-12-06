@@ -1,5 +1,29 @@
 [
  {
+  "id": "d265f05eec8dc074",
+  "ts": "2026-12-06T22:24:12+08:00",
+  "title": "英伟达(NVDA.O)暗盘涨超5.5%",
+  "title_zh": "",
+  "body": "此前美国司法部长布兰奇称，司法部没有证据表明英伟达或黄仁勋犯有罪行。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3b9fddfc63f9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7807677654444015749,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
   "id": "c9922a3d8441afec",
   "ts": "2026-12-06T22:23:10+08:00",
   "title": "美东时间2026年12月6日（周日）晚9点，纳斯达克、NYSE Arca、Cboe EDGX、MEMX和24X Nati",
@@ -502870,31 +502894,5 @@
   "sh": 3581116902156849677,
   "reason": "tier=55 ent=1['houthi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2a0cfa07e34f99fc",
-  "ts": "2026-11-30T13:41:52+08:00",
-  "title": "国常会稳市与融资保证金下调共振 金融科技ETF易方达+4.44%",
-  "title_zh": "国常会稳市与融资保证金下调共振 金融科技ETF易方达+4.44%",
-  "body": "【国常会稳市与融资保证金下调共振 金融科技ETF易方达+4.44%】截至2026年11月30日13时34分，金融科技ETF易方达（159299）盘中实时涨4.44%，最新价报0.635元，较昨日收盘价0.608元上涨0.027元；该ETF今日以0.629元开盘，盘中最高上行至0.648元，最低回探至0.621元，最新价较开盘价上涨0.006元，较盘中低点回升0.014元，交易区间保持在0.621元至0.648元之间，截至该时点成交额约1733.3万元。",
-  "summary": "金融科技ETF易方达涨4.44%，最新价0.635元，成交额约1733.3万元。",
-  "url": "http://finance.eastmoney.com/a/202611303942748837.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 91.2,
-  "level": "L2",
-  "impact": "市场关注政策调整，ETF表现活跃。",
-  "cluster_id": "cf6b21039ff6",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 17237698757912720149,
-  "reason": "tier=55 ent=1['国常会'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
