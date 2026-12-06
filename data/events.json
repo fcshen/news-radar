@@ -1,5 +1,31 @@
 [
  {
+  "id": "76af21352eed39f5",
+  "ts": "2026-12-06T23:17:05+08:00",
+  "title": "特朗普指责美联储利率过高，呼吁大幅降息",
+  "title_zh": "特朗普指责美联储利率过高，呼吁大幅降息",
+  "body": "美国总统特朗普称，美国当前利率水平过高，美联储应当为此负责。他表示美国利率高于诸多依靠美方贸易支持才得以存续的国家。在他看来，当下并不存在实质通胀，反而处于通缩环境；高利率造成房地产市场陷入低迷，其他行业也将相继受到冲击。他主张美联储不应小幅降息，而要实施大幅度降息，让企业收益用于偿还债务，避免利息持续累积。特朗普要求美联储迅速采取行动，强调时机紧迫。",
+  "summary": "特朗普称美国利率过高，呼吁美联储大幅降息。",
+  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfhvf3844820.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "可能影响美联储政策，进而影响美元及金融市场。",
+  "cluster_id": "67ce4071600f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 13474071614673796850,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "22672d53091593bf",
   "ts": "2026-12-06T23:16:15+08:00",
   "title": "特朗普：美联储必须迅速行动，时间至关重要",
@@ -854,17 +880,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能增加两地市场信息同步性，影响A股开盘时对美股行情的反应。",
   "cluster_id": "f9d0ac0672b2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11947928815213486962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502862,31 +502889,6 @@
   "pushed": false,
   "sh": 4875072860224579620,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e47cc9d3c769b165",
-  "ts": "2026-11-30T14:00:00+08:00",
-  "title": "StanChart Set to Arrange Rare $600 Million Emerging-Market CLO",
-  "title_zh": "渣打银行将安排6亿美元新兴市场CLO",
-  "body": "African Power Corporation is set to appoint Standard Chartered Plc to arrange a $600 million collateralized-loan obligation backed by infrastructure deals in emerging markets.",
-  "summary": "非洲电力公司将任命渣打银行为其6亿美元新兴市场基础设施交易支持的CLO安排。",
-  "url": "https://www.bloomberg.com/news/articles/2026-11-30/stanchart-set-to-arrange-rare-600-million-emerging-market-clo",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1369c88467e3",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 12731747290830733538,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
