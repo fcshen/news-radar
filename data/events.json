@@ -36,17 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "春运安排可能影响交通运输相关行业",
   "cluster_id": "3a949f3b5887",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17894710278249857154,
-  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -369,6 +370,31 @@
   "pushed": false,
   "sh": 10425997336370418969,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a78d1e487ae78544",
+  "ts": "2026-12-07T20:09:32+08:00",
+  "title": "渭水源头黄芪“出山”记",
+  "title_zh": "渭水源头黄芪“出山”记",
+  "body": "中新网兰州12月7日电 (戴文昌 马富平 李富强)初冬的陇中大地寒意渐浓，乡间沃野却是一派繁忙。眼下，地处渭水源头的甘肃省定西市渭源县莲峰镇，4.2万亩黄芪采挖即将收官，刚出土的鲜黄芪，正从田间地头进入加工车间，循着订单走出大山，铺就一条乡村产业兴旺之路。",
+  "summary": "甘肃省渭源县莲峰镇黄芪采挖进入尾声，鲜黄芪进入加工车间。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744451.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2b49e6b0f73e",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 1423719364767336719,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -503017,31 +503043,6 @@
   "pushed": false,
   "sh": 17777168402718682647,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ce2c2fe200c6cfe5",
-  "ts": "2026-12-01T06:27:28+08:00",
-  "title": "State says Chinese battery company reaches settlement over failed Michigan factory plan",
-  "title_zh": "中国电池公司就密歇根州工厂计划失败达成和解",
-  "body": "",
-  "summary": "中国电池公司就其在密歇根州工厂计划失败与当地政府达成和解。",
-  "url": "https://www.channelnewsasia.com/business/state-says-chinese-battery-company-reaches-settlement-over-failed-michigan-factory-plan-6594011",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9759b1b7c23c",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 1352162928127642706,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
