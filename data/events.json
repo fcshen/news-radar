@@ -88,17 +88,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cfdea5f885c9",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10013567747978606439,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -323,6 +324,31 @@
   "pushed": false,
   "sh": 12982953891815229588,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
+  "id": "fe4c1bbca10c8c79",
+  "ts": "2026-12-07T18:19:08+08:00",
+  "title": "Who are the figures behind Gadi Eisenkot’s potential new Israeli gov’t?",
+  "title_zh": "加迪·艾森科特的潜在新以色列政府背后的关键人物",
+  "body": "Rival generals, centrists and Arab and Haredi leaders could make up Gadi Eisenkot’s fragile Israeli coalition.",
+  "summary": "加迪·艾森科特的潜在新以色列政府可能由竞争对手将军、中间派和阿拉伯及哈雷迪领导人组成。",
+  "url": "https://www.aljazeera.com/news/2026/12/7/who-are-the-figures-behind-gadi-eisenkots-potential-new-israeli-coalition?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "06c1b807cab5",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6298259533607070537,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "5969a1d0da8d4938",
@@ -4801,16 +4827,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "或增加对高评级债券和股票的配置需求。",
   "cluster_id": "92051412f5d0",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 1106043116517912082,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502997,32 +503024,6 @@
   ],
   "pushed": false,
   "sh": 8190326292284707864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3460ef14799b5a06",
-  "ts": "2026-12-01T00:51:03+08:00",
-  "title": "欧股收盘涨跌不一， 法国CAC40指数11月累涨称2%",
-  "title_zh": "欧股收盘涨跌不一， 法国CAC40指数11月累涨2%",
-  "body": "英国富时100指数跌0.03%，11月累跌0.32%；法国CAC40指数跌0.02%，11月累涨2.27%；德国DAX30指数跌0.31%，11月累跌1.77%；富时意大利MIB指数涨0.04%，11月累跌0.42%。",
-  "summary": "英国富时100指数11月累跌0.32%，法国CAC40指数11月累涨2.27%，德国DAX30指数11月累跌1.77%，富时意大利MIB指数11月累跌0.42%。",
-  "url": "https://news.10jqka.com.cn/20261201/c682379179.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "欧洲股市表现或影响投资者情绪。",
-  "cluster_id": "b24d37578c20",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11602421054370947680,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
