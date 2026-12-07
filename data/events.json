@@ -1,5 +1,30 @@
 [
  {
+  "id": "c0983fe6b44747af",
+  "ts": "2026-12-07T13:20:02+08:00",
+  "title": "AI算力新云服务商数据中心投资额料较此前预测减少40%",
+  "title_zh": "AI算力新云服务商数据中心投资额料较此前预测减少40%（CoreWeave、Nebius、Nscale、Iren）",
+  "body": "金十数据12月7日讯，据外媒报道，为微软、Meta Platforms和Anthropic等科技巨头提供人工智能算力的“新云服务商”，预计到2030年的资本支出将比此前预测低约40%，原因是数据中心建设面临融资、审批和施工等方面的挑战。一份最新行业研究分析表示，CoreWeave、Nebius、Nscale和Iren等新云服务商2027年至2030年的资本支出预计合计为7548亿美元，低于此前预测的1.27万亿美元。这一估算还包括专门开发高性能计算数据中心的企业，此类设施为人工智能系统提供算力支持。与此同时，包括微软和亚马逊在内的超大规模云服务商，支出也预计低于此前预测。其中，微软和亚马逊的资本支出预测分别下调11%和2%。报告称，这在很大程度上与美国11月中期选举有关。民主党候选人赢得了大量席位，其中部分人曾承诺限制数据中心建设。",
+  "summary": "新云服务商数据中心投资额预测下调40%，微软、亚马逊等支出预期减少。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "数据中心投资减少或影响相关产业链公司业绩。",
+  "cluster_id": "1b06ff5c2290",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14959729023800617327,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c65e92aad9e8aa67",
   "ts": "2026-12-07T13:17:59+08:00",
   "title": "德赛电池：公司积极关注锂电池相关产品在AIDC储能领域的应用",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8bb0d2e95f5a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4612076676840599364,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "582864e03f50ae24",
@@ -120,6 +146,31 @@
   "pushed": false,
   "sh": 13807760034120827879,
   "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2082632005fd8a2f",
+  "ts": "2026-12-07T13:14:09+08:00",
+  "title": "良好开局看成效｜宏观政策“组合拳”精准发力",
+  "title_zh": "良好开局看成效｜宏观政策“组合拳”精准发力",
+  "body": "支出总量创新高，新增政府债券规模创新高，中央对地方转移支付创新高，创新设立财政金融协同促内需政策工具……今年以来，我国继续实施更加积极的财政政策，一系列政策工具打出“组合拳”，持续释放内需潜力，加大保障和改善民生力度，推动实现“十五五”良好开局。",
+  "summary": "我国实施积极财政政策，政策工具组合拳释放内需潜力。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744144.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能提振市场信心，关注政策对相关行业影响。",
+  "cluster_id": "aed0fbc93b87",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 1784901176219175191,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -8344,16 +8395,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 39.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8b30d39d1cdc",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4817741618149769519,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "template"
  },
  {
@@ -502837,54 +502890,5 @@
   "sh": 1662928837083704280,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "cc534924663cca5f",
-  "ts": "2026-11-30T18:12:17+08:00",
-  "title": "Spain’s conservatives win election as far-right surge reverberates across Europe",
-  "title_zh": "西班牙保守党赢得选举，欧洲右翼势力兴起",
-  "body": "",
-  "summary": "西班牙保守党赢得选举，欧洲右翼势力崛起。",
-  "url": "https://www.investing.com/news/economy-news/spains-conservatives-win-election-as-farright-surge-reverberates-across-europe-5055252",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d44cce9d2361",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5134394193914747941,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "7885cb79866c167d",
-  "ts": "2026-11-30T18:12:11+08:00",
-  "title": "佳禾智能(300793)：佳禾智能：关于收购事项签署《补充修订协议》的公告",
-  "title_zh": "",
-  "body": "佳禾智能(300793)：佳禾智能：关于收购事项签署《补充修订协议》的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/b0786279-fdc1-4d3d-9cb5-165a1314a3f8.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7904a160fafc",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 12863553251622264936,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
