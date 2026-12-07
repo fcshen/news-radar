@@ -111,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e614000f2351",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9261690620873277775,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "965bc23e3a2a67fb",
@@ -160,16 +161,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "限售股解禁或影响股价波动。",
   "cluster_id": "e96861319393",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18047844961039048047,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -210,16 +212,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "新材料行业相关公司股价可能受关注。",
   "cluster_id": "79f1daf0b845",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7379635822805737485,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1cc884c654687dd8",
+  "ts": "2026-12-07T10:59:26+08:00",
+  "title": "Wall Street Starts 23-hour trading, 5 Days a Week",
+  "title_zh": "华尔街开启每周5天23小时交易",
+  "body": "Wall Street’s new overnight session gives investors in Asia more avenues to buy and sell US stocks during their working day. The expansion brings the weight of established exchanges to an overnight US market served until now by alternative trading systems, where Asian investors have become increasingly active in recent years. Lynn Martin, President of the New York Stock Exchange, speaks exclusively with Bloomberg as the move is ushered in. (Source: Bloomberg)",
+  "summary": "纽约证券交易所推出夜间交易时段，亚洲投资者可更方便地交易美国股票。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-07/wall-street-starts-23-hour-trading-5-days-a-week-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "亚洲投资者交易时间延长，可能增加跨市场交易活跃度。",
+  "cluster_id": "2b7d9106c216",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 308563839849556768,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -273,6 +301,31 @@
   "engine": "primary"
  },
  {
+  "id": "5d65e269f155254c",
+  "ts": "2026-12-07T10:57:00+08:00",
+  "title": "海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段",
+  "title_zh": "海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段",
+  "body": "【海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段】海达股份在投资者关系活动中表示，公司参股的“中科触曼（深圳）科技有限公司”于2026年11月27日登记注册，参股目的是在柔性触感材料方面作一些布局。目前触感材料尚处研发阶段，主要有三大研究方向：汽车智能零部件、工业用智能柔性材料、具身智能和大模型训练多模态柔性皮肤等。",
+  "summary": "海达股份参股中科触曼布局柔性触感材料，相关材料研发中。",
+  "url": "https://finance.eastmoney.com/a/202612073948760387.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响公司研发进展及市场预期。",
+  "cluster_id": "8c2b885cf432",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14000152129599365589,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6ef0ab36e81efa94",
   "ts": "2026-12-07T10:56:45+08:00",
   "title": "北京地区银行间衍生品业务交流会成功举办",
@@ -312,18 +365,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ac215b72ad8a",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11551681352189410591,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -349,6 +403,32 @@
   "pushed": false,
   "sh": 2857831800179733376,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f7c95eb314cf4d50",
+  "ts": "2026-12-07T10:56:00+08:00",
+  "title": "海达股份：与隆基绿能签订光伏用卡扣短边框产品长期采购协议 目前产能能满足供货需求",
+  "title_zh": "海达股份：与隆基绿能签订光伏用卡扣短边框产品长期采购协议 目前产能能满足供货需求",
+  "body": "【海达股份：与隆基绿能签订光伏用卡扣短边框产品长期采购协议 目前产能能满足供货需求】海达股份在投资者关系活动中表示，海达新能源公司与隆基绿能就光伏用卡扣短边框产品签订了《卡扣长期采购协议》，双方已按协议内容开展各自的量产准备和产线协调配合。通过一些工程实装案例反馈情况，双方对产品作了进一步优化。目前公司的产能能满足供货需求，如果订单需求加大，公司也有准备进一步扩产。",
+  "summary": "海达股份与隆基绿能签订光伏卡扣短边框产品长期采购协议，产能满足当前需求。",
+  "url": "https://finance.eastmoney.com/a/202612073948760460.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "光伏产业链相关公司可能受益",
+  "cluster_id": "82c5f23e23f2",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11723723963060366812,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502774,81 +502854,6 @@
   "pushed": false,
   "sh": 15061517192770763877,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "eaa1e00e5362423d",
-  "ts": "2026-11-30T17:10:02+08:00",
-  "title": "远大控股成立新材料公司",
-  "title_zh": "远大控股成立新材料公司",
-  "body": "企查查APP显示，近日，远大新材料（宁波）有限公司成立，法定代表人为王旭，注册资本为2000万元，经营范围包含塑料制品制造；新型膜材料制造；塑料制品销售；新型膜材料销售；包装材料及制品销售等。企查查股权穿透显示，该公司由远大控股间接全资持股。",
-  "summary": "远大控股成立远大新材料（宁波）有限公司，注册资本2000万元，经营范围涉及塑料制品及新型膜材料等。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0084424.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响新材料板块相关股票表现",
-  "cluster_id": "bb17ffa01a86",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4623401473234256694,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c7a277572091f22f",
-  "ts": "2026-11-30T17:09:56+08:00",
-  "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
-  "title_zh": "Coinbase比特币ETF：11月净流出达57.8亿美元",
-  "body": "Bitcoin ETFs recorded five consecutive weeks of outflows as November withdrawals reached $5.78 billion and total net assets fell to $71.34 billion.",
-  "summary": "比特币ETF连续五周净流出，11月总流出57.8亿美元，总资产降至713.4亿美元。",
-  "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "比特币ETF流出可能影响投资者情绪，需关注相关资产表现。",
-  "cluster_id": "9821e386fe6e",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 96210464629928583,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "baab220c619a1b00",
-  "ts": "2026-11-30T17:09:17+08:00",
-  "title": "县域流通短板加速补齐 消费供给扩容提质",
-  "title_zh": "县域流通短板加速补齐 消费供给扩容提质",
-  "body": "央视新闻客户端消息(新闻联播)：今年以来，随着县域消费需求的不断增长，我国加速补齐县域地区流通短板，丰富商品供给，县域消费市场正在实现从“有无补缺”到“扩容提质”的转变。",
-  "summary": "县域消费需求增长，流通短板加速补齐，消费市场扩容提质。",
-  "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740143.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "县域消费市场扩容或影响相关消费类上市公司业绩",
-  "cluster_id": "5a29bfbad5c7",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 15515512169130353974,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
