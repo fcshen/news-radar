@@ -756,7 +756,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4f6814101c23",
@@ -764,11 +764,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 159528566231810062,
-  "reason": "tier=55 ent=3['英伟达', 'OpenAI'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=3['英伟达', 'OpenAI'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "78af7188dd5e890d",
@@ -1941,6 +1942,31 @@
   "reason": "tier=55 ent=2['乌克兰', '北约'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "43df7d38b3dd48e8",
+  "ts": "2026-12-08T00:02:54+08:00",
+  "title": "Burnham pledges new missiles for Ukraine during Zelenskyy visit",
+  "title_zh": "Burnham承诺向乌克兰提供新导弹",
+  "body": "Support comes as supplies of US-made Patriot missiles dwindle and Russia intensifies its bombardment of Kyiv and other cities",
+  "summary": "Burnham访问乌克兰期间承诺提供新导弹，美国制Patriot导弹供应减少，俄军加强轰炸基辅和其他城市。",
+  "url": "https://www.ft.com/content/7d72501b-97cc-4477-b9fc-5e219fd53b2c?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 79.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "4aba86bc9081",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 4331914534229429607,
+  "reason": "tier=80 ent=2['ukraine', 'zelensky'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ed4cdd824c9f4300",
   "ts": "2026-12-08T00:02:28+08:00",
   "title": "道指转跌，最新下跌0.5%",
@@ -2138,6 +2164,31 @@
   "pushed": false,
   "sh": 14567872196424204631,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4f96350ad06984fe",
+  "ts": "2026-12-08T00:00:14+08:00",
+  "title": "AI could break Nato’s encryption sooner than feared, chief warns",
+  "title_zh": "AI可能提前破解北约加密，马克·吕特警告",
+  "body": "Mark Rutte says alliance is taking threat to its military secrets ‘extremely seriously’",
+  "summary": "荷兰首相马克·吕特警告，AI可能比预期更快破解北约加密，北约对此威胁极为重视。",
+  "url": "https://www.ft.com/content/0835c509-4463-4243-8a7c-4fa95bb553a7?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "ae3a0deca1a3",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 6548181579367875656,
+  "reason": "tier=80 ent=1['nato'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502885,58 +502936,5 @@
   "sh": 13124805166778094597,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d3026c8bb7291e02",
-  "ts": "2026-12-01T11:18:52+08:00",
-  "title": "海南自贸港人工智能产业生态联合创新中心揭牌",
-  "title_zh": "海南自贸港人工智能产业生态联合创新中心揭牌",
-  "body": "中新网海口12月1日电 (记者 王晓斌)11月30日，海南自贸港人工智能产业生态联合创新中心(下称“海南人工智能创新中心”)在海口正式揭牌。当天，中科曙光海南人工智能总部基地及国家超算互联网国际节点项目同步启动。",
-  "summary": "海南人工智能创新中心在海口揭牌，中科曙光海南人工智能总部基地及国家超算互联网国际节点项目启动。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740502.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "人工智能概念股可能受益",
-  "cluster_id": "be4cd88fc7d3",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 8283176088678908018,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dea3e2540cc6bf54",
-  "ts": "2026-12-01T11:18:10+08:00",
-  "title": "零跑汽车：11月全球交付111823台 同比增长59%",
-  "title_zh": "",
-  "body": "零跑汽车公布11月全球交付量，11月全球交付达111823台，同比增长59%，实现连续5个月月销超10万台。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqvsq9820981.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9c2dbb08a000",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据",
-   "华尔街见闻",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 883879811846554698,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=8 burst=5"
  }
 ]
