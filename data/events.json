@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "3974463d8cdb273d",
+  "ts": "2026-12-08T00:46:39+08:00",
+  "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+  "title_zh": "英伟达股价下跌 黄仁勋丑闻延迟财务报告",
+  "body": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+  "summary": "英伟达股价因黄仁勋丑闻及违规行为下跌。",
+  "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "可能影响英伟达相关股票及ETF表现",
+  "cluster_id": "dfca7a1c9ac9",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 8612557106206252155,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "120a171c4336c0e6",
   "ts": "2026-12-08T00:46:02+08:00",
   "title": "Bitcoin Bounces as Crypto Market Fear Hits All-Time High: Is the Worst Over?",
@@ -161,18 +186,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a81835c40edf",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2432784324261612773,
-  "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "b05eec8d25425cc4",
@@ -502912,30 +502938,5 @@
   "pushed": false,
   "sh": 883879811846554698,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=8 burst=5"
- },
- {
-  "id": "49fa010c1f9187bd",
-  "ts": "2026-12-01T11:18:07+08:00",
-  "title": "澳大利亚房价跌幅预期上调，凯投宏观称峰谷跌幅或达20%",
-  "title_zh": "澳大利亚房价跌幅预期上调，凯投宏观称峰谷跌幅或达20%（Citi Economics）",
-  "body": "金十数据12月1日讯，市场对澳大利亚房价跌幅的预测正在上调。凯投宏观目前预计，房价从峰值到谷底的累计跌幅可能达到20%，约为4月见顶以来已录得跌幅的两倍。Judo Bank高级经济学家马特·德帕斯夸莱表示，由于房价在11月加速下跌，他也将累计跌幅预测从10%上调至13%。他补充说，如果是正常的楼市周期，到现在本应已经出现一些房价接近底部的迹象。澳大利亚全国房价目前较4月峰值下跌8.5%，跌幅超过自1980年有记录以来的任何一轮全国性楼市下行。",
-  "summary": "凯投宏观预计澳大利亚房价跌幅达20%，Judo Bank上调跌幅预测至13%，全国房价较4月峰值下跌8.5%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响澳大利亚相关资产估值及投资者情绪。",
-  "cluster_id": "dd551ab831be",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15977069361469441068,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
