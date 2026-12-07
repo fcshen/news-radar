@@ -1,5 +1,30 @@
 [
  {
+  "id": "cb350758fe28ca78",
+  "ts": "2026-12-08T03:33:03+08:00",
+  "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+  "title_zh": "Empery Digital 出售剩余比特币以优先投资 AI 数据中心",
+  "body": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
+  "summary": "Empery Digital 上周出售剩余比特币，以支持 AI 数据中心投资。",
+  "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "79e22354d6ad",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 4950408460997623894,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "38e5c70d645844f3",
   "ts": "2026-12-08T03:31:04+08:00",
   "title": "WTI 1月原油期货收报81.59美元/桶",
@@ -12,16 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "能源类ETF及期货价格可能受影响",
   "cluster_id": "c19dc3d08ac1",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14297354247559168995,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -61,16 +88,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "77cf5b1469ae",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11983102600210965939,
-  "reason": "tier=55 ent=2['芝商所', 'cme'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['芝商所', 'cme'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "c552a174b68bea0b",
@@ -219,6 +247,31 @@
   "pushed": false,
   "sh": 16368866384879054216,
   "reason": "tier=55 ent=2['iran', 'hormuz'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "66dd06213e4588cf",
+  "ts": "2026-12-08T03:24:58+08:00",
+  "title": "Waltz a 'Really Good Hire' As Press Secretary, Says Mulvaney",
+  "title_zh": "穆瓦尼称沃尔茨为“非常好的任命”，Bloomberg Markets",
+  "body": "Mick Mulvaney, a former acting White House chief of staff and congressman, talked about the government funding deadline and the Nvidia controversy. Mulvaney also came out in favor of President Trump's decision tap UN Ambassador Mike Waltz to take over the podium as the next White House Press Secretary. Mulvaney called Waltz a 'really good hire' and said that Waltz will also likely be called upon for his national security background as the President turns his focus overseas in his final 2 years in office. (Source: Bloomberg)",
+  "summary": "前白宫幕僚长穆瓦尼赞扬沃尔茨为白宫新闻秘书的任命，称其为“非常好的任命”，并提到沃尔茨将利用其国家安全背景。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-07/waltz-a-really-good-hire-as-press-secretary-mulvaney-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2adade3b09e1",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15027139836376244629,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502834,55 +502887,5 @@
   "sh": 3412299588663781472,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
- },
- {
-  "id": "69b216b172c513e4",
-  "ts": "2026-12-01T13:04:33+08:00",
-  "title": "Spire prices $450M convertible notes due 2029 at 3.75%",
-  "title_zh": "Spire发行至2029年到期的4.5亿美元可转换债券，利率3.75%",
-  "body": "",
-  "summary": "Spire发行4.5亿美元可转换债券，利率3.75%，到期日2029年。",
-  "url": "https://www.investing.com/news/company-news/spire-prices-450m-convertible-notes-due-2029-at-375-93CH-5057446",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "06f3bec50d4f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13838207404486116074,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ea616a646dc5815e",
-  "ts": "2026-12-01T13:04:05+08:00",
-  "title": "日本央行行长植田和男将于12月24日在经团联活动上发表讲话",
-  "title_zh": "",
-  "body": "日本央行行长植田和男将于12月24日在经团联活动上发表讲话。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyn9785343.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7097da41527b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 433421737580634779,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
