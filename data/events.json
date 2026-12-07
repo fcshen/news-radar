@@ -1,5 +1,54 @@
 [
  {
+  "id": "740602490cf788bc",
+  "ts": "2026-12-07T18:20:51+08:00",
+  "title": "刚过去的周末，渣打银行在多个市场的手机银行及网银服务一度暂停",
+  "title_zh": "渣打银行多市场手机银行及网银服务一度暂停",
+  "body": "12月7日，渣打通过电子邮件向媒体确认，新加坡、中国香港、印度、阿联酋、巴林、中国内地、肯尼亚、尼日利亚、加纳、博茨瓦纳和赞比亚等市场的手机银行服务“运行正常”，但中国香港、印度、新加坡等主要市场的网上银行仍在测试中。 12月7日下午，知情人士向记者表示，据其了解，截至下午发稿时相关服务已经全部恢复正常。（21财经）",
+  "summary": "渣打银行多市场手机银行及网银服务一度暂停，部分市场已恢复正常。",
+  "url": "https://wallstreetcn.com/livenews/3211459",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6e68b3217c0",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11938733703721930170,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "30dbee7b7899a1d7",
+  "ts": "2026-12-07T18:20:00+08:00",
+  "title": "爱尔兰国家财政管理局：爱尔兰计划在2027年发行130亿至170亿欧元的政府债券",
+  "title_zh": "",
+  "body": "爱尔兰国家财政管理局：爱尔兰计划在2027年发行130亿至170亿欧元的政府债券。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "84d79c6d59f9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14931182530846469340,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "c08ef5f158cb246c",
   "ts": "2026-12-07T18:19:29+08:00",
   "title": "以色列看守政府国防部长卡茨7日表示，正直党领导人埃森科特匆忙宣布组阁成功，意在阻止以色列和美国在新政府宣誓就职前联合对伊",
@@ -36,16 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "中东地缘政治紧张可能影响相关能源价格。",
   "cluster_id": "232657130240",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10732077985965199015,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -273,6 +324,31 @@
   "engine": "primary"
  },
  {
+  "id": "145d034b10f66c41",
+  "ts": "2026-12-07T18:15:29+08:00",
+  "title": "波兰众议院副议长：参与乌克兰军事行动对波兰不利",
+  "title_zh": "波兰众议院副议长：参与乌克兰军事行动对波兰不利",
+  "body": "【波兰众议院副议长：参与乌克兰军事行动对波兰不利】波兰众议院副议长克日什托夫·博萨克在TVN24电视台节目中表示，参与乌克兰的任何军事行动都对波兰不利。",
+  "summary": "波兰众议院副议长表示参与乌克兰军事行动对波兰不利。",
+  "url": "https://finance.eastmoney.com/a/202612073949009149.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "地缘政治风险或影响相关市场情绪。",
+  "cluster_id": "f6b9c5602ed9",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14089350695959578544,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "5dfa550c276258cf",
   "ts": "2026-12-07T18:15:17+08:00",
   "title": "永贵智能：收到中车四方股份公司中标通知书",
@@ -285,16 +361,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "项目合同签订可能影响公司业绩及轨道交通领域竞争力。",
   "cluster_id": "2ffeba3620d2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6217677605193451521,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -396,6 +473,31 @@
   "pushed": false,
   "sh": 6277143477256587246,
   "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "00cbd67f29b8f21e",
+  "ts": "2026-12-07T18:13:56+08:00",
+  "title": "普邦股份：签订三亚湾瑞吉度假酒店项目景观工程合同",
+  "title_zh": "普邦股份：签订三亚湾瑞吉度假酒店项目景观工程合同",
+  "body": "【普邦股份：签订三亚湾瑞吉度假酒店项目景观工程合同】普邦股份(002663.SZ)公告称，公司近日与海南钼兴商贸有限公司签订《三亚湾瑞吉度假酒店项目景观工程合同协议书》，合同价款为9469.02万元。",
+  "summary": "普邦股份与海南钼兴商贸签订9469.02万元景观工程合同。",
+  "url": "https://finance.eastmoney.com/a/202612073949008021.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "公司订单增加，可能影响业绩预期。",
+  "cluster_id": "d5336ccc4d91",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5245148363739697605,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "a7a5d3a91788ccdb",
@@ -808,16 +910,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能影响浙江医药和新码生物股价，需关注后续审批及协议签署情况。",
   "cluster_id": "4791250e14c0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4047768885704420101,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1411,16 +1514,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能引发市场对丰元股份股权结构和未来发展的关注。",
   "cluster_id": "8cf552553878",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10586458653725052228,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1485,18 +1589,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "公司回购可能提振股价，关注相关ETF表现。",
   "cluster_id": "fa252a922237",
   "sources": [
    "同花顺7×24",
    "东方财富7×24",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5287203884681685379,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -1818,11 +1923,12 @@
   "cluster_id": "d2fc65b7612f",
   "sources": [
    "深交所公告",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 302212735322446639,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "6e9abfce334744f7",
@@ -1847,6 +1953,56 @@
   "pushed": false,
   "sh": 9281211915022910668,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "4241b16538a83470",
+  "ts": "2026-12-07T18:00:02+08:00",
+  "title": "辉煌科技公告，按回购金额上限2亿元测算，预计可回购约1607.72万股，约占公司当前总股本的4.13%",
+  "title_zh": "辉煌科技公告：回购金额上限2亿元，预计回购约1607.72万股",
+  "body": "按回购金额下限1亿元测算，预计可回购约803.86万股，约占公司当前总股本的2.06%。",
+  "summary": "辉煌科技计划最高回购2亿元，回购股份约1607.72万股，占总股本4.13%",
+  "url": "https://wallstreetcn.com/livenews/3211435",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 39.3,
+  "level": "L0",
+  "impact": "公司回购可能提振股价，投资者关注回购对公司财务结构影响",
+  "cluster_id": "938612783208",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6574821898763661755,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=4 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "03fb4a83b1f864f2",
+  "ts": "2026-12-07T17:59:37+08:00",
+  "title": "云汉芯城公告，全资子公司芯云链（佛山市）电子有限公司与佛山市顺德区招商局签署《项目投资框架协议》，拟在广东省佛山市顺德区",
+  "title_zh": "云汉芯城公告：子公司与顺德区招商局签投资框架协议",
+  "body": "建设全球订单履约中心，意向地块面积50-60亩，项目总投资在土地使用年限内拟不少于800万元/亩（含土地使用权出让价款，最终项目投资总额以实际投资为准），建设期约30个月，项目以订单履约为核心，集成仓储、分拣、调拨、品检、技术服务及售后管理等多元功能。",
+  "summary": "云汉芯城子公司与顺德区招商局签署投资框架协议，拟在顺德区建全球订单履约中心。",
+  "url": "https://wallstreetcn.com/livenews/3211430",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "公司投资布局或影响业绩预期。",
+  "cluster_id": "af025aeace38",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11653544069576847307,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -1925,6 +2081,31 @@
   "engine": "primary"
  },
  {
+  "id": "7b82368853472426",
+  "ts": "2026-12-07T17:59:03+08:00",
+  "title": "爱克股份：控股股东、董事长谢明武，董事兼副总经理冯仁荣，持股5%以上股东严若红，行政总监陈利拟自公告披露之日起6个月内，",
+  "title_zh": "爱克股份：控股股东等拟增持股份",
+  "body": "通过集中竞价或大宗交易方式增持公司股份。其中谢明武、冯仁荣、严若红各不低于800万元且不高于1200万元，陈利不低于6000万元且不高于1.2亿元，本次增持不设固定价格区间。",
+  "summary": "爱克股份控股股东等计划增持公司股份，金额区间不等。",
+  "url": "https://wallstreetcn.com/livenews/3211429",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "可能引发市场关注，影响股价波动。",
+  "cluster_id": "c1c0d105f2e3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5932799309058916773,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "53ae5b5c629eef53",
   "ts": "2026-12-07T17:58:56+08:00",
   "title": "Goldman Sachs cuts Deutsche Telekom stock rating on Starlink competition risk",
@@ -1948,6 +2129,30 @@
   "sh": 11938288020218631757,
   "reason": "tier=55 ent=1['goldman'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "ababaf6e7d19cf62",
+  "ts": "2026-12-07T17:58:33+08:00",
+  "title": "永鼎股份：2026年12月7日首次回购47.24万股，占总股本0.03%，本次回购成交最高价21.39元/股、最低价21",
+  "title_zh": "",
+  "body": ".14元/股，已支付1000.2万元。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3211428",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4d61f80252a7",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5653672120405217578,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  },
  {
   "id": "540cc336fef622f9",
@@ -2114,16 +2319,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "公司回购可能影响股价和市值。",
   "cluster_id": "7ac036eb49d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1205833778568298883,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -2139,17 +2345,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能提升公司业绩预期，关注相关产业链投资机会。",
   "cluster_id": "1bb6af3ecf3b",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4551908105539946780,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -3101,16 +3308,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "公司回购可能影响股价及市场情绪。",
   "cluster_id": "ede78422b10f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16352189804683873731,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -3476,16 +3684,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能引发投资者关注，需关注公司基本面变化",
   "cluster_id": "955b98586a22",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13066514371438813432,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -3511,6 +3720,31 @@
   "pushed": false,
   "sh": 12034397349677897060,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "133623136913d8e8",
+  "ts": "2026-12-07T17:46:33+08:00",
+  "title": "海正药业：因国家药监局药审中心就TISA-818出具的正式答复意见与协议预期研发进度和研发成本不匹配，触发终止条件，公司",
+  "title_zh": "海正药业：因国家药监局药审中心就TISA-818出具的正式答复意见与协议预期研发进度和研发成本不匹配，触发终止条件，公司",
+  "body": "与艾缇亚就终止《产品独家授权许可及合作协议》达成一致，已发送终止通知函并收到对方不持异议回复，首付款退回事宜仍在沟通中。",
+  "summary": "海正药业与艾缇亚终止产品独家授权许可及合作协议，因研发进度和成本不匹配。",
+  "url": "https://wallstreetcn.com/livenews/3211423",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "研发项目终止可能影响公司业绩预期。",
+  "cluster_id": "9ac01eae8eae",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14859414796928062959,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -3627,17 +3861,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "可能提振股价，关注回购进展。",
   "cluster_id": "77dffe806605",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13870182433538722115,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -8159,18 +8394,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响核电板块股票表现。",
   "cluster_id": "463704b0c92e",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14566902373223104763,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -9559,18 +9795,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "生猪销量增长，关注养殖行业动态",
   "cluster_id": "4daa9770975a",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 13910288713367824608,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502780,229 +503017,5 @@
   "pushed": false,
   "sh": 15888144388961215976,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
- },
- {
-  "id": "f70d838ac2013281",
-  "ts": "2026-12-01T00:45:24+08:00",
-  "title": "由于全球主要供应商出现供应中断导致欧洲市场供应趋紧，北海原油现货价格大幅上涨",
-  "title_zh": "全球主要供应商供应中断，欧洲市场北海原油价格上涨",
-  "body": "据关注标普全球能源（S&P Global Energy）关键定价窗口的交易商称，作为决定即期布伦特（Dated Brent）价格的六个油种之一，福蒂斯原油上周五的出价较基准油价升水3.40美元/桶。这是自10月下旬以来的最高水平，而就在三天前，该油种还处于贴水0.50美元的状态。包括WTI Midland在内的其他主要油种的价差也出现了上涨。",
-  "summary": "福蒂斯原油出价较基准油价升水3.40美元/桶，为10月下旬以来最高。",
-  "url": "https://wallstreetcn.com/livenews/3208108",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "能源相关板块或受影响",
-  "cluster_id": "da4bf3cecaa3",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1760776204490092602,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c1684464480a25e2",
-  "ts": "2026-12-01T00:45:04+08:00",
-  "title": "委内瑞拉反对派领袖马查多（María Corina Machado）提议全面改革能源立法，以促进这个石油富国吸引外资",
-  "title_zh": "委内瑞拉反对派领袖马查多提议全面改革能源立法",
-  "body": "马查多的计划承诺保护私有财产、促进自由竞争，同时强化法律确定性与司法独立，并将委内瑞拉重新纳入全球市场体系。 该计划包括设立独立的石油监管机构，针对可开采区块及基础设施组织年度招标，并审查现有石油合同，以剔除缺乏经验的企业并厘清存在所有权争议的特许权。 此外，还将举行招标，以进行电力的生产、传输、分销和销售，包括太阳能和风能项目。在矿业方面，马查多将重点关注黄金、铁矿石、铝土矿、镍和稀土，并设立独立机构进行监管。",
-  "summary": "马查多提议改革委内瑞拉能源立法，设立独立监管机构，吸引外资。",
-  "url": "https://wallstreetcn.com/livenews/3208107",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "委内瑞拉能源改革可能影响石油输出国，间接影响相关ETF和期货价格。",
-  "cluster_id": "6f0878c4d2a3",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9800352444578808354,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=38 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bc957f3376f8ac90",
-  "ts": "2026-12-01T00:45:00+08:00",
-  "title": "市场消息：日本计划将自动驾驶车辆召回责任延伸至 AI 开发方",
-  "title_zh": "",
-  "body": "市场消息：日本计划将自动驾驶车辆召回责任延伸至 AI 开发方。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkapynu3297867.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fe0ffb4219bf",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2261392303852016904,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "0b549da78ffeb579",
-  "ts": "2026-12-01T00:44:27+08:00",
-  "title": "Japan to extend autonomous vehicle recalls to AI developers",
-  "title_zh": "日本将扩大自动驾驶汽车召回至AI开发者",
-  "body": "",
-  "summary": "日本计划将自动驾驶汽车召回范围扩大至AI开发者。",
-  "url": "https://asia.nikkei.com/business/transportation/japan-to-extend-autonomous-vehicle-recalls-to-ai-developers",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3a3da069d0f9",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 4730688364225136663,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ce798c5964827a70",
-  "ts": "2026-12-01T00:44:00+08:00",
-  "title": "This is how the AI boom could end badly",
-  "title_zh": "人工智能热潮可能如何结束",
-  "body": "As investors become risk averse and seek to recoup losses, higher funding costs affect economic activity, reducing demand and expanding into a credit contraction.",
-  "summary": "投资者避险，寻求回补损失，资金成本上升影响经济活动，需求减少，信贷收缩。",
-  "url": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "投资者可能转向低风险资产，影响相关行业和公司表现。",
-  "cluster_id": "6d3be7dbcf6c",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 15816670634817652143,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3151435ecf773771",
-  "ts": "2026-12-01T00:43:37+08:00",
-  "title": "Amazon, Microsoft cloud units to fall under new onerous Big Tech gatekeeper rules, sources say",
-  "title_zh": "亚马逊、微软云业务将受新严格科技巨头监管规则影响",
-  "body": "",
-  "summary": "消息来源称，亚马逊和微软的云业务将面临新的严格监管。",
-  "url": "https://www.channelnewsasia.com/business/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say-6593586",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关科技股表现及云计算板块动态",
-  "cluster_id": "53a57309442a",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 11649513985508690764,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "535aa00f1b6cb1e1",
-  "ts": "2026-12-01T00:42:59+08:00",
-  "title": "沙特能源大臣坚称欧佩克没有分裂",
-  "title_zh": "",
-  "body": "沙特能源大臣坚称欧佩克没有分裂。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a34c59fa05ef",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13001005300418351217,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "0beffcbc8e3143cf",
-  "ts": "2026-12-01T00:40:57+08:00",
-  "title": "Fed Chair Warsh Keeps Sending Mixed Messages, Piegza Says",
-  "title_zh": "斯蒂费尔首席经济学家：美联储主席发出矛盾信息",
-  "body": "Stifel Chief Economist Lindsey Piegza says Federal Reserve Chair Kevin Warsh is sending conflicting messages to markets about monetary policy. She says there is somewhat of a difference between what they're saying and what they're doing. She speaks on \"Bloomberg Surveillance.\" (Source: Bloomberg)",
-  "summary": "斯蒂费尔首席经济学家林赛·皮格扎表示，美联储主席凯文·沃什向市场发出关于货币政策的矛盾信息。",
-  "url": "https://www.bloomberg.com/news/videos/2026-11-30/warsh-keeps-sending-mixed-messages-piegza-says-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62,
-  "level": "L1",
-  "impact": "美联储政策不确定性可能影响市场情绪。",
-  "cluster_id": "e761b798c77b",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 10409288391657351319,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c5652debdbc3a7cf",
-  "ts": "2026-12-01T00:39:59+08:00",
-  "title": "受AI板块动荡影响，印度ETF单月资金流入有望创下2023年以来新高",
-  "title_zh": "受AI板块动荡影响，印度ETF单月资金流入有望创下2023年以来新高",
-  "body": "金十数据12月1日讯，11月，投资者以近三年来最快的速度向投资印度股市的ETF投入资金；随着人工智能板块遭遇抛售，交易员们纷纷转向这一市场。贝莱德旗下规模达75亿美元的iShares MSCI印度ETF已连续四周实现资金净流入，累计吸引了超过9.8亿美元的新增资金。该基金有望创下自2023年12月以来的单月资金流入新高。Avenue首席策略师威廉·卡斯特罗·阿尔维表示：“此前在全球人工智能供应链密切相关的主要市场配置了大量资金的基金，已开始削减这些敞口，并寻求在其他市场寻找机会。此举更多是为了在当前更为谨慎的市场环境下降低风险并重新配置资本，而印度恰好从中受益。”",
-  "summary": "11月，贝莱德iShares MSCI印度ETF连续四周资金净流入，累计吸引超9.8亿美元。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 37.6,
-  "level": "L0",
-  "impact": "投资者可能转向印度ETF寻求机会，关注相关ETF表现。",
-  "cluster_id": "21ffbba72d39",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6715704883566245896,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
  }
 ]
