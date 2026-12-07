@@ -1,5 +1,55 @@
 [
  {
+  "id": "df39a68bc917c99d",
+  "ts": "2026-12-07T12:34:57+08:00",
+  "title": "中国大模型调用量连续32周霸榜，DeepSeek拿下两项第一",
+  "title_zh": "中国大模型调用量连续32周霸榜，DeepSeek拿下两项第一",
+  "body": "12月7日，大模型API聚合平台OpenRouter公布最新一周的模型调用数据，在连续增长后，平台的模型调用量本周出现回落。从调用量排名前十的模型来看，中国大模型调用总量仍位居平台首位，已连续32周超过美国，但差距有所收窄。具体来看，在11月30日至12月6日这一周，OpenRouter平台大模型总调用量为235万亿Token，相比上周的252万亿Token下降约6.7%。在调用量排名前十的模型中，中国大模型占据7席，合计周调用量为135.43万亿Token，环比上周下降18.4%，占平台调用总量约57.6%。同期美国大模型占据3席，合计周调用量为21.26万亿Token，相比上周的18.27万亿Token增长16.4%，占平台调用总量约9%。从前十名模型数据来看，中国模型调用量仍是美国模型的6.4倍，但相比上周双方差距有所收窄。（一财）",
+  "summary": "中国大模型调用总量连续32周领先美国，DeepSeek模型表现突出。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqr3513741.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "大模型技术发展可能影响相关科技股表现。",
+  "cluster_id": "7211308a00a8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10678180410397110927,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e6915a2fc8eb4156",
+  "ts": "2026-12-07T12:33:27+08:00",
+  "title": "香港创新科技及工业局局长：香港现时的整体算力已达每秒5000 PFLOPS",
+  "title_zh": "香港创新科技及工业局局长：香港现时的整体算力已达每秒5000 PFLOPS",
+  "body": "金十数据12月7日讯，香港创新科技及工业局局长孙东教授表示，近年，香港特区政府积极完善香港的算力基建。香港现时的整体算力已达每秒5000 PFLOPS（千万亿次浮点运算次数），其中数码港人工智能超算中心大概占60%。数码港超算中心目前使用率超过九成，反映市场对AI算力服务需求殷切。为应对香港中长期的算力需求，位于北部都会区的沙岭数据园区已正式动工，于明年年中起陆续释放算力，将发展为区域先进数据中心和相关产业的数据园区，长远而言，我们会以「高效算力、稳健电力、低碳转型」为核心方向，创新科技及工业局将会统筹优化数据中心运作及城市级算力布局，包括将于近期内公布香港数据与算力中心PUE（电源使用效率）指引等，为香港智算产业的长远发展提供规划依据。",
+  "summary": "香港整体算力达每秒5000 PFLOPS，数码港超算中心使用率超九成。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "AI算力需求增长或影响相关产业链公司表现。",
+  "cluster_id": "d335e6ac196a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2417067004718289440,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "46055e23b97a8300",
   "ts": "2026-12-07T12:32:51+08:00",
   "title": "日本执政党黑金丑闻议员筹款派对激增",
@@ -1811,16 +1861,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "长鑫科技增资可能影响相关产业链公司股价。",
   "cluster_id": "26d445e9c829",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15713332538057958147,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3790,17 +3842,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "芯片行业动态，可能影响相关产业链公司股价。",
   "cluster_id": "de789a2b827c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15010194398237096426,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502831,57 +502884,5 @@
   "pushed": false,
   "sh": 9572252566376358916,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "f75cd1d92ee36fd3",
-  "ts": "2026-11-30T17:53:20+08:00",
-  "title": "复星医药：控股子公司签订新院址合作及租赁协议",
-  "title_zh": "复星医药：控股子公司签订新院址合作及租赁协议",
-  "body": "复星医药公告称，公司控股子公司新市医院因现院址预计2029年底前拆迁，与广州云腾签订《合作协议》及《租赁合同》。广州云腾及/或其项目公司需竞拍取得广州白云区标的地块40年土地经营权，并投资建设标的物业，预计2029年交付；新市医院承租该物业20年，租金总额预计约22.16亿元（含税），另计划出资9亿元用于基建改造及医疗设备购置等固定资产投资。若广州云腾未在2027年3月30日前竞得地块，协议将自动终止。本次合作不构成关联交易及重大资产重组，已经公司董事会审议通过。",
-  "summary": "复星医药子公司新市医院签订新院址租赁协议，预计租金22.16亿元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "子公司扩张可能影响公司业绩预期。",
-  "cluster_id": "218a90528653",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 8246456214352847246,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bb7ca5961901322f",
-  "ts": "2026-11-30T17:53:15+08:00",
-  "title": "*ST东珠：股票自2026年4月30日起被实施退市风险警示及其他风险警示",
-  "title_zh": "*ST东珠：股票自2026年4月30日起被实施退市风险警示及其他风险警示",
-  "body": "*ST东珠公告，公司股票自2026年4月30日起被实施退市风险警示及其他风险警示。公司表示，董事会督促管理层提升公司治理水平、完善内部控制，并聚焦生态修复、水环境治理等优势赛道，盘活存量资产、加大应收账款催收力度。若公司2026年度未消除相关情形，股票可能被终止上市。",
-  "summary": "*ST东珠股票自2026年4月30日起实施退市风险警示。",
-  "url": "https://news.10jqka.com.cn/20261130/c682369260.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "可能影响相关投资者情绪，需关注公司后续治理及业绩表现。",
-  "cluster_id": "bef2e127123c",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7076499865756130583,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=15 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
