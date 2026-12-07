@@ -1,5 +1,30 @@
 [
  {
+  "id": "07c1a0b9f95bd15b",
+  "ts": "2026-12-08T03:33:43+08:00",
+  "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+  "title_zh": "雀巢遭黑客勒索8000万美元比特币或门罗币",
+  "body": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
+  "summary": "黑客要求雀巢支付8000万美元比特币或门罗币，否则泄露内部数据。",
+  "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响公司声誉及投资者信心。",
+  "cluster_id": "ab79281beb5b",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 14995018943894856677,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "cb350758fe28ca78",
   "ts": "2026-12-08T03:33:03+08:00",
   "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
@@ -138,16 +163,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响新兴市场资产表现。",
   "cluster_id": "45a341a73854",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1055549994990640024,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502859,33 +502885,5 @@
   "pushed": false,
   "sh": 2074731950931280943,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "558220ad67a1e3f5",
-  "ts": "2026-12-01T13:05:10+08:00",
-  "title": "报道称OpenAI难以完成200亿美元融资轮",
-  "title_zh": "报道称OpenAI难以完成200亿美元融资轮",
-  "body": "【报道称OpenAI难以完成200亿美元融资轮】据报道，OpenAI投资者对其估值和现金需求的疑虑日益加深，OpenAI难以完成200亿美元融资轮。",
-  "summary": "OpenAI投资者对其估值和现金需求存疑，融资轮难以完成。",
-  "url": "http://finance.eastmoney.com/a/202612013943957231.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2566e3d423fb",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3412299588663781472,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
  }
 ]
