@@ -1,5 +1,54 @@
 [
  {
+  "id": "efe20772d11a8cd3",
+  "ts": "2026-12-07T09:08:15+08:00",
+  "title": "新加坡海峡时报指数下跌1%，至4958.08",
+  "title_zh": "",
+  "body": "新加坡海峡时报指数下跌1%，至4958.08。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkht3444310.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0dd6ba64935a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15078720812555537912,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "8c89f14a9d4d0cff",
+  "ts": "2026-12-07T09:08:01+08:00",
+  "title": "LG能源股价跌超5%",
+  "title_zh": "",
+  "body": "LG能源在遭受网络攻击后暂停全球所有生产活动。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3211181",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a68dd1463681",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2637087446231197582,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=4"
+ },
+ {
   "id": "a0540af5f473db8c",
   "ts": "2026-12-07T09:07:07+08:00",
   "title": "中金财富期货：黄金大幅反弹，短期走势较为强劲",
@@ -23,6 +72,30 @@
   "sh": 3903523637258220594,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "0c3e22435a410cbf",
+  "ts": "2026-12-07T09:07:01+08:00",
+  "title": "美联储政策前景陷入罕见分歧：期权市场同时押注明年利率突破5%和年底跌破4%",
+  "title_zh": "",
+  "body": "通胀、能源冲击与经济降温相互博弈，投资者正为截然相反的政策结局做准备。点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/236959",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "fa8b3b0f2550",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13870178883765254104,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=8 op=N spread=0 burst=4"
  },
  {
   "id": "0b9498e445cd4a95",
@@ -87,16 +160,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0168291b6381",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14589092154309347691,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "cecb374cf96c3afc",
@@ -160,16 +235,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "AI与芯片概念股可能受关注。",
   "cluster_id": "4f2311d32a75",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2326407350376756462,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502761,82 +502837,6 @@
   "pushed": false,
   "sh": 16247768522531297415,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "34342f714926a300",
-  "ts": "2026-11-30T16:19:14+08:00",
-  "title": "四部门：开发面向生物系统设计等方向的基础和专用模型",
-  "title_zh": "四部门：开发面向生物系统设计等方向的基础和专用模型",
-  "body": "【四部门：开发面向生物系统设计等方向的基础和专用模型】工业和信息化部等四部门印发《生物制造产业发展“十五五”规划》，规划提出，夯实数据模型底座。开发面向生物系统设计、细胞工厂构建、高通量筛选验证、工艺放大与智能制造等方向的基础和专用模型，推动大小模型协同，加强评估评测。发挥智能装备在数据资源生成方面作用，大力推进数据挖掘、归集和共享。",
-  "summary": "工信部等四部门发布《生物制造产业发展“十五五”规划》，规划中提出开发生物系统设计等领域的基础和专用模型。",
-  "url": "http://finance.eastmoney.com/a/202611303942861031.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "生物科技板块可能受益",
-  "cluster_id": "97941d84a212",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10232912585101993216,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7d432c493ae422e7",
-  "ts": "2026-11-30T16:18:59+08:00",
-  "title": "飞鹤全球首发口服乳源外泌体鲜萃纯化技术体系",
-  "title_zh": "飞鹤全球首发口服乳源外泌体鲜萃纯化技术体系",
-  "body": "日前，飞鹤在2026世界生命科学大会上发布全球首个“精准定量口服乳源外泌体鲜萃纯化技术体系”，基于该体系推出的乳源细胞活性因子原料同步亮相。",
-  "summary": "飞鹤发布全球首个口服乳源外泌体鲜萃纯化技术体系。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcie3528479.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c813808ecb41",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11668195653443405163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "221577f24004b19a",
-  "ts": "2026-11-30T16:18:44+08:00",
-  "title": "字节跳动旗下AI个人开发助理“TRAE宝”2.0版本正在灰度测试中",
-  "title_zh": "字节跳动TRAE宝2.0灰度测试中",
-  "body": "【字节跳动旗下AI个人开发助理“TRAE宝”2.0版本正在灰度测试中】字节跳动旗下AI开发工具TRAE内置个人开发助理“TRAE宝”升级为2.0版本。新版本将任务执行从本地电脑扩展到云端，用户可以在手机上交办任务、查看产物并继续沟通，交给云端电脑执行的任务，在本地电脑关机后仍可继续运行。目前，TRAE宝2.0版本正在灰度测试中。",
-  "summary": "字节跳动AI开发工具TRAE宝升级至2.0版本，支持云端任务执行。",
-  "url": "http://finance.eastmoney.com/a/202611303942867961.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "43f1b033569b",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16811340421872829814,
-  "reason": "tier=55 ent=1['字节跳动'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
