@@ -1,5 +1,54 @@
 [
  {
+  "id": "fb16376ab07791e7",
+  "ts": "2026-12-08T03:29:00+08:00",
+  "title": "芝商所推出面向美国国债的CME证券清算服务",
+  "title_zh": "",
+  "body": "芝商所推出面向美国国债的CME证券清算服务。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckarx3186158.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "77cf5b1469ae",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11983102600210965939,
+  "reason": "tier=55 ent=2['芝商所', 'cme'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "c552a174b68bea0b",
+  "ts": "2026-12-08T03:28:15+08:00",
+  "title": "ICC is willing to talk to the US about sanctions but will not concede independence",
+  "title_zh": "国际刑事法院（ICC）愿与美国谈制裁，但不会妥协独立性",
+  "body": "The International Criminal Court (ICC) is open to talks with the United States in an effort to ease the Trump administration’s crippling sanctions but will not compromise its independence, according to a resolution passed on Monday. The global tribunal wrapped up its annual governance meeting with a unanimous resolution creating a group to encourage “constructive and inclusive dialogue” with countries outside the court. Supporters had worried for weeks that diplomats might offer substantial...",
+  "summary": "国际刑事法院通过决议，表示愿意与美国对话以缓解制裁，但不会放弃独立性。",
+  "url": "https://www.scmp.com/news/world/europe/article/3377194/icc-willing-talk-us-about-sanctions-will-not-concede-independence",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "82b7959d7d42",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 123146415858568663,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "907026f75f21431d",
   "ts": "2026-12-08T03:25:53+08:00",
   "title": "巴西计划和预算部长莫雷蒂：巴西的收入措施将在2027年增加220亿雷亚尔",
@@ -71,6 +120,31 @@
   "pushed": false,
   "sh": 14831690943623366916,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e453776379cdfadb",
+  "ts": "2026-12-08T03:25:00+08:00",
+  "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
+  "title_zh": "CoreWeave及其他新云股票周一下跌的两大原因",
+  "body": "CoreWeave is moving to raise money through a stock offering, and a new report casts a more skeptical light on neocloud revenue prospects.",
+  "summary": "CoreWeave计划通过股票发行融资，新报告对新云收入前景持怀疑态度。",
+  "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "新云概念股可能受影响",
+  "cluster_id": "867a4990bf43",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 5503248118560718749,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -6106,16 +6180,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4a90ba9dd76",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5078444818322221284,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "bce0a3c66d84a10a",
@@ -502812,82 +502887,5 @@
   "pushed": false,
   "sh": 12004486163207350357,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "dbbfce1784725b31",
-  "ts": "2026-12-01T13:01:37+08:00",
-  "title": "中证500 -1.21% 报 6493.25",
-  "title_zh": "",
-  "body": "中证500（sh000905）当前 6493.25，涨跌幅 -1.21%，触及 ±1.2% 档位。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/realstock/company/sh000905/nc.shtml",
-  "source": "行情异动",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "quote",
-  "score": 74.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "quote:sh0009",
-  "sources": [
-   "行情异动"
-  ],
-  "pushed": true,
-  "sh": 10297893984590762787,
-  "reason": "行情触发",
-  "tries": 1
- },
- {
-  "id": "4514611a796a26e2",
-  "ts": "2026-12-01T13:01:30+08:00",
-  "title": "日本11月国内汽车销量（不含微型车）同比下降2.6%",
-  "title_zh": "",
-  "body": "日本11月国内汽车销量（不含微型车）同比下降2.6%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "17dfa0a74cb2",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 466342558269549317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "537a713c7a2f9b76",
-  "ts": "2026-12-01T13:01:05+08:00",
-  "title": "印度在两次发射失败后 计划于2027年初再次发射其主力火箭",
-  "title_zh": "印度在两次发射失败后 计划于2027年初再次发射其主力火箭",
-  "body": "据知情人士透露，在连续两次发射失败后，印度国家航天机构计划于明年初再次尝试发射其主力火箭，以期恢复外界信心。这些不愿具名的知情人士（因相关讨论属于内部机密）表示，印度空间研究组织（ISRO）本月已对其极地卫星运载火箭（PSLV）进行了第三级地面静态测试，目前正在进行其他检查，目标是在1月份实现升空。但他们同时指出，该计划尚未最终敲定。针对此次发射计划发送的电子邮件询问，ISRO方面并未作出回应。",
-  "summary": "印度ISRO计划2027年初再次发射PSLV火箭，此前两次发射失败。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyn9782566.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e849f9e31829",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1441683246565478952,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
