@@ -1,5 +1,54 @@
 [
  {
+  "id": "87e32cd163aa19cf",
+  "ts": "2026-12-08T07:41:09+08:00",
+  "title": "Amundi对美债持中性偏微看跌立场 对日债则关注日本政策利率触顶信号",
+  "title_zh": "Amundi对美债持中性偏微看跌立场 对日债则关注日本政策利率触顶信号",
+  "body": "欧洲最大资产管理公司Amundi SA在等待日本央行的最终利率更加明朗，之后再决定是否购买政府债券。Amundi Japan固定收益主管Shinichiro Arie在接受采访时表示，公司的全球投资团队对日本国债持中立态度，但一旦投资者更清楚地了解日本央行何时结束加息，这种立场可能会改变。外界普遍预期日本央行将在本月晚些时候的会议上提高利率至1.5%。市场预期利率将在大约一年后至少升至1.8%。如果收益率进一步上升速度放缓，可能会促使Amundi等全球资产管理公司增仓。“关键问题在于外国投资者会购买多少日本国债，”Arie说。“我们的全球团队目前仍持中立态度。但一旦最终利率确定，情况可能会发生变化。这是明年值得关注的一点。”",
+  "summary": "Amundi对日本国债持中立态度，关注日本央行利率政策。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckphr6675891.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "日元波动或影响相关资产表现。",
+  "cluster_id": "db5458c03c1e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2999383846908342786,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "5c536d975412f54f",
+  "ts": "2026-12-08T07:40:00+08:00",
+  "title": "日本10月贸易帐将于十分钟后公布",
+  "title_zh": "",
+  "body": "日本10月贸易帐将于十分钟后公布。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0f9f8baac0b0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17666902399382304904,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "c3b326c590cd8e6d",
   "ts": "2026-12-08T07:39:52+08:00",
   "title": "担忧芯片最终流向不明，英伟达曾叫停超微电脑多笔交易",
@@ -250,6 +299,31 @@
   "pushed": false,
   "sh": 6165680236565482935,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "a4274b1b427830e9",
+  "ts": "2026-12-08T07:34:41+08:00",
+  "title": "Japan's October real wage growth slowest since January",
+  "title_zh": "日本10月实际工资增长为1月以来最慢",
+  "body": "",
+  "summary": "日本10月实际工资增长放缓至1月以来最低水平。",
+  "url": "https://www.channelnewsasia.com/business/japans-october-real-wage-growth-slowest-january-6618776",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响消费和出口，需关注相关行业表现。",
+  "cluster_id": "50953997a912",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 5170912067237177429,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "b44bf0ec46fbfae6",
@@ -936,16 +1010,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fcd9fc433c06",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2872707844524018032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "aacd77deada14e69",
@@ -502713,81 +502788,6 @@
   "pushed": false,
   "sh": 11676148896938523873,
   "reason": "tier=55 ent=1['ARM'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2579150e7fdab8be",
-  "ts": "2026-12-01T14:18:03+08:00",
-  "title": "美国总统特使库什纳表示，随着细节逐步处理，华盛顿与基辅在安全条件及冲突结束后安排上的看法正逐渐趋同",
-  "title_zh": "美国总统特使库什纳表示，随着细节逐步处理，华盛顿与基辅在安全条件及冲突结束后安排上的看法正逐渐趋同",
-  "body": "美国总统特使库什纳表示，随着细节逐步处理，华盛顿与基辅在安全条件及冲突结束后安排上的看法正逐渐趋同。",
-  "summary": "美国总统特使库什纳称，美乌在安全及冲突后安排上看法趋同。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhk9706060.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 33.4,
-  "level": "L0",
-  "impact": "地缘政治紧张局势缓和可能对风险资产市场产生正面影响。",
-  "cluster_id": "482acd8394c5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15544864083342480411,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a0b545a9627974f2",
-  "ts": "2026-12-01T14:17:41+08:00",
-  "title": "世界各国对俄债务总额超过370亿美元",
-  "title_zh": "世界各国对俄债务总额超过370亿美元",
-  "body": "基于世界银行数据计算得出，截至2025年底，世界其他国家对俄罗斯的债务总额已超过370亿美元。相关债务增加44亿美元，达到374亿美元。该指标上次超过这一水平是在1998年（380亿美元）。截至年底，共有37个国家被列为债务国。去年，埃及是俄罗斯第一大债务国，其债务增加30亿美元。孟加拉国债务增加12亿美元，印度债务增加6.56亿美元。",
-  "summary": "截至2025年底，世界其他国家对俄罗斯债务总额超370亿美元，较去年增加44亿美元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhi2929418.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "国际债务变动可能影响相关国家经济，间接影响相关资产表现。",
-  "cluster_id": "c308001e9cef",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16665561096673342840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2e77b056f8b66ea8",
-  "ts": "2026-12-01T14:17:13+08:00",
-  "title": "三星DRAM扩产投资效率下滑：设备投资规模增近2倍 但同期产能增速放缓",
-  "title_zh": "三星DRAM扩产投资效率下滑：设备投资规模增近2倍 但同期产能增速放缓",
-  "body": "【三星DRAM扩产投资效率下滑：设备投资规模增近2倍 但同期产能增速放缓】三星电子三年内将DRAM设备投资规模扩大至原来的近3倍，但其投资效率却反而呈现下滑趋势，无论是晶圆产量还是产量增幅，均面临类似情况。业内人士称，三星电子DRAM设备投资总额预计将从2020年至2022年的370亿美元，增至2025年至2027年的1060亿美元，增长约1.9倍。",
-  "summary": "三星三年内将DRAM设备投资规模扩大近2倍，产能增速放缓。",
-  "url": "http://finance.eastmoney.com/a/202612013943978272.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "半导体设备相关ETF或公司股价可能受影响。",
-  "cluster_id": "103bfe4ee1c5",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16384009760588805938,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
