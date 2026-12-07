@@ -1,5 +1,55 @@
 [
  {
+  "id": "c3e0e1d7602a476d",
+  "ts": "2026-12-07T09:53:41+08:00",
+  "title": "MiniMax AI开发者关系负责人发文：今天我们开源了MFlashKV，这是一个面向SSD上KV缓存的高性能NVMe",
+  "title_zh": "",
+  "body": "I/O引擎。（新浪）",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3211203",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d199fd3659c3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12344579313862722962,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "84f30647bc9be088",
+  "ts": "2026-12-07T09:52:04+08:00",
+  "title": "受 OpenAI 困境拖累，软银信用风险升至 2009 年以来最高",
+  "title_zh": "受 OpenAI 困境拖累，软银信用风险升至 2009 年以来最高",
+  "body": "由于 OpenAI 营收增速放缓，市场再度担忧这家日本科技投资巨头能否收回其在人工智能领域的巨额押注，软银集团的信用风险大幅攀升，创下 2009 年以来新高。截至 12 月 5 日东京时间早 6:30，软银五年期债务违约保险成本升至约 585 个基点，为 2009 年 8 月以来最高。该信用违约互换利差自 11 月 25 日突破 500 个基点后急剧走阔。软银一直在国内外大举举债，为其人工智能投资提供资金，但 OpenAI 增长放缓，令市场对其未来回报产生担忧。软银美元债与日元债的利差同步扩大，债券价格下跌，投资者面临亏损，同时软银未来的融资成本也可能抬升。",
+  "summary": "软银信用风险攀升，五年期债务违约保险成本创新高。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkht3492382.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "软银信用风险上升可能影响其投资回报，进而影响相关投资产品表现。",
+  "cluster_id": "2ae0090dbd03",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 13907393035383685320,
+  "reason": "tier=55 ent=3['软银', 'OpenAI'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "940d15549b80a856",
   "ts": "2026-12-07T09:50:47+08:00",
   "title": "金十图示：2026年12月07日（周一）中国工商银行账户贵金属行情",
@@ -24,6 +74,30 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "2107cf98cd8a34bd",
+  "ts": "2026-12-07T09:50:28+08:00",
+  "title": "A股周一开盘：超4400只个股飘绿，三大指数集体低开",
+  "title_zh": "",
+  "body": "A股周一开盘：超4400只个股飘绿，三大指数集体低开；通信设备、半导体下跌，贵金属上涨",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744008.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a143fef7029d",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 9548476705525037272,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "3b8cbe454bcba6f6",
   "ts": "2026-12-07T09:49:48+08:00",
   "title": "中科云图与贵广网络签署低空经济战略合作协议",
@@ -36,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能对相关无人机、遥感数据服务概念股产生影响",
   "cluster_id": "374b9c9c3f73",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12416988869473232083,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1614,11 +1689,12 @@
    "同花顺7×24",
    "金十数据",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": true,
   "sh": 17234091375422691399,
-  "reason": "tier=55 ent=1['央行'] pred=3 conv=0 combo=36 rel=40 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=3 conv=0 combo=36 rel=40 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502772,79 +502848,5 @@
   "sh": 8662359959312704090,
   "reason": "tier=55 ent=2['印度', 'openai'] pred=1 conv=1 combo=40 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "tries": 1
- },
- {
-  "id": "e835651bd0e4112d",
-  "ts": "2026-11-30T16:39:13+08:00",
-  "title": "Japan's top companies form nuclear fusion alliance for faster development",
-  "title_zh": "日本顶级公司组建核聚变联盟加速发展",
-  "body": "",
-  "summary": "日本40-70家顶级公司成立核聚变研发联盟。",
-  "url": "https://asia.nikkei.com/business/energy/japan-s-top-companies-form-nuclear-fusion-alliance-for-faster-development",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "07563f367571",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 1571743815739661395,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "9913add3364f6aee",
-  "ts": "2026-11-30T16:39:00+08:00",
-  "title": "江苏博云(301003)：江苏博云：关于完成补选第三届董事会非独立董事的公告",
-  "title_zh": "",
-  "body": "江苏博云(301003)：江苏博云：关于完成补选第三届董事会非独立董事的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/b345d9c9-abac-4169-b29b-8726da3373de.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cb6455e92b4a",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 6920043766412770592,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "4f7d814c6b82d4e7",
-  "ts": "2026-11-30T16:39:00+08:00",
-  "title": "江苏博云(301003)：江苏博云：国浩律师（南京）事务所关于江苏博云塑业股份有限公司2026年第四次临时股东会之法律意见书",
-  "title_zh": "江苏博云(301003)：江苏博云：国浩律师（南京）事务所关于江苏博云塑业股份有限公司2026年第四次临时股东会之法律意见书",
-  "body": "江苏博云(301003)：江苏博云：国浩律师（南京）事务所关于江苏博云塑业股份有限公司2026年第四次临时股东会之法律意见书",
-  "summary": "江苏博云发布关于2026年第四次临时股东会的法律意见书。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/4f1414dd-bea3-44a1-9c53-13ee00919b0f.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司治理结构和投资者信心。",
-  "cluster_id": "1ea9b08ef976",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 9537210203258908515,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
