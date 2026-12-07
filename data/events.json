@@ -1,5 +1,29 @@
 [
  {
+  "id": "18a2263be8fbe362",
+  "ts": "2026-12-08T01:12:51+08:00",
+  "title": "美国众议院共和党领袖准备推进一项仅含基本拨款的支出法案",
+  "title_zh": "",
+  "body": "美国众议院共和党领袖准备推进一项仅含基本拨款的支出法案。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkciwkh3166871.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "040956fefa04",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3934739269207376960,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "0fef1d8db6d0c17a",
   "ts": "2026-12-08T01:09:54+08:00",
   "title": "芝加哥期权交易所：EDGX在首个隔夜交易时段撮合约3310万股（名义金额1.49亿美元），共计约13.2万笔交易",
@@ -178,6 +202,31 @@
   "engine": "primary"
  },
  {
+  "id": "97f3b0499ce025bd",
+  "ts": "2026-12-08T01:04:50+08:00",
+  "title": "France’s Lecornu Pledges Student Spending in Budget Endgame",
+  "title_zh": "法国总理承诺增加教育支出以平息抗议",
+  "body": "French Prime Minister Sébastien Lecornu pledged extra spending on education in response to months of protests as he tries to avoid a budget crisis and government collapse.",
+  "summary": "法国总理承诺在教育上增加支出，以应对数月来的抗议活动。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-07/france-s-lecornu-pledges-student-spending-in-budget-endgame",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe8467bb2014",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 11797126966214786693,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a483f5266f05598d",
   "ts": "2026-12-08T01:04:39+08:00",
   "title": "据The Information：摩根大通(JPM.N)正与人工智能企业洽谈，拟将个人智能体接入信用卡支付",
@@ -190,16 +239,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "人工智能应用可能影响金融科技板块表现。",
   "cluster_id": "cef6e3fa7ef2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3644824735411376476,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -696,6 +746,31 @@
   "pushed": false,
   "sh": 10804054136832197463,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "1b03a0cf4acebcbf",
+  "ts": "2026-12-08T00:47:08+08:00",
+  "title": "Higher-Ethanol Gasoline Gets Renewed Chance in Farm Bill Push",
+  "title_zh": "美国提高乙醇汽油销售提案获新机会",
+  "body": "A proposal for expanded US sales of higher-ethanol gasoline just got an extended lease on life, after many had given up hope this year for the measure that would provide more demand for American farmers.",
+  "summary": "美国提高乙醇汽油销售提案获得支持，旨在增加对农民的需求。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-07/higher-ethanol-gasoline-gets-renewed-chance-in-farm-bill-push",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "乙醇相关股票可能受益",
+  "cluster_id": "9f3ced4eec8f",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2352934509946995685,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "8fa80fae414caea6",
@@ -2879,17 +2954,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.0,
+  "score": 49.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "7f9f36776bed",
   "sources": [
    "CNBC Top",
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "美国SEC"
   ],
   "pushed": false,
   "sh": 5204229740757934509,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502856,81 +502932,6 @@
   "pushed": false,
   "sh": 930789690003063560,
   "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cd350ee77afd8185",
-  "ts": "2026-12-01T11:29:15+08:00",
-  "title": "韩国江陵发生山火 受灾面积近30公顷",
-  "title_zh": "韩国江陵发生山火 受灾面积近30公顷",
-  "body": "中新社首尔12月1日电 (记者 金旭)韩国江原道江陵市一处山林当地时间12月1日凌晨发生山火，火势借强风迅速蔓延。据估算，山林受灾面积达29.39公顷，相当于约42个足球场。附近居民、大学生等500余人紧急疏散。韩国消防部门发布“国家消防动员令”全力灭火。",
-  "summary": "韩国江陵市发生山火，受灾面积近30公顷，500余人疏散。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740414.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "韩国山火可能影响当地旅游业和农业，进而影响相关股票表现。",
-  "cluster_id": "18a1eb1a88a6",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 17896960183738920073,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "685129d3b3546729",
-  "ts": "2026-12-01T11:29:00+08:00",
-  "title": "微众银行5位董事任职资格获批",
-  "title_zh": "微众银行5位董事任职资格获批",
-  "body": "【微众银行5位董事任职资格获批】深圳金融监管局批复信息显示，核准李楠深圳前海微众银行股份有限公司董事的任职资格；核准卢永仁、闵齐双、王鑫、吴育辉深圳前海微众银行股份有限公司独立董事的任职资格。",
-  "summary": "深圳金融监管局核准微众银行5位董事任职资格。",
-  "url": "http://bank.eastmoney.com/a/202612013943932384.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e4e0efac4ad0",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17102836559332719080,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "79ca7e105ae957f8",
-  "ts": "2026-12-01T11:28:53+08:00",
-  "title": "胖东来回应多款产品取消自营标志",
-  "title_zh": "胖东来回应多款产品取消自营标志",
-  "body": "近日，多位网友在社交平台发布视频作品，称多款胖东来热销的DL自营产品，近期上新后换了包装，原有的DL标志被取消了。 如胖东来此前热销的DL黑椒鸡块、DL鸡米花等产品均取消DL自营包装，商品包装仅显示为凤祥食品。 12月1日，记者从胖东来天使城超市部门了解到，近期自营产品结构正在调整中，原有的部分自营食品目前确实暂停，后续是否恢复自营还不确定。 同时胖东来官方客服表示，目前在售的商品品质也都是很不错的，可以放心购买。（蓝鲸新闻）",
-  "summary": "胖东来部分自营产品取消DL标志，改为凤祥食品包装，自营产品结构调整中。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqvsk7599710.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "胖东来调整自营产品结构可能影响相关供应商股价。",
-  "cluster_id": "a498b23ba600",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4617352693334229096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
