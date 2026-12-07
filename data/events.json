@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "da3aa2313428",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4858267675492674986,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "25335b9e2c69c46c",
@@ -74,6 +75,31 @@
   "engine": "primary"
  },
  {
+  "id": "28e75cdaa194efce",
+  "ts": "2026-12-07T08:49:00+08:00",
+  "title": "京东方Ａ：LCD行业供需结构或将进一步优化",
+  "title_zh": "京东方Ａ：LCD行业供需结构或将进一步优化",
+  "body": "【京东方Ａ：LCD行业供需结构或将进一步优化】京东方Ａ在投资者关系活动中表示，2026年第三季度以来，存储短缺和涨价影响持续冲击消费电子行业，中小尺寸显示产品出货明显承压。面对需求变化，行业内厂商坚持“按需生产”的经营策略，LCD显示产品价格保持相对平稳。",
+  "summary": "京东方Ａ表示，LCD行业受存储短缺影响，厂商按需生产，产品价格相对平稳。",
+  "url": "https://finance.eastmoney.com/a/202612073948685926.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "LCD行业供需结构变化可能影响相关产业链公司业绩。",
+  "cluster_id": "8a96be409837",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1123343281594582690,
+  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "2bdaa39a2612168e",
   "ts": "2026-12-07T08:48:35+08:00",
   "title": "港交所：绿地香港暂停买卖",
@@ -86,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9ee269a54d61",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10349934322193178896,
-  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "2b91c8fd2d0012ae",
@@ -1644,7 +1671,8 @@
   "impact": "可能影响交通和部分行业生产。",
   "cluster_id": "3fe5131e4df3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9409009869472268032,
@@ -502816,30 +502844,5 @@
   "sh": 9405073140933282235,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=1",
   "tries": 1
- },
- {
-  "id": "c5c43c18a03daada",
-  "ts": "2026-11-30T16:09:42+08:00",
-  "title": "途牛：跨省出游成为秋假游用户的主流选择",
-  "title_zh": "途牛：跨省出游成为秋假游用户的主流选择",
-  "body": "各地秋假陆续收官。途牛最新预订出游数据显示，今年11月，途牛用户出游人次较去年同期增长超35%，秋假带动下，亲子家庭出游热情高涨，秋假成为秋冬文旅市场的重要增长点。其中，跨省出游成为秋假游用户的主流选择，出游人次较去年同期增长近1.5倍。数据显示，本轮实施秋假的省份中，福建、河北、湖南、辽宁、安徽、山东、江苏、江西等地跨省出游用户出游人次占比均突破了80%，客流呈现“向邻省外溢、在省内下沉”的特征。",
-  "summary": "途牛数据显示，秋假期间跨省出游人次同比增长近1.5倍，福建、河北等省份跨省出游占比超80%。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0040735.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "旅游相关行业可能受益",
-  "cluster_id": "80fb4449858f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2131532856358345654,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
