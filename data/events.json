@@ -99,6 +99,31 @@
   "engine": "primary"
  },
  {
+  "id": "7755162ec545ed9f",
+  "ts": "2026-12-08T02:09:44+08:00",
+  "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+  "title_zh": "美光科技成博弈焦点，分析师观点分歧",
+  "body": "Opposing analyst notes on Micron underscore Wall Street's deep divide over the staying power of the AI-fueled memory boom.",
+  "summary": "分析师对美光科技看法不一，凸显华尔街对AI驱动内存繁荣持续性的分歧。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "可能影响相关芯片股及AI主题ETF表现。",
+  "cluster_id": "31f4408389cf",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 180153595667540128,
+  "reason": "tier=80 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a420cd9b7c9624d4",
   "ts": "2026-12-08T02:06:50+08:00",
   "title": "雀巢：已聘请第三方网络安全专家与我们的团队共同开展工作；调查正在进行中",
@@ -767,6 +792,31 @@
   "pushed": false,
   "sh": 13304650352799911782,
   "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ef2f24c3d511ffca",
+  "ts": "2026-12-08T01:46:16+08:00",
+  "title": "欧洲股市下跌，风力涡轮机制造商维斯塔斯因一处海上风电场发生涡轮机叶片断裂事故而拖累地区基准股指走低，与此同时，围绕人工智",
+  "title_zh": "欧洲股市下跌，维斯塔斯叶片断裂事故拖累指数，人工智能交易焦虑情绪加剧",
+  "body": "能交易的焦虑情绪也令全球市场承压。 斯托克欧洲600指数收盘下跌0.2%。科技股和工业股下跌，保险和旅游板块则领涨。壳牌股价上涨1.2%，成为对该指数贡献最大的个股，此前加拿大皇家银行上调了壳牌评级。 欧洲股市上周收复了11月的大部分失地，连续六个交易日上涨的势头在周五基本持平的行情中终结。市场仍聚焦对人工智能的担忧，英伟达首席执行官黄仁勋本周将重返华盛顿接受进一步质询，与此同时，市场也越来越担心AI模型可能对支撑互联网安全的密码技术构成威胁。 “美国股市的紧张情绪有蔓延的风险，而这种情绪过去往往有利于欧洲市场，”CG Asset Management基金经理Emma Moriarty表示。 个股方面，荷兰一处海上风电场发生事故后，维斯塔斯股价跌近19%。Genmab A/S股价下跌9.3%，此前该公司一款药物向美国监管机构提交的申报文件出现延迟。渣打股价下跌1.1%，此前该行周末在亚洲和非洲主要市场发生数字银行服务中断事件。",
+  "summary": "维斯塔斯叶片断裂事故影响股价，人工智能交易引发市场担忧，壳牌评级上调。",
+  "url": "https://wallstreetcn.com/livenews/3211673",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "关注相关行业及个股动态，警惕人工智能风险影响市场情绪。",
+  "cluster_id": "f09bf05625c3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6535791021924833786,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d98e3904e327d93f",
@@ -1526,18 +1576,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 53.8,
+  "score": 55.5,
   "level": "L1",
   "impact": "",
   "cluster_id": "12a3be423ad7",
   "sources": [
    "金十数据",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8961989189752738196,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=4 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=6 burst=5"
  },
  {
   "id": "84a2078a0103040e",
@@ -502841,57 +502892,6 @@
   ],
   "pushed": false,
   "sh": 427648589409264860,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ecda85cf6f84e200",
-  "ts": "2026-12-01T12:10:33+08:00",
-  "title": "11月百城新房价格环比上涨0.13% 京沪二手房交易升温",
-  "title_zh": "11月百城新房价格环比上涨0.13% 京沪二手房交易升温",
-  "body": "12月1日，中指研究院发布的数据显示，今年11月，百城新建住宅均价为17338元/平方米，环比上涨0.13%，同比上涨1.77%。该机构指出，11月上海、北京等重点城市优质楼盘加快入市，带动百城新房价格延续结构性上涨态势。 根据北京市住建委的数据，11月北京市二手住宅网签量为14945套，同比增长3.5%，环比增长14.2%。北京链家研究院分析师冷会指出，网签量环比增长主要是因为10月份基数低，而10月份网签量较低主要受国庆假期影响。 价格方面，11月北京二手住宅成交价格走势保持平稳，多数城区价格保持稳定或略有波动。网上房地产数据显示，11月上海二手房月度网签量26499套，创下近6个月新高，同比、环比均实现正增长。 今年以来，上海二手房成交量整体保持高位。在国家统计局统计的70个大中城市中，上海的二手房价格同比涨幅在多个月份保持领先。今年9月，上海成为首个二手房价格同比“转正”的城市。（21财经）",
-  "summary": "11月百城新建住宅均价环比上涨0.13%，同比上涨1.77%，京沪二手房交易量增长。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "房地产市场活跃度可能影响相关地产股及金融产品表现。",
-  "cluster_id": "51a360b1f96e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14382245960982430728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c6ae50b7005875ac",
-  "ts": "2026-12-01T12:10:32+08:00",
-  "title": "Why is Ibiden stock surging today?",
-  "title_zh": "Ibiden 股价今日飙升原因",
-  "body": "",
-  "summary": "Ibiden 股价今日大幅上涨。",
-  "url": "https://www.investing.com/news/stock-market-news/why-is-ibiden-stock-surging-today-93CH-5057411",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能引发投资者关注 Ibiden 相关产业链股票表现。",
-  "cluster_id": "d94cf2cba89e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1298251268431282482,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
