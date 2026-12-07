@@ -1,5 +1,30 @@
 [
  {
+  "id": "770e2c3450cdbb86",
+  "ts": "2026-12-08T03:09:38+08:00",
+  "title": "伊朗外长：若美伊恢复核谈判 伊朗准备采取国际原子能机构相关措施.",
+  "title_zh": "",
+  "body": "伊朗外长：若美伊恢复核谈判 伊朗准备采取国际原子能机构相关措施.",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckasa6297686.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "651529834a9a",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11678329301361372177,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "adc9ca9dbb82858b",
   "ts": "2026-12-08T03:07:51+08:00",
   "title": "伊朗方面称，过去一小时内，三艘油轮在霍尔木兹海峡触雷",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "ba54f163bb2f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16492554133167807824,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "bc982effcdc73291",
@@ -172,6 +198,31 @@
   "pushed": false,
   "sh": 426245072372503448,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "08ea7eafb3b5ebe8",
+  "ts": "2026-12-08T03:01:46+08:00",
+  "title": "Vance: US told Nvidia's Jensen Huang he is not under investigation",
+  "title_zh": "Vance：美国告知英伟达黄仁勋未受调查",
+  "body": "",
+  "summary": "美国告知英伟达CEO黄仁勋，他未受到任何调查。",
+  "url": "https://www.channelnewsasia.com/business/vance-us-told-nvidias-jensen-huang-he-not-under-investigation-6618456",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "76d97ee42a6f",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 218373747776988489,
+  "reason": "tier=55 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "90b867c8bc49ac16",
@@ -361,17 +412,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "中东地区紧张局势可能影响能源价格及地缘政治风险。",
   "cluster_id": "21beceb45661",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6457586543763480045,
-  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -8172,17 +8224,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "地缘政治紧张局势可能影响能源市场。",
   "cluster_id": "7c066ea68117",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12856319787989399900,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502841,56 +502894,6 @@
   "pushed": false,
   "sh": 8188314225048521196,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ed6ee8f360ea988c",
-  "ts": "2026-12-01T12:53:52+08:00",
-  "title": "埃及前总理沙拉夫：中国治理理念为化解全球多重赤字打开新视野",
-  "title_zh": "",
-  "body": "中新社开罗12月1日电 题：埃及前总理沙拉夫：中国治理理念为化解全球多重赤字打开新视野",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740528.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "36b684b57f53",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 18166330728510861693,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "239e3ac6f6f6636e",
-  "ts": "2026-12-01T12:52:08+08:00",
-  "title": "2026深圳全球招商大会将于12月4日举行",
-  "title_zh": "2026深圳全球招商大会12月4日举行",
-  "body": "据深视新闻，12月1日，深圳市政府新闻办举行2026深圳全球招商大会新闻发布会。从会上获悉，2026深圳全球招商大会将于12月4日在深圳国际交流中心举行。截至目前，预计主会场活动将有来自40个国家和地区的超900家企业和机构参加，其中世界500强企业和跨国公司超200家，央企、国企约100家。",
-  "summary": "2026深圳全球招商大会12月4日举行，预计900家企业和机构参会。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyh7528089.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能吸引外资关注，影响相关行业板块表现。",
-  "cluster_id": "72505047e721",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 48326224437903309,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
