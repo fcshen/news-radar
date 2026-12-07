@@ -1,5 +1,80 @@
 [
  {
+  "id": "f47f212dc67b2925",
+  "ts": "2026-12-08T01:09:33+08:00",
+  "title": "国际铜夜盘收涨0.78%，沪铜收涨0.48%，沪铝收跌2.07%，沪锌收跌1.17%，沪铅收涨0.23%，沪镍收跌1.7",
+  "title_zh": "国际铜夜盘收涨0.78%，沪铜收涨0.48%，沪铝收跌2.07%，沪锌收跌1.17%，沪铅收涨0.23%，沪镍收跌1.7",
+  "body": "3%，沪锡收涨0.27%。 氧化铝夜盘收跌0.35%，铝合金收跌2.15%。 不锈钢夜盘收跌1.16%。",
+  "summary": "国际铜、沪铜上涨，沪铝、沪锌、沪镍、不锈钢下跌，沪铅、沪锡上涨。",
+  "url": "https://wallstreetcn.com/livenews/3211658",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "有色金属价格波动或影响相关板块表现。",
+  "cluster_id": "50ec089429ab",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14829299050510311591,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "283b2a9031735d2d",
+  "ts": "2026-12-08T01:08:29+08:00",
+  "title": "嘉能可首席执行官加里·内格尔（Gary Nagle）表示，公司正继续对与铁矿石贸易商Radiant World和Sapp",
+  "title_zh": "嘉能可CEO：审查Radiant World和Sapp Minmetals业务",
+  "body": "hire Minmetals过往的业务活动进行审查，并将在审查完成后对内部风控机制做出任何必要的调整。 内格尔在投资者情况通报会上对记者表示：“我们正在开展一项审查……如果审查中的任何发现要求我们升级风控措施或采取任何不同的管控方式，我们都将予以落实。”“等审查完成后，我们会决定具体采取什么行动。”不过他拒绝透露审查完成的时间表。",
+  "summary": "嘉能可审查与Radiant World和Sapp Minmetals过往业务，考虑调整风控机制。",
+  "url": "https://wallstreetcn.com/livenews/3211656",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "铁矿石市场关注风控调整，可能影响相关期货价格。",
+  "cluster_id": "0119513dd1ad",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7330056580366094794,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "79b85d9b9d321a73",
+  "ts": "2026-12-08T01:08:21+08:00",
+  "title": "摩根大通洽谈AI企业，实现个人智能体直接调用银行卡支付",
+  "title_zh": "摩根大通洽谈AI企业，实现个人智能体直接调用银行卡支付",
+  "body": "摩根大通正与多家头部AI企业谈判，计划搭建直连集成方案，允许AI个人智能体代用户使用大通银行卡完成消费支付。这套模式与当前绝大多数AI购物智能体调用大通银行卡的方式不一样。目前摩根大通尚未和Instinct、Meta旗下Muse等主流个人AI应用打通集成；用户只能把大通卡绑定到Stripe Link这类数字钱包，或是直接把卡号提供给AI智能体。",
+  "summary": "摩根大通与AI企业洽谈，计划实现AI个人智能体直接调用银行卡支付。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkciwkx6882305.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "AI技术发展或影响金融科技板块。",
+  "cluster_id": "b8029965249d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3480099991526113645,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "82b0af57ade83b87",
   "ts": "2026-12-08T01:06:52+08:00",
   "title": "调查显示：受沙特产能扰动影响，欧佩克11月原油产量下滑",
@@ -12,16 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "14b265fae86c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2407058864765595329,
-  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=14 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=14 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "53af540bb31b4b74",
@@ -36,17 +113,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10a577ae7c7f",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5052603063273509535,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "65b2656086a2dcb6",
+  "ts": "2026-12-08T01:05:04+08:00",
+  "title": "Belgium stocks lower at close of trade; BEL 20 down 0.47%",
+  "title_zh": "比利时股市收盘下跌；BEL 20指数下跌0.47%",
+  "body": "",
+  "summary": "比利时股市收盘时下跌，BEL 20指数下跌0.47%",
+  "url": "https://www.investing.com/news/stock-market-news/belgium-stocks-lower-at-close-of-trade-bel-20-down-047-5071470",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响欧洲市场情绪，需关注相关欧洲股市表现",
+  "cluster_id": "a3b7be1710f4",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4746833043159072783,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a483f5266f05598d",
@@ -70,6 +173,81 @@
   ],
   "pushed": false,
   "sh": 3644824735411376476,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "96d09c255061f0ac",
+  "ts": "2026-12-08T01:04:30+08:00",
+  "title": "Vail Resorts extends Telluride Ski Resort Epic Pass partnership",
+  "title_zh": "Vail Resorts延长Telluride滑雪胜地Epic Pass合作",
+  "body": "",
+  "summary": "Vail Resorts与Telluride滑雪胜地续签Epic Pass合作协议。",
+  "url": "https://www.investing.com/news/company-news/vail-resorts-extends-telluride-ski-resort-epic-pass-partnership-93CH-5071468",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关旅游和休闲类ETF表现。",
+  "cluster_id": "f24c0562d7ea",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 488621994891323847,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7dac514fc60abb66",
+  "ts": "2026-12-08T01:04:29+08:00",
+  "title": "Earnest names Brent Dann as Chief Accounting Officer",
+  "title_zh": "Earnest任命Brent Dann为首席会计官",
+  "body": "",
+  "summary": "Earnest公司宣布任命Brent Dann为首席会计官。",
+  "url": "https://www.investing.com/news/company-news/earnest-names-brent-dann-as-chief-accounting-officer-93CH-5071467",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9309190b76f2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15049308600504189549,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "777641c31181f9c8",
+  "ts": "2026-12-08T01:04:28+08:00",
+  "title": "PW&W names two board directors effective January 2027",
+  "title_zh": "PW&W任命两位董事，自2027年1月起生效",
+  "body": "",
+  "summary": "PW&W宣布自2027年1月起任命两位新董事。",
+  "url": "https://www.investing.com/news/company-news/pww-names-two-board-directors-effective-january-2027-93CH-5071466",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cf84c7ffc60d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10331751295856712520,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -110,16 +288,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "23ec20b6bbc6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14594342861496586324,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "e5e273f8a6203ceb",
@@ -269,6 +448,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "d46624acfbf366f0",
+  "ts": "2026-12-08T00:59:29+08:00",
+  "title": "险资掘金定增市场 华泰资产等机构身影频现",
+  "title_zh": "险资掘金定增市场 华泰资产等机构身影频现",
+  "body": "【险资掘金定增市场 华泰资产等机构身影频现】近日，多家科技成长方向的上市公司实施了定增计划，险资掘金定增市场的身影频繁出现。记者梳理发现，华泰资产、中汇人寿和大家资产近期参与定增较多，这也在一定程度上体现了三家机构近期的布局方向。",
+  "summary": "华泰资产等机构近期参与多家上市公司定增计划较多。",
+  "url": "https://finance.eastmoney.com/a/202612073949290280.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "机构参与定增可能影响相关股票股价及市场情绪。",
+  "cluster_id": "c1520a484276",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3680568068124377345,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1b0c1007f0d45a60",
   "ts": "2026-12-08T00:59:05+08:00",
   "title": "迎峰度冬保暖保供是重大民生工程、民心工程",
@@ -291,6 +495,31 @@
   "pushed": false,
   "sh": 10528755204353249292,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f83abe390d879aa0",
+  "ts": "2026-12-08T00:56:45+08:00",
+  "title": "Audi board unanimously backs $4 billion Georgia plant to offset U.S. tariffs",
+  "title_zh": "奥迪董事会一致支持40亿美元乔治亚工厂以抵消美国关税",
+  "body": "",
+  "summary": "奥迪董事会一致通过在乔治亚州建设价值40亿美元工厂，旨在应对美国关税。",
+  "url": "https://www.investing.com/news/stock-market-news/audi-board-unanimously-backs-4-billion-georgia-plant-to-offset-us-tariffs-5071453",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "汽车产业链相关ETF或受影响",
+  "cluster_id": "fbdeb3866ff9",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 716004720329003031,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2624,16 +2853,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 45.0,
+  "score": 47.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "7f9f36776bed",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 5204229740757934509,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7695,16 +7925,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3ecfa0cb6a81",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 11070336794728081510,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502699,230 +502930,6 @@
   "pushed": false,
   "sh": 13421854051693295436,
   "reason": "tier=55 ent=2['小米', '理想汽车'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1f9837b62dd8d37e",
-  "ts": "2026-12-01T11:28:00+08:00",
-  "title": "瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法",
-  "title_zh": "瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法",
-  "body": "【瑞银：维持A股“具有吸引力”评级，维持H股“中性”的看法】瑞银财富管理发表机构观点称，更强劲的盈利和利润率使中国A股市场更具优势。AI相关科技领域、出口龙头企业以及非银行金融机构，推动A股盈利预期上调。市场一致预测显示，2027年沪深300指数的盈利将增长13.5%。",
-  "summary": "瑞银维持A股“具有吸引力”评级，H股“中性”，预计2027年沪深300指数盈利增长13.5%",
-  "url": "http://hk.eastmoney.com/a/202612013943932251.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "A股相关科技股、出口企业及非银金融机构可能受益",
-  "cluster_id": "f64601c3ef57",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 597858991277322824,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "25e36e6b342ace21",
-  "ts": "2026-12-01T11:27:55+08:00",
-  "title": "离岸人民币同业拆息利率多数上行，隔夜拆息创近两个月新高",
-  "title_zh": "离岸人民币同业拆息利率多数上行，隔夜拆息创近两个月新高",
-  "body": "金十数据12月1日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周二显示：主要期限利率多数上行；其中隔夜Hibor涨7个基点至1.43758%，创10月9日以来新高。一周期Hibor小升至1.42970%，触及11月3日以来高位；两周期Hibor跌至1.42485%；一年期Hibor持平于1.82212%。点击链接查看历史数据>>",
-  "summary": "离岸人民币同业拆息多数期限上行，隔夜拆息创近两个月新高。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响人民币汇率及跨境资金流动。",
-  "cluster_id": "be914c3cc9d7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7030672635921448011,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b142091592906850",
-  "ts": "2026-12-01T11:27:37+08:00",
-  "title": "ETO Markets Outlines Safeguards for Client Funds and Trading Accounts",
-  "title_zh": "ETO Markets概述客户资金和交易账户保障措施",
-  "body": "",
-  "summary": "ETO Markets发布客户资金和交易账户安全保障措施。",
-  "url": "https://www.investing.com/news/company-news/eto-markets-outlines-safeguards-for-client-funds-and-trading-accounts-5057350",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能增强投资者对平台信任度。",
-  "cluster_id": "0edc155f034b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 15154732636825758415,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8935da7b4e27aaaa",
-  "ts": "2026-12-01T11:27:13+08:00",
-  "title": "韩国NH投资证券公司遭网络攻击 5102位员工和客户数据泄露",
-  "title_zh": "韩国NH投资证券公司遭网络攻击 5102位员工和客户数据泄露",
-  "body": "韩国NH投资证券公司称，由于未经授权的外部访问，5102名客户、员工和其他人员的个人信息遭到泄露泄露的数据包括5042名员工和合作公司员工的姓名、员工编号和部门名称。约60名客户的信息也遭到泄露，包括姓名和内部客户管理编号。没有居民登记号码、账号或联系信息泄露，核心业务系统也没有被入侵。目前尚未发现任何经济损失或其他间接损失；攻击中是否使用了人工智能技术也尚未得到确认。公司在发现该事件后立即拦截了外部访问，并向有关部门报告了此事。",
-  "summary": "韩国NH投资证券公司发生网络攻击，5102名员工和客户信息泄露。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqvsq9830071.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "客户数据泄露可能影响投资者信心。",
-  "cluster_id": "54f621f719a7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12416449461446413075,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d731e21d3334446c",
-  "ts": "2026-12-01T11:26:23+08:00",
-  "title": "腿式机器人出口管制措施出台——守安全红线，走合规出海之路",
-  "title_zh": "腿式机器人出口管制措施出台——守安全红线，走合规出海之路",
-  "body": "中新网北京12月1日电 2026年11月30日，商务部会同相关部门公布对部分腿式机器人的出口管制措施，并将于12月29日起正式实施。此次纳入管控范围的产品主要为四足机器人及相关物项。此次措施立足统筹高质量发展与高水平安全，着眼精准管控，为我国机器人行业合规出海保驾护航。",
-  "summary": "商务部公布对部分腿式机器人出口管制措施，12月29日起实施。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740492.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "机器人相关企业出口受影响，需关注供应链变化。",
-  "cluster_id": "fc589b94c66d",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 2597395940434973461,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c789492f85764896",
-  "ts": "2026-12-01T11:25:43+08:00",
-  "title": "金价周初反弹再度受挫，最终11月创下史上最惨三个月表现；目前行情正陷入一个诡异的双向困局，12月是绝地反击还是继续沉沦",
-  "title_zh": "金价周初反弹受挫，11月创史上最惨三个月表现；12月行情困局待解",
-  "body": "金价周初反弹再度受挫，最终11月创下史上最惨三个月表现；目前行情正陷入一个诡异的双向困局，12月是绝地反击还是继续沉沦？",
-  "summary": "11月金价表现创历史最差，目前市场陷入双向困局。",
-  "url": "https://xnews.jin10.com/details/236506",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "黄金价格波动可能影响相关ETF和期货产品表现。",
-  "cluster_id": "e2d35a098ba5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12754286883625350755,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7024fa1b292da756",
-  "ts": "2026-12-01T11:24:37+08:00",
-  "title": "良法善治·回响｜法润人心",
-  "title_zh": "",
-  "body": "制定实施五年普法规划是党领导全民普法的重要方式。在14亿多人口的大国持续开展全民普法，是人类法治史上的一大创举。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740501.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1599cb604ace",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 17039505564508855358,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "9c984b4b0d2d5b8a",
-  "ts": "2026-12-01T11:24:34+08:00",
-  "title": "Wheat Rebounds as Black Sea Disruptions Offset Weak US Exports",
-  "title_zh": "Bloomberg Markets：小麦期货回升，黑海地区出口中断抵消美国出口疲软",
-  "body": "Wheat futures rose on Tuesday, rebounding from a 0.3% drop the prior session, as the market weighs continued export disruptions from the Black Sea against slack demand for US grain.",
-  "summary": "小麦期货上涨，市场权衡黑海地区出口中断与美玉米需求疲软。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-01/wheat-rebounds-as-black-sea-disruptions-offset-weak-us-exports",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "可能影响相关农产品期货价格。",
-  "cluster_id": "b1798c564991",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 857256712611067283,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ccd35a8a14b9f57f",
-  "ts": "2026-12-01T11:24:33+08:00",
-  "title": "Chinese Stock Margin Purchases Rise at Fastest Pace Since 2024",
-  "title_zh": "中国股票保证金购买增速创两年新高",
-  "body": "Chinese investors ramped up leveraged stock bets at the fastest pace in over two years, displaying stronger risk appetite following easier margin-borrowing rules and broader policy support.",
-  "summary": "中国投资者增加杠杆股票投资，速度为两年最快。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "市场风险偏好增强，可能影响相关金融产品交易活跃度。",
-  "cluster_id": "126023d6d4f6",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 1191634234744287760,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
