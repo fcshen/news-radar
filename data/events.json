@@ -1,5 +1,80 @@
 [
  {
+  "id": "127543e668574502",
+  "ts": "2026-12-08T01:58:58+08:00",
+  "title": "巴西经济学家费利佩·萨尔托：我们最大的问题是利率，利率处于当前水平并非偶然",
+  "title_zh": "",
+  "body": "巴西经济学家费利佩·萨尔托：我们最大的问题是利率，利率处于当前水平并非偶然。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8f2e53328e41",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8420134774686588920,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "86813f42f145303e",
+  "ts": "2026-12-08T01:58:03+08:00",
+  "title": "加州议员寻求在AI公司内部派驻安全审计员",
+  "title_zh": "加州议员寻求在AI公司内部派驻安全审计员",
+  "body": "加州州众议员Rebecca Bauer-Kahan周一提出一项覆盖面广泛的AI安全法案。该法案将向OpenAI和Anthropic等大型AI开发商内部派驻州政府指派的审计员，定期审查其最先进模型的安全实践，并赋予州官员暂停这些公司模型训练、使用或发布的紧急权力。这是美国最强有力的AI监管提案之一，旨在放缓技术开发步伐，因为该技术正引发新的国家安全担忧。上周，美国国家安全局敦促企业和政府机构采用更强的加密标准，此前该局收到私下警告称，OpenAI和Anthropic未发布的模型发现了互联网加密技术中的漏洞。",
+  "summary": "加州议员提出法案，要求AI公司内部派驻审计员，审查安全实践。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkciwkx6900744.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "AI监管加强，可能影响相关公司股价。",
+  "cluster_id": "a9d527d07f3f",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5861812623454314838,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "10860b6da052cbb1",
+  "ts": "2026-12-08T01:58:00+08:00",
+  "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+  "title_zh": "美国SEC指控被引渡俄罗斯人在4千万假CD投资计划中扮演角色",
+  "body": "The Securities and Exchange Commission today charged Viacheslav Slabenko, a Russian national who was recently extradited to the United States, for his alleged role in a long-running fraudulent scheme that used websites offering fake certificates of…",
+  "summary": "美国SEC指控俄罗斯人Viacheslav Slabenko涉嫌参与长期诈骗计划。",
+  "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+  "source": "美国SEC",
+  "tier": "official",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 86.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "d4e92d09d247",
+  "sources": [
+   "美国SEC"
+  ],
+  "pushed": false,
+  "sh": 1181554708009885877,
+  "reason": "tier=100 ent=3['SEC', 'sec '] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b969424fc4fe48be",
   "ts": "2026-12-08T01:52:50+08:00",
   "title": "美国能源部长克里斯·赖特（Chris Wright）表示，美国或许需要考虑在国家战略石油储备（SPR）中储存除原油以外的",
@@ -1904,17 +1979,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "特斯拉和SpaceX相关股票可能受影响",
   "cluster_id": "0a801599c67c",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "OilPrice"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 38069538982874369,
-  "reason": "tier=55 ent=1['tesla'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['tesla'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "2f64789dab56010a",
@@ -502830,82 +502907,6 @@
   "pushed": false,
   "sh": 9471822257541128302,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e70b6f195484d093",
-  "ts": "2026-12-01T12:00:00+08:00",
-  "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-  "title_zh": "日本央行：当前账户余额和市场操作变化（11月）",
-  "body": "",
-  "summary": "日本央行发布报告，分析当前账户余额变化和市场操作。",
-  "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
-  "source": "日本央行",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5e078582c841",
-  "sources": [
-   "日本央行"
-  ],
-  "pushed": false,
-  "sh": 15202266792770539681,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "544a6c26348cc069",
-  "ts": "2026-12-01T11:59:45+08:00",
-  "title": "现代汽车印度公司 ：2026年11月总月度销量为70,550辆，同比增长5.6%",
-  "title_zh": "",
-  "body": "现代汽车印度公司 ：2026年11月总月度销量为70,550辆，同比增长5.6%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqzyh7493546.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "25628d9f8611",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 9566500079146680192,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=4 burst=5"
- },
- {
-  "id": "a6be83b497561b96",
-  "ts": "2026-12-01T11:59:40+08:00",
-  "title": "深圳通关旅客已超去年全年 出入境外国旅客同比增长25%",
-  "title_zh": "深圳通关旅客已超去年全年 出入境外国旅客同比增长25%",
-  "body": "今年截至11月27日，深圳边检总站累计查验出入境人员超2.74亿人次，同比增长12%，提前34天超去年全年总量。11月28日，单日查验量年内第5次创历史新高、达115.17万人次。在今年通关旅客中，外国人达818万人次，同比增长25%；其中，享受免签入境的外国人达224.5万人次，同比增长52%，占入境外国人总数的55%。今年以来，深圳边检以人工智能深度应用为引擎，迭代升级“数智畅行”预测模型，提升瞬时客流应对能力。同时，首创试行“虹膜”智能通关、“刷脸”无感通关，优化升级407条智能查验通道，应用移动查验终端、移动查验台等12类新型查验设备，通关整体效率提升37.2%。值得一提的是，皇岗口岸首创实施“合作查验、一次放行”模式，整体通关时长由30分钟压缩至5分钟内。11月28日，皇岗口岸单日出入境人员达17万人次，刷新该口岸复通以来新高。（深圳特区报）",
-  "summary": "深圳边检总站查验出入境人员超2.74亿人次，外国人达818万人次，同比增长25%，皇岗口岸单日出入境人员达17万人次。",
-  "url": "https://news.10jqka.com.cn/20261201/c682397469.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "深圳口岸通关效率提升，可能影响相关物流和贸易行业。",
-  "cluster_id": "22100206101b",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 12874291602568679059,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
