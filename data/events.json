@@ -1,5 +1,80 @@
 [
  {
+  "id": "fb76afe48b5d64af",
+  "ts": "2026-12-07T08:28:16+08:00",
+  "title": "侯启军会见标普全球副董事长",
+  "title_zh": "侯启军会见标普全球副董事长",
+  "body": "据中国石化报消息，12月4日，集团公司董事长侯启军在总部会见标普全球副董事长丹尼尔·耶金，双方就全球能源市场形势、地缘政治、油气企业转型发展，以及进一步深化双方合作等话题交换了意见。",
+  "summary": "中国石化董事长侯启军会见标普全球副董事长丹尼尔·耶金，讨论能源市场、地缘政治及合作。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "能源行业合作动态可能影响相关板块表现。",
+  "cluster_id": "ecb5b842d86c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 306347717701420043,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "3aaf44a5289b3dbd",
+  "ts": "2026-12-07T08:27:35+08:00",
+  "title": "齐心集团中标中国电气装备集团有限公司采购项目",
+  "title_zh": "",
+  "body": "据齐心集团消息，近日，齐心集团成功中标中国电气装备集团有限公司2026年办公通用类物资、MRO工业品电商化规模集中采购项目。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchczt7157714.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4fa374ba47f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17435455107592736717,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "f563e4161e755b78",
+  "ts": "2026-12-07T08:26:48+08:00",
+  "title": "铠侠股价涨幅扩大至12%，创11月30日以来最大",
+  "title_zh": "",
+  "body": "铠侠股价涨幅扩大至12%，创11月30日以来最大。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchcyy6770143.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbd6fb1113c1",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3603711976822194792,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=4"
+ },
+ {
   "id": "3ded152c5eff3bce",
   "ts": "2026-12-07T08:26:28+08:00",
   "title": "MLCC供应紧张加剧 国巨、华新科部分产品涨价逾九成",
@@ -86,17 +161,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "关注美股及美联储政策，可能影响相关ETF及期货策略。",
   "cluster_id": "a9c99c3cbaa0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 15587589688260665951,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "fda92b266db7711d",
@@ -137,18 +214,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d3e26871ae30",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 417445328470551617,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -369,16 +447,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "771889fed91e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14649097039982572056,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "27938d744dee6a31",
@@ -502755,83 +502834,6 @@
   "pushed": false,
   "sh": 1289518929089701016,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4875e7001ba66e86",
-  "ts": "2026-11-30T16:00:35+08:00",
-  "title": "江小涓：竞争合作需要更加开放的政策环境",
-  "title_zh": "江小涓：竞争合作需更开放政策环境",
-  "body": "11月30日，第二十一届中国经济论坛平行论坛2026上市公司可持续发展大会在广州南沙举行。中国社会科学院大学教授、国务院原副秘书长江小涓在论坛主题分享中表示，我国产业已从垂直分工进入水平分工，竞争性合作是新常态，产业能力和国情变化都在推动全球化布局。当下时代，AI及更多技术创新高速推进，创投资金、人才、数据和市场都是高度全球化的，哪里的创投环境完善、各种资源跨境流动便利畅通，创新要素就会在哪里聚集，竞争合作也需要更加开放的政策环境。",
-  "summary": "江小涓在论坛上表示，我国产业进入水平分工，竞争性合作成新常态，需开放政策环境。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapcim0034167.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "技术创新推动全球化，影响创投环境与资源流动。",
-  "cluster_id": "31b496d3a55f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11261192170429636547,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7f9931253bdd37ab",
-  "ts": "2026-11-30T16:00:28+08:00",
-  "title": "瑞士第三季度GDP季率 -0.1%，预期0.2%，前值1.90%",
-  "title_zh": "",
-  "body": "瑞士第三季度GDP季率 -0.1%，预期0.2%，前值1.90%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0d7cd8aadd05",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14306530945602691506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "5ccc292c2f619d78",
-  "ts": "2026-11-30T16:00:26+08:00",
-  "title": "小马智行（Pony.ai）获得监管批准，将在中国长沙启动自动驾驶出租车（Robotaxi）道路测试",
-  "title_zh": "小马智行（Pony.ai）获批准长沙测试Robotaxi",
-  "body": "小马智行（Pony.ai）获得监管批准，将在中国长沙启动自动驾驶出租车（Robotaxi）道路测试。",
-  "summary": "小马智行获得长沙自动驾驶出租车道路测试批准。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "自动驾驶相关概念股或受关注",
-  "cluster_id": "761b4883d83d",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5351956123842122065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  }
 ]
