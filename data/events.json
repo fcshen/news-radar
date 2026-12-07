@@ -37,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "量子计算技术发展或影响相关产业链公司表现。",
   "cluster_id": "e3d12f1886be",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9450003920358794433,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -74,6 +75,31 @@
   "pushed": false,
   "sh": 15647868952567402789,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "b983fb258d1090fc",
+  "ts": "2026-12-07T12:21:52+08:00",
+  "title": "浦银金租订购100架C919飞机",
+  "title_zh": "浦银金租订购100架C919飞机",
+  "body": "【浦银金租订购100架C919飞机】从中国商飞获悉，今日在第十六届中国国际航空航天博览会上，浦银金租与中国商飞签署100架C919飞机买卖协议，浦银金租因此成为国内首家签署C919飞机买卖协议的金融租赁公司。",
+  "summary": "浦银金租与商飞签署100架C919飞机买卖协议。",
+  "url": "https://finance.eastmoney.com/a/202612073948795766.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "航空租赁行业或受影响。",
+  "cluster_id": "cbf490a00158",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1940025406436637577,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "77e8173d7e323348",
@@ -359,6 +385,31 @@
   "engine": "primary"
  },
  {
+  "id": "846384a0232baf7b",
+  "ts": "2026-12-07T12:10:46+08:00",
+  "title": "Anthropic CEO Amodei calls for global, verifiable AI pause, including China",
+  "title_zh": "Anthropic CEO Amodei 呼吁全球可验证的AI暂停，包括中国",
+  "body": "",
+  "summary": "Anthropic首席执行官Amodei呼吁全球暂停可验证的AI，涵盖中国。",
+  "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "617b8204fbd9",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15671138719795654238,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7b7f8bb991c10d45",
   "ts": "2026-12-07T12:10:28+08:00",
   "title": "中国驻纽约总领馆：望美方公正处理中国公民遇袭身亡案",
@@ -458,6 +509,31 @@
   "pushed": false,
   "sh": 14033289190909218722,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5334facdf9f8676e",
+  "ts": "2026-12-07T12:08:29+08:00",
+  "title": "OmniVision shares slide on regulatory enquiry into $1.3 bln deal",
+  "title_zh": "OmniVision 股价因13亿美元交易监管调查下跌",
+  "body": "",
+  "summary": "OmniVision 股价因13亿美元交易监管调查下跌",
+  "url": "https://www.investing.com/news/stock-market-news/omnivision-shares-slide-on-regulatory-enquiry-into-13-bln-deal-5069909",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "半导体行业可能受影响",
+  "cluster_id": "40f33e984258",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16752220794800562429,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "7474a0638e2be18e",
@@ -502803,81 +502879,6 @@
   "pushed": false,
   "sh": 12424018986868350180,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "4ff1ae4eb894392f",
-  "ts": "2026-11-30T17:50:25+08:00",
-  "title": "*ST亚士：签署重整投资协议及补充协议 推进庭外重组",
-  "title_zh": "*ST亚士：签署重整投资协议及补充协议 推进庭外重组",
-  "body": "*ST亚士公告称，公司庭外重组获上海庭外重组中心2026年7月7日受理，2026年11月30日与财务投资人外贸信托、爱建信托、浙江长宏分别签署重整投资协议，三家分别受让2500万股、5000万股、5000万股转增股票，受让价2.03元/股，对应投资款5075万元、1.02亿元、1.02亿元，股份锁定期12个月。同日与产业投资人金浦安宸钰汇签署补充协议，将其履约保证金比例由10%调至5%，重整投资款测算总额5.80亿元保持不变。公司尚未进入重整程序，存在退市、协议履约等风险。",
-  "summary": "*ST亚士与多家机构签署重整投资协议及补充协议，推进庭外重组。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "可能影响相关投资者情绪，需关注后续进展。",
-  "cluster_id": "d25f6ca833fa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18368929983674920151,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=24 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "368358cb72457588",
-  "ts": "2026-11-30T17:50:11+08:00",
-  "title": "冰川网络(300533)：冰川网络：关于与专业投资机构共同投资马鞍山鸿曜基石股权投资合伙企业（有限合伙）的进展公告",
-  "title_zh": "冰川网络(300533)：冰川网络：关于与专业投资机构共同投资马鞍山鸿曜基石股权投资合伙企业（有限合伙）的进展公告",
-  "body": "冰川网络(300533)：冰川网络：关于与专业投资机构共同投资马鞍山鸿曜基石股权投资合伙企业（有限合伙）的进展公告",
-  "summary": "冰川网络与专业机构共同投资马鞍山鸿曜基石股权投资合伙企业。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/93106786-f7a6-493b-b216-f7e8bf20b0d6.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "caa55eccd82f",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 12534546470962537995,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "06d40010af72d1a3",
-  "ts": "2026-11-30T17:49:23+08:00",
-  "title": "中国中冶：11月30日回购A股788.01万股 H股14.7万股",
-  "title_zh": "中国中冶：11月30日回购A股788.01万股 H股14.7万股",
-  "body": "中国中冶公告称，2026年11月30日，公司回购拟注销的A股股份7,880,100股，占事件前已发行A股股份的0.04414%，回购均价为每股人民币2.5376元；回购拟注销的H股股份147,000股，占事件前已发行H股股份的0.00518%，回购均价为每股港币1.33元。截至2026年11月30日，公司A股、H股已发行股份总数及库存股份数均无变动。",
-  "summary": "中国中冶11月30日回购A股788.01万股，H股14.7万股。",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3207221.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "公司回购可能影响股价预期。",
-  "cluster_id": "9c549d8549fa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 374068269022308970,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
