@@ -1,5 +1,77 @@
 [
  {
+  "id": "0f699dc49a6883a7",
+  "ts": "2026-12-08T00:32:33+08:00",
+  "title": "美国财政部拍卖三个月期国债，得标利率4.255%，投标倍数2.61",
+  "title_zh": "",
+  "body": "拍卖六个月期国债，得标利率4.390%，投标倍数2.83。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3211644",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 87.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "ffe6717119bd",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7069815088885872513,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "1a634039e93f5073",
+  "ts": "2026-12-08T00:32:22+08:00",
+  "title": "WTI原油日内跌1%，现报82.31美元/桶",
+  "title_zh": "",
+  "body": "WTI原油日内跌1%，现报82.31美元/桶。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcisaz6996286.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "73f3e00b32a8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14148734786487539819,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d6da8c6cb09c74c4",
+  "ts": "2026-12-08T00:31:58+08:00",
+  "title": "美国至12月7日3个月国债竞拍-得标利率 4.255%，前值4.22%",
+  "title_zh": "",
+  "body": "美国至12月7日3个月国债竞拍-得标利率 4.255%，前值4.22%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "65b9371a2867",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12598789668535166813,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "a2fed6b7e7b38c0d",
   "ts": "2026-12-08T00:30:19+08:00",
   "title": "英伟达、OpenAI和微软联手提升AI智能体的实用性",
@@ -12,16 +84,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4f6814101c23",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 159528566231810062,
-  "reason": "tier=55 ent=3['英伟达', 'OpenAI'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=3['英伟达', 'OpenAI'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "78af7188dd5e890d",
@@ -96,6 +170,30 @@
   "sh": 6270348651615278828,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "71a3380af8d12087",
+  "ts": "2026-12-08T00:30:09+08:00",
+  "title": "布伦特原油回落至91美元/桶下方，日内跌0.51%",
+  "title_zh": "",
+  "body": "布伦特原油回落至91美元/桶下方，日内跌0.51%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d4a90ba9dd76",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5078444818322221284,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "bce0a3c66d84a10a",
@@ -9099,16 +9197,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "可能影响半导体行业相关股票表现。",
   "cluster_id": "a7180dfa6d84",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 69735478722986017,
-  "reason": "tier=55 ent=1['asml'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['asml'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502844,106 +502943,5 @@
   "pushed": false,
   "sh": 16031203437028649599,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "83f8d2af9d37bb6a",
-  "ts": "2026-12-01T11:00:58+08:00",
-  "title": "港股内房股盘中走强，金辉控股(09993.HK)涨超16%，融创中国(01918.HK)涨超11%，万科企业(02202",
-  "title_zh": "港股内房股走强 金辉控股涨超16% 融创中国涨超11%",
-  "body": ".HK)、碧桂园(02007.HK)均涨超7%，融信中国(03301.HK)、龙湖集团(00960.HK)等涨超5%。",
-  "summary": "金辉控股、融创中国、万科企业等港股内房股涨超5%-16%",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "港股内房股涨势可能影响相关A股、ETF表现",
-  "cluster_id": "f6b74ebf452e",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1021419920274845628,
-  "reason": "tier=55 ent=1['万科'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "aa1f6454b770aa76",
-  "ts": "2026-12-01T11:00:48+08:00",
-  "title": "Fold Holdings CEO sells $5,191 in stock to cover tax obligations",
-  "title_zh": "Fold Holdings CEO 卖出 5191 股股票以缴纳税款",
-  "body": "",
-  "summary": "Fold Holdings 首席执行官出售股票以支付税款。",
-  "url": "https://www.investing.com/news/insider-trading-news/fold-holdings-ceo-sells-5191-in-stock-to-cover-tax-obligations-93CH-5057322",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "69a1f1cfa80c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 185395395771412019,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "eb0d3d7d403953be",
-  "ts": "2026-12-01T11:00:46+08:00",
-  "title": "Willamette Valley Vineyards president buys $8,139 in stock",
-  "title_zh": "Willamette Valley Vineyards总裁购买8139美元股票",
-  "body": "",
-  "summary": "Willamette Valley Vineyards总裁购买价值8139美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/willamette-valley-vineyards-president-buys-8139-in-stock-93CH-5057321",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cbbeeaf73003",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 15620076603346267097,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f5c6e03d908bf3f4",
-  "ts": "2026-12-01T11:00:12+08:00",
-  "title": "TrendForce：DDR5 16Gb (2Gx8) 4800/5600现货均价较上日下跌0.28%",
-  "title_zh": "TrendForce：DDR5 16Gb (2Gx8) 4800/5600现货均价较上日下跌0.28%",
-  "body": "TrendForce数据显示，12月1日内存颗粒DDR5 16Gb (2Gx8) 4800/5600现货均价较上日下跌0.28%，DDR4 16Gb (2Gx8) 3200现货均价较上日下跌0.33%，DDR4 8Gb (1Gx8) 3200现货均价较上日下跌0.42%。",
-  "summary": "TrendForce：DDR5 16Gb (2Gx8) 4800/5600等内存产品现货均价下跌。",
-  "url": "https://news.10jqka.com.cn/20261201/c682394202.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "内存价格下跌可能影响相关芯片股表现。",
-  "cluster_id": "6ce2c21c2ffb",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 8605890672898941003,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
