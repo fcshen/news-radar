@@ -1,5 +1,29 @@
 [
  {
+  "id": "b57e8448a3187aaf",
+  "ts": "2026-12-07T09:09:00+08:00",
+  "title": "日经225指数日内跌幅达1.00%",
+  "title_zh": "",
+  "body": "日经225指数日内跌幅达1.00%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b48cc323a662",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13884962262976415809,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "efe20772d11a8cd3",
   "ts": "2026-12-07T09:08:15+08:00",
   "title": "新加坡海峡时报指数下跌1%，至4958.08",
@@ -36,17 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a68dd1463681",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2637087446231197582,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=4 burst=4"
  },
  {
   "id": "a0540af5f473db8c",
@@ -135,17 +160,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "86423a69387c",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11743672403285990969,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "09abe2081f9654fd",
@@ -160,18 +186,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0168291b6381",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14589092154309347691,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "cecb374cf96c3afc",
@@ -312,17 +339,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "84374dedec6c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1362579986478691967,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "0d523cfd0faa92a9",
@@ -502809,34 +502837,6 @@
   "pushed": false,
   "sh": 5790263945203121931,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e67e618a1213d46f",
-  "ts": "2026-11-30T16:19:35+08:00",
-  "title": "江瀚新材：拟1.5亿元至3亿元回购公司股份",
-  "title_zh": "江瀚新材：拟1.5亿元至3亿元回购公司股份",
-  "body": "金十数据11月30日讯，江瀚新材公告，拟使用自有资金和回购专项贷款以集中竞价交易方式回购公司股份，回购资金总额不低于1.50亿元且不超过3.00亿元，回购价格不超过25.00元/股。回购股份用于维护公司价值及股东权益，回购期限为自董事会审议通过之日起3个月内。",
-  "summary": "江瀚新材拟用1.5亿至3亿元回购股份，回购价格不超25元/股。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "公司回购可能提振股价，投资者关注回购对公司价值影响。",
-  "cluster_id": "ea67c2ec9169",
-  "sources": [
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16247768522531297415,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  }
 ]
