@@ -1,5 +1,55 @@
 [
  {
+  "id": "f463c9ecbe1ecb5b",
+  "ts": "2026-12-07T13:52:56+08:00",
+  "title": "AI产业链利空消息冲击 台股重挫逾5%失守年线",
+  "title_zh": "AI产业链利空消息冲击 台股重挫逾5%失守年线",
+  "body": "金十数据12月7日讯，受AI产业链负面消息冲击，台湾加权指数收盘重挫5.07%，报38886.28点，跌破约39980点的年线水平。市场分析人士表示，英伟达推迟发布季度报告，并称正在重新评估中国台湾地区的发货安排，加之有报道称OpenAI未能达到第四季度内部营收目标，引发市场对AI产业链前景的担忧，半导体及AI供应链相关股票遭到抛售。随着市场对AI交易的担忧加剧，中国台湾股市成为亚洲新兴市场中跌幅较大的市场之一。不过分析师表示，OpenAI营收不及内部预期，主要与数据中心建设进度较慢有关，并不意味着市场需求不足。",
+  "summary": "台股受AI产业链负面消息影响，重挫5.07%，跌破年线。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "AI产业链相关股票可能承压",
+  "cluster_id": "60c3ad440a4c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4633332133644149570,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5f901d9f87bf32bb",
+  "ts": "2026-12-07T13:51:34+08:00",
+  "title": "伊朗外长指部分国家对本地区双标",
+  "title_zh": "伊朗外长指部分国家对本地区双标",
+  "body": "伊朗外长阿拉格齐12月6日接受卡塔尔阿拉比电视台采访时表示，建立信任是美方必须迈出的关键一步。在伊朗看来，主动权完全掌握在美国手中。令人遗憾的是，美方的表态显然不利于谈判进程。阿拉格齐还说一些国家对本地区双标，内塔尼亚胡已经多次宣称伊朗政权必须倒台或被消灭，但如果有“希望消灭以色列”的表态，就会遭到欧美的抗议。（CCTV国际时讯）",
+  "summary": "伊朗外长阿拉格齐表示美方应建立信任，认为部分国家对本地区双标。",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchuws6630198.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "中东地缘政治紧张可能影响能源市场。",
+  "cluster_id": "9e13a495e459",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3759046211008385184,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "92f772709611a515",
   "ts": "2026-12-07T13:51:07+08:00",
   "title": "Coforge推出Cereleon人工智能工程部门",
@@ -111,16 +161,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ac22acf21933",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13999105935811602761,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "18f7f4af6c3177a4",
@@ -135,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "364d5c1c0030",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17015666462915609250,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "5e0eab8a08f78231",
@@ -656,16 +708,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5295137c7c79",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5010288150067827981,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "80ef45b6e73c8daa",
@@ -731,16 +784,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能刺激相关科技板块投资兴趣",
   "cluster_id": "d82ecb7f7547",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1207467335424476852,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502839,57 +502893,5 @@
   "pushed": false,
   "sh": 2598243849248082610,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "3556f4eb27c94daf",
-  "ts": "2026-11-30T18:34:11+08:00",
-  "title": "百邦科技(300736)：百邦科技：安永华明会计师事务所（特殊普通合伙）关于北京百华悦邦科技股份有限公司申请向特定对象发行股票的审核问询函回复的专项说明",
-  "title_zh": "百邦科技(300736)：百邦科技：安永华明会计师事务所（特殊普通合伙）关于北京百华悦邦科技股份有限公司申请向特定对象发行股票的审核问询函回复的专项说明",
-  "body": "百邦科技(300736)：百邦科技：安永华明会计师事务所（特殊普通合伙）关于北京百华悦邦科技股份有限公司申请向特定对象发行股票的审核问询函回复的专项说明",
-  "summary": "百邦科技回复安永华明会计师事务所关于股票发行审核问询函。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-11-30/ea6958e2-3060-45cb-a85d-86ace429beb3.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52.6,
-  "level": "L1",
-  "impact": "可能影响公司融资进度及市场预期。",
-  "cluster_id": "693c827fe54d",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 11607919860195549376,
-  "reason": "tier=96 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "00525bc1306c0166",
-  "ts": "2026-11-30T18:33:27+08:00",
-  "title": "千问大模型：现在，Qwen4-Max API 输出速度已提升至 100+ tokens/s ，但价格不变，结合目前缓存命",
-  "title_zh": "千问大模型：Qwen4-Max API 输出速度提升至 100+ tokens/s，价格不变",
-  "body": "中输入低至 0.5 元/百万 Tokens 的优惠价格，我们相信 Qwen4-Max 能提供更高的性价比。",
-  "summary": "Qwen4-Max API 输出速度提升至 100+ tokens/s，价格保持不变，提供优惠价格",
-  "url": "https://finance.sina.cn/7x24/2026-11-30/detail-inkapirf3237691.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "15305a3a54da",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11680245680750838387,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
  }
 ]
