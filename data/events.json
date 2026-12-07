@@ -1,5 +1,29 @@
 [
  {
+  "id": "67222104ad7c5395",
+  "ts": "2026-12-08T00:07:45+08:00",
+  "title": "纽约联储：11月五年期预期通胀率持平于3%",
+  "title_zh": "",
+  "body": "纽约联储：11月五年期预期通胀率持平于3%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4ca190a3e9a1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11640020070229534353,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "532ed74c7d982c1f",
   "ts": "2026-12-08T00:07:41+08:00",
   "title": "纽约联储：11月，家庭对未来一年失业率将上升的预期较10月有所缓解",
@@ -836,7 +860,8 @@
   "cluster_id": "1e1bc5d074e7",
   "sources": [
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11907609039313548872,
@@ -502928,30 +502953,5 @@
   "pushed": false,
   "sh": 3815868952665730714,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=0 burst=5"
- },
- {
-  "id": "244d374909d1643c",
-  "ts": "2026-12-01T10:44:24+08:00",
-  "title": "1. 三星、SK海力士寻求提高长期协议占比，三星目标到2030年覆盖七成产能",
-  "title_zh": "1. 三星、SK海力士寻求提高长期协议占比，三星目标到2030年覆盖七成产能",
-  "body": "2. 传SK海力士拟于英特尔美国俄亥俄园区建设全资DRAM内存晶圆厂，年内动工。3. 机构预计今年全球存储芯片市场逼近1万亿美元，同比暴增330%。4. 特朗普：英伟达很快将发布两款新型芯片，性能甚至超过Blackwell。5. 机构：消费订单减少、AI缺口扩大，2027年Q1 MLCC合约价涨势延续。6. 11月NAND晶圆合约价全面转跌，中容量TLC降幅最明显。7. 11月利基型闪存价格分化，高密度SLC续涨、通用MLC合约价跌约8%。8. 11月PC用DDR4合约均价升至28美元，环比涨幅收窄至1.8%。9. 服务器DRAM年末合约价仍涨，集邦预计2027年涨幅逐季缩窄。10. 韩媒称三星第九代2Tb QLC NAND采用钼栅极，改善耐久性和数据保持能力。11. 华邦电据报与欧日美客户签车用DRAM长约，今年车用内存销售额料超200亿新台币。12. 威刚董事长称大型云厂商需求未下滑，DDR5供货仍偏紧。",
-  "summary": "三星、SK海力士寻求提高长期协议占比，三星2030年目标覆盖七成产能。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "存储芯片需求或影响相关产业链公司业绩。",
-  "cluster_id": "b02ac41a4b67",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4939825517482520700,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
