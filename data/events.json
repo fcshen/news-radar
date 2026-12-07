@@ -1,5 +1,55 @@
 [
  {
+  "id": "87ad77521957a32c",
+  "ts": "2026-12-07T21:50:39+08:00",
+  "title": "乌兹别克斯坦11月黄金储量降至1442万盎司（精矿级）",
+  "title_zh": "",
+  "body": "乌兹别克斯坦11月黄金储量降至1442万盎司（精矿级）。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcimuf3414937.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8eb2436841b9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3470363593107320531,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "19db16647fe53f5a",
+  "ts": "2026-12-07T21:50:29+08:00",
+  "title": "据央视，中共中央政治局召开会议，分析研究2027年经济工作",
+  "title_zh": "中共中央政治局召开会议分析2027年经济工作",
+  "body": "据新华社，日前，中共中央决定：张国清同志兼任上海市委委员、常委、书记。 两部门：社保基金境内投资股票等权益类资产比例合计不得超过40%。 中国央行连续25个月增持黄金，11月购金步伐环比放缓。 日本央行“放风”：12月拟加息25个基点，政府据称表态支持，但对加息50基点保持谨慎。 特斯拉与SpaceX合并谈判终止！估值谈不拢，特斯拉盘前暴跌超11%。 报道：美国拟再松绑火箭发射监管，瞄准2035年年发射1万次。 “存储价格见顶在即”！伯恩斯坦下调美光评级，全面削减存储股目标价。 AI基建烧钱潮遇阻，新云资本开支预期大砍40%。 三星再次上调DDR5基板价约15%，SK海力士正协商跟进。 CoreWeave获Jane Street追加30亿美元投资，称现有资金可支撑订单至2027年底。 Anthropic CEO否认“言行不一”：五项安全承诺会很快落地，未来数月将亲自下场推进AI监管。 英伟达危机叠加美联储决议将近，美股盘前存储芯片股普跌，量子计算股走高，油涨金跌。 日经225指数收跌0.5%，沪指收跌0.5%，恒指收跌0.36%。",
+  "summary": "中共中央政治局召开会议，研究2027年经济工作；张国清兼任上海市委书记；社保基金权益类资产投资比例限制；央行增持黄金；日本央行考虑加息；特斯拉与SpaceX合并谈判终止；美国拟松绑火箭发射监管；存储股评级下调；AI基建投资预期减少；芯片价格上调；CoreWeave获投资；Anthropic推进AI监管；美股盘前存储芯片股跌，量子计算股涨，油涨金跌。",
+  "url": "https://wallstreetcn.com/livenews/3211571",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "可能影响市场对经济预期，影响相关行业和公司股价",
+  "cluster_id": "e1f0f299b6e0",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 14601550882062256736,
+  "reason": "tier=55 ent=1['中央政治局'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "982aa018f7bd9c42",
   "ts": "2026-12-07T21:49:39+08:00",
   "title": "乌兹别克斯坦11月官方外汇储备降至587.36亿美元",
@@ -60,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a0f32dba3431",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17332125037498246913,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "108e6a5fd88a81e6",
@@ -309,18 +360,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.8,
+  "score": 55.5,
   "level": "L1",
   "impact": "",
   "cluster_id": "81c0c9f893e2",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4113302932704442869,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=4 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=6 burst=5"
  },
  {
   "id": "7b243ece9073f93c",
@@ -2302,6 +2354,31 @@
   "pushed": false,
   "sh": 1108375213254220685,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8dcab6ce0082b63c",
+  "ts": "2026-12-07T21:15:01+08:00",
+  "title": "In a slow job market, here's how volunteering can help you explore a new career",
+  "title_zh": "在缓慢的就业市场中，志愿服务如何帮助探索新职业",
+  "body": "Volunteer consulting can help professionals test a career pivot, build skills and find structure after retirement.",
+  "summary": "专业人士可通过志愿服务测试职业转变、提升技能和退休后的生活结构。",
+  "url": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "42d54cbe901e",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 126635073837722796,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502954,78 +503031,5 @@
   "pushed": false,
   "sh": 15477538454340191064,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=4"
- },
- {
-  "id": "b9a92c5756ac2de1",
-  "ts": "2026-12-01T08:30:02+08:00",
-  "title": "韩国11月汇丰制造业PMI 52.4，前值51.3",
-  "title_zh": "",
-  "body": "韩国11月汇丰制造业PMI 52.4，前值51.3。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5cc02db94945",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14506965572301415164,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "68fa8c894fadd1b5",
-  "ts": "2026-12-01T08:30:02+08:00",
-  "title": "中国台湾11月日经制造业PMI 55.7，前值54.9",
-  "title_zh": "",
-  "body": "中国台湾11月日经制造业PMI 55.7，前值54.9。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5b7b4e8791a2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9297132515885910762,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "f265469f0b08bdc9",
-  "ts": "2026-12-01T08:28:25+08:00",
-  "title": "DoorDash：将暂时暂停在洛杉矶部分地区的运营，这些地区正处于疏散令或警告之下",
-  "title_zh": "",
-  "body": "DoorDash：将暂时暂停在洛杉矶部分地区的运营，这些地区正处于疏散令或警告之下。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkaqrkr2990431.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "868c99a38566",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16449718801015998505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
