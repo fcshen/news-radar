@@ -17,11 +17,13 @@
   "impact": "",
   "cluster_id": "7b6d35ab911b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 4769345275830219419,
-  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "0d0981a09262e9cd",
@@ -36,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "地缘政治紧张局势可能影响能源市场。",
   "cluster_id": "7c066ea68117",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12856319787989399900,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
