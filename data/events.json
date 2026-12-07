@@ -1,5 +1,80 @@
 [
  {
+  "id": "631e8f8f043d4329",
+  "ts": "2026-12-08T07:58:11+08:00",
+  "title": "中方呼吁避免海湾战火重燃",
+  "title_zh": "中方呼吁避免海湾战火重燃",
+  "body": "中国常驻联合国副代表孙磊7日在安理会伊朗核问题公开会上发言，呼吁避免海湾战火重燃。孙磊说，美国单方面退出伊朗核问题全面协议，欧洲三国又强推“快速恢复制裁”，严重损害伊核问题政治外交解决的努力。美国和以色列悍然军事打击接受国际原子能机构保障监督的伊朗核设施，更是将中东地区推向战乱，给世界经济和发展造成严重负面影响。其中的历史经纬是清楚的，教训是深刻的。孙磊强调，诉诸武力只会带来更大动荡和灾难，对立对抗只会加大对无辜民众和世界经济的伤害。当事方应把握机遇，推动伊核问题回到和平对话、政治解决的正确方向，走出轮番示强用武的恶性循环，避免加剧全球安全与发展困境。美国应尊重伊朗和地区国家合理安全关切，停止一再威胁重启大规模打击，确保谈判在没有武力胁迫的环境中推进。其他当事方应停止采取使局势进一步复杂化的举动。中方呼吁有关方采取有效措施，早日恢复霍尔木兹海峡正常通行，缓解全球经济、能源、粮食危机。（央视新闻）",
+  "summary": "中国常驻联合国副代表孙磊在安理会发言，呼吁避免海湾地区冲突，批评美欧对伊朗的制裁和军事行动。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "中东地区地缘政治紧张可能影响能源市场。",
+  "cluster_id": "a8690ec91649",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14947501166188211091,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "5a545abd9ceeba8c",
+  "ts": "2026-12-08T07:57:34+08:00",
+  "title": "礼来批准300亿美元股票回购计划",
+  "title_zh": "礼来批准300亿美元股票回购计划",
+  "body": "当地时间12月7日，礼来公司董事会批准一项新计划，拟回购至多300亿美元公司普通股。新计划将在2024年12月批准的150亿美元回购计划剩余约60亿美元额度执行完毕后启动，无到期日，不强制公司回购特定数量或金额的股份，可随时暂停或恢复。同时，礼来将季度股息从每股1.73美元上调至每股1.99美元，增幅15%。股息将于2027年3月10日支付，截至2027年2月12日营业结束时登记在册的股东可获派息。",
+  "summary": "礼来自2024年12月起启动至多300亿美元股票回购计划，并上调季度股息。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckphr6684363.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "可能提振市场对生物制药板块信心",
+  "cluster_id": "64aa006de2d7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13936373528315320142,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "6ff940f972720ad9",
+  "ts": "2026-12-08T07:57:16+08:00",
+  "title": "MiniMax宣布开源MFlashKV",
+  "title_zh": "MiniMax宣布开源MFlashKV",
+  "body": "12月7日晚，MiniMax宣布正式开源 MiniMax M4 依赖的高性能加速基础组件 MFlashKV，可以实现加速器直接发起的远端 NVMe SSD 中 KVBlock 异步读写能力。 据介绍，稀疏注意力机制是目前大模型常见的加速方式，它让 KVCache 有了冷热之分，而 MFlashKV 作为完整的生产级解决方案，在 PD 分离架构的基础上实现了 Decoding 侧基于 SSD 的动态 KV 加载，既增大了总 KV 缓存容量，也大幅减少了每个请求的平均 HBM 占用量。在高并发的 Agentic 对话场景中，通过更大的运行时请求容量上限，将 Decoding 节点的输出 Token 吞吐上限推至更高。 MiniMax 开源 MFlashKV 方案中为长上下文推理开发的远端 NVMe SSD 读写引擎。MFlashKV 利用 MSA2 提前两层选出的 KV 块，在模型继续计算的同时，由加速器从 SSD 池中批量取回所需数据。 在 MiniMax M4 的实验中，SSD 方案和全显存方案的每输出 token 耗时等性能已实现一致。全国产 SSD 的方案可以降低约 99.4% 的成本，大大降低行业对 HBM 以及 DRAM 的依赖。 官方表示，MFlashKV 已适配华为昇腾 950DT，开源实现支持昇腾 AIV 通过 UDMA 直接发起本机 NVMe SSD 批量读写。",
+  "summary": "MiniMax开源高性能加速基础组件MFlashKV，支持远端NVMe SSD异步读写。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpft3065160.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "技术进步可能影响相关芯片和存储设备公司股价。",
+  "cluster_id": "decd198df39e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7760807250554104732,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "6edaa3763f6b73f5",
   "ts": "2026-12-08T07:56:42+08:00",
   "title": "日本30年期国债收益率下行5个基点至3.930%",
@@ -185,16 +260,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d5e66802cbab",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5041139771907122450,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "8926ab3d263220a6",
@@ -334,18 +410,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5925b240d82d",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14809175384301592866,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "c1116cda55ec5c6a",
@@ -1864,18 +1941,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "长期资金增配或提振相关资产估值。",
   "cluster_id": "7d945d968e68",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1005735184029756202,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -502704,81 +502782,5 @@
   "pushed": false,
   "sh": 15272164311043614941,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "734503130ed685c2",
-  "ts": "2026-12-01T14:35:24+08:00",
-  "title": "印度经济增长超预期，多家机构预计央行本周加息50个基点",
-  "title_zh": "印度经济增长超预期，多家机构预计央行本周加息50个基点",
-  "body": "金十数据12月1日讯，印度经济增长强于预期，市场对印度央行本周大幅加息的预期随之升温。花旗集团的萨米兰·查克拉博蒂是最新一位预计印度央行将加息50个基点的经济学家。在他之前，印度最大银行印度国家银行、德意志银行、摩根大通和野村控股的分析师均已将加息幅度预测由25个基点上调至50个基点。查克拉博蒂周一表示，经济增长强劲、通胀率高于6%，可能促使决策者将加息集中在周期前期。过去20年，印度央行仅有七次加息幅度达到50个基点，凸显这一举措的力度。",
-  "summary": "印度经济增长强劲，多家机构预计央行本周加息50个基点。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响新兴市场货币及风险偏好。",
-  "cluster_id": "d701f093307e",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16377484564162163954,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "51c3cbaf63f71078",
-  "ts": "2026-12-01T14:34:06+08:00",
-  "title": "小摩：下调网易港股目标价至250港元，短剧竞争忧虑过度",
-  "title_zh": "小摩：下调网易港股目标价至250港元，短剧竞争忧虑过度",
-  "body": "摩根大通发表报告指，网易第三季业绩逊预期后股价表现落后，投资者关注公司游戏收入同比跌2%(相比第二季增10%)。该行认为投资者对短剧消磨用户时间的竞争忧虑过度，因为在线游戏与短剧提供不同娱乐体验，两者之间不存在直接蚕食，并相信下跌是由于新旧游戏表现未如理想。《魔兽世界：永恒》及《无限大》分别于今年第四季及明年1月推出，预计可带动游戏收入回复健康增长，料明年游戏收入同比升7%。由于下调每股盈测，该行指将网易美股目标价由180美元下调至160美元，港股目标价则由280港元降至250港元，续予“增持”评级。",
-  "summary": "摩根大通下调网易港股目标价，认为短剧竞争忧虑过度，预计游戏收入将恢复增长。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "网易股价波动可能影响相关ETF和期货产品表现。",
-  "cluster_id": "46ab3aa477f2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15609498953551279234,
-  "reason": "tier=55 ent=1['网易'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ce2285db3464304d",
-  "ts": "2026-12-01T14:33:25+08:00",
-  "title": "Interpol passes ‘silver notice’ allowing criminal assets to be traced across borders",
-  "title_zh": "国际刑警组织通过永久‘银色通知’措施",
-  "body": "Interpol has unanimously voted to make the “silver notice” - which allows member states to track and identify suspected criminal assets across borders - a permanent measure during its general assembly in Hong Kong. Stephen Fry, Interpol’s executive director for investigation support, said the silver notice aimed to address the problem of law enforcement agencies being able to seize only a small fraction of criminal assets in cross-border cases. “Previously, countries would send bilateral...",
-  "summary": "国际刑警组织通过永久‘银色通知’，允许成员国追踪跨境犯罪资产。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376394/interpol-passes-silver-notice-allowing-criminal-assets-be-traced-across-borders",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "28f8ee7d5b11",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9300539473826679097,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
