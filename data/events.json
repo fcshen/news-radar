@@ -1,5 +1,29 @@
 [
  {
+  "id": "8e9e2ba21ceb736b",
+  "ts": "2026-12-09T03:24:52+08:00",
+  "title": "贝莱德首席财务官：公司无需“完美市场”即可实现溢价有机基础费用增长",
+  "title_zh": "",
+  "body": "贝莱德首席财务官：公司无需“完美市场”即可实现溢价有机基础费用增长。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfra5874074.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9d4714f4dc35",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4041819722964752572,
+  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "c8c7d3c2d1f6d9e9",
   "ts": "2026-12-09T03:23:39+08:00",
   "title": "美国白宫通讯联络办公室主任史蒂文·张：已决定新年初离开白宫，进入私营部门，专注外部项目",
@@ -12,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "eb03aed3cb0b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15291087248593871746,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "1e1656ed161f914c",
@@ -502978,31 +503004,5 @@
   "sh": 18225524644321109919,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
- },
- {
-  "id": "9d7ff1242ff41d09",
-  "ts": "2026-12-02T09:00:00+08:00",
-  "title": "Bank of Japan Accounts (November 30)",
-  "title_zh": "日本央行（Bank of Japan）11月30日账户报告",
-  "body": "",
-  "summary": "日本央行发布11月30日账户数据。",
-  "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
-  "source": "日本央行",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 72.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "5856b2f91524",
-  "sources": [
-   "日本央行"
-  ],
-  "pushed": true,
-  "sh": 2094390989551896596,
-  "reason": "tier=100 ent=1['bank of japan'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
  }
 ]
