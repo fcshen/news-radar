@@ -1,5 +1,30 @@
 [
  {
+  "id": "a916f8f9cdd8dd48",
+  "ts": "2026-12-09T02:34:20+08:00",
+  "title": "“大空头”迈克尔·伯里：我做空Palo Alto Networks和CrowdStrike的股票",
+  "title_zh": "“大空头”迈克尔·伯里：做空Palo Alto Networks和CrowdStrike",
+  "body": "“大空头”迈克尔·伯里：我做空Palo Alto Networks和CrowdStrike的股票。",
+  "summary": "知名投资者迈克尔·伯里宣布做空网络安全公司Palo Alto Networks和CrowdStrike。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfqx2901378.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能引发相关网络安全概念股波动",
+  "cluster_id": "d7a035cf304c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 866717402504680786,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ae689be4f996f843",
   "ts": "2026-12-09T02:30:49+08:00",
   "title": "上海黄金交易所黄金T+D 12月8日（周二）晚盘收盘下跌0.01%报810.43元/克",
@@ -762,18 +787,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "地缘政治风险上升，可能影响能源市场。",
   "cluster_id": "10053e824739",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10128975291760064833,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502985,31 +503011,6 @@
   "pushed": false,
   "sh": 5207290521373442112,
   "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "d4e9a49a8c00d513",
-  "ts": "2026-12-02T08:32:09+08:00",
-  "title": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售 消息称售价 299 美元",
-  "title_zh": "扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售 消息称售价 299 美元",
-  "body": "【扎克伯格宣布 Meta AI 硬件 Muse Charm 本周发售 消息称售价 299 美元】Meta 全新的拓麻歌子风格 AI 硬件 Muse Charm 本周正式开售，Meta 首席执行官马克 · 扎克伯格周二在 Threads 发文宣布，这款设备已经开放订购。",
-  "summary": "Meta AI 硬件 Muse Charm 本周开售，售价 299 美元。",
-  "url": "http://finance.eastmoney.com/a/202612023944890168.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能影响科技股表现。",
-  "cluster_id": "d9cf2ef9dcd2",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6857220420355271704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
