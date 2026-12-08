@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 37.6,
+  "score": 39.3,
   "level": "L0",
   "impact": "国际油价预期下降，或影响相关能源股及期货价格。",
   "cluster_id": "28a9f3fc5f65",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10223111109673534142,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -183,16 +184,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.4,
+  "score": 46.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "2bd4d9dd9b54",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2052996427606439595,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=Y spread=2 burst=5"
  },
  {
   "id": "96efc7b84fe2f4b3",
@@ -233,17 +235,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.9,
+  "score": 54.6,
   "level": "L1",
   "impact": "布油价格预期下降，或影响能源股及期货市场。",
   "cluster_id": "089ce769632b",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15953700288402344498,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=28 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=28 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3844,7 +3847,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 79.2,
+  "score": 81.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "30e6404ae0b5",
@@ -3852,11 +3855,12 @@
    "新浪财经7×24",
    "金十数据",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 3756814951664783692,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=8 burst=5",
   "tries": 1
  },
  {
