@@ -1,5 +1,30 @@
 [
  {
+  "id": "f3f77a897a58b534",
+  "ts": "2026-12-08T09:03:15+08:00",
+  "title": "强风暴雨侵袭加沙地带 逾22万人受灾",
+  "title_zh": "强风暴雨侵袭加沙地带 逾22万人受灾",
+  "body": "连日来，强风暴雨侵袭巴勒斯坦加沙地带，导致超过10万顶安置流离失所者的帐篷受损被淹。当地政府部门表示，已有1000多个流离失所安置点被宣布为灾区，受影响人数超过22万。（央视）",
+  "summary": "巴勒斯坦加沙地带遭遇强风暴雨，逾10万顶帐篷受损，22万人受灾。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckphr6743415.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e390b71903d1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12006529474926311344,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "ccb5f729b02fd296",
   "ts": "2026-12-08T09:01:12+08:00",
   "title": "中国台湾加权指数低开0.57%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3577870eb498",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17455233095972489420,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "46c3f586b3b7d132",
@@ -60,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10654fc203a8",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11713093663122997099,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "de6ea2a3fb0e4a01",
@@ -159,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "4c30a8a970ff",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17331342951685590597,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "3019e157359a27fc",
@@ -502760,29 +502788,5 @@
   "sh": 14596386129019357543,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
- },
- {
-  "id": "d8021fb84500f5a9",
-  "ts": "2026-12-01T15:07:05+08:00",
-  "title": "中国地震台网正式测定：12月01日14时53分在青海玉树州杂多县（北纬33.40度，东经93.15度）发生3.1级地震，",
-  "title_zh": "",
-  "body": "震源深度10千米。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "806542112540",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15771556416860300125,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
