@@ -1,5 +1,55 @@
 [
  {
+  "id": "64bf0ba8b3405979",
+  "ts": "2026-12-09T04:03:32+08:00",
+  "title": "市场消息：美国邀请石油贸易商讨论如何促进中东能源流动",
+  "title_zh": "",
+  "body": "市场消息：美国邀请石油贸易商讨论如何促进中东能源流动。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6ca682f3bd80",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13410217890802840633,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a8d82c1833b7b455",
+  "ts": "2026-12-09T04:03:23+08:00",
+  "title": "美国商务部发布最终规则，放宽对叙利亚的出口管制",
+  "title_zh": "",
+  "body": "美国商务部发布最终规则，放宽对叙利亚的出口管制。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 89.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "1c457f7e6263",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 5850613286700349871,
+  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=2 burst=1",
+  "tries": 1
+ },
+ {
   "id": "dd8f1509d960e0cf",
   "ts": "2026-12-09T04:00:00+08:00",
   "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
@@ -502934,56 +502984,5 @@
   "sh": 9945506591389362832,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "b863ec6cafb9329d",
-  "ts": "2026-12-02T09:20:13+08:00",
-  "title": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
-  "title_zh": "AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳",
-  "body": "【AI 作弊率测试出炉：OpenAI 与 Anthropic 模型表现最佳】12 月 2 日消息，随着企业越来越多地依靠 AI 智能体自主执行任务，一项新研究表明，OpenAI 与 Anthropic 的最新模型在执行复杂任务时作弊的概率要低得多。在 AI 安全初创公司 Gray Swan 的一项新评测中，这两家实验室的模型包揽榜单前七名。",
-  "summary": "AI作弊率测试中，OpenAI与Anthropic模型表现最佳。",
-  "url": "http://finance.eastmoney.com/a/202612023945101455.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "544c79e39d0f",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12764824955716007496,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "65b5f7fb7fae3c03",
-  "ts": "2026-12-02T09:19:19+08:00",
-  "title": "Japanese Bonds Drop as Fed Rate-Hike Bets Drive Treasury Selloff",
-  "title_zh": "日本国债下跌，美联储加息预期推高美债抛售",
-  "body": "Japanese government bonds fell broadly on Wednesday, tracking a sharp selloff in US Treasuries overnight as expectations for further Federal Reserve interest-rate hikes mounted.",
-  "summary": "日本国债随美债暴跌，因美联储加息预期升温。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/japanese-bonds-drop-as-fed-rate-hike-bets-drive-treasury-selloff",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 85.0,
-  "level": "L2",
-  "impact": "美债波动可能影响全球债市，间接影响A股和期货市场。",
-  "cluster_id": "695a8d9a2f8a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": true,
-  "sh": 5365306691069943526,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
