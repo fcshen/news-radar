@@ -1,5 +1,55 @@
 [
  {
+  "id": "98b716edac86038e",
+  "ts": "2026-12-09T05:28:49+08:00",
+  "title": "周二（12月8日），恐慌指数做多收跌4.17%，黄金ETF跌0.51%，农产品基金、罗素2000指数ETF至少跌0.35",
+  "title_zh": "周二（12月8日），恐慌指数做多收跌4.17%，黄金ETF跌0.51%，农产品基金、罗素2000指数ETF至少跌0.35%",
+  "body": "%，美国房地产ETF、美国国债20+年ETF至少跌0.31%，日元做多跌0.25%，欧元做多跌0.05%。 做多美元指数收涨0.07%，大豆基金涨0.27%，标普500 ETF涨0.45%，导致ETF涨0.61%，新兴市场ETF涨0.67%，纳斯达克100 ETF涨0.86%，美国布伦特油价基金涨1.4%。",
+  "summary": "恐慌指数、黄金ETF、农产品基金等下跌，美元指数、标普500 ETF等上涨。",
+  "url": "https://wallstreetcn.com/livenews/3212391",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "市场情绪波动，关注相关资产表现。",
+  "cluster_id": "7cb956998ce1",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12910839859269102590,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "be812393efe7ed03",
+  "ts": "2026-12-09T05:26:00+08:00",
+  "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
+  "title_zh": "除了科技股，美股本季度表现稳健；英伟达、芯片走私和AI贸易受审",
+  "body": "S P 500’s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+  "summary": "本季度美股除科技股外表现稳定，英伟达等科技股受审。",
+  "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "可能影响科技股表现，需关注相关公司动态。",
+  "cluster_id": "a689cd36ed13",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 6383572697655345154,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "d23e49b3106b3938",
   "ts": "2026-12-09T05:23:49+08:00",
   "title": "ServiceNow预计将于2027年第一季度推出后量子密码产品",
@@ -502893,56 +502943,6 @@
   "pushed": false,
   "sh": 15938086322326303999,
   "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2e7792b6b4668318",
-  "ts": "2026-12-02T10:08:30+08:00",
-  "title": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，他频繁表示（在这一问",
-  "title_zh": "美国国会众议院中国问题特别委员会主席John Moolenaar：黄仁勋表示自己不负责客户背景审查，他频繁表示（在这一问题上）Teter才是决定者。",
-  "body": "题上）Teter（英伟达执行副总裁、总法律顾问兼公司秘书）才是决定者。",
-  "summary": "黄仁勋称不负责客户背景审查，Teter为决定者。",
-  "url": "https://wallstreetcn.com/livenews/3209064",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "76679d891bf6",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1880766314520818118,
-  "reason": "tier=55 ent=1['美国国会'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f6eb739c79db08dc",
-  "ts": "2026-12-02T10:07:26+08:00",
-  "title": "最高检、公安部联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》",
-  "title_zh": "最高检、公安部联合发布《关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》",
-  "body": "最高人民检察院、公安部今日联合发布《最高人民检察院、公安部关于依法加强刑事诉讼查封、扣押、冻结等强制措施监督工作的意见》（以下简称《意见》）。《意见》根据现行刑事诉讼法规定，聚焦涉及公民财产权益的查封、扣押、冻结等强制措施（以下简称“查扣冻”），系统构建事前审查、事中监督、事后纠正的全流程监督体系，全面加强对查扣冻等强制措施的司法监督。《意见》强调“五个并重”，要求坚持惩罚犯罪与保障人权并重、保障人身权与保障财产权并重、实体公正与程序公正并重、公平正义与诉讼效率并重、规范适用与加强监督并重。《意见》强化全流程监督理念、涉案财物证据理念、权利救济理念等，强调以理念先行引领司法实践，积极推动提升产权执法司法保障水平。",
-  "summary": "最高检、公安部发布意见，加强刑事诉讼查封、扣押、冻结等强制措施的监督工作。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrp2700833.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能影响司法程序，间接影响相关案件进展。",
-  "cluster_id": "a60b32398ba1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11543232175094638821,
-  "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
