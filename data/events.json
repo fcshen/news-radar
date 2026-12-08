@@ -1,5 +1,29 @@
 [
  {
+  "id": "b2d7e6c744e55c11",
+  "ts": "2026-12-09T00:46:28+08:00",
+  "title": "金十图示：2026年12月09日（周三）全球股市指数-欧洲市场",
+  "title_zh": "",
+  "body": "金十图示：2026年12月09日（周三）全球股市指数-欧洲市场",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ae28cd58137e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9379693753029647998,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "d91659ebaba20c8d",
   "ts": "2026-12-09T00:45:44+08:00",
   "title": "摩根大通急跌至盘中低点 大型银行股普遍下挫",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 9437866429601487253,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "79bcb20ec865505f",
+  "ts": "2026-12-09T00:45:18+08:00",
+  "title": "加元势创34年来最长季度连跌纪录 年内累计下跌3.8%",
+  "title_zh": "加元势创34年来最长季度连跌纪录 年内累计下跌3.8% 加拿大帝国商业银行",
+  "body": "金十数据12月9日讯，受人工智能投资热潮、美国经济强劲增长及美联储加息预期推动，加元兑美元势将连续第四个季度下跌，创1992年以来最长季度连跌纪录。加元本季度迄今下跌0.1%，年内累计下跌3.8%。加拿大帝国商业银行（CIBC）策略师指出，加拿大经济从AI热潮中获益远不及美国，同时美国关税拖累加拿大经济，导致加元进一步承压。此外，随着美国成为能源净出口国，油价上涨对加元的提振作用也有所减弱。目前，市场预计加拿大央行连续第二次加息的概率约为90%，并已完全消化美联储同日加息25个基点的预期。德意志银行认为，加拿大经济需要进一步改善，加元才能兑美元走强。",
+  "summary": "加元兑美元连续四季度下跌，创1992年最长纪录，年内累计下跌3.8%。加拿大经济受AI热潮和美国关税影响，加元承压。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "可能影响加拿大资产表现，需关注加元波动对相关投资的影响。",
+  "cluster_id": "64311c809e13",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16857387633927563980,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -62,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "外围股市下跌，或对风险偏好有所影响。",
   "cluster_id": "2580f75d7f58",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14938167939903393896,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -147,6 +197,31 @@
   "pushed": false,
   "sh": 14734678742890982213,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "24a4e9aafea3b5e8",
+  "ts": "2026-12-09T00:40:47+08:00",
+  "title": "U.S. Accuses Megaspeed of Illegally Diverting Technology to China",
+  "title_zh": "美国指控Megaspeed非法将技术转至中国",
+  "body": "The indictment is the first new criminal charge since revelations that Nvidia’s chief executive had an affair with an executive suspected by U.S. authorities of being a Chinese intelligence asset.",
+  "summary": "这是自曝出英伟达首席执行官与一名被美国当局怀疑是中国情报人员的高管有染以来的第一项新刑事指控。",
+  "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cd28e4828036",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 285627584773883908,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
  },
  {
   "id": "16c7aa8a56700d6b",
@@ -297,6 +372,31 @@
   "pushed": false,
   "sh": 9403137041694515997,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "eccac145f12de18a",
+  "ts": "2026-12-09T00:31:53+08:00",
+  "title": "How much will Lebanon pay for Hezbollah’s gamble?",
+  "title_zh": "黎巴嫩将为真主党的赌注付出多少？",
+  "body": "Iran wants leverage, Washington wants Hezbollah taken out, and both can afford to wait longer than Lebanon can.",
+  "summary": "伊朗寻求影响力，华盛顿欲除掉真主党，双方可等待时间更长。",
+  "url": "https://www.aljazeera.com/opinions/2026/12/8/how-much-will-lebanon-pay-for-hezbollahs-gamble?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "a8dd196a4419",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10540253428352751779,
+  "reason": "tier=55 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "76453a5b43bdfb4d",
@@ -462,17 +562,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 86.0,
+  "score": 88.0,
   "level": "L2",
   "impact": "中东地缘政治紧张可能影响能源市场。",
   "cluster_id": "06358163c6be",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 7717082812620826886,
-  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "08536f43c0c4e9ab",
@@ -572,6 +674,31 @@
   "pushed": false,
   "sh": 15119196974517243094,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9cb730344d7544fc",
+  "ts": "2026-12-09T00:27:52+08:00",
+  "title": "Inside one family’s fight against the US’s third-country deportations",
+  "title_zh": "美国第三国遣返政策：一家人的抗争",
+  "body": "Eric Gonzalez Pena fled persecution in Cuba. Now, he fears for his safety after the US deported him to Central Africa.",
+  "summary": "埃里克·冈萨雷斯·佩纳从古巴逃亡，遭美国遣返回中非，担忧安全。",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/8/inside-one-familys-fight-against-the-uss-third-country-deportations?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2b4cc0cb4a91",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 814169573234892299,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -998,6 +1125,31 @@
   "pushed": false,
   "sh": 11320960070608488775,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3ddd73f84a2c55b0",
+  "ts": "2026-12-09T00:12:51+08:00",
+  "title": "‘Drowning in debt’: Two British sisters see little hope after university",
+  "title_zh": "‘债务困境’：两位英国姐妹大学毕业后前景堪忧",
+  "body": "Many recent graduates leave university with high repayments and are struggling to find sustainable work.",
+  "summary": "许多大学毕业生背负高债务，难以找到稳定工作。",
+  "url": "https://www.aljazeera.com/news/2026/12/8/drowning-in-debt-two-british-sisters-see-little-hope-after-university?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9945f1fcf63a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1920727482813639669,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502887,155 +503039,5 @@
   "pushed": false,
   "sh": 9247578885009211469,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "fe17ced8c68a7c95",
-  "ts": "2026-12-02T07:30:00+08:00",
-  "title": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
-  "title_zh": "12月券商金股鱼贯而出 药明康德打卡“人气王”",
-  "body": "【12月券商金股鱼贯而出 药明康德打卡“人气王”】近日，超30家券商陆续披露12月金股名单。从行业分布来看，来自电子、医药生物的金股数量较多，机械设备、食品饮料紧随其后。具体到个股，药明康德获9家券商共同推荐，成为12月“人气王”。",
-  "summary": "超30家券商发布12月金股名单，药明康德获9家券商推荐。",
-  "url": "http://finance.eastmoney.com/a/202612023944599686.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "药明康德股价可能受关注，相关行业个股或受提振。",
-  "cluster_id": "9ec791e4cc1d",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9983878480903492704,
-  "reason": "tier=55 ent=1['药明康德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "67ea5059828155ae",
-  "ts": "2026-12-02T07:28:25+08:00",
-  "title": "42只拟募集基金定档12月份发售",
-  "title_zh": "42只拟募集基金定档12月份发售",
-  "body": "进入12月份，新基金发行情况受到市场关注。万得数据显示，在已公告发行档期的基金中，共有42只基金将于本月开启发行，仅12月1日当天，就有17只新基金同台竞技。从产品结构看，权益类基金仍是主力。上述42只拟募集基金中，权益类产品有28只，其中，被动指数型基金达19只。此外，二级债基和FOF（基金中的基金）各有7只，整体来看，供给结构更趋多元。（证券日报）",
-  "summary": "12月将有42只基金发售，权益类基金为主力，被动指数型基金占比高。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "基金发行可能影响市场资金流向。",
-  "cluster_id": "b80b02e1f750",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 13335181376803673857,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "4762b23acbe65751",
-  "ts": "2026-12-02T07:28:00+08:00",
-  "title": "拓宽服务消费供给 托育园搬进产业园",
-  "title_zh": "拓宽服务消费供给 托育园搬进产业园",
-  "body": "【拓宽服务消费供给 托育园搬进产业园】在上海杨浦的科创企业园区长阳创谷，1岁多的子涵已陪妈妈秦女士“上班”4个多月了。去年9月在长阳创谷开园的“托立方”托育园，是上海市首个科创园区嵌入式普惠托育示范点。有了“托立方”，在附近上班的家长步行几分钟就能见到孩子，并实现了“上班时送去托育”“午休时进去看一眼”“下班时顺路接走”的便利。",
-  "summary": "上海长阳创谷科创园区内开设“托立方”托育园，方便附近家长。",
-  "url": "http://biz.eastmoney.com/a/202612023944600263.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cdd835f6efc7",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14218485139990346115,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "b4d7c29d84aa4e79",
-  "ts": "2026-12-02T07:27:51+08:00",
-  "title": "微软(MSFT.O)董事长兼首席执行官纳德拉：非常感谢沃伦教给我们的所有东西",
-  "title_zh": "",
-  "body": "要不断学习，着眼长远，并利用自己所拥有的为他人带来改变。我向他的家人、朋友以及整个社区致以深切的慰问。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2b7d8ce6423e",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17421579938838139016,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "1be964dc26247f5b",
-  "ts": "2026-12-02T07:27:19+08:00",
-  "title": "11月份公募基金调研逾5600次",
-  "title_zh": "11月份公募基金调研逾5600次",
-  "body": "公募排排网数据显示，11月份，共有158家公募机构参与A股公司调研，覆盖28个申万一级行业中的534只个股，合计调研5666次。从行业分布看，11月份共有15个申万一级行业获公募机构调研超百次。其中，电子行业以1224次调研居首，占当月公募机构调研总次数的21.60%，涉及91只个股，调研次数及覆盖个股数量均居各行业首位。机械设备、医药生物行业紧随其后，分别获调研840次、803次，涉及72只、55只个股。电力设备、基础化工、计算机行业获调研次数也均超过200次。(人民财讯)",
-  "summary": "11月公募机构调研A股5666次，电子行业调研最多。",
-  "url": "https://news.10jqka.com.cn/20261202/c682430358.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "公募调研可能反映行业关注度，影响相关板块表现。",
-  "cluster_id": "5c82a8dcba32",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 12034398674391547641,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "4af08c5b884e0bab",
-  "ts": "2026-12-02T07:26:41+08:00",
-  "title": "电力设备龙头订单确定性增强",
-  "title_zh": "电力设备龙头订单确定性增强",
-  "body": "国家电网日前发布2026年特高压项目第六次设备招标采购公告，共24个标段、166个包。行业数据平台Data电力预测，本批总金额超过250亿元。更值得关注的是2026年全年的招标量。华泰证券研报显示，国家电网2026年前五批次（含葛南直流改造）已招标约334亿元，加上该批次后，全年特高压设备累计招标量有望超过580亿元，超过2023年415亿元的历史峰值，创下新的年度纪录，远超2025年招标金额220亿元。从此前批次的落地情况看，订单向头部集中的特征已经显现。2026年特高压第三批设备招标中，中国西电电气股份有限公司、特变电工股份有限公司、许继电气股份有限公司、国电南瑞科技股份有限公司、河南平高电气股份有限公司分别中标26.32亿元、23.12亿元、12.45亿元、7.56亿元和7.50亿元，前五家合计份额约70.77%。（证券日报）",
-  "summary": "国家电网发布2026年特高压项目招标公告，总金额超250亿元，全年招标量有望超580亿元，订单向头部集中。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuis9455631.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "电力设备股可能受益，关注龙头公司业绩增长。",
-  "cluster_id": "c25268437b9b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15788262534698076236,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
