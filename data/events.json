@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "d108bdfda22205ec",
+  "ts": "2026-12-09T00:46:07+08:00",
+  "title": "Forecast Errors Throw European Power Markets Into Turmoil",
+  "title_zh": "欧洲电力市场因预测错误陷入混乱 Bloomberg Markets",
+  "body": "European electricity prices surged to as much as €15,000 a megawatt-hour on Monday as forecasting errors left traders scrambling to secure power in a market already strained by freezing temperatures and a prolonged lull in wind and solar generation.",
+  "summary": "周一，欧洲电力价格飙升，最高达每兆瓦时15000欧元，因预测错误和寒冷天气导致可再生能源发电减少。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/forecast-errors-throw-european-power-markets-into-turmoil",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.0,
+  "level": "L0",
+  "impact": "欧洲电力价格波动可能影响相关能源股和期货价格。",
+  "cluster_id": "90c0d31e61ea",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9268758163725824640,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d91659ebaba20c8d",
   "ts": "2026-12-09T00:45:44+08:00",
   "title": "摩根大通急跌至盘中低点 大型银行股普遍下挫",
@@ -1415,17 +1440,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 75.2,
+  "score": 77.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "30e6404ae0b5",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 3756814951664783692,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "tries": 1
  },
  {
@@ -503014,30 +503040,5 @@
   "sh": 2774803071313786171,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "4fa74016e09e4151",
-  "ts": "2026-12-02T07:30:25+08:00",
-  "title": "韩国将改革电动汽车补贴规则",
-  "title_zh": "",
-  "body": "韩国将改革电动汽车补贴规则。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuis9457574.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "132a3062f830",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9247578885009211469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
