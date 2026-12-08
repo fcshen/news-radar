@@ -1,5 +1,30 @@
 [
  {
+  "id": "a16dace57a75adfb",
+  "ts": "2026-12-09T03:39:45+08:00",
+  "title": "ClickHouse洽谈新一轮融资，高盛牵头，目标估值250亿美元",
+  "title_zh": "ClickHouse洽谈新一轮融资，高盛牵头，目标估值250亿美元",
+  "body": "消息人士称，ClickHouse正在洽谈新一轮融资，这家数据库技术初创公司估值有望达到约250亿美元，再度体现投资者对其需求。本轮融资将由高盛成长股权部门领投，其中一位人士透露公司计划募资约5亿美元。谈判仍在推进，条款存在变动可能。ClickHouse 五年前从 Yandex 分拆而出，开发面向企业的数据软件，擅长对海量数据集快速执行复杂查询，是AI工作负载的重要支撑。该公司此前一轮融资募资4亿美元，估值150亿美元。",
+  "summary": "ClickHouse与高盛洽谈新一轮融资，目标估值250亿美元，计划募资5亿美元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfra5877498.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "数据库技术公司融资可能影响相关行业ETF表现。",
+  "cluster_id": "475eb75235b8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6449883816705520663,
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ba8db457f0ba8139",
   "ts": "2026-12-09T03:38:12+08:00",
   "title": "Department of Labor clears regulatory path for crypto in 401(k)s despite volatility concerns",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "4815543ad0d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6119421600444125577,
-  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "a99fa42cb43aa374",
@@ -96,6 +122,31 @@
   "pushed": false,
   "sh": 15629136836762017733,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "76be6246c805e4b5",
+  "ts": "2026-12-09T03:36:24+08:00",
+  "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+  "title_zh": "Tether计划投资Ethena Labs扩大DeFi业务",
+  "body": "Ethena will launch a USDT lending business in early 2027 and expand its use of Tether’s gold-backed token in strategies supporting USDe.",
+  "summary": "Tether计划投资Ethena Labs，Ethena将推出USDT借贷业务，并扩大使用Tether的黄金支持代币。",
+  "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "Tether投资可能影响相关DeFi平台表现。",
+  "cluster_id": "e91a6f44c6cb",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 203421613941006229,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502945,55 +502996,5 @@
   "pushed": false,
   "sh": 291265699457244192,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
- },
- {
-  "id": "384f6f45842c24c9",
-  "ts": "2026-12-02T09:05:52+08:00",
-  "title": "重要新闻1. 广电总局部署微短剧专项治理，切实解决低俗化等问题",
-  "title_zh": "广电总局部署微短剧专项治理，切实解决低俗化等问题",
-  "body": "2. 商务部：中方敦促美方停止出台对中国的单边限制措施，停止对中国的恶意抹黑。3. 外交部：中方决定将对法国等49国单方面免签政策延长至2028年12月31日。个股新闻1. 行云科技：受上游供应商供应情况影响，或与迈信林解除算力服务器销售协议。2. 迈信林：解除与行云科技8.9亿元采购合同，要求返还订金2.67亿元。3. 华勤技术：拟定增募资不超50亿元，投建面向大规模AI集群的算力基础设施等项目。4. 嘉和美康：因涉嫌信息披露违法违规被证监会立案。5. 莲花控股：近期使用自有资金及外部融资大额采购服务器设备，将对公司日常资金周转带来一定压力。6. 南凌科技：签署5.15亿元高性能服务器采购合同，拟用于开展算力设备供应业务。7. 申菱环境：拟投资20亿元建设新一代液冷算力基础设施智造基地项目。8. 5连板证通电子：目前未与华为公司就昇腾、欧拉业务领域开展合作。9. 天孚通信：截至11月30日已累计回购102万股，耗资1.26亿元。10. 胜宏科技：截至11月30日耗资1503万元累计回购12万股，成交价114.88元/股-122.30元/股。11. 立讯精密：截至11月30日耗资15亿元回购2862.12万股，成交价44.54元/股-65元/股。12. 先导基电：公司SOFC相关业务未签署正式采购订单 市场传闻与公司实际业务不符。13. 光洋股份：前三季度机器人零部件相关业务营业收入占公司整体营业收入比例仅为1.06%。",
-  "summary": "广电总局部署微短剧治理，解决低俗化问题。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "可能影响相关影视娱乐板块表现。",
-  "cluster_id": "2096721b4172",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1776702549463331292,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "9effe91f5f42ef63",
-  "ts": "2026-12-02T09:04:56+08:00",
-  "title": "UN migration agency ends support for US deportees sent to Cameroon",
-  "title_zh": "联合国移民署终止对被遣返至喀麦隆的美国人的支持",
-  "body": "IOM says Cameroon s government has failed to meet basic rights and conditions for people deported by the US.",
-  "summary": "联合国移民署称喀麦隆政府未能满足被美国遣返人员的权利和条件。",
-  "url": "https://www.aljazeera.com/news/2026/12/2/un-migration-agency-ends-support-for-us-deportees-sent-to-cameroon?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fcf0e2cc5534",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1527234480653602298,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
