@@ -1,5 +1,57 @@
 [
  {
+  "id": "00305323c34b567c",
+  "ts": "2026-12-09T02:07:30+08:00",
+  "title": "古巴外交部：已就飞机侵犯领空事件与美加交涉",
+  "title_zh": "古巴外交部：已就飞机侵犯领空事件与美加交涉",
+  "body": "当地时间12月8日，古巴外交部就12月4日发生的一架小型飞机侵犯古巴领空事件发表声明。声明表示，根据公开信息，该飞机的飞行员是加拿大公民，飞机在加拿大注册，从美国领土起飞并返回美国。古巴方面已经确认该事件并非意外事故，而是蓄意挑衅，是对古巴法律和国际准则的公然藐视。声明指出，该行为违反了航空和空域安全使用的国际法规。古巴政府已正式联系美国政府，对该事件以及涉事飞行员公开声称将从美国领土重演该事件表示关切；因涉及加拿大公民和加拿大注册飞机，古巴政府也已正式联系加拿大政府。（央视新闻）",
+  "summary": "古巴外交部声明，加拿大飞机侵犯古巴领空，非意外事故，已与美加交涉。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfqx2891283.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "国际关系紧张可能影响相关国家股市。",
+  "cluster_id": "1922bb6afb88",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1841104231615594429,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6066458fb9daf864",
+  "ts": "2026-12-09T02:04:41+08:00",
+  "title": "美国众议院拨款委员会资深民主党人支持共和党拨款法案",
+  "title_zh": "",
+  "body": "美国众议院拨款委员会资深民主党人支持共和党拨款法案。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "92d678346d68",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2056042241884996826,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "ec18d110fc41701b",
   "ts": "2026-12-09T02:01:22+08:00",
   "title": "Anthropic表示将扩大网络安全防护措施",
@@ -122,6 +174,31 @@
   "pushed": false,
   "sh": 117116926634144868,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3e3110bc04417044",
+  "ts": "2026-12-09T01:59:32+08:00",
+  "title": "US Lowers Forecasts For 2027 Gasoline Prices as Oil Crunch Eases",
+  "title_zh": "美国下调2027年汽油价格预测",
+  "body": "The US lowered its projection for retail gasoline prices in 2027, walking back earlier expectations of higher costs for consumers as oil markets normalize after the supply shock of the Iran war.",
+  "summary": "美国下调2027年零售汽油价格预测，因伊朗战争后的供应冲击后油市恢复正常。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-lowers-forecasts-for-2027-gasoline-prices-as-oil-crunch-eases",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "或降低石油相关股票估值预期",
+  "cluster_id": "cf3d2b382160",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10177608364139760212,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -4656,17 +4733,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a649d92037f3",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11761364609543045945,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "821fc287a5eb427f",
@@ -502939,82 +503017,6 @@
   "pushed": false,
   "sh": 2485042630053859686,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "7e656177bab97c85",
-  "ts": "2026-12-02T08:16:11+08:00",
-  "title": "昨日ETF资金整体净流出94.36亿元",
-  "title_zh": "昨日ETF资金整体净流出94.36亿元",
-  "body": "同花顺iFinD数据显示，2026年12月1日，ETF资金整体净流出94.36亿元，股票型净流出69.67亿元，宽基型净流出6.70亿元。当日ETF资金净流出榜单排名前3依次为：银华日利（511880）净流出25.03亿元，南方中证500ETF（510500）净流出19.71亿元，国泰中证半导体材料设备主题ETF（159516）净流出10.47亿元。",
-  "summary": "2026年12月1日，ETF资金净流出94.36亿元，股票型、宽基型均净流出。",
-  "url": "https://news.10jqka.com.cn/20261202/c682433567.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "ETF资金净流出可能反映市场谨慎情绪，需关注相关板块表现。",
-  "cluster_id": "02f678322eda",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13144189420836448461,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "81b84588157ef164",
-  "ts": "2026-12-02T08:14:33+08:00",
-  "title": "雅迪老总评论区为何成了“许愿池”",
-  "title_zh": "雅迪老总评论区为何成了“许愿池”",
-  "body": "【雅迪老总评论区为何成了“许愿池”】雅迪老总骑着小电驴才跑了一天外卖，社交账号评论区就成了外卖小哥的“许愿池”：有人希望车坐垫更防水，有人想要车灯更亮，还有人建议增加窄版外卖箱，等等。跑单那天，这位老总一开始还说“抢单很过瘾”“跟打游戏一样”，但一天跑下来，人明显疲惫了。可就是这短暂的经历，让外卖小哥把他当成了自己人。",
-  "summary": "雅迪老总体验外卖员工作，评论区成外卖小哥许愿地。",
-  "url": "http://finance.eastmoney.com/a/202612023944633241.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 19.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2fe11349f0d7",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2125661065480154642,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "d79456a34cb07acd",
-  "ts": "2026-12-02T08:14:31+08:00",
-  "title": "Trip.com ADR earnings beat by ¥0.63, revenue topped estimates",
-  "title_zh": "Trip.com ADR业绩超出预期，收入超预期",
-  "body": "",
-  "summary": "Trip.com ADR业绩超出预期，收入超预期",
-  "url": "https://www.investing.com/news/earnings/tripcom-adr-earnings-beat-by-063-revenue-topped-estimates-5060066",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能提振旅游相关股票",
-  "cluster_id": "22dedb3cd712",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14929197022808992219,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
