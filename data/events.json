@@ -1,5 +1,30 @@
 [
  {
+  "id": "59f5d37e716aa82a",
+  "ts": "2026-12-08T14:50:36+08:00",
+  "title": "联合海事信息中心上调阿曼湾船舶遇袭风险等级",
+  "title_zh": "联合海事信息中心上调阿曼湾船舶遇袭风险等级",
+  "body": "联合海事信息中心（JMIC）表示，在接连发生多起伊朗袭击后，阿曼湾船舶面临更多袭击风险，该机构上调了这片海域的威胁等级。JMIC在周一的通报中称，11月22日至12月6日两周内发生六起伊朗发起的袭击，阿曼湾威胁等级上调至“较高（substantial）”，高于此前的“中等（moderate）”一档。通报指出：“船只应当预判，阿曼湾西部将持续受到伊朗革命卫队监视、航线施压以及袭击尝试；海域更偏东、偏南区域遭遇袭击的概率相对更低。”",
+  "summary": "联合海事信息中心上调阿曼湾船舶遇袭风险等级至‘较高’。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "航运股可能受影响",
+  "cluster_id": "bce37fe40224",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11327134625150652476,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a4b0b42906382ca1",
   "ts": "2026-12-08T14:49:54+08:00",
   "title": "微盘股指数持续拉升，现涨超4%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6f82d08d7716",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11274722877225260303,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
   "id": "15b0a578f33ef321",
@@ -8126,16 +8152,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "可能影响欧洲市场及大宗商品价格。",
   "cluster_id": "26b92cd01c82",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14191691973905088627,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502866,31 +502893,6 @@
   "pushed": false,
   "sh": 7787363349535560402,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "2e1f59a8621ee952",
-  "ts": "2026-12-01T18:09:27+08:00",
-  "title": "Duterte lawyer tells ICC crimes against humanity case belongs in Philippines",
-  "title_zh": "杜特尔特律师：国际刑事法庭人权案应归菲律宾审理",
-  "body": "The defence lawyer for ex-Philippines president Rodrigo Duterte on Tuesday argued his crimes against humanity case at the International Criminal Court should be thrown out and tried domestically. “This case should not be here,” Peter Haynes told judges, saying that the ICC was taking over the jurisdiction of a Philippine court and that the murders of which Duterte is accused do not reach the threshold of crimes against humanity. “The ICC, far from complementing the jurisdiction of the...",
-  "summary": "杜特尔特前总统的律师在国际刑事法庭上主张其人权案应在菲律宾国内审理。",
-  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376442/duterte-lawyer-tells-icc-crimes-against-humanity-case-belongs-philippines",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9e658d841a5d",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 2906083592720383213,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
