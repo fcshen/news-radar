@@ -1,5 +1,78 @@
 [
  {
+  "id": "efbd175595928eba",
+  "ts": "2026-12-09T01:48:18+08:00",
+  "title": "沙特联军：也门胡塞武装对吉赞地区发动导弹袭击，未报告人员伤亡",
+  "title_zh": "",
+  "body": "沙特联军：也门胡塞武装对吉赞地区发动导弹袭击，未报告人员伤亡。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "eb12aad50915",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4883409792592037957,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0306710fa1c5d317",
+  "ts": "2026-12-09T01:48:14+08:00",
+  "title": "美国能源信息署（EIA）：受天然气价格下跌影响，今冬美国批发电价预计将下降6%",
+  "title_zh": "",
+  "body": "美国能源信息署（EIA）：受天然气价格下跌影响，今冬美国批发电价预计将下降6%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfrv6500708.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2bd4d9dd9b54",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2052996427606439595,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "96efc7b84fe2f4b3",
+  "ts": "2026-12-09T01:47:33+08:00",
+  "title": "美国能源信息署（EIA）：中东地区经济活动和航空旅行减少，导致2026年全球液体燃料消费量下降",
+  "title_zh": "美国能源信息署（EIA）：中东地区经济活动和航空旅行减少，导致2026年全球液体燃料消费量下降",
+  "body": "美国能源信息署（EIA）：中东地区经济活动和航空旅行减少，导致2026年全球液体燃料消费量下降。",
+  "summary": "EIA预测2026年全球液体燃料消费量因中东地区经济和航空活动减少而下降。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfrv6500441.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "可能影响能源类ETF和期货价格，需关注能源市场动态。",
+  "cluster_id": "802baafe5cc6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11948931017003873258,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "cf93b105cf5dd287",
   "ts": "2026-12-09T01:47:17+08:00",
   "title": "美国能源信息署（EIA）预计，2027年布伦特原油均价为每桶85美元，较2026年的96美元有所回落",
@@ -160,18 +233,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3a48fe7e1c77",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11165578033342089499,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -237,17 +312,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "可能影响能源类ETF及期货价格预期。",
   "cluster_id": "6885a84c5cf8",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 5560001634988180622,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502946,84 +503022,6 @@
   "pushed": false,
   "sh": 3776521879654863372,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ec7eb62d8fa3bee1",
-  "ts": "2026-12-02T08:05:02+08:00",
-  "title": "韩国央行：核心通胀率将维持在3%左右的高位",
-  "title_zh": "",
-  "body": "韩国央行：核心通胀率将维持在3%左右的高位。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrs9618983.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "87eff244baa8",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12202512042875859393,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=N spread=6 burst=4"
- },
- {
-  "id": "33767caa7ca3030c",
-  "ts": "2026-12-02T08:04:58+08:00",
-  "title": "韩国央行：12月通胀率预计在2%中高区间",
-  "title_zh": "",
-  "body": "预计消费者价格将在相当长的一段时间内继续保持高位上涨趋势。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrq9350394.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "55629b87efb5",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2363838502606479840,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=4 burst=4"
- },
- {
-  "id": "cdbcf6de2863f6fb",
-  "ts": "2026-12-02T08:03:10+08:00",
-  "title": "Can Germany’s skills programme offer Namibia’s young people a way forward?",
-  "title_zh": "德国培训项目助力纳米比亚青年就业，引发人才流失担忧",
-  "body": "A German training initiative offers Namibian youth jobs abroad but raises brain drain concerns.",
-  "summary": "德国培训项目为纳米比亚青年提供海外就业机会，引发人才流失担忧。",
-  "url": "https://www.aljazeera.com/news/2026/12/2/can-germanys-skills-programme-offer-namibias-young-people-a-way-forward?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bc37c804ebd3",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9674051604549322907,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
