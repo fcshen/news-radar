@@ -1,5 +1,30 @@
 [
  {
+  "id": "90514cf7e62fbfef",
+  "ts": "2026-12-09T04:53:01+08:00",
+  "title": "SpaceX逾千亿美元股票即将解禁 分析师预计实际抛售规模或有限",
+  "title_zh": "SpaceX逾千亿美元股票解禁 分析师预计实际抛售规模或有限",
+  "body": "金十数据12月9日讯，SpaceX(SPCX.O)将于美东时间周二美股收盘后迎来最多7.976亿股股票解禁，按周一收盘价计算，价值约1022亿美元。瑞穗证券分析师布雷特·林泽指出，解禁规模并不等同于实际抛售规模。SpaceX曾于10月22日解禁13亿股股票，当日股价下跌9%，但成交量仅约1.97亿股。目前，SpaceX股价略高于135美元的IPO发行价，相对低迷的股价可能削弱部分股东的套现意愿，但员工资金需求、投资组合多元化及机构调仓仍可能带来额外抛售压力。本轮解禁后，SpaceX自由流通股将增至53亿股，流动性的提升通常有助于降低股价波动。马斯克所持股份则要等到2027年6月才能解禁。",
+  "summary": "SpaceX最多7.976亿股股票解禁，价值约1022亿美元，分析师预计实际抛售规模有限。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "SpaceX股价波动可能影响相关科技股表现。",
+  "cluster_id": "472fa5e52973",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12928417954709731145,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "86f958affe6312e8",
   "ts": "2026-12-09T04:52:59+08:00",
   "title": "市场调研机构消费者情报研究合作伙伴公司（CIRP）的一份报告发现，亚马逊使用人工智能（AI）工具的购物者选择OpenAI",
@@ -112,18 +137,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 94.2,
+  "score": 96.2,
   "level": "L2",
   "impact": "可能影响国际原油市场，需关注相关产业链公司动态。",
   "cluster_id": "995c1180c087",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 1599504649350717581,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -502946,30 +502972,5 @@
   "sh": 11864669364201015105,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "5d3a000c156a98ea",
-  "ts": "2026-12-02T09:43:33+08:00",
-  "title": "中证500 +1.22% 报 6575.88",
-  "title_zh": "",
-  "body": "中证500（sh000905）当前 6575.88，涨跌幅 +1.22%，触及 ±1.2% 档位。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/realstock/company/sh000905/nc.shtml",
-  "source": "行情异动",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "quote",
-  "score": 74.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "quote:sh0009",
-  "sources": [
-   "行情异动"
-  ],
-  "pushed": true,
-  "sh": 12605122402048297255,
-  "reason": "行情触发",
-  "tries": 1
  }
 ]
