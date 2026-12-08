@@ -1,5 +1,30 @@
 [
  {
+  "id": "6fb5b7fef26910be",
+  "ts": "2026-12-09T01:37:07+08:00",
+  "title": "Tokyo Metro aims for hands-free automated subway operation next year",
+  "title_zh": "东京地铁明年目标实现免手持自动地铁运营",
+  "body": "",
+  "summary": "东京地铁计划明年实现免手持自动地铁运营。",
+  "url": "https://asia.nikkei.com/business/technology/tokyo-metro-aims-for-hands-free-automated-subway-operation-next-year",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f34f09c6c675",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 17765971867019152631,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c27a44b5cd0b49df",
   "ts": "2026-12-09T01:35:24+08:00",
   "title": "特朗普女婿库什纳：未来几天，美国、乌克兰、E5（欧洲五国）、欧盟及北约的军事代表将在布鲁塞尔举行一系列会谈，以规划战后安",
@@ -48,6 +73,31 @@
   "pushed": false,
   "sh": 6122782708173847143,
   "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "cba23c813f471268",
+  "ts": "2026-12-09T01:31:46+08:00",
+  "title": "Applied Materials at wells fargo tmt summit: services demand stays strong",
+  "title_zh": "应用材料在富国银行TMT峰会：服务需求保持强劲",
+  "body": "",
+  "summary": "应用材料在富国银行TMT峰会表示，其服务需求保持强劲。",
+  "url": "https://www.investing.com/news/transcripts/applied-materials-at-wells-fargo-tmt-summit-services-demand-stays-strong-93CH-5074336",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "半导体设备供应商业绩可能乐观",
+  "cluster_id": "49d9dd3c5089",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3282301516341069938,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "236f65d12efaf2c6",
@@ -198,6 +248,31 @@
   "pushed": false,
   "sh": 18218341996623147450,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "389f0d87d5ffd3c0",
+  "ts": "2026-12-09T01:28:41+08:00",
+  "title": "Why is Weatherford International stock surging today?",
+  "title_zh": "Weatherford International 股价今日飙升原因",
+  "body": "",
+  "summary": "Weatherford International 股价今日大幅上涨。",
+  "url": "https://www.investing.com/news/stock-market-news/why-is-weatherford-international-stock-surging-today-93CH-5074332",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "能源股可能受关注。",
+  "cluster_id": "3fc7fb04e41c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6182668945494445874,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "1a27a9786cf079b7",
@@ -435,16 +510,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "可能影响相关公司股价表现。",
   "cluster_id": "8ce44dd21595",
   "sources": [
-   "MarketWatch"
+   "MarketWatch",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 272399294010857763,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502942,82 +503018,6 @@
   "pushed": false,
   "sh": 1551878921871067562,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "01cd93365b611fc4",
-  "ts": "2026-12-02T08:00:00+08:00",
-  "title": "Iran war live: Saudi Arabia, Qatar sign defence pact for joint coordination",
-  "title_zh": "沙特阿拉伯与卡塔尔签署防御协议",
-  "body": "Saudi Arabia and Qatar sign a defence pact to strengthen joint coordination amid heightened regional tensions.",
-  "summary": "沙特阿拉伯与卡塔尔签署防御协议，加强区域紧张局势下的联合协调。",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "fd7396e67a79",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 6116039272976763950,
-  "reason": "tier=55 ent=2['iran', 'saudi'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "9247dde748906f61",
-  "ts": "2026-12-02T07:58:43+08:00",
-  "title": "全球最大白银ETF--iShares Silver Trust持仓较上日增加43.5吨，当前持仓量为15704.16吨",
-  "title_zh": "",
-  "body": "欢迎点击查看数据中心...",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6638dcd20141",
-  "sources": [
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 3883109905634976478,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "1db04378e62fb4d0",
-  "ts": "2026-12-02T07:58:21+08:00",
-  "title": "英国空军基地“可疑包裹”风险已排除 不构成安全威胁",
-  "title_zh": "英国空军基地“可疑包裹”风险已排除 不构成安全威胁",
-  "body": "当地时间12月1日，英国剑桥郡莫尔斯沃思皇家空军基地邮局发现的可疑包裹事件已得到控制，相关人员表示，目前不会对基地人员及当地社区构成威胁，调查仍在进行。美国空军发言人表示，12月1日，基地邮局发现一个可疑包裹。出于安全考虑，相关区域已暂时封锁，禁止公众进入，基地内部及相关合作机构随即展开处置。目前事件已得到控制，不会对基地人员或当地社区构成风险。",
-  "summary": "英国莫尔斯沃思空军基地发现可疑包裹，已控制，无安全威胁。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuir2700376.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7399f07a5d36",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10563315621732619683,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  }
 ]
