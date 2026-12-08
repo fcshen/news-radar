@@ -1,5 +1,30 @@
 [
  {
+  "id": "90af1cea9c7b4c02",
+  "ts": "2026-12-09T06:18:40+08:00",
+  "title": "沙特民防部门发布警告，称利雅得可能面临安全威胁",
+  "title_zh": "",
+  "body": "沙特民防部门发布警告，称利雅得可能面临安全威胁。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnsfr6358607.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "14f02ce2dfa5",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10555733557185441180,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "4aca7d553c38f4ca",
   "ts": "2026-12-09T06:18:09+08:00",
   "title": "美国俄亥俄州一小学附近发生枪击案 2名未成年人死亡",
@@ -121,6 +146,31 @@
   "pushed": false,
   "sh": 11533316535410076161,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "139c1e02e16d4d4a",
+  "ts": "2026-12-09T06:16:43+08:00",
+  "title": "Barclays’ Adrianne Yih on Lulu’s Exit From Footwear",
+  "title_zh": "Lululemon 计划退出鞋业",
+  "body": "Lululemon shares were down more than 50% year to date ahead of earnings, as Bloomberg reporters reported the company plans to leave the footwear business. Barclays Managing Director and Senior Retail Analyst Adrienne Yih said new CEO Heidi O’Neill inherited a brand that had lost its way: competitors entered the athleisure market while Lululemon became less innovative and nimble. Yih said O’Neill’s priority should be rebuilding the brand’s emotional connection with customers and clarifying what made it distinctive, rather than treating it as simply another place to buy athletic apparel. She speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+  "summary": "Lululemon 股价下跌超 50%，因计划退出鞋业。巴克莱分析师 Yih 认为新 CEO 应重建品牌与顾客的情感联系。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-08/barclays-adrianne-yih-on-lulu-s-exit-from-footwear-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "Lululemon 股价波动可能影响相关 ETF 和期货产品。",
+  "cluster_id": "32e0090146fa",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16972455016772784553,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -348,6 +398,31 @@
   "sh": 9334091036809892915,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=2 burst=1",
   "tries": 1
+ },
+ {
+  "id": "7274d5c52daf1fd0",
+  "ts": "2026-12-09T06:08:46+08:00",
+  "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+  "title_zh": "亚洲股市面临AI波动、美联储利率决定：市场综述",
+  "body": "Asian stocks were poised to fall as renewed volatility in technology shares threatened to unsettle markets ahead of Nvidia Corp.’s delayed quarterly financial filing and the Federal Reserve’s interest-rate decision.",
+  "summary": "亚洲股市因科技股波动预期下跌，NVIDIA财报延迟发布，美联储将公布利率决定。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "科技股波动可能影响相关ETF表现，美联储利率决定影响市场情绪。",
+  "cluster_id": "697f3a7bb24e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5231605517640538211,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6b09f1346ea922f3",
@@ -4422,16 +4497,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "中东能源供应不确定性或影响相关期货价格。",
   "cluster_id": "151bb5af6c03",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3926464510056022073,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502849,83 +502925,6 @@
   "pushed": false,
   "sh": 15942134647835129336,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "39cd2b2adbfc3d18",
-  "ts": "2026-12-02T10:43:33+08:00",
-  "title": "工信部：1—10月，我国规模以上互联网和相关服务企业互联网业务收入同比增长8.8%",
-  "title_zh": "工信部：1—10月，我国规模以上互联网和相关服务企业互联网业务收入同比增长8.8%",
-  "body": "金十数据12月2日讯，工信部数据显示，1—10月，互联网业务收入保持平稳增长，利润总额增速加快，研发经费投入增速放缓。互联网业务收入保持平稳增长。1—10月，我国规模以上互联网和相关服务企业互联网业务收入同比增长8.8%，增速较前三季度回落1.9个百分点。分领域看，信息服务领域企业互联网业务收入同比增长2.8%，生活服务领域企业互联网业务收入同比下降0.5%。利润总额增速加快。1—10月，我国规模以上互联网企业利润总额同比增长19.9%，增速较前三季度提高2.3个百分点。研发经费投入增速放缓。1—10月，我国规模以上互联网企业研发经费投入同比增长12.1%，增速较前三季度回落0.4个百分点。",
-  "summary": "1—10月，我国规模以上互联网企业收入增8.8%，信息服务收入增2.8%，生活服务收入降0.5%，利润增19.9%，研发经费增12.1%",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "互联网板块业绩向好，或提振相关ETF表现",
-  "cluster_id": "b83115929a4a",
-  "sources": [
-   "金十数据",
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14765566895223209409,
-  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "375afb8ba52e3679",
-  "ts": "2026-12-02T10:43:18+08:00",
-  "title": "英伟达加码全栈AI布局，软件ETF鹏华涨超2%",
-  "title_zh": "英伟达加码全栈AI布局，软件ETF鹏华涨超2%",
-  "body": "【英伟达加码全栈AI布局，软件ETF鹏华涨超2%】消息面上，英伟达围绕美国华盛顿GTC大会密集披露多项AI布局，业务触角正从GPU及数据中心基础设施向AI模型、智能体、安全软件、机器人及科学计算等领域延伸。公司最新公布的布局涵盖AI基础设施与能源协同、美国本土制造、开放模型与AI智能体、AI安全及本地部署、物理AI与科学计算五大方向，并推进与SpaceX等企业的合作。",
-  "summary": "英伟达发布多项AI布局，涵盖基础设施、能源、安全等领域。",
-  "url": "http://finance.eastmoney.com/a/202612023945172415.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "AI概念股可能受益，相关ETF表现或受提振。",
-  "cluster_id": "967b271068a3",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9016981358797670505,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "846b1e926c785a95",
-  "ts": "2026-12-02T10:43:03+08:00",
-  "title": "国台办批民进党打压两岸教育交流",
-  "title_zh": "国台办批民进党打压两岸教育交流",
-  "body": "中新网12月2日电 12月2日，国务院台办举行例行新闻发布会。有记者问，对于大陆方面表示民进党当局应取消陆生赴台不合理限制，陆委会称，大陆“片面暂停”陆生赴台就读，台教育部门与陆方联系多次但未得到正面回应，“阻碍两岸文教交流的是大陆”。请问对此有何评论？",
-  "summary": "国台办批民进党限制陆生赴台，称阻碍两岸教育交流。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741156.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "两岸关系影响台企投资，可能影响相关板块表现。",
-  "cluster_id": "7c43ac19d9ce",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 9243110761738289415,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
