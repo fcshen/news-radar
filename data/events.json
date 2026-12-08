@@ -1,5 +1,29 @@
 [
  {
+  "id": "2be87fc3bf1b9feb",
+  "ts": "2026-12-09T03:01:12+08:00",
+  "title": "美国平等就业机会委员会废除长期存在的非故意招聘歧视指导文件",
+  "title_zh": "",
+  "body": "美国平等就业机会委员会废除长期存在的非故意招聘歧视指导文件。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnfqx2912626.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3db851e1359d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3858633818821109398,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "8367d2cc093d99f2",
   "ts": "2026-12-09T03:00:03+08:00",
   "title": "恒指期货夜盘收跌0.21%，报22510.80点，低水41.98点",
@@ -12,17 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "140727a677c4",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3532348387183559151,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "e80a1b8eff09cb5a",
@@ -72,6 +97,31 @@
   "pushed": false,
   "sh": 12318736362520102703,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3e8d86ed4bd1ad82",
+  "ts": "2026-12-09T02:58:00+08:00",
+  "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+  "title_zh": "美国司法部指控3人走私英伟达芯片入华",
+  "body": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+  "summary": "美国司法部指控3人走私英伟达芯片进入中国，均非公司员工。",
+  "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 72.0,
+  "level": "L2",
+  "impact": "英伟达芯片供应链受关注",
+  "cluster_id": "74fc97149d7e",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 13539280528430671097,
+  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=17 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -195,6 +245,31 @@
   "pushed": false,
   "sh": 11286558495530420752,
   "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "17f45629898b5488",
+  "ts": "2026-12-09T02:51:20+08:00",
+  "title": "美国纽约警方每日增派100名警员加强地铁安保",
+  "title_zh": "美国纽约警方每日增派100名警员加强地铁安保",
+  "body": "【美国纽约警方每日增派100名警员加强地铁安保】据美国方面当地时间12月8日消息，自中国公民梁杰财日前在纽约布鲁克林一地铁站遇袭身亡事件发生以来，纽约市警察局每天向地铁系统额外部署了100名警员，以加强安全保障。与此同时，美国国民警卫队也扩大了在纽约地铁系统的巡逻范围，在35个地铁站加强巡逻。",
+  "summary": "纽约警方增派100名警员加强地铁安保，应对近期袭击事件。",
+  "url": "https://finance.eastmoney.com/a/202612093950460135.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "无关",
+  "cluster_id": "2f68b2d58325",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1622722732258684878,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502936,80 +503011,6 @@
   "pushed": false,
   "sh": 9390200362232835474,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "52e6a2dab6efb37e",
-  "ts": "2026-12-02T08:47:48+08:00",
-  "title": "利比亚一军机坠毁 机上人员遇难",
-  "title_zh": "利比亚一军机坠毁 机上人员遇难",
-  "body": "据利比亚媒体报道，一架军用运输机1日在该国东部城市贝达附近的阿卜拉克空军基地降落时坠毁，机上人员不幸遇难。据报道，这架飞机当时正执行境内运输任务，事发时天气恶劣。目前尚不清楚遇难人数及坠机具体原因。",
-  "summary": "利比亚军用运输机坠毁，机上人员遇难，原因不明。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrq9390212.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "可能影响地缘政治，需关注相关板块波动",
-  "cluster_id": "5fb7e46d280e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3422857833503726345,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "4e1dc016668db802",
-  "ts": "2026-12-02T08:47:00+08:00",
-  "title": "加班猝死后无法认定工伤？工伤认定不能一刀切",
-  "title_zh": "",
-  "body": "【加班猝死后无法认定工伤？工伤认定不能一刀切】加班猝死，到底算不算工伤？近日，“看看新闻”报道中的几起案例，把这个问题推到了公众面前。",
-  "summary": "",
-  "url": "http://finance.eastmoney.com/a/202612013944469468.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2412519e6440",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4484522428516182087,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "6b4b034f0d2e7505",
-  "ts": "2026-12-02T08:46:30+08:00",
-  "title": "Charles Schwab officer Neesha Hathi sells $472,138 in stock",
-  "title_zh": "Charles Schwab高管Neesha Hathi出售47.2万股股票",
-  "body": "",
-  "summary": "Charles Schwab高管Neesha Hathi出售价值472,138美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/charles-schwab-officer-neesha-hathi-sells-472138-in-stock-93CH-5060111",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dc1207220044",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9445526576013035040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
