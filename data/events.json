@@ -1,5 +1,30 @@
 [
  {
+  "id": "0ab6609585ef1f26",
+  "ts": "2026-12-09T06:30:56+08:00",
+  "title": "周三重要财经信息提醒（以下均为北京时间）",
+  "title_zh": "周三重要财经信息提醒（以下均为北京时间）",
+  "body": "① 07:00 韩国三季度GDP； ② 09:00 新西兰官方现金利率； ③ 时间待定 SuperPod 2026上海国际超节点产业链展览会开幕（12月9-11日），2026光伏行业年度大会在四川宜宾开幕（12月9-10日），2026AIDC液冷发展大会在北京举行； ④ 09:30 中国11月CPI，PPI； ⑤ 可能发布 中国11月M2等货币供应，1-11月社会融资规模增量、新增人民币贷； ⑥ 17:10 欧洲央行行长拉加德在英国金融时报一场活动上讲话； ⑦ 20:55 欧洲央行首席经济学家Lane在英国伦敦讲话； ⑧ 22:40 欧洲央行管委Sleijpen讲话； ⑨ 22:45 加拿大央行政策利率； ⑩ 23:00 美国11月成屋销售总数年化，美众院情报委员会拟举行涉密听证，致函要求黄仁勋出席； 23:30 美国能源信息署（EIA）发布政府版原油库存周报，加拿大央行行长Macklem、高级副行长Rogers召开货币政策新闻发布会； 次日02:00 欧洲央行管委兼德国央行行长Nagel参与银行业协会领域的一场讨论； 次日03:00 美联储发布FOMC联邦基金利率和经济预期概要（SEP）； 次日03:30 美联储主席沃什举行新闻发布会； 美股盘后 博通、Adobe发布业绩报告； 次日05:30 巴西央行公布利率决议。",
+  "summary": "韩国三季度GDP、新西兰官方现金利率等数据将公布，多国央行官员讲话，欧美经济数据密集。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnsey2461183.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "关注相关数据对市场情绪的影响，可能影响相关货币和商品期货价格。",
+  "cluster_id": "31bcccacdc20",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5284760765212157872,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0b9993838e14c74a",
   "ts": "2026-12-09T06:29:06+08:00",
   "title": "① 07:00 韩国三季度GDP",
@@ -47,6 +72,31 @@
   "pushed": false,
   "sh": 17752153377811552787,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "05e702ff19ae3780",
+  "ts": "2026-12-09T06:28:35+08:00",
+  "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+  "title_zh": "BMO美国业务2022年业绩强劲",
+  "body": "BMO US President Aron Levine said the bank’s U.S. business ended the year with solid momentum, including 7% year-over-year revenue growth, 5% commercial loan growth, higher core operating deposits and a 120-basis-point increase in ROE to 10.4%. He described commercial and industrial lending pipelines as more robust than a year earlier and broad across regions and industries, with clients considering expansion, equipment, hiring and other capital spending. Levine speaks with Romaine Bostick on \"The Close.\" (Source: Bloomberg)",
+  "summary": "BMO美国业务2022年实现7%收入增长，5%商业贷款增长，核心运营存款增加，ROE提升至10.4%。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.6,
+  "level": "L0",
+  "impact": "银行盈利能力增强可能影响相关金融产品估值。",
+  "cluster_id": "af7c7785cda8",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 890375068786434228,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -112,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4619e7766edd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16067011104398301195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "8dbd899ef73d8cc7",
@@ -502866,58 +502917,6 @@
   "pushed": false,
   "sh": 15517035643680508456,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7ac997534c494cfa",
-  "ts": "2026-12-02T10:47:29+08:00",
-  "title": "国台办强调小三通非所谓国际旅游线",
-  "title_zh": "国台办强调小三通非所谓国际旅游线",
-  "body": "中新网12月2日电 12月2日，国务院台办举行例行新闻发布会。有记者问，对于国台办发言人表示，今年“小三通”客运航线旅客量突破200万人次，同比增长超两成，创历史新高，陆委会发言人梁文杰称，现行状况已偏离当初开办“小三通”政策的初衷，大量旅客因为票价便宜，而把“小三通”当成“国际旅游线”。请问对此有何评论？",
-  "summary": "国台办表示今年“小三通”旅客量突破200万人次，同比增长超两成。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-02/10741163.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "两岸交流增加可能影响相关旅游和运输板块表现。",
-  "cluster_id": "a4a4e569e6f0",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 661515047034766253,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "744523b15d47c02c",
-  "ts": "2026-12-02T10:47:21+08:00",
-  "title": "特斯拉：加州弗里蒙特工厂第400万辆整车下线，上海工厂即将迎来第500万辆整车下线",
-  "title_zh": "特斯拉：加州弗里蒙特工厂第400万辆整车下线，上海工厂即将迎来第500万辆整车下线",
-  "body": "特斯拉微博发文：弗里蒙特工厂，400万辆成就达成。 今年7月，全球第1000万辆特斯拉从这里驶下生产线。如今，这座工厂也迎来了自己的第400万辆下线。从2012年开启生产 第一个200万辆，用了约10年 第二个200万辆，只用了约4年半。好消息接连不断，上海超级工厂也即将迎来第500万辆整车下线。",
-  "summary": "特斯拉弗里蒙特工厂第400万辆整车下线，上海工厂即将迎来第500万辆。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatexm2613839.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "特斯拉生产效率提升，可能影响相关产业链公司业绩预期。",
-  "cluster_id": "ab5a0492b30e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8811111694964430139,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
