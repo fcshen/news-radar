@@ -138,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "33588c85c5a4",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14246269062612281478,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "ecc4d023744fe457",
@@ -837,18 +838,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "可能影响加密资产相关投资产品监管环境。",
   "cluster_id": "3cbc107f1896",
   "sources": [
    "CNA Business",
    "Bloomberg Markets",
-   "The Block"
+   "The Block",
+   "Cointelegraph"
   ],
   "pushed": false,
   "sh": 1206335658229962839,
-  "reason": "tier=55 ent=2['SEC', 'sec '] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['SEC', 'sec '] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -1849,17 +1851,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5236e2595a9f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6898480703897423128,
-  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "374324bb6d2cc19a",
