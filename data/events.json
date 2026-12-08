@@ -1,5 +1,55 @@
 [
  {
+  "id": "75b182143cce3162",
+  "ts": "2026-12-09T04:40:00+08:00",
+  "title": "How to stop money anxiety from ruining your holidays — without ignoring your finances",
+  "title_zh": "MarketWatch：如何避免财务焦虑破坏假期心情",
+  "body": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
+  "summary": "即使个人财务状况良好，股市波动也可能影响节日心情。",
+  "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "投资者可能关注市场波动对假期情绪的影响。",
+  "cluster_id": "325a0d6e279d",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 14091384230830084662,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7f37f7afb02d562e",
+  "ts": "2026-12-09T04:38:18+08:00",
+  "title": "UK’s crumbling parliament set for US$3.9 billion repair, with bigger bill to follow",
+  "title_zh": "英国议会大厦将进行39亿美元修缮",
+  "body": "British lawmakers voted on Tuesday for an ⁠initial £3 billion (US$3.9 billion) refurbishment plan for ⁠the Houses of Parliament, aiming to ⁠save one of the most famous buildings in Britain and a symbol of democracy across the world from falling apart. The Palace of Westminster, to give it its full name, is in disrepair. Mostly built between the 1840s and 1870s but with some parts dating from the 11th century, ‌it has not undergone a comprehensive renovation since the 1950s. Lawmakers voted by...",
+  "summary": "英国议会大厦因年久失修，将进行39亿美元修缮。",
+  "url": "https://www.scmp.com/news/world/europe/article/3377352/uks-crumbling-parliament-set-us39-billion-repair-bigger-bill-follow",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0cd5d0b8b0fa",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 137299298904197371,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "26616e53293cb821",
   "ts": "2026-12-09T04:36:02+08:00",
   "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
@@ -62,16 +112,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 69.2,
-  "level": "L1",
+  "score": 73.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "0b754fbd5170",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 13034633773526485448,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
+  "tries": 1
  },
  {
   "id": "57051ea8630e053e",
@@ -1073,6 +1126,31 @@
   "engine": "primary"
  },
  {
+  "id": "f8908a71638420c8",
+  "ts": "2026-12-09T04:00:01+08:00",
+  "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+  "title_zh": "CNBC Top：年轻人热衷于尝试新爱好，理财规划师分享如何投资新爱好",
+  "body": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+  "summary": "理财规划师提供关于如何投资新爱好的建议。",
+  "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响年轻人消费习惯，间接影响相关消费类ETF表现。",
+  "cluster_id": "a5806fbce574",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4791955362235910969,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "dd8f1509d960e0cf",
   "ts": "2026-12-09T04:00:00+08:00",
   "title": "Saudi Arabia’s Siemens Deal Is About More Than Just Electricity",
@@ -1160,16 +1238,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 42.0,
+  "score": 44.0,
   "level": "L0",
   "impact": "可能影响相关纸业股票表现。",
   "cluster_id": "c3afa4b591aa",
   "sources": [
-   "Nikkei Asia"
+   "Nikkei Asia",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 18390279643912232558,
-  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502887,82 +502966,6 @@
   "pushed": false,
   "sh": 5931881232207970645,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6b96b65d634580e2",
-  "ts": "2026-12-02T09:39:23+08:00",
-  "title": "白宫官员：白宫并未发布任何阻止商务部长卢特尼克出席国会听证会的指示，卢特尼克将同意参加重新安排的听证会",
-  "title_zh": "白宫官员：白宫未阻商务部长卢特尼克出席听证会",
-  "body": "白宫官员：白宫并未发布任何阻止商务部长卢特尼克出席国会听证会的指示，卢特尼克将同意参加重新安排的听证会。",
-  "summary": "白宫官员表示，商务部长卢特尼克将参加重新安排的国会听证会。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7672f9e7b066",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10091848600801514165,
-  "reason": "tier=55 ent=2['商务部', '白宫'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b5b490c6b4d339a6",
-  "ts": "2026-12-02T09:38:57+08:00",
-  "title": "科创50指数涨幅扩大至2%",
-  "title_zh": "",
-  "body": "科创50指数涨幅扩大至2%，现报1399.36点。中科星图、国盾量子涨超6%，华丰科技、盛科通信、中科飞测跟涨。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261202/c682439568.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "930002044a6b",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9387367104777054313,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "47ce52d4dfec596d",
-  "ts": "2026-12-02T09:38:34+08:00",
-  "title": "上汽通用五菱与宁德时代、时代电服签署全面换电战略合作协议",
-  "title_zh": "上汽通用五菱与宁德时代、时代电服签署全面换电战略合作协议",
-  "body": "12月1日，上汽通用五菱与宁德时代、时代电服签署全面换电战略合作协议。三方将围绕换电车型开发、换电网络建设、用户服务保障开展合作，共建百万辆级全民换电生态，为民生出行提供可复制的补能方案。在家用领域，华境品牌首款换电车型计划2027年第二季度亮相。目前，五菱品牌多款车型已进入换电适配阶段。",
-  "summary": "上汽通用五菱、宁德时代、时代电服签署换电战略合作协议，共建换电生态。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasyrk7032368.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "新能源汽车产业链相关公司受关注",
-  "cluster_id": "ecf38b6e6992",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16404371048481017865,
-  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
