@@ -198,6 +198,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "1ccacac2c9d9cd49",
+  "ts": "2026-12-08T23:42:15+08:00",
+  "title": "US National Security Agency says it is collaborating with AI companies to defend against foreign spies",
+  "title_zh": "美国国家安全局与AI公司合作防御外国间谍",
+  "body": "",
+  "summary": "美国国家安全局与AI公司合作，旨在防御外国间谍活动。",
+  "url": "https://www.channelnewsasia.com/business/us-national-security-agency-says-it-collaborating-ai-companies-defend-against-foreign-spies-6641406",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "87c6fffce0a7",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 586967480418189523,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ecabe8bfa6f08d0f",
   "ts": "2026-12-08T23:42:00+08:00",
   "title": "法国总理勒勒科尔尼宣布，将2027年社会保障赤字的新目标定为140亿欧元",
@@ -641,6 +666,31 @@
   "pushed": false,
   "sh": 3630834399657296114,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1cb7358275d8d72e",
+  "ts": "2026-12-08T23:36:38+08:00",
+  "title": "Brazil proposes 5% tax on big tech revenue in fiscal package",
+  "title_zh": "巴西提议对大型科技公司收入征收5%税",
+  "body": "",
+  "summary": "巴西提议在财政方案中对大型科技公司收入征收5%税。",
+  "url": "https://www.channelnewsasia.com/business/brazil-proposes-5-tax-big-tech-revenue-in-fiscal-package-6641376",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响科技股表现",
+  "cluster_id": "1e374568fb95",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 16533030192181816165,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -8248,18 +8298,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "美元走弱预期增强，或影响相关资产估值。",
   "cluster_id": "22e5b903054c",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11692257297776738695,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -503008,60 +503059,6 @@
   "pushed": false,
   "sh": 6132893076416054966,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7824591120a1a507",
-  "ts": "2026-12-02T06:21:57+08:00",
-  "title": "美国证券交易委员会（SEC）表示，已对摩根士丹利旗下实体提起诉讼，指控其违反基于证券的互换合约报告规定",
-  "title_zh": "美国SEC起诉摩根士丹利实体 违反互换合约报告规定",
-  "body": "美国证券交易委员会（SEC）表示，已对摩根士丹利旗下实体提起诉讼，指控其违反基于证券的互换合约报告规定。",
-  "summary": "美国SEC指控摩根士丹利旗下实体违反互换合约报告规定。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuiu9695231.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响金融衍生品监管和交易合规性。",
-  "cluster_id": "ea295a59365f",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13352261243974320280,
-  "reason": "tier=55 ent=2['摩根士丹利', 'SEC'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b404a4762dc3728f",
-  "ts": "2026-12-02T06:21:09+08:00",
-  "title": "Zip Co eyes split of Australia, US businesses; US unit to seek Nasdaq listing",
-  "title_zh": "Zip Co 考虑拆分澳大利亚、美国业务；美国子公司寻求纳斯达克上市",
-  "body": "",
-  "summary": "Zip Co 计划拆分澳大利亚和美国的业务，美国子公司计划在纳斯达克上市。",
-  "url": "https://www.channelnewsasia.com/business/zip-co-eyes-split-australia-us-businesses-us-unit-seek-nasdaq-listing-6597521",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能影响相关业务板块的股价表现",
-  "cluster_id": "012bf0f760cf",
-  "sources": [
-   "CNA Business",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12338322985799665748,
-  "reason": "tier=55 ent=2['ustr', 'nasdaq'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
