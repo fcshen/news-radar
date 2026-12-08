@@ -1,5 +1,54 @@
 [
  {
+  "id": "4ca836cb2a640b26",
+  "ts": "2026-12-08T18:19:34+08:00",
+  "title": "马斯克将向梁杰财捐款",
+  "title_zh": "",
+  "body": "马斯克12月8日在社媒平台表示，将向在美国纽约遇袭身亡的中国公民梁杰财捐款。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmkmi3111727.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "16fb82b1137f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5802910444310783798,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "648f6e357f03db24",
+  "ts": "2026-12-08T18:18:00+08:00",
+  "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+  "title_zh": "摩根大通下调目标：全球最热股市价值减半",
+  "body": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+  "summary": "摩根大通下调全球AI周期目标，承认风险存在，AI资本支出放缓威胁市场估值。",
+  "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "AI概念股可能受影响，需关注相关风险。",
+  "cluster_id": "e70d66f1fdfb",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 1210448945186014115,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "618de45e4e9d8465",
   "ts": "2026-12-08T18:17:26+08:00",
   "title": "江特电机：参投合伙企业完成首期实缴出资2004万元",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 9553737549285716129,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "3d69f95614c74acc",
+  "ts": "2026-12-08T18:17:17+08:00",
+  "title": "Nvidia agreed to 'non-public' deal with China, firm's lawyer told Congress",
+  "title_zh": "英伟达与中达成非公开协议，公司律师向国会作证",
+  "body": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+  "summary": "英伟达律师在国会作证，公司收购以色列公司时达成非公开协议。",
+  "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e99a12e1ecea",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 6159368187708832,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -61,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响江特电机股价及维他动力相关投资",
   "cluster_id": "fd24ec744d3f",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 18194068862100929346,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -172,6 +247,31 @@
   "engine": "primary"
  },
  {
+  "id": "4217d08f9af782cc",
+  "ts": "2026-12-08T18:15:07+08:00",
+  "title": "工信部：要加快建设全球领先的信息基础设施体系 推进卫星互联网与地面网络等深度融合",
+  "title_zh": "工信部：加快建设全球领先信息基础设施体系",
+  "body": "工信部召开新一代通信网建设推进会。会议强调，要强化对新一代通信网的国家战略性公共基础设施属性的认识，加强新一代通信网规划建设，体系化推动各项重点任务落实落细。要加快建设全球领先的信息基础设施体系，部署建设超高速骨干网络，推进卫星互联网与地面网络等深度融合，构建海陆空协同的国际通信网络，体系化推进6G技术研发、标准制定、产业发展和应用培育，完善新一代通信网技术产业生态。要主动适应和赋能人工智能发展，全面推进网络智能化升级，推动网络架构向以支持人工智能应用为中心演进，加快构建适配人工智能时代的网络安全防御体系，强化网络安全韧性。要健全协同推进机制，深化跨部门统筹协调，强化政策要素保障，推进新一代通信网与水网、新型电网、算力网、城市地下管网、物流网等协同规划建设，持续深化跨行业基础设施共建共享。（工信微报）",
+  "summary": "工信部强调加强新一代通信网规划建设，推进卫星互联网与地面网络深度融合。",
+  "url": "https://news.10jqka.com.cn/20261208/c682666580.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "可能推动通信设备、卫星互联网相关板块表现。",
+  "cluster_id": "cbc23c627c70",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 3726156974804663917,
+  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "f6d24de71c030840",
   "ts": "2026-12-08T18:14:43+08:00",
   "title": "Currie Says Gas, Oil Markets Underestimate Hormuz Risks (Video)",
@@ -209,7 +309,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "14f5dcd37e83",
@@ -217,11 +317,12 @@
    "新浪财经7×24",
    "金十数据",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10774552117618987058,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=3"
  },
  {
   "id": "65762ee75ab37470",
@@ -685,16 +786,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 35.9,
+  "score": 37.6,
   "level": "L0",
   "impact": "可能提振股价，关注回购进展。",
   "cluster_id": "bd70cd30d97c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 314673452798727906,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -762,17 +864,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能影响开尔新材股价及行业板块表现。",
   "cluster_id": "330968ec436b",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17178764912344986691,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -1017,18 +1120,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "75d03b135d98",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2635555669864063035,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=3"
  },
  {
   "id": "d64c90e84b7ff903",
@@ -1242,18 +1346,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "集装箱航运板块可能受关注。",
   "cluster_id": "ee83bdd43b55",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7090051662699659210,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502864,107 +502969,5 @@
   "pushed": false,
   "sh": 9683255307031843054,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "86e0097ba373c147",
-  "ts": "2026-12-01T21:46:14+08:00",
-  "title": "AWS上线智能体购软功能后AI采购兴起，前置部署工程师需求暴涨",
-  "title_zh": "AWS上线智能体购软功能后AI采购兴起，前置部署工程师需求暴涨",
-  "body": "亚马逊云科技（AWS）上月推出一项功能，允许AI智能体在其应用市场中直接查找并采购软件。AWS全球专家与合作伙伴组织副总裁鲁巴·博诺（Ruba Borno）称，几个月前，由AI智能体发起的软件检索量大约每月4万次，近期已经增长至每月数十万次。她表示，“几个月前每月大约4万次，近期已经涨到每月数十万次。客户愿意把采购交给智能体，核心原因是效率。传统模式下，企业采购软件需要耗时数周，向多家供应商发招标需求（RFP）、比对评估方案。智能体基于数据做判断，可以大幅压缩周期。” 被问及智能体是否造成企业岗位缩减，博诺表示：“恰恰相反，新岗位正在快速涌现。典型岗位是前置部署工程师（FDE），常驻客户现场落地AI方案。该岗位的招聘需求一年之内暴涨1000%；同期全部IT岗位的招聘需求增速仅13%。这类人才除开发能力之外，还要懂得利用AI智能体优化业务流程、重塑工作模式。”",
-  "summary": "AWS推出AI智能体购软功能，软件检索量激增，前置部署工程师需求大幅增长。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarxcw2910950.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "AI采购兴起可能影响相关软件和服务供应商股价。",
-  "cluster_id": "d3e167853b9c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9582616077527072840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3d0a67aaaf4a7416",
-  "ts": "2026-12-01T21:45:38+08:00",
-  "title": "Jensen Huang says he did not give sensitive information to suspected Chinese spy",
-  "title_zh": "黄仁勋表示，他没有向涉嫌为中国间谍的人员提供敏感信息",
-  "body": "Nvidia CEO to tell US Congress he did not believe the woman he had an affair with was an intelligence asset",
-  "summary": "英伟达首席执行官将向美国国会表示，他不认为他有染的女性是情报人员",
-  "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.4,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bc78cc6c293a",
-  "sources": [
-   "Financial Times",
-   "CNBC Top",
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 18423286271392590071,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
-  "engine": "template"
- },
- {
-  "id": "d5d6c7469fad5827",
-  "ts": "2026-12-01T21:45:37+08:00",
-  "title": "艾森科特称所在阵营政党就组阁达成协议",
-  "title_zh": "艾森科特称所在阵营政党就组阁达成协议",
-  "body": "获以色列总统授权组阁的正直党领导人艾森科特12月1日说，他已与所在阵营的所有政党达成联合执政协议，准备推进组建新政府，以取代内塔尼亚胡领导的政府。艾森科特当天在社交媒体上发文说，其所在阵营的四个政党已协调一致，为下一步组建政府做好准备。这是组阁进程中最重要的阶段。艾森科特说，他打算尽快将新政府组建方案提交议会批准，并承诺成立国家调查委员会，增强以军实力，以及恢复政府各部门正常运转。当日早些时候，正直党发表声明说，该党已与前总理贝内特和拉皮德组建的团结党就签署联合执政协议达成一致。此前，正直党已分别与利伯曼领导的“以色列是我们的家园”党和戈兰领导的民主党达成联合执政协议。（新华社）",
-  "summary": "艾森科特称已与所在阵营所有政党达成联合执政协议，准备组建新政府。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarxea9685421.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f0da6352ed7c",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12729570973931949272,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "49b5dfea7de87c11",
-  "ts": "2026-12-01T21:44:43+08:00",
-  "title": "美国国务院高级官员：（就美军态势评估）我们不会从欧洲收缩",
-  "title_zh": "",
-  "body": "美国国务院高级官员：（就美军态势评估）我们不会从欧洲收缩。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "da43663136dc",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2210300983313100675,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
