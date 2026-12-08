@@ -1,5 +1,54 @@
 [
  {
+  "id": "eb8301112463cc00",
+  "ts": "2026-12-08T14:13:02+08:00",
+  "title": "波斯湾航线安全风险令传统船东趋于谨慎，部分影子船队油轮因此获得承运正常中东原油的机会",
+  "title_zh": "",
+  "body": "与此同时，老旧船舶安全隐患与遇袭风险，也给这场运力转移埋下隐忧。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237096",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8cc14318254a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12502670525958051380,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "201ed85ab95e6977",
+  "ts": "2026-12-08T14:12:57+08:00",
+  "title": "TrendForce：AI运算架构走向多元化，硅光子与CPO /NPO架构加速光互连进展",
+  "title_zh": "TrendForce：AI运算架构走向多元化，硅光子与CPO /NPO架构加速光互连进展",
+  "body": "TrendForce集邦咨询针对2027年科技产业发展，整理十大重点趋势。其中提到，随着AI集群规模扩大，GPU间数据交换需求攀升，传统铜互连面临传输距离、带宽密度与功耗限制。硅光子搭配CPO/NPO光引擎，可缩短高速电信号路径、降低传输损耗与能耗，预期2027年加速导入Scale-out交换机，支持跨机柜连接。高端AI训练模型需单一运算域涵盖更多加速器，Scale-up网络亦面临带宽、延迟与布线挑战，促使厂商加速开发光互连。因Scale-up对低延迟、可靠度与封装整合要求更高，初期将依传输距离采铜光混合，随着光引擎、外部激光与光耦合技术成熟，逐步扩大光互连应用。与CPU端RDIMM的协同运用，通过数据配置与调度，兼顾高速运算与大容量存储器需求。NAND方面，频繁读取的Token与长文本Context存储需求快速成长，提升SCM SSD与Nearline QLC SSD的重要性。在DRAM供应短缺与成本高涨下，数据中心将重新配置HBM、DRAM与NAND的分层架构，依存取频率与延迟需求分配资源，在推理效能与整体拥有成本（TCO）间取得平衡。",
+  "summary": "TrendForce预测2027年AI运算架构多元化，硅光子与CPO/NPO架构加速光互连技术发展。",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvs6176140.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "光互连技术发展可能影响相关设备制造商股价。",
+  "cluster_id": "b125a0fdb9b6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5548380251967448592,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2e251e62917c3354",
   "ts": "2026-12-08T14:12:14+08:00",
   "title": "TrendForce： 2nm GAAFET与2.5D先进封装竞争白热化，1.4nm与3DIC下一代轮廓显现",
@@ -289,16 +338,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "俄乌冲突影响全球市场，此消息可能影响市场情绪。",
   "cluster_id": "76a370e04966",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13990862074828772718,
-  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503,6 +553,32 @@
   "sh": 152369140025265700,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "842c13d2fad4efaf",
+  "ts": "2026-12-08T14:05:02+08:00",
+  "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts",
+  "title_zh": "澳大利亚短期债券收益率预示2027年RBA降息预期升温",
+  "body": "Australia’s short-dated bond yields fell to the lowest relative to the central bank’s cash rate target in 16 months, signaling rising expectations that policymakers will cut interest rates in 2027 to shore up a slowing economy.",
+  "summary": "澳大利亚短期债券收益率与现金利率目标之差降至16个月来最低，暗示政策制定者可能于2027年降息以支撑放缓的经济。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-bond-yields-signal-growing-bets-2027-rba-rate-cuts",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 96.0,
+  "level": "L2",
+  "impact": "可能影响澳大利亚货币和利率预期，进而影响相关资产价格。",
+  "cluster_id": "9235e074d1f8",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 18415869524664720977,
+  "reason": "tier=80 ent=1['ustr'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "c6cf5a7a402c7a75",
@@ -1774,6 +1850,31 @@
   "pushed": false,
   "sh": 3275169636618917797,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5a270a682d934914",
+  "ts": "2026-12-08T13:40:00+08:00",
+  "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+  "title_zh": "马斯克称比特币持有者无需恐慌，BlackRock等支持比特币量子安全推进",
+  "body": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+  "summary": "马斯克表示比特币有充足时间应对加密威胁；BlackRock、Coinbase和Strategy支持比特币量子安全推进。",
+  "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.7,
+  "level": "L0",
+  "impact": "可能引发市场对加密货币安全性的关注。",
+  "cluster_id": "10150a1d78b7",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 3268418281949701203,
+  "reason": "tier=55 ent=1['blackrock'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502770,105 +502871,5 @@
   "pushed": false,
   "sh": 2070977372142586220,
   "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=3"
- },
- {
-  "id": "6f6dbd2d5ef443fb",
-  "ts": "2026-12-01T17:51:43+08:00",
-  "title": "转转为广告打扰和显卡回收争议道歉",
-  "title_zh": "转转为广告打扰和显卡回收争议道歉",
-  "body": "今日，转转B站官方发布题为《给所有B站朋友的一封信》的长文，就近期发酵的“低价回收RTX 5090显卡”等争议进行回应。 转转表示，“过去半年，B站上集中出现了不少对于转转的批评和骂。我们认真读了评论区和私信,其中既有对广告打扰的不满，也有对转转业务的疑问。这段时间里，我们一直在反思，并且想做一些力所能及的改进，感谢大家的监督，对于过去出现的质疑与批评,我们在这里也向大家诚恳道歉并回应。” 对于今年7月发生的，有用户质疑上门回收工程师“剪线压价”的问题，转转表示，“第一时间到用户所在地了解情况，并积极配合当地警方调查。但在多方调查取证后，并未发现回收工程师在工作中有任何破坏用户手机的情况与证据，当事用户随后也针对此事进行了澄清。”",
-  "summary": "转转B站官方就广告打扰和显卡回收争议道歉，称已配合警方调查。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9776879.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响转转股价及业务声誉。",
-  "cluster_id": "ce6e8a48bd53",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11224605546300934273,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "3afd150c52e0011e",
-  "ts": "2026-12-01T17:51:18+08:00",
-  "title": "惠誉关于马来西亚的观点：尽管自2022年以来局势更加稳定，但在2028年2月举行大选之前，政治不确定性正在上升",
-  "title_zh": "惠誉：马来西亚大选前政治不确定性上升",
-  "body": "惠誉关于马来西亚的观点：尽管自2022年以来局势更加稳定，但在2028年2月举行大选之前，政治不确定性正在上升。",
-  "summary": "惠誉指出，尽管马来西亚局势自2022年以来稳定，但大选前政治不确定性增加。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9776467.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "马来西亚政治不确定性可能影响区域经济及投资情绪。",
-  "cluster_id": "8dd59c7d71df",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5327764416832762420,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "033ac081da269aae",
-  "ts": "2026-12-01T17:50:56+08:00",
-  "title": "华天科技：拟29.96亿元收购华羿微电100%股份",
-  "title_zh": "华天科技：拟29.96亿元收购华羿微电100%股份",
-  "body": "华天科技公告称，公司拟通过发行股份及支付现金方式购买华天电子集团等27名交易对方合计持有的华羿微电100%股份，标的资产交易对价为29.96亿元，其中现金对价3.59亿元，股份对价合计26.37亿元。同时拟向不超过35名特定投资者发行股份募集配套资金不超过4.00亿元，用于支付现金对价、中介机构费用及其他并购整合费用。本次交易完成后，华羿微电将成为公司全资子公司。",
-  "summary": "华天科技拟以29.96亿元收购华羿微电全部股份，并募集配套资金4亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9776066.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "华天科技股价可能受收购消息影响，相关产业链公司可能受关注。",
-  "cluster_id": "4a3083108a7a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7412834129979121941,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "cdecea9c9d651a71",
-  "ts": "2026-12-01T17:50:52+08:00",
-  "title": "印度 NIFTY 50 指数指示性水平下跌 2.97%，延续了盘前下跌 0.62% 的走势",
-  "title_zh": "印度 NIFTY 50 指数指示性水平下跌 2.97%，延续了盘前下跌 0.62% 的走势",
-  "body": "印度 NIFTY 50 指数指示性水平下跌 2.97%，延续了盘前下跌 0.62% 的走势。",
-  "summary": "印度 NIFTY 50 指数盘前及盘中均出现下跌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqf2999508.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响新兴市场及中印相关行业投资情绪。",
-  "cluster_id": "e2df91595ff6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15144974521954316642,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
