@@ -89,17 +89,68 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "内存芯片行业动态，关注相关产业链公司表现。",
   "cluster_id": "de0e991006e5",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 184247551628693539,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "24cf4a127401b520",
+  "ts": "2026-12-08T09:46:07+08:00",
+  "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+  "title_zh": "CNBC Top：全球公司面临困境",
+  "body": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+  "summary": "部分外国企业利用中国经验应对地缘经济不确定性。",
+  "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "88319592b76f",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 524107689212209801,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "13ee71adc055b507",
+  "ts": "2026-12-08T09:46:03+08:00",
+  "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
+  "title_zh": "亚洲股市延续下跌 AI担忧加剧；油价、澳元下跌",
+  "body": "",
+  "summary": "亚洲股市下跌，AI担忧影响，油价和澳元下跌。",
+  "url": "https://www.channelnewsasia.com/business/asian-shares-extend-slump-ai-jitters-weigh-oil-aussie-dollar-fall-6618991",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "可能影响市场对科技股和资源类ETF的评估。",
+  "cluster_id": "b7a46c9b024b",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 16222390434171675761,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1379,6 +1430,31 @@
   "pushed": false,
   "sh": 12137978114100027161,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "06f3386370975cec",
+  "ts": "2026-12-08T09:20:00+08:00",
+  "title": "阿里视频大模型HappyWan发布：720p价格低至0.6元/秒",
+  "title_zh": "阿里视频大模型HappyWan发布：720p价格低至0.6元/秒",
+  "body": "【阿里视频大模型HappyWan发布：720p价格低至0.6元/秒】阿里巴巴发布新一代视频生成大模型HappyWan，在生成时长、全能参考、画面质感、多语言适配以及精准编辑等维度全面升级：全球首个可一次性生成 45 秒视频的生成模型；支持70个全模态参考，为业内最多；力求准确还原真实世界，皮肤、材质、微表情皆可见可感；覆盖数十种语言与方言，支持时间戳精准编辑。HappyWan是阿里巴巴在Wan和HappyHorse基础上，集中人才、算力等核心资源，由ATH多模态生成实验室全新打造的视频生成模型，模型架构全面升级。标准版480P/720P/1080P的API价格分别为0.3/0.6/1.2元/秒。",
+  "summary": "阿里巴巴发布视频大模型HappyWan，支持720p视频生成，价格低至0.6元/秒。",
+  "url": "https://finance.eastmoney.com/a/202612083949807123.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "AI行业相关公司可能受益",
+  "cluster_id": "40e8930debfa",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 12288986986177896706,
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d84993fff148f7ee",
@@ -2970,6 +3046,31 @@
   "pushed": false,
   "sh": 15522887379797103963,
   "reason": "tier=55 ent=3['普京', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=4"
+ },
+ {
+  "id": "599f2731da78fec2",
+  "ts": "2026-12-08T08:55:47+08:00",
+  "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+  "title_zh": "中国首次外国宇航员任务彰显太空外交，月球或成下一目标",
+  "body": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+  "summary": "中国首次执行外国宇航员太空任务，国际空间站退役计划影响轨道访问。",
+  "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.0,
+  "level": "L0",
+  "impact": "太空探索相关概念股可能受关注",
+  "cluster_id": "ec90e3873fb5",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 11620822953516164543,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "ca398c09b399f38e",
@@ -502688,105 +502789,5 @@
   "sh": 13623267308272377393,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "1f9ab326f548ef31",
-  "ts": "2026-12-01T15:33:16+08:00",
-  "title": "Anwar flags Malaysia's economic divide as Kuala Lumpur, 5 states account for 73% of GDP",
-  "title_zh": "安瓦尔：吉隆坡及5州贡献73%马来西亚GDP",
-  "body": "Prime Minister Anwar Ibrahim said Malaysia was expected to record GDP growth of at least 5 per cent this year.",
-  "summary": "马来西亚总理安瓦尔表示，预计今年GDP增长至少5%。",
-  "url": "https://www.channelnewsasia.com/asia/malaysia-anwar-ibrahim-economic-divide-states-gdp-figures-6595401",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "022b8e3ec2cd",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 14040051574182193286,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ddd4f8cfdc8d6131",
-  "ts": "2026-12-01T15:33:02+08:00",
-  "title": "无人机袭击威胁扰乱莫斯科机场，三大机场前11个月起降架次下降3.6%",
-  "title_zh": "无人机袭击威胁扰乱莫斯科机场，三大机场前11个月起降架次下降3.6% - 金十数据",
-  "body": "金十数据12月1日讯，机构对俄罗斯机场数据的分析显示，近几个月来，乌克兰无人机试图袭击莫斯科，严重扰乱了俄罗斯首都各机场的运营，导致进出港航班减少，夏季尤为明显。8月的降幅最大，莫斯科各机场的起降架次同比减少6%。对俄罗斯联邦航空运输署数据的分析显示，今年前11个月，莫斯科三大机场谢列梅捷沃、伏努科沃和多莫杰多沃的起降架次同比减少3.6%，降势在夏季加快。这三座机场也是俄罗斯最大的三个机场，旅客吞吐量约占全国三分之一。",
-  "summary": "乌克兰无人机袭击导致莫斯科三大机场起降架次同比减少3.6%，夏季降幅最大。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "俄罗斯航空业受影响，可能影响相关航空股及航空ETF表现。",
-  "cluster_id": "deed592eea0a",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10345693599173765841,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=4 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "05344ba232afc8ca",
-  "ts": "2026-12-01T15:32:48+08:00",
-  "title": "Philippine Regulators Tighten Oversight of Non-Bank Lenders",
-  "title_zh": "菲律宾监管机构加强非银行贷款机构监管",
-  "body": "Philippine financial regulators are stepping up scrutiny of non-bank lenders as their growing ties with banks raise concerns that financial risks could spread across the economy.",
-  "summary": "菲律宾金融监管机构加强对非银行贷款机构的审查。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-01/philippine-regulators-tighten-oversight-of-non-bank-lenders",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "可能影响区域金融稳定性，需关注相关金融产品风险。",
-  "cluster_id": "8e7287d51c30",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 1889489016985363496,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4cedda0ad446356b",
-  "ts": "2026-12-01T15:32:36+08:00",
-  "title": "欧元集团主席皮埃拉卡基斯：欧洲经济展现出韧性",
-  "title_zh": "",
-  "body": "欧元集团主席皮埃拉卡基斯：欧洲经济展现出韧性。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "88cd39c82b37",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1355094931908981960,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
