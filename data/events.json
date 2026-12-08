@@ -1,5 +1,55 @@
 [
  {
+  "id": "19f9fd87f4439dd3",
+  "ts": "2026-12-08T09:37:36+08:00",
+  "title": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says",
+  "title_zh": "Mistral：AI可缩短汽车碰撞模拟至秒级",
+  "body": "",
+  "summary": "Mistral表示，AI技术可将汽车碰撞模拟时间缩短至秒级。",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-could-cut-car-crash-simulations-to-seconds-openai-rival-mistral-says",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.5,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "5cb350d64bd5",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 7793736759815064171,
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "31330013ed0cdd99",
+  "ts": "2026-12-08T09:36:04+08:00",
+  "title": "港股人工智能板块集体走低，国民技术(02701.HK)跌超8%，MINIMAX-W(00100.HK)跌超6%，天数智芯",
+  "title_zh": "港股人工智能板块走低，国民技术(02701.HK)跌超8%，MINIMAX-W(00100.HK)跌超6%，天数智芯(09903.HK)、智谱(02513.HK)跌超5%，上海复旦(01385.HK)、兆易创新(03986.HK)跌超4%",
+  "body": "(09903.HK)、智谱(02513.HK)跌超5%，上海复旦(01385.HK)、兆易创新(03986.HK)跌超4%。",
+  "summary": "港股人工智能板块多股下跌，跌幅超4%。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "人工智能板块波动可能影响相关A股表现。",
+  "cluster_id": "0071a8479089",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11773838024055503823,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d98e7f43099506af",
   "ts": "2026-12-08T09:33:30+08:00",
   "title": "创业板指跌超1%，科创50跌超2%，沪指跌0.37%，深成指跌0.63%，量子科技、软件开发、白酒、半导体等方向跌幅居前",
@@ -267,6 +317,31 @@
   "pushed": false,
   "sh": 12295687311080462701,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3c2d6a25263cc4e4",
+  "ts": "2026-12-08T09:29:00+08:00",
+  "title": "中建环能：拟向控股股东定增不超6400万元 拟将委托贷款转为股权投资",
+  "title_zh": "中建环能：拟向控股股东定增不超6400万元 拟将委托贷款转为股权投资",
+  "body": "【中建环能：拟向控股股东定增不超6400万元 拟将委托贷款转为股权投资】中建环能(300425.SZ)公告，公司拟向控股股东中建创新投资定增，募资总额不超过6400万元，由中建创新投资以现金全额认购，该交易构成关联交易。此次定增意在将此前6400万元国有资本金委托贷款转为股权投资，减少关联交易，优化资本结构，降低资产负债率。该事项还需要中建集团审批、股东大会审议、深交所审核及证监会注册，发行完成后公司实控人仍为中建集团，控制权不会发生变更。",
+  "summary": "中建环能拟向控股股东定增募资不超6400万元，将委托贷款转为股权投资。",
+  "url": "https://finance.eastmoney.com/a/202612083949815868.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "可能影响公司资本结构和资产负债率，需关注后续审批进展。",
+  "cluster_id": "99875b56f248",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8265503749557279519,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2279,16 +2354,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b6f4a1ce9917",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6160650593604139002,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "9e88d163564069e5",
@@ -502706,81 +502782,6 @@
   "pushed": false,
   "sh": 2869408689503569804,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e360c43d6e68a4cf",
-  "ts": "2026-12-01T15:27:36+08:00",
-  "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-  "title_zh": "英伟达的黄仁勋因涉嫌中国间谍问题而面临国会的国家安全质询",
-  "body": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-  "summary": "英伟达首席执行官的质疑可能会成为唐纳德·特朗普的一个棘手政治问题。",
-  "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "36701fa4d021",
-  "sources": [
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 5192496200511928398,
-  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
- },
- {
-  "id": "f1fad9e37c305c64",
-  "ts": "2026-12-01T15:27:12+08:00",
-  "title": "12月1日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产",
-  "title_zh": "12月1日，我国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”在福建厦门召开的联合国教科文组织保护非物质文化遗产",
-  "body": "政府间委员会第21届常会上通过评审，成功列入联合国教科文组织人类非物质文化遗产代表作名录。至此，中国共有46个项目列入联合国教科文组织非物质文化遗产名录、名册，总数位居世界第一。（央视）",
-  "summary": "“中餐”成功列入联合国教科文组织非物质文化遗产名录。",
-  "url": "https://wallstreetcn.com/livenews/3208444",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "71914c73d363",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 15030188912927272969,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fe0118c30bea8d6d",
-  "ts": "2026-12-01T15:26:29+08:00",
-  "title": "法官下令暂缓枪决美国胡德堡枪击案凶手",
-  "title_zh": "法官下令暂缓枪决美国胡德堡枪击案凶手",
-  "body": "美国一名联邦法官11月30日下令，暂缓对得克萨斯州胡德堡军事基地枪击案凶手尼达尔·哈桑执行枪决。法律专家说，法官这一命令或许将使原定12月3日的行刑日期延期数年。堪萨斯州联邦地区法院法官安东尼·马蒂维在一场紧急听证会后说，哈桑在军事法庭上至少有一项主张无法得到审理，即总统特朗普与国防部长赫格塞思“对批准和安排其死刑执行一事施加了非法的指挥干预”。马蒂维表示，从特朗普总统签署死刑执行令到原定行刑日只有62天，法院来不及在这么短的时间内完成对哈桑这项新主张的审理。他限定哈桑在2027年6月1日前就上述主张提交人身保护令申请。（新华社）",
-  "summary": "美国联邦法官下令暂缓对胡德堡枪击案凶手尼达尔·哈桑执行枪决。",
-  "url": "https://news.10jqka.com.cn/20261201/c682404312.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "219dd236fafa",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 2179602374377912108,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
