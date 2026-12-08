@@ -1,5 +1,29 @@
 [
  {
+  "id": "2a9d9d74069ce91a",
+  "ts": "2026-12-08T12:44:50+08:00",
+  "title": "梁杰财家属代理律师称亲属还未将情况告知梁母，捐款已超600万美元",
+  "title_zh": "",
+  "body": "（澎湃）",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvp3089184.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9580834ebb6e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5094914787536852513,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "4516e51a95769813",
   "ts": "2026-12-08T12:43:22+08:00",
   "title": "当地时间12月7日，特斯拉向美国证券交易委员会（SEC）提交文件，宣布终止与SpaceX的潜在业务合并谈判",
@@ -47,6 +71,31 @@
   "pushed": false,
   "sh": 15599700978342014113,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c9eaaaba0a3da55a",
+  "ts": "2026-12-08T12:41:02+08:00",
+  "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+  "title_zh": "特朗普：永远不会忘记日本偷袭珍珠港",
+  "body": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
+  "summary": "特朗普社交媒体发文纪念珍珠港事件，强调不忘历史。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2f9e9167c35d",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 8844718695571022310,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d9b7ee9e6d632b08",
@@ -110,16 +159,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 71.2,
+  "score": 73.2,
   "level": "L2",
   "impact": "中东地缘政治紧张，影响能源市场及相关投资。",
   "cluster_id": "0736ca6313e1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 8481002092791310486,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -542,6 +592,31 @@
   "pushed": false,
   "sh": 12994613020899508537,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "9433987fa0c1c322",
+  "ts": "2026-12-08T12:32:37+08:00",
+  "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+  "title_zh": "澳大利亚企业状况恶化，担忧经济衰退",
+  "body": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+  "summary": "澳大利亚企业状况创自金融危机以来最差，除疫情外。",
+  "url": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "可能影响投资者对澳大利亚相关资产看法。",
+  "cluster_id": "c5ff0325174f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 541206872335444996,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4a1bb1b972b568ae",
@@ -1047,6 +1122,32 @@
   "sh": 12213764631557599508,
   "reason": "tier=55 ent=1['samsung'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "4ee501237b511898",
+  "ts": "2026-12-08T12:20:55+08:00",
+  "title": "Australia's Megaport halts share trading after security incident at cloud computing platform",
+  "title_zh": "澳大利亚Megaport因云平台安全事件暂停股票交易",
+  "body": "",
+  "summary": "澳大利亚Megaport因云平台安全事件暂停股票交易，影响业务运营。",
+  "url": "https://www.channelnewsasia.com/",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "可能影响相关科技股表现",
+  "cluster_id": "d2f49764bf7b",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": true,
+  "sh": 3974273083989645381,
+  "reason": "tier=55 ent=2['ustr', 'putin'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "8d8cd3f26a6a1fdb",
@@ -4646,17 +4747,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 67.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "芯片行业供应链紧张，可能影响相关企业业绩及市场预期。",
   "cluster_id": "b958c830d373",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 4686918875520627948,
-  "reason": "tier=55 ent=2['台积电', '三星'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['台积电', '三星'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "ee9430df9b27f110",
@@ -502718,109 +502822,6 @@
   "pushed": false,
   "sh": 903545260408439180,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "29b252306eb80280",
-  "ts": "2026-12-01T17:08:08+08:00",
-  "title": "Italy’s Q3 GDP grows 0.1% quarterly, revised up",
-  "title_zh": "意大利三季度GDP增长0.1%，数据上调",
-  "body": "",
-  "summary": "意大利三季度GDP环比增长0.1%，数据较初值上调。",
-  "url": "https://www.investing.com/news/economic-indicators/italys-q3-gdp-grows-01-quarterly-revised-up-93CH-5057741",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能影响欧元区经济预期，间接影响相关资产表现。",
-  "cluster_id": "4c93517f5554",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14611014921129296139,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "680509682de1e1d5",
-  "ts": "2026-12-01T17:08:03+08:00",
-  "title": "中原地产研究院：11月北京新建商品住宅网签套数同比上涨55.9%",
-  "title_zh": "中原地产研究院：11月北京新建商品住宅网签套数同比上涨55.9%",
-  "body": "中原地产研究院统计数据显示，11月北京新建商品住宅网签3690套，环比下降22.4%，同比上涨55.9%。前11个月新房累计网签41629套，已经超过2025年全年的成交量。",
-  "summary": "11月北京新建商品住宅网签3690套，环比降22.4%，同比增55.9%，前11月累计网签超2025年全年。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqf2961163.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "地产股、相关ETF可能受数据影响波动",
-  "cluster_id": "c3ad011c6971",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2421293982979663444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "21da0b122093b1cc",
-  "ts": "2026-12-01T17:07:53+08:00",
-  "title": "高盛对宁德时代H股的多头持仓比例增至6.09%",
-  "title_zh": "",
-  "body": "据香港交易所披露，高盛对宁德时代新能源科技股份有限公司 - H股的多头持仓比例于2026年11月25日从5.89%增至6.09%。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261201/c682415944.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "a4062dd7ca4c",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1488766873306937130,
-  "reason": "tier=55 ent=2['宁德时代', '高盛'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=8 op=N spread=2 burst=3"
- },
- {
-  "id": "1af05642ca52e1cd",
-  "ts": "2026-12-01T17:07:44+08:00",
-  "title": "华懋科技：股票交易异常波动 提示相关风险",
-  "title_zh": "华懋科技：股票交易异常波动 提示相关风险",
-  "body": "华懋科技公告称，公司股票于2026年11月27日、11月30日、12月1日连续三个交易日收盘价格累计涨幅33.10%，较同期上证A股指数涨幅偏离值累计28.03%，属于股票交易异常波动情形。经核查，除前期已披露的发行股份及支付现金购买资产并募集配套资金暨关联交易、回购事项外，公司及控股股东、实控人不存在其他应披露未披露重大事项，异动期间董监高、控股股东及实控人均未买卖公司股票。截至2026年12月1日，公司滚动市盈率187.76倍，显著高于行业26.79倍的水平。2026年1-9月公司营收17.26亿元，同比下降3.28%；归母净利润3884.25万元，同比下降77.48%。公司提示股价回调、重大资产重组不确定性、经营业绩承压等风险，敬请投资者理性投资。",
-  "summary": "华懋科技股票连续三个交易日涨幅较大，无其他应披露事项，提示风险。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarnqh9737485.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "投资者需关注华懋科技股价波动及潜在风险。",
-  "cluster_id": "e3d4d7c3d6e1",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 401321336149405045,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
