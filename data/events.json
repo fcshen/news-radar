@@ -1,5 +1,79 @@
 [
  {
+  "id": "8b1442ef964f8c74",
+  "ts": "2026-12-08T08:21:24+08:00",
+  "title": "芯原推出AIVP9000 AI视频处理解决方案",
+  "title_zh": "芯原推出AIVP9000 AI视频处理解决方案",
+  "body": "金十数据12月8日讯，芯原股份消息，12月8日，芯原股份宣布推出AIVP9000 AI视频处理解决方案，旨在通过AI图像增强技术提升图像和视频质量。该方案面向AIGC、摄像头视频处理、云桌面及图形用户界面、云游戏等多种应用场景，满足日益增长的智能视频增强需求。",
+  "summary": "芯原股份推出AIVP9000 AI视频处理方案，面向多应用场景。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI芯片相关概念股可能受关注。",
+  "cluster_id": "39ad81264742",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16955001342898582907,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "974d884a2eb25ac8",
+  "ts": "2026-12-08T08:21:03+08:00",
+  "title": "特朗普政府采取措施加强网络威胁报告",
+  "title_zh": "",
+  "body": "特朗普政府采取措施加强网络威胁报告。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpfy2947601.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b8433b1e6967",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17875001750477281374,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "92e949ebb19f7679",
+  "ts": "2026-12-08T08:20:37+08:00",
+  "title": "美媒：美国AI此前发现的漏洞与椭圆曲线密码学有关",
+  "title_zh": "美媒：美国AI此前发现的漏洞与椭圆曲线密码学有关",
+  "body": "金十数据12月8日讯，据纽约时报报道，知情人士透露，Anthropic于10月利用AI模型发现互联网广泛使用的椭圆曲线密码学（ECC）存在潜在漏洞，OpenAI于11月也基本复现了这一发现。该技术广泛应用于银行交易及通信平台，是全球数字经济的重要安全基础。这一发现引发美国国家安全局(NAS)的担忧，认为AI可能比尚处实验阶段的量子计算机更早对现有加密体系构成实际威胁。这一进展促使政府机构与大型科技公司共同呼吁各类组织加强基础安全系统的防护。",
+  "summary": "Anthropic和OpenAI发现ECC密码学漏洞，引发国家安全担忧。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响金融信息安全，需关注相关行业政策变化。",
+  "cluster_id": "54687ab405db",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12167691446507948641,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "c85cc6f29cddb91a",
   "ts": "2026-12-08T08:20:11+08:00",
   "title": "SkyProduction与阿里联合首发接入全新旗舰视频生成模型HappyWan",
@@ -287,16 +361,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "78ffdf0edd27",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14649093066214210411,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "98bad0c331f61c0b",
@@ -981,17 +1056,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "AI算力需求风险或影响相关产业链。",
   "cluster_id": "0179a919f0e8",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6419004544078966394,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -1134,16 +1210,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 32.0,
+  "score": 34.0,
   "level": "L0",
   "impact": "日元可能走弱，影响出口型A股和期货。",
   "cluster_id": "f189a1031434",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 5030328119635892390,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -1159,17 +1236,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4d357d9c0f76",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2646509555723141421,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=6 burst=4"
  },
  {
   "id": "1d1eaf32f1d291ec",
@@ -502702,81 +502781,5 @@
   "sh": 8666710282175550716,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "7d395295f16ce8f1",
-  "ts": "2026-12-01T14:50:16+08:00",
-  "title": "花旗：维持小米集团-W“买入”评级 目标价33.2港元",
-  "title_zh": "花旗：维持小米集团-W“买入”评级 目标价33.2港元",
-  "body": "花旗发布研报称，小米集团-W(01810)11月电动车交付量超过5万辆，维持“买入”评级，目标价33.2港元。该行指出，SU7及YU7交货期环比维持不变。YU7基础、长续航、Pro、Max及GT版本交货期为4至7周；新款SU7基础及Max版本交货期为4至7周，Pro版本为5至8周，Ultra版本仍仅可于2027年4至5月交付。Skynomad交货期为4至7周，其中Explorer版本有所缩短。9至10月交付量达3.96万辆，1至11月电动车累计交付逾38.67万辆。该行认为，第三季业绩后近端股价已见底，因第四季料受惠于电动车交付量上升而表现较佳。",
-  "summary": "花旗维持小米集团-W“买入”评级，目标价33.2港元，因11月电动车交付量超5万辆。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhi2954740.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "小米集团-W评级提升可能吸引投资者关注。",
-  "cluster_id": "c4f2dd6f5367",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14636318116637971856,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "61af7fab85e34021",
-  "ts": "2026-12-01T14:50:11+08:00",
-  "title": "《低空经济气象标准体系（2026年版）》发布 优先补齐低空飞行观测、预报预警等基础性标准短板",
-  "title_zh": "《低空经济气象标准体系（2026年版）》发布 优先补齐低空飞行观测、预报预警等基础性标准短板",
-  "body": "近日，中国气象局出台《低空经济气象标准体系（2026年版）》（以下简称《标准体系》）。围绕低空飞行全流程气象保障需求搭建系统性标准框架，优先补齐低空观测、预报预警等关键领域的基础性标准短板，为我国低空经济安全规模化运行筑牢气象领域的标准支撑。按照建设目标规划，到2027年，我国将初步建立低空经济气象标准体系，研制发布一批支撑低空飞行安全的关键急需标准，支撑低空飞行气象保障能力的提升；到2030年，低空经济气象标准体系将进一步健全完善，重点领域标准供给能力大幅增强，全面形成标准支撑、引领低空经济气象保障高质量发展的格局。针对无人机在气象业务领域的深度应用，《标准体系》设置了气象监测、人工影响天气、气象应急三大标准分支，重点规范无人机机载气象载荷的作业流程，明确无人机人工影响天气的全链条作业标准，划定无人机气象应急响应的启动条件与运行边界，完善配套保障技术规范，为低空经济气象场景的规模化落地提供坚实的标准化支撑。",
-  "summary": "中国气象局发布《低空经济气象标准体系（2026年版）》，优先补齐低空飞行观测、预报预警等基础性标准。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhi2954633.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "可能推动无人机气象应用相关产业链发展。",
-  "cluster_id": "7a006d0e70ee",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17648043649530962643,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "afddfa1a6c669b4e",
-  "ts": "2026-12-01T14:50:00+08:00",
-  "title": "英国11月Nationwide房价指数月率将于十分钟后公布",
-  "title_zh": "",
-  "body": "英国11月Nationwide房价指数月率将于十分钟后公布。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8ea3f8cfdbd7",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12046903126667124802,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
