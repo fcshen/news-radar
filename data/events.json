@@ -1,5 +1,29 @@
 [
  {
+  "id": "2b22e3322a8d6409",
+  "ts": "2026-12-08T10:33:21+08:00",
+  "title": "南向资金净买入额达20亿港元",
+  "title_zh": "",
+  "body": "南向资金净买入额达20亿港元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktqp6711862.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e9b856d939ed",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14418575513217936616,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "291731c7a1c6c538",
   "ts": "2026-12-08T10:32:15+08:00",
   "title": "中国11月出口年率 23.4%，前值28.70%",
@@ -36,16 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 56.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "或提振半导体、智能制造板块表现",
   "cluster_id": "a9d48a622d0d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7267334584034439077,
-  "reason": "tier=55 ent=1['海关总署'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['海关总署'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -211,16 +237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5caedefe1a57",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 79021743540834349,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "b02802d3a5d363d4",
@@ -235,16 +262,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ea866da843ad",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 15894610918998570770,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -260,18 +288,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2e2a3b33dc78",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14840201373141215397,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=5"
  },
  {
   "id": "56def5d5e12fbbd4",
@@ -286,16 +315,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "AI概念股可能受关注。",
   "cluster_id": "1c4cb839f6e2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7585925006127031171,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -311,16 +341,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "科技板块或受关注。",
   "cluster_id": "a8742114332c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7596175770580047996,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -670,6 +701,31 @@
   "pushed": false,
   "sh": 4614078093592378171,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7864e2b77ee9ce95",
+  "ts": "2026-12-08T10:21:00+08:00",
+  "title": "良法善治｜总书记称道的“政简刑清”",
+  "title_zh": "良法善治｜总书记称道的“政简刑清”",
+  "body": "编者按：习近平法治思想蕴含着马克思主义哲学精华，闪耀着中华优秀传统文化的智慧光芒，是法治领域坚持“两个结合”的重大成果。在阐释“全面依法治国”等思想理念时，习近平总书记常常讲述故事、引用典故。这些故事典故背后的哲思穿越时空，至今仍发人深省。",
+  "summary": "习近平总书记强调习近平法治思想，阐释全面依法治国理念。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744638.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "99195c35536b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 10252827029300391119,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1711,6 +1767,30 @@
   "engine": "primary"
  },
  {
+  "id": "ac9e16af749b10a7",
+  "ts": "2026-12-08T10:05:17+08:00",
+  "title": "为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+  "title_zh": "",
+  "body": "新华社北京12月6日电 题：为时代和人民放歌——习近平文化思想引领我国文艺事业展现新气象",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744668.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8d4e3cc200ce",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 18339339775437418830,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "5b1b7c49d52dbd69",
   "ts": "2026-12-08T10:04:32+08:00",
   "title": "Capcom表示，《鬼武者：剑之道》销量突破200万份",
@@ -1747,17 +1827,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5058647ff78b",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 16358493002298654200,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "03ef3f624c92f80f",
@@ -3664,16 +3745,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "IMAX股价可能受管理层变动影响，需关注公司业绩及市场表现。",
   "cluster_id": "2901a879acd7",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8453475877848890574,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502707,84 +502789,5 @@
   "sh": 12794121503327042578,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "8ebbbbd89da300e8",
-  "ts": "2026-12-01T16:00:53+08:00",
-  "title": "Eisenkot Races to Form Government Before Deadline (Video)",
-  "title_zh": "艾森科特争取在截止日期前组建政府（视频）",
-  "body": "",
-  "summary": "以色列国防部长艾森科特争取在截止日期前组建新政府。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-01/eisenkot-races-to-form-government-before-deadline-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "de90fd409d69",
-  "sources": [
-   "Bloomberg Markets",
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 3487337665925729032,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a2ceaf80337e91e6",
-  "ts": "2026-12-01T16:00:30+08:00",
-  "title": "瑞华技术：拟以4500万-9000万元回购公司股份",
-  "title_zh": "瑞华技术：拟以4500万-9000万元回购公司股份",
-  "body": "瑞华技术公告，拟以4500万-9000万元回购公司股份，回购价格不超过15元/股，本次拟回购股份数量不少于300万股，不超过600万股，占公司目前总股本的比例为3.19%-6.38%。回购股份的用途为实施员工持股计划或者股权激励，回购资金来源为自有资金及中信银行股份有限公司常州分行提供的股票回购专项贷款，其中专项贷款资金不超过回购资金的90%。回购期限为自董事会审议通过本次股份回购方案之日起不超过6个月。",
-  "summary": "瑞华技术拟回购300万股至600万股，资金来源自有及银行贷款。",
-  "url": "https://news.10jqka.com.cn/20261201/c682405413.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "公司回购可能影响股价及市场情绪。",
-  "cluster_id": "e9686b06cb90",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7033260493928990881,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8efc9fd3ee4cff06",
-  "ts": "2026-12-01T16:00:19+08:00",
-  "title": "波兰标普全球11月制造业PMI为50.5（预期为50.3）",
-  "title_zh": "",
-  "body": "波兰标普全球11月制造业PMI为50.5（预期为50.3）。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhi3027480.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9eea0185c3d2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14142366406147846106,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
