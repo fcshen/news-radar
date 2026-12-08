@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "AI芯片相关产业链或受技术进步影响。",
   "cluster_id": "41151444152a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14035724920600168483,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -139,18 +140,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "市场资金面可能有所收紧。",
   "cluster_id": "8263b161a4d1",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12246424426940509254,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -202,6 +204,31 @@
   "sh": 15845639501603160478,
   "reason": "tier=55 ent=1['港交所'] pred=2 conv=0 combo=31 rel=14 sev=8 pct=0 op=N spread=2 burst=4",
   "tries": 1
+ },
+ {
+  "id": "a49497916359ce63",
+  "ts": "2026-12-08T08:46:00+08:00",
+  "title": "东山精密：400G PAM4 EML光芯片目前正处于研发阶段",
+  "title_zh": "东山精密：400G PAM4 EML光芯片目前正处于研发阶段",
+  "body": "【东山精密：400G PAM4 EML光芯片目前正处于研发阶段】东山精密在互动平台表示，公司400GPAM4EML光芯片目前正处于研发阶段，相关工作正有序推进中，该芯片预计可应用于3.2T光模块。",
+  "summary": "东山精密400G PAM4 EML光芯片研发中，预计用于3.2T光模块。",
+  "url": "https://finance.eastmoney.com/a/202612083949604955.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "光芯片研发进展可能影响相关产业链公司股价。",
+  "cluster_id": "916c3bbf6d4c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15002373679142989025,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "74b63cbfe0c28c5a",
@@ -363,17 +390,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "265858552ee1",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13866031943206722282,
-  "reason": "tier=55 ent=2['乌克兰', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=2['乌克兰', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "2de7a3125cc7d4f5",
@@ -586,16 +614,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d2c47ec8cef",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12668501475922698558,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "567cb5e66d32ae0a",
@@ -502750,30 +502779,5 @@
   "pushed": false,
   "sh": 3992040022402511165,
   "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "d9ff1e207ea403a1",
-  "ts": "2026-12-01T15:02:25+08:00",
-  "title": "伊朗革命卫队：轻信美国承诺 穿越海峡就会面临触雷风险",
-  "title_zh": "伊朗革命卫队：轻信美国承诺 穿越海峡就会面临触雷风险",
-  "body": "金十数据12月1日讯，伊朗革命卫队海军公共关系部门表示，根据收到的行动报告，当天凌晨，一艘在穆桑代姆半岛附近海域及霍尔木兹海峡以北航行的违规油轮，在触雷后发生剧烈爆炸。这两艘油轮试图依靠美国军方的空中掩护，从霍尔木兹海峡南部未经授权的航道秘密驶离，但在航行过程中触雷并陷入火海。伊朗革命卫队海军警告称，美国军队在该地区的存在并非为了保障航运安全，而是为了推行其霸权政策、掠夺和攫取利益。油轮所有者和船长应当认识到，美国军方的空中掩护和护航并不能保证船只安全通过霍尔木兹海峡。伊方还警告称，任何轻信美国官员承诺、选择美国和以色列划定的霍尔木兹海峡南部虚假且未经授权航道的船只，都将面临触及该地区水雷的严重风险。霍尔木兹海峡并非仅凭政治承诺和军事力量展示就能忽视其航行风险的水道。",
-  "summary": "伊朗革命卫队称一艘油轮在霍尔木兹海峡触雷爆炸，警告美国护航无法保证安全。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "中东地区地缘政治紧张可能影响能源市场。",
-  "cluster_id": "8435482c46da",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1718272378190144913,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
