@@ -12,16 +12,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 73.2,
+  "score": 75.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "30e6404ae0b5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 3756814951664783692,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "1a1fb6be9194971b",
+  "ts": "2026-12-09T00:05:46+08:00",
+  "title": "Meta Platforms(META.O)：Muse Ember 1.1在12月15日前免费",
+  "title_zh": "Meta Platforms(META.O)：Muse Ember 1.1在12月15日前免费",
+  "body": "Meta Platforms(META.O)：Muse Ember 1.1在12月15日前免费。",
+  "summary": "Meta Platforms推出Muse Ember 1.1版本，12月15日前免费使用。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dddaaf1d7cf3",
+  "sources": [
+   "金十数据"
   ],
   "pushed": false,
-  "sh": 3756814951664783692,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "sh": 9847702198455735058,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "f3e0ec2a8473c22a",
@@ -144,6 +171,31 @@
   "pushed": false,
   "sh": 13892149894623627994,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a4dc517c1483dacd",
+  "ts": "2026-12-09T00:02:59+08:00",
+  "title": "US SEC proposes changes to broker-dealer rules for crypto assets",
+  "title_zh": "美国证监会提议修改加密资产经纪商规则",
+  "body": "",
+  "summary": "美国证监会提议对加密资产经纪商规则进行修改。",
+  "url": "https://www.channelnewsasia.com/business/us-sec-proposes-changes-broker-dealer-rules-crypto-assets-6641451",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "可能影响加密资产相关投资产品监管环境。",
+  "cluster_id": "3cbc107f1896",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 1206335658229962839,
+  "reason": "tier=55 ent=2['SEC', 'sec '] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -981,6 +1033,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
+  "id": "efc5154a1a21c94b",
+  "ts": "2026-12-08T23:59:36+08:00",
+  "title": "柬埔寨第五座“澜湄书屋”在金边启用",
+  "title_zh": "柬埔寨第五座“澜湄书屋”在金边启用",
+  "body": "中新社金边12月8日电 (张堰林 杨强)“澜湄书香”公益活动暨柬埔寨柬中友谊克蒙小学“澜湄书屋”揭牌仪式当地时间8日在金边举行。柬中友好协会主席艾森沃、柬中关系发展学会会长谢莫尼勒、中国对外书刊出版发行中心副总编辑尹杰以及当地师生和各界代表参加活动。",
+  "summary": "柬埔寨金边举行“澜湄书屋”揭牌仪式，柬中友好协会、柬中关系发展学会等参加。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-08/10745218.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c2bc11b8192e",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 7585895803015668580,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ba95407771acabc1",
   "ts": "2026-12-08T23:58:08+08:00",
   "title": "Un magnate en Venezuela quiere convertirse en el petrolero estrella de Trump",
@@ -1814,18 +1891,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "可能影响区域安全合作及地缘政治，需关注相关板块动态。",
   "cluster_id": "88cf31a3ac4d",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 17053021392547227693,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502973,79 +503051,5 @@
   "sh": 12088897282082185763,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "28f931514797f883",
-  "ts": "2026-12-02T07:00:00+08:00",
-  "title": "Resurgent Modi Tightens Grip on Power With Parliament Overhaul",
-  "title_zh": "莫迪议会改革胜利，加强权力",
-  "body": "Indian Prime Minister Narendra Modi scored a decisive parliamentary victory over his rivals on Tuesday, giving him a political boost after months of pressure from student and opposition protests.",
-  "summary": "印度总理莫迪在议会改革中击败对手，获得政治支持。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-01/resurgent-modi-tightens-grip-on-power-with-parliament-overhaul",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8ccad19b4081",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 7344675934081886393,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "25d30eedac908d99",
-  "ts": "2026-12-02T06:59:20+08:00",
-  "title": "Rexford Industrial Realty updates code of conduct with administrative changes",
-  "title_zh": "Rexford Industrial Realty更新行为准则",
-  "body": "",
-  "summary": "Rexford Industrial Realty更新其行为准则，包括行政变更。",
-  "url": "https://www.investing.com/news/sec-filings/rexford-industrial-realty-updates-code-of-conduct-with-administrative-changes-93CH-5059956",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf81239d4d1a",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5292309672740332808,
-  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2cdf8e989733fac5",
-  "ts": "2026-12-02T06:58:54+08:00",
-  "title": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位",
-  "title_zh": "",
-  "body": "英伟达(NVDA.O)：我们与合作伙伴正将5,000亿美元的美国投资转化为美国就业岗位。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f855679144e9",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14270312740608446219,
-  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
