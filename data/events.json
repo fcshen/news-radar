@@ -1,5 +1,54 @@
 [
  {
+  "id": "c8d21aca6515de33",
+  "ts": "2026-12-08T23:15:24+08:00",
+  "title": "据沙特国家通讯社：袭击造成四名工人受伤，其中部分伤势危重",
+  "title_zh": "",
+  "body": "据沙特国家通讯社：袭击造成四名工人受伤，其中部分伤势危重。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7d03ed093d76",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 799216867566563813,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c0dbfc3b641bc8f3",
+  "ts": "2026-12-08T23:15:19+08:00",
+  "title": "经济日报文章表示，资本市场平稳健康运行，亦是做好全年经济工作的重要一环",
+  "title_zh": "经济日报：资本市场平稳健康运行，是全年经济工作重要一环",
+  "body": "当前A股市场有2亿多股票投资者、8亿多基金持有人，这一国情市情在全球独一无二，市场稳不稳，直接关乎千家万户的切身利益，关乎社会预期与发展信心。加之国际金融市场正发生深刻变革，纳斯达克等美股交易所开启每日23小时交易，一场围绕全球资产定价权、金融资源配置权的角逐正在加剧。外部扰动增多、跨境联动变强，资本市场能不能练好内功、提升韧性，是决定其能不能在全球金融格局重塑中赢得主动、更好服务国内经济社会大局的关键。",
+  "summary": "A股市场投资者和基金持有人众多，资本市场稳定关乎社会预期和信心，国际金融市场变革加剧。",
+  "url": "https://wallstreetcn.com/livenews/3212276",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "市场稳定性受关注，可能影响投资者情绪和交易决策。",
+  "cluster_id": "20656d20f6e8",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10731577187994173777,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "82e55bfde6ecd1c2",
   "ts": "2026-12-08T23:14:23+08:00",
   "title": "沙特通讯社：袭击导致天然气设施部分作业暂时中断",
@@ -24,6 +73,31 @@
   "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "440ead008f84d3ca",
+  "ts": "2026-12-08T23:14:13+08:00",
+  "title": "Exclusive: PACS Group CEO on sustaining growth, rebuilding trust and scaling up",
+  "title_zh": "独家：PACS集团CEO谈持续增长、重建信任和扩大规模",
+  "body": "",
+  "summary": "PACS集团CEO讨论公司增长策略和信任重建。",
+  "url": "https://www.investing.com/news/stock-market-news/exclusive-pacs-group-ceo-on-sustaining-growth-rebuilding-trust-and-scaling-up-5074123",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关公司股价及行业信心。",
+  "cluster_id": "69c3c60f927a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 866131427486886057,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "981535f46811732e",
   "ts": "2026-12-08T23:13:51+08:00",
   "title": "沙特通讯社援引能源部消息人士称，哈米斯穆沙伊特一处天然气设施遭袭起火，火势已被控制",
@@ -36,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1f4d0af51e56",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15154161341226411296,
-  "reason": "tier=55 ent=1['沙特'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['沙特'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "8c93954b4eacac01",
@@ -95,6 +170,31 @@
   "pushed": false,
   "sh": 10521629595685933569,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "ca2c1c9602b132c9",
+  "ts": "2026-12-08T23:10:04+08:00",
+  "title": "Morocco stocks higher at close of trade; Moroccan All Shares up 0.17%",
+  "title_zh": "摩洛哥股市收盘上涨；摩洛哥全股指数上涨0.17%",
+  "body": "",
+  "summary": "摩洛哥股市收盘时上涨，全股指数上涨0.17%",
+  "url": "https://www.investing.com/news/stock-market-news/morocco-stocks-higher-at-close-of-trade-moroccan-all-shares-up-017-5074119",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b3f6531b728a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7056519438454294042,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5b2a5e1664b711ab",
@@ -197,6 +297,31 @@
   "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "207136f12972643e",
+  "ts": "2026-12-08T23:08:31+08:00",
+  "title": "Eco Wave Power gets LOI for 329 MW wave energy project in Micronesia",
+  "title_zh": "Eco Wave Power获密克罗尼西亚329兆瓦波浪能项目意向书",
+  "body": "",
+  "summary": "Eco Wave Power获得密克罗尼西亚329兆瓦波浪能项目意向书",
+  "url": "https://www.investing.com/news/company-news/eco-wave-power-gets-loi-for-329-mw-wave-energy-project-in-micronesia-93CH-5074117",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响新能源板块及相关设备供应商",
+  "cluster_id": "ac570bf6327c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 504358767349378965,
+  "reason": "tier=55 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1e449f4becb40d44",
   "ts": "2026-12-08T23:07:57+08:00",
   "title": "贝森特：伊朗经济或在一年内萎缩25% 破产进程正在加速",
@@ -221,6 +346,31 @@
   "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=12 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "028f62654dc74902",
+  "ts": "2026-12-08T23:06:23+08:00",
+  "title": "Up to 200 platforms face UK under-16 social media ban, unless they remove addictive features",
+  "title_zh": "英国拟禁止200平台向16岁以下用户提供服务",
+  "body": "",
+  "summary": "英国计划禁止200个社交媒体平台向16岁以下用户提供服务，除非移除成瘾性功能。",
+  "url": "https://www.investing.com/news/stock-market-news/british-under16-social-media-ban-could-cover-200-platforms-but-offers-way-round-5073219",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1083c5e42d14",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 505293904756025724,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "61a6df5bf53b4eba",
@@ -502928,154 +503078,5 @@
   "pushed": false,
   "sh": 11977260680432139852,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "65fd7f837a22a73b",
-  "ts": "2026-12-02T05:37:07+08:00",
-  "title": "Chenghe Acquisition III appoints Yayuan Li as independent director",
-  "title_zh": "成和收购III任命李亚媛为独立董事",
-  "body": "",
-  "summary": "成和收购III任命李亚媛为独立董事。",
-  "url": "https://www.investing.com/news/sec-filings/chenghe-acquisition-iii-appoints-yayuan-li-as-independent-director-93CH-5059738",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "61454a5cfcc6",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8312574259555346996,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f51de5c743041597",
-  "ts": "2026-12-02T05:37:05+08:00",
-  "title": "Puck Buys Tina Brown’s Fresh Hell Newsletter",
-  "title_zh": "Puck 收购 Tina Brown 的 Fresh Hell Newsletter",
-  "body": "The former Vanity Fair editor sold her two-year-old newsletter to the media company for an undisclosed sum. “It was enough to get my attention,” she said in an interview.",
-  "summary": "前《Vanity Fair》编辑将其创办两年的时事通讯出售给媒体公司。",
-  "url": "https://www.nytimes.com/2026/12/01/business/media/puck-tina-brown-fresh-hell-newsletter.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9da389edec2d",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 7062146179841488433,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "cb16b3c212e8d6d3",
-  "ts": "2026-12-02T05:36:54+08:00",
-  "title": "穆迪：埃塞俄比亚自2023年违约以来信用基本面有所增强，并具备进一步改善的潜力",
-  "title_zh": "",
-  "body": "穆迪：埃塞俄比亚自2023年违约以来信用基本面有所增强，并具备进一步改善的潜力。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b7712fe8d784",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17515149349406060234,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ca82c77e94af267b",
-  "ts": "2026-12-02T05:36:35+08:00",
-  "title": "BRC Group files pro forma data ahead of Sangoma merger vote",
-  "title_zh": "BRC集团提交合并前数据，待Sangoma投票",
-  "body": "",
-  "summary": "BRC集团提交合并前财务数据，为Sangoma合并投票做准备。",
-  "url": "https://www.investing.com/news/company-news/brc-group-files-pro-forma-data-ahead-of-sangoma-merger-vote-93CH-5059736",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "94ba7f42f70d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10321653841458220992,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "34ce948e6a1817bb",
-  "ts": "2026-12-02T05:36:35+08:00",
-  "title": "Conagra Brands to split into three units in 2027 restructure",
-  "title_zh": "康尼格拉品牌将于2027年拆分为三个部门进行重组",
-  "body": "",
-  "summary": "康尼格拉品牌计划于2027年拆分为三个独立部门。",
-  "url": "https://www.investing.com/news/company-news/conagra-brands-to-split-into-three-units-in-2027-restructure-93CH-5059735",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4b643c0ed5db",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12966634098930106404,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5bf82465b78589bc",
-  "ts": "2026-12-02T05:36:31+08:00",
-  "title": "Collegium Pharmaceutical plans $200M convertible notes offering",
-  "title_zh": "Collegium Pharmaceutical 计划发行2亿美元可转换债券",
-  "body": "",
-  "summary": "Collegium Pharmaceutical计划发行价值2亿美元的可转换债券。",
-  "url": "https://www.investing.com/news/company-news/collegium-pharmaceutical-plans-200m-convertible-notes-offering-93CH-5059734",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关医药股表现",
-  "cluster_id": "9b8a21c913af",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8023924704175151337,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
