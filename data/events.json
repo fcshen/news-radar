@@ -1,5 +1,30 @@
 [
  {
+  "id": "95d364ab603239d6",
+  "ts": "2026-12-09T01:07:55+08:00",
+  "title": "国际铜夜盘收跌0.57%，沪铜收跌0.44%，沪铝收涨0.22%，沪锌收跌0.55%，沪铅收涨0.06%，沪镍收跌0.8",
+  "title_zh": "国际铜夜盘收跌0.57%，沪铜收跌0.44%，沪铝收涨0.22%，沪锌收跌0.55%，沪铅收涨0.06%，沪镍收跌0.8",
+  "body": "2%，沪锡收涨0.62%。 氧化铝夜盘收涨0.08%，铝合金收跌0.28%。 不锈钢夜盘收跌0.73%。",
+  "summary": "国际及国内有色金属期货价格多数下跌，沪铝上涨。",
+  "url": "https://wallstreetcn.com/livenews/3212313",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "有色金属期货价格波动可能影响相关股票及ETF表现。",
+  "cluster_id": "08b167bf6196",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14973730442660110823,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c8d0f570f6ff449f",
   "ts": "2026-12-09T01:07:33+08:00",
   "title": "大众汽车计划立即实施遣散方案",
@@ -36,16 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "5eba40350b64",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17176324545399011228,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "9fed49aad56212b7",
@@ -134,18 +161,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fd0f6a9ec205",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16620515414362121786,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "9a1131ef726cd1f9",
@@ -493,6 +521,31 @@
   "pushed": false,
   "sh": 1848041495174850133,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4033c2d4ddabe887",
+  "ts": "2026-12-09T00:53:48+08:00",
+  "title": "Refiners Push Back on E15 as Legislation Hits Pivotal Moment",
+  "title_zh": "炼油商反对扩大玉米乙醇销售立法",
+  "body": "Oil refiners are aggressively pushing back on a last-minute attempt to pass legislation that would expand sales of corn ethanol, threatening another blow for American farmers seeking new markets for their crops.",
+  "summary": "炼油商反对玉米乙醇销售扩大立法，威胁美国农民寻求新市场。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/refiners-push-back-on-e15-as-legislation-hits-pivotal-moment",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "玉米乙醇政策变动可能影响相关产业链。",
+  "cluster_id": "ec34597312b5",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7003775838479726269,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502985,56 +503038,6 @@
   "pushed": false,
   "sh": 45828014455015249,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ebb383af1b53e5a6",
-  "ts": "2026-12-02T07:38:56+08:00",
-  "title": "大宗商品迎超跌修复 不同品种后市走势或分化",
-  "title_zh": "大宗商品迎超跌修复 不同品种后市走势或分化",
-  "body": "近期，大宗商品市场回暖，此前集中抛售的阴霾有所消散。从龙头商品表现来看，国际金价一度重返3700美元/盎司上方，银价一度逼近45美元/盎司，伦敦金属交易所（LME）三个月期铜、布伦特原油期货价格也双双自低位显著反弹。业内人士表示，前期超跌后的空头回补、AI交易恐慌情绪缓解、美联储加息预期已被市场充分计价等因素共同推动了本轮大宗商品行情回暖。不过，价格回升并不意味着上涨趋势就此确立，当前市场运行逻辑尚未发生实质性转变。随着市场情绪及仓位修复逐步完成，后市龙头商品或呈现结构性分化走势。（中国证券报）",
-  "summary": "大宗商品市场回暖，金价、银价、铜价、原油期货价格反弹。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "大宗商品价格波动可能影响相关行业股票及期货品种表现。",
-  "cluster_id": "4cba134791c0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14993544706443317091,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "c89806d1d71002c0",
-  "ts": "2026-12-02T07:38:40+08:00",
-  "title": "俄罗斯向缅甸交付T90S主战坦克",
-  "title_zh": "俄罗斯向缅甸交付T90S主战坦克",
-  "body": "据路透社11月30日报道，俄罗斯国防部电视频道“星星”（Zvezda）在一则电视报道中表示，俄罗斯T-90S主战坦克已依据一项出口协议运抵缅甸。据生产商称，这些坦克是基于俄乌冲突中汲取的经验教训建造的。 生产这些坦克的俄罗斯国防装备制造公司乌拉尔车辆厂也证实了已交付这些坦克。该新闻报道中拍摄并展示了运抵缅甸的T-90S坦克、正在进行训练的缅甸坦克部队成员，以及用于维修保养装甲车辆所需的机械设备。 另据缅甸中文网报道，缅甸军方维修部队的一名代表表示，这些坦克配备了热成像瞄准镜、射击控制系统以及具有爆炸反应和装甲防护功能的Kontakt-5装甲层。关于交付的坦克数量、合同金额以及最终交付时间表，则未予透露。",
-  "summary": "俄罗斯T-90S主战坦克已运抵缅甸，配备热成像瞄准镜等设备。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkasuir2687340.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "76e6f9dd8dec",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 700490098674357100,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
