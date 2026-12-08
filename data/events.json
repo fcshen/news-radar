@@ -1,5 +1,79 @@
 [
  {
+  "id": "5d074bcb6a39497b",
+  "ts": "2026-12-08T22:47:56+08:00",
+  "title": "美国放开退休资金配置另类资产门槛 有望为私募带来增量资金",
+  "title_zh": "美国放开退休资金配置另类资产门槛 有望为私募带来增量资金",
+  "body": "特朗普政府公布最终规则，方便美国退休人员配置高成本非流动资产。 美国劳工部周二出台该规则，降低退休计划配置另类资产所面临的法律风险。 规模达20万亿美元的私募资本行业巨头多年来持续游说华盛顿，希望降低退休计划投资私募资产的门槛，使其不必担心因可能违反受托人信义义务而遭到起诉。 正当许多大型机构投资者缩减私募股权策略持仓之际，该行业认为，这类退休计划能够为旗下基金带来数万亿美元增量资金。 不少私募资本机构及其创始人是特朗普政府的支持者，多年来，特朗普政府一直推动劳工部出台指引，提高针对配置私募资产储蓄计划的诉讼难度。",
+  "summary": "美国劳工部出台规则，降低退休计划投资另类资产的法律风险。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "私募资金流入可能增加，影响相关资产价格。",
+  "cluster_id": "ec98d54dc614",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7301051397167423958,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2c0ebe6d178e1db3",
+  "ts": "2026-12-08T22:47:01+08:00",
+  "title": "圭亚那能源部长：到2030年，我国黄金产量将翻一番",
+  "title_zh": "",
+  "body": "圭亚那能源部长：到2030年，我国黄金产量将翻一番。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9252fed54604",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15926021717102474665,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f36b1d8930713031",
+  "ts": "2026-12-08T22:46:32+08:00",
+  "title": "US sanctions shipping network it says transported oil for Iran",
+  "title_zh": "美国制裁运输伊朗石油的航运网络",
+  "body": "WASHINGTON, Dec 8 (Reuters) - The United States issued sanctions on Tuesday targeting a shipping network that has transported millions of dollars worth of oil for Iran, the Treasury Department said in a statement.The network of front companies and shipping facilitators is linked to Viktor Baranskyi, a former Ukrainian local government official turned Russian national, who arranged shipments involving vessels linked to Iran's Islamic Revolutionary Guard Corps and the IRGC-Quds Force, the department said.",
+  "summary": "美国对运输伊朗石油的航运网络实施制裁，涉及前乌克兰官员Viktor Baranskyi。",
+  "url": "https://www.al-monitor.com/originals/2026/12/us-sanctions-shipping-network-it-says-transported-oil-iran",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "可能影响中东地区石油供应，需关注相关能源股动态。",
+  "cluster_id": "0260c937b2ca",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 371011791637473939,
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ff90684ba624fc8b",
   "ts": "2026-12-08T22:45:08+08:00",
   "title": "富国银行加码独立顾问业务 财富管理平台拓展新客群",
@@ -8936,16 +9010,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 77.0,
+  "score": 79.0,
   "level": "L2",
   "impact": "关注科技股表现，可能影响相关ETF及期货交易。",
   "cluster_id": "2d56d22394e0",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Financial Times"
   ],
   "pushed": true,
   "sh": 4659753909597035637,
-  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -503001,80 +503076,5 @@
   "sh": 2036036828667426508,
   "reason": "tier=55 ent=2['israel', 'nato'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "3b8d2d650cbac0cd",
-  "ts": "2026-12-02T05:05:38+08:00",
-  "title": "Marvell Technology预计第四季度净营收约为39亿美元，高于市场预期的37.5亿美元",
-  "title_zh": "Marvell Technology预计第四季度净营收约为39亿美元，高于市场预期的37.5亿美元",
-  "body": "Marvell Technology预计第四季度净营收约为39亿美元，高于市场预期的37.5亿美元。",
-  "summary": "Marvell Technology预计第四季度净营收39亿美元，超市场预期。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkaspzq7133012.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "半导体行业相关ETF可能受益。",
-  "cluster_id": "8b92cd78a971",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11602301747896580216,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3e1fb01fbab21f9a",
-  "ts": "2026-12-02T05:03:58+08:00",
-  "title": "周二（12月1日），彭博电动汽车价格回报指数涨0.33%，报2747.88点，北京时间09:30曾跳水至2725.47点",
-  "title_zh": "",
-  "body": "刷新日低。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3208926",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7204f0cb5ca0",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2498583960059070225,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "4e83926ff1f1ef9d",
-  "ts": "2026-12-02T05:02:00+08:00",
-  "title": "Anthropic股价收涨4%，连续第四个交易日上涨",
-  "title_zh": "",
-  "body": "Anthropic股价收涨4%，连续第四个交易日上涨。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "36209c769d7b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3786668121887581720,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=1"
  }
 ]
