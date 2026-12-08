@@ -1,5 +1,54 @@
 [
  {
+  "id": "8bcb48697ebd8ff6",
+  "ts": "2026-12-08T23:18:11+08:00",
+  "title": "乌克兰电力公司DTEK表示，俄罗斯发动袭击后，乌克兰第聂伯罗市及周边部分地区断电",
+  "title_zh": "",
+  "body": "乌克兰电力公司DTEK表示，俄罗斯发动袭击后，乌克兰第聂伯罗市及周边部分地区断电。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmuzz6691924.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c75fec9fd8b4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14209893167031619686,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "12d026c29afaa8cf",
+  "ts": "2026-12-08T23:16:28+08:00",
+  "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+  "title_zh": "政府修复隔热层项目进展缓慢",
+  "body": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+  "summary": "政府去年启动修复项目，至今仅完成227处房产修复。",
+  "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2c41babbfa24",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 5878547628098068496,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c8d21aca6515de33",
   "ts": "2026-12-08T23:15:24+08:00",
   "title": "据沙特国家通讯社：袭击造成四名工人受伤，其中部分伤势危重",
@@ -159,17 +208,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "13a148c072a7",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10521629595685933569,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "ca2c1c9602b132c9",
@@ -409,16 +459,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6f1fba0df888",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11491946309149172328,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7038fb13a9c462b8",
@@ -12054,17 +12105,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "518d80de6dba",
   "sources": [
    "金十数据",
-   "中新网时政"
+   "中新网时政",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3010504480721506273,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "c6cb428ce1646f01",
@@ -503029,54 +503081,5 @@
   "sh": 13348057398518829411,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "f85c2b92c2282adb",
-  "ts": "2026-12-02T05:37:54+08:00",
-  "title": "APi Group at UBS conference: recurring work drives growth plan",
-  "title_zh": "APi Group 在 UBS 会议：重复性工作推动增长计划",
-  "body": "",
-  "summary": "APi Group 在 UBS 会议强调重复性工作对增长计划的重要性。",
-  "url": "https://www.investing.com/news/transcripts/api-group-at-ubs-conference-recurring-work-drives-growth-plan-93CH-5059739",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关行业公司业绩预期。",
-  "cluster_id": "79c726f97a67",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1089027817710636193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "62d0345b5dfa83f0",
-  "ts": "2026-12-02T05:37:19+08:00",
-  "title": "穆迪：将埃塞俄比亚评级纳入复审名单，原因是该国政府宣布针对其唯一一笔欧洲债券推出置换方案",
-  "title_zh": "",
-  "body": "穆迪：将埃塞俄比亚评级纳入复审名单，原因是该国政府宣布针对其唯一一笔欧洲债券推出置换方案。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkaspzq7147845.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "775d6249270e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11977260680432139852,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
