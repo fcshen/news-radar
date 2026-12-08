@@ -1,5 +1,30 @@
 [
  {
+  "id": "3865b5700844cc1b",
+  "ts": "2026-12-09T00:21:32+08:00",
+  "title": "交易员不再充分计入欧洲央行在 2027 年底前加息 50 个基点的预期",
+  "title_zh": "",
+  "body": "交易员不再充分计入欧洲央行在 2027 年底前加息 50 个基点的预期。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "58d3719f97cf",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 9275675139472668086,
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "5a6617e9e7dda6dd",
   "ts": "2026-12-09T00:19:39+08:00",
   "title": "UK-based M&G eyes pension buyouts in Japan with partner Daiichi Life: CEO",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 2528163303650523570,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "700595fc5691eaba",
+  "ts": "2026-12-09T00:18:00+08:00",
+  "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+  "title_zh": "美光科技计划历史性股票回购，分析师称无人相信",
+  "body": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+  "summary": "美光科技分析师Ben Reitzes认为，美光可能在未来两年内实现更高的估值，股价可能上涨80%。",
+  "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "美光科技股价波动可能影响相关ETF和期货产品表现。",
+  "cluster_id": "e4442204e506",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 342556766875812036,
+  "reason": "tier=80 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -72,6 +122,31 @@
   "pushed": false,
   "sh": 14246269062612281478,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ecc4d023744fe457",
+  "ts": "2026-12-09T00:17:19+08:00",
+  "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+  "title_zh": "比特币持有人面临1770亿美元账面亏损，历史最大",
+  "body": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt.",
+  "summary": "比特币交易价格连续两次跌破200周指数移动平均线，账面亏损创历史新高。",
+  "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "a1861aa30fc4",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 1860320130074347202,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "bab7c3ff52d62e3b",
@@ -370,6 +445,31 @@
   "pushed": false,
   "sh": 12585521509485417445,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "50317a05c7537d24",
+  "ts": "2026-12-09T00:09:01+08:00",
+  "title": "Polygon’s UK Units Enter Insolvency After Split From Core Group",
+  "title_zh": "Polygon UK业务分拆后申请破产",
+  "body": "Polygon AB’s UK business has filed for insolvency after being separated from the wider group as it came under growing financial pressure.",
+  "summary": "Polygon AB英国子公司因财务压力申请破产。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-08/polygon-s-uk-units-enter-insolvency-after-split-from-core-group",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e1c3b891a5e2",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16396202921409509636,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1723,16 +1823,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5236e2595a9f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6898480703897423128,
-  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "374324bb6d2cc19a",
@@ -502934,115 +503035,6 @@
   "pushed": false,
   "sh": 7569673956593555475,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "5b4ba3d76c7a11bd",
-  "ts": "2026-12-02T07:10:58+08:00",
-  "title": "John Wayne’s name to be stripped from California airport over star’s racist comments",
-  "title_zh": "加州机场更名：约翰·韦恩机场因演员种族主义言论被改称",
-  "body": "Officials in California voted on Tuesday to rename John Wayne Airport after a furore over the late actor’s “white supremacist, anti-LGBT and anti-indigenous” views. After an impassioned debate that attracted thousands of public comments, supervisors in Orange County, south of Los Angeles, decided to strip the film star’s name from the hub, rebranding it simply “Orange County Airport”. Supervisor Vincente Sarimento, one of three members of the five-person board to support the name change, said...",
-  "summary": "加州官员投票决定将约翰·韦恩机场更名为橙县机场，因演员韦恩的种族主义言论引发争议。",
-  "url": "https://www.scmp.com/news/world/united-states-canada/article/3376495/john-waynes-name-be-stripped-california-airport-over-stars-racist-comments",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "06b9cd1cf810",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 277482292560054273,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "78bf23f0669ea2ba",
-  "ts": "2026-12-02T07:10:06+08:00",
-  "title": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括： 1、王沪宁会见台企联第七届会员代表大会代表 2、国家广播电视总",
-  "title_zh": "《人民日报》财经内容：王沪宁会见台企联代表等",
-  "body": "局 推进微短剧专项治理 3、《食品委托生产监督管理办法》施行 坚决杜绝食品“贴牌代工”出事就“甩锅”（政策解读·问答） 4、全国台企联召开会员代表大会 选举产生第七届理监事会 5、“走出去”，从规模增长到高质量出海（经济时评） 6、第四次全国农业普查现场登记将启动 7、国土空间规划“一张图”建设取得阶段性成效 目前30个省份接入国家主库 8、谋开放 促联通 共发展（亚太合作启新程） 9、扩大研发投入 深化对华合作 泰国挖掘人工智能增长潜力 10、供需两端出现新变化，是挑战也是契机（每周经济评论） 11、杭州市算力资源调度服务平台帮助中小企业“解渴” 算力超市，让用户省钱又省心（产经视野）。",
-  "summary": "人民日报报道王沪宁会见台企联代表，国家广播电视总局推进微短剧治理，食品委托生产管理办法施行等。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "台企联动态可能影响相关企业投资；微短剧治理或影响影视行业；食品生产管理办法可能影响相关上市公司。",
-  "cluster_id": "809a2dbe454b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14744457291758317473,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "5caf084673f9aeb1",
-  "ts": "2026-12-02T07:10:02+08:00",
-  "title": "Berkshire Hathaway says Warren Buffett has passed away at 96",
-  "title_zh": "Berkshire Hathaway：沃伦·巴菲特逝世，享年96岁",
-  "body": "",
-  "summary": "巴菲特逝世，享年96岁。",
-  "url": "https://www.channelnewsasia.com/world/berkshire-hathaway-warren-buffett-dies-aged-96-6597606",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.1,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "0619151f1573",
-  "sources": [
-   "CNA Business",
-   "Al Jazeera",
-   "MarketWatch",
-   "NYT Business",
-   "Cointelegraph",
-   "Financial Times",
-   "Bloomberg Markets",
-   "Investing.com",
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 9245244753083714267,
-  "reason": "tier=55 ent=1['berkshire'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=10 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "fbf53b9b8e2e36bc",
-  "ts": "2026-12-02T07:09:56+08:00",
-  "title": "伯克希尔将在下届股东大会上缅怀巴菲特",
-  "title_zh": "伯克希尔将在下届股东大会上缅怀巴菲特",
-  "body": "伯克希尔董事长、巴菲特之子霍华德·巴菲特表示，除了家人和朋友，父亲最在乎的就是伯克希尔，也非常关心公司在他身后能否继续兴旺发展，“正如父亲今年9月卸任董事长时所说，公司已经交到了可靠的人手中”。伯克希尔和巴菲特家族将在下一届股东大会上缅怀巴菲特的一生。",
-  "summary": "伯克希尔将在下届股东大会上缅怀巴菲特，霍华德·巴菲特表示公司已交到可靠人手中。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能影响伯克希尔股价及投资策略。",
-  "cluster_id": "53814b2b5269",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4944081534024189389,
-  "reason": "tier=55 ent=1['伯克希尔'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  }
 ]
