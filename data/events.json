@@ -320,6 +320,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
+  "id": "e8fd298365c01c8f",
+  "ts": "2026-12-08T22:05:31+08:00",
+  "title": "迈威尔推出800G和1.6T有源电缆产品线 最远传输距离可达12米",
+  "title_zh": "迈威尔推出800G和1.6T有源电缆产品线 最远传输距离可达12米",
+  "body": "【迈威尔推出800G和1.6T有源电缆产品线 最远传输距离可达12米】迈威尔（Marvell）宣布推出有源电气电缆（AEC）产品线，结合Alaska A系列AEC数字信号处理器（DSP）及固件，并与安费诺、Infraeo和莫仕合作开展电缆设计和制造。该产品线支持800G和1.6T传输，启用可选主动链路延伸功能后，传输距离分别最高可达12米和9米，较基础配置提升最高50%。",
+  "summary": "迈威尔推出800G和1.6T有源电缆产品线，传输距离最高12米。",
+  "url": "https://finance.eastmoney.com/a/202612083950375383.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "通信设备相关股票可能受影响。",
+  "cluster_id": "1147cea8bd79",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11558683367129591113,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ee77a8e3c622480f",
   "ts": "2026-12-08T22:05:01+08:00",
   "title": "英国明年5月起实施未成年人社交媒体禁令",
@@ -1402,17 +1427,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 32.5,
+  "score": 34.2,
   "level": "L0",
   "impact": "工业软件行业相关ETF或个股可能受益。",
   "cluster_id": "a05d198083b0",
   "sources": [
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15546694301911154504,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -10974,16 +11000,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "szse",
-  "score": 54.6,
+  "score": 56.6,
   "level": "L1",
   "impact": "",
   "cluster_id": "de5494c09603",
   "sources": [
-   "深交所公告"
+   "深交所公告",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3538097740923101996,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "dab80da6c0ae1f48",
@@ -503070,31 +503097,6 @@
   "pushed": false,
   "sh": 15181153104120513160,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d685f0b6f7fa9c14",
-  "ts": "2026-12-02T03:50:34+08:00",
-  "title": "BlackRock revives positive outlook on US stocks following tech sell-off",
-  "title_zh": "BlackRock：科技股抛售后重拾美国股市乐观态度",
-  "body": "World’s biggest investment group downgraded its view in October but now thinks broader adoption of AI has boosted appeal",
-  "summary": "全球最大投资集团BlackRock在10月下调了对美国股市的看法，但现认为AI的更广泛采用提升了吸引力。",
-  "url": "https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能提振对科技股的信心，影响相关ETF表现。",
-  "cluster_id": "c27bb59f4a91",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 649563123202247792,
-  "reason": "tier=80 ent=1['blackrock'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
