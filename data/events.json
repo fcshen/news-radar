@@ -1,5 +1,29 @@
 [
  {
+  "id": "3d66061ea0fd42de",
+  "ts": "2026-12-08T08:23:08+08:00",
+  "title": "五角大楼据悉已准备一份应急备忘录，并提交国防部高级官员审阅",
+  "title_zh": "",
+  "body": "若政府停摆，备忘录将立即签署生效，暂停对乌军事、情报及后勤支持，并从欧洲撤军。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237061",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0b55d83a87df",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10851522631285044630,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "8b1442ef964f8c74",
   "ts": "2026-12-08T08:21:24+08:00",
   "title": "芯原推出AIVP9000 AI视频处理解决方案",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b8433b1e6967",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17875001750477281374,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "92e949ebb19f7679",
@@ -121,6 +146,31 @@
   "pushed": false,
   "sh": 13071944958911307080,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "2f993993e66c1d45",
+  "ts": "2026-12-08T08:18:00+08:00",
+  "title": "闪迪：CEO兼董事长David Goeckeler减持2.11万股，税务代扣套现约213.14万美元",
+  "title_zh": "闪迪：CEO兼董事长David Goeckeler减持2.11万股，税务代扣套现约213.14万美元",
+  "body": "【闪迪：CEO兼董事长David Goeckeler减持2.11万股，税务代扣套现约213.14万美元】闪迪（SandiskCorp.，纳斯达克：SNDK）首席执行官兼董事长DavidGoeckeler提交Form4持股变动声明。12月3日，DavidGoeckeler通过1笔交易合计减持21078股普通股，成交价格101.12美元，套现约213.14万美元。减持后，DavidGoeckeler直接持有公司普通股3021025股。本次减持为满足与限制性股票单位归属及结算相关的税务代扣需求，采用“卖出以覆盖”方式，并非申报人主动交易。",
+  "summary": "闪迪CEO David Goeckeler减持2.11万股，成交价101.12美元。",
+  "url": "https://finance.eastmoney.com/a/202612083949596588.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fc46655bed12",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 505216109944278858,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -286,16 +336,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "27f416c484ef",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2522386132402581635,
-  "reason": "tier=55 ent=1['巴拿马运河'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['巴拿马运河'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502728,57 +502779,6 @@
   ],
   "pushed": false,
   "sh": 11441820248446114584,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5d71f8e32e5264db",
-  "ts": "2026-12-01T14:50:49+08:00",
-  "title": "赛普拉斯半导体表示，其系统疑似遭到黑客攻击",
-  "title_zh": "",
-  "body": "赛普拉斯半导体表示，其系统疑似遭到黑客攻击。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe7468631.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9e8d2deb2a7f",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11850634509378153069,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=4 burst=5"
- },
- {
-  "id": "167804b106fbb1a7",
-  "ts": "2026-12-01T14:50:39+08:00",
-  "title": "青海向6个对口援青省市输送清洁电能突破600亿千瓦时",
-  "title_zh": "青海向6个对口援青省市输送清洁电能突破600亿千瓦时",
-  "body": "记者12月1日从国网青海省电力公司获悉，自2010年对口援青机制启动以来，青海16年间累计向北京、天津、上海、江苏、浙江、山东6个对口援青省市输送清洁电能突破600亿千瓦时，达603.56亿千瓦时，对口援青在电力能源领域走出一条区域协作新路径。（新华社）",
-  "summary": "青海自2010年以来向6省市输送清洁电能超600亿千瓦时。",
-  "url": "https://finance.sina.cn/7x24/2026-12-01/detail-inkarhhe7468541.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "清洁能源输送增加，或影响相关电力设备、新能源板块。",
-  "cluster_id": "e1f342568f07",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8666710282175550716,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
