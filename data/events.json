@@ -1,5 +1,55 @@
 [
  {
+  "id": "2278f8b7b5eae9e1",
+  "ts": "2026-12-09T21:36:44+08:00",
+  "title": "同程旅行：重续持续关连交易协议并订立腾讯旅游资源销售框架协议",
+  "title_zh": "同程旅行：重续持续关连交易协议并订立腾讯旅游资源销售框架协议",
+  "body": "同程旅行公告，公司于2026年12月9日订立2026年重续框架协议及2026年腾讯旅游资源销售框架协议。重续协议包括腾讯技术支援、腾讯支付服务、Trip.com旅游资源销售及供应框架协议；除腾讯技术支援框架协议期限为2027年1月1日至2027年7月31日外，其余协议期限均为2027年1月1日至2029年12月31日。各协议须经相关权威个体批准后方可生效。腾讯计算机将于2027年1月1日至2029年12月31日期间向本集团提供平台服务以销售主要旅游资源。公司将于2026年12月24日至12月30日（包括首尾两日）暂停办理股份过户登记手续。",
+  "summary": "同程旅行与腾讯续签框架协议，包括技术支援、支付服务及旅游资源销售。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "腾讯合作可能影响同程旅行业绩预期",
+  "cluster_id": "1bc63f708bd9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5378463947864416583,
+  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d300b3b8abc56c42",
+  "ts": "2026-12-09T21:35:12+08:00",
+  "title": "谷歌论文：量子计算攻击或威胁无人机及车联网安全",
+  "title_zh": "谷歌论文：量子计算攻击或威胁无人机及车联网安全",
+  "body": "谷歌量子人工智能团队最新论文指出，量子计算攻击可能影响物联网安全，尤其是车联网（V2X）、航空器联网（A2X）等安全关键通信场景。研究以无人机远程身份识别协议为例，指出量子计算可能破解相关加密身份认证机制，干扰实时安全通信。",
+  "summary": "谷歌论文指出量子计算可能破解无人机及车联网安全认证机制。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0083663.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "量子计算技术发展或影响信息安全板块。",
+  "cluster_id": "d97e46c25922",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12122975206671085127,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "57992cb01aa258f4",
   "ts": "2026-12-09T21:34:13+08:00",
   "title": "欧盟委员会：委员会通过了“多元化欧盟”一揽子计划，旨在通过多元化供应链、减少战略行业依赖并配备必要应对工具，全面强化欧盟",
@@ -36,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8e2d67e79905",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2178553399802721903,
-  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f34cbc15084cd3ae",
@@ -280,16 +331,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "0d003909b729",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2021631305533657370,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "693e3e8ce622fa7b",
@@ -339,6 +391,31 @@
   "pushed": false,
   "sh": 397800026684405851,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7a4e45ecba4cadda",
+  "ts": "2026-12-09T21:30:00+08:00",
+  "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+  "title_zh": "比特币升级至后量子后人工智能：能否及时完成？",
+  "body": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+  "summary": "比特币升级至后量子后人工智能技术可行，但达成软分叉共识困难。",
+  "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7c264e95e88d",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 793911207314931719,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -4733,17 +4810,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "航天产业链相关公司可能受益",
   "cluster_id": "fbf0751d9864",
   "sources": [
    "东方财富7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7369657537044561137,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502896,81 +502974,6 @@
   "pushed": false,
   "sh": 7773255036247399536,
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ba4ddd20370cb37a",
-  "ts": "2026-12-03T00:55:08+08:00",
-  "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
-  "title_zh": "Business Insider 将裁员约25%：AI颠覆网络流量",
-  "body": "",
-  "summary": "Business Insider 计划裁员约25%，因AI影响网络流量。",
-  "url": "https://www.investing.com/news/stock-market-news/business-insider-to-cut-25-of-staff-as-ai-reshapes-web-traffic-5061749",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "媒体行业裁员可能影响相关股票表现。",
-  "cluster_id": "48052866d750",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 681699848306396176,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3fdda6a566735467",
-  "ts": "2026-12-03T00:54:53+08:00",
-  "title": "Macy’s shares fall despite forecast boost as cash-strapped holiday shoppers retreat",
-  "title_zh": "Macy's 股价下跌 尽管预期提升但假日购物者减少",
-  "body": "",
-  "summary": "Macy's 股价下跌，尽管预期提升，因假日购物者减少。",
-  "url": "https://www.investing.com/news/stock-market-news/macys-raises-annual-comparable-sales-forecast-as-premium-banners-fuel-holiday-optimism-5061175",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "零售行业可能受影响，关注相关ETF和个股表现。",
-  "cluster_id": "07eaf7f73dbf",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10471118989116259585,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "70b4be0f5e2eac42",
-  "ts": "2026-12-03T00:54:39+08:00",
-  "title": "Ford recalls 800,000 Bronco Sport, Escape SUVs after deaths linked to exhaust part leaks",
-  "title_zh": "福特召回80万辆Bronco Sport和Escape SUV，与排气部件泄漏相关死亡事件",
-  "body": "",
-  "summary": "福特因排气部件泄漏召回80万辆SUV，涉及死亡事件。",
-  "url": "https://www.investing.com/news/stock-market-news/ford-recalls-more-than-704000-us-vehicles-over-potential-carbon-monoxide-leak-inside-cabin-5060608",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "df10d1d52528",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13883210089940688166,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
