@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb769c6386456adf",
+  "ts": "2026-12-09T08:30:52+08:00",
+  "title": "特朗普在美联储公布利率决议前夕发长文向美联储理事会发出呼吁：利率理应下降，而不是上升",
+  "title_zh": "",
+  "body": "美国并不存在通胀，即使存在，我们也不应该因此扼杀经济增长。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2af18981230a",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14221568516898510330,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
   "id": "b86bb9755345a7c7",
   "ts": "2026-12-09T08:30:08+08:00",
   "title": "Are Fairview Park residents up a creek without a paddle over HK$500m pipe repairs?",
@@ -23,6 +48,30 @@
   "sh": 7224180332275295762,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "33c835a6d911aaa2",
+  "ts": "2026-12-09T08:27:52+08:00",
+  "title": "现货黄金快速拉升 盘中突破3770美元/盎司",
+  "title_zh": "",
+  "body": "【现货黄金快速拉升 盘中突破3770美元/盎司】12月9日，现货黄金快速拉升，盘中突破3770美元/盎司，日内涨0.31%。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612093950730020.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0d5d32c645db",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1326252024945476332,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
   "id": "d2babf0edb9996fe",
@@ -502840,56 +502889,6 @@
   "pushed": false,
   "sh": 213262561372499800,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0d228f41c28b53f4",
-  "ts": "2026-12-02T12:49:52+08:00",
-  "title": "Indonesia’s Danantara Faces ‘Leadership Vacuum’ After CIO Exit",
-  "title_zh": "印尼丹纳特拉主权财富基金CIO辞职",
-  "body": "The sudden resignation of Pandu Sjahrir as chief investment officer of Indonesian sovereign wealth fund Danantara creates a near-term key person risk and leadership vacuum, global research firm CreditSights said.",
-  "summary": "印尼主权财富基金丹纳特拉首席投资官Pandu Sjahrir突然辞职。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/indonesia-s-danantara-faces-leadership-vacuum-after-cio-exit",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "208ab3c836e9",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 4751087663235160147,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "499accde5e0ff325",
-  "ts": "2026-12-02T12:49:30+08:00",
-  "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
-  "title_zh": "比特币价格波动于6万美元，英伟达审查拖累AI反弹",
-  "body": "",
-  "summary": "比特币价格在6万美元附近波动，英伟达审查影响AI市场反弹。",
-  "url": "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound",
-  "source": "CoinDesk",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "或影响加密货币相关ETF表现。",
-  "cluster_id": "43725b13635f",
-  "sources": [
-   "CoinDesk"
-  ],
-  "pushed": false,
-  "sh": 14205482801746417231,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
