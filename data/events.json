@@ -1,5 +1,30 @@
 [
  {
+  "id": "2375c11f7ad26ed9",
+  "ts": "2026-12-09T14:02:42+08:00",
+  "title": "新兴黑客组织“鸠占”雀巢 窃取数据后要求8000万美元创纪录赎金",
+  "title_zh": "新兴黑客组织“鸠占”雀巢 窃取数据后要求8000万美元创纪录赎金",
+  "body": "雀巢公司周一表示，该公司遭到一家名为Emperador的黑客组织攻击，被窃取了近100万份员工记录。黑客组织向该公司索要8000万美元的赎金。雀巢发言人表示，公司正在调查这一网络安全事件，已聘请第三方网络安全专家与雀巢团队合作，评估其性质和范围。黑客们要求以比特币或者门罗币形式支付赎金，并给出了20天的倒计时，如果雀巢不能在规定时间内支付赎金，他们将公布窃取的数据。Emperador声称窃取了51GB的数据，约36万个文件，其中包括987909条据称是员工档案的记录、138421张身份证照片、2440万条支付日志信息以及35.4万条与社会福利相关的记录。这些数据未经过独立核实，且员工档案的数量是目前雀巢在职员工数量的三倍多。据悉，另一个名为Cabal的新兴组织也在周一声称对雀巢黑客事件负责，并发布了一些数据样本。这种重叠可能意味着这两个组织共享了访问权限，或者其中一个组织重新发布了另一个组织的数据。",
+  "summary": "雀巢遭黑客组织攻击，窃取近100万份员工记录，索要8000万美元赎金。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6354480.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "网络安全事件可能影响相关企业股价及投资者信心。",
+  "cluster_id": "acc6afd10df6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6196881998298842230,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "361118dd455b6835",
   "ts": "2026-12-09T14:01:01+08:00",
   "title": "三星电子、SK海力士将在CES 2027上展示最新的AI内存芯片",
@@ -37,16 +62,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4b31b596e101",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7976222254644549057,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -62,16 +90,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e77e463655eb",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10339082210133746466,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ce95062f0fb1ecee",
@@ -120,6 +149,31 @@
   "pushed": false,
   "sh": 13996941514525968072,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "306bd24d31e78f66",
+  "ts": "2026-12-09T14:00:01+08:00",
+  "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+  "title_zh": "以色列一步之遥进入内塔尼亚胡时代后，新领导可能面临挑战",
+  "body": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+  "summary": "以色列新领导人加迪·埃森科特可能面临财政紧缩和军事行动撤退等挑战。",
+  "url": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "60825e3ca1ae",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 7747600858904387939,
+  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "eec79c519de917f2",
@@ -1591,18 +1645,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "可能影响国债市场及跨境资金流向。",
   "cluster_id": "52f9652690d9",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 11885875727267931383,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502867,57 +502922,6 @@
   "pushed": false,
   "sh": 9842445080960856302,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3ffaa77bcb3b1a3a",
-  "ts": "2026-12-02T16:33:54+08:00",
-  "title": "Jerusalem bishop fears ‘religious war’ after church attacks",
-  "title_zh": "耶路撒冷主教警告：以色列定居者威胁对基督徒发动“宗教战争”",
-  "body": "A bishop in Jerusalem is warning that Israeli settlers are threatening ‘religious war’ against Christians.",
-  "summary": "耶路撒冷主教警告以色列定居者威胁对基督徒发动宗教战争。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jerusalem-bishop-fears-religious-war-after-church-attacks?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "84e2405ec55e",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 14459547520839829520,
-  "reason": "tier=55 ent=1['bis'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "1e521acbacf118ae",
-  "ts": "2026-12-02T16:33:38+08:00",
-  "title": "天益医疗：子公司取得血液透析浓缩物医疗器械注册证",
-  "title_zh": "天益医疗：子公司取得血液透析浓缩物医疗器械注册证",
-  "body": "天益医疗公告称，公司子公司宁波天益药业科技有限公司近日收到国家药品监督管理局颁发的III类《医疗器械注册证》，产品名称为血液透析浓缩物，注册证有效期为2026年11月25日至2031年11月24日，用于急、慢性肾功能衰竭患者的血液透析治疗。该产品为A液+B粉（联机干粉）搭配形式，可更好满足临床个性化治疗需求，注册证的取得将延长公司产品链、丰富产品类别，提升综合竞争力。该产品实际销售情况取决于未来市场推广效果，暂无法预测对公司未来营收的影响。",
-  "summary": "天益医疗子公司获血液透析浓缩物医疗器械注册证，有效期至2031年11月。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatrph9402937.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "子公司新产品注册或提升公司竞争力，关注公司未来市场推广效果。",
-  "cluster_id": "b56d98e7c8c3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4160400424779463683,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
