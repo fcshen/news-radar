@@ -1,5 +1,55 @@
 [
  {
+  "id": "3e9fc6c843b82bfa",
+  "ts": "2026-12-10T01:34:15+08:00",
+  "title": "俄法院延长涉间谍案日本记者羁押期至明年3月",
+  "title_zh": "俄法院延长涉间谍案日本记者羁押期至明年3月",
+  "body": "俄罗斯莫斯科列福尔托沃区法院9日决定，将涉嫌间谍案的日本《北海道新闻》记者的羁押期限由今年12月12日到期延长至2027年3月13日。（新华社）",
+  "summary": "俄罗斯法院延长日本记者间谍案羁押期限至明年3月。",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqkqx3910280.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "180d355ba027",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5513115030659055784,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "172a8b410d54f089",
+  "ts": "2026-12-10T01:32:51+08:00",
+  "title": "美联储决议前市场维持观望 美股持稳等待多重重磅消息",
+  "title_zh": "美联储决议前市场维持观望 美股持稳等待多重重磅消息",
+  "body": "金十数据12月10日讯，周三，投资者等待市场普遍预期的美联储加息决定，美国主要股指基本持平，美国国债收益率则有所回落。投资者还在等待英伟达延迟提交的季度披露文件，该文件需在周三前提交；此外，英伟达首席执行官黄仁勋将于周四在国会作证。纽约Clearstead Advisors LLC高级董事总经理吉姆·阿瓦德表示：“市场目前处于观望状态。接下来可能出现大量足以影响市场走势的消息。”",
+  "summary": "美联储加息预期，美股基本持平，国债收益率回落，投资者关注英伟达财报及CEO证词。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "美联储加息预期或影响全球金融市场，需关注对A股、ETF及期货市场的影响。",
+  "cluster_id": "0cdc81994826",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9357724198483601434,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0655978e8b9dfcec",
   "ts": "2026-12-10T01:32:46+08:00",
   "title": "美国联邦调查局局长卡什·帕特尔罕见访问莫斯科",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7b4c795f6f13",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1261165717770109080,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7fe652735efe426e",
@@ -60,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "19aa88a9a840",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8991721472761016472,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7ac54bc9d5295292",
@@ -290,6 +342,31 @@
   "pushed": false,
   "sh": 17745352733445343820,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8f72e02f4d157d8d",
+  "ts": "2026-12-10T01:28:50+08:00",
+  "title": "London’s FTSE 100 closes below 11,000 ahead of Fed",
+  "title_zh": "伦敦FTSE 100指数在美联储会议前跌破11,000点",
+  "body": "",
+  "summary": "伦敦FTSE 100指数收盘价低于11,000点，美联储会议即将召开。",
+  "url": "https://www.investing.com/news/stock-market-news/londons-ftse-100-edges-up-near-record-territory-ahead-of-fed-5075546",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "可能影响市场对美联储政策的预期。",
+  "cluster_id": "858cb9b7ae0f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5114265743824817313,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a1df5cf6a61bcf3a",
@@ -541,6 +618,31 @@
   "engine": "primary"
  },
  {
+  "id": "181abd79306b2731",
+  "ts": "2026-12-10T01:22:38+08:00",
+  "title": "Spar Group appoints CEO William Linnane as interim CFO following resignation",
+  "title_zh": "Spar Group任命李威廉为临时CFO",
+  "body": "",
+  "summary": "Spar Group任命William Linnane为临时首席财务官。",
+  "url": "https://www.investing.com/news/sec-filings/spar-group-appoints-ceo-william-linnane-as-interim-cfo-following-resignation-93CH-5077054",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "915c95ef963c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 17948637162495515705,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "54fdd3d9a6a27298",
   "ts": "2026-12-10T01:21:27+08:00",
   "title": "巴西将把汽油补贴延长至12月31日",
@@ -663,6 +765,31 @@
   "pushed": false,
   "sh": 12695791833436669767,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "00bf809424df6680",
+  "ts": "2026-12-10T01:18:42+08:00",
+  "title": "Oil falls on larger-than-expected build in US crude stockpiles",
+  "title_zh": "美国原油库存意外增加 油价下跌",
+  "body": "",
+  "summary": "美国原油库存增加幅度超过预期，油价下跌。",
+  "url": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "原油价格下跌可能影响能源相关ETF表现。",
+  "cluster_id": "b144a7b81d2e",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11941749545438735881,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502754,136 +502881,6 @@
   "pushed": false,
   "sh": 657604161893933174,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "84db1e092a06b2c0",
-  "ts": "2026-12-03T07:40:26+08:00",
-  "title": "德方纳米(300769)：德方纳米：关于2026年度向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
-  "title_zh": "德方纳米(300769)：德方纳米：关于2026年度向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
-  "body": "德方纳米(300769)：德方纳米：关于2026年度向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
-  "summary": "德方纳米2026年特定对象发行股票申请获深交所审核通过。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-03/9385c356-d5fe-45f4-a0d3-455328776724.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司股价及投资者情绪。",
-  "cluster_id": "613cac21060c",
-  "sources": [
-   "深交所公告",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9896256355844783308,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "f19deb4fb871ed80",
-  "ts": "2026-12-03T07:40:08+08:00",
-  "title": "华峰化学(002064)：华峰化学：关于发行股份及支付现金购买资产暨关联交易申请文件获得深圳证券交易所受理的公告",
-  "title_zh": "华峰化学(002064)：华峰化学：关于发行股份及支付现金购买资产暨关联交易申请文件获得深圳证券交易所受理的公告",
-  "body": "华峰化学(002064)：华峰化学：关于发行股份及支付现金购买资产暨关联交易申请文件获得深圳证券交易所受理的公告",
-  "summary": "华峰化学发行股份及支付现金购买资产申请获深交所受理。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-03/fc3796bb-9a52-446b-ac92-290fa97ff0e4.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司股价及行业板块表现。",
-  "cluster_id": "714381a7eff0",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 13118004218273602690,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e0bdbab908102fad",
-  "ts": "2026-12-03T07:39:31+08:00",
-  "title": "Salesforce Q3 FY27 slides: record results, AI surge, shares sink on outlook",
-  "title_zh": "Salesforce Q3 FY27：业绩创新高，AI增长，股价因展望下跌",
-  "body": "",
-  "summary": "Salesforce第三季度业绩创新高，AI业务增长，但展望不佳导致股价下跌。",
-  "url": "https://www.investing.com/news/company-news/salesforce-q3-fy27-slides-record-results-ai-surge-shares-sink-on-outlook-93CH-5062908",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 30.0,
-  "level": "L0",
-  "impact": "可能影响相关科技股表现",
-  "cluster_id": "ae59b201902e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 16835943124892711060,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "812627fbb726cf10",
-  "ts": "2026-12-03T07:39:12+08:00",
-  "title": "中金：展望2027年贵金属修复机会或仍待利率拐点",
-  "title_zh": "中金：展望2027年贵金属修复机会或仍待利率拐点",
-  "body": "中金公司研报称，2026年黄金结束连年上涨，重拾高波动姿态和风险资产属性。在去年11月发布的展望《周期性与结构性机会共振》中，中金明确提出黄金上涨的基本面驱动已不再仅是央行的结构性买盘，而是欧美ETF主导的周期性需求，并提示波动风险加大。今年看，美联储加息意外触发周期性买盘拐点，央行购金提供的结构性买盘为回调空间提供缓冲、但无法独立扭转跌势。展望2027年，贵金属修复机会或仍待利率拐点，在此之前或延续偏弱态势。在美国政策利率终点4.25%、全球央行购金保持1000吨/年的基准情形下，中金预期2027年COMEX金价年中枢4300美元/盎司，年内节奏前低后高；COMEX银价年中枢52美元/盎司，对应金银比价82.5。中金也为今年以来市场讨论较多的黄金定价框架提供大宗商品的中观研究视角，结论是质变拐点未至，2022年以来黄金较全样本模型结果的系统性偏高状态或有望延续。",
-  "summary": "中金公司预计2027年贵金属修复机会待利率拐点，金价、银价中枢预测及金银比价。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavcqk6433305.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "贵金属价格波动可能影响相关投资产品表现。",
-  "cluster_id": "ede6a1188b3e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17535396419161625094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "0125979900c9882a",
-  "ts": "2026-12-03T07:38:07+08:00",
-  "title": "华泰证券：当前全球科技股估值处于相对低位 市场盈利预期或仍有下修空间",
-  "title_zh": "华泰证券：当前全球科技股估值相对低位 市场盈利预期或下修",
-  "body": "华泰证券研报认为，尽管当前全球科技股估值处于相对低位，但市场盈利预期或仍有下修空间。建议投资者考虑分三阶段建仓，每阶段配置目标仓位的1/3：1.把握年末反弹窗口，逢低布局，适度控制仓位；2.结合2026年四季度财报（2027年1月起），观察CSPs资本开支的持续性及NeoCloud融资压力的变化，择机增配；3.结合2027年一季度财报（2027年4月起），进一步验证全年资本开支指引的稳定性及AI投资向收入和现金流的转化情况，择机完成剩余仓位配置。",
-  "summary": "华泰证券研报指出，全球科技股估值低，市场盈利预期可能继续下调。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavcqt0508217.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "科技股相关ETF和期货可能受市场盈利预期下调影响，波动可能加大。",
-  "cluster_id": "9a887f128534",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15117465406591371995,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  }
 ]
