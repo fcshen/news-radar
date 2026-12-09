@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3af0a1e4db69",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5542009565744521591,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "560ab4973b6220b2",
+  "ts": "2026-12-09T20:23:44+08:00",
+  "title": "America’s Diesel Price Nightmare Is Finally Easing",
+  "title_zh": "美国柴油价格噩梦终于缓解",
+  "body": "A rebound in US fuel supplies is bringing relief to farmers and truckers after months of soaring costs.",
+  "summary": "美国燃料供应反弹，农民和卡车司机成本下降。",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-09/america-s-diesel-price-nightmare-is-finally-easing",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d71fc9a3caaa",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2316468839969360691,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "2fdf1b97dcd8945b",
@@ -331,17 +357,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "55055f6e8438",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17688805522662724619,
-  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "bd2797ce03cdb533",
@@ -502965,31 +502992,6 @@
   "pushed": false,
   "sh": 5350883473577107931,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2823a8e55f2f82ca",
-  "ts": "2026-12-02T23:00:00+08:00",
-  "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-  "title_zh": "独家：THORChain 在 1.5 亿美元 Bybit 破产事件后重启以太坊交易",
-  "body": "Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford.",
-  "summary": "THORChain 在 Bybit 破产事件后，通过两个钱包的 11 票赞成重启以太坊交易。",
-  "url": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响加密货币市场稳定性",
-  "cluster_id": "8e3cafbf2538",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 10847491468090343829,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
