@@ -1,5 +1,79 @@
 [
  {
+  "id": "a8e8314fd143e698",
+  "ts": "2026-12-09T11:46:27+08:00",
+  "title": "US-Israel integration measures dropped from defense bill, sources say",
+  "title_zh": "美以军事整合措施从国防法案中删除",
+  "body": "By Patricia ZengerleWASHINGTON, Dec 8 (Reuters) - Provisions to more tightly integrate the US and Israeli militaries and increase intelligence sharing between the two countries have been dropped by congressional negotiators writing an annual defense policy bill, two sources familiar with the legislation said on Tuesday.The decision was first reported by The Washington Post.",
+  "summary": "美国和以色列军事整合及情报共享条款被从年度国防政策法案中删除。",
+  "url": "https://www.al-monitor.com/originals/2026/12/us-israel-integration-measures-dropped-defense-bill-sources-say",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "762125c0e85a",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 8155834200130464771,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "71cad41a64526f0c",
+  "ts": "2026-12-09T11:46:27+08:00",
+  "title": "美联储决议尚未揭晓，市场已经出现多个令人不安的信号",
+  "title_zh": "",
+  "body": "前CME资深交易员逐一拆解这些变化……点击查看三分钟电报",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d5d9ae233688",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12168003252406326697,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f51416973b7a6dac",
+  "ts": "2026-12-09T11:46:14+08:00",
+  "title": "UK police uncover hundreds of online networks dedicated to drugging, raping women",
+  "title_zh": "英国警方发现数百个针对女性药物性侵的网络",
+  "body": "British police said on Tuesday they had identified hundreds of online networks dedicated to drugging and sexually assaulting women, with thousands of men sharing images of the abuse and advice on how to do it. The crime, which authorities describe as organised drug-facilitated sexual assault, first came to widespread attention with the case of French woman Gisele Pelicot, who became ‌a global symbol in the fight against sexual violence. Pelicot’s abuse stunned the world but, far from being an...",
+  "summary": "英国警方发现数百个网络，涉及对女性进行药物性侵和性虐待。",
+  "url": "https://www.scmp.com/news/world/europe/article/3377376/uk-police-uncover-hundreds-online-networks-dedicated-drugging-raping-women",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3308e60b4d02",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 10048245452670081045,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c57ff065d0d1c149",
   "ts": "2026-12-09T11:43:49+08:00",
   "title": "雷电微力：未参与千帆星座项目，但间接配套星网相关项目",
@@ -36,16 +110,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "AI技术发展或影响相关企业竞争力。",
   "cluster_id": "a298b75b9edb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5195625387452268752,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3161,16 +3237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c611bfaf0b55",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14777456109128133856,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "3773db6ecd47e06d",
@@ -6414,17 +6491,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
+  "score": 50.0,
+  "level": "L1",
   "impact": "",
   "cluster_id": "a26328c14f58",
   "sources": [
    "Financial Times",
-   "Investing.com"
+   "Investing.com",
+   "Nikkei Asia"
   ],
   "pushed": false,
   "sh": 16030125723813184156,
-  "reason": "tier=80 ent=1['samsung'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=1['samsung'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502821,78 +502899,5 @@
   "sh": 16369931585036174623,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "ef91720d27415496",
-  "ts": "2026-12-02T15:37:59+08:00",
-  "title": "Europe’s Gas Buffers Are Plunging at Fastest Pace in a Decade",
-  "title_zh": "欧洲天然气库存消耗速度创十年最快",
-  "body": "Europe is burning through its natural gas inventories at the fastest pace in a decade, leaving the region exposed to potential price shocks later this winter and adding strain to already struggling economies and consumers.",
-  "summary": "欧洲天然气库存消耗速度创十年最快，面临冬季价格波动风险。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-02/europe-s-gas-buffers-are-plunging-at-fastest-pace-in-a-decade",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "能源类ETF及期货价格波动可能加剧。",
-  "cluster_id": "17f6b2126dbf",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 5152650859492946720,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "694c45b3778f6f62",
-  "ts": "2026-12-02T15:37:51+08:00",
-  "title": "黄金库存录得“零入库”、净提取64302盎司",
-  "title_zh": "",
-  "body": "当日全部实物提货均集中于摩根大通金库；叠加五大金库同步将超29万盎司Registered仓单转为Eligible。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236637",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "310629f32202",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11857019185903469322,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "427c469acf9db7dc",
-  "ts": "2026-12-02T15:37:36+08:00",
-  "title": "金十图示：2026年12月02日（周三）上海金午盘价为772.98元/克，较国际金价(773.34元/克)，低0.36元",
-  "title_zh": "",
-  "body": "/克",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c798afb00862",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13920526011503661551,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
