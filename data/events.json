@@ -87,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "侨源股份业务拓展，或影响相关产业链公司",
   "cluster_id": "6b42e56fbc2d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5493091564660218595,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -112,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关板块投资情绪",
   "cluster_id": "29cc71fe49b1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14567187727619484111,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -173,6 +175,31 @@
   "pushed": false,
   "sh": 1817406679452804796,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f8fa4b13a3faf55f",
+  "ts": "2026-12-09T09:53:33+08:00",
+  "title": "昆仑万维发布全音频一体化模型SkyAudio",
+  "title_zh": "昆仑万维发布全音频一体化模型SkyAudio",
+  "body": "【昆仑万维发布全音频一体化模型SkyAudio】12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型SkyAudio。据介绍，它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景，也能按指令修改已有音频，覆盖74种音频编辑功能、支持400多种语言和26种中文方言。",
+  "summary": "昆仑万维发布全球首个全音频场景一体化模型SkyAudio，支持多种语言和方言。",
+  "url": "https://finance.eastmoney.com/a/202612093950961033.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "AI技术发展或影响相关概念股表现。",
+  "cluster_id": "e050ccf6a9bf",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5891236129985882675,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502861,32 +502888,6 @@
   "pushed": false,
   "sh": 13564633348662628399,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "91cd7ecb7b4ff328",
-  "ts": "2026-12-02T14:28:57+08:00",
-  "title": "捷昌驱动：空心杯电机总成、机器人旋转模组已实现小批量量产",
-  "title_zh": "捷昌驱动：空心杯电机总成、机器人旋转模组已实现小批量量产",
-  "body": "金十数据12月2日讯，捷昌驱动董事长胡仁昌在今天举行的业绩说明会上表示，公司空心杯电机总成、机器人旋转模组目前正在推进客户导入，已实现小批量量产，暂未贡献规模化收入；机器人执行器是公司重点布局的新兴业务，目前仍处在客户验证导入、产能放量爬坡阶段。",
-  "summary": "捷昌驱动董事长表示，空心杯电机总成、机器人旋转模组实现小批量量产，暂未贡献收入。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "公司新兴业务进展或影响股价表现。",
-  "cluster_id": "111c129a901b",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8075592708355572750,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
