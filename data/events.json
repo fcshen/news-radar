@@ -1,5 +1,78 @@
 [
  {
+  "id": "ed3d721e5b290aff",
+  "ts": "2026-12-10T05:41:09+08:00",
+  "title": "随着民主党在2027年全面掌控美国国会，参议员Bernie Sanders和Ron Wyden计划传唤美国主要健康保险公",
+  "title_zh": "民主党掌控国会，参议员计划审查健康保险公司",
+  "body": "司CEO出席听证会，重点审查“拒绝理赔”与“延误治疗”等问责问题。此举与Sanders推动的“全民医保”（Medicare for All）立法议程紧密相关，旨在扩大联邦医保覆盖范围。 尽管该法案在特朗普执政背景下通过难度极大，但监管收紧的预期已对资本市场造成显著冲击，行业龙头UnitedHealth Group（UNH）股价自11月中旬以来已下跌7.7%，跑输标普500指数。",
+  "summary": "民主党掌控国会后，参议员计划审查健康保险公司CEO，审查内容包括拒绝理赔和延误治疗。",
+  "url": "https://wallstreetcn.com/livenews/3213029",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "监管收紧预期影响健康保险公司股价",
+  "cluster_id": "d5577f236e9a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9671941383420724888,
+  "reason": "tier=55 ent=1['美国国会'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d947163163b6300d",
+  "ts": "2026-12-10T05:41:05+08:00",
+  "title": "英伟达首席执行官黄仁勋的年薪将降至1美元，该安排持续至2028财年",
+  "title_zh": "",
+  "body": "英伟达首席执行官黄仁勋的年薪将降至1美元，该安排持续至2028财年。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqver6043410.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a682eff8058b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5797083013239116143,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "40735a5c344a1ef6",
+  "ts": "2026-12-10T05:39:34+08:00",
+  "title": "美国国家情报总监克莱顿：行业与政府应共享网络威胁信息",
+  "title_zh": "",
+  "body": "美国国家情报总监克莱顿：行业与政府应共享网络威胁信息。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe7204f69462",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15897091946050380141,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "dd9ec3601a24f9e0",
   "ts": "2026-12-10T05:38:48+08:00",
   "title": "FBI Director Kash Patel made unannounced visit to Russia, insiders say",
@@ -22,6 +95,31 @@
   "pushed": false,
   "sh": 11366655848611233829,
   "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "8488c1291975666b",
+  "ts": "2026-12-10T05:38:45+08:00",
+  "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+  "title_zh": "CNBC Top：CPI通胀报告周四发布，预期显示0.1%的降幅",
+  "body": "The monthly look at the consumer price index is expected to show a headline decline of 0.1%.",
+  "summary": "CPI通胀报告预期显示0.1%的降幅。",
+  "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "可能影响通胀预期和货币政策，需关注相关板块表现。",
+  "cluster_id": "2a636b18406c",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2991846103076399413,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -337,16 +435,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.0,
+  "score": 58.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "3ac45f0e74f9",
   "sources": [
-   "NYT Business"
+   "NYT Business",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 843339084681398352,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -9178,16 +9277,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c5eebfee54cd",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2036213031026972115,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "7229cf5698d2218d",
@@ -502750,106 +502850,6 @@
   "pushed": false,
   "sh": 2511567307693174608,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1f2f1d47bc3cfa80",
-  "ts": "2026-12-03T11:26:26+08:00",
-  "title": "南向资金净买入超20亿港元",
-  "title_zh": "",
-  "body": "据同花顺iFinD数据，截至目前，南向资金净买入超20亿港元，其中港股通（沪）买入超14.78亿港元，港股通（深）买入超5.39亿港元。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261203/c682492321.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "777e567dc2fe",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 15871553810381044936,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3129c94ef2c277ca",
-  "ts": "2026-12-03T11:26:18+08:00",
-  "title": "Vietnam races to secure US trade deal",
-  "title_zh": "越南竞速签署美贸易协议",
-  "body": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
-  "summary": "越南面临新的关税威胁，是制造商从中国转移生产的重要基地。",
-  "url": "https://www.ft.com/content/9b1c601c-2c9b-4070-b2a4-8d0ddaf5c6e4?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 55.0,
-  "level": "L1",
-  "impact": "越南出口企业可能受益，相关产业链A股表现或受影响。",
-  "cluster_id": "c4f4dc58eac3",
-  "sources": [
-   "Financial Times",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1813745563191924374,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "15d3ab863dde122e",
-  "ts": "2026-12-03T11:26:14+08:00",
-  "title": "海南离岛免税购物金额累计突破3000亿元",
-  "title_zh": "海南离岛免税购物金额累计突破3000亿元",
-  "body": "中新网海口12月3日电 (王菁 李怡彤)海口海关3日披露，自2011年4月海南离岛免税政策实施以来，截至2026年11月30日，海口海关累计监管海南离岛免税购物金额3003.1亿元。",
-  "summary": "海南离岛免税政策实施以来，累计购物金额达3003.1亿元。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741873.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "免税政策或影响相关消费类股票表现。",
-  "cluster_id": "02431edd189b",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 8098149971682923538,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c18368a3d4504bde",
-  "ts": "2026-12-03T11:25:41+08:00",
-  "title": "BHP, Lundin Mining approve $8.7 bln first stage of Vicuña copper project",
-  "title_zh": "BHP、Lundin Mining 批准 Vicuña 铜矿项目第一阶段 87 亿美元投资",
-  "body": "",
-  "summary": "BHP和Lundin Mining批准Vicuña铜矿项目第一阶段投资87亿美元。",
-  "url": "https://www.investing.com/news/stock-market-news/bhp-lundin-mining-approve-87-bln-first-stage-of-vicuna-copper-project-5063145",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "铜矿项目投资增加，可能影响铜价及相关ETF表现。",
-  "cluster_id": "5eff2a83d2fb",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9496092197252694536,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
