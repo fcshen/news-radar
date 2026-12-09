@@ -1,5 +1,30 @@
 [
  {
+  "id": "23ab952192f3222f",
+  "ts": "2026-12-10T06:56:11+08:00",
+  "title": "OpenAI测试AI工具主动拨打电话的功能",
+  "title_zh": "OpenAI测试AI工具主动拨打电话的功能",
+  "body": "金十数据12月10日讯，OpenAI正在测试一项新功能，允许其人工智能代理工具Dots代表用户主动拨打电话。负责在ChatGPT核心产品中开发Dots的OpenAI员工Samir Ahmed周三表示，目前该电话呼叫功能正在小范围用户群体中进行测试。他补充称，用户的Dot在通话过程中始终会明确告知对方，自己是一个AI助手。OpenAI尚未说明是否计划在有限测试结束后向更多用户全面开放该功能。其他大型科技公司的AI代理工具也已推出类似功能。",
+  "summary": "OpenAI正在测试AI工具Dots主动拨打电话功能，目前小范围测试中。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "AI技术发展或影响相关行业竞争格局。",
+  "cluster_id": "0cbad97be369",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14057092072437222488,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e7d23083aaed2b76",
   "ts": "2026-12-10T06:53:59+08:00",
   "title": "新西兰联储任命Kate Le Quesne为代理助理主席，负责货币政策事务",
@@ -609,17 +634,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b06cd1153dd7",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2899603961136724234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "f4152bc5676f2aee",
@@ -4201,17 +4227,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 95.0,
+  "score": 97.0,
   "level": "L2",
   "impact": "半导体行业受影响，关注相关产业链公司动态。",
   "cluster_id": "df15593f18ed",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "BBC Business"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 12248769554717686904,
-  "reason": "tier=80 ent=2['nvidia', 'taiwan'] pred=1 conv=0 combo=32 rel=34 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=2['nvidia', 'taiwan'] pred=1 conv=0 combo=32 rel=34 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "662deab1b5ff9eb4",
@@ -502792,31 +502820,6 @@
   "pushed": false,
   "sh": 16686329811755616840,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5b18533c1769899b",
-  "ts": "2026-12-03T12:58:12+08:00",
-  "title": "Copper Advances for Third Day as AI Trade Regains Momentum",
-  "title_zh": "铜价连续三日上涨，人工智能股票乐观情绪回升",
-  "body": "Copper extended its rebound from a recent 11-month low, with prices building on a recovery in optimism about artificial intelligence stocks.",
-  "summary": "铜价自11个月低点反弹，人工智能股票乐观情绪回升推动铜价上涨。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-03/copper-advances-for-third-day-as-ai-trade-regains-momentum",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "人工智能板块可能受提振，关注相关ETF表现。",
-  "cluster_id": "6dc4e3dd5726",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 7007611698904598138,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
