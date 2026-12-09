@@ -1,5 +1,79 @@
 [
  {
+  "id": "40c8275b7dc0367e",
+  "ts": "2026-12-10T03:48:11+08:00",
+  "title": "US plans space weapon test in 2027, Air Force chief says",
+  "title_zh": "美国计划2027年测试太空武器，空军部长称",
+  "body": "The ⁠US plans to test a space-based ⁠missile interceptor next year, accelerating a key element of President Donald Trump’s Golden Dome programme weeks after China fired a projectile from orbit in a world first, Air Force Secretary Troy Meink ‌said on Wednesday. Meink said the Pentagon is making great progress on its Golden Dome programme, which involves an array of missile-tracking sensors and a constellation of satellites capable of firing missiles from orbit, known as space-based...",
+  "summary": "美国空军部长称，美国计划于2027年测试太空导弹拦截器，加速特朗普的Golden Dome计划。",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377491/us-plans-space-weapon-test-2027-air-force-chief-says",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "550604f019b8",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 946804208956958784,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ba27125221d7126a",
+  "ts": "2026-12-10T03:48:01+08:00",
+  "title": "美联储主席沃什：股市并非无关紧要，会影响财富信心及消费",
+  "title_zh": "",
+  "body": "美联储主席沃什：股市并非无关紧要，会影响财富信心及消费。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3831053.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cdd75448e075",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14497122577503685427,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "aac61a5a8575b29f",
+  "ts": "2026-12-10T03:47:31+08:00",
+  "title": "布伦特原油期货结算价为每桶89.70美元，下跌1.05美元，跌幅1.16%",
+  "title_zh": "",
+  "body": "布伦特原油期货结算价为每桶89.70美元，下跌1.05美元，跌幅1.16%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "45d91dc29c39",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14296965848271798638,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "e2c9ffc7607c7627",
   "ts": "2026-12-10T03:46:32+08:00",
   "title": "UK lawmaker calls for action against Iran oil trader",
@@ -22,6 +96,31 @@
   "pushed": false,
   "sh": 14243497805268340138,
   "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "00af1a4463bb8000",
+  "ts": "2026-12-10T03:46:12+08:00",
+  "title": "Copper price gives up gains after Fed hikes rates",
+  "title_zh": "美联储加息后，铜价涨幅回落",
+  "body": "Comex copper had climbed more than 2% earlier in the day before the Fed signalled two more increases next year.",
+  "summary": "美联储暗示明年将再次加息，导致铜价当日涨幅收窄。",
+  "url": "https://www.mining.com/copper-price-gives-up-gains-after-fed-hikes-rates/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响铜相关期货及股票价格",
+  "cluster_id": "ed35dd67f7b5",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 7406292520346848315,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -112,16 +211,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "12eca78458a5",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9842864194970059561,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "b052eeeb72c9d7b4",
@@ -502764,106 +502864,5 @@
   "pushed": false,
   "sh": 11597575523911090369,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5a0a07700896e53a",
-  "ts": "2026-12-03T09:56:00+08:00",
-  "title": "纽约期金站上3690美元/盎司 COMEX白银期货涨超2%",
-  "title_zh": "",
-  "body": "纽约期金站上3690美元/盎司，日内涨0.35%。COMEX白银期货涨超2%，现报45.64美元/盎司。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261203/c682487749.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fcc335c09b0d",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 333072519429134056,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "005ea6c3419ff20e",
-  "ts": "2026-12-03T09:55:07+08:00",
-  "title": "纽约期银日内涨2%，现报45.62美元/盎司",
-  "title_zh": "",
-  "body": "纽约期银日内涨2%，现报45.62美元/盎司。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a101aa9b925f",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4944789138362055419,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "2788702fd4cdfa0d",
-  "ts": "2026-12-03T09:55:07+08:00",
-  "title": "潘功胜：央行将坚持实施适度宽松的货币政策",
-  "title_zh": "潘功胜：央行将坚持实施适度宽松的货币政策",
-  "body": "中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上表示，中国人民银行将坚持实施适度宽松的货币政策，为经济稳定增长、高质量发展和金融市场平稳运行营造适宜的货币金融环境。中国人民银行愿与国际组织和各国中央银行加强宏观经济政策沟通、交流与协调。",
-  "summary": "央行行长潘功胜表示将实施适度宽松货币政策，加强国际政策沟通。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwm2270224.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "或提振市场信心，或影响资金流向。",
-  "cluster_id": "39395576c3ec",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4865077864839152465,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "da48057743dea3c1",
-  "ts": "2026-12-03T09:54:51+08:00",
-  "title": "现货白银突破45美元/盎司，日内涨1.39%",
-  "title_zh": "",
-  "body": "现货白银突破45美元/盎司，日内涨1.39%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9046422.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "af3dda3f882d",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4706065764250264192,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
