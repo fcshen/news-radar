@@ -1,5 +1,79 @@
 [
  {
+  "id": "dd9ec3601a24f9e0",
+  "ts": "2026-12-10T05:38:48+08:00",
+  "title": "FBI Director Kash Patel made unannounced visit to Russia, insiders say",
+  "title_zh": "美国FBI局长卡什·帕特尔突访俄罗斯",
+  "body": "FBI Director Kash Patel made an unannounced visit to Russia in recent days, multiple people familiar with the matter said on Wednesday, though it was not immediately clear what the nature of the visit was or with whom he met while he was there. The visit to Russia, earlier reported by Axios, was confirmed to Associated Press by people familiar with the matter who were not authorised to publicly discuss the secretive trip. The trip became public amid growing speculation after flight trackers and...",
+  "summary": "美国FBI局长卡什·帕特尔近期未公开访问俄罗斯，具体目的及会面对象不明。",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377494/fbi-director-kash-patel-made-unannounced-visit-russia-insiders-say",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce692414951b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 11366655848611233829,
+  "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ce5e897bde1bccf3",
+  "ts": "2026-12-10T05:38:27+08:00",
+  "title": "鲁比奥两个半小时记者会：强硬回应伊朗问题，称愿与民主党合作",
+  "title_zh": "鲁比奥两个半小时记者会：强硬回应伊朗问题，称愿与民主党合作",
+  "body": "金十数据12月10日讯，美国国务卿鲁比奥结束其年度新闻发布会。他接受记者提问的时间比去年长了约20分钟。在这场涵盖广泛议题的记者会上，鲁比奥为美国对伊朗的战争辩护、称乌克兰总统泽连斯基近期的言论\"不知感恩\"，并要求对美国芯片贸易展开全面调查。面对国内政治问题，他大多采取回避态度，同时强调自己对特朗普及其外交政策议程的忠诚，尽管共和党在中期选举中遭遇重大挫败。当记者询问他是否会在特朗普整个总统任期内继续担任国务卿，以及是否考虑2028年总统选举时，鲁比奥表示，不回答有关2028年的问题。他说：\"我热爱自己目前的工作，但你们这种提问方式，确实很有创意。\"他表示，随着民主党掌握国会主导权，自己与国会的关系将发生变化，\"但这并不意味着双方不能合作\"。鲁比奥表示，他已经与多名民主党议员保持\"非常密切的合作\"，并尊重国会议员的监督职责。",
+  "summary": "鲁比奥强硬回应伊朗问题，表示愿与民主党合作。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "美伊关系紧张可能影响全球能源市场。",
+  "cluster_id": "626e1919737d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 325343810059666439,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e5e1f99724a60844",
+  "ts": "2026-12-10T05:37:40+08:00",
+  "title": "巴西政府：正考虑采取适当措施维护生产商和出口商的利益",
+  "title_zh": "",
+  "body": "巴西政府：正考虑采取适当措施维护生产商和出口商的利益。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "527c7523f940",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 875220295062436444,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "2caee7d28a501409",
   "ts": "2026-12-10T05:36:10+08:00",
   "title": "巴西政府：对欧盟恢复授权巴西出口禽肉和蜂蜜名单的投票结果感到失望",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4c19c42e6d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17770860466492095249,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "5b3a8d569d9b56dd",
@@ -46,6 +121,31 @@
   "pushed": false,
   "sh": 9464390081931651298,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e3ea1d0cc0e85083",
+  "ts": "2026-12-10T05:34:57+08:00",
+  "title": "Bank of Canada Raises Rates For Second Straight Meeting",
+  "title_zh": "加拿大央行连续第二次加息",
+  "body": "The Bank of Canada raised the benchmark overnight rate to 2.75% on Wednesday, saying it brings monetary policy to a more neutral level. Bank of Canada Governor Tiff Macklem says \"inflation is still too high and cost pressures are elevated.\" This was the second consecutive rate hike. (Source: Bloomberg)",
+  "summary": "加拿大央行将基准隔夜利率上调至2.75%，称此举使货币政策达到更中性水平。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "可能影响加拿大货币政策和金融市场，需关注对相关资产的影响。",
+  "cluster_id": "3af78a1c3919",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 12176292836932092090,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -871,6 +971,31 @@
   "pushed": false,
   "sh": 9684888077505773610,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "ebd5cf43ea93dc11",
+  "ts": "2026-12-10T05:15:35+08:00",
+  "title": "博通预计第一财季营收约387亿美元 高于预期",
+  "title_zh": "博通预计第一财季营收约387亿美元 高于预期",
+  "body": "【博通预计第一财季营收约387亿美元 高于预期】博通第四财季调整后净营收为354.4亿美元，同比增长97%，高于市场预期的349.1亿美元；调整后每股收益为3.91美元，高于市场预期的3.85美元。公司预计第一财季营收约387亿美元，高于市场预期的375.9亿美元，其中AI半导体业务营收预计达260亿美元。此外，公司预计2027年第一财季调整后营业利润约占预期营收的66%。",
+  "summary": "博通第四财季营收354.4亿美元，同比增长97%，预计第一财季营收387亿美元，AI半导体业务营收260亿美元。",
+  "url": "https://finance.eastmoney.com/a/202612103951605829.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.0,
+  "level": "L0",
+  "impact": "博通业绩超预期，或提振相关产业链公司股价。",
+  "cluster_id": "e219eee9fb3e",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9746533006639400506,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "bbd7b5318e0d4077",
@@ -502726,129 +502851,5 @@
   "sh": 9496092197252694536,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "0c0032e189d86582",
-  "ts": "2026-12-03T11:25:36+08:00",
-  "title": "云南为保护高原湖泊 立法管理农药兽药等的不合理使用",
-  "title_zh": "云南立法管理农药兽药等不合理使用",
-  "body": "中新网昆明12月3日电 (罗婕)2日，《云南省重点高原湖泊流域农业面源污染防治条例》(下称《条例》)由云南省第十四届人民代表大会常务委员会第二十七次会议通过，自2027年1月1日起施行。",
-  "summary": "云南省通过《重点高原湖泊流域农业面源污染防治条例》，自2027年1月1日起施行。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741872.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "可能影响农业相关板块，需关注相关企业环保合规情况。",
-  "cluster_id": "e02ef48579b3",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 15626768240924089430,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "00c5a6d21945de61",
-  "ts": "2026-12-03T11:25:06+08:00",
-  "title": "北京新旧动能转换持续加速 前10月计算机、通信和其他电子设备制造业利润同比增长超1倍",
-  "title_zh": "北京新旧动能转换持续加速 前10月计算机、通信和其他电子设备制造业利润同比增长超1倍",
-  "body": "日前，北京市统计局发布数据，今年前10月，全市规模以上工业企业实现营业收入26936亿元，同比增长1.5%；实现利润总额1759.1亿元，同比增长9.1%。此外，全市规模以上服务业企业总体运行平稳，营业收入保持增长。分行业看，在36个工业行业大类中，12个行业利润同比增长，2个行业由亏转盈。其中，计算机、通信和其他电子设备制造业实现利润总额625.8亿元，同比增长超1倍；电力、热力生产和供应业实现利润总额509.8亿元，同比增长21.1%；医药制造业实现利润总额132.5亿元，同比下降3.9%。",
-  "summary": "北京市前10月规模以上工业企业利润总额同比增长9.1%，计算机、通信和其他电子设备制造业利润同比增长超1倍。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqep0417077.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "相关行业公司盈利能力增强，或对相关ETF和期货品种构成利好。",
-  "cluster_id": "dbdfd3340ae6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13835155165062226394,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d5f19d5885c06e85",
-  "ts": "2026-12-03T11:23:48+08:00",
-  "title": "2026汽车产业与具身智能生态合作论坛在沪举办",
-  "title_zh": "2026汽车产业与具身智能生态合作论坛在沪举办",
-  "body": "中新网上海12月3日电(曹旭帆)“具身智行·生态共融”2026汽车产业与具身智能生态合作论坛2日在上海国家会展中心举行。本次论坛由上海市汽车零部件行业协会、法兰克福展览(上海)有限公司共同主办，沪上200余家汽车产业重点企业代表与会。",
-  "summary": "上海市汽车零部件行业协会与法兰克福展览公司共同主办论坛，200余家汽车企业代表参会。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741871.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "汽车产业链相关公司可能受关注",
-  "cluster_id": "15dc93442bb5",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17634712483671231145,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3ed1fcde7c044138",
-  "ts": "2026-12-03T11:23:28+08:00",
-  "title": "ANTHROPIC、亚马逊、苹果、谷歌、OPENAI发布联合声明",
-  "title_zh": "",
-  "body": "ANTHROPIC、亚马逊、苹果、谷歌、OPENAI发布联合声明。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3209787",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9736ec8d4c2a",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7397315362905139870,
-  "reason": "tier=55 ent=2['苹果', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "1a46faf0edbf6f4b",
-  "ts": "2026-12-03T11:23:17+08:00",
-  "title": "美国地质调查局：复活节岛东南海域发生5.6级地震",
-  "title_zh": "",
-  "body": "美国地质调查局：复活节岛东南海域发生5.6级地震。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9008333.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d20f17d6faaa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1917196072526401897,
-  "reason": "tier=55 ent=1['南海'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
  }
 ]
