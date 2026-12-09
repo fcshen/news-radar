@@ -1,5 +1,55 @@
 [
  {
+  "id": "ad5255342f06fe23",
+  "ts": "2026-12-10T06:04:09+08:00",
+  "title": "英伟达：新云合作伙伴在融资、数据中心基础设施建设进度上已经出现延迟，且后续可能继续遇到延期问题",
+  "title_zh": "英伟达：新云合作伙伴融资、数据中心建设延迟",
+  "body": "英伟达：新云合作伙伴在融资、数据中心基础设施建设进度上已经出现延迟，且后续可能继续遇到延期问题。",
+  "summary": "英伟达新云合作伙伴融资及数据中心建设进度延迟。",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqveu9777803.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "云计算板块可能受影响",
+  "cluster_id": "3e88f7e1c5c7",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2827062706183482748,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "82d913838d2bb291",
+  "ts": "2026-12-10T06:03:46+08:00",
+  "title": "英伟达(NVDA.O)：10K报告中的风险因素部分提及，有关政府调查、监管程序或诉讼的公告或进展”可能影响股价，即使财务",
+  "title_zh": "",
+  "body": "业绩达到或超出预期。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "d0cb3a28eb85",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14201062006645335519,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "292791778283d308",
   "ts": "2026-12-10T06:02:22+08:00",
   "title": "路透调查：58%的经济学家认为，接替日本央行鹰派审议委员高田创、田村直树的继任者最可能偏鸽派",
@@ -408,16 +458,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "281f4d82768b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3319527440144180429,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4db79ad1fdbc5816",
@@ -528,17 +579,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响相关芯片股表现",
   "cluster_id": "1a4fffa4a17b",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 445527917715022409,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1747,7 +1799,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0f1669954026",
@@ -1755,11 +1807,12 @@
    "华尔街见闻",
    "同花顺7×24",
    "东方财富7×24",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5068630292747798161,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=1"
  },
  {
   "id": "0c574d41fbac1b68",
@@ -502784,60 +502837,6 @@
   "pushed": false,
   "sh": 15449328626424400163,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0e9b2712965ed5e5",
-  "ts": "2026-12-03T11:55:24+08:00",
-  "title": "领益智造等成立机器人科技公司",
-  "title_zh": "领益智造等成立机器人科技公司",
-  "body": "企查查APP显示，近日，衡阳领润机器人科技有限公司成立，法定代表人为余雷，注册资本为5000万元，经营范围包含：智能机器人的研发；智能机器人销售；服务消费机器人制造；人工智能基础软件开发；人工智能硬件销售等。企查查股权穿透显示，该公司由领益智造全资子公司领益科技（深圳）有限公司、云港陪伴新智人（廊坊）科技有限公司等共同持股。",
-  "summary": "衡阳领润机器人科技有限公司成立，注册资本5000万元，经营范围涵盖智能机器人研发与销售。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9037945.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "机器人概念股可能受关注。",
-  "cluster_id": "bfa7bf35d4d5",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4927872291666483701,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f7cac6e963dd9e5e",
-  "ts": "2026-12-03T11:52:56+08:00",
-  "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面",
-  "title_zh": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面",
-  "body": "据比亚迪消息，当地时间2026年12月2日，比亚迪董事长兼总裁王传福在布达佩斯与匈牙利总理毛焦尔·彼得会面。双方围绕比亚迪在匈牙利的产业布局、本地化运营、供应链合作及未来发展规划等议题进行了交流。",
-  "summary": "比亚迪董事长王传福与匈牙利总理会面，讨论产业布局等议题。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqee6359429.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "比亚迪在欧洲市场布局或受关注",
-  "cluster_id": "2631ef1c9bfe",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5809869037550704679,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
