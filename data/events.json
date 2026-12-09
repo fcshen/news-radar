@@ -1,5 +1,55 @@
 [
  {
+  "id": "a9307f7adf772a66",
+  "ts": "2026-12-10T04:46:32+08:00",
+  "title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+  "title_zh": "乌克兰、美国和欧洲谈判代表讨论进一步和平谈判和安全保障",
+  "body": "KYIV, Dec 9 (Reuters) - Officials from Ukraine, the US and Europe discussed how to advance talks to achieve a settlement in the war with Russia, as well as security guarantees and post-war reconstruction, the head of the Ukrainian delegation said on Wednesday.\"We have agreed positions on the future of the talks process,\" Rustem Umerov wrote on Telegram after what he described as a weekly virtual meeting of the parties.",
+  "summary": "乌克兰、美国和欧洲官员讨论如何推进与俄罗斯的和平谈判，以及安全保障和战后重建。",
+  "url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8b9f84dc368e",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 8885566323982624201,
+  "reason": "tier=80 ent=1['ukraine'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "48be617fdb0784ec",
+  "ts": "2026-12-10T04:46:04+08:00",
+  "title": "Ethereum Foundation Enters 'War Mode' Against Quantum Threat, Eyes Early 2027 Upgrade",
+  "title_zh": "以太坊基金会对抗量子威胁，目标2027年第一季度升级",
+  "body": "The Ethereum Foundation wants to accelerate its Hegotá upgrade to the first quarter of 2027, giving users quantum-resistant wallet technology while developers work to secure the network’s underlying consensus mechanism.",
+  "summary": "以太坊基金会计划加速Hegotá升级至2027年第一季度，提供量子抗性钱包技术。",
+  "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "以太坊网络升级可能影响加密货币市场。",
+  "cluster_id": "edbb66a6d3f3",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 873860303091163144,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6a85cc57457486e3",
   "ts": "2026-12-10T04:45:32+08:00",
   "title": "芝加哥小麦期货跌约2.4%",
@@ -61,16 +111,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 30.0,
+  "score": 31.7,
   "level": "L0",
   "impact": "美联储政策动向或影响市场预期。",
   "cluster_id": "d6f8634a6b13",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12277014685468153982,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "47647156e9b0d321",
+  "ts": "2026-12-10T04:45:00+08:00",
+  "title": "COVID cases are rising — with a new variant that’s ‘primed to infect more people’",
+  "title_zh": "COVID病例上升——出现新变种‘更易感染更多人’",
+  "body": "COVID, flu and RSV cases are all increasing right as the holiday season begins",
+  "summary": "COVID、流感及RSV病例在假日季节开始时均上升",
+  "url": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "疫情加剧可能影响市场情绪",
+  "cluster_id": "dc133923a65d",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 256671013402433809,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -122,6 +198,81 @@
   "pushed": false,
   "sh": 4674710668259621629,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=1"
+ },
+ {
+  "id": "e3b7eede813796bc",
+  "ts": "2026-12-10T04:43:56+08:00",
+  "title": "U.S. stocks fall after Fed projects at least two rate hikes next year",
+  "title_zh": "美国股市下跌，美联储预计明年至少加息两次",
+  "body": "",
+  "summary": "美联储预计明年至少加息两次，美国股市下跌。",
+  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-dip-with-fed-rate-hike-nvidia-filing-in-focus-5075119",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "可能影响市场对加息预期，需关注利率变动对相关资产的影响。",
+  "cluster_id": "18c76efc774c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 343019060488850247,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "45f3ce0b909059f9",
+  "ts": "2026-12-10T04:42:25+08:00",
+  "title": "Air France-KLM sees stronger-than-expected Brazil results in 2026, adds peak-season flights",
+  "title_zh": "法国航空荷兰航空2026年巴西业绩超预期，增加旺季航班",
+  "body": "",
+  "summary": "法国航空荷兰航空预计2026年巴西业绩强于预期，并增加旺季航班。",
+  "url": "https://www.investing.com/news/stock-market-news/air-franceklm-sees-strongerthanexpected-brazil-results-in-2026-adds-peakseason-flights-5077326",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "航空股可能受益于业绩增长和航班增加。",
+  "cluster_id": "7071eac25a8b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8369289796573389718,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0ab454d0709f15fc",
+  "ts": "2026-12-10T04:41:18+08:00",
+  "title": "Earnings call transcript: EON Resources leans on debt cuts and drilling plans in Q3 2026",
+  "title_zh": "EON Resources Q3 2026 财季电话会议纪要：依赖债务削减和钻探计划",
+  "body": "",
+  "summary": "EON Resources Q3 2026 财季通过债务削减和钻探计划提升业绩。",
+  "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-eon-resources-leans-on-debt-cuts-and-drilling-plans-in-q3-2026-93CH-5077325",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7bf017c97cb0",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8304454246013994716,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "fe0ab3d8d90c2cfb",
@@ -198,6 +349,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=2 burst=1"
  },
  {
+  "id": "aee33fbac20fbeb0",
+  "ts": "2026-12-10T04:38:04+08:00",
+  "title": "Millennium pulls 30% of $3B stake from Taula Capital after losses, report says",
+  "title_zh": "Millennium撤资Taula Capital，减持30%3亿美元股份",
+  "body": "",
+  "summary": "Millennium从Taula Capital撤资，减持30%价值30亿美元的股份。",
+  "url": "https://www.investing.com/news/stock-market-news/millennium-pulls-30-of-3b-stake-from-taula-capital-after-losses-report-says-5077323",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "可能影响相关投资机构的市场地位和投资策略。",
+  "cluster_id": "85a30e63b01d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7893452311820201115,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "72442f2e62f18383",
   "ts": "2026-12-10T04:36:36+08:00",
   "title": "美国参议院议员团体反对E15法案，对农业法案构成威胁",
@@ -220,6 +396,31 @@
   "pushed": false,
   "sh": 12267807448691114227,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d0042c545017aa7f",
+  "ts": "2026-12-10T04:36:34+08:00",
+  "title": "Clear Channel Outdoor reshuffles senior leadership team",
+  "title_zh": "Clear Channel Outdoor 重整高管团队",
+  "body": "",
+  "summary": "Clear Channel Outdoor 对其高级管理层进行人事调整。",
+  "url": "https://www.investing.com/news/company-news/clear-channel-outdoor-reshuffles-senior-leadership-team-93CH-5077322",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1e92c34ab68c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16254726420528681700,
+  "reason": "tier=55 ent=1['nio'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -373,6 +574,31 @@
   "engine": "primary"
  },
  {
+  "id": "8bf2358c6ef3f1a3",
+  "ts": "2026-12-10T04:34:13+08:00",
+  "title": "Comcast’s Cavanagh pushes back on M&A rumors as NBCUniversal spinoff nears -report",
+  "title_zh": "康卡斯特否认并购传闻，NBCUniversal即将分拆",
+  "body": "",
+  "summary": "康卡斯特CEO Cavanagh否认并购传闻，同时NBCUniversal分拆临近。",
+  "url": "https://www.investing.com/news/stock-market-news/comcasts-cavanagh-pushes-back-on-ma-rumors-as-nbcuniversal-spinoff-nears-report-5077320",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3628eecf57a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 617508138354075140,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8f17884b16894cae",
   "ts": "2026-12-10T04:33:00+08:00",
   "title": "Micron’s stock is bouncing back from a bruising selloff",
@@ -420,6 +646,31 @@
   "pushed": false,
   "sh": 3061481718724719739,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5f0252e5ed88ab8c",
+  "ts": "2026-12-10T04:31:09+08:00",
+  "title": "Fed unanimously raises rates; stocks, Treasury yields pull back",
+  "title_zh": "美联储一致加息；股市、国债收益率回落",
+  "body": "",
+  "summary": "美联储一致通过加息，股市和国债收益率下降。",
+  "url": "https://www.investing.com/news/economy-news/instant-view-fed-unanimously-raises-rates-by-a-quarterpoint-5077212",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响市场情绪，需关注资金流向。",
+  "cluster_id": "fa4eb1b99d29",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4960996303753735602,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1463,17 +1714,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ce37942b0bc0",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 175456172540556009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "db4b79d1165a334f",
@@ -4344,16 +4596,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "16ab0349c1bb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11692824184229739514,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "6bc95978b3f5251c",
@@ -502614,256 +502867,6 @@
   "pushed": false,
   "sh": 1899159287025499410,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d0d0957ec6761bea",
-  "ts": "2026-12-03T10:39:41+08:00",
-  "title": "总书记关心非遗保护传承的故事",
-  "title_zh": "",
-  "body": "原标题：学习进行时｜促进非物质文化遗产融入现代生活、焕发时代光彩——总书记关心非遗保护传承的故事",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741789.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a42c311a7fd0",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 9965349317785059771,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a38857e7af32aee0",
-  "ts": "2026-12-03T10:38:35+08:00",
-  "title": "A股光刻胶板块盘中震荡拉升，联合化学、南大光电涨超10%，怡达股份涨近10%，容大感光、西陇科学、广信材料跟涨",
-  "title_zh": "A股光刻胶板块盘中震荡拉升，联合化学、南大光电涨超10%，怡达股份涨近10%，容大感光、西陇科学、广信材料跟涨",
-  "body": "A股光刻胶板块盘中震荡拉升，联合化学、南大光电涨超10%，怡达股份涨近10%，容大感光、西陇科学、广信材料跟涨。",
-  "summary": "光刻胶板块个股联合化学、南大光电等涨超10%，怡达股份涨近10%，其他个股跟涨。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "光刻胶板块个股表现活跃，或影响相关ETF及期货合约表现。",
-  "cluster_id": "69f3ae4d8161",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6810077228743003857,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fb2237c1bc7de5ba",
-  "ts": "2026-12-03T10:38:19+08:00",
-  "title": "EIA库存连续四周大幅累积，油价却照样反弹",
-  "title_zh": "",
-  "body": "除了美伊冲突常态化托底，还有一个供给端“炸弹”开始倒计时...",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236718",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "560290b23b56",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11276103573123091618,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2da7a1ad480ddce8",
-  "ts": "2026-12-03T10:38:18+08:00",
-  "title": "必和必拓：预计Josemaria和Filo矿床在超过70年的潜在开采寿命内，铜总产量约为4700万吨",
-  "title_zh": "必和必拓：预计Josemaria和Filo矿床铜总产量约4700万吨",
-  "body": "必和必拓：预计Josemaria和Filo矿床在超过70年的潜在开采寿命内，铜总产量约为4700万吨。",
-  "summary": "必和必拓预计Josemaria和Filo矿床铜总产量约4700万吨，开采寿命超70年。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "铜矿产量预期增加，或影响铜价及相关产业链公司股价。",
-  "cluster_id": "06d2660f7e3f",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17588429467585461840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b8e4547a53ea65e0",
-  "ts": "2026-12-03T10:37:52+08:00",
-  "title": "OPPO与阿里合作探索下一代“智能终端+个人智能体”",
-  "title_zh": "OPPO与阿里合作探索下一代“智能终端+个人智能体”",
-  "body": "【OPPO与阿里合作探索下一代“智能终端+个人智能体”】《科创板日报》获悉，OPPO与阿里巴巴达成深化战略合作，未来将围绕个人智能体、千问生态开放及大模型等方向开展体系化合作，共同探索“智能终端+个人智能体”的下一代业务形态。",
-  "summary": "OPPO与阿里巴巴达成深化战略合作，共同探索下一代智能终端业务形态。",
-  "url": "http://finance.eastmoney.com/a/202612033946360723.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能影响科技股及智能终端产业链相关公司股价。",
-  "cluster_id": "53ac4a09a426",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 18322196391370212427,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cc7777511eaeffec",
-  "ts": "2026-12-03T10:37:34+08:00",
-  "title": "必和必拓：预计Josemaria和Filo矿床在潜在矿山开采寿命内的黄金总产量约为9700万盎司，白银总产量约为18亿盎",
-  "title_zh": "",
-  "body": "司（按100%权益计算）。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c81595dc7126",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12901308011267079684,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "28494d93bae792d0",
-  "ts": "2026-12-03T10:36:52+08:00",
-  "title": "大和：下调华虹宏力目标价至130港元，重申“买入”评级",
-  "title_zh": "大和：下调华虹宏力目标价至130港元，重申“买入”评级",
-  "body": "大和发表报告指，华虹宏力完成整合华力微电子(HLMC)旗下Fab5，上调2026至2028年收入及每股盈测分别15%至33%，以及54%至151%，重申“买入”评级，目标价由139港元下调至130港元，以反映2026年11月股本发行及估值基准滚动至2027年底。该行指出，Fab5专注55/40纳米制程，估算第三季贡献收入1.84亿美元，毛利率及净利润率分别约45%及30%，明显高于公司原有水平；第三季公司净利1.23亿美元，其中Fab5贡献5,500万美元。该行预期2026年晶圆出货量同比升28%，平均售价升12%，2027年出货量再同比升18%，定价能力可延续。",
-  "summary": "大和下调华虹宏力目标价至130港元，上调2026-2028年盈利预测。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwh6440728.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "华虹宏力股价可能受评级和目标价调整影响。",
-  "cluster_id": "835061e89b2a",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 155396869353309404,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2a1eb72e73da9ee4",
-  "ts": "2026-12-03T10:36:32+08:00",
-  "title": "OGE Energy declares Q1 2027 dividend of $0.42875 per share",
-  "title_zh": "OGE能源宣布2027年第一季度每股派息0.42875美元",
-  "body": "",
-  "summary": "OGE能源公布2027年第一季度每股派息0.42875美元。",
-  "url": "https://www.investing.com/news/company-news/oge-energy-declares-q1-2027-dividend-of-042875-per-share-93CH-5063104",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4eaf0a34f766",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10371280597293318144,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "99b8bcabb686db3d",
-  "ts": "2026-12-03T10:35:44+08:00",
-  "title": "越南11月国际游客到访量超200万，同比增长2.1%",
-  "title_zh": "越南11月国际游客到访量超200万，同比增长2.1%",
-  "body": "周四公布的官方数据显示，11月份越南国际游客到访量同比增长2.1%，达到202万人次。前11个月游客总数同比增长12.6%，达到2155万人次。11月份来自中国的游客人数同比下降6.8%至435,293人次，来自韩国的游客人数同比下降16.1%至288,538人次。来自俄罗斯的游客人数同比增长27%，达到115739人次；来自菲律宾的游客人数增长39%，来自柬埔寨的游客人数增长71.7%。欧洲游客到访量同比增长5.5%，亚洲游客同比增长0.8%。",
-  "summary": "越南11月国际游客到访量同比增长2.1%，中国游客下降6.8%，俄罗斯游客增长27%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9092607.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "越南旅游业增长可能影响相关出口和消费股。",
-  "cluster_id": "9abdf75c6250",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2357342799202723302,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ec39e75426dba5f4",
-  "ts": "2026-12-03T10:35:17+08:00",
-  "title": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
-  "title_zh": "特朗普获赠印有自己肖像的地毯，问阿塞拜疆总统“这能踩吗？”",
-  "body": "中新网12月3日电 据美国有线电视新闻网(CNN)报道，当地时间12月1日，美国总统特朗普在白宫会见阿塞拜疆总统阿利耶夫时，获赠一张印有自己肖像的地毯。",
-  "summary": "美国总统特朗普在白宫会见阿塞拜疆总统时获赠印有特朗普肖像的地毯。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741829.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "567cec2ff431",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 764275697380570121,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
