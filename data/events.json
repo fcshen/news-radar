@@ -1,5 +1,103 @@
 [
  {
+  "id": "0e8b0c38ccc400a1",
+  "ts": "2026-12-10T03:06:00+08:00",
+  "title": "纽约期金失守3760美元/盎司，日内跌0.98%",
+  "title_zh": "",
+  "body": "纽约期金失守3760美元/盎司，日内跌0.98%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3816373.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "436c1ef4cb77",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 134947425106719181,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b9a89694cb759176",
+  "ts": "2026-12-10T03:05:09+08:00",
+  "title": "美联储点阵图：有至少17位官员认为2027年应继续加息",
+  "title_zh": "美联储点阵图：有至少17位官员认为2027年应继续加息",
+  "body": "美联储点阵图显示，以本次会议后的利率水平为基准，18名美联储官员中，有9位认为到2027年底应至少加息两次，有8位认为到2027年底应至少加息三次，有1位认为到2027年底应至少降息两次。",
+  "summary": "美联储点阵图显示，多数官员预计2027年将继续加息。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62,
+  "level": "L1",
+  "impact": "可能影响市场对美联储加息预期的判断。",
+  "cluster_id": "be94a46a7772",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10933353563267755569,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=Y spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b11c0b041d2a683b",
+  "ts": "2026-12-10T03:04:49+08:00",
+  "title": "巴林央行将隔夜存款利率上调25个基点",
+  "title_zh": "",
+  "body": "巴林央行将隔夜存款利率上调25个基点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "669d1d9cfbca",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 83398267984085051,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "131aeeae14f113f0",
+  "ts": "2026-12-10T03:04:18+08:00",
+  "title": "美联储政策制定者预计2027年GDP增长率为2.5%，高于9月份的2.4%",
+  "title_zh": "",
+  "body": "长期增长率预计为2.2%，高于9月份的2.0%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbac09c2ee72",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14202860625150355073,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "d313ce8e839d8900",
   "ts": "2026-12-10T03:04:06+08:00",
   "title": "美国联邦公开市场委员会12月9日会议声明全文",
@@ -86,16 +184,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c4c92ab53dd3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3658911620268626866,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "290d9ce4b0224db2",
@@ -356,16 +455,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "820eb4c0c675",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1170154238481341182,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4c497da9133c7c96",
@@ -380,7 +480,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 96.2,
+  "score": 98.2,
   "level": "L3",
   "impact": "",
   "cluster_id": "6e9822aee61e",
@@ -388,11 +488,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 9942139716457155766,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=8 burst=1",
   "tries": 1
  },
  {
@@ -458,17 +559,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 96.2,
+  "score": 98.2,
   "level": "L3",
   "impact": "可能影响美元流动性，间接影响全球金融市场。",
   "cluster_id": "ac78fa3bd2cf",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 11680382609136490014,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -502744,108 +502846,6 @@
   "pushed": false,
   "sh": 2359350409963484394,
   "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "d717eeea45904249",
-  "ts": "2026-12-03T09:13:47+08:00",
-  "title": "IFR：袁记食品香港IPO价格定在区间下半段内",
-  "title_zh": "",
-  "body": "IFR：袁记食品香港IPO价格定在区间下半段内。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwm2219759.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "059ba4633e8b",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12604607623198565368,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "9179fcccec7f88b8",
-  "ts": "2026-12-03T09:13:19+08:00",
-  "title": "Cathie Wood’s ARK sells Palantir stock, buys CRISPR",
-  "title_zh": "Cathie Wood的ARK基金出售Palantir股票，买入CRISPR",
-  "body": "",
-  "summary": "ARK基金出售Palantir股票，买入CRISPR股票。",
-  "url": "https://www.investing.com/news/company-news/cathie-woods-ark-sells-palantir-stock-buys-crispr-93CH-5063012",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能影响相关科技股表现。",
-  "cluster_id": "b4cbb98748b3",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1336821872794563155,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "2582e1e282c9bbd8",
-  "ts": "2026-12-03T09:13:04+08:00",
-  "title": "卢伟冰官宣小米18标准版本月发布",
-  "title_zh": "",
-  "body": "【卢伟冰官宣小米18标准版本月发布】12月3日，小米合伙人、集团总裁卢伟冰宣布，全新小米18本月即将发布。",
-  "summary": "",
-  "url": "http://finance.eastmoney.com/a/202612033946251569.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "af24d4c84c0f",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9541375487432244226,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "de2002c6e57e28b1",
-  "ts": "2026-12-03T09:12:30+08:00",
-  "title": "以平台化、智能化为核心！科创供应链正在我国加速兴起",
-  "title_zh": "以平台化、智能化为核心！科创供应链正在我国加速兴起",
-  "body": "中国物流与采购联合会今天（3日）在2026公共采购行业年会上发布《科创供应链发展报告（2026）》。根据报告，经过多年实践，我国科创供应链建设已经取得了一系列成果，以平台化、智能化为核心的科创供应链正在我国加速兴起。根据报告，我国是全球供应链最重要的经济体之一。高度发达的供应链，不仅能够支持大规模产品的持续输出和基础设施的建设，而且为科技创新提供了得天独厚的物质条件。截至目前，我国已基本建成层级清晰、功能互补的国家科技创新平台体系，为基础型科创供应链发展提供了顶层支撑。我国布局建设了77个国家重大科技基础设施，总规模居世界第二。",
-  "summary": "中国物流与采购联合会发布《科创供应链发展报告》，指出我国科创供应链建设取得成果，平台化、智能化趋势明显。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwm2218686.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "供应链升级可能影响相关产业链公司业绩",
-  "cluster_id": "6b6ded0f9c69",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 10725122461220776009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  }
 ]
