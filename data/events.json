@@ -1,5 +1,30 @@
 [
  {
+  "id": "036a9762a4109a31",
+  "ts": "2026-12-10T03:11:30+08:00",
+  "title": "交易员充分消化美联储到4月再加息两次的预期",
+  "title_zh": "",
+  "body": "交易员充分消化美联储到4月再加息两次的预期。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110975.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 90.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "2470ceef86cb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 9525402602656904632,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=1",
+  "tries": 1
+ },
+ {
   "id": "5e1c47582f684398",
   "ts": "2026-12-10T03:10:13+08:00",
   "title": "沙特中央银行将逆回购利率上调25个基点，将回购利率上调25个基点",
@@ -60,18 +85,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "美联储加息预期增强，可能影响全球资本流向。",
   "cluster_id": "75a525ce5140",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9944232549292934153,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "ae852e54964a2589",
@@ -231,16 +258,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "436c1ef4cb77",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 134947425106719181,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "299ed28e07c82ff6",
@@ -255,16 +283,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 51.2,
+  "score": 52.9,
   "level": "L1",
   "impact": "可能影响加密货币市场情绪。",
   "cluster_id": "628c42d8e7e6",
   "sources": [
-   "Cointelegraph"
+   "Cointelegraph",
+   "Decrypt"
   ],
   "pushed": false,
   "sh": 16026518691017398402,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -343,6 +372,31 @@
   "pushed": false,
   "sh": 83398267984085051,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "114cdb24fec7a092",
+  "ts": "2026-12-10T03:04:42+08:00",
+  "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+  "title_zh": "联邦大麻禁令影响 THC 饮料、酿酒商和农民",
+  "body": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+  "summary": "联邦对大麻基 THC 产品实施限制，可能对快速增长行业产生广泛影响。",
+  "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "可能影响相关行业公司股价及投资策略。",
+  "cluster_id": "f940e7c96035",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 1726476766547754860,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "131aeeae14f113f0",
@@ -457,17 +511,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "c4c92ab53dd3",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3658911620268626866,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "290d9ce4b0224db2",
@@ -834,18 +889,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 98.2,
+  "score": 100.0,
   "level": "L3",
   "impact": "可能影响美元流动性，间接影响全球金融市场。",
   "cluster_id": "ac78fa3bd2cf",
   "sources": [
    "金十数据",
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 11680382609136490014,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=N spread=6 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -959,16 +1015,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 84.0,
+  "score": 86.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "91528094c7e7",
   "sources": [
-   "美联储"
+   "美联储",
+   "CNBC Economy"
   ],
   "pushed": true,
   "sh": 11417716135215440703,
-  "reason": "tier=100 ent=1['federal reserve'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=100 ent=1['federal reserve'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -1409,17 +1466,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "20fbe1889cdf",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9535162113009911218,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "6b3ff9432785177c",
@@ -1807,16 +1865,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 17.2,
+  "score": 20.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "d716770afb55",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1614876955254012053,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "08a4a6a567e03623",
@@ -502788,58 +502848,5 @@
   "sh": 3272973551643223590,
   "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=10 burst=5",
   "tries": 1
- },
- {
-  "id": "31db398b12eaee61",
-  "ts": "2026-12-03T09:19:54+08:00",
-  "title": "湖南发布首批4家国家级零碳园区培育名单",
-  "title_zh": "湖南发布首批4家国家级零碳园区培育名单",
-  "body": "据湖南日报，湖南省发展和改革委员会、省工业和信息化厅、省能源局12月1日联合发布通知，确定望城经济技术开发区、株洲高新技术产业开发区河西示范园、祁阳高新技术产业开发区、郴州经济开发区等4家园区为首批国家级零碳园区湖南省培育名单，标志着湖南零碳园区建设进入培育推进阶段。",
-  "summary": "湖南省确定望城经开区等4家园区为首批国家级零碳园区培育名单。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能促进相关环保、新能源板块投资。",
-  "cluster_id": "ef36f986b2df",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14492546887515653680,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "aae8d1425c27ac54",
-  "ts": "2026-12-03T09:19:27+08:00",
-  "title": "碳酸锂主力合约日内涨超2.00%，现报88060元/吨",
-  "title_zh": "",
-  "body": "碳酸锂主力合约日内涨超2.00%，现报88060元/吨。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "24689496fe03",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 6785343733649648229,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=5"
  }
 ]
