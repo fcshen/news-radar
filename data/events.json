@@ -1,5 +1,81 @@
 [
  {
+  "id": "c1727a412ebf2b01",
+  "ts": "2026-12-09T11:16:40+08:00",
+  "title": "Singapore man saved from altitude sickness at Chinese hospital, pledges US$15,000 yearly",
+  "title_zh": "新加坡男子因救治承诺每年捐助新疆医院1.5万美元",
+  "body": "A 76-year-old Singaporean man has pledged to donate 100,000 yuan (US$15,000) each year to a small hospital in northwestern China after its medical staff saved his life. Koh Sim Hock made the decision and signed a donation agreement with Shache County People’s Hospital in Xinjiang in late October, according to the People’s Daily. On October 14, while travelling in the county with his wife, Koh was suddenly struck by acute high-altitude pulmonary oedema, a severe form of altitude sickness that...",
+  "summary": "新加坡76岁男子因救治承诺，每年向新疆莎车县人民医院捐助10万元人民币。",
+  "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377371/singapore-man-saved-altitude-sickness-chinese-hospital-pledges-us15000-yearly",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1c7f4bc8e633",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 1988928541036658282,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "8ad492ee99678716",
+  "ts": "2026-12-09T11:16:21+08:00",
+  "title": "欧盟将两美企列为首批云计算服务“守门人”企业",
+  "title_zh": "欧盟将亚马逊、微软列为首批云计算服务“守门人”企业",
+  "body": "欧盟委员会8日宣布，根据欧盟《数字市场法》，将美国亚马逊公司和微软公司认定为云计算服务领域首批“守门人”企业。两家公司须在6个月内确保旗下云计算服务符合该法的相关规定。(新华社)",
+  "summary": "欧盟委员会将亚马逊和微软列为云计算服务领域首批“守门人”企业，要求其6个月内合规。",
+  "url": "https://news.10jqka.com.cn/20261209/c682687721.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "科技股可能受影响",
+  "cluster_id": "34b9af47f978",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 12103253151082079186,
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "eb6847a1aa2bb388",
+  "ts": "2026-12-09T11:15:47+08:00",
+  "title": "市场关注美联储会议释放的需求信号，铜价上涨",
+  "title_zh": "市场关注美联储会议释放的需求信号，铜价上涨",
+  "body": "金十数据12月9日讯，随着投资者等待美联储于晚些时候公布利率决议，以及可能影响大宗商品需求的明年货币政策线索，铜价上涨。交易员已将“加息25个基点”纳入定价预期；决议公布后，市场焦点将转向美联储主席沃什的简报，以及他对美联储政策考量的阐述。利率上升会推高借贷成本、放缓经济增长，并抑制大宗商品需求。过去一个月，工业金属市场与全球股市和债市情绪变化密切相关，人工智能投资热潮是其中的重要推动因素之一。铜价已从9月接近每吨15000美元的历史高位大幅回落，美元走强以及部分金属从美国库存中流出的迹象，进一步加大了铜价压力。分析师表示，受科技股波动影响，市场风险偏好受抑，铜价将在窄幅区间内震荡。",
+  "summary": "美联储会议临近，铜价受需求预期上涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "美联储政策或影响大宗商品价格，需关注相关行业及期货表现。",
+  "cluster_id": "a1252cf5e215",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 14683999422915980409,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "6796c10224f454e4",
   "ts": "2026-12-09T11:15:38+08:00",
   "title": "现货白银涨超1%",
@@ -85,16 +161,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响苹果相关产业链公司股价。",
   "cluster_id": "5cd23a64b431",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7535805261994457748,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502819,80 +502896,6 @@
   "pushed": false,
   "sh": 5000624310345116057,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "32d0decefb7fc284",
-  "ts": "2026-12-02T15:22:29+08:00",
-  "title": "Man arrested for flying drone during Hong Kong’s Interpol ban",
-  "title_zh": "香港警方逮捕一名在禁飞期间飞无人机男子",
-  "body": "Hong Kong police have arrested a man for allegedly flying a drone during a blanket ban imposed for the Interpol General Assembly, in the first reported case since the special controls came into force. The force said the 32-year-old mainland Chinese man was arrested in Central at about 9am on Wednesday on suspicion of operating a drone within a restricted flying zone without permission. Officers also seized a small drone. The Central district investigation team is handling the case. The arrest...",
-  "summary": "香港警方逮捕一名32岁中国男子，涉嫌在禁飞区非法操作无人机。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376554/man-arrested-flying-drone-during-hong-kongs-interpol-ban",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "50e1c1f619a4",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 78300073043872648,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "303301b8689d33f1",
-  "ts": "2026-12-02T15:21:31+08:00",
-  "title": "台湾今日股市交易呈现外资净卖超2.67亿元新台币",
-  "title_zh": "",
-  "body": "台湾今日股市交易呈现外资净卖超2.67亿元新台币。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatrpf2557579.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9a0a55736609",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7507448786585392247,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "a2fff9c3a196cf3c",
-  "ts": "2026-12-02T15:21:03+08:00",
-  "title": "美国11月ADP就业报告将于北京时间今晚21:15公布，就业增长会如期放缓，还是意外走强",
-  "title_zh": "美国11月ADP就业报告将于北京时间今晚21:15公布，就业增长会如期放缓，还是意外走强",
-  "body": "作为周五非农报告的重要前瞻，若数据明显超预期，美联储加息押注或面临调整，投资者需警惕美元和黄金短线波动。",
-  "summary": "美国11月ADP就业报告今晚公布，就业增长或放缓或走强。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "美元、黄金波动或影响市场情绪。",
-  "cluster_id": "c60ce00f2ec1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14211880096935449770,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
