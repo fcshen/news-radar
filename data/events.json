@@ -1,5 +1,30 @@
 [
  {
+  "id": "5e15e01bca6aef48",
+  "ts": "2026-12-10T03:28:25+08:00",
+  "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+  "title_zh": "美联储加息，特朗普要求降息 - 这意味着什么",
+  "body": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+  "summary": "美联储加息，影响房贷、车贷等。",
+  "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 75.0,
+  "level": "L2",
+  "impact": "可能影响市场对美联储政策预期。",
+  "cluster_id": "df5ee4e83895",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 7512251280335849649,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8bb83c3557cae79f",
   "ts": "2026-12-10T03:27:10+08:00",
   "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
@@ -502831,29 +502856,5 @@
   "sh": 18161962902064996371,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "adfe8d54ea6eec71",
-  "ts": "2026-12-03T09:38:15+08:00",
-  "title": "壳牌投资沙捞越四个海上天然气田",
-  "title_zh": "",
-  "body": "壳牌投资沙捞越四个海上天然气田。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9023757.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "273f0e1003c6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1501736148505520705,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
