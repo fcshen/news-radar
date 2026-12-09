@@ -1,5 +1,31 @@
 [
  {
+  "id": "2b9a1234f8e0e07e",
+  "ts": "2026-12-10T03:53:18+08:00",
+  "title": "沃什暗示点阵图或被取消",
+  "title_zh": "沃什暗示点阵图或被取消",
+  "body": "美联储主席沃什表示，他预计美联储将在“新的一年”调整季度经济预测。沃什倾向于尽可能少提供前瞻指引，甚至不提供前瞻指引。他本人尚未以美联储主席身份参与过点阵图预测。在谈及同事们在美联储点阵图中给出的经济预测时，沃什表示：“我们确定另一种做法之前，我会尽职介绍他们的点阵图。我预计我们会在新的一年作出决定。”",
+  "summary": "美联储主席沃什表示，预计将调整季度经济预测，倾向于减少前瞻指引，未参与过点阵图预测。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "美联储点阵图调整可能影响市场预期。",
+  "cluster_id": "e4bfc22420b9",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3908175096609702133,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "87f68849737f6941",
   "ts": "2026-12-10T03:51:06+08:00",
   "title": "沃什称多项通胀指标显示价格压力",
@@ -73,6 +99,31 @@
   "pushed": false,
   "sh": 9838689565928206905,
   "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "3b5e6aa5a752414e",
+  "ts": "2026-12-10T03:48:37+08:00",
+  "title": "Rate Hike Will Help Fed Hit Inflation Goal, Warsh Says",
+  "title_zh": "美联储Warsh：加息有助于实现2%通胀目标",
+  "body": "Federal Reserve Chair Kevin Warsh says today's interest rate hike will help the committee reach it's target of 2% inflation. He speaks in Washington. (Source: Bloomberg)",
+  "summary": "美联储主席Warsh表示，今日加息有助于实现2%通胀目标。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/rate-hike-will-help-fed-hit-inflation-goal-warsh-says-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "可能影响美联储政策预期，进而影响市场利率预期。",
+  "cluster_id": "7f1939cae18e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2314042688661383875,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "40c8275b7dc0367e",
@@ -337,17 +388,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4b21e8d17f24",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11722887970272719013,
-  "reason": "tier=55 ent=2['美联储', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['美联储', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "502cb8c809e809f7",
@@ -412,16 +464,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 41.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "b7c239ced2ee",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6349416245857758082,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "28b20c79c0441426",
@@ -511,17 +564,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "b7392f71aace",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 14664498924881056200,
-  "reason": "tier=55 ent=2['央行', '美联储'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['央行', '美联储'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -562,17 +616,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "38aba5924735",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14669439899470867160,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "bc809c15fb74efd4",
@@ -502811,58 +502866,6 @@
   "pushed": false,
   "sh": 16009965312449355846,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1bbbb5e608f66e8c",
-  "ts": "2026-12-03T09:58:41+08:00",
-  "title": "潘功胜：中国资本市场从过去传统产业占较大比重 逐步转变为科技创新企业占更大比重",
-  "title_zh": "潘功胜：中国资本市场从过去传统产业占较大比重 逐步转变为科技创新企业占更大比重",
-  "body": "央行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上表示，中国包括人工智能在内的科技创新和产业发展深度融合，有力推动了中国经济转型升级和高质量发展，并深刻改变着中国资本市场的结构。中国资本市场从过去传统产业占较大比重，逐步转变为科技创新企业占更大比重，金融体系和实体经济的适配性不断增强。",
-  "summary": "央行行长潘功胜指出，中国资本市场结构转变，科技创新企业占比提升。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9050730.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "科技创新企业占比提升可能影响相关板块表现。",
-  "cluster_id": "3a53c79d4b11",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 984323534807827227,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f6521d019aaf121f",
-  "ts": "2026-12-03T09:58:32+08:00",
-  "title": "A股贵金属板块震荡回暖，兴业银锡涨超4%，株冶集团、招金黄金、西部黄金、西部黄金、湖南白银等跟涨",
-  "title_zh": "A股贵金属板块震荡回暖，兴业银锡涨超4%，株冶集团、招金黄金、西部黄金、湖南白银等跟涨",
-  "body": "A股贵金属板块震荡回暖，兴业银锡涨超4%，株冶集团、招金黄金、西部黄金、西部黄金、湖南白银等跟涨。",
-  "summary": "A股贵金属板块震荡回暖，兴业银锡涨超4%，株冶集团、招金黄金、西部黄金、湖南白银等跟涨。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "贵金属板块个股表现活跃，或影响相关ETF及期货价格。",
-  "cluster_id": "0a032213970f",
-  "sources": [
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 982791992242147228,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
