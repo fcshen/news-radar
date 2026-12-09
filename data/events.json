@@ -1,5 +1,79 @@
 [
  {
+  "id": "5e1c47582f684398",
+  "ts": "2026-12-10T03:10:13+08:00",
+  "title": "沙特中央银行将逆回购利率上调25个基点，将回购利率上调25个基点",
+  "title_zh": "",
+  "body": "沙特中央银行将逆回购利率上调25个基点，将回购利率上调25个基点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwt6110381.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 80.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "5484d1260a6f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7001124121092244334,
+  "reason": "tier=55 ent=1['沙特'] pred=2 conv=0 combo=31 rel=29 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "4085dc88e8b3bef9",
+  "ts": "2026-12-10T03:09:44+08:00",
+  "title": "日元兑美元跌至161.59，为7月30日以来最低",
+  "title_zh": "",
+  "body": "日元兑美元跌至161.59，为7月30日以来最低。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3817731.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "54b2557b96ab",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 370241195066512442,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "1eba7f313c4a7699",
+  "ts": "2026-12-10T03:09:38+08:00",
+  "title": "美联储传声筒：点阵图比市场预期更偏鹰派 美联储官员准备打一场更持久的抗通胀之战",
+  "title_zh": "美联储传声筒：点阵图比市场预期更偏鹰派 美联储官员准备打一场更持久的抗通胀之战",
+  "body": "金十数据12月10日讯，“美联储传声筒”Nick Timiraos：美联储官员周三加息，并暗示明年可能进一步加息，释放出准备打一场更持久抗通胀之战的信号。就在几天前，特朗普曾私下向美联储理事施压，要求降低利率。此次决议将利率上调25个基点，至4%至4.25%的区间，这是美联储三个月内第二次加息。FOMC全票通过了这一决定。点阵图比市场预期更偏鹰派：多数官员预计，2027年还将进一步加息2至3次。",
+  "summary": "美联储加息25个基点，点阵图显示2027年可能再加息2-3次。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "美联储加息预期增强，可能影响全球资本流向。",
+  "cluster_id": "75a525ce5140",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9944232549292934153,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ae852e54964a2589",
   "ts": "2026-12-10T03:08:11+08:00",
   "title": "2年期美国国债收益率抹去跌幅，升至4.84%",
@@ -237,11 +311,12 @@
   "cluster_id": "be94a46a7772",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10933353563267755569,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=Y spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=Y spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -306,17 +381,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "美债收益率或上升，美元走强，对A股、ETF、期货或有压力。",
   "cluster_id": "d1b40e1f5bf6",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1211068388407664185,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -528,16 +604,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "e1067d65a850",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14596802584830019435,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "a2f6c7acc64069d2",
@@ -706,17 +783,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 96.2,
+  "score": 98.2,
   "level": "L3",
   "impact": "",
   "cluster_id": "740dcd6c8be8",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 12538868010742614388,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -502763,80 +502841,5 @@
   "pushed": false,
   "sh": 6785343733649648229,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "5d30f452381ef5de",
-  "ts": "2026-12-03T09:18:55+08:00",
-  "title": "South Korea approves record budget increase for next year",
-  "title_zh": "韩国批准明年创纪录预算增加",
-  "body": "",
-  "summary": "韩国政府批准明年预算增加至创纪录水平。",
-  "url": "https://www.investing.com/news/economy-news/south-korea-approves-record-budget-increase-for-next-year-5063025",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能提振韩国经济预期，影响相关出口企业股价。",
-  "cluster_id": "ae7048d86086",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6150133309658208566,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "53886f932d71bfdf",
-  "ts": "2026-12-03T09:18:45+08:00",
-  "title": "甲醇连续主力合约日内涨1%，现报3388.00元",
-  "title_zh": "",
-  "body": "甲醇连续主力合约日内涨1%，现报3388.00元。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3e7ab27161d8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2605902029337201195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3231ea5347c56e42",
-  "ts": "2026-12-03T09:17:17+08:00",
-  "title": "上一交易日ETF两市融资融券余额1226.17亿元",
-  "title_zh": "上一交易日ETF两市融资融券余额1226.17亿元",
-  "body": "截至12月2日，ETF两市融资融券余额1226.17亿元，分类型来看，股票型ETF两融余额755.94亿元，债券型ETF两融余额47.11亿元，商品型ETF两融余额105.49亿元，QDII型ETF两融余额317.63亿元。其中，两融余额最高的非货币型ETF分别是恒生科技ETF（513180）、创业板ETF（159915）、黄金ETF（518880），两融余额分别为76.99亿元、52.87亿元、52.19亿元。",
-  "summary": "12月2日，ETF两市融资融券余额1226.17亿元，股票型ETF占比最高。",
-  "url": "https://news.10jqka.com.cn/20261203/c682484957.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "ETF两融余额变化可能反映市场情绪。",
-  "cluster_id": "051eb980eb03",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12015314284922178566,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
