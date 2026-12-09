@@ -134,17 +134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "关注电力设备板块，可能影响相关ETF和个股表现。",
   "cluster_id": "19238bb1cca7",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17315107011853324617,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -209,16 +210,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1ddd4090461b",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 936792918818330752,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "debace2620b63e4e",
@@ -243,6 +245,31 @@
   "pushed": false,
   "sh": 17323428765544405423,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "6a466b0e1d42a8a9",
+  "ts": "2026-12-09T12:16:19+08:00",
+  "title": "国台办批民进党操弄所谓“反渗透法”",
+  "title_zh": "国台办批民进党操弄所谓“反渗透法”",
+  "body": "中新网12月9日电 12月9日，国务院台办举行例行新闻发布会。有记者问，台湾正在酝酿“反渗透法”修法，对于“跨国迫害”行为，将严厉打击受境外敌对势力驱使的在台协力者，此外，“外国代理人登记制度”也纳入讨论。请问国台办是否评估，若修法后，对于大陆的涉台活动会有什么影响？影响面如何？陆方与台商、台青互动，或是邀请台湾的县市长赴陆是否都会更为谨慎？",
+  "summary": "国台办批民进党修法“反渗透法”，讨论“外国代理人登记制度”。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745414.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "574da95e8847",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 13839043258876955996,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "89e976b88877d274",
@@ -502872,30 +502899,5 @@
   "pushed": false,
   "sh": 4324654876667485503,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "5b309750f19013cc",
-  "ts": "2026-12-02T15:58:13+08:00",
-  "title": "Fubon Financial 3Q26 slides: record profit, all subsidiaries post gains",
-  "title_zh": "富邦金融3Q26业绩：创纪录利润，所有子公司均实现盈利",
-  "body": "",
-  "summary": "富邦金融第三季度实现创纪录利润，旗下所有子公司均实现盈利。",
-  "url": "https://www.investing.com/news/company-news/fubon-financial-3q26-slides-record-profit-all-subsidiaries-post-gains-93CH-5060536",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "富邦金融业绩向好可能提振金融板块信心。",
-  "cluster_id": "ac95f4e544a8",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9549113361438956580,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
