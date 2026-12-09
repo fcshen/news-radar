@@ -1,5 +1,30 @@
 [
  {
+  "id": "f84127ff0d207016",
+  "ts": "2026-12-10T03:13:54+08:00",
+  "title": "分析师：美债市场不买账？沃什治下的点阵图正面临考验",
+  "title_zh": "分析师：美债市场不买账？沃什治下的点阵图正面临考验",
+  "body": "金十数据12月10日讯，分析师Chris Anstey评美联储利率决议：说实话，美国国债市场的反应没有我原本预想的那么大。两年期美债收益率目前仅上涨约1个基点，而在美联储决议公布前，它还曾下跌约3个基点。这可能是因为交易员早已基本预料到点阵图会释放鹰派信号。另一种可能是，市场对沃什执掌下的美联储所发布的点阵图不太看重。毕竟，在每季度举行的这类预测中，沃什并不会提交自己的利率预测。俗话说，“人多力量大”。12名投票委员立场一致，这使得外界很难指责美联储某些政策制定者在今天的加息决定中掺杂政治考量。",
+  "summary": "分析师Chris Anstey评美联储利率决议，美债市场反应平淡，两年期美债收益率仅微幅上涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 42.7,
+  "level": "L0",
+  "impact": "美联储利率决议或影响全球金融市场，需关注其对A股、ETF及期货市场的影响。",
+  "cluster_id": "cae1f15f159a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3679598716396942904,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "036a9762a4109a31",
   "ts": "2026-12-10T03:11:30+08:00",
   "title": "交易员充分消化美联储到4月再加息两次的预期",
@@ -161,16 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 47.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "9cdc8b88e083",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 260153380679066297,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "968496c51ccb80d6",
@@ -486,16 +513,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 41.9,
   "level": "L0",
   "impact": "可能影响美元走势及全球金融市场。",
   "cluster_id": "21110f338a2d",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9676179519342159651,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502818,35 +502846,5 @@
   "sh": 12289901747887534429,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "faf36b2e7501bb8e",
-  "ts": "2026-12-03T09:20:22+08:00",
-  "title": "央行进行 4,510 亿元人民币隔夜逆回购操作 操作利率 1.25%",
-  "title_zh": "",
-  "body": "央行进行 4,510 亿元人民币隔夜逆回购操作 操作利率 1.25%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 100.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "1c8d74b24f05",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻",
-   "同花顺7×24",
-   "东方财富7×24",
-   "中新网财经"
-  ],
-  "pushed": true,
-  "sh": 3272973551643223590,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=10 burst=5",
-  "tries": 1
  }
 ]
