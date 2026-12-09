@@ -1,5 +1,55 @@
 [
  {
+  "id": "05d3ada05e3cf37c",
+  "ts": "2026-12-10T02:11:49+08:00",
+  "title": "加拿大总理卡尼将不会出席本周与印度总理莫迪在多伦多的集会",
+  "title_zh": "",
+  "body": "加拿大总理卡尼将不会出席本周与印度总理莫迪在多伦多的集会。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqkra6734806.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f556944263e9",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8212780076958136385,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "f5d7c8972cc3813c",
+  "ts": "2026-12-10T02:09:34+08:00",
+  "title": "也门胡塞武装：过去24小时内，沙特战机发动68次空袭和导弹袭击，目标是首都萨那以及拉赫季、焦夫、马里卜、萨达、哈杰、阿姆",
+  "title_zh": "也门胡塞武装：沙特战机发动68次空袭和导弹袭击",
+  "body": "兰、塔伊兹和荷台达省的民用目标。袭击由从海米斯穆谢特和塔伊夫基地起飞的“F-15”和“台风”战机实施，导弹袭击则来自纳季兰，造成数十人死亡、受伤，其中大多数是妇女和儿童。自沙特—美国侵略升级、针对我国以来，空袭和导弹袭击总数已达7155次。",
+  "summary": "沙特战机对也门多地进行空袭和导弹袭击，造成伤亡。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "地缘政治紧张可能影响能源市场。",
+  "cluster_id": "f7975a11d0f8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5900153161341818307,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2c3539abb3216cc5",
   "ts": "2026-12-10T02:08:53+08:00",
   "title": "美银CEO：预计今年贷款增长8%",
@@ -37,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响能源及军工板块。",
   "cluster_id": "d771931044f8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6421148750718977061,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -212,17 +263,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c9c349f90234",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18148016915682465737,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5"
  },
  {
   "id": "bb44a471818c0d54",
@@ -372,6 +424,31 @@
   "pushed": false,
   "sh": 702515037772487703,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "51aec23f47961a3f",
+  "ts": "2026-12-10T02:00:35+08:00",
+  "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+  "title_zh": "英伟达优先发展胜于治理，现在付出代价",
+  "body": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+  "summary": "英伟达在黄仁勋领导下成为全球最有价值公司，但公司治理未成熟。",
+  "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "英伟达治理问题可能影响其股价及行业地位。",
+  "cluster_id": "b9cc3582e748",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2289474763347397703,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -700,6 +777,31 @@
   "pushed": false,
   "sh": 3759004170523636227,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
+ },
+ {
+  "id": "2cdefef5de11e227",
+  "ts": "2026-12-10T01:55:15+08:00",
+  "title": "House, Senate tee up dueling proposals to avert government shutdown",
+  "title_zh": "国会为避免政府关门提出对峙提案",
+  "body": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+  "summary": "美国政府资金将于周五到期，国会紧急通过延期法案以避免政府关门。",
+  "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能影响政府支出和宏观经济政策。",
+  "cluster_id": "8bd818de9b38",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 1372534458419760,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "ae67cbab0293db7d",
@@ -502778,107 +502880,6 @@
   "pushed": false,
   "sh": 17065365305156492862,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "84290cac4f791681",
-  "ts": "2026-12-03T08:17:58+08:00",
-  "title": "Wynn, Ross Get DOJ Backing in Challenge to NY Pied-A-Terre Tax",
-  "title_zh": "威尼、罗斯获司法部支持挑战纽约第二住宅税",
-  "body": "Casino magnate Steve Wynn and former US Commerce Secretary Wilbur Ross got the backing of the US Department of Justice in their suit against New York’s controversial new tax on second homes.",
-  "summary": "史蒂夫·威尼和威尔伯·罗斯在美国司法部支持下，对纽约新第二住宅税提起诉讼。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-03/wynn-ross-get-doj-backing-in-challenge-to-ny-pied-a-terre-tax",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b0901c4c2bef",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 119049592699265353,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "77cfcc96dec9a866",
-  "ts": "2026-12-03T08:17:14+08:00",
-  "title": "全球最大白银ETF--iShares Silver Trust持仓较上日减少61.65吨，当前持仓量为15642.51吨",
-  "title_zh": "",
-  "body": "欢迎点击查看数据中心...",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f7b0d759ffba",
-  "sources": [
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 13648611269922546394,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "f1c9f6fb2277f2c3",
-  "ts": "2026-12-03T08:16:31+08:00",
-  "title": "美国纽约州民主党众议员Gregory Meeks：Teter对英伟达与特朗普政府达成的协议有意见",
-  "title_zh": "美国纽约州民主党众议员Gregory Meeks：Teter对英伟达与特朗普政府达成的协议有意见",
-  "body": "美国纽约州民主党众议员Gregory Meeks：Teter对英伟达与特朗普政府达成的协议有意见。",
-  "summary": "美国纽约州民主党众议员Gregory Meeks表示，Teter对英伟达与特朗普政府达成的协议持有异议。",
-  "url": "https://wallstreetcn.com/livenews/3209698",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f736fc26c247",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12938260979006750842,
-  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "0875a7a22f62da86",
-  "ts": "2026-12-03T08:16:03+08:00",
-  "title": "Kymera therapeutics CEO sells $1.48M in stock to cover taxes",
-  "title_zh": "Kymera Therapeutics CEO 卖股148万美元缴税",
-  "body": "",
-  "summary": "Kymera Therapeutics首席执行官出售价值148万美元的股票以支付税款。",
-  "url": "https://www.investing.com/news/insider-trading-news/kymera-therapeutics-ceo-sells-148m-in-stock-to-cover-taxes-93CH-5062953",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "43771971ea3e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13957326188552817714,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
