@@ -1,5 +1,29 @@
 [
  {
+  "id": "1ad580b1a9e242ac",
+  "ts": "2026-12-10T05:33:13+08:00",
+  "title": "英伟达已向美国证券交易委员会提交10-Q季度报告",
+  "title_zh": "",
+  "body": "英伟达已向美国证券交易委员会提交10-Q季度报告。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqveu9763225.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9740a87b89aa",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1701322314984326163,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "509e411f978191e4",
   "ts": "2026-12-10T05:25:09+08:00",
   "title": "特朗普抨击美联储政策，呼吁降息",
@@ -2536,16 +2560,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b37d06f481a5",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10839254762312204618,
-  "reason": "tier=55 ent=2['特朗普', 'intel'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['特朗普', 'intel'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502825,31 +502850,5 @@
   "pushed": false,
   "sh": 12341213619043042111,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "ccb5a293fc5c122b",
-  "ts": "2026-12-03T11:20:00+08:00",
-  "title": "美元指数突破105关口，日内涨0.15%",
-  "title_zh": "",
-  "body": "美元指数突破105关口，日内涨0.15%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwh6469259.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "49ee0aa09cc5",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 558376706524675049,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
