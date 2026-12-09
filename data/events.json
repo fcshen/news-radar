@@ -1,5 +1,56 @@
 [
  {
+  "id": "1bbd73947064dcd9",
+  "ts": "2026-12-10T04:53:43+08:00",
+  "title": "美联储加息后美债收益率先涨后跌",
+  "title_zh": "美联储加息后美债收益率先涨后跌",
+  "body": "金十数据12月10日讯，美联储主席沃什召开新闻发布会期间，美债收益率涨势逐渐消退。沃什重申，美联储理事会致力于推动通胀回落至2%的目标水平。官员们公布的经济预测则显示，未来仍有进一步收紧货币政策的空间。美联储宣布加息后，美债收益率随即上升，这一决定此前已在市场预料之中。但随着沃什回答记者提问，收益率走势逆转，转而下跌。AllianceBernstein经济学家埃里克·温格罗表示：“似乎几乎没有疑问，除非发生重大意外，否则利率还将进一步上升。”",
+  "summary": "美联储加息后美债收益率先升后降，沃什重申通胀目标。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 90.2,
+  "level": "L3",
+  "impact": "美债收益率波动可能影响全球资金流向。",
+  "cluster_id": "988558fa95b4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 12112839193535382514,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "6365db888d91117c",
+  "ts": "2026-12-10T04:53:00+08:00",
+  "title": "Microsoft’s stock is having its worst day since February. Here’s why.",
+  "title_zh": "微软股价遭遇2月来最差表现，原因何在？",
+  "body": "Analysts point to cybersecurity jitters and new cloud regulations in Europe.",
+  "summary": "分析师指出，网络安全担忧和欧洲新云规导致微软股价下跌。",
+  "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响相关科技股表现",
+  "cluster_id": "06396ae6404c",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4797002273267239168,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fad9eb28132d43b0",
   "ts": "2026-12-10T04:52:59+08:00",
   "title": "全票通过加息、上调经济增长预期、推迟通胀达标时间、点阵图上移，美联储释放出更为强硬的政策信号",
@@ -95,6 +146,31 @@
   "pushed": false,
   "sh": 14108941236936573468,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "74573c7aeca4581d",
+  "ts": "2026-12-10T04:48:20+08:00",
+  "title": "How Lowe's plans to gain more market share in a slow housing market",
+  "title_zh": "劳氏计划在房地产市场放缓时增加市场份额",
+  "body": "Lowe's said at its investor day on Wednesday that it's aiming to grow regardless of the slow housing market.",
+  "summary": "劳氏周三在其投资者日表示，无论房地产市场放缓，都旨在增长。",
+  "url": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "家居建材股可能受益于劳氏策略调整",
+  "cluster_id": "9487da8f386b",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 9349860273550448673,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2464,17 +2540,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "外围市场波动或影响投资者情绪。",
   "cluster_id": "1c2ea57ade5d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9976898365240798440,
-  "reason": "tier=55 ent=2['美联储', '纳斯达克'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['美联储', '纳斯达克'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502789,83 +502866,6 @@
   "pushed": false,
   "sh": 1619082395755612767,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fba5c493f627dcd6",
-  "ts": "2026-12-03T10:44:04+08:00",
-  "title": "花旗：老铺黄金12月加大折扣促销，评级“买入”，目标价310港元",
-  "title_zh": "花旗：老铺黄金12月加大折扣促销，评级“买入”，目标价310港元",
-  "body": "花旗发表研报指，老铺黄金近期折扣提高5个百分点，预期在金价疲弱下，有关推广将于12月持续。考虑到黄金存货新采购有限、成本大致稳定，预期较高价格折扣将拖累12月毛利率至38%，第四季毛利率39%至40%，对比该行估算第二季介乎46%至47%、第三季介乎40%至41%；2026年下半年毛利率料约40%，对比2026年上半年41.3%。该行预期，若金价反弹，毛利率因折扣可能收窄而回升，反之亦然；加大折扣后需求能否提振仍有待观察。该行对其评级“买入”，目标价310港元，在中国黄金珠宝板块更看好周大福。",
-  "summary": "花旗研报称老铺黄金12月提高折扣，预计毛利率下降，评级“买入”，目标价310港元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9102383.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "老铺黄金股价波动可能影响相关ETF和期货产品。",
-  "cluster_id": "71516268fb82",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4732657302713341688,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "69661845df2e56c3",
-  "ts": "2026-12-03T10:43:41+08:00",
-  "title": "华康股份：舟山华康目前处于产能释放和市场开拓阶段",
-  "title_zh": "华康股份：舟山华康产能释放和市场开拓中",
-  "body": "华康股份在12月3日举行的2026年第三季度业绩说明会上表示，子公司舟山华康目前处于产能释放和市场开拓阶段，尚未实现预期利润，为快速抢占市场，公司针对液体产品调整市场拓展策略，销售产品结构比例变动导致毛利率下降，对盈利形成阶段性压力。公司将持续优化产品结构、推进高附加值产品投产、降本增效，力争改善盈利。",
-  "summary": "华康股份子公司舟山华康产能释放，市场开拓，尚未盈利。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkaviwn9101963.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "子公司业务影响公司整体业绩，可能影响股价。",
-  "cluster_id": "c3e3c10d4b0e",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11012458199617275657,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "82707b72b2a782fe",
-  "ts": "2026-12-03T10:41:59+08:00",
-  "title": "BBC launches independent review of its coverage of Israel and Palestine",
-  "title_zh": "BBC启动对以巴报道独立审查",
-  "body": "Five-member panel to spend a year assessing the BBC s reporting for accuracy, fairness and context.",
-  "summary": "BBC成立五人小组，评估报道准确性、公平性和背景。",
-  "url": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.7,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d0c612d9f790",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 13464645111298205705,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
