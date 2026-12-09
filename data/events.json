@@ -1,5 +1,30 @@
 [
  {
+  "id": "d44427855bbeeba2",
+  "ts": "2026-12-10T04:26:42+08:00",
+  "title": "摩根大通：美联储点阵图揭示了“我们错得有多离谱”",
+  "title_zh": "摩根大通：美联储点阵图揭示了“我们错得有多离谱”",
+  "body": "摩根资产管理首席投资官Bob Michele表示，美联储政策制定者的预测暴露了他们对进一步加息必要性的担忧，并给华尔街上了关于2027年前景“我们错得有多离谱”的一课。Michele表示：“争论的焦点不是明年再加息一次还是两次，而是明年再加息两次还是三次。让我们把话说清楚。此前没人讨论过这一点。”Michele发表评论前，美联储刚刚宣布加息25个基点，符合华尔街预期，并无视了唐纳德·特朗普总统要求“大幅”降息的要求。Michele表示，令人意外的要点在于点阵图显示，提交预测的18名联邦公开市场委员会成员中，有8人预计明年可能加息三次。周三的会议为美联储这一年画上了句号，无论FOMC内部还是外部都经历了非凡的一年。这一年的行动包括凯文·沃什（Kevin Warsh）作为主席上任及其新的沟通优先事项计划；自2023年以来的首次加息；以及特朗普对央行施加的史无前例的压力，要求采取更鸽派的政策，包括对即将离任的主席杰罗姆·鲍威尔（Jerome Powell）长达数月的攻击。",
+  "summary": "摩根大通指出美联储点阵图显示部分委员预计明年可能加息三次。",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3845999.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "美联储加息预期影响市场利率预期，可能影响资产价格。",
+  "cluster_id": "98e14ef3cf39",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15711407484160770997,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "937145db4da4d7eb",
   "ts": "2026-12-10T04:25:26+08:00",
   "title": "大和资本：美联储高估了明年通胀居高不下的程度",
@@ -8446,17 +8471,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.0,
+  "score": 49.0,
   "level": "L0",
   "impact": "可能影响政府支出和宏观经济政策。",
   "cluster_id": "8bd818de9b38",
   "sources": [
    "CNBC Top",
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 1372534458419760,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502837,32 +502863,5 @@
   "sh": 8293782439012920948,
   "reason": "tier=80 ent=1['airbus'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d037c3bc357a4162",
-  "ts": "2026-12-03T10:26:10+08:00",
-  "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
-  "title_zh": "也门胡塞武装导弹袭击沙特首都，造成4人受伤",
-  "body": "Four ⁠people were injured when ⁠shrapnel from an intercepted ⁠missile launched by Yemen’s Houthis fell on an office tower in the Saudi capital Riyadh early on Thursday, Saudi Civil Defence said, amid escalating fighting between the kingdom and the Iran-aligned ‌group. The wounded included two Saudi citizens and two Egyptian residents, whose injuries ranged from minor to moderate, Civil Defence said, adding that emergency teams responded to the incident at 1.59am local time. A Saudi-led military...",
-  "summary": "胡塞武装导弹袭击沙特首都利雅得，造成4人受伤，包括两名沙特公民和两名埃及居民。",
-  "url": "https://www.scmp.com/news/world/middle-east/article/3376649/riyadh-office-tower-damaged-4-injured-latest-houthi-missile-attack",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 88.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "f4f456392ea7",
-  "sources": [
-   "SCMP",
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 2400303030049521633,
-  "reason": "tier=80 ent=1['houthi'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
