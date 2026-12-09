@@ -1,5 +1,30 @@
 [
  {
+  "id": "a4129c61cc2e9608",
+  "ts": "2026-12-09T14:31:22+08:00",
+  "title": "12月9日：“农产品批发价格200指数”比昨天上升0.26个点",
+  "title_zh": "12月9日：“农产品批发价格200指数”比昨天上升0.26个点",
+  "body": "据农业农村部监测，12月9日“农产品批发价格200指数”为114.45，比昨天上升0.26个点，“菜篮子”产品批发价格指数为114.58，比昨天上升0.29个点。截至今日14:00时，全国农产品批发市场猪肉平均价格为15.34元/公斤，比昨天上升0.2%；牛肉75.52元/公斤，比昨天下降0.3%；羊肉67.77元/公斤，比昨天上升0.1%；鸡蛋9.10元/公斤，比昨天上升0.2%；白条鸡17.00元/公斤，比昨天下降0.4%。重点监测的28种蔬菜平均价格为4.35元/公斤，比昨天上升0.2%；重点监测的6种水果平均价格为6.88元/公斤，比昨天上升1.2%。鲫鱼19.04元/公斤，比昨天上升2.8%；鲤鱼13.42元/公斤，比昨天下降0.2%；白鲢鱼10.30元/公斤，比昨天上升0.5%；大带鱼44.06元/公斤，比昨天上升1.0%。今日，国内鲜活农产品批发市场重点监测的46个品种中，与昨天相比价格升幅前五名的是洋白菜、鲫鱼、菠萝、巨峰葡萄和西瓜，幅度分别为5.0%、2.8%、2.1%、2.1%和1.7%；价格降幅前五名的是大葱、大黄花鱼、鸭梨、葱头和花鲢鱼，幅度分别为1.7%、1.5%、1.2%、1.2%和1.1%。",
+  "summary": "12月9日，农产品批发价格200指数上升0.26个点，猪肉、鸡蛋价格上涨，牛肉、白条鸡价格下降。",
+  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2413231.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "农产品价格波动可能影响相关农业股及食品相关ETF表现。",
+  "cluster_id": "15b9d745d874",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3354280968122127230,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "573420784ba3ae15",
   "ts": "2026-12-09T14:30:17+08:00",
   "title": "隆基绿能李振国：光储结合是必选项，绿电制淀粉能效超自然光合作用一个数量级",
@@ -86,16 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "df7768b4d39a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1351233940344186418,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "3998454f807f724b",
@@ -110,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "新能源汽车产业链相关企业或受影响",
   "cluster_id": "37a26e9f154a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8270534011100083101,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -135,16 +163,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "汽车出口增长或提振相关产业链公司业绩。",
   "cluster_id": "eee0fcc1f36d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15445358675432837063,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -195,6 +224,31 @@
   "pushed": false,
   "sh": 15047303521189896937,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "221fbc711ac7caa1",
+  "ts": "2026-12-09T14:27:42+08:00",
+  "title": "“双城论坛”将在台北举办 国台办：相信论坛会继续发挥积极作用",
+  "title_zh": "“双城论坛”将在台北举办 国台办：相信论坛会继续发挥积极作用",
+  "body": "中新社北京12月9日电 (记者 刘大炜 李百加)“2026上海台北城市论坛”将于12月16日在台北举行。国务院台办发言人朱凤莲9日在北京表示，相信今年论坛的举办将会继续为促进两岸交流合作、增进两岸同胞福祉、推进两岸关系和平发展发挥积极作用。",
+  "summary": "2026上海台北城市论坛将于12月16日在台北举行，国台办发言人表示论坛将发挥积极作用。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745466.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "两岸关系影响相关行业投资情绪。",
+  "cluster_id": "68241fea6c8e",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3240111936762160331,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -269,6 +323,31 @@
   ],
   "pushed": false,
   "sh": 11880791771197065098,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1ee85897bbc3119e",
+  "ts": "2026-12-09T14:25:34+08:00",
+  "title": "日本多个机场值机系统发生故障 日航和全日空受影响",
+  "title_zh": "日本多个机场值机系统故障 日航全日空受影响",
+  "body": "【日本多个机场值机系统发生故障 日航和全日空受影响】日本航空和全日空12月9日发布消息称，当日下午起，东京羽田机场等日本多个机场的值机系统发生故障。日航表示，安检和登机已受到影响。全日空称，目前没有出现较大影响，问题正在逐步得到解决。",
+  "summary": "日本多机场值机系统故障，日航和全日空受影响，安检和登机受阻。",
+  "url": "https://finance.eastmoney.com/a/202612093951069183.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "航空股可能受短期波动影响。",
+  "cluster_id": "0baf956381ca",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9921499825398967241,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -3104,16 +3183,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "台湾股市下跌可能影响相关ETF表现。",
   "cluster_id": "c70ccdbb9569",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16286564498193341289,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502834,81 +502915,5 @@
   "sh": 6567170416260338762,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "700fbe7eaecb5c37",
-  "ts": "2026-12-02T16:55:50+08:00",
-  "title": "中天科技成立能源科技公司 含储能技术服务业务",
-  "title_zh": "中天科技成立能源科技公司 含储能技术服务业务",
-  "body": "企查查APP显示，近日，江苏崇能能源科技有限公司成立，法定代表人为张祥，注册资本为2000万元，经营范围包含发电业务、输电业务、供（配）电业务；储能技术服务；光伏发电设备租赁；电力电子元器件销售等。企查查股权穿透显示，该公司由中天科技间接全资持股。（人民财讯）",
-  "summary": "中天科技成立崇能能源科技，注册资本2000万元，涉发电、储能技术服务等。",
-  "url": "https://news.10jqka.com.cn/20261202/c682463115.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "储能概念股可能受关注",
-  "cluster_id": "6b531eae3802",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2544426008405437027,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6806a2a35d1851f4",
-  "ts": "2026-12-02T16:55:39+08:00",
-  "title": "恒瑞医药：12月2日回购15万股A股用于员工持股计划",
-  "title_zh": "恒瑞医药：12月2日回购15万股A股用于员工持股计划",
-  "body": "恒瑞医药公告称，公司于2026年12月2日通过上海证券交易所回购15万股A股股份，占事件前已发行股份（不含库存股）的0.002%，回购价格区间为每股47.74元-47.83元，回购总金额为717.08万元，所购股份拟持作库存股用于A股员工持股计划。截至2026年12月2日，公司已发行股份（不含库存股）总数为63.77亿股，库存股数量为199.72万股，已发行股份总数为63.79亿股。",
-  "summary": "恒瑞医药12月2日回购15万股A股，用于员工持股计划。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatrph9423285.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "公司回购可能影响股价及市场情绪。",
-  "cluster_id": "eeb6c82099bd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 433471063767692147,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e21c823299b6979b",
-  "ts": "2026-12-02T16:54:55+08:00",
-  "title": "土耳其博塔斯公司与Mercuria签署LNG运输船期租协议",
-  "title_zh": "",
-  "body": "土耳其博塔斯公司与Mercuria签署LNG运输船期租协议。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatrpa6935191.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eee207f661d0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12049702047514585487,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
