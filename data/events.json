@@ -1,5 +1,79 @@
 [
  {
+  "id": "278eedc5623b7cae",
+  "ts": "2026-12-10T06:07:31+08:00",
+  "title": "英伟达：未能有效管控通过“Speak Up”热线提交的举报的评估与升级流程",
+  "title_zh": "",
+  "body": "英伟达：未能有效管控通过“Speak Up”热线提交的举报的评估与升级流程。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "29dd4a025b3a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12058037483577991258,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "9cea14d94ce58bc0",
+  "ts": "2026-12-10T06:06:49+08:00",
+  "title": "Commentary: Daily Nvidia revelations expose Jensen Huang’s deep failure",
+  "title_zh": "评论：每日英伟达揭露黄仁勋的严重失误",
+  "body": "With each passing day, the picture emerging of Nvidia is one that makes its CEO look dangerously incompetent, says Dave Lee for Bloomberg Opinion.",
+  "summary": "每日英伟达新消息显示CEO黄仁勋能力堪忧。",
+  "url": "https://www.channelnewsasia.com/",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.3,
+  "level": "L0",
+  "impact": "英伟达股价波动可能影响相关ETF和期货产品。",
+  "cluster_id": "a104c7e20542",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 1587028231454508058,
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "38ba671691dc0d7c",
+  "ts": "2026-12-10T06:06:49+08:00",
+  "title": "英伟达(NVDA.O)：正收到监管机构广泛的信息要求，有关GPU销售、供应分配、基础模型及合作伙伴关系的信息问询",
+  "title_zh": "英伟达(NVDA.O)：正收到监管机构广泛的信息要求，有关GPU销售、供应分配、基础模型及合作伙伴关系的信息问询",
+  "body": "英伟达(NVDA.O)：正收到监管机构广泛的信息要求，有关GPU销售、供应分配、基础模型及合作伙伴关系的信息问询。",
+  "summary": "英伟达收到监管机构关于GPU销售、供应分配等信息的广泛问询。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "可能影响相关产业链公司业绩预期。",
+  "cluster_id": "8707e6da27fc",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7644853000216225659,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ad5255342f06fe23",
   "ts": "2026-12-10T06:04:09+08:00",
   "title": "英伟达：新云合作伙伴在融资、数据中心基础设施建设进度上已经出现延迟，且后续可能继续遇到延期问题",
@@ -409,16 +483,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3668cb109706",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 18145684598593577070,
-  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "32b010b49102b397",
@@ -469,6 +544,31 @@
   "pushed": false,
   "sh": 3319527440144180429,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "f5398d242505c5a2",
+  "ts": "2026-12-10T05:58:00+08:00",
+  "title": "Commentary: Merging Tesla with SpaceX never made sense",
+  "title_zh": "评论：合并特斯拉与SpaceX从未有意义",
+  "body": "The maths behind the proposed merger of Elon Musk’s car and rocket companies never added up, says Gary Sernovitz for the New York Times.",
+  "summary": "纽约时报评论员Gary Sernovitz称，Elon Musk提出的合并特斯拉与SpaceX的计划在数学上从未合理。",
+  "url": "https://www.channelnewsasia.com/commentary/tesla-spacex-merger-elon-musk-premium-trillion-6650666",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.3,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "35a5d8b2a01c",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 5117241658203401473,
+  "reason": "tier=55 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "4db79ad1fdbc5816",
@@ -502737,106 +502837,5 @@
   "pushed": false,
   "sh": 14849653109738513299,
   "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "87eb1ec5cc622340",
-  "ts": "2026-12-03T11:57:51+08:00",
-  "title": "智利车厘子上岸了！开柜两小时卖八成 全国采购商涌入“抢鲜”",
-  "title_zh": "智利车厘子上岸了！开柜两小时卖八成 全国采购商涌入“抢鲜”",
-  "body": "12月1日晚，一艘来自智利的货船靠泊广州南沙港，这是国内迎来的智利2026—2027产季首船海运直航车厘子。12月2日凌晨，这批约3700吨、200多柜的车厘子完成卸货，随后被陆续发往全国各大水果批发市场。“车厘子自由”距离国内消费者又近了一步。",
-  "summary": "智利2026-2027产季首船车厘子抵达广州南沙港，约3700吨车厘子被发往全国市场。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741893.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3bdd2c93f8c1",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 3725185049675440451,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c2b85d0e5f2be7c8",
-  "ts": "2026-12-03T11:57:43+08:00",
-  "title": "世界经济论坛称 未来五年AI将重塑数百万个工作岗位",
-  "title_zh": "世界经济论坛称 未来五年AI将重塑数百万个工作岗位",
-  "body": "根据世界经济论坛，人工智能(AI)将在未来五年创造数百万个就业岗位，但许多因AI而失业的劳动者可能难以找到新工作。世界经济论坛周四发布的报告称，总体而言，雇主预计到2032年全球将新增2.17亿个就业岗位，同时有1.28亿个岗位消失，净增加8900万个岗位。其中，人工智能预计将创造约1900万个新增岗位，同时导致1800万个岗位消失，成为推动就业市场变化的最大单一因素。",
-  "summary": "世界经济论坛报告预测AI将创造1900万个新岗位，同时导致1800万个岗位消失。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2263220.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "AI相关行业或受影响，需关注相关公司业绩和行业动态。",
-  "cluster_id": "4cb5d36f46b8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 543320494653522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7157efe5e199e8b7",
-  "ts": "2026-12-03T11:56:43+08:00",
-  "title": "现代汽车斥资20亿美元建成的电动车工厂投产，直面更为严峻的全球市场",
-  "title_zh": "现代汽车斥资20亿美元建成的电动车工厂投产，直面更为严峻的全球市场",
-  "body": "现代汽车公司正式启用了其在韩国三十年来首个全新工厂——一座耗资20亿美元的电动汽车工厂。此举表明，尽管全球需求起伏不定且面临中国车企的激烈竞争，现代汽车仍坚定致力于发展纯电动汽车。该工厂年产能最高可达20万辆电动汽车，使现代汽车在韩国的国内年总产能突破200万辆。这座占地55万平方米的工厂位于港口城市蔚山（Ulsan）的现代汽车综合园区内，原址为试车场。工厂将投产包括全新上市的捷尼赛思（Genesis）GV90电动车在内的多款车型，并将作为高科技蓝图，为现代汽车在全球其他工厂应用人工智能和机器人技术提供示范。",
-  "summary": "现代汽车启用20亿美元电动车工厂，年产能20万辆。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "电动汽车行业竞争加剧，相关产业链或受影响。",
-  "cluster_id": "86918ae11942",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 225722732583646784,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dd87d2db840e8f89",
-  "ts": "2026-12-03T11:55:36+08:00",
-  "title": "中石油联合宇树科技布局雄安 将协同开展工业具身智能机器人研发应用",
-  "title_zh": "中石油联合宇树科技布局雄安 将协同开展工业具身智能机器人研发应用",
-  "body": "据“雄安发布”消息，近日，中石油集团昆仑制造有限公司（简称“中石油昆仑制造”）与宇树科技在雄安新区完成合资公司注册——中石油（雄安）具身智能科技有限公司，注册资本4800万元。下一步，双方将协同开展工业具身智能机器人研发应用。依托昆仑制造开放油气行业试验平台与应用场景，宇树科技提供具身智能机器人产品与核心算法，面向油气高危场景开展机器人应用研发，探索以机器人替代人员开展高风险作业路径，同步拓展智慧能源、工业运维、城市应急等应用方向，打造可复制、可推广的工业具身智能产品体系。（每日经济新闻）",
-  "summary": "中石油昆仑制造与宇树科技在雄安成立合资公司，注册资本4800万元，开展工业机器人研发应用。",
-  "url": "https://news.10jqka.com.cn/20261203/c682493922.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能推动工业自动化相关概念股表现",
-  "cluster_id": "daf4f28e1bb1",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15449328626424400163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
