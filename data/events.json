@@ -1,5 +1,30 @@
 [
  {
+  "id": "1bccaca858201a26",
+  "ts": "2026-12-10T06:20:42+08:00",
+  "title": "Sen. Lummis pushes crypto ETF protections amid warnings over future quantum threats",
+  "title_zh": "Lummis 提出加密货币 ETF 保护法案",
+  "body": "Amid concerns about cryptographic threats, outgoing Sen. Cynthia Lummis introduced a bill that would protect customers' assets in crypto ETFs",
+  "summary": "离任参议员Lummis提出法案，保护加密货币ETF客户资产。",
+  "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "加密货币ETF监管加强，可能影响相关产品投资情绪。",
+  "cluster_id": "6bc5742c2c1d",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 4193856827790797830,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "73c2a1e3f380b7b2",
   "ts": "2026-12-10T06:18:41+08:00",
   "title": "博通首席执行官：前沿模型客户对人工智能的需求继续超过我们的供应能力",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bdce95679715",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12812713066112533595,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "6ffdb5c479f49e11",
@@ -789,6 +815,31 @@
   "pushed": false,
   "sh": 11275205164156246208,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c8104eff9489382f",
+  "ts": "2026-12-10T06:04:49+08:00",
+  "title": "Congressional stock trading bans with GOP support up for House votes",
+  "title_zh": "国会共和党推动限制国会成员及政府官员股票交易",
+  "body": "Congressional Republicans are racing to pass legislation to curb members of Congress and other government officials from profiting off the stock market.",
+  "summary": "美国国会共和党推动通过限制国会成员及其他政府官员从股市获利的立法。",
+  "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3b8113c9702f",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 1649594855667247570,
+  "reason": "tier=80 ent=1['congress'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502777,56 +502828,5 @@
   "pushed": false,
   "sh": 6231311245237558748,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "f295c4fb743ca8d6",
-  "ts": "2026-12-03T12:13:50+08:00",
-  "title": "博雷顿：签订战略合作框架协议，拟在莫桑比克合作投资最多8亿美元",
-  "title_zh": "",
-  "body": "博雷顿：签订战略合作框架协议，拟在莫桑比克合作投资最多8亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4bdfdfc842e9",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16569786078891371867,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "11d84a5523bbbb0e",
-  "ts": "2026-12-03T12:13:24+08:00",
-  "title": "思科瑞：文昌项目建设按计划推进，尚未产生实质性营收",
-  "title_zh": "思科瑞：文昌项目建设按计划推进，尚未产生实质性营收",
-  "body": "思科瑞在2026年第三季度业绩说明会上表示，文昌项目由子公司海南国星飞测实施，目前项目建设按计划推进，尚未产生实质性营收。项目后续仍要完成设备调试、方法验证、客户认可及产能爬坡等工作。项目重大进展达到披露标准后，公司将及时披露。",
-  "summary": "思科瑞文昌项目建设按计划，未产生营收。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqek9050810.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "项目进展可能影响公司业绩预期。",
-  "cluster_id": "c15ad06a95f3",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11589688486412719444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
