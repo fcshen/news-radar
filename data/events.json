@@ -1,5 +1,55 @@
 [
  {
+  "id": "b2cbdbf648c826a6",
+  "ts": "2026-12-09T13:12:35+08:00",
+  "title": "US Congress to weigh 2027 defence bill plugging China AI chip export loopholes",
+  "title_zh": "美国国会考虑2027年国防法案，堵住中国AI芯片出口漏洞",
+  "body": "Washington is moving to slam shut the remaining loopholes in its chip export regime under a sweeping defence bill that seeks to block top-tier Nvidia AI processors from entering China and presses allies to cut off chip tool maintenance for Chinese foundries. The negotiated text of the Fiscal Year 2027 National Defence Authorisation Act (NDAA), released late on Tuesday US time, heads to the House Rules Committee on Wednesday before going to both chambers of Congress for final passage. Republican...",
+  "summary": "美国拟通过2027年国防授权法案，限制高端Nvidia AI芯片进入中国，并要求盟友切断对中国晶圆厂的芯片工具维护。",
+  "url": "https://www.scmp.com/tech/tech-war/article/3377386/us-congress-weigh-2027-defence-bill-plugging-china-ai-chip-export-loopholes",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "c508f7723dd3",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 12337559958539601974,
+  "reason": "tier=80 ent=1['congress'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1dbb2e1b3a3c2118",
+  "ts": "2026-12-09T13:12:09+08:00",
+  "title": "光大期货：议息前夜多空谨慎，短线黄金波动或加剧",
+  "title_zh": "光大期货：议息前夜多空谨慎，短线黄金波动或加剧",
+  "body": "美联储议息会议前夕，资金偏谨慎，隔夜伦敦现货贵金属震荡偏弱。市场静待美联储议息会议结果、美元指数近两日小幅下跌，另外世界黄金协会披露11月全球黄金ETF出现六个月来首次月度净流出，多头在决议落地前普遍保持谨慎。短线黄金波动或加剧，关注宏观事件落地后贵金属的方向抉择。 宏观方面，有新“美联储通讯社”之称的Timiraos指出，美联储加息之际，官员们对后续紧缩路径分歧加剧。通胀持续高企、企业涨价压力未消，市场已开始降温，但部分官员认为政策仍不够紧。12月加息本身几乎不存在悬念，关注点在于沃什的表态，以及明年一季度加息两次的概率，议息结果前市场表现出应有的谨慎。美联储观察今早数据显示，12月加息25个基点概率94.9%（加息50个基点5.1%），明年1月，累计加息25个基点概率29.5%、累计50个基点67%、累计75个基点3.5%。另外宏观数据端，美国10月贸易逆差扩大15%至1203亿美元，创纪录的进口主要由AI基础设施建设相关的计算机及配件、半导体、电信设备进口激增推动；通胀预期方面，纽约联储11月一年期通胀预期降至3.5%（前值3.91%），继续回落。当前美联储加息已是“箭在弦上”，市场焦点转向2027年利率路径信号。（光大期货）",
+  "summary": "美联储议息前夕，市场谨慎，黄金震荡偏弱，全球黄金ETF净流出，通胀预期回落。",
+  "url": "https://news.10jqka.com.cn/20261209/c682692969.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "黄金波动加剧或影响相关期货、ETF表现。",
+  "cluster_id": "3b7069542ec4",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 6059461427586667987,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2ae9282e864cd191",
   "ts": "2026-12-09T13:10:52+08:00",
   "title": "牧原股份：公司2026年11月的生猪养殖完全成本在11.4元/kg左右",
@@ -112,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "航空发动机服务协议可能影响相关航空股和航空设备供应商股价。",
   "cluster_id": "962a02a0150b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4696301123926005214,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -3337,16 +3388,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "公司减资可能影响投资者信心。",
   "cluster_id": "96d10cef59b5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4715346909105792266,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502872,57 +502924,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "d2f789aafb8b85f4",
-  "ts": "2026-12-02T16:11:20+08:00",
-  "title": "青海春天：控股股东西藏荣恩拟协议转让5.00%股份",
-  "title_zh": "青海春天：控股股东西藏荣恩拟协议转让5.00%股份",
-  "body": "青海春天公告，控股股东西藏荣恩科技有限公司于2026年12月1日与宗晓签署股份转让协议，拟以3.8元/股协议转让其持有的公司无限售流通股29353100股，占公司总股本的5.00%，转让价款合计1.12亿元。本次权益变动后，西藏荣恩持股比例由32.13%降至27.13%，其与一致行动人肖融合计持股比例由41.80%降至36.80%，不会导致公司控股股东及实际控制人变更。本次协议转让尚需上海证券交易所合规性确认后方能办理股份过户手续。受让方承诺自标的股份过户登记之日起12个月内不减持。",
-  "summary": "青海春天控股股东西藏荣恩拟协议转让5%股份，转让价款1.12亿元。",
-  "url": "https://news.10jqka.com.cn/20261202/c682457425.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能影响公司股权结构和股价波动。",
-  "cluster_id": "3c5868360107",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17450479920389835078,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "20800dd601574655",
-  "ts": "2026-12-02T16:11:20+08:00",
-  "title": "日元尾部风险对冲需求升温，汇率逼近161关口",
-  "title_zh": "日元尾部风险对冲需求升温，汇率逼近161关口",
-  "body": "日元兑美元逼近161关口，交易员开始布局应对日元大幅波动，虽然已实现波动率回落，但对冲极端行情的需求上升。美元兑日元一周期10delta蝶式期权报价226个基点，接近周二创下的235个基点、五个月高位。美元兑日元基本持平，报160.82；一周期已实现波动率跌至9月初以来最低水平，尾部风险对冲需求同步走高。该期限隐含波动率最高上行80个基点至8.26%，为10月30日以来最高。一周期风险逆转指标当前为117个基点，看跌期权溢价高于看涨期权，处于4月底以来美元看空程度最弱的区间附近。上述指标显示，交易员正在为双向大幅波动做准备：行情既可能向162附近技术阻力位上行，也可能因日本政府干预风险出现快速反转。",
-  "summary": "日元兑美元逼近161关口，交易员对冲日元波动需求上升。",
-  "url": "https://finance.sina.cn/7x24/2026-12-02/detail-inkatrph9386376.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "日元波动可能影响相关资产价格。",
-  "cluster_id": "38c260aabca2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14997079071692735617,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
