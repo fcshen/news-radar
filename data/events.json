@@ -1,5 +1,29 @@
 [
  {
+  "id": "45f0292ce9536825",
+  "ts": "2026-12-09T23:32:59+08:00",
+  "title": "美国财政部：本次制裁针对贩毒集团头目的关系网络",
+  "title_zh": "",
+  "body": "美国财政部：本次制裁针对贩毒集团头目的关系网络。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "c3912937d9b9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8052296541004751840,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "6a549c4f18514f84",
   "ts": "2026-12-09T23:30:02+08:00",
   "title": "美国EIA汽油库存变动 441.5万桶，前值 113.8万桶",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5bd2bfcd3213",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15986939784180082414,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6ecd69df1c3c1c09",
@@ -96,6 +121,31 @@
   "pushed": false,
   "sh": 3434165511438896815,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "10c3d7290ece8840",
+  "ts": "2026-12-09T23:28:01+08:00",
+  "title": "Defense Policy Bill Cuts Warren-Proposed Shares Buyback Limit",
+  "title_zh": "防务政策法案删除沃伦提议的股票回购限制",
+  "body": "A proposal to bar US defense contractors from buying back shares and issuing dividends without a waiver from the Pentagon was cut from a $1.15 trillion defense policy bill on Tuesday.",
+  "summary": "美国防务承包商股票回购和分红提案从1.15万亿美元国防政策法案中被删除。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/defense-policy-bill-cuts-warren-proposed-shares-buyback-limit",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "459ad4e5cf23",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16190260197868391512,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b588a5aa1844b589",
@@ -317,6 +367,31 @@
   "pushed": false,
   "sh": 4784479098696483706,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5bf7c0b39bee3039",
+  "ts": "2026-12-09T23:22:11+08:00",
+  "title": "UK Presses JCB on Report Diggers Shipped to Russia for War Use",
+  "title_zh": "英国政府要求JCB解释：设备被运往俄罗斯用于战争",
+  "body": "The UK government said JCB has “serious questions to answer” following a television report alleging the British construction company’s machinery is being shipped to Russia and used in its war against Ukraine.",
+  "summary": "英国政府要求JCB解释其设备被运往俄罗斯用于战争的说法。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/uk-presses-jcb-on-report-diggers-shipped-to-russia-for-war-use",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7d331998cf35",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14709721754898958497,
+  "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "145ff190c738e82c",
@@ -703,16 +778,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5c7dd9315081",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9072265863120674346,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "e004a0096e2408a8",
@@ -502868,81 +502944,6 @@
   ],
   "pushed": false,
   "sh": 16293672637512262402,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1dd30c29ef737036",
-  "ts": "2026-12-03T05:17:00+08:00",
-  "title": "Salesforce’s stock sinks as earnings stoke Wall Street’s fears about AI growth",
-  "title_zh": "Salesforce 股价下跌，盈利预期引发华尔街对 AI 成长担忧",
-  "body": "Salesforce beat earnings and revenue estimates but projected a fourth-quarter slowdown as acquisition tailwinds fade.",
-  "summary": "Salesforce 超过预期盈利和收入，但预计第四季度增长放缓。",
-  "url": "https://www.marketwatch.com/story/salesforces-stock-sinks-as-earnings-stoke-wall-streets-fears-about-ai-growth-a0e1d438?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "AI 领域投资情绪可能受影响",
-  "cluster_id": "27aae7427cee",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 757590606624409601,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c8034d3432161e7c",
-  "ts": "2026-12-03T05:16:24+08:00",
-  "title": "美国贸易代表格里尔：市场对301条款关税没有反应",
-  "title_zh": "",
-  "body": "美国贸易代表格里尔：市场对301条款关税没有反应。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "5c1150ff6d91",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8429579778261928101,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "96e4d1c6399c5c81",
-  "ts": "2026-12-03T05:16:04+08:00",
-  "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
-  "title_zh": "Glassnode & Bitfinex：比特币ETF流出部分为对冲基金平仓",
-  "body": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin.",
-  "summary": "分析师称，约40%的比特币ETF流出为对冲基金平仓市场中性交易。",
-  "url": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
-  "source": "Decrypt",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响比特币ETF市场情绪。",
-  "cluster_id": "0e618d407cc4",
-  "sources": [
-   "Decrypt"
-  ],
-  "pushed": false,
-  "sh": 10320599842866692274,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
