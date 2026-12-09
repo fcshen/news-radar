@@ -1,5 +1,31 @@
 [
  {
+  "id": "4203a3ac51b3aeef",
+  "ts": "2026-12-09T13:31:34+08:00",
+  "title": "高盛：海湾地区石油出口正适应航运遇袭状况",
+  "title_zh": "高盛：海湾地区石油出口正适应航运遇袭状况",
+  "body": "金十数据12月9日讯，高盛集团在周二发布的一份报告中指出，上个月海湾地区的石油出口量达到其2025年日均预测值的88%，这表明航运公司正在适应霍尔木兹海峡发生的袭击事件。该行指出，11月份波斯湾地区的石油总出口量平均为每天2040万桶；12月第一周的平均出口量则为每天2520万桶。高盛表示，过去两周沙特阿拉伯的石油出口表现尤为强劲，达到每天1260万桶；此外，为掩盖行踪，可能有更多石油以“隐蔽”方式（即关闭追踪系统）运离中东地区。该行称：“我们预计原油价格不会出现大幅急跌，因为全球可见库存仍处于极低水平，且需要时间才能恢复。”",
+  "summary": "高盛报告称，海湾地区石油出口量达到2025年日均预测值的88%，沙特出口强劲。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "可能影响原油价格及相关ETF表现。",
+  "cluster_id": "9c05cba0e2e7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 16285764480659710128,
+  "reason": "tier=55 ent=1['高盛'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "90d37ecfec279fe1",
   "ts": "2026-12-09T13:30:35+08:00",
   "title": "乌克兰总统泽连斯基表示，乌克兰从美国获得的只是“最低限度的支持”",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能提升公司业绩，关注农业信息化板块表现。",
   "cluster_id": "04ac7c780f8c",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1256399139325580662,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -120,6 +147,31 @@
   "pushed": false,
   "sh": 3343415041959961745,
   "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "94f4da8aad670ce9",
+  "ts": "2026-12-09T13:27:47+08:00",
+  "title": "Five Questions with Trend Micro CEO Eva Chen",
+  "title_zh": "趋势科技CEO陈怡蓁访谈：五问五答",
+  "body": "What’s the one thing the CEO of a global cybersecurity giant refuses to do on her phone? We sat down with Trend Micro co-founder and CEO Eva Chen at Bloomberg #InvestTokyo for Five Questions. (Source: Bloomberg)",
+  "summary": "趋势科技CEO陈怡蓁在Bloomberg #InvestTokyo接受采访。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/five-questions-with-trend-micro-ceo-eva-chen-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e8e8909a7994",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1514627800300539152,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "09e966af1dc04ded",
@@ -936,18 +988,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f1b4db805bf8",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10077585097311559773,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502870,55 +502923,5 @@
   "pushed": false,
   "sh": 7132312798538042695,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "93918a365ae8f1a1",
-  "ts": "2026-12-02T16:18:58+08:00",
-  "title": "KKR支持的数据中心公司24亿美元贷款出售推迟",
-  "title_zh": "",
-  "body": "KKR支持的数据中心公司24亿美元贷款出售推迟。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7a2a0b3b9ef6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 298239402125935479,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "2c8063bd48a17067",
-  "ts": "2026-12-02T16:18:48+08:00",
-  "title": "国务院国资委央企名录更新：新央企中国特种化工集团位列第十",
-  "title_zh": "国务院国资委央企名录更新：新央企中国特种化工集团位列第十",
-  "body": "【国务院国资委央企名录更新：新央企中国特种化工集团位列第十】澎湃新闻注意到，国务院国资委官网的央企名录现已更新，名录共计101家央企，新成立的中国特种化工集团有限公司位列第10位，排在中国航空发动机集团有限公司、中国融通资产管理集团有限公司之间。",
-  "summary": "国务院国资委更新央企名录，中国特种化工集团位列第十。",
-  "url": "http://finance.eastmoney.com/a/202612023945365239.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "可能影响相关化工板块股票表现。",
-  "cluster_id": "1579657a0944",
-  "sources": [
-   "东方财富7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 13081275943633657352,
-  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
