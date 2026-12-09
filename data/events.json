@@ -1,5 +1,30 @@
 [
  {
+  "id": "d13146739ca49e01",
+  "ts": "2026-12-09T11:06:23+08:00",
+  "title": "1. 伯恩斯坦：市场开始交易存储芯片价格见顶预期",
+  "title_zh": "1. 伯恩斯坦：市场开始交易存储芯片价格见顶预期",
+  "body": "2. 汇丰下调三星、SK海力士及美光目标价，维持2027年DRAM涨价预测。3. TrendForce：GPU与ASIC加速竞逐，AI芯片液冷渗透率将逾60%。4. 三星考虑提前交付平泽P5关键设备，SK海力士加快龙仁首厂下单。5. 李在明将携三星、SK掌门人赴光州，四座半导体晶圆厂计划提速。6. 花旗下调韩国股市Kospi指数目标，指盈利增长不确定性加剧。7. 腾讯云：2027年1月1日起，TDSQL Boundless内存及存储调价。8. CFM更新存储现货报价，五档NAND晶圆持平、样本下跌数量多于上涨。9. 集邦发布2027年存储展望，预计HBM4规模导入与近线QLC SSD需求并进。10. 韩国通商部长称赴美DRAM建厂应由企业自主决定。11. 西部数据推出TrackFlex，同一硬盘可在CMR与UltraSMR间切换。12. 群联11月营收302.16亿新台币，预计2027年企业级SSD需求仍强。13. 天数智芯发布GPU存储直通方案：SSD接KV Cache，长上下文TTFT最高加速21.31倍。",
+  "summary": "伯恩斯坦认为市场预期存储芯片价格见顶，汇丰下调三星、SK海力士及美光目标价。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "存储芯片价格预期变动可能影响相关产业链公司股价。",
+  "cluster_id": "e7cee2f8a989",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 181481550677054881,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "27eeb8f811ba5bb7",
   "ts": "2026-12-09T11:05:08+08:00",
   "title": "美联储12月加息板上钉钉，重点在于这次落地后还有多少紧缩空间",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "钨相关企业股价波动可能加大。",
   "cluster_id": "bef17409f8ec",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4341551061591263886,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -420,11 +446,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 10537406628099365071,
-  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=8 burst=5",
   "tries": 1
  },
  {
@@ -466,16 +493,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "原油价格预期下调可能影响能源相关ETF和期货价格。",
   "cluster_id": "a50e7798ba23",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16731698253707726975,
-  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502867,31 +502895,6 @@
   "pushed": false,
   "sh": 9760446794268266179,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8263320fc537f9ed",
-  "ts": "2026-12-02T15:14:30+08:00",
-  "title": "织链托举空天梦 重庆乘风赴苍穹",
-  "title_zh": "织链托举空天梦 重庆乘风赴苍穹",
-  "body": "中新网重庆12月2日电(黄维正)引擎轰鸣，一架PC-6飞机从重庆龙兴通用机场跑道腾空而起。舱门开启，罡风涌入，跳伞体验者在教练陪护下纵身跃下，身影熔作长天之上一抹亮色。",
-  "summary": "重庆龙兴通用机场PC-6飞机起飞，跳伞体验者进行空中表演。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-02/10741355.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1b3838f15dfe",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 13599961605622791034,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
