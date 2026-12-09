@@ -37,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "70c77eab6468",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9925213186037937299,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "3fe9f29a8d02d903",
@@ -737,17 +738,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4dce0d6212be",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4612217175761460738,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "7ac71873f964b166",
@@ -762,16 +764,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c794374cb581",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 900727641772440867,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "994fee403ce11140",
@@ -896,6 +899,31 @@
   "pushed": false,
   "sh": 4881968691426976353,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "80936925810f933d",
+  "ts": "2026-12-10T06:26:58+08:00",
+  "title": "One killed in drone attack that Colombian president says targeted him",
+  "title_zh": "哥伦比亚总统称无人机袭击致一人死亡",
+  "body": "Abelardo de la Espriella claimed that a drone intended for his helicopter crashed, leaving a woman dead.",
+  "summary": "哥伦比亚总统称无人机袭击其直升机，造成一死。",
+  "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ef5bdc3fd06d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3268536809467632146,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502789,33 +502817,6 @@
   "pushed": false,
   "sh": 11872153723523955040,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "98c5f4c6c516fe9a",
-  "ts": "2026-12-03T12:45:46+08:00",
-  "title": "中富电路：泰国工厂二次电源已经进入批量生产阶段，三次电源预计27年进入批量生产阶段",
-  "title_zh": "中富电路：泰国工厂二次电源已批量生产，三次电源预计27年批量生产",
-  "body": "中富电路在互动平台表示，公司泰国工厂二次电源已经进入批量生产阶段，三次电源已经通过客户验证，预计27年进入批量生产阶段。三次电源内埋器件电源板已有项目将进入批量生产阶段。预计公司四季度AI客户收入占比将进一步提升，具体经营数据请关注公司后续公告。",
-  "summary": "中富电路泰国工厂二次电源批量生产，三次电源预计2027年批量生产。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavqei2297026.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.0,
-  "level": "L0",
-  "impact": "公司业绩或受泰国工厂生产进展影响。",
-  "cluster_id": "6735cff35a0b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16573571171286577588,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  }
 ]
