@@ -1,5 +1,29 @@
 [
  {
+  "id": "96d1e53e093ad94e",
+  "ts": "2026-12-10T02:39:57+08:00",
+  "title": "摩根大通全球固收主管米歇尔：不认为长期资本支出周期会明显放缓",
+  "title_zh": "",
+  "body": "摩根大通全球固收主管米歇尔：不认为长期资本支出周期会明显放缓。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d716770afb55",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1614876955254012053,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "08a4a6a567e03623",
   "ts": "2026-12-10T02:38:12+08:00",
   "title": "摩根大通全球固定收益主管米歇尔：美联储应按市场预期加息",
@@ -12,17 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 92.2,
+  "score": 94.2,
   "level": "L3",
   "impact": "",
   "cluster_id": "2ded856c868a",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 10572669072830306698,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -235,16 +260,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "55379abd745e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2285718118485633730,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "f6b34039f5d231f2",
@@ -643,6 +669,31 @@
   "engine": "primary"
  },
  {
+  "id": "1fc6ecef4d35a0cc",
+  "ts": "2026-12-10T02:26:40+08:00",
+  "title": "BMO Seeks to Grow EM Currency Trading With Push in Brazil, Korea",
+  "title_zh": "蒙特利尔银行在巴西和韩国拓展新兴市场货币交易",
+  "body": "Bank of Montreal is setting up local foreign exchange accounts in Brazil and South Korea as part of a broader push to build its presence in emerging markets, according to the bank’s co-head of global fixed income sales and trading Joseph Leary.",
+  "summary": "蒙特利尔银行在巴西和韩国设立外汇账户，旨在扩大其在新兴市场的业务。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/bmo-seeks-to-grow-em-currency-trading-with-push-in-brazil-korea",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "新兴市场货币交易活跃度可能影响相关ETF表现。",
+  "cluster_id": "06db96d1d8b7",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 279408484942096820,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "358c8ca8bdff6f10",
   "ts": "2026-12-10T02:26:38+08:00",
   "title": "蒙特利尔银行寻求通过巴西、韩国发力以拓展新兴市场外汇交易",
@@ -740,6 +791,31 @@
   "pushed": false,
   "sh": 9691168349351834383,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "388df8af02f94485",
+  "ts": "2026-12-10T02:24:05+08:00",
+  "title": "Russia Says Eight Dead in Attack on Southern City of Taganrog",
+  "title_zh": "俄罗斯：塔甘罗格市遭袭造成8死78伤",
+  "body": "Regional officials in southern Russia said at least eight people had been killed in an attack on the city of Taganrog that left another 78 in need of medical attention.",
+  "summary": "俄罗斯塔甘罗格市遭袭，造成至少8人死亡，78人受伤。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-09/russia-says-eight-dead-in-attack-on-southern-city-of-taganrog",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.1,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6b85cb929510",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10154170582219771628,
+  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "39b9ac03cf9f0102",
@@ -502787,80 +502863,6 @@
   "pushed": false,
   "sh": 14081712492091098359,
   "reason": "tier=55 ent=1['上交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "71e09791f500351d",
-  "ts": "2026-12-03T08:46:51+08:00",
-  "title": "三星电子计划将430层级NAND闪存用于高阶端侧AI设备",
-  "title_zh": "三星电子计划将430层级NAND闪存用于高阶端侧AI设备",
-  "body": "【三星电子计划将430层级NAND闪存用于高阶端侧AI设备】三星电子传出调整策略，将重心从传统通用型固态硬盘（SSD），转向高阶端侧AI设备，预计将其突破性的430层V-NAND闪存，主力供应给专为端侧AI设计的全新储存架构zNAND-O。",
-  "summary": "三星电子将430层V-NAND闪存用于端侧AI设备。",
-  "url": "http://finance.eastmoney.com/a/202612033946101454.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "半导体行业或受影响。",
-  "cluster_id": "3b27830c2b9d",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2167177784235036776,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "65746fed3609e7f0",
-  "ts": "2026-12-03T08:46:16+08:00",
-  "title": "花旗集团预测，标普500指数到明年年底将上涨12%，至8300点",
-  "title_zh": "",
-  "body": "花旗集团预测，标普500指数到明年年底将上涨12%，至8300点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavcqq9101199.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "82563cd020ee",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17439068288809036881,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4"
- },
- {
-  "id": "be0ed3221e704cbf",
-  "ts": "2026-12-03T08:45:59+08:00",
-  "title": "Alarm.com CFO Kevin Bradley sells $1.2M in stock",
-  "title_zh": "Alarm.com CFO Kevin Bradley 卖出价值120万美元的股票",
-  "body": "",
-  "summary": "Alarm.com首席财务官Kevin Bradley出售了价值120万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/alarmcom-cfo-kevin-bradley-sells-12m-in-stock-93CH-5062986",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1d2e3c839bb8",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10412378039935051811,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
