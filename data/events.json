@@ -1,5 +1,30 @@
 [
  {
+  "id": "8bb83c3557cae79f",
+  "ts": "2026-12-10T03:27:10+08:00",
+  "title": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+  "title_zh": "Coinbase、Ripple 等 82 家加密公司承诺支持后量子安全",
+  "body": "In a letter released by the Blockchain Association, the signatories said they were committing to protecting the blockchain ecosystem.",
+  "summary": "Coinbase、Ripple 等 82 家加密公司联名承诺支持区块链生态系统的后量子安全。",
+  "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5215f02db5c7",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 8340439256545799308,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a513cb2763405197",
   "ts": "2026-12-10T03:24:27+08:00",
   "title": "标普500指数跌幅扩大 反应投资者对货币政策可能收紧过度的担忧",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 14871954916586876207,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "66ec9e78a2e24248",
+  "ts": "2026-12-10T03:24:09+08:00",
+  "title": "Samsung to Buy Modexus, SpaceX-Tesla Merger Nixed",
+  "title_zh": "三星收购Modexus，特斯拉与SpaceX合并取消",
+  "body": "Bloomberg’s Ryan Gould joins Guy Johnson on “Bloomberg Deals.” Samsung has agreed to acquire cooling-systems maker Modexus Solutions for an equity value of about $14.5 billion. They also discuss the unravelling of the Tesla and SpaceX merger. (Source: Bloomberg)",
+  "summary": "三星拟以约145亿美元收购冷却系统制造商Modexus，特斯拉与SpaceX合并计划取消。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/samsung-to-buy-modexus-spacex-tesla-merger-nixed-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 75.0,
+  "level": "L2",
+  "impact": "三星收购可能影响相关产业链，特斯拉合并取消影响市场预期。",
+  "cluster_id": "c52088a947d4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9810496136432290688,
+  "reason": "tier=80 ent=2['tesla', 'samsung'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -121,6 +171,31 @@
   "pushed": false,
   "sh": 5345597456794416888,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a6ad1043cc7caae4",
+  "ts": "2026-12-10T03:23:02+08:00",
+  "title": "Wall St Surges Toward M&A Record",
+  "title_zh": "华尔街并购交易逼近纪录",
+  "body": "Bloomberg’s Sree Vidya Bhaktavatsalam joins Guy Johnson on “Bloomberg Deals.” Wall Street nears a record year for mergers and acquisitions. (Source: Bloomberg)",
+  "summary": "华尔街并购交易接近历史最高水平。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-09/wall-st-surges-toward-m-a-record-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "可能引发市场对并购活动增加的关注。",
+  "cluster_id": "6d587bc60c3b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7820489690193197610,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -283,17 +358,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "国际政治事件可能影响市场情绪。",
   "cluster_id": "14ad614b575b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4857178443742457236,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -503,16 +579,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 94.2,
+  "score": 96.2,
   "level": "L3",
   "impact": "可能影响美元走强，对风险资产如A股、ETF、期货构成压力。",
   "cluster_id": "598e7872d7d3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 10817934389981941946,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -678,16 +755,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 30.0,
+  "score": 31.7,
   "level": "L0",
   "impact": "可能影响市场对美联储政策预期，影响资金流向。",
   "cluster_id": "f4ce587740ab",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 10258132190599316610,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1107,17 +1185,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 52.9,
+  "score": 54.6,
   "level": "L1",
   "impact": "可能影响加密货币市场情绪。",
   "cluster_id": "628c42d8e7e6",
   "sources": [
    "Cointelegraph",
-   "Decrypt"
+   "Decrypt",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 16026518691017398402,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1997,17 +2076,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "美债收益率变动可能影响全球债市，黄金上涨可能吸引部分资金流入，美元走强可能影响新兴市场货币，美股下跌可能对风险偏好有负面影响。",
   "cluster_id": "42596e65c7db",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9365679477719123515,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -502775,80 +502855,5 @@
   "pushed": false,
   "sh": 1501736148505520705,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5d5a0707e92fd221",
-  "ts": "2026-12-03T09:38:00+08:00",
-  "title": "兆科眼科-B：12月2日斥资8.59万港元回购4.5万股",
-  "title_zh": "兆科眼科-B：12月2日斥资8.59万港元回购4.5万股",
-  "body": "【兆科眼科-B：12月2日斥资8.59万港元回购4.5万股】兆科眼科-B（06622.HK）发布翌日披露报表，12月2日，公司回购4.5万股，每股最高回购价1.91港元，每股最低回购价1.89港元，付出的总代价为8.59万港元，回购股份拟注销。",
-  "summary": "兆科眼科-B于12月2日回购4.5万股，最高回购价1.91港元，最低回购价1.89港元。",
-  "url": "http://finance.eastmoney.com/a/202612033946318014.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ec3b6decb81",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9258126455534663561,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e6867c4331cff64f",
-  "ts": "2026-12-03T09:37:59+08:00",
-  "title": "Investors Must Diversify Beyond AI Trade, Says CIO of Investment Firm Nuveen",
-  "title_zh": "Nuveen首席投资官：投资者需多元化投资，关注AI瓶颈缓解公司",
-  "body": "Saira Malik, chief investment officer of multitrillion-dollar money manager Nuveen, says diversification is now essential and expects market resilience to continue in 2027. She advises investors to remain selective within technology, focusing on companies that can ease AI-related bottlenecks. (Source: Bloomberg)",
-  "summary": "Nuveen首席投资官Saira Malik表示，多元化投资至关重要，预计市场韧性将持续至2027年，建议投资者在科技领域内精选公司。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-03/investors-must-diversify-beyond-ai-trade-nuveen-cio-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.3,
-  "level": "L0",
-  "impact": "投资者可能转向多元化投资，关注AI相关瓶颈缓解公司",
-  "cluster_id": "465c39e527e5",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 63684926301864018,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c3f4533dc4e357c0",
-  "ts": "2026-12-03T09:37:14+08:00",
-  "title": "中消协等发布消费提示 上门维修应明码标价",
-  "title_zh": "中消协等发布消费提示 上门维修应明码标价",
-  "body": "本报北京12月2日电 (记者齐志明)上门维修涵盖家电家具、管道疏通、防水补漏等服务品类，由于服务在消费者家中完成，存在事前难以比价、过程难以留证、事后难以追责的特点。近年来，上门维修领域消费纠纷呈上升趋势，“只报单价不报总价”“低价引流后按量加价”等不规范经营行为问题突出。",
-  "summary": "中消协等发布消费提示，强调上门维修明码标价，针对消费纠纷。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741791.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响家电维修服务行业，影响相关上市公司业绩。",
-  "cluster_id": "3e4163d88d5a",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 1026831388390852537,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
