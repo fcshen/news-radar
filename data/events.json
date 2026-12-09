@@ -99,6 +99,31 @@
   "engine": "primary"
  },
  {
+  "id": "f4b8f39e7ed5eb39",
+  "ts": "2026-12-10T07:05:50+08:00",
+  "title": "新型透镜让手机摄像头不再凸起",
+  "title_zh": "新型透镜让手机摄像头不再凸起",
+  "body": "【新型透镜让手机摄像头不再凸起】为什么手机摄像头总是凸出机身？一个重要原因是，摄像头需要多个镜片相互配合，才能实现不同距离的清晰对焦。日本同志社大学研究人员开发出一种新型透镜，只需借助纳米颗粒和超声波，就能改变焦距，无需移动镜片。这项技术有望减少手机摄像头的镜片数量，让摄像头模组更加轻薄，摄像头也不再凸起。相关研究发表于最近的《应用物理学杂志》。",
+  "summary": "日本同志社大学开发新型透镜，可改变焦距，减少手机摄像头镜片数量。",
+  "url": "https://finance.eastmoney.com/a/202612103951638858.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "手机摄像头技术革新可能影响相关产业链。",
+  "cluster_id": "968778effb60",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 12650952493618626531,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "63cb281b998c7f85",
   "ts": "2026-12-10T07:05:26+08:00",
   "title": "澳大利亚S&P/ASX 200指数在早盘上涨0.1%，报9,093.70点",
@@ -1560,17 +1585,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "可能影响区域政治稳定性，间接影响相关投资情绪。",
   "cluster_id": "a854e9c8492b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1732725245330524252,
-  "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502804,31 +502830,6 @@
   "pushed": false,
   "sh": 9392679398555523145,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5086e0df10897801",
-  "ts": "2026-12-03T13:00:15+08:00",
-  "title": "Don’t blame politicians for our economic woes",
-  "title_zh": "别将经济困境归咎于政治家",
-  "body": "The government is normally alongside the rest of us in the crowd as spectators",
-  "summary": "文章指出政府通常与其他人一样，作为旁观者在经济困境中。",
-  "url": "https://www.ft.com/content/a5890d35-103c-4901-8910-4ed29c7af1c1?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "16bad27c730f",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 13911749542173335718,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
