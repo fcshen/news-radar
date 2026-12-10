@@ -1,5 +1,30 @@
 [
  {
+  "id": "c47f71ea834dbe49",
+  "ts": "2026-12-10T10:04:37+08:00",
+  "title": "港股汽车股部分走高，小鹏集团(09868.HK)涨超3%，北京汽车(01958.HK)涨超2%，比亚迪股份(01211.",
+  "title_zh": "港股汽车股部分走高，小鹏集团(09868.HK)涨超3%，北京汽车(01958.HK)涨超2%，比亚迪股份(01211.HK)、吉利汽车(00175.HK)、蔚来-SW(09866.HK)跟涨。",
+  "body": "HK)、吉利汽车(00175.HK)、蔚来-SW(09866.HK)跟涨。",
+  "summary": "港股汽车股小鹏集团、北京汽车等涨超2%，比亚迪股份等跟涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "港股汽车股上涨可能影响相关A股、ETF、期货表现。",
+  "cluster_id": "90872e598afd",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12539799445326579460,
+  "reason": "tier=55 ent=2['比亚迪', '小鹏'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ebc766b7788598e8",
   "ts": "2026-12-10T10:04:30+08:00",
   "title": "美联储利率决议落地后黄金先跌后升，突破3800美元；鹰派点阵图也未能对金价形成压制，或意味着主升浪即将到来",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "黄金价格波动可能影响相关ETF和期货产品表现。",
   "cluster_id": "95ca89a79adf",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5852080853552149992,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -210,17 +236,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "474dd1efb76f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 7664116383633420079,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=4 burst=5",
+  "tries": 1
  },
  {
   "id": "b2be6f8cd6f52652",
@@ -235,17 +263,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "半导体设备与材料板块可能受益",
   "cluster_id": "95668bd80fee",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 901112044587754502,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a4c81bdd67a5f1a4",
+  "ts": "2026-12-10T10:01:37+08:00",
+  "title": "开盘半小时两市缩量超200亿 预计全天成交超1.4万亿",
+  "title_zh": "开盘半小时两市缩量超200亿 预计全天成交超1.4万亿",
+  "body": "【开盘半小时两市缩量超200亿 预计全天成交超1.4万亿】数据显示，开盘半小时，沪深两市成交额突破4300亿，较上一日此时缩量超200亿 ，预计全天成交金额超1.4万亿。",
+  "summary": "开盘半小时沪深两市成交额超4300亿，较昨日缩量200亿，预计全天成交超1.4万亿。",
+  "url": "https://stock.eastmoney.com/a/202612103952112355.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "市场活跃度下降，或影响交易策略。",
+  "cluster_id": "4fde7999d628",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2613784423740797450,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -361,17 +415,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d541255adf0f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16209884152528586272,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "template"
  },
  {
@@ -502850,54 +502905,5 @@
   "sh": 9565238667415410060,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "24f2feff2bcbc1d7",
-  "ts": "2026-12-03T15:44:39+08:00",
-  "title": "韩国2027年国防预算敲定 首超70万亿韩元",
-  "title_zh": "韩国2027年国防预算敲定 首超70万亿韩元",
-  "body": "【韩国2027年国防预算敲定 首超70万亿韩元】韩国国防部12月3日表示，2027年度国防预算已敲定，同比增长7.3%，为72.6559万亿韩元（约合人民币3668.8亿元）。这是韩国国防预算首次突破70万亿韩元。",
-  "summary": "韩国2027年国防预算72.6559万亿韩元，同比增长7.3%，首超70万亿韩元。",
-  "url": "http://finance.eastmoney.com/a/202612033946510346.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "abf7ef6c952a",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2088564158291591835,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0d897b48f8ba4896",
-  "ts": "2026-12-03T15:44:11+08:00",
-  "title": "100式坦克模型亮相中国航展",
-  "title_zh": "",
-  "body": "金十数据12月3日讯，今天下午，大比例100式坦克模型运抵第16届中国航展陆军展区。第16中国航展陆军首次设立室内展区，将系统展现陆军机动作战、立体攻防转型建设成效。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "abd96fd3e5f7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14418443239284653823,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
