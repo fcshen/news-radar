@@ -1,5 +1,79 @@
 [
  {
+  "id": "fe0a06fd4cd70cf4",
+  "ts": "2026-12-11T02:28:27+08:00",
+  "title": "黄仁勋抵达美国众议院，准备参加闭门听证会",
+  "title_zh": "",
+  "body": "黄仁勋抵达美国众议院，准备参加闭门听证会。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6510986.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "99d825010ba9",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1747192977427852624,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "85bf25932ff9c80f",
+  "ts": "2026-12-11T02:27:24+08:00",
+  "title": "Anthropic股价转跌，下跌0.5%",
+  "title_zh": "",
+  "body": "Anthropic股价转跌，下跌0.5%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstvv3554711.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "10600a298499",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5047866746686775617,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "8809e4d7e81bbad2",
+  "ts": "2026-12-11T02:26:35+08:00",
+  "title": "智利铜业委员会：智利科亚瓦西铜矿10月铜产量增长3.4%，达到36,200吨",
+  "title_zh": "",
+  "body": "智利铜业委员会：智利科亚瓦西铜矿10月铜产量增长3.4%，达到36,200吨。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b88469cd1ee9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5208294698829455901,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "8c6be3d13539360a",
   "ts": "2026-12-11T02:25:56+08:00",
   "title": "据美国西北河流预报中心（NWRFC）表示，美国西北河流径流量最高达75%",
@@ -96,6 +170,31 @@
   "pushed": false,
   "sh": 12990922784360022272,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "63a433949e73915c",
+  "ts": "2026-12-11T02:24:20+08:00",
+  "title": "沙特主导的多国联军称摧毁一处胡塞武装训练营及据点",
+  "title_zh": "沙特主导多国联军摧毁胡塞武装训练营及据点",
+  "body": "【沙特主导的多国联军称摧毁一处胡塞武装训练营及据点】当地时间12月10日晚，沙特主导的多国联军发言人图尔基·马利基表示，联军已摧毁也门胡塞武装的一处训练营及用于发动袭击的据点。",
+  "summary": "沙特主导联军摧毁也门胡塞武装训练营及袭击据点。",
+  "url": "https://finance.eastmoney.com/a/202612113952758389.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "中东地区局势影响能源供应，或对相关期货价格产生影响。",
+  "cluster_id": "c9056fd41756",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5909526818696656071,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "777472202a8993bd",
@@ -358,17 +457,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响能源市场。",
   "cluster_id": "9072ff2c26c3",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17121089501480267610,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -13558,16 +13658,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "数据中心交易搁置可能影响相关产业链投资。",
   "cluster_id": "891555957445",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14167379893797270290,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502903,114 +503004,5 @@
   "pushed": false,
   "sh": 16527683587672537850,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=4 burst=5"
- },
- {
-  "id": "ea37bfe9e01d70a7",
-  "ts": "2026-12-04T10:44:25+08:00",
-  "title": "阿根廷制裁4家在马岛海域开采油气的外国企业",
-  "title_zh": "阿根廷制裁4家在马岛海域开采油气的外国企业",
-  "body": "阿根廷政府3日宣布对4家在马尔维纳斯群岛（简称马岛，英国称福克兰群岛）周边海域非法开采油气资源的外国企业实施制裁。阿根廷政府在一份声明中说，将对一家在卢森堡注册的海底工程服务企业和三家以色列投资管理企业实施制裁。据了解，此次被制裁的海底工程服务企业涉及为马岛海域的海狮油田项目提供技术支持，另外三家以色列企业是以色列纳维塔斯石油有限公司股东。2021年年底，纳维塔斯石油有限公司和英国企业罗克霍珀勘探公司达成协议，取得海狮油田项目约65%的股权，并于2022年正式成为油田运营方。阿根廷政府已于2012年和2022年分别宣布罗克霍珀勘探公司和纳维塔斯石油有限公司为非法企业。声明强调，阿根廷政府将动用一切手段，阻止任何企业或个人侵犯国家主权。阿根廷政府近来在马岛主权问题上表态强硬。总统米莱9月3日晚就马岛问题发表全国电视讲话时强调，将对在马岛及周边争议海域开采自然资源的外国公司加大制裁力度。阿根廷和英国对马岛主权存有争议。1982年4月，阿英两国因马岛主权归属问题爆发战争，战争以英国胜利而告终。阿根廷战败后一直没有放弃对马岛主权的要求，英国则拒绝就马岛主权问题进行谈判。(新华社)",
-  "summary": "阿根廷政府制裁4家在马岛海域非法开采油气的外国企业。",
-  "url": "https://news.10jqka.com.cn/20261204/c682537735.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 78.2,
-  "level": "L2",
-  "impact": "可能影响相关企业股价及油气板块表现。",
-  "cluster_id": "1875901f5bf1",
-  "sources": [
-   "同花顺7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 2326437143891864084,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=4 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "6571de1e0b31af1a",
-  "ts": "2026-12-04T10:43:58+08:00",
-  "title": "12月4日，阿里巴巴宣布，向全球科学家开放基于千问大模型研发的“百慕大”科研大模型系统，支持科研人员提出猜想、补充专业知",
-  "title_zh": "12月4日，阿里巴巴宣布，向全球科学家开放基于千问大模型研发的“百慕大”科研大模型系统，支持科研人员提出猜想、补充专业知识与实验数据，并对模型推理过程及结果进行追溯和复核。",
-  "body": "识与实验数据，并对模型推理过程及结果进行追溯和复核。据阿里巴巴披露，该系统在运筹优化MIPLIB开放难题集中，为105道题目找到优于历史纪录的解；在FrontierMath公开评测集Tier 1至Tier 4各层级均取得满分。过去两个月，系统已向多个领域学者开放测试，应用于数学、药用凝聚体、遗传机制及工业优化等研究。（硬AI）",
-  "summary": "阿里巴巴推出“百慕大”科研大模型系统，支持科研人员提出猜想、补充专业知识。",
-  "url": "https://wallstreetcn.com/livenews/3210390",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "daad3bb237e1",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17871571747410560875,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "99f88fc24bfb4b1b",
-  "ts": "2026-12-04T10:43:41+08:00",
-  "title": "韩国首尔综指转跌，此前一度涨超3%",
-  "title_zh": "",
-  "body": "韩国首尔综指转跌，此前一度涨超3%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3210389",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b39c4cf31a4f",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7860622091906587318,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
- },
- {
-  "id": "146df451bccc3650",
-  "ts": "2026-12-04T10:43:09+08:00",
-  "title": "华虹宏力、中微公司等成立创投基金 出资额13.85亿元",
-  "title_zh": "华虹宏力、中微公司等成立创投基金 出资额13.85亿元",
-  "body": "【华虹宏力、中微公司等成立创投基金 出资额13.85亿元】企查查APP显示，近日，上海华宏联新一期创业投资基金合伙企业（有限合伙）成立，出资额为13.85亿元，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该合伙企业由华虹宏力（688347）全资子公司上海华虹宏力半导体制造有限公司、中微公司（688012）旗下中微半导体（上海）有限公司、聚辰股份（688123）等共同持股。",
-  "summary": "华虹宏力、中微公司等成立创投基金，出资额13.85亿元。",
-  "url": "http://finance.eastmoney.com/a/202612043947498972.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响半导体行业相关公司股价。",
-  "cluster_id": "f58737d94cec",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7456216077021067434,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
