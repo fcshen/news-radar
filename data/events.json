@@ -1,5 +1,29 @@
 [
  {
+  "id": "3d0dcd7bca53c0ad",
+  "ts": "2026-12-10T08:10:17+08:00",
+  "title": "本田表示，鹿釜真人将于4月1日起出任公司总裁，现任总裁三部敏宏将转任董事长",
+  "title_zh": "",
+  "body": "本田将于北京时间9:00举行新闻发布会。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9e86db8fba48",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2619101889185654186,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4"
+ },
+ {
   "id": "5140f675eddf7868",
   "ts": "2026-12-10T08:09:17+08:00",
   "title": "本田汽车：将于格林威治标准时间 01:00 举行新闻发布会",
@@ -36,16 +60,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能影响相关软件及服务提供商股价。",
   "cluster_id": "a828688137dc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15737715582578533971,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -111,16 +136,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能影响市场对美国政府政策的不确定性反应。",
   "cluster_id": "156c9adec2d6",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17735887574015325424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "c49c4149cc6aef35",
+  "ts": "2026-12-10T08:06:00+08:00",
+  "title": "赛默飞世尔：董事长兼首席执行官Marc Casper行权并减持9720股 套现约688.06万美元",
+  "title_zh": "赛默飞世尔：董事长兼首席执行官Marc Casper行权并减持9720股 套现约688.06万美元",
+  "body": "【赛默飞世尔：董事长兼首席执行官Marc Casper行权并减持9720股 套现约688.06万美元】21财经12月10日电，赛默飞世尔科技（ThermoFisherScientificInc.，纽约证券交易所：TMO）董事长兼首席执行官MarcCasper提交Form4持股变动声明。12月7日，MarcCasper行权获得9720股普通股，行权价418.32美元；同日通过公开市场卖出9720股，成交价格区间697.55至711.01美元，加权均价约707.88美元，套现约688.06万美元。交易后，MarcCasper直接持有公司普通股122668股。本次减持依据2026年4月27日制定的Rule10b5-1交易计划执行。",
+  "summary": "赛默飞世尔CEO Marc Casper行权减持9720股，套现约688.06万美元。",
+  "url": "https://finance.eastmoney.com/a/202612103951836978.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "公司高管减持可能引发市场对管理层信心担忧。",
+  "cluster_id": "b77bdd3b0491",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10637687597461443068,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -136,17 +187,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1bafe136c675",
   "sources": [
    "华尔街见闻",
-   "中新网时政"
+   "中新网时政",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1261285841329195528,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -299,6 +351,31 @@
   "pushed": false,
   "sh": 12626886121196113362,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f55735cfca54dd93",
+  "ts": "2026-12-10T08:02:33+08:00",
+  "title": "Uzum首次发行等值超2亿美元欧洲债券",
+  "title_zh": "Uzum首次发行等值超2亿美元欧洲债券",
+  "body": "【Uzum首次发行等值超2亿美元欧洲债券】12月10日，乌兹别克斯坦企业Uzum已完成首次欧洲债券发行：本次发行的是以乌兹别克斯坦苏姆计价、以美元支付的三年期票据，规模相当于2.06亿美元，票面利率为17.25%，并在维也纳证券交易所的Vienna MTF市场上市。这是在乌兹别克斯坦注册成立的民营非银行企业首次发行欧洲债券，也是自2026年5月以来乌兹别克斯坦唯一一笔国际债券发行。",
+  "summary": "乌兹别克斯坦企业Uzum首次发行2.06亿美元欧洲债券，票面利率17.25%，在维也纳证券交易所上市。",
+  "url": "https://bond.eastmoney.com/a/202612103951829985.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "65f5dbc42fc8",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14128889582796297835,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -3929,17 +4006,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "美债收益率下降可能影响全球债市，间接影响A股和期货市场。",
   "cluster_id": "8e2fb7e23886",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 11545759910410519065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=8 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=8 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -502748,82 +502826,5 @@
   "pushed": false,
   "sh": 3195956228898633953,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "c96bbfd37c344618",
-  "ts": "2026-12-03T14:04:45+08:00",
-  "title": "金融科技方向走强 金融科技ETF易方达涨2.02%",
-  "title_zh": "金融科技方向走强 金融科技ETF易方达涨2.02% (EasyAlpha Financial Technology ETF)",
-  "body": "【金融科技方向走强 金融科技ETF易方达涨2.02%】截至12月3日14时0分，金融科技ETF易方达（159299）涨2.02%报0.658元，早盘以0.653元高开，盘中最高上探0.664元、最低下探0.640元，最新价较昨收0.645元上涨0.013元，成交额约1284.2万元。",
-  "summary": "金融科技ETF易方达涨2.02%，成交额约1284.2万元。",
-  "url": "http://finance.eastmoney.com/a/202612033946453082.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "金融科技板块可能受关注。",
-  "cluster_id": "a1795b934e25",
-  "sources": [
-   "东方财富7×24",
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4050427887722197261,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "62bd6b8428302330",
-  "ts": "2026-12-03T14:04:38+08:00",
-  "title": "京津冀三地消协联合发布《除醛果冻及除醛仪产品宣称规范及平台审核指引》",
-  "title_zh": "京津冀三地消协联合发布《除醛果冻及除醛仪产品宣称规范及平台审核指引》",
-  "body": "中新网北京12月3日电 (记者 吕少威)近日，北京市消费者协会、天津市消费者协会、河北省消费者权益保护委员会联合发布《除醛果冻及除醛仪产品宣称规范及平台审核指引》(以下简称《指引》)。《指引》由京津冀三地消协组织联合《中国消费者报》共同起草，围绕功效数据、成分与安全性、变色功能、入住承诺、销量及排名、平台审核六个方面提出规范要求，为行业企业提供标准、为平台审核提供依据、为消费者判断提供参照。",
-  "summary": "京津冀三地消协发布《除醛果冻及除醛仪产品宣称规范及平台审核指引》，规范产品宣称。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-03/10741921.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1b5556bc017d",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 9769923794356496886,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8a4730e74e35ec4e",
-  "ts": "2026-12-03T14:04:34+08:00",
-  "title": "美图RoboNeo接入Seed Audio 1.5",
-  "title_zh": "美图RoboNeo接入Seed Audio 1.5",
-  "body": "美图公司旗下RoboNeo接入Seed Audio 1.5，新增全模态参考、音频分轨和最长6分钟时序生成三项能力。据介绍，在音频生成方面，Seed Audio 1.5支持视频、文本和音频多模态参考，可结合人物口型、动作及场景变化生成匹配的对白、音效与环境音。创作者还可通过文本描述或最多6段参考音频，指定旁白、音乐氛围及角色音色。模型支持30多种语言的视频翻配，可参考原视频人物的说话区间调整句长和停顿，尽可能保留原有音色与情绪。同时，搭配 RoboNeo 的视频翻拍功能，可将短剧翻拍为不同语言版本，助力创作者实现短剧出海。（新浪科技）",
-  "summary": "美图RoboNeo新增音频生成功能，支持多模态参考和音频分轨。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh8995831.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "057aea990e6d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17206568833703740928,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
