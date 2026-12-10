@@ -1,5 +1,78 @@
 [
  {
+  "id": "4a1eab442ff4b278",
+  "ts": "2026-12-11T02:04:28+08:00",
+  "title": "中国地震台网自动测定：12月11日02时01分在西藏阿里地区改则县附近（北纬33.99度，东经82.49度）发生4.4级",
+  "title_zh": "",
+  "body": "左右地震，最终结果以正式速报为准。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstvy6184841.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4987bbd09538",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3349225417988992521,
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8c7148efbda988e9",
+  "ts": "2026-12-11T02:04:22+08:00",
+  "title": "惠誉评级调整近期油气价格预期",
+  "title_zh": "",
+  "body": "惠誉评级调整近期油气价格预期。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5cfbfdb1fe47",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14316902422563067194,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0398362bf5efc369",
+  "ts": "2026-12-11T02:03:23+08:00",
+  "title": "Napoleon’s battle sword on his path to French emperor sells for US$3.4 million in Paris",
+  "title_zh": "拿破仑战剑巴黎拍卖以340万美元成交",
+  "body": "A sword Napoleon Bonaparte carried into battle on his path to becoming emperor sold for US$3.4 million at auction in Paris on Thursday, Sotheby’s said. The price of €3.155 million, including fees, was about a third less than the €4.8 million the sabre fetched in 2007, when Countess Viviane de Witt bought it to keep it in the Bonaparte family. Sotheby’s says Napoleon wore the curved, gold-decorated sabre at Marengo in northern Italy in 1800. His army was retreating from the Austrians when...",
+  "summary": "拿破仑战剑在巴黎拍卖以340万美元成交，价格低于2007年。",
+  "url": "https://www.scmp.com/news/world/europe/article/3377647/napoleons-battle-sword-his-path-french-emperor-sells-us34-million-paris",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1a314f91812b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 16192484000252480039,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "dfcd4003cd52fe62",
   "ts": "2026-12-11T02:02:52+08:00",
   "title": "英伟达日内跌幅扩大至5% 逼近年内低点",
@@ -12,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "78dd20496cdf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1013970987547099469,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "9b0b9cf2ed6a05fc",
@@ -133,17 +207,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d73cfdf4a050",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2638800870523408941,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=8 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=8 op=N spread=4 burst=5"
  },
  {
   "id": "e58372422ccb4c1a",
@@ -502949,85 +503024,6 @@
   ],
   "pushed": false,
   "sh": 1333366756846093010,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1aeead46a72569e8",
-  "ts": "2026-12-04T10:31:00+08:00",
-  "title": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86950元/吨，较上日16:30价格下跌1800元/吨",
-  "title_zh": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86950元/吨，较上日16:30价格下跌1800元/吨",
-  "body": "上海钢联发布数据显示，今日MMLC电池级碳酸锂（早盘）中间价报86950元/吨，较上日16:30价格下跌1800元/吨。",
-  "summary": "今日MMLC电池级碳酸锂中间价报86950元/吨，较昨日下跌1800元/吨。",
-  "url": "https://wallstreetcn.com/livenews/3210380",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "锂电池产业链相关个股或期货价格波动可能加大",
-  "cluster_id": "f1ad92f45e40",
-  "sources": [
-   "华尔街见闻",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11468296849410796590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "424455c7408587cc",
-  "ts": "2026-12-04T10:30:09+08:00",
-  "title": "纽约期银日内跌幅达2.00%，现报45.45美元/盎司",
-  "title_zh": "",
-  "body": "纽约期银日内跌幅达2.00%，现报45.45美元/盎司。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e3b04965ca5d",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 41495078405205601,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "0a5e4ce75a1cc8fc",
-  "ts": "2026-12-04T10:30:07+08:00",
-  "title": "英国投入资金安置街头露宿者",
-  "title_zh": "英国投入资金安置街头露宿者",
-  "body": "中新网伦敦12月4日电 (记者 欧阳开宇)英国政府3日宣布追加多项资金，用于安置街头露宿群体，配套成瘾治疗、住房保障，争取在圣诞节前为有需要的露宿者提供脱离街头的帮扶方案。",
-  "summary": "英国政府宣布追加资金，用于安置街头露宿者，提供成瘾治疗和住房保障。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742477.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f6f85cdeaf87",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 9539258514981931096,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
