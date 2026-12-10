@@ -1,5 +1,55 @@
 [
  {
+  "id": "e97a40eed9fd3165",
+  "ts": "2026-12-11T04:01:57+08:00",
+  "title": "Trump speaks to Xi about murder of Chinese immigrant on NYC subway",
+  "title_zh": "特朗普与习近平谈及纽约地铁华人移民遇害事件",
+  "body": "US Pres. Donald Trump says he spoke to President Xi Jinping about the beating death of a Chinese man in New York City.",
+  "summary": "美国总统唐纳德·特朗普表示，他与习近平主席谈到了一名中国男子在纽约市被打死的事件。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "90167b54c7f6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14596386336002312229,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "template"
+ },
+ {
+  "id": "efe71e25e2a45aa4",
+  "ts": "2026-12-11T04:00:35+08:00",
+  "title": "Putin’s year-end news conference: What are the key takeaways?",
+  "title_zh": "普京年终新闻发布：关键要点",
+  "body": "Putin claims Moscow advancing in Ukraine s Donetsk, with spring set as a target for full control.",
+  "summary": "普京称莫斯科在乌克兰顿涅茨克地区取得进展，目标为春季实现全面控制。",
+  "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "284ef1b69eb6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 793840578518186692,
+  "reason": "tier=55 ent=1['putin'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7fdd0787b4c5301c",
   "ts": "2026-12-11T03:56:56+08:00",
   "title": "委内瑞拉最高经济顾问：预计2027年石油产量平均为每日140万桶",
@@ -472,6 +522,31 @@
   "pushed": false,
   "sh": 1838388621729564031,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e41f9edd31d406e8",
+  "ts": "2026-12-11T03:42:15+08:00",
+  "title": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
+  "title_zh": "萨达姆·侯赛因故乡居民结束长期流亡回国",
+  "body": "The government has promised to solve the country’s internally displaced problem by next year.",
+  "summary": "伊拉克政府承诺明年解决国内流离失所问题。",
+  "url": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "612de14fec8f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 225395623823006769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -3644,7 +3719,8 @@
   "impact": "",
   "cluster_id": "303e326a52c5",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12920305769973466471,
@@ -502910,81 +502986,6 @@
   "pushed": false,
   "sh": 12011974402264171305,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9062866be53cc91d",
-  "ts": "2026-12-04T12:04:23+08:00",
-  "title": "Ex-husband, two former in-laws found guilty of Abby Choi’s murder",
-  "title_zh": "阿娇前夫及两前姻亲被判谋杀罪",
-  "body": "Hong Kong socialite Abby Choi Tin-fung’s ex-husband and two former in-laws face life in prison after a jury convicted them of murder. With Choi’s father and partner present in the High Court, an eight-member jury returned the unanimous verdict on Friday, finding the three defendants had planned to kill Choi and dismember her body in February 2023. After more than a day in closed-door deliberations, the panel rejected the defence’s contention that the crimes were spontaneous rather than...",
-  "summary": "阿娇前夫及两前姻亲被判谋杀罪，三人计划杀害并肢解阿娇。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376803/ex-husband-two-former-laws-found-guilty-abby-chois-murder",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 57.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "45d3f16be1f8",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 2512951541669825089,
-  "reason": "tier=80 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "897d27c058b73261",
-  "ts": "2026-12-04T12:03:39+08:00",
-  "title": "三大指数冲高回落 红利低波ETF华泰柏瑞（512890）半日成交4.63亿元居同类首位 机构建议配置向避险资产倾斜",
-  "title_zh": "三大指数冲高回落 红利低波ETF华泰柏瑞（512890）半日成交4.63亿元居同类首位 机构建议配置向避险资产倾斜",
-  "body": "12月4日，三大指数冲高回落，截至午间收盘，沪指跌0.62％，创指跌1.72％。在此背景下，红利低波ETF华泰柏瑞（512890）跌0.08％，报1.237元，换手率1.66％，半日成交额4.63亿元，居同类标的ETF首位。消息面上，今日，为保持银行体系流动性充裕，中国人民银行将以固定数量、利率招标、多重价位中标方式开展8000亿元买断式逆回购操作，期限为3个月（91天），到期日为2027年3月5日（遇节假日顺延）。鉴于12月有5000亿元3个月期限买断式逆回购到期，此次操作后，央行将通过3个月期限买断式逆回购净投放3000亿元。中信证券认为，这是今年以来3个月期买断式逆回购单月最大净投放。当前资金面已恢复宽松，加量续作体现出对跨年流动性的提前布局。同时中信证券研报称，当前资产配置应优先瞄准对加息定价到位和估值已经显著偏低的资产，配置方向仍可适度向避险资产倾斜。华创证券称，2027年A股胜率受限，不确定性从估值向盈利传导。整体来看，存款搬家与PB同向、PB方向决定行业胜率，心态要放平；结构上，宏观消费≠消费板块，中游边际弱于今年但亮点仍有、下游供给强出清可布局龙头；交易复盘，本轮是六轮中最极致抱团，抱团股后续持股体验或依然不佳，低相关红利相对收益较强，自见顶后1.5个季度的当前起算剩余回报已收窄。投资者可将红利低波ETF华泰柏瑞（512890）作为底仓配置，无股票账户的投资者也可通过其场外联接基金进行配置（A类：007466；C类：007467；I类：022678；Y类：022951）。",
-  "summary": "华泰柏瑞红利低波ETF（512890）半日成交额4.63亿元，居同类ETF首位。央行开展8000亿元逆回购操作，机构建议配置避险资产。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtct5868050.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "机构建议关注避险资产，可能影响ETF和期货市场避险情绪。",
-  "cluster_id": "e2407ff00509",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13124748228733037084,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "012a8079e1cf20e3",
-  "ts": "2026-12-04T12:03:08+08:00",
-  "title": "Japan's Terumo takes on medtech giants with blood vessel imaging",
-  "title_zh": "日本泰尔茂进军血管成像领域挑战医疗巨头",
-  "body": "",
-  "summary": "日本医疗设备公司Terumo推出血管成像技术，挑战行业巨头。",
-  "url": "https://asia.nikkei.com/business/health-care/japan-s-terumo-takes-on-medtech-giants-with-blood-vessel-imaging",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "医疗设备行业可能受影响",
-  "cluster_id": "ef266fcabe9b",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 9152964518539675657,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
