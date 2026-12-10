@@ -1,5 +1,55 @@
 [
  {
+  "id": "9741b06ae70fa1a3",
+  "ts": "2026-12-11T03:13:20+08:00",
+  "title": "美国总统特朗普：美联储的利率政策太疯狂了",
+  "title_zh": "",
+  "body": "美国总统特朗普：美联储的利率政策太疯狂了。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstvy6211284.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "629acad1df94",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14626691817978277400,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "9bed682d92213abd",
+  "ts": "2026-12-11T03:12:42+08:00",
+  "title": "特朗普将股市下跌归咎于美联储",
+  "title_zh": "",
+  "body": "特朗普将股市下跌归咎于美联储。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwc5226039.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e43f20ae9f40",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14591003355306141946,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "4d075eb98b933083",
   "ts": "2026-12-11T03:11:44+08:00",
   "title": "纽约州金融服务部敦促受监管机构尽快识别并修复可能影响其信息系统和数据的已知被利用漏洞",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d5e3c1d5ade",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13872154043881111345,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "87cdb77debf21d53",
@@ -98,6 +149,31 @@
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
+  "id": "c31a61aac9d84d5c",
+  "ts": "2026-12-11T03:08:20+08:00",
+  "title": "State Unemployment Benefits Systems Hit in Cyberattack",
+  "title_zh": "州失业救济系统遭网络攻击",
+  "body": "Some states experienced outages into Thursday, as the federal government opened an investigation.",
+  "summary": "部分州失业救济系统遭遇故障，联邦政府已展开调查。",
+  "url": "https://www.nytimes.com/2026/12/10/business/economy/ai-attack-unemployment-states.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "00cce3213513",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 4148865258892184175,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "3387098584dd13aa",
   "ts": "2026-12-11T03:07:31+08:00",
   "title": "三名外交官透露，欧盟成员国同意将三名伊朗人和一个实体列入制裁名单，理由是他们对法国超市发动了网络攻击",
@@ -161,16 +237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ff62e924d6e9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17108371771675416336,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "bd6a69555fcebfa4",
@@ -246,6 +323,31 @@
   "pushed": false,
   "sh": 15786036307138876628,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "268c5d1e359de0e7",
+  "ts": "2026-12-11T03:03:48+08:00",
+  "title": "What’s the impact of renewed violence in Somalia?",
+  "title_zh": "索马里冲突再起影响分析",
+  "body": "Fighting is centred around Baidoa, where many displaced people have fled.",
+  "summary": "索马里冲突集中在拜多阿，大量难民逃离。",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9bf44ca63853",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 253799087445747980,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -7418,17 +7520,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 49.3,
-  "level": "L0",
+  "score": 51.0,
+  "level": "L1",
   "impact": "可能影响芯片行业及相关股票表现",
   "cluster_id": "5ee906b538dd",
   "sources": [
    "SCMP",
-   "CNBC Top"
+   "CNBC Top",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 6806280032106187843,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502886,104 +502989,5 @@
   "sh": 702087068244635649,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "6a17e131997d118a",
-  "ts": "2026-12-04T11:27:22+08:00",
-  "title": "“冰雪热”带火嘉祥手套",
-  "title_zh": "“冰雪热”带火嘉祥手套",
-  "body": "不靠雪山，没有滑雪场，却年产滑雪手套8000万双，占国内市场份额六成以上，出口量占全国近八成，产品销往60多个国家和地区……这里就是地处鲁西南的“中国手套名城”——山东省济宁市嘉祥县。从十几元的劳保品做到能卖2000元的高端装备，嘉祥的一双手套里藏着语音控制电加热、碳纤维防撞保护等30余项关键技术突破；订单在海外，生产线却扎进了村里的“卫星工厂”，嘉祥2万多人在家门口“缝”出了一个热产业。",
-  "summary": "嘉祥手套年产8000万双，占国内滑雪手套市场六成以上，出口量占全国近八成。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742588.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "手套行业增长可能影响相关产业链公司业绩。",
-  "cluster_id": "6191485eae38",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 5783234815794447360,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c8aff222b05648f3",
-  "ts": "2026-12-04T11:27:17+08:00",
-  "title": "Russia warns of reciprocal action unless US frees state-run reporter",
-  "title_zh": "俄罗斯警告：除非美释放国营记者，否则将采取报复措施",
-  "body": "Journalist Mikhail Akinchenko, who works for sanctioned TV network Channel One, has been taken into custody by ICE.",
-  "summary": "俄罗斯记者米哈伊尔·阿金琴科被ICE拘捕，工作于受制裁的电视网络Channel One。",
-  "url": "https://www.aljazeera.com/news/2026/12/4/russia-warns-of-reciprocal-action-unless-us-frees-state-run-reporter?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7087aaa57d1a",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 824330787673562220,
-  "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "725f380447b3fb1b",
-  "ts": "2026-12-04T11:26:30+08:00",
-  "title": "现货铂金下跌近3%至每盎司1,324.04美元",
-  "title_zh": "",
-  "body": "【现货铂金下跌近3%至每盎司1,324.04美元】现货铂金下跌近3%至每盎司1,324.04美元。",
-  "summary": "",
-  "url": "http://finance.eastmoney.com/a/202612043947523544.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b0e9390684b7",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4904006786222981836,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "d8f2c22bba9ce9a3",
-  "ts": "2026-12-04T11:25:55+08:00",
-  "title": "印尼盾兑美元汇率跌至历史新低",
-  "title_zh": "",
-  "body": "印尼盾兑美元汇率跌至历史新低。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c3ec6d8403eb",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15070563379400496949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
