@@ -1,5 +1,79 @@
 [
  {
+  "id": "06bb90c641242bf2",
+  "ts": "2026-12-11T05:37:58+08:00",
+  "title": "Japan's online marketplace Mercari rides global anime boom",
+  "title_zh": "日本在线市场Mercari受益于全球动漫热潮",
+  "body": "",
+  "summary": "日本在线市场Mercari受益于全球动漫热潮，业绩增长。",
+  "url": "https://asia.nikkei.com/business/retail/japan-s-online-marketplace-mercari-rides-global-anime-boom",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e4966b0b6076",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 4417633730928409189,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "dad024cfeeb0e613",
+  "ts": "2026-12-11T05:37:27+08:00",
+  "title": "In a first, Canada secretly launched its own overseas spy service: PM Mark Carney",
+  "title_zh": "加拿大秘密成立海外间谍机构：加拿大总理马克·卡尼确认",
+  "body": "For the past 18 months, Canadian intelligence officials have been secretly recruiting agents and deploying them to countries around the world, where they are now operating. The secret operation, code-named Arcturus after a red giant star in the northern constellation Bootes, was known to only a select group of government officials. On Thursday, Prime Minister Mark Carney confirmed that Canada has established its first-ever overseas human intelligence service. “In a more dangerous and divided...",
+  "summary": "加拿大秘密成立名为Arcturus的海外间谍机构，仅少数政府官员知情。",
+  "url": "https://www.scmp.com/news/us/article/3377655/first-canada-secretly-launched-its-own-overseas-spy-service-pm-mark-carney",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c5e00e8dd6a3",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9836373458284035016,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c0b7a503a3001c97",
+  "ts": "2026-12-11T05:37:04+08:00",
+  "title": "澳大利亚国库部长：网络攻击已变得更加自动化、更具侵略性，且更加频繁",
+  "title_zh": "",
+  "body": "澳大利亚国库部长：网络攻击已变得更加自动化、更具侵略性，且更加频繁。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5b091dd4c3a8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6010059034262444120,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "3051592253b877c2",
   "ts": "2026-12-11T05:37:01+08:00",
   "title": "以色列新任外长拉皮德：我刚刚与我的好友、阿联酋外交部长通了电话",
@@ -36,17 +110,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "9cae6209cfaf",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2822803657103786894,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=0 burst=1",
-  "engine": "template"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=2 burst=1",
+  "engine": "template",
+  "tries": 1
  },
  {
   "id": "55eed976ddad6803",
@@ -493,6 +569,31 @@
   "pushed": false,
   "sh": 10493738628679417128,
   "reason": "tier=80 ent=1['north korea'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7b7ab2b77508b3ac",
+  "ts": "2026-12-11T05:29:46+08:00",
+  "title": "Law firms Hogan Lovells and Cahill set to merge as hiring wars roil industry",
+  "title_zh": "霍金路伟与凯易律师事务所合并，凯易经历合伙人流失",
+  "body": "Move comes after Cahill has endured a series of partner defections this year in volatile US legal market",
+  "summary": "霍金路伟与凯易律师事务所宣布合并，凯易今年在美国法律市场经历多起合伙人离职。",
+  "url": "https://www.ft.com/content/86c84cc4-12b1-4e91-8b99-db3fafba23bc?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "dbb4f0536801",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 16593058389742513236,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502852,104 +502953,5 @@
   "pushed": false,
   "sh": 5038226722859118063,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "b2080e481e7e3be4",
-  "ts": "2026-12-04T13:07:39+08:00",
-  "title": "猎豹移动第三财季收入人民币2.41亿元",
-  "title_zh": "",
-  "body": "猎豹移动第三财季收入人民币2.41亿元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2560738.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dbd16cb18378",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7795790456516252783,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "73a86dcc0a717bd8",
-  "ts": "2026-12-04T13:07:15+08:00",
-  "title": "Canadian Museum for Human Rights CEO quits following Nakba exhibit backlash",
-  "title_zh": "加拿大人权博物馆CEO因争议展览辞职",
-  "body": "Isha Khan s resignation follows criticism by Canadian-Jewish groups over the controversial exhibit.",
-  "summary": "加拿大人权博物馆CEO因争议展览辞职，遭加拿大犹太团体批评。",
-  "url": "https://www.aljazeera.com/news/2026/12/4/canadian-museum-for-human-rights-ceo-quits-following-nakba-exhibit-backlash?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d02abfd72261",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 3681256019572353387,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7293724f14b35049",
-  "ts": "2026-12-04T13:06:35+08:00",
-  "title": "石油涨价是否已传导至偏光片厂商？三利谱回应",
-  "title_zh": "石油涨价是否已传导至偏光片厂商？三利谱回应",
-  "body": "三利谱在互动平台表示，石油涨价对偏光片原材料的价格影响较小，产品价格受行业供需格局、下游需求、原材料等多重因素综合影响，不同规格产品价格表现存在差异。公司产品价格随市场情况动态调整，敬请理性判断，注意投资风险。",
-  "summary": "三利谱表示石油涨价对偏光片原材料价格影响较小，产品价格受多重因素影响。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmr5783513.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "偏光片行业供需或受影响，关注相关产业链公司动态。",
-  "cluster_id": "fc95ff8ddfdc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11397146823647293349,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cdf8512fdf28e551",
-  "ts": "2026-12-04T13:06:24+08:00",
-  "title": "Slower pace of US job growth anticipated in November after October’s surge",
-  "title_zh": "Investing.com：11月美国就业增长预期放缓",
-  "body": "",
-  "summary": "10月美国就业增长大幅上升后，11月预计增长速度放缓。",
-  "url": "https://www.investing.com/news/economy-news/slower-pace-of-us-job-growth-anticipated-in-november-after-octobers-surge-5066149",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响市场对美联储加息预期的判断。",
-  "cluster_id": "bc7b5ac76a43",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5452036067920311797,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
