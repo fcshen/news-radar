@@ -1,5 +1,55 @@
 [
  {
+  "id": "0d6290beaed10327",
+  "ts": "2026-12-10T09:35:44+08:00",
+  "title": "韩国将在利率上升背景下监测信贷风险",
+  "title_zh": "",
+  "body": "韩国将在利率上升背景下监测信贷风险。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ff862a1153e6",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 522817834968001523,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "8e9b47fd48702287",
+  "ts": "2026-12-10T09:35:23+08:00",
+  "title": "韩国继续筹备股市稳定基金",
+  "title_zh": "",
+  "body": "韩国继续筹备股市稳定基金。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrfus6431847.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "95b6c7139a33",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7602659341128842677,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "0b90ca3ceddeedde",
   "ts": "2026-12-10T09:33:04+08:00",
   "title": "本田候任社长四竈真人：关于未来是否会重启与日产的合并谈判，目前尚未做出任何决定",
@@ -170,6 +220,31 @@
   "pushed": false,
   "sh": 14945310487163771006,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f626f8d248165879",
+  "ts": "2026-12-10T09:30:46+08:00",
+  "title": "小米首个自研Loop模型发布，罗福莉带队",
+  "title_zh": "小米首个自研Loop模型发布，罗福莉带队",
+  "body": "【小米首个自研Loop模型发布，罗福莉带队】12月10日凌晨，小米MiMo大模型团队负责人罗福莉披露了最新研究成果——小米首个自研Loop模型MiMiMo的技术细节。MiMiMo首次将循环语言模型（Looped Language Model）成功扩展到了7000亿（700B）参数规模的HySparse2混合稀疏架构上。罗福莉表示，在MiMo-V3开源版本发布之前，还需要进行更多基础研究。",
+  "summary": "小米发布首个自研Loop模型MiMiMo，参数规模达7000亿。",
+  "url": "https://finance.eastmoney.com/a/202612103952085455.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能影响科技股及人工智能板块表现。",
+  "cluster_id": "5ab11cca542c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 207381223321151352,
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -562,17 +637,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "烽火通信股价可能受此利好消息提振。",
   "cluster_id": "a38138ccfd27",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15204047538364980007,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1599,17 +1675,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6564d9272c5f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14018865827898238446,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "19722c7789564059",
@@ -5263,17 +5340,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fdc9f7373eae",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 14538655632621449700,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "f4a87999d96a4117",
@@ -502811,82 +502889,6 @@
   "pushed": false,
   "sh": 8372846598565929879,
   "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3fd48a37c969700e",
-  "ts": "2026-12-03T15:17:21+08:00",
-  "title": "上交所：26象集04（246117）盘中临时停牌",
-  "title_zh": "上交所：26象集04（246117）盘中临时停牌",
-  "body": "上交所：26象集04（246117）今日下午交易出现异常波动。根据《上海证券交易所债券交易规则》和《关于债券匹配成交盘中临时停牌及有关事项的通知》的有关规定，本所决定，自2026年12月03日15时14分开始暂停26象集04（246117）交易，自2026年12月03日15时27分起恢复交易。",
-  "summary": "26象集04（246117）今日盘中交易异常，上交所决定临时停牌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunf2280982.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "可能引发相关债券及关联股票波动。",
-  "cluster_id": "818cc6b874d0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 6518622811962006767,
-  "reason": "tier=55 ent=1['上交所'] pred=2 conv=0 combo=31 rel=14 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "e3c28954ce0355ba",
-  "ts": "2026-12-03T15:17:02+08:00",
-  "title": "我国牙膏行业有了新标准",
-  "title_zh": "我国牙膏行业有了新标准",
-  "body": "记者3日从国家市场监督管理总局获悉，近日，市场监管总局（国家标准委）批准发布《牙膏 安全通用技术要求》（GB 48760—2026）强制性国家标准，并将于2028年6月1日起正式实施。（新华社）",
-  "summary": "市场监管总局批准发布《牙膏 安全通用技术要求》新标准，2028年6月1日起实施。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavuna6344396.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "或影响相关牙膏生产企业及产品销售。",
-  "cluster_id": "1abad145ba91",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1678690570551277680,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "29e2cc609e2443f0",
-  "ts": "2026-12-03T15:17:01+08:00",
-  "title": "国际现货金银在隔夜均出现明显反弹，但资金布局显示行情已进入涨势放缓区，白银或需企稳...才能获得更多看涨动能",
-  "title_zh": "国际现货金银隔夜反弹，资金布局显示涨势放缓",
-  "body": "国际现货金银在隔夜均出现明显反弹，但资金布局显示行情已进入涨势放缓区，白银或需企稳...才能获得更多看涨动能。",
-  "summary": "国际现货金银隔夜反弹，资金布局显示涨势放缓，白银需企稳",
-  "url": "https://xnews.jin10.com/details/236753",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "贵金属价格波动可能影响相关ETF和期货产品表现",
-  "cluster_id": "b9008dcdd811",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 640989185310137309,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
