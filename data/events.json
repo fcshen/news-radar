@@ -111,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司业绩或受耗材业务增长影响",
   "cluster_id": "189fb1ebc27e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14274139988903710595,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -136,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a96f55c16690",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12569330641845044798,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "477d2ac97f22f4d2",
@@ -1150,11 +1152,12 @@
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9685978500478210728,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=4 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=6 burst=5"
  },
  {
   "id": "c5e0e0694a8a1d0f",
@@ -1256,6 +1259,31 @@
   "pushed": false,
   "sh": 1453112138278273085,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "734578682e301bc1",
+  "ts": "2026-12-10T11:53:16+08:00",
+  "title": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+  "title_zh": "以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面——习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话引发热烈反响",
+  "body": "央视网消息(新闻联播)：习近平总书记在中国文联第十二次全国代表大会、中国作协第十一次全国代表大会开幕式上发表重要讲话，勉励文艺战线和广大文艺工作者坚定文化自信，矢志创新创造，努力实干担当，为建设社会主义文化强国、铸就中华文化新辉煌作出新的更大贡献。总书记的重要讲话在文艺战线和广大文艺工作者中引发热烈反响。",
+  "summary": "习近平总书记在中国文联十二大、中国作协十一大开幕式上发表重要讲话，勉励文艺工作者坚定文化自信，矢志创新创造。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746024.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4a6301174f23",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 11246485619908105288,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1582,6 +1610,30 @@
   "pushed": false,
   "sh": 10692049317234568115,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "85e5ec4146f5e7e9",
+  "ts": "2026-12-10T11:47:28+08:00",
+  "title": "时政新闻眼丨寄语新时代文艺工作者，总书记的话饱含这些深意",
+  "title_zh": "",
+  "body": "仲冬时节，来自全国各地的文艺工作者代表齐聚京城，共赴一场文艺界盛会。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-10/10745973.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9faa0acfa15b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 5188153146647611056,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "fbeb0a891e7553b7",
@@ -502916,55 +502968,5 @@
   "pushed": false,
   "sh": 4731909091847563563,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ecf6f9d1e06ff84e",
-  "ts": "2026-12-03T16:55:42+08:00",
-  "title": "迈普医学：拟1000万元-2000万元回购股份用于股权激励",
-  "title_zh": "迈普医学：拟1000万元-2000万元回购股份用于股权激励",
-  "body": "迈普医学公告称，公司拟通过集中竞价交易方式回购部分A股股份，用于股权激励或员工持股计划，回购资金总额不低于1000万元且不超过2000万元，回购价格不超过70元/股。按回购价格上限及资金上下限测算，预计回购股份数量为14.29万股至28.57万股，占公司当前总股本的0.19%至0.38%。本次回购实施期限为自董事会审议通过回购方案之日起不超过12个月，公司已开立回购专用证券账户。",
-  "summary": "迈普医学拟回购A股股份，资金1000-2000万元，回购价格不超过70元/股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2241258.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "公司回购可能影响股价及市值。",
-  "cluster_id": "634e4568cf02",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1206588093872493156,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "abe4b60de7ec1848",
-  "ts": "2026-12-03T16:55:41+08:00",
-  "title": "德国11月份服务业PMI报55.1 综合PMI报55.9",
-  "title_zh": "",
-  "body": "德国11月份服务业PMI报55.1，综合PMI报55.9。",
-  "summary": "",
-  "url": "http://finance.eastmoney.com/a/202612033946574048.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2b3cf47e4869",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14219706915301699296,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
