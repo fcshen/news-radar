@@ -337,17 +337,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2f453544d3a1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14404266019600214032,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "6c4167f1377ccc71",
@@ -967,17 +968,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.7,
+  "score": 27.4,
   "level": "L0",
   "impact": "可能影响欧洲经济及欧元区政策，需关注相关板块表现",
   "cluster_id": "5a646065c547",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8122421858948654421,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1303,6 +1305,31 @@
   ],
   "pushed": false,
   "sh": 14177794994290587256,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "74b78cd3903e7709",
+  "ts": "2026-12-11T03:18:03+08:00",
+  "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
+  "title_zh": "CNBC Top：我们将在周四的糟糕交易中买入两个股票——一个AI股票和一个自我提升故事",
+  "body": "We're putting our sizable cash position to work.",
+  "summary": "CNBC Top将资金投入两个股票，一个AI股票和一个自我提升故事。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/10/were-making-two-buys-into-thursdays-ugly-tape-an-ai-name-and-a-self-help-story.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能引发相关股票短期波动。",
+  "cluster_id": "e12136cbd51a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4090747364477764633,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
@@ -502956,31 +502983,6 @@
   "pushed": false,
   "sh": 2653124490506539718,
   "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "fdc22853735a414e",
-  "ts": "2026-12-04T12:08:09+08:00",
-  "title": "伊朗：波斯湾及霍尔木兹海峡航运受阻责任在美国",
-  "title_zh": "伊朗：波斯湾及霍尔木兹海峡航运受阻责任在美国",
-  "body": "金十数据12月4日讯，伊朗常驻联合国代表兼大使表示，波斯湾、阿曼海和霍尔木兹海峡的安全不能有选择性，也不能以无视伊朗主权权利和合法安全利益为代价。他指出，任何导致波斯湾和霍尔木兹海峡航运中断或受阻的行为，其责任均应由美国以及那些配合、支持针对伊朗的国际违法侵略行为的国家直接承担。",
-  "summary": "伊朗常驻联合国代表称，波斯湾及霍尔木兹海峡航运受阻责任在美国。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "中东地缘政治紧张，或影响能源市场。",
-  "cluster_id": "5f9774a06fee",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11875588541592100877,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
