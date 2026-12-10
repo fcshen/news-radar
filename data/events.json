@@ -1,5 +1,30 @@
 [
  {
+  "id": "a532a0b2f4916b11",
+  "ts": "2026-12-10T22:24:06+08:00",
+  "title": "特朗普：认为以色列可能产生的新总理将干得很出色",
+  "title_zh": "",
+  "body": "特朗普：认为以色列可能产生的新总理将干得很出色。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsifz3687189.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.3,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0fcf6bef0828",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1170457393211124484,
+  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
   "id": "84a2ed904d92d53a",
   "ts": "2026-12-10T22:23:41+08:00",
   "title": "特朗普谈伊拉克库尔德人：对他们不满意",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6372ea3869e6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1922256858528580066,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "08fce5326f048735",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4a669c18fb7d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14047909167046027480,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "24d2e432a045c04f",
@@ -84,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ddc8727f249f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10532343119484079237,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "33b392c132557bda",
@@ -195,6 +223,31 @@
   "pushed": false,
   "sh": 1164506010952539000,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ca85323dd59f4aff",
+  "ts": "2026-12-10T22:21:28+08:00",
+  "title": "针对彭博报道《Nscale暂停为Anthropic建设大型数据中心》，X的科技评论账号Smoke-away评论称“凉了凉",
+  "title_zh": "彭博：Nscale暂停为Anthropic建数据中心，马斯克回应债务危机",
+  "body": "了凉了凉了凉了。数据中心融资已经没戏了，趁还有钱赶紧建。”两小时后，马斯克回应说： “如果连Meta这种靠广告拥有尼亚加拉瀑布级自由现金流的公司都难以举债，那么那些既非投资级又没有其他主要收入来源的公司，希望就更加渺茫了。” 有用户问：“债务危机要来了吗？” 马斯克迅速回复：“已经来了。”",
+  "summary": "Nscale暂停为Anthropic建数据中心，马斯克称债务危机已来。",
+  "url": "https://wallstreetcn.com/livenews/3213494",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "科技股可能受影响",
+  "cluster_id": "0b2f9a0c33ae",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2124931009453252802,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -582,18 +635,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f16066130e58",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5797099142325294282,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "0ee322f33a0588d5",
@@ -17164,17 +17218,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c3122285c050",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14749373510828172261,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "c9caaf7a301b483c",
@@ -503103,54 +503158,5 @@
   "sh": 2306465904994844772,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "2521aca9e27a2216",
-  "ts": "2026-12-04T05:54:38+08:00",
-  "title": "Samsara stock rises as results beat estimates, record customers added",
-  "title_zh": "Samsara 股价上涨，业绩超预期，新增客户创新高",
-  "body": "",
-  "summary": "Samsara 股价上涨，业绩超出预期，新增客户数量创纪录。",
-  "url": "https://www.investing.com/news/earnings/samsara-stock-rises-as-results-beat-estimates-record-customers-added-5065614",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "相关行业或ETF可能受正面影响",
-  "cluster_id": "e9fa1eabcc22",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 15216625408591588370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8cc2aae8df7cdf41",
-  "ts": "2026-12-04T05:54:34+08:00",
-  "title": "明晟公司MSCI新兴市场股票指数涨0.9%，发展中国家外汇指数涨0.1%",
-  "title_zh": "",
-  "body": "明晟公司MSCI新兴市场股票指数涨0.9%，发展中国家外汇指数涨0.1%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3210298",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "786e62b0eecd",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17739024265668684463,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
