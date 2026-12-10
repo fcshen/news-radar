@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "5730c9e8002cbd5e",
+  "ts": "2026-12-10T16:53:09+08:00",
+  "title": "Indonesia canes man 200 times for raping children",
+  "title_zh": "印尼阿齐省公开鞭打强奸儿童男子",
+  "body": "Masked officials in Indonesia’s staunchly Islamic Aceh province publicly flogged a man with the maximum 200 strokes on Thursday after he was found guilty of raping children, an AFP reporter witnessed. The 54-year-old man, identified as Ridwan, was arrested last year and found guilty of raping four children, said local prosecutor Ahmad Nur Fauzi. Two hundred lashes is the highest number of strokes the province administers, according to the local government’s website. “Today, we carried out the...",
+  "summary": "印尼阿齐省公开鞭打强奸儿童男子，最高鞭打200次。",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377582/indonesia-canes-man-200-times-raping-children",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "602b972d298d",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 2774930696740944374,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "d6b5388f033f3ebe",
   "ts": "2026-12-10T16:52:37+08:00",
   "title": "品茗科技：回复三季报监管问询函 说明业绩下滑原因",
@@ -136,17 +161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "汽车行业智能化服务收费模式可能影响相关企业业绩预期。",
   "cluster_id": "e08a9bd25e39",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2378285274393996954,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -386,16 +412,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能影响康美药业财务状况及市场对其信用评价。",
   "cluster_id": "2056f0be97d1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5236400592313132293,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1524,11 +1551,12 @@
   "impact": "可能引发市场对新研股份股价的关注。",
   "cluster_id": "db8b118b2dad",
   "sources": [
-   "深交所公告"
+   "深交所公告",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8136559284561799464,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -14520,7 +14548,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "能源板块或受关注",
   "cluster_id": "5a99d565a88b",
@@ -14528,11 +14556,12 @@
    "新浪财经7×24",
    "华尔街见闻",
    "中新网财经",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 854703329001865666,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -503088,30 +503117,5 @@
   "pushed": false,
   "sh": 612988322832450039,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "9421e09a9a97c1e6",
-  "ts": "2026-12-03T19:51:27+08:00",
-  "title": "美国国家公路交通安全管理局：福特汽车公司正在召回部分美国车辆，因为近光灯无法工作可能会降低驾驶员的能见度，或使其他驾驶员",
-  "title_zh": "",
-  "body": "难以看到该车辆，从而增加撞车风险。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawfaa9023771.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e760051ab047",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9904936475771896291,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  }
 ]
