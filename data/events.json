@@ -1,5 +1,80 @@
 [
  {
+  "id": "4da3036e48ae85cb",
+  "ts": "2026-12-10T13:35:15+08:00",
+  "title": "加息如期而至，美债收益率却反着走，一场倒挂把债市警告摆上台面",
+  "title_zh": "",
+  "body": "美联储说明年还能继续加，市场却有另一番顾虑。这场分歧，最终会怎样传到黄金和美股身上？",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 82.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "1c6a405dd797",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 9442627095407544235,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=38 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "65ab3bacc151dc3c",
+  "ts": "2026-12-10T13:34:58+08:00",
+  "title": "台湾加权股价指数收涨0.64%，报38880.12点",
+  "title_zh": "",
+  "body": "台湾加权股价指数收涨0.64%，报38880.12点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnam3774555.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b8e372ec3aa",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11118635818007208457,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "ef940f8558d3cd7c",
+  "ts": "2026-12-10T13:34:35+08:00",
+  "title": "台积电美股夜盘下跌0.7%",
+  "title_zh": "",
+  "body": "台积电美股夜盘下跌0.7%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnaq6494664.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d9d4827eba02",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9303844222579052386,
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "83ec07aa66f30ea9",
   "ts": "2026-12-10T13:33:53+08:00",
   "title": "瑞银：出席MiniMax开放日活动后发布研报，维持“买入”评级及500港元目标价",
@@ -74,6 +149,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "b4802582b551a61f",
+  "ts": "2026-12-10T13:31:26+08:00",
+  "title": "美联储加息落地“鹰中带鸽”！黄金股ETF永赢盘中涨2%，单日净流入超1亿元",
+  "title_zh": "美联储加息落地“鹰中带鸽”！黄金股ETF永赢盘中涨2%，单日净流入超1亿元",
+  "body": "【美联储加息落地“鹰中带鸽”！黄金股ETF永赢盘中涨2%，单日净流入超1亿元】场内ETF方面，午后开盘，贵金属拉升，黄金股ETF永赢(517520)上涨2%，成交额4.24亿元，换手率3.69%，最新规模114.36亿元（截至12月9日）。成分股潮宏基上涨4.53%，曼卡龙上涨4.25%，赤峰黄金上涨4.23%，莱绅通灵、周大生、明牌珠宝、神宇股份、中金黄金等个股跟涨。",
+  "summary": "美联储加息，黄金股ETF永赢涨2%，成分股多股跟涨，单日净流入超1亿元。",
+  "url": "https://finance.eastmoney.com/a/202612103952188696.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 98.2,
+  "level": "L3",
+  "impact": "黄金股ETF可能受加息后市场情绪影响，资金流入增加。",
+  "cluster_id": "e2418a562e09",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 9251373270439312615,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "c0850c47f6dfcfd6",
   "ts": "2026-12-10T13:31:23+08:00",
   "title": "午后多只地产ETF拉升涨超4%",
@@ -125,6 +226,56 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
+  "id": "3354a8bb5feefc32",
+  "ts": "2026-12-10T13:31:00+08:00",
+  "title": "Matador Resources president buys $23,720 in company stock",
+  "title_zh": "Matador Resources总裁购买23720美元公司股票",
+  "body": "",
+  "summary": "Matador Resources总裁购买价值23720美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/matador-resources-president-buys-23720-in-company-stock-93CH-5078178",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能引发投资者对公司管理层的信心变化。",
+  "cluster_id": "3e05ca0d7f3d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1282744045667371757,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8683efed2742dcb4",
+  "ts": "2026-12-10T13:31:00+08:00",
+  "title": "Biostem Technologies COO sells $46,914 in common stock",
+  "title_zh": "Biostem Technologies COO 股票出售",
+  "body": "",
+  "summary": "Biostem Technologies 首席运营官出售价值 46,914 美元普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/biostem-technologies-coo-sells-46914-in-common-stock-93CH-5078179",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0826eb6557fd",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15255084116060074562,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "39c32f50c3d8a13a",
   "ts": "2026-12-10T13:30:40+08:00",
   "title": "台积电(TSM.N)：11月营收5619.1亿新台币，11月为3436.1亿新台币",
@@ -162,17 +313,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "27ff8d005102",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9775484564683662945,
-  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=5"
  },
  {
   "id": "1a84bfc83b1d2cd3",
@@ -197,6 +349,31 @@
   "pushed": false,
   "sh": 735046794913841984,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3e6d31dd3338054b",
+  "ts": "2026-12-10T13:30:04+08:00",
+  "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.13%",
+  "title_zh": "澳大利亚股市收盘上涨；S&P/ASX 200 指数上涨 0.13%",
+  "body": "",
+  "summary": "澳大利亚股市收盘上涨，S&P/ASX 200 指数上涨 0.13%",
+  "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-013-5078170",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能提振投资者信心，关注相关板块表现",
+  "cluster_id": "ded5f4ca576f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4847140457697839130,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -351,6 +528,31 @@
   "engine": "primary"
  },
  {
+  "id": "13b6ba6033d95d85",
+  "ts": "2026-12-10T13:24:19+08:00",
+  "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
+  "title_zh": "巴克莱预计美联储将加息至2027年3月",
+  "body": "",
+  "summary": "巴克莱在政策会议后预计美联储将持续加息至2027年3月。",
+  "url": "https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.4,
+  "level": "L0",
+  "impact": "可能影响美联储加息预期，进而影响全球金融市场。",
+  "cluster_id": "cc918ae99c6c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13979880240538150080,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a4a224dfef7ec126",
   "ts": "2026-12-10T13:22:59+08:00",
   "title": "破5亿元！超千万人次、630多万场，贺岁档热起来了",
@@ -498,6 +700,31 @@
   "pushed": false,
   "sh": 13267165413037039627,
   "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "441654b800a44b30",
+  "ts": "2026-12-10T13:16:50+08:00",
+  "title": "Major owner buys $14,747 in CV Sciences stock",
+  "title_zh": "CV Sciences 股票被主要股东增持",
+  "body": "",
+  "summary": "CV Sciences 主要股东购买价值 14,747 美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/major-owner-buys-14747-in-cv-sciences-stock-93CH-5078162",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e4867b2a6d45",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 12687265399473892958,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2636,11 +2863,12 @@
   "impact": "可能影响石油相关股票和期货价格。",
   "cluster_id": "ce93e993a872",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 14888677681717472982,
-  "reason": "tier=80 ent=2['opec', 'iran'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=80 ent=2['opec', 'iran'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -4226,16 +4454,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "小米汽车海外业务合作可能影响相关产业链公司业绩。",
   "cluster_id": "aa2ffe85ef63",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11763196952618562143,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -4704,16 +4933,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "全球资金竞争加剧，可能影响资金流向。",
   "cluster_id": "ea08c9054222",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 11282233109954300879,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -8213,18 +8443,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "半导体设备ETF及相关个股可能受益",
   "cluster_id": "1db0a64a6448",
   "sources": [
    "东方财富7×24",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9076883570185497130,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502754,230 +502985,5 @@
   "pushed": false,
   "sh": 10580202235605221964,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "8ea38681cc7ae8fb",
-  "ts": "2026-12-03T17:15:13+08:00",
-  "title": "德国外交部长瓦德菲尔：召见将于今日在柏林举行",
-  "title_zh": "",
-  "body": "德国外交部长瓦德菲尔：召见将于今日在柏林举行。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2257461.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ff811de6635",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13433851255262151638,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "477319bcfe7d1fdc",
-  "ts": "2026-12-03T17:15:08+08:00",
-  "title": "埃尼集团： 9月2日签署协议后开始运营",
-  "title_zh": "",
-  "body": "预计到2028年将产量提升至每日20万桶。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyui0375406.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d024e9767a68",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16330727377176677370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "79700a6150b7dbce",
-  "ts": "2026-12-03T17:14:43+08:00",
-  "title": "德国外长瓦德富尔：我已下令召见俄罗斯驻德大使",
-  "title_zh": "",
-  "body": "德国外长瓦德富尔：我已下令召见俄罗斯驻德大使。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2257111.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "09c1f78dd706",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 6438921574243500636,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
- },
- {
-  "id": "d5395335478b1597",
-  "ts": "2026-12-03T17:14:06+08:00",
-  "title": "亿纬锂能(300014)：亿纬锂能：关于美国专利诉讼相关事项声明的公告",
-  "title_zh": "",
-  "body": "亿纬锂能(300014)：亿纬锂能：关于美国专利诉讼相关事项声明的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-03/6a650b10-e852-4fbb-ad8f-cd3fc791476e.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2caebd10c672",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 999581585657707396,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "95bd090fce53c28b",
-  "ts": "2026-12-03T17:13:52+08:00",
-  "title": "10月汽车整车进口2.3万辆，环比增长7.8%，同比下降47.7%",
-  "title_zh": "10月汽车整车进口2.3万辆，环比增长7.8%，同比下降47.7%",
-  "body": "据中国汽车工业协会整理的海关总署数据显示，10月，汽车整车进口2.3万辆，环比增长7.8%，同比下降47.7%；进口金额12.3亿美元，环比下降2.8%，同比下降38.5%。2026年1-10月，汽车整车进口31.0万辆，同比下降23.2%；进口金额154.7亿美元，同比下降23.6%。",
-  "summary": "10月汽车整车进口2.3万辆，环比增7.8%，同比降47.7%，进口金额12.3亿美元，环比降2.8%，同比降38.5%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyue9032948.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "汽车进口数据影响汽车行业及零部件相关ETF表现。",
-  "cluster_id": "2c1ea3446cf7",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14670173383070185035,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "8044e8133cd3f2cd",
-  "ts": "2026-12-03T17:13:47+08:00",
-  "title": "纳指科技ETF景顺：因交易价格溢价 12月4日起停牌后复牌",
-  "title_zh": "纳指科技ETF景顺：因交易价格溢价 12月4日起停牌后复牌",
-  "body": "纳指科技ETF景顺公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月3日，本基金二级市场收盘价为2.764元，收盘时基金份额参考净值为1.9988元。为保护投资者利益，本基金将于2026年12月4日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若当日溢价幅度未有效回落，本基金有权申请盘中临时停牌等措施警示风险。",
-  "summary": "纳指科技ETF景顺因交易溢价停牌，12月4日复牌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2256332.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "ETF溢价可能影响投资者情绪。",
-  "cluster_id": "cd89e31cb654",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9851157891756784903,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=8 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e12753b91fd6b49b",
-  "ts": "2026-12-03T17:13:43+08:00",
-  "title": "ST兴化：内控整改推进中 或面临退市风险警示",
-  "title_zh": "ST兴化：内控整改推进中 或面临退市风险警示",
-  "body": "ST兴化公告称，公司因2025年度财务报告内部控制被出具否定意见审计报告，股票已于2026年5月6日开市起被实施其他风险警示。若下一个年度财务报告内部控制仍被出具无法表示意见或否定意见审计报告，公司股票将被实施退市风险警示。目前公司正推进内控整改，已排查问题并下发整改要求至各责任部门，将至少每月披露一次进展及风险提示公告，直至相关情形消除或被实施退市风险警示。截至公告披露日，公司生产经营正常。",
-  "summary": "ST兴化2025年财务报告内部控制被否定，股票被实施其他风险警示。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2256292.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "公司内控问题或影响股价及投资者信心。",
-  "cluster_id": "b43c9fc7bb1e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6300266015977653790,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=15 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "43dd754242a54dc1",
-  "ts": "2026-12-03T17:13:29+08:00",
-  "title": "印度议会通过法案，扩大议会和邦立法机构规模",
-  "title_zh": "",
-  "body": "印度议会通过法案，扩大议会和邦立法机构规模。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2256048.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3de4b78c2bb0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12682279455080507417,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "8c7580f754d201d3",
-  "ts": "2026-12-03T17:13:25+08:00",
-  "title": "瑞银将斯泰兰蒂斯目标价从4.50欧元下调至2.80欧元，瑞银将斯泰兰提斯评级从中性下调至卖出",
-  "title_zh": "瑞银下调斯泰兰蒂斯目标价及评级",
-  "body": "瑞银将斯泰兰蒂斯目标价从4.50欧元下调至2.80欧元，瑞银将斯泰兰提斯评级从中性下调至卖出。",
-  "summary": "瑞银将斯泰兰蒂斯目标价从4.50欧元下调至2.80欧元，评级从中性下调至卖出。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyue9032488.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响斯泰兰蒂斯股价及相关ETF表现。",
-  "cluster_id": "7a3bb21a76a4",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16148558878984297606,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
