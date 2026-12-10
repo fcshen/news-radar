@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能影响交易活跃度和市场深度。",
   "cluster_id": "2b0b540d34b6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 199425445761911536,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -47,6 +48,31 @@
   "pushed": false,
   "sh": 12875158366293897035,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "d7421b33ba438e39",
+  "ts": "2026-12-10T08:24:28+08:00",
+  "title": "Fidelity Fund Hunts Bargains in China, Indonesia to Beat Peers",
+  "title_zh": "富达国际基金经理看好中国和印尼，寻求市场逆势投资",
+  "body": "A top-performing fund manager at Fidelity International Ltd. is a big fan of China and Indonesia, taking a minority view that bets on trend-bucking businesses and good bargains in two of the world’s weakest markets.",
+  "summary": "富达国际基金经理看好中国和印尼市场，逆势投资寻求低价优质资产。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/fidelity-fund-hunts-bargains-in-china-indonesia-to-beat-peers",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.0,
+  "level": "L0",
+  "impact": "可能关注相关市场投资机会，寻求低价优质资产",
+  "cluster_id": "411c6cdbc765",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5707718317466069843,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -97,6 +123,31 @@
   "pushed": false,
   "sh": 12358108852172226739,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f505a62c9a34e66d",
+  "ts": "2026-12-10T08:21:31+08:00",
+  "title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
+  "title_zh": "太空军制定轨道武器作战计划",
+  "body": "Project Pericles has been two years in the making, the Space Command chief said Wednesday.",
+  "summary": "太空司令部表示，Project Pericles项目已筹备两年。",
+  "url": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/",
+  "source": "国防一号DefenseOne",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5d35707beb3d",
+  "sources": [
+   "国防一号DefenseOne"
+  ],
+  "pushed": false,
+  "sh": 11448261451661718677,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -273,6 +324,31 @@
   "pushed": false,
   "sh": 10485180514671740408,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "6bd5bfba77a2a910",
+  "ts": "2026-12-10T08:19:00+08:00",
+  "title": "预测显示美联储预计2027年将再加息两次 降息延后至2028年",
+  "title_zh": "预测显示美联储预计2027年将再加息两次 降息延后至2028年",
+  "body": "【预测显示美联储预计2027年将再加息两次 降息延后至2028年】12月10日，路透社报道，美国央行周三公布的预测显示，美联储决策者预计到明年底将短期借贷成本再提高0.5个百分点，并预计到2028年底逆转加息措施。",
+  "summary": "美联储预计2027年加息两次，降息延后至2028年。",
+  "url": "https://forex.eastmoney.com/a/202612103951866161.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 62,
+  "level": "L1",
+  "impact": "可能影响美元流动性，间接影响全球金融市场。",
+  "cluster_id": "810b938c62f3",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14872313513000057476,
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=15 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502762,79 +502838,5 @@
   "pushed": false,
   "sh": 11575092683756433941,
   "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "e5407560ef50c1bd",
-  "ts": "2026-12-03T14:24:26+08:00",
-  "title": "日元在160关口附近徘徊，市场关注美日财长通话",
-  "title_zh": "日元在160关口附近徘徊，市场关注美日财长通话",
-  "body": "金十数据12月3日讯，日元在1美元兑160日元附近徘徊，投资者正在评估有关日本财务大臣片山皋月可能与美国财政部长贝森特通话的报道。道富投资管理首席固定收益策略师Masahiko Loo表示，市场可能低估了这次潜在通话的意义。在他看来，一旦双方通话，将进一步表明日本当局仍在密切关注日元走弱，而且不太可能乐见日元跌至1美元兑165日元附近。Loo说，如果美国经济数据走强，或FOMC释放偏鹰信号，推动日元进一步跌向市场视为干预底线的价位，日本当局再次干预汇市的可能性将显著上升。",
-  "summary": "日元徘徊在1美元兑160日元附近，市场关注日本财务大臣与美国财政部长可能通话。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "日元波动可能影响外汇市场，进而影响相关投资产品。",
-  "cluster_id": "87a82a690492",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17734735201579355181,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "78c04023a76d7230",
-  "ts": "2026-12-03T14:24:19+08:00",
-  "title": "Stocks up for sixth day, but Nvidia and Fed concerns temper mood",
-  "title_zh": "股市连续第六日上涨，但英伟达和美联储担忧情绪降温",
-  "body": "",
-  "summary": "股市连续第六日上涨，英伟达和美联储引发担忧。",
-  "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "市场情绪受影响，关注相关板块波动。",
-  "cluster_id": "00d8fee36054",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6071359731155340770,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fcff9793b70297cb",
-  "ts": "2026-12-03T14:23:43+08:00",
-  "title": "中国“两高”等发布案例 从严惩处安全生产犯罪",
-  "title_zh": "",
-  "body": "中新社北京12月3日电 (记者 张素 郭超凯)中国官方3日发布安全生产行刑衔接典型案例，明确依法从严惩处安全生产犯罪。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-03/10741939.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "18115e2dd0fc",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 13935487575188917442,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
