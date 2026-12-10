@@ -444,6 +444,32 @@
   "engine": "primary"
  },
  {
+  "id": "bd0e80542b0df54d",
+  "ts": "2026-12-11T05:23:28+08:00",
+  "title": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+  "title_zh": "美国结束对黎巴嫩临时保护状态",
+  "body": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+  "summary": "特朗普政府结束允许黎巴嫩公民在美国战争中暂留的临时保护状态。",
+  "url": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 88.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "bca9844a6ffc",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 1250601851989098167,
+  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "e7a53b870a96ba9f",
   "ts": "2026-12-11T05:22:45+08:00",
   "title": "美国在《联邦公报》发布 H-1B 签证薪资强制规定公告",
@@ -1041,6 +1067,30 @@
   "pushed": false,
   "sh": 17818380749612343375,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=8 op=N spread=0 burst=1"
+ },
+ {
+  "id": "6497135ba555dad1",
+  "ts": "2026-12-11T05:07:18+08:00",
+  "title": "Comtech Telecom第一季度每股亏损0.67美元",
+  "title_zh": "",
+  "body": "ComtechTelecom第一季度每股亏损0.67美元。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612113952771487.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "66e7c21020b0",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15078540448653926398,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "0f7d17c133d89b98",
@@ -502906,58 +502956,6 @@
   "pushed": false,
   "sh": 1909598982514560528,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "44662695c41d6f0c",
-  "ts": "2026-12-04T13:00:27+08:00",
-  "title": "四川：加快发展端到端智驾等新业态 支持构建“车路云一体化”赋能平台",
-  "title_zh": "四川：加快发展端到端智驾等新业态 支持构建“车路云一体化”赋能平台",
-  "body": "《四川省推进数字产业集群高质量发展实施方案》印发。其中提到，围绕智能座舱、整车智能制造、自动驾驶、车联网络通信、车机系统等细分赛道，规模化布局主导产业链。加快发展端到端智驾、车路协同、自动驾驶干线、全固态电池、车载光电子、无人重卡等新产品新业态，加速推进封闭或半封闭园区、港口、矿区等应用场景建设。支持构建“车路云一体化”赋能平台，推动感知系统、决策算法、控制执行、高精地图等关键环节技术协同与数据贯通，研发推广AI仿真测试平台、高精度定位服务、车联网安全认证等平台，打造集技术研发、整车制造、测试验证、场景应用、数据服务于一体的产业生态。",
-  "summary": "四川省发布推进数字产业集群实施方案，聚焦智能驾驶等细分赛道，推进“车路云一体化”平台建设。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2555575.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "智能驾驶产业链相关公司受关注",
-  "cluster_id": "53bd44034fc5",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10496281075570024643,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fcdf73b22a2b6075",
-  "ts": "2026-12-04T13:00:23+08:00",
-  "title": "Crypto executives see ‘existential’ risk for bitcoin amid encryption threat",
-  "title_zh": "加密威胁下，加密货币高管视比特币面临‘生存’风险",
-  "body": "World’s largest token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
-  "summary": "比特币因无单一决策者而被视为特别脆弱。",
-  "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "db4979d3de71",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 6834900322708623561,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
