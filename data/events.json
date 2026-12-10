@@ -1,5 +1,29 @@
 [
  {
+  "id": "a2c9b7f2e8a9940b",
+  "ts": "2026-12-10T12:18:23+08:00",
+  "title": "多家车企宣布将对智驾收费 权责边界要厘清",
+  "title_zh": "",
+  "body": "智驾收费的权责边界要厘清",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746037.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3c1592d2a814",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 12254807326538658571,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "76125a2dbd4bf735",
   "ts": "2026-12-10T12:16:45+08:00",
   "title": "澳大利亚私募股权公司 Quadrant Private Equity 正就收购航空影像软件公司 Nearmap 的少数股",
@@ -111,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e7af4591c3df",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13990700631188563322,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "b196711e37be5934",
@@ -135,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e4ae31e324ad",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13966725687902086664,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c60b1a9c4af792d2",
@@ -525,6 +551,32 @@
   "sh": 1311678236369890033,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "7349af89ed769e19",
+  "ts": "2026-12-10T11:59:52+08:00",
+  "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+  "title_zh": "",
+  "body": "Huang's conduct has led to several investigations into Nvidia's operations.",
+  "summary": "",
+  "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 86.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "9daa8ef942d2",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": true,
+  "sh": 9506609533970619465,
+  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template",
+  "tries": 1
  },
  {
   "id": "b403d64dcbd62bdf",
@@ -502916,54 +502968,5 @@
   "pushed": false,
   "sh": 14481026721958380508,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
- },
- {
-  "id": "db23c80ee0c8df75",
-  "ts": "2026-12-03T16:51:56+08:00",
-  "title": "标普全球：过去11个月中，法国服务业商业活动有10个月出现下滑",
-  "title_zh": "",
-  "body": "新业务量和就业人数进一步下降。产出价格涨幅低于长期趋势水平。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fadbc53a6c63",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2360630475890714379,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "c1af3dd3ce68a6f4",
-  "ts": "2026-12-03T16:51:49+08:00",
-  "title": "*ST雅博：参投产业基金清算完成 已收回全部回购款",
-  "title_zh": "*ST雅博：参投产业基金清算完成 已收回全部回购款",
-  "body": "*ST雅博公告称，公司此前参投的产业基金泉州永联一号创业投资合伙企业（有限合伙）已完成清算，清算后公司直接持有山东精工电子科技股份有限公司84.6253万股，占比0.9331%。截至公告披露日，精工电子已按回购约定全额回购公司所持股份，回购利率为投资本金的10%，公司已收到全部回购款项2750万元。",
-  "summary": "*ST雅博参投产业基金清算完成，收回全部回购款2750万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2237548.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能影响*ST雅博股价及投资者信心。",
-  "cluster_id": "41fd7d569ca6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3823917301203481362,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
