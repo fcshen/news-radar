@@ -1,5 +1,30 @@
 [
  {
+  "id": "ae6869677a72ab03",
+  "ts": "2026-12-11T03:50:02+08:00",
+  "title": "以色列：政府宣誓就职投票已经开始",
+  "title_zh": "",
+  "body": "以色列：政府宣誓就职投票已经开始。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcsycz5104693.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2f453544d3a1",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14404266019600214032,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "72d21fe74a46e41a",
   "ts": "2026-12-11T03:49:33+08:00",
   "title": "委内瑞拉最高经济顾问表示，2027年预算提案总额为276.8亿美元",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 15839366473081127290,
   "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "fc1ef87ee003cf0d",
+  "ts": "2026-12-11T03:46:03+08:00",
+  "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+  "title_zh": "Coinbase计划使所有存储的比特币到1月具备量子抗性",
+  "body": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades.",
+  "summary": "Coinbase计划将客户资金转移至单次使用钱包，目标在1月19日使比特币具备量子抗性，2月底使85%资产具备。",
+  "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "加密货币安全升级可能影响相关ETF表现。",
+  "cluster_id": "8fbfa740bc0b",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 124735476447910981,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "83977ed2fd39b7aa",
@@ -502943,56 +502993,6 @@
   "sh": 5417027734205844171,
   "reason": "tier=80 ent=3['OpenAI', 'softbank'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "22d1dff47b55b355",
-  "ts": "2026-12-04T11:53:24+08:00",
-  "title": "Philippine CPI eases more than expected in Nov, at lower end of c.bank range",
-  "title_zh": "菲律宾11月CPI降幅超预期，低于央行预期范围",
-  "body": "",
-  "summary": "菲律宾11月消费者价格指数（CPI）降幅超出预期，位于央行设定的目标范围低端。",
-  "url": "https://www.investing.com/news/economic-indicators/philippine-cpi-eases-more-than-expected-in-nov-at-lower-end-of-cbank-range-5066076",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "可能影响新兴市场货币和股市表现。",
-  "cluster_id": "083a895106ce",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13810447274296881956,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ac0a8b00119aa387",
-  "ts": "2026-12-04T11:51:19+08:00",
-  "title": "黄仁勋听证会发生在共和党中期选举失利、国会监督力度上升的背景下，关税、军费、对俄政策及高级官员任命等议题也接连出现分歧，",
-  "title_zh": "",
-  "body": "特朗普未来两年的政策推进或面临更多阻力。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236834",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "7b82c3296e38",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 16105945511265160473,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=0 burst=5",
   "tries": 1
  }
 ]
