@@ -1,5 +1,54 @@
 [
  {
+  "id": "c53b7d8857cc232d",
+  "ts": "2026-12-10T08:56:11+08:00",
+  "title": "埃森科特与UTJ达成协议，距离获得议会多数支持更进一步",
+  "title_zh": "",
+  "body": "但内塔尼亚胡仍在争取对手阵营议员，并动员支持者反对新政府。点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237263",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8ac962741aa3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14491054113041099412,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "78b4b26e2d12913e",
+  "ts": "2026-12-10T08:55:59+08:00",
+  "title": "12月9日240股获融资买入超亿元 中际旭创获买入16.16亿元居首",
+  "title_zh": "12月9日240股融资买入超亿 中际旭创16.16亿居首",
+  "body": "12月9日共有3541只个股获融资资金买入，有240股买入金额超亿元。其中，中际旭创、新易盛、寒武纪融资买入金额排名前三，分别获买入16.16亿元、14.84亿元、11.90亿元。",
+  "summary": "12月9日，240股融资买入额超亿元，中际旭创以16.16亿元居首。",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqznp6051634.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "部分个股融资热度提升，可能影响相关股票短期交易活跃度。",
+  "cluster_id": "124fb33fcee5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14936066724991952223,
+  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e4926574a65b215d",
   "ts": "2026-12-10T08:54:05+08:00",
   "title": "北京首都开发股份拟非公开发行不超过188亿元公司债券",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 6756423943374772576,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8d9fd95851869eda",
+  "ts": "2026-12-10T08:53:37+08:00",
+  "title": "AMD管理层调整 李飞飞任执行副总裁兼首席科学家",
+  "title_zh": "AMD管理层调整 李飞飞任执行副总裁兼首席科学家",
+  "body": "【AMD管理层调整 李飞飞任执行副总裁兼首席科学家】当地时间12月8日，AMD公布管理层调整，确认李飞飞担任AMD研究院执行副总裁兼首席科学家，其团队将整合AMD的先进技术研究和人工智能模型研究，以帮助制定公司未来的硬件、软件和系统路线图。早在11月，伴随World Labs收购交割完成，李飞飞已正式加入AMD，直接向CEO苏姿丰汇报。",
+  "summary": "AMD调整管理层，李飞飞任执行副总裁兼首席科学家，负责技术研究和AI模型。",
+  "url": "https://finance.eastmoney.com/a/202612103951903567.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响AMD技术发展及产品路线。",
+  "cluster_id": "88aed0415b94",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1777662135366010242,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -88,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "97f354cb5816",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 414865711627231738,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -113,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "AI概念股或受关注",
   "cluster_id": "63ebbb89e7cc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5279160171946142363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -138,16 +214,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "金智科技投资布局可能影响相关业务板块表现。",
   "cluster_id": "a8fbbeed3c35",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16503165957779444094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -189,17 +266,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "长城信息业务拓展，关注相关业绩增长预期",
   "cluster_id": "d1cfbb8b8474",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15647546180471461964,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -352,6 +430,81 @@
   "pushed": false,
   "sh": 3831580887481854576,
   "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "a3044ec8f24c63de",
+  "ts": "2026-12-10T08:46:15+08:00",
+  "title": "HP executive Anneliese Olson sells $972,187 in stock",
+  "title_zh": "惠普高管Anneliese Olson出售97.2万美元股票",
+  "body": "",
+  "summary": "惠普高管Anneliese Olson出售价值97.2万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/hp-executive-anneliese-olson-sells-972187-in-stock-93CH-5077919",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "01eeba86c1f7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10566808259200713687,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "897e638e7f741456",
+  "ts": "2026-12-10T08:45:57+08:00",
+  "title": "Ring Energy CFO buys $142,240 in company stock",
+  "title_zh": "Ring Energy CFO 购买公司股票 142,240 美元",
+  "body": "",
+  "summary": "Ring Energy 首席财务官购买价值 142,240 美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/ring-energy-cfo-buys-142240-in-company-stock-93CH-5077918",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能提升投资者信心",
+  "cluster_id": "acf7ce7efe37",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1359437694332596081,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f5ffadaf4f5f3ff6",
+  "ts": "2026-12-10T08:45:44+08:00",
+  "title": "OCO Capital buys $6.1M in UWM Holdings stock",
+  "title_zh": "OCO资本买入UWM控股610万美元股票",
+  "body": "",
+  "summary": "OCO资本投资610万美元购买UWM控股股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/oco-capital-buys-61m-in-uwm-holdings-stock-93CH-5077917",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能引发对UWM控股股票的关注。",
+  "cluster_id": "1c7048c5cf45",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1358161878287134357,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -2169,16 +2322,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 86.2,
+  "score": 88.2,
   "level": "L2",
   "impact": "日元可能走强，影响出口型 A 股和 ETF 表现。",
   "cluster_id": "828fa0f0f18e",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": true,
   "sh": 505636262417009301,
-  "reason": "tier=55 ent=1['boj'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['boj'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -2219,18 +2373,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 83.2,
+  "score": 85.2,
   "level": "L3",
   "impact": "中东局势紧张可能影响国际油价及避险情绪。",
   "cluster_id": "fb6ae43be644",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 18334682169955919106,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=N spread=6 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -4610,17 +4765,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d291e7a2b40",
   "sources": [
    "CNA Business",
-   "Nikkei Asia"
+   "Nikkei Asia",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 326444077286692879,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502701,159 +502857,6 @@
   "pushed": false,
   "sh": 8252676230722557706,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "053c9ddd66a9cc0f",
-  "ts": "2026-12-03T14:40:56+08:00",
-  "title": "港股教育股走弱 中国东方教育跌20%",
-  "title_zh": "港股教育股走弱 中国东方教育跌20% / Hong Kong Education Stocks Decline, China Eastern Education Falls 20%",
-  "body": "港股教育股集体走弱，截至发稿，中国东方教育(00667.HK)跌20.52%，前几日大涨的卓越睿新(02687.HK)跌20.91%，新东方-S(09901.HK)跟跌。",
-  "summary": "港股教育股集体下跌，中国东方教育、卓越睿新、新东方-S跌幅超20%",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh9020701.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "教育板块可能受影响",
-  "cluster_id": "82b204251e22",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10825627833814007308,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4f2a4cbfcae73939",
-  "ts": "2026-12-03T14:40:43+08:00",
-  "title": "美团入股电子源和光源解决方案提供商加速纪元",
-  "title_zh": "美团入股加速纪元",
-  "body": "企查查APP显示，近日，上海加速纪元科技有限公司发生工商变更，新增美团关联公司汉海信息技术（上海）有限公司等为股东，同时注册资本增至2020.11万元。企查查信息显示，该公司成立于2025年，经营范围包含：半导体器件专用设备制造；电工仪器仪表制造；软件开发；货物进出口；技术进出口；核子及核辐射测量仪器制造等。公开信息显示，该公司是一家电子源和光源解决方案提供商。",
-  "summary": "美团关联公司入股加速纪元，注册资本增至2020.11万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavuna6314796.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "可能影响半导体设备相关概念股表现。",
-  "cluster_id": "5610c07eb625",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14881591179734156567,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "360bcb822e85b7c2",
-  "ts": "2026-12-03T14:40:07+08:00",
-  "title": "Japan boosts counterstrike with harder-to-intercept missiles at Hokkaido base",
-  "title_zh": "日本加强北海道基地防御能力 部署新型导弹",
-  "body": "The defence ministry said on Thursday that long-range missiles with counterstrike capabilities will be deployed at a Ground Self-Defence Force base in Hokkaido on December 11 as Japan strengthens its defences. The deployment of the Type-25 Hyper Velocity Gliding Projectile at Camp Kamifurano comes as the country ramps up its capability to strike enemy bases in self-defence, a major shift within the bounds of its pacifist constitution. The ministry said in a plan released last year that the...",
-  "summary": "日本将于12月11日在北海道基地部署新型反制导弹，增强自卫能力。",
-  "url": "https://www.scmp.com/news/asia/east-asia/article/3376683/japan-boosts-counterstrike-harder-intercept-missiles-hokkaido-base",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 49.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ba63014407b1",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 5847522245273701267,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a7fa5981d0e4c509",
-  "ts": "2026-12-03T14:40:01+08:00",
-  "title": "Japan's Rapidus delays production start for some cutting-edge chips",
-  "title_zh": "日本Rapidus推迟部分先进芯片生产启动",
-  "body": "",
-  "summary": "日本芯片制造商Rapidus推迟部分先进芯片的生产启动。",
-  "url": "https://www.channelnewsasia.com/business/japans-rapidus-delays-production-start-some-cutting-edge-chips-6601681",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e29a505526e7",
-  "sources": [
-   "CNA Business",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6289234163130047635,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "80183443f0759bc1",
-  "ts": "2026-12-03T14:39:42+08:00",
-  "title": "美国遣返移民海外安置点起火 7人受伤",
-  "title_zh": "美国遣返移民海外安置点起火 7人受伤",
-  "body": "据美国方面消息，位于中非共和国首都班吉的一栋建筑12月1日晚发生火灾，造成7人受伤。据悉，这栋建筑用于安置30名被美国政府强制遣返的来自不同国家的移民，其中7人在火灾中受伤，被送往医院接受救治。移民代理律师表示，这起事件暴露出美国政府将移民遣返至第三国的巨大危害，表明美国政府完全漠视移民群体的安危。（央视新闻）",
-  "summary": "美国中非共和国遣返移民安置点火灾，7人受伤。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavunh9020049.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "59dcd907cf22",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9527618217380985124,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "222d499f2e6040a6",
-  "ts": "2026-12-03T14:39:35+08:00",
-  "title": "BYD on Global Growth Strategy",
-  "title_zh": "比亚迪探讨全球增长策略",
-  "body": "Qian Li, Secretary of the Board & General Manager of the Investment Division, BYD discusses the company’s global growth strategy, investment priorities and business opportunities with Bloomberg’s David Merritt at Bloomberg Invest Tokyo 2026. (Source: Bloomberg)",
-  "summary": "比亚迪投资部总经理钱立与彭博在东京2026年投资论坛讨论全球增长策略。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-03/byd-on-global-growth-strategy-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9ffe6fe3bfe1",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 14788022800350914601,
-  "reason": "tier=80 ent=1['byd'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
