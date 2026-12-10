@@ -1,5 +1,30 @@
 [
  {
+  "id": "ea91c6f3821dda33",
+  "ts": "2026-12-11T01:15:02+08:00",
+  "title": "Bitcoin Core developer may sell bitcoin held since 2011 unless security migration advances by March",
+  "title_zh": "比特币核心开发者或于3月前出售2011年持有的比特币",
+  "body": "Matt Corallo may sell longtime bitcoin holdings if too few coins have migrated to stronger cryptography by March.",
+  "summary": "比特币核心开发者Matt Corallo可能因加密迁移进展缓慢，于3月前出售自2011年持有的比特币。",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-10-bitcoin-core-developer-may-sell-bitcoin-held-since-2011-unless-security-migration-advances-by-march-454244",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响比特币价格波动",
+  "cluster_id": "193bfbc99be7",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 14716386208882228294,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6f9b0e787ba66e42",
   "ts": "2026-12-11T01:12:24+08:00",
   "title": "泛欧交易所宣布，Interparfums和OVH将于12月21日起纳入SBF120指数",
@@ -86,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2be5d8341b53",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2092050641948330280,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "52190b6565ea426b",
@@ -503026,31 +503052,6 @@
   "pushed": false,
   "sh": 16510447209476924519,
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f91727d278ca96c3",
-  "ts": "2026-12-04T09:57:58+08:00",
-  "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-  "title_zh": "英伟达黄仁勋参议院作证 强调国家安全承诺",
-  "body": "Nvidia said Jensen Huang's Senate testimony underscored the company's commitment to national security and U.S. technology leadership.",
-  "summary": "英伟达表示，黄仁勋在参议院的证词凸显了公司对国家安全的承诺和领导地位。",
-  "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "149edcc86fea",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 14703814361850591451,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
