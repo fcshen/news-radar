@@ -1,5 +1,79 @@
 [
  {
+  "id": "adac74c4c4117e4f",
+  "ts": "2026-12-11T06:36:35+08:00",
+  "title": "游戏驿站(GME.N)盘后下跌13%，公司计划出售股票",
+  "title_zh": "",
+  "body": "游戏驿站(GME.N)盘后下跌13%，公司计划出售股票。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c1744de89337",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11101342391782384098,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
+  "id": "7f877818d5789cb8",
+  "ts": "2026-12-11T06:36:24+08:00",
+  "title": "近日，工商银行最后一家村镇银行——浙江平湖工银村镇银行获批解散，这意味着工行旗下村镇银行法人机构实现清零",
+  "title_zh": "工商银行最后一家村镇银行解散，法人机构清零",
+  "body": "国有大行中，工行、农行、交行均已在今年完成村镇银行退出工作。与此同时，多家股份制银行及城农商行也在加快推进村镇银行改革。根据金融监管总局最新披露的金融许可证信息统计，今年以来，已有243家村镇银行被纳入退出列表。业内人士认为，村镇银行法人牌照的减少，并不意味着金融服务的收缩，农村金融供给正在经历一场以质量为标尺的重构。（中证报）",
+  "summary": "工商银行旗下最后一家村镇银行解散，村镇银行法人牌照减少。",
+  "url": "https://wallstreetcn.com/livenews/3213677",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "农村金融服务重构，或影响相关银行股表现。",
+  "cluster_id": "5859e3bbc7c5",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10544562847823662066,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4a545ae05e1db2ca",
+  "ts": "2026-12-11T06:33:44+08:00",
+  "title": "前11个月 纯电乘用车累计销量首超燃油车",
+  "title_zh": "前11个月 纯电乘用车累计销量首超燃油车",
+  "body": "【前11个月 纯电乘用车累计销量首超燃油车】12月10日，中汽协发布的最新数据显示，11月，中国品牌乘用车销量约217.6万辆，同比增长0.3%，销量占比达80%，较去年同期提升8.6个百分点，创历史新高。",
+  "summary": "中汽协数据显示，前11个月纯电乘用车销量首超燃油车。",
+  "url": "https://finance.eastmoney.com/a/202612103952650027.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "新能源汽车产业链或受益",
+  "cluster_id": "40aad6a9efee",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3807488817194429773,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b4d8e036513669b4",
   "ts": "2026-12-11T06:33:22+08:00",
   "title": "Circle Internet officer sells $1.1 million in stock",
@@ -4470,17 +4544,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4f87f81dc0f5",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11337182624478091423,
-  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=4 burst=1"
  },
  {
   "id": "63d60d53a9f2de4a",
@@ -502848,83 +502923,5 @@
   "pushed": false,
   "sh": 3500973935929576151,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "268e778c356cbe6b",
-  "ts": "2026-12-04T13:56:57+08:00",
-  "title": "中广核南方科技有限公司增资至26.5亿",
-  "title_zh": "中广核南方科技有限公司增资至26.5亿",
-  "body": "天眼查App显示，近日，中广核南方科技有限公司发生工商变更，注册资本由22亿人民币增至26.5亿人民币，增幅约20%。中广核南方科技有限公司成立于2022年4月，法定代表人为舒睿，经营范围包括工程和技术研究和试验发展、软件开发、智能仪器仪表制造等。股东信息显示，该公司由中广核研究院有限公司全资持股。",
-  "summary": "中广核南方科技注册资本增至26.5亿，增幅约20%，由中广核研究院全资持股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmt2596053.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响相关产业链投资情绪",
-  "cluster_id": "c0b0db0bae7d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 311606777651779215,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b00bae2c0906ca55",
-  "ts": "2026-12-04T13:56:46+08:00",
-  "title": "港股前期热门股连续回落 泽景股份跌超15%",
-  "title_zh": "港股前期热门股连续回落 泽景股份跌超15% / Hong Kong's hot stocks fall consecutively, Zijing Stock down over 15%",
-  "body": "港股前期热门股连续回落，截至发稿泽景股份(02632.HK)跌15.88%报46.6港元，两日累跌约32%，较12月2日盘中高点回撤逾六成；卓越睿新(02687.HK)跌14.04%，连续三日下跌，较11月30日盘中高点回撤逾五成。泽景股份此前因具身智能合作公告一度大涨，公司曾提示相关业务尚处孵化期。",
-  "summary": "泽景股份、卓越睿新等港股热门股连续下跌，跌幅超15%，此前因合作公告大涨。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "相关概念股可能受影响，需关注风险",
-  "cluster_id": "3f1ecf29a6b8",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 643484593052550663,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7a232256d231e5cc",
-  "ts": "2026-12-04T13:56:19+08:00",
-  "title": "Japan-born imitation crab boom comes back home in higher food costs",
-  "title_zh": "日本产人造蟹热潮回归国内，食品成本上升",
-  "body": "",
-  "summary": "日本产人造蟹需求增加，带动国内食品成本上升。",
-  "url": "https://asia.nikkei.com/business/food-beverage/japan-born-imitation-crab-boom-comes-back-home-in-higher-food-costs",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "人造蟹相关产业链可能受益",
-  "cluster_id": "16828e67b31e",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 2453046864753657828,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
