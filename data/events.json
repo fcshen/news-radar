@@ -1,5 +1,30 @@
 [
  {
+  "id": "e1c1b8dcaa185847",
+  "ts": "2026-12-10T10:26:36+08:00",
+  "title": "Auto suppliers flock to India as last hope after souring on Chinese market",
+  "title_zh": "汽车供应商转向印度市场，中国市场遇冷后寻求最后希望",
+  "body": "",
+  "summary": "汽车零部件供应商因中国市场表现不佳，纷纷转向印度市场寻求发展。",
+  "url": "https://asia.nikkei.com/business/automobiles/auto-suppliers-flock-to-india-as-last-hope-after-souring-on-chinese-market",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "汽车行业供应链变化可能影响相关A股和ETF表现。",
+  "cluster_id": "00af6c48a0ad",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 11074391360225667157,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "356de0133ec68ed3",
   "ts": "2026-12-10T10:24:36+08:00",
   "title": "原尚股份：积极开拓能源保供、跨境电商等新业务",
@@ -854,6 +879,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
+  "id": "3f29be997ae03f40",
+  "ts": "2026-12-10T10:05:53+08:00",
+  "title": "Ukraine, US and Europe weigh peace talks with Russia",
+  "title_zh": "乌克兰、美国和欧洲考虑与俄罗斯进行和平谈判",
+  "body": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face significant challenges .",
+  "summary": "美国特使贾里德·库什纳警告结束俄乌战争的和平谈判仍面临重大挑战。",
+  "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8a37855100ed",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4262478344046310769,
+  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7bc44dc27af476b5",
   "ts": "2026-12-10T10:04:49+08:00",
   "title": "港股物理AI股延续涨势 SENASIC涨超12%",
@@ -1247,17 +1297,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4d15ceddc49d",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4721976700913628743,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e66d4fd2f1bde7d5",
+  "ts": "2026-12-10T10:00:56+08:00",
+  "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+  "title_zh": "美国国务卿鲁比奥呼吁苏丹立即停火90天",
+  "body": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
+  "summary": "美国国务卿鲁比奥呼吁苏丹立即实施90天停火，此呼吁在阿联酋退出旨在结束苏丹冲突的四国集团后不久提出。",
+  "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "640c10f3db10",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10636299363650496638,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502829,81 +502905,6 @@
   "pushed": false,
   "sh": 369169420516746493,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f45722e2a64f9b1c",
-  "ts": "2026-12-03T15:57:00+08:00",
-  "title": "广期所碳酸锂、多晶硅、工业硅期货仓单均增加",
-  "title_zh": "广期所碳酸锂、多晶硅、工业硅期货仓单均增加",
-  "body": "【广期所碳酸锂、多晶硅、工业硅期货仓单均增加】广期所品种仓单及变化如下：碳酸锂期货仓单6981手，环比上个交易日增加408手；多晶硅期货仓单9790手，环比上个交易日增加140手；工业硅期货仓单2843手，环比上个交易日增加12手。",
-  "summary": "广期所碳酸锂、多晶硅、工业硅期货仓单分别增加408手、140手、12手。",
-  "url": "http://futures.eastmoney.com/a/202612033946525088.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "期货仓单增加或影响相关产业链公司股价。",
-  "cluster_id": "8649c9710fce",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12178327347719309096,
-  "reason": "tier=55 ent=1['广期所'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d91ce1eb5fd6de4b",
-  "ts": "2026-12-03T15:56:57+08:00",
-  "title": "供应充足支撑高需求 欧洲天然气价格回落",
-  "title_zh": "供应充足支撑高需求 欧洲天然气价格回落",
-  "body": "挪威稳定供气叠加液化天然气进口增长，缓解了冬季需求上升带来的市场压力，欧洲天然气价格走低。基准期货最大跌幅达2.8%，回吐周三涨幅。天气预报分化，下周初西北欧与中欧气温将回暖，但预报期末气温预计再度回落。欧洲天然气库存正以十年来最快速度消耗，稳定的气源流入带来一定缓冲。不过当前库存水平在同期已经偏低，如果持续严寒推高取暖需求、迫使电厂增加用气，该地区仍面临价格再度冲高的风险。",
-  "summary": "挪威稳定供气，液化天然气进口增长，欧洲天然气价格下跌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2185330.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "欧洲天然气价格波动可能影响相关能源股及期货价格。",
-  "cluster_id": "fb468e9cd832",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1611691157948260960,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "2f57c5eda2f32cce",
-  "ts": "2026-12-03T15:56:21+08:00",
-  "title": "二手交易平台Vinted洽谈新一轮融资，估值目标160亿欧元",
-  "title_zh": "二手交易平台Vinted洽谈新一轮融资，估值目标160亿欧元",
-  "body": "知情人士透露，二手服饰及商品交易平台Vinted正在洽谈股权融资，本轮融资对该线上平台的估值定为160亿欧元（折合173亿美元）。目前尚不清楚Vinted计划募资规模。相关谈判仍在进行，估值数字存在变动可能。Vinted拒绝置评。Vinted 2008年创立于立陶宛，在欧洲成为eBay的热门替代平台。平台主营二手服饰交易，业务范围已拓展至图书、消费电子。公司曾在4月表示已经实现盈利，当时完成的一笔二手股权转让对应的估值为80亿欧元。",
-  "summary": "二手服饰平台Vinted洽谈股权融资，目标估值160亿欧元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyue8961426.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关概念股表现。",
-  "cluster_id": "b9acf79ecdf2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2206264814853763222,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
