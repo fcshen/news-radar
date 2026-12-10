@@ -1,5 +1,79 @@
 [
  {
+  "id": "828d0cdf2ddcf65c",
+  "ts": "2026-12-11T01:02:52+08:00",
+  "title": "沙特国家通讯社：沙特阿拉伯与也门签署1.5亿美元燃料援助协议，以支持其发电",
+  "title_zh": "",
+  "body": "沙特国家通讯社：沙特阿拉伯与也门签署1.5亿美元燃料援助协议，以支持其发电。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcspqa6292184.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c18dd11687ba",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11594470809817326152,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "ecd0b25edf40ecd0",
+  "ts": "2026-12-11T01:02:27+08:00",
+  "title": "谷歌：Gemini平台新增逾70个已连接应用",
+  "title_zh": "",
+  "body": "谷歌：Gemini平台新增逾70个已连接应用。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcspqi6605854.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e1d8f7407fd0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8699701079486414123,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f28cb5f25fc238c1",
+  "ts": "2026-12-11T01:02:04+08:00",
+  "title": "洲际交易所棉花期货在USDA发布WASDE报告后扩大涨幅，最新上涨0.8%，报每磅91.89美分",
+  "title_zh": "洲际交易所棉花期货在USDA发布WASDE报告后扩大涨幅，最新上涨0.8%，报每磅91.89美分",
+  "body": "洲际交易所棉花期货在USDA发布WASDE报告后扩大涨幅，最新上涨0.8%，报每磅91.89美分。",
+  "summary": "洲际交易所棉花期货上涨0.8%，报91.89美分/磅。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcspqa6291775.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "棉花期货价格上涨，或影响相关A股和期货品种。",
+  "cluster_id": "104371b5ef76",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12002166266453837031,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3e161be4be8622e5",
   "ts": "2026-12-11T01:01:36+08:00",
   "title": "Shopify将UCP结账服务扩展至美国、加拿大和澳大利亚",
@@ -36,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "48b551c23f0b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2704856601504522076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "a4f71040c2429a08",
@@ -84,16 +159,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "大豆价格或受供需预期影响。",
   "cluster_id": "dffec9a2ff14",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12025650144018999281,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -416,6 +492,31 @@
   "pushed": false,
   "sh": 3689762495714815156,
   "reason": "tier=55 ent=1['putin'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6c3d0aeaf82ff85b",
+  "ts": "2026-12-11T00:54:02+08:00",
+  "title": "ECB engaging with individual banks on cyber resilience plans, supervisor says",
+  "title_zh": "欧洲央行与个别银行讨论网络韧性计划",
+  "body": "",
+  "summary": "欧洲央行与个别银行讨论网络韧性计划，监管机构表示。",
+  "url": "https://www.channelnewsasia.com/business/ecb-engaging-individual-banks-cyber-resilience-plans-supervisor-says-6708536",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b1a1b433d92",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 16367378607960484019,
+  "reason": "tier=55 ent=1['ecb'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502951,106 +503052,5 @@
   "pushed": false,
   "sh": 3086428298038141921,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "afc5327bfa7da823",
-  "ts": "2026-12-04T09:46:44+08:00",
-  "title": "A股光刻机板块直线拉升，茂莱光学涨超10%，超纯应材、波长光电均涨超8%，炬光科技、永新光学、电科数字等跟涨",
-  "title_zh": "A股光刻机板块直线拉升，茂莱光学涨超10%，超纯应材、波长光电均涨超8%，炬光科技、永新光学、电科数字等跟涨",
-  "body": "A股光刻机板块直线拉升，茂莱光学涨超10%，超纯应材、波长光电均涨超8%，炬光科技、永新光学、电科数字等跟涨。",
-  "summary": "光刻机板块个股集体上涨，茂莱光学涨超10%，超纯应材、波长光电涨超8%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "光刻机相关ETF或受益，期货市场可能关注相关产品表现。",
-  "cluster_id": "b734aa2d8aa8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1085457191857786048,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d40782a38c529009",
-  "ts": "2026-12-04T09:46:23+08:00",
-  "title": "洲明科技在上海成立子公司，含AI相关业务",
-  "title_zh": "洲明科技在上海成立子公司，含AI相关业务",
-  "body": "企查查APP显示，近日，洲明光显（上海）科技有限公司成立，经营范围包含：智能消费设备研发；人工智能行业应用系统集成服务；电力电子元器件销售；电子元器件零售等。企查查股权穿透显示，该公司由洲明科技全资持股。",
-  "summary": "洲明科技在上海成立全资子公司，涉智能消费设备研发等AI业务。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "子公司业务可能影响洲明科技业绩和股价。",
-  "cluster_id": "9f9b5404a621",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16811899067389211807,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7586934fc23c8e67",
-  "ts": "2026-12-04T09:46:06+08:00",
-  "title": "马来西亚林吉特兑美元汇率跌至4.173，为2025年11月18日以来的最低水平",
-  "title_zh": "",
-  "body": "马来西亚林吉特兑美元汇率跌至4.173，为2025年11月18日以来的最低水平。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1c0cb7954276",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2556431494669846326,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "a37ab8ed2b99e72d",
-  "ts": "2026-12-04T09:46:02+08:00",
-  "title": "白宫：官员会见了白宫超级智能协议的签署方",
-  "title_zh": "",
-  "body": "白宫：官员会见了白宫超级智能协议的签署方。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d114512d2409",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12983059973622178113,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
