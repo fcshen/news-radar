@@ -48,6 +48,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "e801b17fbd020798",
+  "ts": "2026-12-11T05:14:53+08:00",
+  "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+  "title_zh": "特朗普网络安全主任提名者Kirsten Davies称威胁级别为历史最高",
+  "body": "Kirsten Davies, the nominee to be the top U.S. cybersecurity official, sounded the alarm at her confirmation hearing on threats.",
+  "summary": "Kirsten Davies在确认听证会上警告网络安全威胁达到历史最高水平。",
+  "url": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e0ad4a167592",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2081149070688807867,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "38f976094fd0cdd7",
   "ts": "2026-12-11T05:13:22+08:00",
   "title": "TFI International raises quarterly dividend 6.5% to $0.50",
@@ -95,6 +120,31 @@
   "pushed": false,
   "sh": 590624605697583458,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a3c103d040ef7a66",
+  "ts": "2026-12-11T05:13:04+08:00",
+  "title": "Czech interior ministry faces cyberattack, takes websites offline",
+  "title_zh": "捷克内政部遭网络攻击，网站关闭",
+  "body": "",
+  "summary": "捷克内政部遭遇网络攻击，官方网站暂时关闭。",
+  "url": "https://www.channelnewsasia.com/business/czech-interior-ministry-faces-cyberattack-takes-websites-offline-6708871",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "29a3762f2d85",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 4364164072473430606,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -260,16 +310,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3226b70932f7",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12435025038889471198,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "51a869f66b57346e",
@@ -790,6 +841,31 @@
   "pushed": false,
   "sh": 14926556098907435903,
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "1b401e4865e445d9",
+  "ts": "2026-12-11T05:00:01+08:00",
+  "title": "Michigan auto industry under pressure from China, Southern states",
+  "title_zh": "密歇根汽车业面临中国及南方州竞争压力",
+  "body": "Michigan is the home of the \"Motor City,\" but a new report finds the state needs to move faster to counter rising competition from China and Southern states.",
+  "summary": "密歇根州汽车业面临中国和南方州竞争加剧。",
+  "url": "https://www.cnbc.com/2026/12/10/michigan-auto-industry-competition.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "汽车股可能受影响",
+  "cluster_id": "d9fef2b12f3a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10996470536115269451,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "ea6b48ec50f42b6f",
@@ -1575,16 +1651,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 44.2,
+  "score": 45.9,
   "level": "L0",
   "impact": "英伟达股价波动可能影响相关芯片股表现。",
   "cluster_id": "43ae46307f53",
   "sources": [
-   "BBC Business"
+   "BBC Business",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 911655090113547731,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502885,81 +502962,5 @@
   "pushed": false,
   "sh": 5110127204864851398,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "64905f27bade733a",
-  "ts": "2026-12-04T12:53:05+08:00",
-  "title": "印度央行行长：将建立结构化机制，处理外汇交易相关查询与澄清事宜；四项措施改善外国投资便利度",
-  "title_zh": "印度央行行长：将建立结构化机制，处理外汇交易相关查询与澄清事宜；四项措施改善外国投资便利度",
-  "body": "将为公司债券市场的新增外国证券投资引入单一准入渠道；允许非居民印度人和海外印度公民投资所有符合外国证券投资条件的公司债券，且不受任何投资限额限制。",
-  "summary": "印度央行将建立机制处理外汇交易查询，推出四项措施便利外国投资。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "可能提升外资流入印度债券市场意愿",
-  "cluster_id": "6fb587526e70",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2757754680918587125,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fb1445e7cb27cf19",
-  "ts": "2026-12-04T12:52:59+08:00",
-  "title": "Satoshi-era Bitcoin awakenings hit 2.3K BTC amid ‘cryptographic war mode’",
-  "title_zh": "Satoshi 时代比特币在加密战争模式中苏醒",
-  "body": "At least 2,300 Satoshi-era Bitcoin worth $119 million have moved in just over 24 hours as the crypto industry grapples with emerging threats to cryptography.",
-  "summary": "Satoshi 时代比特币 2,300 枚，价值 1.19 亿美元，24 小时内移动。",
-  "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "加密货币市场波动可能影响相关概念股表现。",
-  "cluster_id": "e223f7857223",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 5517474727195714678,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b99e7b8d8077351c",
-  "ts": "2026-12-04T12:52:00+08:00",
-  "title": "农产品：南方物流项目已全面启动招商",
-  "title_zh": "农产品：南方物流项目已全面启动招商",
-  "body": "【农产品：南方物流项目已全面启动招商】农产品近日接受机构调研时表示，南方物流（深圳海吉星国际水产品物流园）项目紧邻成熟运营的深圳平湖海吉星物流园，立足差异化品类定位，整合深圳及粤港澳大湾区水产资源，着力打造华南地区规模化、专业化的水产品集散枢纽，进一步完善公司全产业链布局、巩固核心竞争优势。公司通过公开招标的方式，委托深圳海吉星国际水产品运营管理有限公司进行经营管理。今年，该项目已全面启动招商，目前招商进展顺利，为后续开业奠定了坚实基础。",
-  "summary": "农产品启动南方物流项目招商，定位华南水产品集散枢纽。",
-  "url": "http://finance.eastmoney.com/a/202612043947543445.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能提升公司物流业务竞争力",
-  "cluster_id": "724726e476d1",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10285449479716639366,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
