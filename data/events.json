@@ -1,5 +1,55 @@
 [
  {
+  "id": "32f5bd6f423e3ce5",
+  "ts": "2026-12-11T03:02:44+08:00",
+  "title": "英伟达拟保留芯片所有权并监控芯片流向",
+  "title_zh": "英伟达拟保留芯片所有权并监控芯片流向",
+  "body": "据报道，英伟达CEO黄仁勋将向美国众议院介绍公司海外业务调整方案，包括收紧区域云服务商管理、保留芯片所有权、要求合作伙伴披露最终用户身份，并通过定期实地检查及软件监控GPU流向，以防芯片被非法转运。新机制预计率先应用于最新一代VeraRubinAI服务器。",
+  "summary": "英伟达将保留芯片所有权，监控芯片流向。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6524753.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "芯片供应链变化可能影响相关产业链。",
+  "cluster_id": "96a5d0eeb3fd",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 452724344917386728,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3f1409421a7a750a",
+  "ts": "2026-12-11T03:01:58+08:00",
+  "title": "纽约期金失守3730美元/盎司，日内跌1.89%",
+  "title_zh": "",
+  "body": "纽约期金失守3730美元/盎司，日内跌1.89%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstvy6206622.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3c419a3cde87",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4668913399508689800,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "2d2d2c091e399510",
   "ts": "2026-12-11T03:01:43+08:00",
   "title": "纽约银日内跌幅达4.0%，报44.05美元/盎司",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "01f079cdba7a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4619330208943962861,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=1"
  },
  {
   "id": "e5bda852b06221ed",
@@ -811,6 +862,31 @@
   "pushed": false,
   "sh": 14128444134341518841,
   "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "ef1b7c86bd6db907",
+  "ts": "2026-12-11T02:47:45+08:00",
+  "title": "Deutsche Bank Says Dollar Faces Faster Drop on AI Than Dot-Com",
+  "title_zh": "德意志银行：若AI泡沫破裂 美元可能更快下跌",
+  "body": "The dollar could turn lower faster than it did after the dot-com bust if the artificial intelligence boom falters, according to Deutsche Bank.",
+  "summary": "德意志银行表示，若人工智能热潮消退，美元可能比互联网泡沫破灭后更快下跌。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/deutsche-bank-says-dollar-faces-faster-drop-on-ai-than-dot-com",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "美元走弱可能影响全球资产定价，需关注相关资产表现。",
+  "cluster_id": "785753ee233f",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7884519379457697795,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "68f2fa7cbf6e2b76",
@@ -502908,82 +502984,6 @@
   "pushed": false,
   "sh": 11236018641671901339,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5c75f264e3476a1b",
-  "ts": "2026-12-04T11:18:00+08:00",
-  "title": "Woolworths misled customers with ’Prices Dropped’ promotions, court rules",
-  "title_zh": "Woolworths虚假促销被法院判定误导消费者",
-  "body": "",
-  "summary": "澳大利亚Woolworths因虚假“价格下降”促销被法院判定误导消费者。",
-  "url": "https://www.investing.com/news/stock-market-news/woolworths-misled-customers-with-prices-dropped-promotions-court-rules-5066042",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b17a2490d701",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7453293736001481100,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e55a95279f4ec76e",
-  "ts": "2026-12-04T11:17:48+08:00",
-  "title": "上证指数跌1.02%，现报3626.825点",
-  "title_zh": "",
-  "body": "深证成指跌1.68%，现报10850.024点；创业板指跌2.07%，现报2413.406点。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "8623565b3d05",
-  "sources": [
-   "新浪财经7×24",
-   "行情异动",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10369187235462730444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "b2e10d84a2e2b82b",
-  "ts": "2026-12-04T11:17:27+08:00",
-  "title": "两名美军士兵在约旦因交通事故丧生",
-  "title_zh": "两名美军士兵在约旦因交通事故丧生",
-  "body": "美国中央陆军3日发表声明说，2名部署在约旦的美国陆军士兵当天死于一起交通事故，事故原因正在调查中。这份发布在社交媒体上的声明说，这两名士兵死于一起“非战术性车辆事故”。",
-  "summary": "两名美国陆军士兵在约旦因交通事故丧生，事故原因调查中。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "78caf78e8a01",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3112066102523670498,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
