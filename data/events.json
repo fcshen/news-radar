@@ -1,5 +1,78 @@
 [
  {
+  "id": "d33826e956dd83cc",
+  "ts": "2026-12-10T17:43:57+08:00",
+  "title": "普京：对克里米亚大桥修复时间的估计各不相同",
+  "title_zh": "",
+  "body": "普京：对克里米亚大桥修复时间的估计各不相同。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4490abf1239",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2175328721683519840,
+  "reason": "tier=55 ent=1['普京'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "ff03ecbe985a691c",
+  "ts": "2026-12-10T17:43:49+08:00",
+  "title": "伊朗驻埃尔比勒总领事表示，伊朗认为没有必要在与伊拉克库尔德斯坦的边境沿线部署伊拉克军队",
+  "title_zh": "",
+  "body": "伊朗驻埃尔比勒总领事表示，伊朗认为没有必要在与伊拉克库尔德斯坦的边境沿线部署伊拉克军队。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsk6429566.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 29.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1e19fecfec48",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11021446691897158929,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
+  "id": "89e6716d9f9b721a",
+  "ts": "2026-12-10T17:43:39+08:00",
+  "title": "OpenAI正在调查导致ChatGPT对话无法在网页端加载的故障",
+  "title_zh": "",
+  "body": "OpenAI正在调查导致ChatGPT对话无法在网页端加载的故障。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 74.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "8bebce1197c2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 460926690877648914,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "9ef7b7cbd8ac721c",
   "ts": "2026-12-10T17:42:50+08:00",
   "title": "东莞控股：下属公司拟开展不超2亿元商业保理业务",
@@ -37,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f8e23a7933f0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 620771778253573921,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "ecdb30a984597cb8",
@@ -61,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "数据价格机制可能影响数据交易市场。",
   "cluster_id": "22f77a13bcfa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4437692204532429097,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -121,6 +196,32 @@
   "pushed": false,
   "sh": 12644871802132917097,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "e7c531648ffa790d",
+  "ts": "2026-12-10T17:42:07+08:00",
+  "title": "鹏翎股份(300375)：鹏翎股份：关于向公司控股子公司增资及其少数股东减资暨关联交易的进展公告",
+  "title_zh": "鹏翎股份(300375)：鹏翎股份：关于向公司控股子公司增资及其少数股东减资暨关联交易的进展公告",
+  "body": "鹏翎股份(300375)：鹏翎股份：关于向公司控股子公司增资及其少数股东减资暨关联交易的进展公告",
+  "summary": "鹏翎股份向控股子公司增资，少数股东减资，涉及关联交易。",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-10/59cac67c-46e8-4ce5-927d-e77bc497a49c.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 25,
+  "level": "L0",
+  "impact": "可能影响公司资本结构和财务状况。",
+  "cluster_id": "dc201cbb5646",
+  "sources": [
+   "深交所公告",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6329331421721730555,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
  },
  {
   "id": "4ea07341b713fd76",
@@ -185,16 +286,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.9,
+  "score": 37.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "66d84facfbdc",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6484041844267835202,
-  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=3"
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=3"
  },
  {
   "id": "bf7da495b1846c18",
@@ -239,11 +341,12 @@
   "impact": "",
   "cluster_id": "a03d7ab8dd3e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 946532452121317406,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=Y spread=0 burst=3"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=Y spread=2 burst=3"
  },
  {
   "id": "8b677c257bd2f6b4",
@@ -5275,16 +5378,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2a6fdc5ec799",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13525566833440496615,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "5aca34d2fa270972",
@@ -20395,16 +20499,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "晶圆代工行业增长，或影响相关A股、ETF表现。",
   "cluster_id": "0a3336939e00",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6201406592208987722,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503007,106 +503112,5 @@
   "pushed": false,
   "sh": 11846923898677391942,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "1f5afc5d818cb5c8",
-  "ts": "2026-12-03T21:09:32+08:00",
-  "title": "美国总统特朗普否认计划撤换美国国防部长赫格塞思",
-  "title_zh": "",
-  "body": "美国总统特朗普否认计划撤换美国国防部长赫格塞思。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9067a9f7c04e",
-  "sources": [
-   "金十数据",
-   "华尔街见闻",
-   "新浪财经7×24",
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 2233102234083992732,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "f2756130ad576043",
-  "ts": "2026-12-03T21:08:52+08:00",
-  "title": "市场消息：乌克兰对卢甘斯克地区俄方控制区发动袭击，造成两人死亡",
-  "title_zh": "",
-  "body": "市场消息：乌克兰对卢甘斯克地区俄方控制区发动袭击，造成两人死亡。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "44131e893f0e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1488502642949411424,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "63c650d2997e09f8",
-  "ts": "2026-12-03T21:08:38+08:00",
-  "title": "Carronade to vote against two Cannae directors at Dec. 11 meeting",
-  "title_zh": "Carronade将投票反对Cannae两名董事",
-  "body": "",
-  "summary": "Carronade计划在12月11日会议上投票反对Cannae两名董事。",
-  "url": "https://www.investing.com/news/company-news/carronade-to-vote-against-two-cannae-directors-at-dec-11-meeting-93CH-5064382",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关公司治理和股价波动。",
-  "cluster_id": "75abbc625f6d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4442698871398648233,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6f1c97d2a4205c4c",
-  "ts": "2026-12-03T21:08:36+08:00",
-  "title": "NuRAN Wireless outlines renewable energy strategy for African towers",
-  "title_zh": "NuRAN Wireless 阐述非洲基站可再生能源战略",
-  "body": "",
-  "summary": "NuRAN Wireless 为非洲基站制定可再生能源战略。",
-  "url": "https://www.investing.com/news/company-news/nuran-wireless-outlines-renewable-energy-strategy-for-african-towers-93CH-5064381",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "605ce26174a7",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 15380615542224071833,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
