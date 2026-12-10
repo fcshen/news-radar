@@ -238,17 +238,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "252fb48bc4da",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6464621103502197803,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "d13a8758ef852f82",
@@ -11568,18 +11569,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d291e7a2b40",
   "sources": [
    "CNA Business",
    "Nikkei Asia",
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 326444077286692879,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
