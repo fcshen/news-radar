@@ -1,5 +1,32 @@
 [
  {
+  "id": "f69e7817aa38a97a",
+  "ts": "2026-12-11T03:30:59+08:00",
+  "title": "WTI 1月原油期货收报81.91美元/桶",
+  "title_zh": "WTI 1月原油期货收报81.91美元/桶",
+  "body": "NYMEX 1月天然气期货收报3.9740美元/百万英热单位。 NYMEX 1月汽油期货收报2.4785美元/加仑，NYMEX 1月取暖油期货收报3.3501美元/加仑。",
+  "summary": "WTI 1月原油期货结算价81.91美元/桶，天然气、汽油、取暖油期货价格分别为3.9740美元/百万英热单位、2.4785美元/加仑、3.3501美元/加仑。",
+  "url": "https://wallstreetcn.com/livenews/3213626",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "能源相关板块或受影响",
+  "cluster_id": "f179675b76d2",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15450236204140708551,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "baea8a3de3cdc513",
   "ts": "2026-12-11T03:30:04+08:00",
   "title": "法国总理勒科尔尼表示，2027年预算计划中的支出削减规模已提高至580亿欧元，目标是将赤字降至5%",
@@ -12,16 +39,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.0,
+  "score": 25.7,
   "level": "L0",
   "impact": "可能影响欧洲经济及欧元区政策，需关注相关板块表现",
   "cluster_id": "5a646065c547",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8122421858948654421,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -62,16 +90,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "可能影响外汇市场，进而影响相关投资产品表现。",
   "cluster_id": "443b1040cd97",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13856124851081220522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -98,6 +127,31 @@
   "pushed": false,
   "sh": 10132294620828368624,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "5ee549953bb1f513",
+  "ts": "2026-12-11T03:25:10+08:00",
+  "title": "Fed Sent Message To Markets, DC: Skiba, Aronov",
+  "title_zh": "美联储加息，BlueBay和JPMorgan策略师解读",
+  "body": "Andrzej Skiba, head of BlueBay US fixed income at RBC Global Asset Management, and Oksana Aronov, head of market strategy, alternative fixed income at JPMorgan Asset Management, join Scarlet Fu on “Bloomberg Real Yield.” The Fed on Wednesday voted 12-0 to raise interest rates by a quarter percentage point, their second rate hike this year. Officials also penciled in an additional 50 basis points of increases next year, signaling their sense of urgency over inflation. (Source: Bloomberg)",
+  "summary": "美联储周三加息25个基点，预计明年再增50个基点。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-10/fed-sent-message-to-markets-dc-skiba-aronov-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 69.0,
+  "level": "L1",
+  "impact": "可能影响市场对通胀预期，需关注利率变动对资产价格的影响。",
+  "cluster_id": "130a8ab3b211",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5229722683278656801,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "bad622c03302b1e8",
@@ -4231,16 +4285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c03f0a641878",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4611829110768789762,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "4c82a34bb22d7f2e",
@@ -502940,55 +502995,5 @@
   "pushed": false,
   "sh": 10678985849907618202,
   "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "0314e4ae6085746b",
-  "ts": "2026-12-04T11:32:34+08:00",
-  "title": "泰国11月整体消费者物价指数同比上涨3.13%（预估为上涨3.55%）",
-  "title_zh": "",
-  "body": "泰国11月整体消费者物价指数同比上涨3.13%（预估为上涨3.55%）。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1644bb64960e",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16466955316452368428,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
- },
- {
-  "id": "1edd79d52a9f29ed",
-  "ts": "2026-12-04T11:32:32+08:00",
-  "title": "美就业报告公布前市场广泛降低风险敞口，美股期货与贵金属同步走低",
-  "title_zh": "美就业报告公布前市场广泛降低风险敞口，美股期货与贵金属同步走低",
-  "body": "金十数据12月4日讯，今日亚洲市场早盘的乐观情绪未能持续太久。美国股指期货市场情绪明显转弱，科技股再次成为抛售的主要对象。标普500指数期货目前下跌0.9%，纳斯达克指数期货下跌1.8%。抛售压力也不仅限于股市。黄金同样受到拖累，目前下跌1%，报3695美元，白银跌约3%，报44.6美元/盎司。美国财经网站investinglive分析师Justin Low称，部分抛售压力源于投资者在美国今日晚些时候公布就业报告前调整仓位。自上周以来，股市已经出现不错的反弹，投资者可能不太愿意在本周最重要的宏观风险事件到来前继续持有相关头寸。无论如何，当前的抛售表明，交易员可能正在数据公布前更广泛地降低风险敞口。对华尔街而言，问题仍在于，如果美国就业报告表现强劲，可能再次推动美国国债收益率上行。10年期美债收益率目前已经高于5%，这对估值偏高的科技股而言尤其令人担忧。",
-  "summary": "美股期货下跌，黄金白银走低，投资者调整仓位应对就业报告。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "美债收益率上行或影响科技股估值，需关注相关风险。",
-  "cluster_id": "750cf49132f8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14973668017708068996,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
