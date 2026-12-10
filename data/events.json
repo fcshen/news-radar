@@ -1,5 +1,80 @@
 [
  {
+  "id": "d4eca92fa83db243",
+  "ts": "2026-12-11T02:22:31+08:00",
+  "title": "OpenAI在一项详细阐述其人工智能（AI）工具环境与能源影响最新估算的研究中表示，3000万次中位数ChatGPT查询",
+  "title_zh": "OpenAI发布AI工具环境影响估算报告",
+  "body": "在数据中心的耗水量与单次淋浴大致相当。根据周三发布的这份报告，处理51次中位数查询所需的电力等同于微波炉运行1分钟；而处理10亿次简单与复杂请求的混合组合，其耗电量不到美国家庭在普通一天内看电视所需能源的3%。",
+  "summary": "OpenAI报告称，3000万次ChatGPT查询耗水量与淋浴相当，电力消耗低于美国家庭看电视。",
+  "url": "https://wallstreetcn.com/livenews/3213601",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "可能影响AI相关行业投资，需关注相关ETF表现。",
+  "cluster_id": "5071932ca4f7",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2804804229735566940,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "048b62c8c91f94ec",
+  "ts": "2026-12-11T02:22:14+08:00",
+  "title": "派拉蒙天空之舞与詹姆斯·卡梅隆的光风暴公司将合作开展电影和电视业务",
+  "title_zh": "",
+  "body": "派拉蒙天空之舞与詹姆斯·卡梅隆的光风暴公司将合作开展电影和电视业务。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6508321.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "89dd63bff17e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6304271158461560231,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "21bc78afc436b319",
+  "ts": "2026-12-11T02:21:13+08:00",
+  "title": "高盛策略师 Friedrich Schaper 表示，过去几年间，互换利差多头敞口已变得愈发重要，且相对于融资成本和债务",
+  "title_zh": "高盛策略师Friedrich Schaper：互换利差多头敞口重要，利差偏宽",
+  "body": "供给通常隐含的水平而言，当前利差处于偏宽状态。因此，他倾向于对直接做多利差采取更为谨慎的策略。 当利差处于公允价值之上时，“出现更大回撤的风险会逐步升高，而当前长端利差的套息和展期收益无法补偿此类风险。”尽管当前的融资和供给前景并未指向近期会出现收紧的推动力，但这确实意味着对多头头寸需要采取更为谨慎的策略。",
+  "summary": "高盛策略师Friedrich Schaper认为互换利差多头敞口重要，当前利差偏宽。",
+  "url": "https://wallstreetcn.com/livenews/3213600",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.5,
+  "level": "L0",
+  "impact": "利差多头策略需谨慎，可能影响相关金融产品投资情绪。",
+  "cluster_id": "57640b282e82",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4368338550230297879,
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a80497c5e8fd5b86",
   "ts": "2026-12-11T02:19:33+08:00",
   "title": "芝加哥期权交易所波动率指数（恐慌指数VIX）升至两周高点，最新上涨4.8点，报25.45",
@@ -12,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "152e9868f643",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12162200180303314558,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "76742e55276b80e5",
@@ -110,18 +186,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 99.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "d96e27703018",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 4775386689963057698,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=6 burst=5",
   "tries": 1
  },
  {
@@ -396,6 +473,31 @@
   "pushed": false,
   "sh": 12671110240404566633,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d2a3549ce583446c",
+  "ts": "2026-12-11T02:07:20+08:00",
+  "title": "My biggest investing mistake of 2026 — and what I learned from it",
+  "title_zh": "CNBC Top：2026年我最大的投资错误及教训",
+  "body": "You must mitigate mistakes to control risk, and controlling risk can be the most important part of trading and investing.",
+  "summary": "投资者需减少错误以控制风险，控制风险是交易和投资的重要部分。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/10/cramer-my-biggest-investing-mistake-of-2026-and-what-i-learned-from-it.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "投资者需关注风险管理，可能影响投资决策。",
+  "cluster_id": "7b7f63ddb35c",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 5262469478103474292,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502913,107 +503015,6 @@
   "pushed": false,
   "sh": 1044669681506265959,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1b35b37d97e12157",
-  "ts": "2026-12-04T10:39:11+08:00",
-  "title": "COMEX黄金期货跌超1%",
-  "title_zh": "",
-  "body": "COMEX黄金期货跌超1%，现报3732.0美元/盎司。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261204/c682537436.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "89005a4ee4b8",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 5172910357089095586,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "c15df4c7107146f3",
-  "ts": "2026-12-04T10:38:16+08:00",
-  "title": "野村：上调安踏目标价至97港元，维持“买入”评级",
-  "title_zh": "野村：上调安踏目标价至97港元，维持“买入”评级",
-  "body": "野村发表报告指，安踏体育重申2026财年销售目标，并提出两个目标包括推动新收购品牌Jack Wolfskin及Puma的增长动能，以及推进海外扩张。管理层表示，2027财年，安踏品牌将在大众运动服装市场需求偏淡、竞争加剧下继续防守市占；FILA维持高端定位、不耗尽增长潜力；DESCENTE及KOLON仍将受新店开设及同店销售改善带动保持稳健增长；公司并将投放更多资源于Jack Wolfskin及Puma，以开拓新增长机会。该行维持安踏“买入”评级，目标价由91.4港元升至97港元。",
-  "summary": "野村上调安踏目标价至97港元，维持“买入”评级，重申2026财年销售目标。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtcq9666394.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "安踏股价可能受评级上调影响上涨。",
-  "cluster_id": "70f56ce37cfb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3033777117651113681,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "964e63b5a160cdc4",
-  "ts": "2026-12-04T10:38:00+08:00",
-  "title": "金价反弹，重返3700美元关口，黄金多头占比进一步升至91%，白银多头占比波动不大",
-  "title_zh": "金价反弹，重返3700美元关口，黄金多头占比进一步升至91%，白银多头占比波动不大",
-  "body": "美国非农就业报告今晚重磅来袭，后市情绪如何？欢迎前往“数据库-嘉盛市场晴雨表”查看并订阅（数据每10分钟更新1次）",
-  "summary": "金价回升至3700美元，黄金多头占比达91%，白银多头占比稳定。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "黄金价格波动可能影响相关ETF和期货产品表现。",
-  "cluster_id": "c24fc97000aa",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7583433729717860316,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d93ab60346691d0e",
-  "ts": "2026-12-04T10:37:50+08:00",
-  "title": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
-  "title_zh": "携手推动构建人类命运共同体——习近平主席复信“读懂中国之友”引发与会嘉宾热烈反响",
-  "body": "央视网消息(新闻联播)：近日，习近平主席复信“读懂中国之友”引发各界热烈反响。大家表示，习近平主席复信展示了新时代中国愿与世界携手同行、推动构建人类命运共同体的大国担当，要凝聚思想共识、深化务实合作，为“读懂中国”事业贡献力量。",
-  "summary": "习近平主席复信“读懂中国之友”，引发热烈反响。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742504.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b28726287e22",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10422820715407139232,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
