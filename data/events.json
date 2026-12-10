@@ -1,5 +1,30 @@
 [
  {
+  "id": "0f7697563ea6e334",
+  "ts": "2026-12-11T06:30:35+08:00",
+  "title": "Eisenkot seeks order in West Bank, but won't upend settlements",
+  "title_zh": "以色列新总理寻求结束西岸暴力，但不会颠覆定居点政策",
+  "body": "Israel's new Prime Minister Gadi Eisenkot will seek to end settler violence and anarchic land grabs that have soared in the West Bank, but he is not expected to touch Israel's overall policy of settlements in the occupied territory. Eisenkot, a former military commander, brought together a wide-ranging coalition that Thursday ousted Israel's longest serving prime minister, Benjamin Netanyahu.",
+  "summary": "以色列新总理Eisenkot将寻求结束西岸的定居者暴力和土地掠夺，但不会改变以色列在占领区的定居点政策。",
+  "url": "https://www.al-monitor.com/originals/2026/12/eisenkot-seeks-order-west-bank-wont-upend-settlements",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3b4a8974674a",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 8897302993088883076,
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "34da92ec8e0d2ecf",
   "ts": "2026-12-11T06:24:14+08:00",
   "title": "明年金价怎么走？世界黄金协会最新预测",
@@ -1980,16 +2005,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 51.0,
+  "score": 53.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "b07a888262b8",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 9205784956231074117,
-  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -5625,16 +5651,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 53.0,
+  "score": 55.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "9d501368df10",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 1420183020995877381,
-  "reason": "tier=80 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502896,30 +502923,5 @@
   "pushed": false,
   "sh": 12862968040221449243,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "171dee25139c638e",
-  "ts": "2026-12-04T13:46:32+08:00",
-  "title": "多家银行消费贷福利密集上新",
-  "title_zh": "多家银行消费贷福利密集上新",
-  "body": "临近年末，年货采购、家居焕新、节日出行等家庭消费需求集中释放，消费市场迎来旺季。12月3日，北京商报记者梳理发现，恰逢个人消费贷款财政贴息政策窗口期进入收官阶段，多家地方银行密集上线消费贷营销活动，以利率优惠券、立减金、积分奖励等多种形式让利，与财政贴息红利形成叠加效应，进一步降低居民消费融资成本，撬动年末消费活力。本轮银行营销打法呈现精细化特征：部分银行以小额立减金吸引新客首试、激励存量客户授信续期；还有机构设置阶梯式权益奖励，引导客户稳定、长期用款；另有银行定向投放限量低息券，瞄准医护、国企职工等优质客群。",
-  "summary": "多家银行推出消费贷优惠活动，降低居民消费融资成本。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742656.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "消费贷优惠可能刺激消费，影响相关消费类股票表现。",
-  "cluster_id": "1a01dbc97b2f",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11696443120976663344,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
