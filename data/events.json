@@ -1,5 +1,53 @@
 [
  {
+  "id": "2ad7f79f85d1141d",
+  "ts": "2026-12-10T22:27:38+08:00",
+  "title": "洲际交易所低硫柴油12月合约到期交割量为609手",
+  "title_zh": "",
+  "body": "洲际交易所低硫柴油12月合约到期交割量为609手。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsifz3688846.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c8e7a8942542",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8505083631177077101,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "62a888072a41d35a",
+  "ts": "2026-12-10T22:26:46+08:00",
+  "title": "富时A50指数转涨",
+  "title_zh": "",
+  "body": "富时A50指数转涨。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsifz3688544.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "045ae142ab81",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11675811581758355515,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "a532a0b2f4916b11",
   "ts": "2026-12-10T22:24:06+08:00",
   "title": "特朗普：认为以色列可能产生的新总理将干得很出色",
@@ -263,17 +311,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6e4b3742f771",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5423530362293067932,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "a21f7a039c29c7c7",
@@ -362,17 +411,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a7c0b9246e0e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 182820698695224451,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "2306e5fbf4b86656",
@@ -387,16 +437,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "能源价格波动可能影响相关行业及投资",
   "cluster_id": "10ab6b45bb16",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8258613466824540694,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -5417,16 +5468,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 66.0,
+  "score": 68.0,
   "level": "L1",
   "impact": "可能引发市场对美联储政策的关注和讨论。",
   "cluster_id": "2b5e4eed01a5",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 277401949227223159,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503107,56 +503159,6 @@
   "pushed": false,
   "sh": 5265254405729069165,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "06259e0595b5c27e",
-  "ts": "2026-12-04T05:56:59+08:00",
-  "title": "美国中东问题特使威特科夫：与欧洲国家安全顾问举行了富有成效的会谈",
-  "title_zh": "",
-  "body": "美国中东问题特使威特科夫：与欧洲国家安全顾问举行了富有成效的会谈。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxhpu9736211.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "42deaf08e49b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13600325416179656228,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "112fc8c4c7e941de",
-  "ts": "2026-12-04T05:56:33+08:00",
-  "title": "Gold rises 2%, extending its bid after kicking off December on a negative note",
-  "title_zh": "Investing.com：黄金上涨2%，12月开盘后延续涨势",
-  "body": "",
-  "summary": "黄金价格12月开盘后上涨2%，延续涨势。",
-  "url": "https://www.investing.com/news/commodities-news/gold-holds-modest-gains-as-softer-us-jobs-data-temper-fed-tightening-concerns-5063087",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "黄金价格上涨可能影响相关ETF和期货价格。",
-  "cluster_id": "5117a9159543",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2306465904994844772,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
