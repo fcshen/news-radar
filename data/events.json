@@ -1,5 +1,29 @@
 [
  {
+  "id": "7004d5a67aff98ba",
+  "ts": "2026-12-11T03:09:41+08:00",
+  "title": "欧盟委员会主席冯德莱恩：我不会寻求第三个欧盟委员会主席任期",
+  "title_zh": "",
+  "body": "欧盟委员会主席冯德莱恩：我不会寻求第三个欧盟委员会主席任期。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6527821.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8912370b2f96",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2026156195361614105,
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "3387098584dd13aa",
   "ts": "2026-12-11T03:07:31+08:00",
   "title": "三名外交官透露，欧盟成员国同意将三名伊朗人和一个实体列入制裁名单，理由是他们对法国超市发动了网络攻击",
@@ -12,17 +36,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 87.2,
+  "score": 89.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "e353cd91676b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 18103505529478228506,
-  "reason": "tier=55 ent=2['伊朗', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['伊朗', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "871a4f6d2618f6dc",
@@ -312,17 +338,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "82074c7baeba",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2264395907376169092,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "f2bfc9bf45381f57",
@@ -502959,29 +502986,5 @@
   "sh": 6234257889829551011,
   "reason": "tier=80 ent=1['pboc'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "786dead7d97f8a89",
-  "ts": "2026-12-04T11:23:43+08:00",
-  "title": "盖茨警告，随着AI迅速发展，未来几年重大网络安全事件可能频繁出现",
-  "title_zh": "",
-  "body": "金融系统和电网将越来越依赖AI防御，一旦相关系统出现问题，贸然关闭也可能造成严重后果。点击查看",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236836",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fad59c1c9eba",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12696176152942325450,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
