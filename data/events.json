@@ -1,5 +1,55 @@
 [
  {
+  "id": "479c1044ee34ebd2",
+  "ts": "2026-12-10T18:47:28+08:00",
+  "title": "俄罗斯总统普京：在俄罗斯北极地区建设地下数据中心非常重要",
+  "title_zh": "",
+  "body": "北极地区的气候非常有利，我们正在研究此事，并将予以支持。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4c792b4db346",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2143062910038153843,
+  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3"
+ },
+ {
+  "id": "9b7c4069eecd14a2",
+  "ts": "2026-12-10T18:47:23+08:00",
+  "title": "俄罗斯总统普京：（关于乌克兰无人机袭击炼油厂及燃料供应形势）存在小幅燃料短缺，但不会构成严重问题",
+  "title_zh": "俄罗斯总统普京：乌克兰无人机袭击炼油厂，燃料短缺不严重",
+  "body": "俄罗斯总统普京：（关于乌克兰无人机袭击炼油厂及燃料供应形势）存在小幅燃料短缺，但不会构成严重问题。",
+  "summary": "普京表示乌克兰无人机袭击导致小幅燃料短缺，但不会构成严重问题。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "俄罗斯燃料供应稳定，对相关能源股影响有限。",
+  "cluster_id": "48481227bd7f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9916244435235064906,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "e95310f3b4965ac9",
   "ts": "2026-12-10T18:45:40+08:00",
   "title": "景顺长城创业板新能源ETF：净值连续低于5000万 或触发终止",
@@ -124,6 +174,32 @@
   "engine": "primary"
  },
  {
+  "id": "6c971cdea630851a",
+  "ts": "2026-12-10T18:43:20+08:00",
+  "title": "Do High Interest Rates Actually Bring Down Prices?",
+  "title_zh": "美联储加息工具效果有限",
+  "body": "The Federal Reserve’s main tool to fight inflation isn’t always as effective as it would like.",
+  "summary": "美联储主要抗通胀工具效果不如预期。",
+  "url": "https://www.nytimes.com/2026/12/10/business/economy/high-interest-rates-lower-prices.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "95eb06ba01c3",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": true,
+  "sh": 8399955657023313058,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "c5b00a85623c0310",
   "ts": "2026-12-10T18:43:05+08:00",
   "title": "Code-share deal for Air Astana on Cathay Pacific’s new Hong Kong-Almaty route",
@@ -161,16 +237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "机器人概念股可能受关注",
   "cluster_id": "fdd45ee725b6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 52155941781114098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1366,6 +1443,31 @@
   "pushed": false,
   "sh": 17777719897349214890,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
+ },
+ {
+  "id": "7694fedc4d417c26",
+  "ts": "2026-12-10T18:25:53+08:00",
+  "title": "Opium Fields Expand in Myanmar as Civil War Rages, UN Says",
+  "title_zh": "缅甸鸦片种植面积扩大，联合国报告称",
+  "body": "The amount of land used for growing opium poppies in Myanmar has hit a more than two-decade peak, even as farmers’ yields have fallen, the United Nations Office on Drugs and Crime said in its latest report.",
+  "summary": "缅甸鸦片种植面积达二十余年最高，产量下降。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-10/opium-fields-expand-in-myanmar-as-civil-war-rages-un-says",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.9,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3e1996c0c2ad",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2517642986140423408,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "6c7464655018ea69",
@@ -503051,103 +503153,5 @@
   "sh": 5973473596884959818,
   "reason": "tier=55 ent=1['intel'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e035e884419c33ab",
-  "ts": "2026-12-03T22:28:35+08:00",
-  "title": "Meta Platforms(META.O)发言人：该结论未充分反映我们所做但外界看不到的全部工作",
-  "title_zh": "",
-  "body": "我们与全球执法机构密切合作，打击犯罪诈骗窝点。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0fa565799fd1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12405813009899930517,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5df8b8c93436c697",
-  "ts": "2026-12-03T22:28:14+08:00",
-  "title": "共和党参议员敦促黄仁勋坦诚作证，不应“装糊涂”",
-  "title_zh": "共和党参议员敦促黄仁勋坦诚作证，不应“装糊涂”",
-  "body": "金十数据12月3日讯，美国北达科他州共和党参议员凯文·克拉默表示，英伟达CEO黄仁勋周四出席参议院银行委员会听证会时，应坦诚回答议员提问。克拉默说：“如果他一直说‘我不记得了’或者‘我不知道’，那我就不得不问：你到底是腐败，还是愚蠢？” 克拉默是参议院银行委员会成员。他表示，黄仁勋如果拒绝坦诚作答，将无法蒙混过关。据参加本周早些时候闭门简报会的议员透露，黄仁勋在接受众议院两个委员会成员问询时，多次以“我不知道”和“我不记得”回应问题。克莱默说：“明明你之所以被召回英伟达继续掌舵，就是因为你显然是世界上最聪明的人，却偏偏要在这里‘装傻’——依我看，这可不是什么高明的把戏。”",
-  "summary": "美国共和党参议员克拉默敦促英伟达CEO黄仁勋在听证会上坦诚作证，黄仁勋曾以‘我不知道’和‘我不记得’回应问题。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "英伟达高管听证会影响公司形象和投资者信心。",
-  "cluster_id": "fec2adb8b7e3",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8389328925459989731,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d776289f217df7ad",
-  "ts": "2026-12-03T22:28:09+08:00",
-  "title": "Meta Platforms(META.O)发言人明确否认欧盟的调查结论",
-  "title_zh": "",
-  "body": "此前欧盟升级对Meta的调查，因其涉嫌未有效打击AI诈骗广告。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ea2590f80fad",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12440641828256054992,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "df31bf1643b249e8",
-  "ts": "2026-12-03T22:27:55+08:00",
-  "title": "墨西哥总统辛鲍姆：尚未确定在二十国集团峰会期间与美国总统特朗普会面的日期",
-  "title_zh": "",
-  "body": "墨西哥总统辛鲍姆：尚未确定在二十国集团峰会期间与美国总统特朗普会面的日期。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkawmiy8989138.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "32a9d95baab5",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2007767875619965992,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
