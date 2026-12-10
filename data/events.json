@@ -1,5 +1,55 @@
 [
  {
+  "id": "09da7308481b9568",
+  "ts": "2026-12-10T11:07:43+08:00",
+  "title": "隔夜SHIBOR报1.2520%，上涨0.00个基点",
+  "title_zh": "",
+  "body": "7天SHIBOR报1.2800%，上涨0.90个基点。3个月SHIBOR报1.3835%，下降0.10个基点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8175a605d2b4",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9549920994609078591,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "f41648e8e531f5d5",
+  "ts": "2026-12-10T11:06:46+08:00",
+  "title": "1. 英伟达新交10-Q披露供应承诺构成，重点涉及存储器和制造设施",
+  "title_zh": "1. 英伟达新交10-Q披露供应承诺构成，重点涉及存储器和制造设施",
+  "body": "2. 机构：DRAM市场将在2027年持续紧缺。3. 美国ITC正式对DRAM设备、NAND闪存设备及其下游产品和组件启动337调查，金士顿、联想等为列名被告。4. 集邦咨询：512Gb TLC NAND晶圆现货周跌20.46%，DDR4同步走低。5. 闪存市场：渠道SSD与内存条报价继续回落，240GB SATA周跌7.41%。6. 集邦咨询下调NAND谈判预期，企业级SSD采购趋于谨慎。7. 博通拟预付货款锁定晶圆和存储器，上调2027财年AI芯片收入预期。8. 三星、SK海力士和美光备战CES，AI内存竞争延伸至低功耗模组。9. 铠侠披露与英伟达合作测试，48亿条向量建索引耗时降至1.4天。10. 佰维预告展示122.88TB企业级SSD，配套服务器低功耗内存。11. 君正股份：公司根据工艺制成等综合因素确定3D DRAM的代工伙伴。",
+  "summary": "英伟达披露供应承诺，涉及存储器和制造设施。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "存储器行业动态可能影响相关A股和ETF表现。",
+  "cluster_id": "52636e44b4df",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 98644476866894141,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ec88f40c3bf80017",
   "ts": "2026-12-10T11:03:24+08:00",
   "title": "凯乐士科技在嘉兴成立产业发展公司",
@@ -262,16 +312,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "RISC-V芯片相关企业股价可能受益",
   "cluster_id": "2ed126c8ca20",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15929248971885316803,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -13578,7 +13629,7 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d291e7a2b40",
@@ -13586,11 +13637,12 @@
    "CNA Business",
    "Nikkei Asia",
    "Investing.com",
-   "Al Jazeera"
+   "Al Jazeera",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 326444077286692879,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary"
  },
  {
@@ -502890,56 +502942,6 @@
   ],
   "pushed": false,
   "sh": 14704396892489492856,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b3a49dea7d197d76",
-  "ts": "2026-12-03T16:21:03+08:00",
-  "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
-  "title_zh": "NSA敦促量子安全升级后，比特币跌破5.6万美元",
-  "body": "Bitcoin fell to $55,768 before rebounding above $57,000 as crypto liquidations hit $580 million in the four hours to 8 a.m. UTC on Thursday.",
-  "summary": "比特币价格下跌至55,768美元，随后反弹，加密货币清算额达5.8亿美元。",
-  "url": "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "加密市场波动可能影响相关ETF表现。",
-  "cluster_id": "2548e341c9ee",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 17089480309693705293,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "63699850f87af81f",
-  "ts": "2026-12-03T16:20:45+08:00",
-  "title": "天禾股份：公司目前没有生产控旺类产品",
-  "title_zh": "天禾股份：公司目前没有生产控旺类产品",
-  "body": "12月3日，公司回答表示，公司目前没有生产控旺类产品，部分经销代理产品有一定控旺作用，公司积极与相关农业专家共同探讨厄尔尼诺现象对农业可能造成的不良影响，并视情况进行合理备货。",
-  "summary": "天禾股份否认生产控旺类产品，部分代理产品具有控旺作用。",
-  "url": "https://finance.sina.cn/7x24/2026-12-03/detail-inkavyuc2208887.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "公司产品结构或影响农业相关ETF表现。",
-  "cluster_id": "7c06e14ee5b9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2649033363492458965,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
