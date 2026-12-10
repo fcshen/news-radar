@@ -1,5 +1,102 @@
 [
  {
+  "id": "dfcd4003cd52fe62",
+  "ts": "2026-12-11T02:02:52+08:00",
+  "title": "英伟达日内跌幅扩大至5% 逼近年内低点",
+  "title_zh": "",
+  "body": "英伟达日内跌幅扩大至5%，报126.135美元/股，逼近年内低点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwc5199074.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "78dd20496cdf",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1013970987547099469,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "9b0b9cf2ed6a05fc",
+  "ts": "2026-12-11T02:02:08+08:00",
+  "title": "美国近30年期国债拍卖中标收益率为5.300%，认购倍数升至2.57",
+  "title_zh": "美国近30年期国债拍卖中标收益率为5.300%，认购倍数升至2.57",
+  "body": "美国29年11个月期国债拍卖结果显示，中标收益率为5.300%，认购倍数为2.57，高于上次拍卖。其中，间接竞标者获配70.8%，直接竞标者获配21.1%，一级交易商获配8.1%。",
+  "summary": "美国近30年期国债拍卖中标收益率为5.300%，认购倍数2.57倍，较上次上升。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwc5198611.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "美债收益率上升，可能影响全球债市及风险偏好。",
+  "cluster_id": "711ccd0caf9f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11744182597998510985,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "84590cccc200c772",
+  "ts": "2026-12-11T02:01:44+08:00",
+  "title": "纳斯达克100指数跌幅扩大至2.5%，标普跌2.4%，道指跌2.7%",
+  "title_zh": "",
+  "body": "纳斯达克100指数跌幅扩大至2.5%，标普跌2.4%，道指跌2.7%。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3213591",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "652d00ad02d3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14417842097076570017,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ae6b9bc1c25bb32e",
+  "ts": "2026-12-11T02:01:42+08:00",
+  "title": "惠誉评级：人工智能热潮推动全球增长预期上调，但货币紧缩步伐加快",
+  "title_zh": "",
+  "body": "惠誉评级：人工智能热潮推动全球增长预期上调，但货币紧缩步伐加快。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1b541d3d8dda",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11790651386038075560,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "2d514d7f56fd7638",
   "ts": "2026-12-11T02:00:52+08:00",
   "title": "美联储：12月9日当周，美国未经季节性调整的商业票据未偿余额减少36亿美元",
@@ -36,16 +133,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d73cfdf4a050",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2638800870523408941,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "e58372422ccb4c1a",
@@ -147,6 +245,31 @@
   "pushed": false,
   "sh": 2684529847363113025,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bc47060ecf99cca6",
+  "ts": "2026-12-11T01:56:41+08:00",
+  "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+  "title_zh": "纳斯达克计划于2027年推出股票交易场所，推动代币化",
+  "body": "The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights.",
+  "summary": "纳斯达克计划推出2027年股票交易场所，允许上市公司控制其股票代币化方式。",
+  "url": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响数字货币交易和投资者结构。",
+  "cluster_id": "c6aea2ea379f",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 405887604336257041,
+  "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502907,128 +503030,5 @@
   "sh": 9539258514981931096,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "81c1cc9761d1a0c1",
-  "ts": "2026-12-04T10:29:39+08:00",
-  "title": "国泰航空将于1月8日开通哈尔滨直飞航线",
-  "title_zh": "",
-  "body": "国泰航空将于1月8日开通哈尔滨直飞航线。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtck8644469.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cd8b0aae1752",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10142371221593498568,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f21d65ec760f6c89",
-  "ts": "2026-12-04T10:29:35+08:00",
-  "title": "北证50日内跌幅达1.09%，成分股中，硅烷科技跌8.80%，一诺威跌5.31%，铜冠矿建跌3.97%，民士达跌3.60",
-  "title_zh": "",
-  "body": "%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtci1867881.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e8167f077bc6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13901471786946429908,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "f09ae19e5ca5357b",
-  "ts": "2026-12-04T10:29:29+08:00",
-  "title": "Police arrest 13 on suspicion of fraud over hawker control officers’ union leave",
-  "title_zh": "香港警方逮捕13人涉嫌欺诈：摊贩管理官员涉嫌滥用工会会议假勤",
-  "body": "Hong Kong police have arrested 13 people on suspicion of conspiracy to defraud after a television programme alleged that hawker control officers used time off granted for union meetings to dine out and run personal errands, the South China Morning Post has learned. A source told the SCMP on Friday that officers from the West Kowloon regional crime unit had arrested 12 men and one woman, aged 38 to 59. Police had earlier confirmed that the Food and Environmental Hygiene Department reported the...",
-  "summary": "香港警方逮捕13人，涉嫌利用工会会议假勤外出就餐和处理私事。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376792/police-arrest-13-suspicion-fraud-over-hawker-control-officers-union-leave",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4071d33cb481",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 17237402442055067694,
-  "reason": "tier=80 ent=1['nio'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c1c61906257a9f7b",
-  "ts": "2026-12-04T10:29:23+08:00",
-  "title": "野村下调三星和SK海力士目标价",
-  "title_zh": "野村下调三星和SK海力士目标价",
-  "body": "野村证券下调了三星电子和SK海力士目标股价，理由包括 NAND 存储芯片价格下行风险、美国监管威胁以及对长期协议更为保守的假设。该券商将三星电子的目标价从67万韩元下调至59万韩元，并将SK海力士目标价从470万韩元下调至380万韩元；维持对这两只股票的买入评级。",
-  "summary": "野村证券下调三星电子和SK海力士目标价，因NAND芯片价格下行风险。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtci1867674.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "半导体板块可能受影响，关注相关ETF表现。",
-  "cluster_id": "2806b2833aa3",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7626895184466367182,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7a3fd22312727308",
-  "ts": "2026-12-04T10:29:11+08:00",
-  "title": "英格兰西南部摆脱严重干旱",
-  "title_zh": "",
-  "body": "中新网伦敦12月4日电 (记者 欧阳开宇)英国政府3日发布消息称，得益于近期降雨补给，英格兰西南部部分地区脱离严重干旱等级。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742476.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "90ef4db635ad",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 17901570815731220724,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
