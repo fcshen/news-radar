@@ -36,16 +36,93 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9316bf6e4c4b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8946580430626556016,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "cde0d614fbe31eea",
+  "ts": "2026-12-11T04:13:13+08:00",
+  "title": "Canada says it wants Airbus to make stretched version of A220 jet",
+  "title_zh": "加拿大要求空客生产A220飞机加长版",
+  "body": "",
+  "summary": "加拿大政府希望空客生产A220飞机的加长版。",
+  "url": "https://www.investing.com/news/stock-market-news/canada-says-it-wants-airbus-to-make-stretched-version-of-a220-jet-5080240",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.3,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "60ae97a944e8",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9416722265919670803,
+  "reason": "tier=55 ent=1['airbus'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2dcd7e7bdac9b33f",
+  "ts": "2026-12-11T04:12:58+08:00",
+  "title": "Trump’s efforts to influence the Fed were almost all in vain",
+  "title_zh": "特朗普影响美联储的努力几乎徒劳",
+  "body": "",
+  "summary": "特朗普试图影响美联储政策，但多数努力未能成功。",
+  "url": "https://www.investing.com/news/economy-news/trumps-efforts-to-influence-the-fed-were-almost-all-in-vain-5080239",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "美联储政策不确定性可能影响市场情绪。",
+  "cluster_id": "ae4b544d53ca",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 181590984299416241,
+  "reason": "tier=55 ent=2['the fed', 'trump'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "919a36986e8cfb5b",
+  "ts": "2026-12-11T04:12:55+08:00",
+  "title": "Freedom Broker cuts Mama’s Creations stock price target to $15 on margin miss",
+  "title_zh": "Freedom Broker下调Mama’s Creations目标价至15美元",
+  "body": "",
+  "summary": "Freedom Broker将Mama’s Creations的目标股价从更高水平下调至15美元。",
+  "url": "https://www.investing.com/news/analyst-ratings/freedom-broker-cuts-mamas-creations-stock-price-target-to-15-on-margin-miss-93CH-5080238",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响相关股票估值和投资者情绪。",
+  "cluster_id": "992ab215b8ea",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13956611272422251033,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "73fb8ba3d4d977b4",
@@ -119,6 +196,31 @@
   "pushed": false,
   "sh": 9451267437994117253,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "bc4d266fad2fda6f",
+  "ts": "2026-12-11T04:04:29+08:00",
+  "title": "Barings Corporate Investors declares $0.40 quarterly dividend",
+  "title_zh": "Barings公司宣布季度股息0.40美元",
+  "body": "",
+  "summary": "Barings公司宣布派发季度股息0.40美元。",
+  "url": "https://www.investing.com/news/company-news/barings-corporate-investors-declares-040-quarterly-dividend-93CH-5080234",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "02ddc4d4b2e7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5678216697930120493,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1624,16 +1726,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "696eb55b6758",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10234161344886649713,
-  "reason": "tier=55 ent=2['央行', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['央行', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0088d7d0d72b3203",
@@ -502882,106 +502985,6 @@
   "pushed": false,
   "sh": 4848369087691907659,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a3df40ddf4d75439",
-  "ts": "2026-12-04T12:10:14+08:00",
-  "title": "据英国《金融时报》报道，AI数据中心公司Terawulf拟发行50亿美元债券",
-  "title_zh": "",
-  "body": "据英国《金融时报》报道，AI数据中心公司Terawulf拟发行50亿美元债券。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtct5873718.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5d832d000049",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6986038369645322879,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "14e0249d8245a182",
-  "ts": "2026-12-04T12:10:10+08:00",
-  "title": "Woolworths says cyber incident exposed database of 14 million member records",
-  "title_zh": "Woolworths数据库泄露：1400万会员记录受影响",
-  "body": "",
-  "summary": "Woolworths数据库遭网络攻击，14百万会员记录泄露。",
-  "url": "https://www.channelnewsasia.com/business/woolworths-says-cyber-incident-exposed-database-14-million-member-records-6604176",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8b01f68daafc",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 12281358553620406363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d3b808c67aedeb89",
-  "ts": "2026-12-04T12:08:39+08:00",
-  "title": "韩国综合股价指数（KOSPI）扩大跌幅至3%，报5352.36点，此前一度涨超3%",
-  "title_zh": "",
-  "body": "韩国综合股价指数（KOSPI）扩大跌幅至3%，报5352.36点，此前一度涨超3%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxtcv2649142.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0806e485aca1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16348867603042794014,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "faaf2ff0af1f6448",
-  "ts": "2026-12-04T12:08:37+08:00",
-  "title": "艾森科特与盟友就尽快组阁达成一致",
-  "title_zh": "艾森科特与盟友就尽快组阁达成一致",
-  "body": "据《以色列时报》4日报道，尽管以色列团结党领导人贝内特临阵倒戈，但以色列正直党领导人艾森科特已与其他政党盟友以及团结党部分议员就尽快组建新政府达成一致。报道援引正直党的声明说，3日晚，艾森科特会见了“以色列是我们的家园”党主席、民主党领袖、“拥有未来”党领袖，以及团结党议员代表。与会者就尽快组建以色列政府的“指导原则和后续步骤达成一致”。艾森科特牵头的四党联盟成员、团结党领导人贝内特2日说，虽然已与艾森科特达成“联合执政协议”，但他反对组建一个依赖以色列阿拉伯裔政党联盟“联合名单”提供外部支持的少数派政府。3日早些时候，团结党6名议员“倒戈”，表示将继续单独同艾森科特进行组阁谈判，组建由艾森科特领导的政府。团结党在议会占12席，这6名议员相当于该党议员总数的一半。目前，艾森科特正尝试与犹太宗教政党组建联盟，或组建以四党联盟为基础、由阿拉伯裔政党在执政联盟外部提供支持的少数派政府。根据以色列法律，艾森科特有28天时间组建新政府，必要时可申请最多延长14天。按28天计算，到12月6日艾森科特应完成组阁。(新华社)",
-  "summary": "以色列正直党领导人艾森科特与其他政党就组建新政府达成一致。",
-  "url": "https://news.10jqka.com.cn/20261204/c682542468.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "政治局势影响市场情绪",
-  "cluster_id": "4c169d9e0aed",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11617057342450076056,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
