@@ -1,5 +1,29 @@
 [
  {
+  "id": "b246db46234fe37e",
+  "ts": "2026-12-11T04:55:08+08:00",
+  "title": "美元兑瑞郎USD/CHF日内涨超1.50%，现报0.8659",
+  "title_zh": "",
+  "body": "美元兑瑞郎USD/CHF日内涨超1.50%，现报0.8659。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "19d771abd017",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5614689817249390254,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "86c2824a5036511d",
   "ts": "2026-12-11T04:52:57+08:00",
   "title": "周四（12月10日）纽约尾盘，欧元兑美元跌1.21%，报107.61，亚太盘初以来平缓地持续走低，北京时间21:30发布",
@@ -1325,6 +1349,31 @@
   "pushed": false,
   "sh": 793840578518186692,
   "reason": "tier=55 ent=1['putin'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a82679d944b06a09",
+  "ts": "2026-12-11T04:00:01+08:00",
+  "title": "Art Basel Miami Beach sales signal a top-heavy art market",
+  "title_zh": "Art Basel Miami Beach 艺术市场销售信号：两极分化",
+  "body": "Sales at Art Basel Miami Beach highlight an increasingly bifurcated art market, with soaring prices at the top and weaker demand at the bottom.",
+  "summary": "Art Basel Miami Beach 艺术市场销售呈现两极分化，高端价格飙升，低端需求减弱。",
+  "url": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "04b72fa568ef",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 8994643638396662760,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502938,54 +502987,5 @@
   "sh": 3830714471797771536,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "027d5a9cbd7272d3",
-  "ts": "2026-12-04T12:31:34+08:00",
-  "title": "StepStone Group director Thomas Keck sells $2.79M in stock",
-  "title_zh": "StepStone Group董事Thomas Keck出售27.9万美元股票",
-  "body": "",
-  "summary": "StepStone Group董事Thomas Keck出售价值27.9万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/stepstone-group-director-thomas-keck-sells-279m-in-stock-93CH-5066112",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6a44d24db33f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10524358366582042530,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2cefac0965af5d55",
-  "ts": "2026-12-04T12:31:11+08:00",
-  "title": "印度央行行长：回顾过去，我们可以欣慰地看到经济保持了韧性",
-  "title_zh": "",
-  "body": "印度央行行长：回顾过去，我们可以欣慰地看到经济保持了韧性。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaxxmk9812083.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "f2b9c6ced4ab",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12323013327062432998,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
