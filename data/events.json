@@ -1,5 +1,30 @@
 [
  {
+  "id": "3ddbe116a14bacf1",
+  "ts": "2026-12-11T16:58:03+08:00",
+  "title": "富力地产11月合约销售额8.83亿元人民币，1-11月累计合约销售额114.7亿元人民币",
+  "title_zh": "",
+  "body": "富力地产11月合约销售额8.83亿元人民币，1-11月累计合约销售额114.7亿元人民币。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3213942",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6a4bb19c80d5",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9104304872979300978,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "d4886314899184a6",
   "ts": "2026-12-11T16:55:51+08:00",
   "title": "香港交易所就建议合并董事会发布咨询文件",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5f2593abd429",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3135723738775269754,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0116a610eda6e6a7",
@@ -102,6 +128,32 @@
   "engine": "primary"
  },
  {
+  "id": "2081a746efd8b48d",
+  "ts": "2026-12-11T16:54:37+08:00",
+  "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+  "title_zh": "美国国会投票限制伊朗战争，内塔尼亚胡被罢免后油价下跌5%",
+  "body": "",
+  "summary": "美国国会投票限制伊朗战争，内塔尼亚胡被罢免，油价下跌5%",
+  "url": "https://www.investing.com/news/commodities-news/oil-falls-after-us-house-vote-to-curb-iran-war-netanyahu-ouster-5080882",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "国际油价波动可能影响能源相关ETF表现",
+  "cluster_id": "e591abc82e27",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": true,
+  "sh": 5024527752853374981,
+  "reason": "tier=55 ent=2['iran', 'netanyahu'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=8 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "98df5ec549a1a541",
   "ts": "2026-12-11T16:54:32+08:00",
   "title": "以新总理或将调低伊朗政策终极目标",
@@ -127,6 +179,32 @@
   "engine": "primary"
  },
  {
+  "id": "de6982273a3e0255",
+  "ts": "2026-12-11T16:54:24+08:00",
+  "title": "How Trump and Xi went from tariff war to trade truce",
+  "title_zh": "特朗普与习近平从关税战到贸易休战",
+  "body": "",
+  "summary": "美国总统特朗普与中国国家主席习近平达成贸易休战协议。",
+  "url": "https://www.investing.com/news/stock-market-news/how-trump-and-xi-went-from-tariff-war-to-trade-truce-5081348",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 83.2,
+  "level": "L2",
+  "impact": "可能缓解市场对贸易战的担忧，提振市场情绪。",
+  "cluster_id": "8c359a051838",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": true,
+  "sh": 15600735437191546431,
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "e952d3dafe39df2c",
   "ts": "2026-12-11T16:54:12+08:00",
   "title": "年末流动性风险凸显 原油市场恐加剧日内波动",
@@ -149,6 +227,31 @@
   "pushed": false,
   "sh": 5082468839752961369,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7ea248ace9db6b60",
+  "ts": "2026-12-11T16:53:55+08:00",
+  "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
+  "title_zh": "欧洲芯片股下跌：美联储加息预期与AI融资担忧加剧",
+  "body": "",
+  "summary": "欧洲芯片股因美联储加息预期和AI融资担忧下滑。",
+  "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5081281",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响芯片行业相关ETF和个股表现。",
+  "cluster_id": "7d354beda43b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13356375842671127643,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -638,17 +741,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "钨矿项目投资或影响钨产业链相关股票表现。",
   "cluster_id": "a48b9bd077c2",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11712936271370830087,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -802,6 +906,31 @@
   "engine": "primary"
  },
  {
+  "id": "3b9d67e6777329e4",
+  "ts": "2026-12-11T16:46:47+08:00",
+  "title": "First Citizens BancShares stock gets RBC Capital coverage with $2,300 target",
+  "title_zh": "First Citizens BancShares 股票获 RBC Capital 覆盖，目标价 $2,300",
+  "body": "",
+  "summary": "First Citizens BancShares 股票获得加拿大皇家银行资本市场覆盖，设定目标价为 $2,300。",
+  "url": "https://www.investing.com/news/analyst-ratings/first-citizens-bancshares-stock-gets-rbc-capital-coverage-with-2300-target-93CH-5081307",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响相关银行股表现",
+  "cluster_id": "3795c25e3a49",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10365838520020049,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1a48905e38b19e63",
   "ts": "2026-12-11T16:46:29+08:00",
   "title": "UN chief encouraged after Cyprus leaders agree to open more border crossings",
@@ -873,6 +1002,31 @@
   "pushed": false,
   "sh": 5738512175810495208,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "9c164c0aefc9c58a",
+  "ts": "2026-12-11T16:45:39+08:00",
+  "title": "UK weighs NHS drug rebate cuts to attract pharma investment: Reuters",
+  "title_zh": "英国考虑削减NHS药品回扣以吸引药企投资：路透社",
+  "body": "",
+  "summary": "英国考虑削减国家卫生服务（NHS）药品回扣，以吸引制药业投资。",
+  "url": "https://www.investing.com/news/stock-market-news/uk-weighs-nhs-drug-rebate-cuts-to-attract-pharma-investment-reuters-93CH-5081304",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响医药股表现",
+  "cluster_id": "90ac40ef25be",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9351709295595848112,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "ce8d83f48d3dbdbe",
@@ -1648,6 +1802,31 @@
   "engine": "primary"
  },
  {
+  "id": "d66505bc0f5ed526",
+  "ts": "2026-12-11T16:39:54+08:00",
+  "title": "UK 30-year gilt yields drop to lowest since July 6",
+  "title_zh": "英国30年期国债收益率降至7月6日以来最低",
+  "body": "",
+  "summary": "英国30年期国债收益率下降至7月6日最低点。",
+  "url": "https://www.investing.com/news/stock-market-news/uk-30year-gilt-yields-drop-to-lowest-since-july-6-93CH-5081283",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响全球债市，间接影响风险偏好。",
+  "cluster_id": "1311ba9d4e02",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 42021363167566549,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "694e1afff72720db",
   "ts": "2026-12-11T16:39:37+08:00",
   "title": "美元兑瑞郎日内跌超1%，现报0.8565",
@@ -2218,6 +2397,31 @@
   "engine": "primary"
  },
  {
+  "id": "4aba123b9c72547f",
+  "ts": "2026-12-11T16:36:18+08:00",
+  "title": "European shares head for weekly loss as hawkish Fed outlook, AI concerns weigh",
+  "title_zh": "欧洲股市周线下跌，美联储鹰派预期和AI担忧施压",
+  "body": "",
+  "summary": "欧洲股市预期本周下跌，受美联储鹰派预期和AI担忧影响。",
+  "url": "https://www.investing.com/news/economy-news/european-shares-head-for-weekly-loss-as-hawkish-fed-outlook-ai-concerns-weigh-5081282",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "可能影响市场风险偏好，需关注相关板块表现。",
+  "cluster_id": "445f03f9017d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14489762679229324629,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b9dac4dd969e8cbf",
   "ts": "2026-12-11T16:35:30+08:00",
   "title": "美国FBI招聘网站被“黑” 至少10万人信息外泄",
@@ -2669,6 +2873,31 @@
   "pushed": false,
   "sh": 312629676894803336,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "51fbfc21ca887ead",
+  "ts": "2026-12-11T16:31:28+08:00",
+  "title": "美国众议院司法委员会中级别最高的民主党人杰米·拉斯金日前指责，美国联邦调查局（FBI）自身的“极度疏忽”导致其主要招聘门",
+  "title_zh": "美国众议院司法委员会民主党人杰米·拉斯金指责FBI疏忽",
+  "body": "户今秋遭黑客入侵，信息遭泄露的人数可能远高于FBI所称的10万人。他呼吁FBI局长卡什·帕特尔就近来发生的一系列黑客入侵事件接受国会问询。 (新华社)",
+  "summary": "美国众议院民主党人杰米·拉斯金指责FBI疏忽导致招聘门户信息泄露。",
+  "url": "https://wallstreetcn.com/livenews/3213941",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e589d33330ee",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11285079424208124450,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "442dea63d677e74f",
@@ -502811,229 +503040,5 @@
   "pushed": false,
   "sh": 18190652518310906727,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "b4950f76c9a00665",
-  "ts": "2026-12-04T21:00:00+08:00",
-  "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-  "title_zh": "欧洲央行 Lane：欧盟经济治理框架未来十年：独立财政机构（IFIs）的作用",
-  "body": "",
-  "summary": "欧洲央行Lane讨论欧盟未来十年经济治理框架，强调独立财政机构（IFIs）的作用。",
-  "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-  "source": "欧洲央行",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6f7606cc6f89",
-  "sources": [
-   "欧洲央行"
-  ],
-  "pushed": false,
-  "sh": 271343311123449433,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4f372b513b22be03",
-  "ts": "2026-12-04T21:00:00+08:00",
-  "title": "Read this before giving an AI agent access to your bank account. You’ll be on the hook if it misuses your money.",
-  "title_zh": "在将银行账户权限给AI代理前请阅读。若AI滥用资金，用户需承担责任。",
-  "body": "Banks are concerned that consumers themselves are willingly handing their passwords over to AI agents.",
-  "summary": "银行担忧消费者自愿将密码提供给AI代理。",
-  "url": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "87b67bac3ed1",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 1947877225931800765,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bbbfb9f91a8a4735",
-  "ts": "2026-12-04T21:00:00+08:00",
-  "title": "Colombia Woos Investors Then Proposes to Hit Them With 40% Tax",
-  "title_zh": "哥伦比亚先是吸引投资者，然后又提议对其征收40%的税",
-  "body": "Just weeks after Colombia’s vice president traveled to New York to court investors, the country is proposing to saddle businesses with one of the world’s highest corporate tax rates.",
-  "summary": "",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-04/colombia-woos-investors-then-proposes-to-hit-them-with-40-tax",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d03d4fa83057",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 2708354785791682743,
-  "reason": "与市场无关"
- },
- {
-  "id": "bf1958db2d22dea2",
-  "ts": "2026-12-04T20:59:54+08:00",
-  "title": "波罗的海干散货运价指数上涨2.14%，至3298点",
-  "title_zh": "",
-  "body": "波罗的海干散货运价指数上涨2.14%，至3298点。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5d943539d8ee",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12876181960416765449,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "11475ed4401d63fb",
-  "ts": "2026-12-04T20:59:52+08:00",
-  "title": "伊朗总统：美以联合侵略挑战《联合国宪章》基本原则",
-  "title_zh": "伊朗总统：美以联合侵略挑战《联合国宪章》基本原则",
-  "body": "金十数据12月4日讯，据伊朗媒体报道，伊朗总统佩泽希齐扬在ECO峰会上表示：过去两年间，伊朗在开展谈判和外交努力的过程中，遭到了美国和以色列的联合军事侵略。这一侵犯了我国的国家主权和领土完整，挑战了《联合国宪章》的基本原则，包括第二条第四款。在这场侵略期间，伊朗最高领袖以及5000多名无辜平民丧生，其中包括妇女、儿童和学生。此外，伊朗基础设施也遭受了大范围破坏。",
-  "summary": "伊朗总统称美以联合侵略侵犯其主权，挑战联合国宪章原则，导致领袖和平民丧生。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "中东地缘政治紧张，可能影响能源市场及全球股市。",
-  "cluster_id": "d87044d81145",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1338844629386349178,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8b8f8737da494cbf",
-  "ts": "2026-12-04T20:59:48+08:00",
-  "title": "伊朗总统佩泽希齐扬表示，地缘政治竞争、单边主义以及将制裁作为武器，加之安全危机，已使得各方有必要重新思考集体合作",
-  "title_zh": "伊朗总统：地缘政治竞争需重新思考集体合作",
-  "body": "伊朗总统佩泽希齐扬表示，地缘政治竞争、单边主义以及将制裁作为武器，加之安全危机，已使得各方有必要重新思考集体合作。",
-  "summary": "伊朗总统表示地缘政治竞争、单边主义、制裁及安全危机促使重新思考集体合作。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayqiu2210282.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "国际局势影响全球金融市场，需关注相关地缘政治动态。",
-  "cluster_id": "c6a19bc9beec",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7291630836216896961,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e513df48f03f72dd",
-  "ts": "2026-12-04T20:59:26+08:00",
-  "title": "38家机构对美国11月非农新增人口的预测中，25家落在7.5万至10万人之间，光是10万这一档就有10家，摩根大通、花旗",
-  "title_zh": "",
-  "body": "和摩根士丹利都在其中。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236895?data_type=3",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7d11f6f14f62",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12635030789037097649,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "28b1a90c3e13ba02",
-  "ts": "2026-12-04T20:58:53+08:00",
-  "title": "知名对冲基金Coatue Management创始人菲利普·拉丰今年7月大幅削减股票持仓，将基金股票敞口压缩至此前的一半",
-  "title_zh": "知名对冲基金Coatue Management创始人菲利普·拉丰今年7月大幅削减股票持仓，将基金股票敞口压缩至此前的一半",
-  "body": "知名对冲基金Coatue Management创始人菲利普·拉丰今年7月大幅削减股票持仓，将基金股票敞口压缩至此前的一半。",
-  "summary": "Coatue Management创始人菲利普·拉丰7月大幅削减股票持仓，股票敞口减半。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayqim5174325.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "对冲基金减持可能影响市场情绪。",
-  "cluster_id": "c36dbf6789f4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1910253323529690305,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a90e5d40ef7cde8b",
-  "ts": "2026-12-04T20:58:41+08:00",
-  "title": "Coatue大幅减持股票转向现金，成功躲过科技股抛售冲击",
-  "title_zh": "Coatue大幅减持股票转向现金，成功躲过科技股抛售冲击",
-  "body": "金十数据12月4日讯，据外媒报道，知名对冲基金Coatue Management创始人菲利普·拉丰今年7月大幅削减股票持仓，将基金股票敞口压缩至此前的一半，以现金应对市场动荡。拉丰当时担忧金融体系杠杆水平过高、人工智能交易过度拥挤，以及少数大型科技股支撑整体市场的局面难以持续。尽管Coatue当月下跌8.3%，但此后在市场剧烈波动中表现出较强韧性。10月，多数对冲基金遭遇重挫之际，Coatue仍实现0.2%的正收益；11月进一步上涨5.1%，年内收益率达到18.7%。其中，人工智能公司Anthropic于11月18日上市后股价上涨，也为基金带来显著收益。",
-  "summary": "Coatue Management今年7月大幅削减股票持仓，转向现金，10月实现正收益，11月上涨5.1%，年内收益率达18.7%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "对冲基金策略可能影响市场对冲需求。",
-  "cluster_id": "3edc2a0c4136",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11763656930311004641,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
