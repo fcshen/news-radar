@@ -25,6 +25,81 @@
   "engine": "primary"
  },
  {
+  "id": "10841e52bd776a05",
+  "ts": "2026-12-12T06:39:03+08:00",
+  "title": "Netflix Is Said to Strike $3.5 Billion World Cup Deal as It Expands Live Sports",
+  "title_zh": "Netflix 签下 35 亿美元世界杯转播权，拓展直播体育业务",
+  "body": "The streaming giant has secured the rights to broadcast the 2030 and 2034 World Cups in the United States, besting Fox Sports.",
+  "summary": "Netflix 获得美国 2030 年和 2034 年世界杯转播权，击败 Fox Sports。",
+  "url": "https://www.nytimes.com/2026/12/11/business/netflix-fifa-world-cup-media-rights.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8ef6b0384207",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 2365675641629328023,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "29c7174ade00a4c2",
+  "ts": "2026-12-12T06:37:02+08:00",
+  "title": "法国国民议会否决对勒科尔尼政府的不信任动议",
+  "title_zh": "法国国民议会否决对勒科尔尼政府的不信任动议",
+  "body": "中新社巴黎12月11日电 (记者 李洋)法国国民议会(议会下院)当地时间11日否决对勒科尔尼政府的两项不信任动议。勒科尔尼政府得以继续履职。",
+  "summary": "法国国民议会否决对勒科尔尼政府的不信任动议。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747280.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "328ab81a5dcc",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 10466579819688041689,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "f1e3f0d546083772",
+  "ts": "2026-12-12T06:36:56+08:00",
+  "title": "刚果（金）埃博拉疫情持续近7个月 逾1.3万例确诊",
+  "title_zh": "刚果（金）埃博拉疫情持续近7个月 逾1.3万例确诊",
+  "body": "中新社约翰内斯堡12月11日电 据刚果(金)政府10日公布的数据，该国本轮埃博拉疫情累计确诊病例已达13037例，累计死亡6495例，病死率约为49.8%。",
+  "summary": "刚果（金）埃博拉疫情确诊超1.3万例，病死率约49.8%",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747279.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "非洲疫情可能影响相关疫苗和医药股",
+  "cluster_id": "ce55288afab2",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 18429330337620328971,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "35fe8dafe62ebbd7",
   "ts": "2026-12-12T06:34:52+08:00",
   "title": "英国10月经济增长停滞",
@@ -1186,17 +1261,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 65.2,
+  "score": 67.2,
   "level": "L1",
   "impact": "地缘政治紧张局势缓解可能对相关板块带来正面影响。",
   "cluster_id": "9f7d46ded8de",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 1846569255523928164,
-  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=3['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502899,83 +502975,6 @@
   "pushed": false,
   "sh": 1649975861544691787,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fbbca286a87d6135",
-  "ts": "2026-12-05T22:56:59+08:00",
-  "title": "Gaza floods increase health risks for tent families",
-  "title_zh": "加沙地带暴雨洪水增加帐篷家庭健康风险",
-  "body": "Heavy rain in Gaza this week has flooded crowded tent camps where some 1.4 million displaced Palestinians are living, submerging shelters and roads and soaking blankets and clothing. As families bailed water from their tents and struggled to stay warm, aid groups ramped up warnings about war-damaged infrastructure across the territory that could leave Palestinians more exposed to health hazards this winter than in any of the previous three since the war began. The most vulnerable, these groups...",
-  "summary": "加沙暴雨致帐篷营地被淹，约140万巴勒斯坦难民健康受威胁。",
-  "url": "https://www.scmp.com/news/world/middle-east/article/3376988/gaza-floods-increase-health-risks-tent-families",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fcc54022be78",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1257006429925134334,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a16b7e8802403c57",
-  "ts": "2026-12-05T22:55:55+08:00",
-  "title": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
-  "title_zh": "沙特主导联军宣布对胡塞武装展开“坚决的军事行动”",
-  "body": "沙特阿拉伯主导的多国联军发言人图尔基·马利基5日在社交媒体上说，联军已开始对也门胡塞武装“采取坚决的军事反击行动”。马利基说，此次军事行动旨在回应胡塞武装对沙特境内平民和民用设施发动的袭击。他随后又发文说，多国联军要求平民撤离也门石油公司位于首都萨那的一处关键设施所在区域。帖文同时公布地图标点。（新华社）",
-  "summary": "沙特主导联军对胡塞武装采取军事反击，要求平民撤离萨那关键设施。",
-  "url": "https://news.10jqka.com.cn/20261205/c682579641.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "中东地区局势紧张，可能影响能源市场。",
-  "cluster_id": "619e0c5ef356",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24",
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 13836035847151398121,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bdda8e77760e3bb5",
-  "ts": "2026-12-05T22:54:31+08:00",
-  "title": "Brazil Supreme Court weighs law that could reduce Jair Bolsonaro’s sentence",
-  "title_zh": "巴西最高法院考虑减刑法案",
-  "body": "The legislation could cut prison terms for those convicted in the January 2023 attacks on the government.",
-  "summary": "巴西最高法院考虑减刑2023年1月政府袭击案被告的刑罚。",
-  "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "35297e450ba2",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 2469877966814576931,
-  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
