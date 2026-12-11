@@ -185,16 +185,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "可能影响公司业绩及市场预期。",
   "cluster_id": "98158778e5fe",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2556263380892779116,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4327dcc068d06211",
+  "ts": "2026-12-11T13:04:56+08:00",
+  "title": "Can a government-backed telecoms company weaken Yemen’s Houthis?",
+  "title_zh": "也门政府与沙特合作成立电信公司挑战胡塞武装控制",
+  "body": "Yemen s government aims to challenge Houthi control of telecoms with a new $810m Saudi-backed company.",
+  "summary": "也门政府计划通过沙特支持的8.1亿美元新电信公司挑战胡塞武装对电信的控制。",
+  "url": "https://www.aljazeera.com/news/2026/12/11/can-a-government-backed-telecoms-company-weaken-yemens-houthis?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "54ccf93270b4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 18015402486404624,
+  "reason": "tier=55 ent=1['houthi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -220,6 +246,31 @@
   "pushed": false,
   "sh": 12278522477798368102,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "54c89bb7b54a2396",
+  "ts": "2026-12-11T13:04:08+08:00",
+  "title": "Jerusalem bakers struggle to keep traditional bread heritage alive",
+  "title_zh": "耶路撒冷面包师面临传统芝麻面包传承挑战",
+  "body": "Despite new UNESCO status for traditional sesame bread, many challenges remain for ka ak al-Quds bakers.",
+  "summary": "耶路撒冷传统芝麻面包获得联合国教科文组织新地位，但面包师面临挑战。",
+  "url": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bba4092731d4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1870036127637612601,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2ceda299fe949212",
@@ -368,6 +419,31 @@
   "pushed": false,
   "sh": 1193889619329964720,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "abd9b82e8b224818",
+  "ts": "2026-12-11T13:02:53+08:00",
+  "title": "Sudanese find refuge in Chad again as war upturns West Darfur",
+  "title_zh": "苏丹难民再次在乍得寻求庇护 西达尔富尔战事升级",
+  "body": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
+  "summary": "西达尔富尔战事升级，苏丹难民在乍得寻求庇护。",
+  "url": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9814a77395d9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14668692858928377526,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -670,6 +746,31 @@
   "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "057af1421fb50103",
+  "ts": "2026-12-11T12:59:58+08:00",
+  "title": "Can Eisenkot match Netanyahu’s closeness to Trump?",
+  "title_zh": "艾森科特能否与内塔尼亚胡比肩特朗普亲密？",
+  "body": "Al Jazeera’s Alan Fisher explains what Gadi Eisenkot’s leadership could mean for US-Israel ties.",
+  "summary": "Al Jazeera分析Gadi Eisenkot的领导对美国-以色列关系的影响。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/can-eisenkot-match-netanyahus-closeness-to?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f852adf224c0",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3154141159142377729,
+  "reason": "tier=55 ent=2['trump', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4a8da58d5b4f4627",
@@ -6655,16 +6756,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 51.0,
+  "score": 53.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "c5c7069fca3f",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 15844915808416878453,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -11442,17 +11544,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "9360ed564d1b",
   "sources": [
    "Al Jazeera",
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 255685004850662461,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502886,105 +502989,5 @@
   "pushed": false,
   "sh": 11623334276223304969,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "c08bb8c7ad2dda8f",
-  "ts": "2026-12-04T17:20:26+08:00",
-  "title": "惠誉将阿曼评级展望调整为正面，确认“BBB-”评级",
-  "title_zh": "",
-  "body": "惠誉将阿曼评级展望调整为正面，确认“BBB-”评级。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9753326.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "788abf794a53",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 450291995100991537,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "5a1ce0543151c518",
-  "ts": "2026-12-04T17:20:15+08:00",
-  "title": "证监会：控股股东、实际控制人或者相关决策人员向关系密切人员透露形成内幕信息初步意向的时间，或者根据该初步意向进行相关交易",
-  "title_zh": "证监会：控股股东等透露内幕信息意向时间",
-  "body": "证监会就《证券市场内幕交易案件行政处罚实施规则（征求意见稿）》公开征求意见。应当认定为内幕信息的形成时间。影响内幕信息形成的动议、筹划、决策或者执行人员，其动议、筹划、决策或者执行初始时间，应当认定为内幕信息的形成时间。控股股东、实际控制人或者相关决策人员向关系密切人员透露形成内幕信息初步意向的时间，或者根据该初步意向进行相关交易的时间，应当视为动议的初始时间。",
-  "summary": "证监会明确内幕信息形成时间，包括透露意向及交易时间。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9753165.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "可能加强内幕交易监管，影响相关交易行为。",
-  "cluster_id": "2b0a7a55f854",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5667447057165724484,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "70beae41bb4bf3e6",
-  "ts": "2026-12-04T17:20:14+08:00",
-  "title": "OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports",
-  "title_zh": "OpenAI 第四季度收入未达目标，WSJ 报道",
-  "body": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-  "summary": "OpenAI 第四季度收入未达内部目标，可能影响其2027年IPO。",
-  "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 65.0,
-  "level": "L1",
-  "impact": "可能影响科技股及人工智能相关ETF表现。",
-  "cluster_id": "cb10655b33e3",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 13870584414172294223,
-  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "9e7533160c49b935",
-  "ts": "2026-12-04T17:20:10+08:00",
-  "title": "万得凯(301309)：万得凯：关于现金收购江苏曾瑞智控科技有限公司51%股权进展暨完成工商变更登记的公告",
-  "title_zh": "万得凯(301309)：万得凯：关于现金收购江苏曾瑞智控科技有限公司51%股权进展暨完成工商变更登记的公告",
-  "body": "万得凯(301309)：万得凯：关于现金收购江苏曾瑞智控科技有限公司51%股权进展暨完成工商变更登记的公告",
-  "summary": "万得凯完成对江苏曾瑞智控科技51%股权现金收购，完成工商变更登记。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-04/3e408ae8-8462-4f67-a4ae-dae6198ed21c.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 62.6,
-  "level": "L1",
-  "impact": "可能影响万得凯股价及行业板块表现。",
-  "cluster_id": "c2dacb020b74",
-  "sources": [
-   "深交所公告",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4381301535094371686,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
