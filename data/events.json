@@ -1,5 +1,103 @@
 [
  {
+  "id": "1c34cdfedb434cd5",
+  "ts": "2026-12-11T09:24:09+08:00",
+  "title": "特朗普：分裂的政府往往运转得很好",
+  "title_zh": "",
+  "body": "特朗普：分裂的政府往往运转得很好。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3397805.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0dbc222cdc93",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2481065223668041810,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "c46dcc0331474fa6",
+  "ts": "2026-12-11T09:23:56+08:00",
+  "title": "特朗普在白宫国会舞会上发表讲话",
+  "title_zh": "",
+  "body": "特朗普在白宫国会舞会上发表讲话。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctkts6001415.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7178d554e0ad",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9742757197490278740,
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "dae1fedd70aaf278",
+  "ts": "2026-12-11T09:23:41+08:00",
+  "title": "特朗普：我们很有可能与民主党人合作",
+  "title_zh": "",
+  "body": "特朗普：我们很有可能与民主党人合作。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktv5016158.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d1a31620dd73",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9437087040972058122,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "722ba0ca741822e3",
+  "ts": "2026-12-11T09:23:24+08:00",
+  "title": "大普微：公司PCIe 6.0主控芯片及企业级SSD产品研发迭代稳步推进",
+  "title_zh": "大普微：公司PCIe 6.0主控芯片及企业级SSD产品研发迭代稳步推进",
+  "body": "大普微在互动平台表示，公司PCIe 6.0主控芯片及企业级SSD产品的研发迭代目前按计划稳步推进。近年国际局势变化是全球半导体产业共同面临的持续外部环境挑战，公司始终坚守合规运营底线，持续强化供应链韧性与全球化布局，积极应对以平抑相应影响，保持顺利的国内外业务合作和产品演进迭代。（人民财讯）",
+  "summary": "大普微PCIe 6.0主控芯片及企业级SSD研发按计划推进，坚守合规运营。",
+  "url": "https://news.10jqka.com.cn/20261211/c682775606.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "半导体行业动态或影响相关公司股价。",
+  "cluster_id": "777c6e85680a",
+  "sources": [
+   "同花顺7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14293048144543944167,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "76283ac9da1925e1",
   "ts": "2026-12-11T09:22:10+08:00",
   "title": "Anthropic首席执行官称黄仁勋和扎克伯格等传统科技领袖并不真正理解AI风险",
@@ -61,16 +159,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 79.2,
+  "score": 81.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "385696a3ccfe",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 13502839418139737207,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=2 burst=5",
   "tries": 1
  },
  {
@@ -175,6 +274,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "c390a529cc6436a2",
+  "ts": "2026-12-11T09:19:48+08:00",
+  "title": "Israel’s new PM Eisenkot holds first cabinet meeting",
+  "title_zh": "以色列新总理Eisenkot主持首次内阁会议",
+  "body": "Prime Minister Gadi Eisenkot opened Israel’s 38th government’s first cabinet meeting, pledging service to all Israelis.",
+  "summary": "以色列总理Gadi Eisenkot主持38届政府首次内阁会议，承诺服务所有以色列人。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_israeli-pm-eisenkot-holds-first-cabinet-meeting-101226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5c5c1b0672f8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3964786733876095241,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "eb54ab5f94985f93",
   "ts": "2026-12-11T09:19:35+08:00",
   "title": "中金财富期货：在高利率环境下，黄金出现强趋势的难度较大",
@@ -236,16 +360,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "新能源项目中标可能影响相关设备供应商股价。",
   "cluster_id": "79c2344a3f4d",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9439086147779744476,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -261,16 +386,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "亨通光电产业链拓展，关注相关业务板块表现。",
   "cluster_id": "f3b6fefd6419",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 371291591592473804,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502821,130 +502947,6 @@
   "pushed": false,
   "sh": 9817769886007575212,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fcc2d1a8d4a76d36",
-  "ts": "2026-12-04T15:38:46+08:00",
-  "title": "伊朗副总统法律事务助理马吉德：敌人通过经济封锁和扰乱商品与能源供应通道，企图制造经济崩溃、让民众陷入绝望",
-  "title_zh": "伊朗副总统法律事务助理马吉德：敌人通过经济封锁和扰乱商品与能源供应通道，企图制造经济崩溃、让民众陷入绝望",
-  "body": "尽管面临重重压力，依靠投资者、工人、司机、医生、护士和尽职人员的努力，国家经济与服务仍在运转，商店货架上的物资并未短缺。",
-  "summary": "伊朗官员称敌对势力企图通过经济封锁制造经济崩溃。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "可能影响中东地区能源供应，需关注相关能源类ETF表现。",
-  "cluster_id": "b4ae91f7cae1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12752032766878653714,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a6e9f9f1030304e8",
-  "ts": "2026-12-04T15:38:30+08:00",
-  "title": "周五日经225指数日内振幅创近一个月新高",
-  "title_zh": "",
-  "body": "金十数据12月4日讯，日经225指数七个交易日来首次收跌，早盘一度上涨逾500点，盘中时隔约一个月再次突破62000点这一重要关口。在有关美国OpenAI营收未达内部目标的报道引发投资者获利了结后，日经225指数最低下探至59748.54点，当天指数盘中高低点之差达到2409.30点，为11月6日（3628.54点）以来近一个月最大。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0aa40ed4676f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14669142648661032961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "6665bc91219cf568",
-  "ts": "2026-12-04T15:38:14+08:00",
-  "title": "12月3日至5日，AIE全球智能制造与电子产品博览会在珠海、澳门同期举行",
-  "title_zh": "",
-  "body": "智平方创始人、CEO郭彦东会上演讲时表示，在机器人规模化量产方面，已经启动3万台以上产能产线的建设。公司已跟超过1/3的APEC经济体展开了商业合作，包括韩国、新加坡、马来西亚、越南、澳大利亚等一系列经济体。会议期间，智平方推出新一代具身大模型AlphaBrain 2.0。（界面）",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3210520",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8fb0e844b2ad",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 16177160516969022030,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "4378b8515ea0bd3a",
-  "ts": "2026-12-04T15:38:12+08:00",
-  "title": "麦格理预计2027年石油市场将供应过剩 布伦特均价料在每桶78美元",
-  "title_zh": "麦格理预计2027年石油市场将供应过剩 布伦特均价料在每桶78美元",
-  "body": "麦格理集团表示，2027年石油市场将出现“显著过剩”局面，这将推低油价。此前，已有许多预测机构指出油市将出现供应过剩。商品交易策略主管Peter Taylor等分析师在报告中表示，尽管伊朗与美国冲突持续，但由于中东原油供应回升，明年原油供应量可能比需求量高出约300万桶/日。布伦特均价可能为每桶78美元，低于此前预测的每桶82美元。分析师写道，即使冲突持续处于既非战争也非和平的状态，石油市场2027年仍可恢复正常，甚至达到过剩状态，“市场可能将恢复到一个显著的供应过剩局面。”11月原油价格下跌，尽管德黑兰加大了对霍尔木兹海峡船只的袭击力度，但特朗普政府在中期选举后未重新升级对伊朗的打击。国际能源署(IEA)、高盛集团和摩根大通等众多机构预计，2027年原油供应将过剩。麦格理分析师表示，“尽管霍尔木兹海峡现状（美国封锁伊朗，美军协助船只通行）的长期可持续性可能存在一些疑问，但我们认为双方都没有短期升级局势的理由。当然，我们不能排除局势升级的可能性。”",
-  "summary": "麦格理预计2027年石油市场供应过剩，布伦特均价或降至78美元/桶。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctk9622202.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.9,
-  "level": "L1",
-  "impact": "石油价格下跌可能影响能源股表现。",
-  "cluster_id": "b91c0391f2bf",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3864630405720499872,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a0ad0ce6d0e91f6d",
-  "ts": "2026-12-04T15:38:12+08:00",
-  "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
-  "title_zh": "英国考虑限制风力发电交易以降低电网成本",
-  "body": "Britain’s energy regulator is considering new rules to prevent Scottish wind farms from selling power into the wholesale market when the grid is expected to be too congested to carry the electricity, in a bid to cut billions of pounds in balancing costs.",
-  "summary": "英国能源监管机构考虑限制苏格兰风力发电场在电网拥堵时向批发市场出售电力。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "90f6d65e896a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 8274663951085639728,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
