@@ -37,16 +37,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "人工智能企业投资或影响相关ETF表现。",
   "cluster_id": "aa1013657114",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4598831121792675382,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "b21a9326b4647b96",
+  "ts": "2026-12-12T07:36:44+08:00",
+  "title": "阿根廷一男子携带电锯参加总统活动被捕",
+  "title_zh": "阿根廷一男子携带电锯参加总统活动被捕",
+  "body": "【阿根廷一男子携带电锯参加总统活动被捕】11日，阿根廷一男子携带电锯参加阿总统米莱在布宜诺斯艾利斯省马德普拉塔市的一场活动时被警方逮捕。当日，米莱在马德普拉塔出席一个职业技能培训中心的揭幕仪式。一名50岁左右的男子携带电锯抵达活动现场附近，并与示威者发生冲突。",
+  "summary": "阿根廷男子携带电锯参加总统活动被捕，与示威者发生冲突。",
+  "url": "https://finance.eastmoney.com/a/202612123953967136.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aa3128b5521d",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13140931964871033363,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -123,6 +149,31 @@
   "pushed": false,
   "sh": 9225294358669514585,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "93228c6dcfee6d77",
+  "ts": "2026-12-12T07:32:06+08:00",
+  "title": "US stocks end mostly higher and bonds gain as oil drops",
+  "title_zh": "美股收盘涨跌互现 债券上涨 油价下跌",
+  "body": "",
+  "summary": "美国股市收盘涨跌不一，债券价格上涨，油价下跌。",
+  "url": "https://www.channelnewsasia.com/business/us-stocks-end-mostly-higher-and-bonds-gain-oil-drops-6709266",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "可能提振风险偏好，对能源相关ETF和期货价格产生影响。",
+  "cluster_id": "d9bf92cb6499",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 18335212028832541875,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502930,56 +502981,6 @@
   "pushed": false,
   "sh": 12794805775243183975,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b1ad1519596bc6c8",
-  "ts": "2026-12-06T00:14:47+08:00",
-  "title": "黎巴嫩：真主党支持者在贝鲁特投掷炸弹，造成安全部队人员受伤",
-  "title_zh": "",
-  "body": "黎巴嫩：真主党支持者在贝鲁特投掷炸弹，造成安全部队人员受伤。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccxc8115330.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0b53946c340e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4084926518530935522,
-  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c005599b3ccc2ad4",
-  "ts": "2026-12-06T00:14:10+08:00",
-  "title": "也门胡塞武装称萨那一燃料储存设施遭空袭",
-  "title_zh": "也门胡塞武装称萨那一燃料储存设施遭空袭",
-  "body": "也门胡塞武装5日说，沙特阿拉伯对也门首都萨那一燃料储存设施发动了空袭。当日早些时候，沙特主导的多国联军曾发布针对该设施所处区域的撤离警告。（央视新闻）",
-  "summary": "也门胡塞武装称沙特空袭萨那燃料储存设施，多国联军曾发布撤离警告。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcccxc8115037.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "中东地区地缘政治紧张可能影响能源市场。",
-  "cluster_id": "7adaa23ddf9a",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 36428286359572832,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
