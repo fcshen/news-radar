@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "国际政治局势影响全球市场情绪。",
   "cluster_id": "53775f944615",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7654524687073412354,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -373,6 +374,31 @@
   "reason": "tier=55 ent=2['伊朗', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
+  "id": "7414a5efe41daf2b",
+  "ts": "2026-12-11T22:04:13+08:00",
+  "title": "梁杰财遇袭案：13岁被告被拘留后首次发声 “我很抱歉”",
+  "title_zh": "梁杰财遇袭案：13岁被告被拘留后首次发声 “我很抱歉”",
+  "body": "【梁杰财遇袭案：13岁被告被拘留后首次发声，“我很抱歉”】12月11日消息，涉嫌参与殴打致死纽约中国籍厨师梁杰财的13岁少年克里斯托弗·罗德里格斯（Christopher Rodriguez）从少年拘留中心致电一名女性友人时表示：“我很抱歉，我知道自己做错了。”",
+  "summary": "涉嫌殴打致死梁杰财的13岁少年首次发声道歉。",
+  "url": "https://finance.eastmoney.com/a/202612113953856320.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0d9a2bf9a928",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10126873812292571261,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c85449ca6036c7e4",
   "ts": "2026-12-11T22:03:39+08:00",
   "title": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
@@ -519,6 +545,31 @@
   "pushed": false,
   "sh": 6489216344390732235,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cb54acbe8edee9fa",
+  "ts": "2026-12-11T22:01:50+08:00",
+  "title": "Jim Cramer's top 10 things to watch in the stock market Friday",
+  "title_zh": "Jim Cramer周五股市十大关注事项",
+  "body": "Futures mixed this morning after the S P 500 and Nasdaq each sank more than 3% yesterday.",
+  "summary": "美股期货开盘涨跌互现，标普500和纳指昨日均下跌超3%。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能影响投资者情绪，需关注相关市场动态。",
+  "cluster_id": "0b6254db1c5f",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10557955540908395251,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503106,58 +503157,5 @@
   "sh": 3036553872129335712,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "5ac4a5857facc8a0",
-  "ts": "2026-12-05T08:03:34+08:00",
-  "title": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
-  "title_zh": "巴菲特：投资大银行、家具店等一切的投资者",
-  "body": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, and why his core principles still apply in a world of AI and rapid technological change. Irv Blumkin of Nebraska Furniture Mart shares the story of a 43-year partnership that started with a handshake and a one-and-a-half page contract. (Source: Bloomberg)",
-  "summary": "巴菲特2011年投资美国银行5亿美元，与内布拉斯加州家具城创始人43年合作故事。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 59.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "a94310f18895",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 13507874383308285691,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "865d8dea5d8e5e0d",
-  "ts": "2026-12-05T08:02:16+08:00",
-  "title": "美国前总统国家安全事务助理博尔顿获刑6个月",
-  "title_zh": "",
-  "body": "曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿4日被判处6个月监禁，罪名是非法留存国防信息。(新华社)",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261205/c682574565.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5be2e76ce915",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4520718525660235211,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=4"
  }
 ]
