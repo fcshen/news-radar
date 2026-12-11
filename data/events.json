@@ -326,6 +326,31 @@
   "engine": "primary"
  },
  {
+  "id": "019b5e6de43edd3d",
+  "ts": "2026-12-12T01:28:49+08:00",
+  "title": "Pentagon blocked by US appeals court from punishing Senator Mark Kelly",
+  "title_zh": "美国上诉法院阻止五角大楼惩罚参议员马克·凯利",
+  "body": "The ruling reinforces free-speech protections for retired US military personnel who criticise government policy.",
+  "summary": "美国上诉法院禁止五角大楼惩罚批评政府政策的退役美军人员。",
+  "url": "https://www.aljazeera.com/news/2026/12/11/pentagon-blocked-by-us-appeals-court-from-punishing-senator-mark-kelly?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6ba578587d03",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 17222335747941175766,
+  "reason": "tier=55 ent=1['nato'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "9cdbf86949061ec7",
   "ts": "2026-12-12T01:27:01+08:00",
   "title": "Netflix wins FIFA World Cup rights for 2030 and 2034",
@@ -10744,17 +10769,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "cdb7b991ed50",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13084331297275249485,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=4 burst=5"
  },
  {
   "id": "8aa0e0c989ded78f",
@@ -503023,29 +503049,5 @@
   "pushed": false,
   "sh": 9625383356158947746,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=8 burst=1"
- },
- {
-  "id": "e4d5d5391ed4186e",
-  "ts": "2026-12-05T15:33:36+08:00",
-  "title": "鸿海：预计整体业绩将与当前市场预期基本一致",
-  "title_zh": "",
-  "body": "鸿海：预计整体业绩将与当前市场预期基本一致。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahth8364894.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4cc2c3aca02a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 266314719952067874,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
  }
 ]
