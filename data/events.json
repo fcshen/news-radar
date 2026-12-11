@@ -1,5 +1,32 @@
 [
  {
+  "id": "b61c0a6f8174288c",
+  "ts": "2026-12-12T02:28:01+08:00",
+  "title": "欧盟成员国代表就第22轮对俄制裁方案达成一致",
+  "title_zh": "欧盟成员国就第22轮对俄制裁方案达成一致",
+  "body": "当地时间12月11日，欧盟轮值主席国爱尔兰方面表示，欧盟成员国代表已就第22轮对俄罗斯制裁方案达成一致，同时同意将现有对俄行业性制裁措施延长36个月。根据欧盟委员会此前提出的方案，新一轮制裁涉及俄罗斯能源、银行等领域，同时拟进一步收紧对俄罗斯公民的签证限制，并限制俄罗斯运动员以国家名义参加在欧盟境内举行的体育赛事。欧盟委员会于11月23日提出第22轮对俄制裁方案，预计欧盟各国外长将于12月14日正式批准该方案。（央视新闻）",
+  "summary": "欧盟成员国就第22轮对俄制裁方案达成一致，涉及能源、银行等领域，并延长现有制裁措施36个月。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 81.2,
+  "level": "L2",
+  "impact": "可能影响能源类股票及期货价格。",
+  "cluster_id": "c7ef51d5bf7c",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 11822162431000189747,
+  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "4a1208b351649897",
   "ts": "2026-12-12T02:27:02+08:00",
   "title": "美国能源部长赖特：美国在会见石油交易商时要求增加船只",
@@ -145,6 +172,56 @@
   "pushed": false,
   "sh": 3273355179779715901,
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6f3eed7728362b6b",
+  "ts": "2026-12-12T02:21:54+08:00",
+  "title": "Ryanair says third-party data breach affected about 500,000 customers' personal data",
+  "title_zh": "瑞安航空：第三方数据泄露影响约50万客户数据",
+  "body": "",
+  "summary": "瑞安航空表示，第三方数据泄露涉及约50万客户个人信息。",
+  "url": "https://www.channelnewsasia.com/business/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-data-6711231",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "航空业数据安全事件可能影响相关股票表现。",
+  "cluster_id": "5fad3c551487",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 14983250819637180587,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c048ee2b64571d27",
+  "ts": "2026-12-12T02:20:47+08:00",
+  "title": "Executive Dialogue: Financing China’s Transition",
+  "title_zh": "高管对话：融资中国能源转型",
+  "body": "China’s energy transition is becoming increasingly global, strengthening the links between its domestic economy and international capital markets. Growing demand for clean technology, competition in artificial intelligence and changes in global energy systems are driving Chinese clean energy companies and traditional industries to expand overseas. As these companies enter new markets, they face geopolitical, legal and regulatory challenges, alongside stringent international sustainability standards. In this executive dialogue, leaders discuss how international financial institutions can connect domestic and global capital markets, provide dedicated transition finance and build partnerships to manage compliance risks, support technological innovation and accelerate the global energy transition. This interview was conducted at the BNEF Summit Shanghai on December 1, 2026. (Source: Bloomberg)",
+  "summary": "中国清洁能源公司拓展海外市场，面临国际标准挑战。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-11/executive-dialogue-financing-china-s-transition-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "清洁能源板块可能受益，关注相关企业国际化进程。",
+  "cluster_id": "918c4665c99d",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 167849117224063306,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502960,82 +503037,5 @@
   "sh": 5164681580191539611,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "f6adf1d1a5c00692",
-  "ts": "2026-12-05T16:30:09+08:00",
-  "title": "How US and China tech sell-offs are different and the same",
-  "title_zh": "中美科技股抛售：异同点",
-  "body": "Is China’s stock market a guide for what US equity investors can expect from the artificial intelligence trade? After a run of blockbuster returns, investors everywhere are growing increasingly nervous about the pace of AI-related investment. A sudden correction in US technology stocks early last month only highlighted these concerns, with valuations and earnings now under heavy scrutiny. China’s AI stocks, meanwhile, have been falling for months. The Shanghai Stock Exchange’s Star 50 index,...",
-  "summary": "美国科技股月初突然回调，中国AI股已跌数月。",
-  "url": "https://www.scmp.com/opinion/china-opinion/article/3376624/how-us-and-china-tech-sell-offs-are-different-and-same",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "投资者需关注中美科技股波动对相关ETF和期货的影响。",
-  "cluster_id": "f29f56723da3",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 10037735422847184250,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c557606b5bf5e0df",
-  "ts": "2026-12-05T16:29:03+08:00",
-  "title": "Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say",
-  "title_zh": "巴基斯坦矿业项目遭袭击，多人被劫持",
-  "body": "Authorities in Balochistan province said four civilians and one security official were killed and more than 950 people, including foreign nationals, had been brought to safety. Around two dozen people were still being held.",
-  "summary": "巴基斯坦矿业项目遭武装分子袭击，4人死亡，950余人被安全转移。",
-  "url": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "78202025b920",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 16694259356891226056,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1005db33427836fe",
-  "ts": "2026-12-05T16:27:40+08:00",
-  "title": "英国海上贸易行动办公室：收到阿联酋富查伊拉以东18海里处发生袭击的报告",
-  "title_zh": "",
-  "body": "英国海上贸易行动办公室：收到阿联酋富查伊拉以东18海里处发生袭击的报告。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanyp4656051.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6fdae7736314",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 15394221799858794951,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=6 burst=1"
  }
 ]
