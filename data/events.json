@@ -1,5 +1,30 @@
 [
  {
+  "id": "9b992fa956127c4b",
+  "ts": "2026-12-12T06:29:18+08:00",
+  "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+  "title_zh": "特朗普与黄仁勋回归NVIDIA引发关注",
+  "body": "Nvidia’s delayed quarterly filing has renewed scrutiny of President Donald Trump’s role in Jensen Huang’s return as CEO.",
+  "summary": "NVIDIA季度报告延迟，特朗普在黄仁勋回归CEO中的作用受到更多审视。",
+  "url": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "NVIDIA股价波动可能影响相关ETF和期货交易。",
+  "cluster_id": "fd7305ffaf58",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 5153775405370220077,
+  "reason": "tier=80 ent=2['nvidia', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2fe75f36788ae686",
   "ts": "2026-12-12T06:26:12+08:00",
   "title": "乌克兰总统泽连斯基：仅过去一天，俄罗斯向乌克兰发射了28枚弹道导弹和30多枚巡航导弹",
@@ -502939,30 +502964,5 @@
   "pushed": false,
   "sh": 16429442627896350747,
   "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "25f2f57baee281f2",
-  "ts": "2026-12-05T22:37:22+08:00",
-  "title": "Hong Kong to expand initiatives to attract international students, talent to city",
-  "title_zh": "香港扩大吸引国际学生和人才计划",
-  "body": "Hong Kong will step up the scale and reach of its initiatives to attract international students and talent, while harnessing its growing global alumni network to promote the city as a destination for study and research, the education minister has said. Secretary for Education Christine Choi Yuk-lin said on Saturday that Hong Kong offered a rare concentration of academic strength, backed by national support and the city’s connectivity with the world. “We remain the only city in the world with...",
-  "summary": "香港教育局长表示，将扩大吸引国际学生和人才计划，利用全球校友网络推广香港为学习和研究目的地。",
-  "url": "https://www.scmp.com/news/hong-kong/education/article/3376987/hong-kong-expand-initiatives-attract-international-students-talent-city",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d7188ca46270",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 78516141524683061,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
