@@ -1,5 +1,55 @@
 [
  {
+  "id": "e3074acd5b78112d",
+  "ts": "2026-12-11T13:55:17+08:00",
+  "title": "Hong Kong plants a ‘seed’ in global chip race with first pilot production lines",
+  "title_zh": "香港半导体研究院启动首条试点生产线",
+  "body": "Hong Kong’s semiconductor research institute has launched its first pilot production lines, with the chief executive pledging to harness the city’s scientific strengths to support national tech ambitions amid the global race for chip supremacy. Speaking at the launch ceremony on Friday, city leader John Lee Ka-chiu said the lines at the Microelectronics Research and Development Institute (MRDI) would also nurture a new generation of innovation and technology (I T) professionals. “Competition in...",
+  "summary": "香港半导体研究院推出首条试点生产线，旨在支持国家科技发展。",
+  "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377699/hong-kong-plants-seed-global-chip-race-first-pilot-production-lines",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.0,
+  "level": "L0",
+  "impact": "半导体行业相关ETF可能受益",
+  "cluster_id": "9d99cba70a97",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9873219866630106281,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a6e2fdef2af4d8c2",
+  "ts": "2026-12-11T13:54:23+08:00",
+  "title": "Standard Chartered says Bank of England to raise interest rates next week",
+  "title_zh": "渣打：英国央行下周将加息",
+  "body": "",
+  "summary": "渣打银行预测英国央行下周将提高利率。",
+  "url": "https://www.investing.com/news/economy-news/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week-5081076",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.4,
+  "level": "L1",
+  "impact": "可能影响英镑及英国相关资产表现。",
+  "cluster_id": "cf726eb80e38",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 39020612397566000,
+  "reason": "tier=55 ent=1['bank of england'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "edc5cce68a143c4d",
   "ts": "2026-12-11T13:54:07+08:00",
   "title": "成都华微：已形成五百万门到亿门级FPGA谱系化产品",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "芯片行业相关ETF或个股可能受关注。",
   "cluster_id": "4f56e1e6e15d",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 361062362048993180,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -225,6 +276,55 @@
   "engine": "primary"
  },
  {
+  "id": "0605d8b7e01e7f58",
+  "ts": "2026-12-11T13:51:36+08:00",
+  "title": "Nvidia shares test post-Huang departure lows as AI fears mount",
+  "title_zh": "英伟达股价测试黄仁勋离职后低点，AI担忧加剧",
+  "body": "",
+  "summary": "英伟达股价受黄仁勋离职影响，触及近期低点，市场对AI担忧升温。",
+  "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-test-posthuang-departure-lows-as-ai-fears-mount-5081075",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "AI概念股可能承压",
+  "cluster_id": "d6ac34b98fbc",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5270165780414461038,
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1f1c6a27695fe372",
+  "ts": "2026-12-11T13:50:44+08:00",
+  "title": "布伦特原油期货跌幅扩大至3%",
+  "title_zh": "",
+  "body": "【布伦特原油期货跌幅扩大至3%】WTI原油期货价格跌3.14%，报79.338美元/桶；布伦特原油期货价格跌3.04%，报87.436美元/桶。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612113953373647.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "921e6c1d16ff",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14290700873310724205,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "5275d429a3fa79eb",
   "ts": "2026-12-11T13:50:23+08:00",
   "title": "正泰电器等成立绿电新能源公司 注册资本2亿元",
@@ -276,6 +376,31 @@
   "pushed": false,
   "sh": 7704251389171802697,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
+ },
+ {
+  "id": "f9ccfb6351acbdcc",
+  "ts": "2026-12-11T13:49:49+08:00",
+  "title": "Why is Taiwan Weighted index crashing today?",
+  "title_zh": "台湾加权指数今日暴跌原因",
+  "body": "",
+  "summary": "台湾加权指数今日大幅下跌，原因尚不明确。",
+  "url": "https://www.investing.com/news/stock-market-news/why-is-taiwan-weighted-index-crashing-today-93CH-5081071",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "可能影响投资者对台湾股市的信心，需关注后续消息。",
+  "cluster_id": "d4a8e4968a1b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4879471695092517602,
+  "reason": "tier=55 ent=1['taiwan'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "deb7f1998146c914",
@@ -404,6 +529,31 @@
   "engine": "primary"
  },
  {
+  "id": "aff71f3074c0867b",
+  "ts": "2026-12-11T13:46:25+08:00",
+  "title": "Roblox legal chief sells $263,261 in class A common stock",
+  "title_zh": "Roblox法务负责人出售26.3万美元A类普通股",
+  "body": "",
+  "summary": "Roblox法务负责人出售26.3万美元A类普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/roblox-legal-chief-sells-263261-in-class-a-common-stock-93CH-5081069",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "64ecf90d2564",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9417581496580746792,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3a1b8448394ec264",
   "ts": "2026-12-11T13:46:10+08:00",
   "title": "复星医药与宝济药业达成KJ103中国独家商业化合作",
@@ -428,6 +578,31 @@
   "pushed": false,
   "sh": 149263354944351808,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7deda0f443ae10bb",
+  "ts": "2026-12-11T13:45:52+08:00",
+  "title": "Solus Alternative Asset Management sells $325,297 in Bristow Group",
+  "title_zh": "索罗斯资产管理出售Bristow Group股票",
+  "body": "",
+  "summary": "索罗斯资产管理出售Bristow Group价值325.29万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/solus-alternative-asset-management-sells-325297-in-bristow-group-93CH-5081067",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9eff9bf2573f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10457072821466517217,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -7353,16 +7528,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "af100c095ed4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12268159019154684906,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "79dfa1662ea0a710",
@@ -10856,16 +11032,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
+  "score": 50.0,
+  "level": "L1",
   "impact": "可能影响市场情绪，需关注相关板块表现。",
   "cluster_id": "51f7fb4914fc",
   "sources": [
-   "Nikkei Asia"
+   "Nikkei Asia",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 5233821034643475824,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502835,178 +503012,5 @@
   "pushed": false,
   "sh": 7586710535957479020,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "31253384f1cf0947",
-  "ts": "2026-12-04T17:40:09+08:00",
-  "title": "三环集团(300408)：三环集团：H股公告-翌日披露报表",
-  "title_zh": "",
-  "body": "三环集团(300408)：三环集团：H股公告-翌日披露报表",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-04/4fe55c77-a7a8-4a39-bb0a-32ab6384dff3.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "97f3a4cb1256",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 1676908615589436888,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "37ab1a669d36b2dc",
-  "ts": "2026-12-04T17:39:53+08:00",
-  "title": "尽管美伊依然寸步不让，霍尔木兹海峡的袭击阴云也未散去，但大宗商品巨头已经开始为“原油过剩”定价……点击查看...",
-  "title_zh": "尽管美伊依然寸步不让，霍尔木兹海峡袭击阴云未散，大宗商品巨头开始为“原油过剩”定价……点击查看...",
-  "body": "尽管美伊依然寸步不让，霍尔木兹海峡的袭击阴云也未散去，但大宗商品巨头已经开始为“原油过剩”定价……点击查看...",
-  "summary": "美伊紧张局势持续，霍尔木兹海峡袭击事件未平息，大宗商品巨头对原油过剩进行定价。",
-  "url": "https://xnews.jin10.com/details/236899",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "原油价格波动可能影响能源相关ETF和期货，需关注市场情绪变化。",
-  "cluster_id": "5f5954ec6037",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16286989103971238112,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=14 sev=8 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ea2452885b59f2f7",
-  "ts": "2026-12-04T17:39:36+08:00",
-  "title": "欧洲斯托克600指数收复早前跌幅，目前持平",
-  "title_zh": "",
-  "body": "欧洲斯托克600指数收复早前跌幅，目前持平。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ce404e2a1e55",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11507198053039430120,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "926d5cf8c8464512",
-  "ts": "2026-12-04T17:39:28+08:00",
-  "title": "锐科激光：董事邓先琨、高管邓中辉增持计划实施完成，合计增持2.41万股",
-  "title_zh": "锐科激光：董事邓先琨、高管邓中辉增持计划实施完成，合计增持2.41万股",
-  "body": "锐科激光公告，公司于近日收到董事、总经理、董事会秘书邓先琨先生，总法律顾问邓中辉先生分别出具的《关于增持股份计划实施完成的告知函》。截至本公告披露日，邓先琨先生、邓中辉先生已全部完成本次增持计划：邓先琨增持12800股，占公司总股本比例0.0023%，增持金额40.04万元；邓中辉增持11300股，占公司总股本比例0.0020%，增持金额40.16万元；合计增持24100股，占公司总股本比例0.0043%，增持金额80.19万元，均达到增持金额下限。此前公司董事长陈星星先生增持计划已于2026年10月19日实施完毕。",
-  "summary": "锐科激光董事及高管完成增持计划，增持2.41万股。",
-  "url": "https://news.10jqka.com.cn/20261204/c682563170.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "公司高管增持，可能提振市场信心。",
-  "cluster_id": "5120f2687dba",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4723428307660746854,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f60dda9ef536c3a7",
-  "ts": "2026-12-04T17:39:28+08:00",
-  "title": "澳元兑美元AUD/USD日内跌超1%，最低至0.6554，创去年12月以来新低",
-  "title_zh": "",
-  "body": "澳元兑美元AUD/USD日内跌超1%，最低至0.6554，创去年12月以来新低。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizm5752569.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3ab3adc9ddc9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 712237806363682574,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "b008447469ecf71b",
-  "ts": "2026-12-04T17:39:22+08:00",
-  "title": "三未信安：股票交易严重异常波动 抗量子密码收入占比低",
-  "title_zh": "三未信安：股票交易严重异常波动 抗量子密码收入占比低",
-  "body": "三未信安公告称，公司股票连续3个交易日（2026年12月2日-12月4日）收盘价格涨幅偏离值累计超30%，属于股票交易异常波动；连续10个交易日（2026年11月27日-12月4日）收盘价格涨幅偏离值累计超100%，属于股票交易严重异常波动。截至2026年12月4日，公司收盘价49.61元/股，市盈率显著高于行业平均水平。公司抗量子密码产品尚未实现规模化收入，2026年前三季度相关产品收入为百万级，占营收比例较低，短期内对业绩贡献有限。经核查，公司日常经营正常，不存在应披露未披露的重大事项，董监高及控股股东等在异动期间均未买卖公司股票，敬请投资者注意投资风险。",
-  "summary": "三未信安股票连续多日交易异常波动，抗量子密码收入占比低。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9766948.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "投资者需关注公司业绩及股票波动风险。",
-  "cluster_id": "0f678f637aca",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14714942378240653136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "765b3e9bc61c424b",
-  "ts": "2026-12-04T17:39:19+08:00",
-  "title": "保时捷销售主管将被替换",
-  "title_zh": "",
-  "body": "保时捷销售主管将被替换。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayize9766896.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "682f1dcbbccd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7074117391943513954,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
