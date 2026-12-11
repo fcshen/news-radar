@@ -12,16 +12,66 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a0b64fb6df3a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14360083826535375340,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "1eba172742987d67",
+  "ts": "2026-12-11T08:15:09+08:00",
+  "title": "日美利差扩大预期重新压制日元",
+  "title_zh": "",
+  "body": "市场已几乎完全消化日本央行下周加息，但投资者更关注持续紧缩的信号，否则日元可能进一步跌向163，日本干预风险也将上升。点击查看",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237371",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1b154fad17df",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3194122099752211872,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "d904129a0082632e",
+  "ts": "2026-12-11T08:14:41+08:00",
+  "title": "Comtech earnings missed by $0.10, revenue fell short of estimates",
+  "title_zh": "Comtech业绩不及预期，营收低于预估",
+  "body": "",
+  "summary": "Comtech业绩不及预期，营收低于预估，亏损0.10美元",
+  "url": "https://www.investing.com/news/earnings/comtech-earnings-missed-by-010-revenue-fell-short-of-estimates-5080760",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响相关行业或公司股价",
+  "cluster_id": "ab687142bd59",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5128198766315651862,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "e2cf946fdfb76760",
@@ -50,6 +100,31 @@
   "reason": "tier=55 ent=1['软银'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=4"
  },
  {
+  "id": "36d63327a9ec020e",
+  "ts": "2026-12-11T08:12:48+08:00",
+  "title": "US Senate approves landmark aviation safety legislation",
+  "title_zh": "美国参议院通过里程碑式航空安全立法",
+  "body": "",
+  "summary": "美国参议院通过一项旨在提高航空安全的重大立法。",
+  "url": "https://www.investing.com/news/stock-market-news/us-senate-approves-landmark-aviation-safety-legislation-5080753",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "be67ab2752d7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3412587724683398947,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "2cd0bacf47c3cc9a",
   "ts": "2026-12-11T08:11:56+08:00",
   "title": "Principal因安全风险关闭部分系统 美国运通等公司员工退休计划受影响",
@@ -75,6 +150,31 @@
   "engine": "primary"
  },
  {
+  "id": "319c4ad8dde03c2d",
+  "ts": "2026-12-11T08:11:47+08:00",
+  "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+  "title_zh": "Ledger用户警告：比特币Taproot存在潜在安全漏洞",
+  "body": "Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied.",
+  "summary": "Ledger用户Taproot地址被清空，Satflow创始人Robert Clarke协助处理。",
+  "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ca5b3c973e17",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 14360584283473267289,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "59322f709f8f5d78",
   "ts": "2026-12-11T08:10:46+08:00",
   "title": "特朗普与以色列新总理通话",
@@ -87,16 +187,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e607bd75e5cd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9126891561887211976,
-  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "5cd65c906b7eb912",
+  "ts": "2026-12-11T08:10:25+08:00",
+  "title": "Stitch Fix Q1 2027 slides: revenue beats estimates, shares surge 13%",
+  "title_zh": "Stitch Fix Q1 2027：收入超预期，股价涨13%",
+  "body": "",
+  "summary": "Stitch Fix 第一季度收入超出预期，股价上涨13%。",
+  "url": "https://www.investing.com/news/company-news/stitch-fix-q1-2027-slides-revenue-beats-estimates-shares-surge-13-93CH-5080757",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "可能提振相关电商及零售行业股票表现。",
+  "cluster_id": "a303d2264bc4",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 17236658116724028740,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -198,6 +324,31 @@
   "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=4"
  },
  {
+  "id": "c8c9424394620411",
+  "ts": "2026-12-11T08:06:31+08:00",
+  "title": "UK’s Burnham must take stand against debt in 10-year plan, think tank says",
+  "title_zh": "英国Burnham在10年计划中需反对债务，智库称",
+  "body": "",
+  "summary": "智库建议英国财政大臣Burnham在10年计划中反对债务。",
+  "url": "https://www.investing.com/news/economy-news/uks-burnham-must-take-stand-against-debt-in-10year-plan-think-tank-says-5080755",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2585013558f2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6111317883503265969,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "27f6900c6b11209f",
   "ts": "2026-12-11T08:06:00+08:00",
   "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
@@ -235,18 +386,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "子公司火灾可能影响公司业绩及市场预期。",
   "cluster_id": "f376ec0d37bf",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5331706736963508480,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "db522248bfaef087",
+  "ts": "2026-12-11T08:04:33+08:00",
+  "title": "Innovent and Rani strike oral biologic license deal for psoriasis drug",
+  "title_zh": "安进与Rani就银屑病药物达成口头生物制剂许可协议",
+  "body": "",
+  "summary": "安进与Rani就银屑病药物达成口头生物制剂许可协议。",
+  "url": "https://www.investing.com/news/company-news/innovent-and-rani-strike-oral-biologic-license-deal-for-psoriasis-drug-93CH-5080751",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c135e2f383b6",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3589504453743674554,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -448,6 +625,31 @@
   "pushed": false,
   "sh": 4858353084610802922,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "7a321e3374588c90",
+  "ts": "2026-12-11T08:01:06+08:00",
+  "title": "Rubrik director Ravi Mhatre reports $424,556 stock sale",
+  "title_zh": "Rubrik董事Ravi Mhatre出售股票，金额424,556美元",
+  "body": "",
+  "summary": "Rubrik董事Ravi Mhatre出售了价值424,556美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/rubrik-director-ravi-mhatre-reports-424556-stock-sale-93CH-5080748",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d8d08d97063f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3556877393952931158,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "2ee8fd0094fcf610",
@@ -502711,206 +502913,5 @@
   "pushed": false,
   "sh": 16728568475946324007,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "2fe1f1d53933c1f2",
-  "ts": "2026-12-04T15:03:54+08:00",
-  "title": "多只宽基ETF成交爆量，沪深300ETF华泰柏瑞（510300）全天成交158.9亿，较上一日增超5.4倍，沪深300E",
-  "title_zh": "",
-  "body": "TF易方达（510310）成交75.1亿，较上一日增超10.7倍，科创50ETF易方达（588080）成交110.6亿元，较上一日增近3.5倍，中证500ETF南方（510500）成交81.4亿，较上一日增超2.6倍。",
-  "summary": "TF易方达（510310）成交75.1亿，较上一日增超10.7倍，科创50ETF易方达（588080）成交110.6亿元，较上一日增近3.5倍，中证500ETF南方（510500）…",
-  "url": "https://wallstreetcn.com/livenews/3210501",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0dd332b004b0",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17258517740899985351,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
- },
- {
-  "id": "3a4485d788d8b782",
-  "ts": "2026-12-04T15:03:52+08:00",
-  "title": "印尼央行驳斥印尼盾汇率跌至“18800”传闻",
-  "title_zh": "印尼央行驳斥印尼盾汇率跌至“18800”传闻",
-  "body": "中新网雅加达12月4日电(记者 李志全)印度尼西亚央行4日驳斥印尼盾对美元汇率跌至1美元兑18800盾的传闻，称当天上午印尼盾汇率仍维持在18400左右，与前一交易日收盘水平基本持平。",
-  "summary": "印尼央行否认印尼盾汇率跌至1美元兑18800盾传闻，称实际汇率维持在18400左右。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742681.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "印尼货币波动可能影响相关出口企业及投资",
-  "cluster_id": "9e9dfe6c2d19",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 12938267005797666423,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3110d4d220c0bfa1",
-  "ts": "2026-12-04T15:03:48+08:00",
-  "title": "君诚泰屿新材料科技（新疆）有限公司投产",
-  "title_zh": "君诚泰屿新材料科技（新疆）有限公司投产",
-  "body": "君诚泰屿新材料科技(新疆)有限公司正式投产开业 12月1日，君诚泰屿新材料科技(新疆)有限公司在新疆投产开业。来自东海海滨之城厦门的国有企业象屿钢铁，与来自大草原的民营企业君诚集团控股子公司内蒙古君诚合资，在阿尔泰山、天山、昆仑山“三雪山”夹准噶尔盆地、塔里木盆地“二盆地”的新疆乌鲁木齐市合作实体企业，践行“一带一路”、西部大开发，正式投产运营，双方把钢铁供应链服务与管材制造结合起来，面向新疆、西北及中亚地区基础设施建设需求拓展市场。",
-  "summary": "君诚泰屿新材料科技（新疆）有限公司在新疆乌鲁木齐市投产，由象屿钢铁与君诚集团合资。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742694.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响新疆及中亚地区基础设施建设相关股票和期货价格。",
-  "cluster_id": "f7db998c3f08",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 7303093218782762371,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "030dd654e30b2742",
-  "ts": "2026-12-04T15:03:46+08:00",
-  "title": "沪深两市今日成交额合计20232.6亿元，中际旭创成交额居首",
-  "title_zh": "沪深两市成交额20232.6亿，中际旭创成交额居首",
-  "body": "金十数据12月4日讯，12月4日，沪深两市全天成交额合计20232.6亿元，较上一日增量3949.9亿元。其中，沪市成交额为9341.6亿元（上一交易日为7287.2亿元），成交量为5.39亿手（上一交易日为4.43亿手）；深市成交额为10891.0亿元（上一交易日为8995.5亿元），成交量为7.11亿手（上一交易日为6.04亿手）。中际旭创成交额居首，为252.97亿元。其次是新易盛、长鑫科技、东山精密、兆易创新，成交额分别为223.41亿元、196.87亿元、153.96亿元、148.2亿元。",
-  "summary": "沪深两市成交额较昨日增3949.9亿，中际旭创成交额最高。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "市场活跃度提升，关注成交额较高的个股表现。",
-  "cluster_id": "8fd9e8a9a22c",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 8022788206063818311,
-  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "26129ffab496f799",
-  "ts": "2026-12-04T15:03:43+08:00",
-  "title": "金十图示：2026年12月04日（周五）富时中国A50指数成分股今日收盘行情一览：银行股悉数飘红，保险、证券、通信设备、",
-  "title_zh": "",
-  "body": "炼化板块全线下跌",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f8c1814552fe",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16145198323326392620,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "43d9f5819b52f600",
-  "ts": "2026-12-04T15:03:36+08:00",
-  "title": "马来西亚部长表示，马来西亚总理将于12月7日会见泰国总理",
-  "title_zh": "",
-  "body": "马来西亚部长表示，马来西亚总理将于12月7日会见泰国总理。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5740115.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eb96181cd2a8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12278556168302405260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "2e04c111bcd36a2d",
-  "ts": "2026-12-04T15:03:33+08:00",
-  "title": "亿万富翁马克库班：加密货币令人失望，持仓已减至仅“数百万美元”",
-  "title_zh": "亿万富翁马克库班：加密货币令人失望，持仓已减至仅“数百万美元”",
-  "body": "美国知名投资者、亿万富翁马克·库班周四表示，比特币及加密货币领域的大部分事物，已经偏离了最初吸引他关注的那些创新根基。库班曾一度极力推崇比特币，将其视为抵御通胀的工具；但后来，由于比特币并未发挥出他所预期的那种“避险盾牌”作用，他卖掉了其中大部分持仓，目前仅持有价值“数百万美元”的加密货币，作为一种“后备”，以防自己的判断最终被证明是错误的。他指出：“之所以这么说，是因为加密货币虽然蕴藏着巨大的机遇，但对普通大众却几乎没能带来什么实际价值。在所有有望成为主流的技术中，加密货币是最令人失望的。”",
-  "summary": "马克库班表示加密货币令人失望，已减持至数百万美元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaycth9780037.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响加密货币市场情绪。",
-  "cluster_id": "086606772289",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8572404481263982482,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "071bb00673b4652a",
-  "ts": "2026-12-04T15:03:29+08:00",
-  "title": "SCFI综合指数报3606.44点，CCFI综合指数报1885.8点",
-  "title_zh": "SCFI综合指数报3606.44点，CCFI综合指数报1885.8点",
-  "body": "上海航运交易所数据显示，截至12月4日，上海出口集装箱运价指数（综合指数）SCFI报3606.44点，与上期相比上涨36.9点。中国出口集装箱运价综合指数CCFI报1885.8点，与上期相比跌1.1%。",
-  "summary": "上海出口集装箱运价指数SCFI上涨36.9点，CCFI下跌1.1%",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "航运指数波动或影响相关行业股票表现",
-  "cluster_id": "d6a10067ed99",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14691112068042018613,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
  }
 ]
