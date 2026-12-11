@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司扩张策略调整可能影响业绩预期。",
   "cluster_id": "ea562867e601",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14364270600766956193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "37a6729d7ede51b6",
+  "ts": "2026-12-11T10:46:05+08:00",
+  "title": "巴西总统卢拉和副总统阿尔克明获颁连任当选证书",
+  "title_zh": "巴西总统卢拉和副总统阿尔克明获颁连任当选证书",
+  "body": "中新社圣保罗12月10日电 巴西高等选举法院10日晚举行当选证书颁发仪式，向在2026年总统选举中成功连任的巴西总统卢拉和副总统阿尔克明颁发当选证书，标志着本届总统选举程序正式结束。",
+  "summary": "巴西高等选举法院向卢拉和阿尔克明颁发连任当选证书。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746649.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3f744587f000",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 4029332444721400835,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -145,10 +171,11 @@
   "sources": [
    "中新网国际"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14331517354696515842,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "608f0f579a7c5860",
@@ -227,6 +254,31 @@
   "engine": "primary"
  },
  {
+  "id": "c4ea00284f3b1649",
+  "ts": "2026-12-11T10:41:16+08:00",
+  "title": "雄安新区“双周协调会”迎来第60期 累计服务疏解单位近900家次",
+  "title_zh": "雄安新区“双周协调会”迎来第60期 累计服务疏解单位近900家次",
+  "body": "中新网雄安12月11日电 (李玉素 韩冰)12月10日，雄安新区服务北京非首都功能疏解单位第60期“双周协调会”—高新区专场在雄安新区举行。雄安新区综合服务中心统筹组织中国人民大学雄安未来智造产业研究院、中交雄安投资有限公司、中交雄安产业发展有限公司，以及雄安新区自然资源和规划局、雄安新区公共服务局、雄安高新技术产业开发区管理委员会等21家单位参加。",
+  "summary": "雄安新区举办第60期双周协调会，服务疏解单位近900家次。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746726.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6c8f07f40975",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 13687570866748006858,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ddf56fc93d98652c",
   "ts": "2026-12-11T10:41:10+08:00",
   "title": "江苏出台15条举措保障企业要素 加码算力绿电等新型供给",
@@ -299,6 +351,31 @@
   "pushed": false,
   "sh": 3092903474822662513,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0799c016698c2ca6",
+  "ts": "2026-12-11T10:40:50+08:00",
+  "title": "把握中央经济工作会议精神，这九点很重要！",
+  "title_zh": "把握中央经济工作会议精神，这九点很重要！",
+  "body": "中央经济工作会议对2027年经济工作作出全面部署。学习会议精神，要掌握正确的方法论，深入领会把握会议传递的重要信息，把思想和行动统一到党中央的决策部署上来。",
+  "summary": "中央经济工作会议对2027年经济工作进行全面部署。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746734.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响政策导向和投资预期。",
+  "cluster_id": "ef596a426e9f",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 18442852533750169651,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2cc01b259caefc71",
@@ -502905,82 +502982,6 @@
   "pushed": false,
   "sh": 8716074162809305902,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8fc7334ba831f7e4",
-  "ts": "2026-12-04T16:21:29+08:00",
-  "title": "OpenAI营收增长停滞加剧AI交易疑虑，欧洲股市走低",
-  "title_zh": "OpenAI营收增长停滞加剧AI交易疑虑，欧洲股市走低",
-  "body": "金十数据12月4日讯，有报道称，OpenAI未能达到营收目标，重新引发市场对AI投资热潮可持续性的担忧，欧洲股市因此走低。科技股和基础资源股跌幅居前，食品饮料股表现相对较好。尽管黄仁勋相关风波以及科技股估值过高，已动摇市场对今年科技股驱动的上涨行情的信心，但欧洲市场受到AI交易波动的冲击相对有限。瑞士银行Safra Sarasin股票策略师沃尔夫·冯·罗特贝格表示，黄仁勋昨日在美国国会出席听证会，以及OpenAI营收增长落后于目标的消息，再度引发市场对AI基础设施建设热潮的疑虑。“很难看出这些担忧将如何消除。未来几天乃至几周，市场波动可能持续。”近几周，随着投资者逐步撤出AI相关交易，欧洲市场表现好于美国主要股指。基金经理转而配置欧洲资产，以分散科技股风险。欧洲股市中银行、工业和能源生产商的权重较高，因此成为投资者调整资产配置的选择。",
-  "summary": "OpenAI营收未达目标，市场对AI投资可持续性担忧加剧，欧洲股市走低。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "AI概念股可能承压，投资者需关注科技板块波动。",
-  "cluster_id": "20f7c527c72c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14567993306452350058,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0876c0a817615a59",
-  "ts": "2026-12-04T16:21:12+08:00",
-  "title": "公司是否已进入国网、南网等关基行业的集采目录？海得控制回应",
-  "title_zh": "",
-  "body": "12月4日，公司回答表示，工控安全是公司工业信息化业务的重要布局方向，公司一方面持续打磨自有工控安全产品体系，推进自有品牌产品的市场推广；另一方面，通过结合客户的个性化场景需求，提供包含飞塔在内的第三方安全产品的集成化解决方案，更好地匹配不同行业客户（尤其是海外电力EPC业务）的实际需要，相关业务的收入结构、毛利率等具体经营数据请以公司定期报告披露的信息为准。公司目前未进入国网、南网等关基行业的集采目录。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaycth9843919.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5c7120a94e2b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4877818568955653735,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "1d3db4f45eb15051",
-  "ts": "2026-12-04T16:20:46+08:00",
-  "title": "渤海化学：子公司PDH装置12月3日起停产检修，预计至2027年2月底",
-  "title_zh": "渤海化学：子公司PDH装置12月3日起停产检修，预计至2027年2月底",
-  "body": "渤海化学公告，子公司天津渤海石化有限公司结合行业周期走势及装置运行状况，于2026年12月3日对PDH装置实施停产检修，预计检修至2027年2月底。因本次停产检修使得渤海石化2026年度有效生产期缩短，丙烯产品产销量相应减少，但预计本次停产相较连续生产将减少2026年四季度亏损金额。",
-  "summary": "渤海化学子公司PDH装置12月3日起停产检修，预计至2027年2月底。",
-  "url": "https://news.10jqka.com.cn/20261204/c682554571.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "渤海化学丙烯产品产销量减少，可能影响相关产业链。",
-  "cluster_id": "21a57e965575",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16169706923868576416,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=Y spread=4 burst=1",
   "engine": "primary"
  }
 ]
