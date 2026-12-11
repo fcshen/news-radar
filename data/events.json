@@ -1,5 +1,30 @@
 [
  {
+  "id": "e2cf946fdfb76760",
+  "ts": "2026-12-11T08:12:51+08:00",
+  "title": "软银集团股价下跌8.5%",
+  "title_zh": "",
+  "body": "软银集团股价下跌8.5%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "caa731769a25",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14122503513172345793,
+  "reason": "tier=55 ent=1['软银'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=4"
+ },
+ {
   "id": "2cd0bacf47c3cc9a",
   "ts": "2026-12-11T08:11:56+08:00",
   "title": "Principal因安全风险关闭部分系统 美国运通等公司员工退休计划受影响",
@@ -111,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e3a575ae2c34",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12647701170055363483,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "702ddc7102452555",
@@ -502885,32 +502911,6 @@
   "pushed": false,
   "sh": 4645655878700505867,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "58cce708135479d3",
-  "ts": "2026-12-04T15:02:53+08:00",
-  "title": "中国上证综指12月4日（周五）收盘下跌45.33点，跌幅：1.24%，报3618.69点",
-  "title_zh": "中国上证综指12月4日收盘下跌45.33点，跌幅：1.24%，报3618.69点",
-  "body": "中国深证成指12月4日（周五）收盘下跌334.14点，跌幅：3.03%，报10701.06点；中国沪深300指数12月4日（周五）收盘下跌54.14点，跌幅：1.33%，报4005.79点；中国创业板指数12月4日（周五）收盘下跌110.42点，跌幅：4.48%，报2354.09点；中国科创50指数12月4日（周五）收盘下跌22.12点，跌幅：1.6%，报1361.08点。",
-  "summary": "上证综指、深证成指、沪深300、创业板指、科创50指数均下跌。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "市场情绪可能受影响，投资者需关注相关板块表现。",
-  "cluster_id": "f515f08d40a2",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14529674656062442312,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
