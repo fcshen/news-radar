@@ -1,5 +1,30 @@
 [
  {
+  "id": "5543a32cc0b9aa36",
+  "ts": "2026-12-12T04:20:45+08:00",
+  "title": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交",
+  "title_zh": "周五（12月11日）纽约尾盘，ICE美元指数跌0.15%，报105.514点，本周累计上涨0.58%，连续第七周上涨，交",
+  "body": "投区间为104.444-105.762点，12月10日（美国CPI通胀报告发布日、即美联储加息的次日）创2025年3月5日以来新高。 彭博美元指数跌0.26%，报1260.77点，本周累涨0.51%，也连涨七周，交投区间为1251.28-1264.29点，12月11日亚太中午逼近2025年4月10日顶部1264.57点、当年2月12日顶部1306.57点。 美元兑日元跌0.14%，报161.39日元，本周累涨0.42%，交投区间为160.15-161.74日元，连涨三周。 欧元兑日元累涨0.03%，整体冲高回落；英镑兑日元累跌0.14%，也整体冲高回落；日元兑离岸人民币累跌0.13%，报4.1424元。",
+  "summary": "ICE美元指数跌0.15%，连续第七周上涨，彭博美元指数连涨七周。",
+  "url": "https://wallstreetcn.com/livenews/3214301",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "美元指数波动或影响汇率及商品价格。",
+  "cluster_id": "04256275f7f9",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 15265657393560003166,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8591c7ddbed0f60a",
   "ts": "2026-12-12T04:16:59+08:00",
   "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
@@ -221,6 +246,31 @@
   "pushed": false,
   "sh": 12427241022326632229,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0919f7f0482a8bdc",
+  "ts": "2026-12-12T04:06:26+08:00",
+  "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
+  "title_zh": "卡塔尔教练洛佩特吉亚洲杯前离职，马特乌斯接任",
+  "body": "Qatar coach Julen Lopetegui leaves before postponed Asian Cup with Roberto Martinez set to be hired",
+  "summary": "卡塔尔国家队教练洛佩特吉在亚洲杯前离职，前英格兰教练马特乌斯将接任。",
+  "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4eb8ca35dc6f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 7198139192908325081,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -7838,16 +7888,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7343a7ef1607",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2793357883967303426,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f467cece138047bb",
@@ -502932,56 +502983,6 @@
   "pushed": false,
   "sh": 6355097745529931430,
   "reason": "tier=55 ent=1['特斯拉'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bb2a98343a5e0458",
-  "ts": "2026-12-05T19:44:48+08:00",
-  "title": "NHTSA结案约220万辆特斯拉汽车意外加速缺陷申诉",
-  "title_zh": "NHTSA结案约220万辆特斯拉汽车意外加速缺陷申诉",
-  "body": "美国国家公路交通安全管理局（NHTSA）表示，已结案一起针对约220万辆特斯拉汽车的缺陷申诉，该申诉源于可能导致车辆突然意外加速的缺陷。",
-  "summary": "NHTSA结案针对特斯拉220万辆汽车意外加速缺陷申诉。",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcathm4634871.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "特斯拉股价波动可能影响相关产业链。",
-  "cluster_id": "d31dc1980c0b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18235010453951169070,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "263097552a0516ca",
-  "ts": "2026-12-05T19:44:04+08:00",
-  "title": "南非国有港口和铁路运营商Transnet：旗下的港务部门 Transnet Port Terminals (TPT) 发",
-  "title_zh": "南非Transnet：旗下港务部门遭遇恶意网络活动",
-  "body": "现恶意网络活动并已将其遏制，初步评估显示无数据受损，德班门户码头未受影响。",
-  "summary": "Transnet旗下港务部门Transnet Port Terminals遭遇恶意网络活动，已遏制，初步评估无数据受损。",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcatih1540961.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响相关供应链企业，需关注供应链安全风险。",
-  "cluster_id": "11fb72f72e8a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4491730771005155480,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
