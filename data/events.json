@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能影响半导体产业链相关公司股价及行业政策。",
   "cluster_id": "1196fd5837dd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13690836821002573793,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -86,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "60b5d11ea46e",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10154280532859440646,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "7f86216af45e7697",
@@ -197,6 +199,31 @@
   "pushed": false,
   "sh": 1387465754313557447,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+ },
+ {
+  "id": "aa0d9123bbb6845a",
+  "ts": "2026-12-12T03:00:01+08:00",
+  "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+  "title_zh": "OpenAI 发布 GPT-6.3 Astra，前代产品反响平平",
+  "body": "OpenAI's latest release lands roughly a month after the launch of GPT-6.2 Astra, which disappointed users.",
+  "summary": "OpenAI 发布 GPT-6.3 Astra，GPT-6.2 Astra 受到用户冷遇。",
+  "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "654eb324b6e5",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 3290829978480331351,
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6f03e3e80d6fd95d",
@@ -493,6 +520,31 @@
   "pushed": false,
   "sh": 6155234272850406231,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a5cc080f86fa0fe2",
+  "ts": "2026-12-12T02:46:49+08:00",
+  "title": "Rival buyers circle Melrose as investors hit out at £8.8bn deal",
+  "title_zh": "Melrose遭竞争性买家关注 投资者反对88亿英镑收购",
+  "body": "Apollo and CVC separately expressed early interest in buying FTSE 100 group’s airframes unit",
+  "summary": "Apollo和CVC对Melrose飞机部门表示初步收购兴趣。",
+  "url": "https://www.ft.com/content/3b0c6efa-1eb4-4539-90a7-a3e40ffcb67e?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cefda87ac7cb",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 15934000000578142723,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "c6053c2ba831befd",
@@ -502977,55 +503029,6 @@
   "pushed": false,
   "sh": 18195444071799880015,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=22 sev=8 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "18b15fefb9f111e6",
-  "ts": "2026-12-05T17:24:22+08:00",
-  "title": "【勇毅前行开新局——2026年中国经济回望】田野蓄新能 阔步现代化",
-  "title_zh": "",
-  "body": "央视网消息(新闻联播)：习近平总书记指出：“没有农业农村现代化，社会主义现代化就是不全面的。”",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743286.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "27b1f2ed30c2",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 5512554768237875783,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "39a82ccbe176d7af",
-  "ts": "2026-12-05T17:24:14+08:00",
-  "title": "“一国两制”的成功实践学术研讨会举行 学者建言高水平法治护航",
-  "title_zh": "“一国两制”的成功实践学术研讨会举行 学者建言高水平法治护航",
-  "body": "中新网北京12月5日电 (记者 张素)3日至4日，“统筹推进国内法治与涉外法治——‘一国两制’的成功实践”学术研讨会在北京举行。",
-  "summary": "“一国两制”成功实践学术研讨会在北京举行，学者建言法治护航。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743363.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "可能影响区域稳定和经济发展预期。",
-  "cluster_id": "9bbdde2c4ea8",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10695070334187258061,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
