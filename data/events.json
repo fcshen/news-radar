@@ -1,5 +1,54 @@
 [
  {
+  "id": "e4082dfe5a24e6a8",
+  "ts": "2026-12-12T04:05:29+08:00",
+  "title": "Toyota risks emissions fines if excluded from EU incentives for EVs",
+  "title_zh": "丰田若被排除在欧盟电动车激励计划之外面临排放罚款",
+  "body": "",
+  "summary": "丰田可能因不符合欧盟电动车激励计划而面临排放罚款。",
+  "url": "https://asia.nikkei.com/business/automobiles/toyota-risks-emissions-fines-if-excluded-from-eu-incentives-for-evs",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "汽车行业及相关ETF可能受影响。",
+  "cluster_id": "0cebd07891cb",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 15692001443975325566,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "34a3ae3503429ef0",
+  "ts": "2026-12-12T04:04:16+08:00",
+  "title": "美联储公布12月至1月国库券购买计划，美联储重启准备金管理购买",
+  "title_zh": "",
+  "body": "美联储公布12月至1月国库券购买计划，美联储重启准备金管理购买。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3214298",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1ea9a49303ab",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9863752019802143442,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "baf9913368ea299e",
   "ts": "2026-12-12T04:02:59+08:00",
   "title": "Meridian宣布启动500万美元股票回购计划",
@@ -96,6 +145,31 @@
   "pushed": false,
   "sh": 14001060130977522200,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ca3d59211e8faf48",
+  "ts": "2026-12-12T03:59:39+08:00",
+  "title": "Ledger finds seven more apps affected by private key vulnerability",
+  "title_zh": "Ledger扩展安全更新：七款应用受私钥漏洞影响",
+  "body": "Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability.",
+  "summary": "Ledger更新七款应用安全，包括Kaspa和Qtum，因比特币Taproot漏洞。",
+  "url": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响加密货币市场稳定性",
+  "cluster_id": "a96723dd0560",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 10101222686653276210,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502908,80 +502982,5 @@
   "pushed": false,
   "sh": 1333206731492078422,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "3b99149f36f0a54f",
-  "ts": "2026-12-05T19:18:22+08:00",
-  "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
-  "title_zh": "《纽约时报》报道称，与中国有关的黑客是美国政府机构遭受人工智能驱动的入侵的幕后黑手",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aea8c2052692",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10088369561896037726,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "template"
- },
- {
-  "id": "80570ed6b6c4dc2b",
-  "ts": "2026-12-05T19:18:16+08:00",
-  "title": "Binance to move cold-wallet assets, commits $10 mln to quantum security",
-  "title_zh": "币安将迁移冷钱包资产，投资千万美元于量子安全",
-  "body": "",
-  "summary": "币安计划迁移冷钱包资产，并投入千万美元加强量子安全。",
-  "url": "https://www.investing.com/news/cryptocurrency-news/binance-to-move-coldwallet-assets-commits-10-mln-to-quantum-security-5068861",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响加密货币市场安全信心",
-  "cluster_id": "1c2b2a2eef49",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2393208013909444693,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "d6e1f51ab32cfd46",
-  "ts": "2026-12-05T19:15:43+08:00",
-  "title": "N-able officer Kathleen Pai sells $35,291 in company stock",
-  "title_zh": "N-able高管Kathleen Pai出售35,291股公司股票",
-  "body": "",
-  "summary": "N-able高管Kathleen Pai出售35,291股公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/nable-officer-kathleen-pai-sells-35291-in-company-stock-93CH-5068857",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8120f1c443b4",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10415609294597317456,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
