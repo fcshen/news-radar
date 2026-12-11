@@ -1,5 +1,79 @@
 [
  {
+  "id": "029daed10c2a8912",
+  "ts": "2026-12-12T03:03:31+08:00",
+  "title": "美国联邦公报：美国对某些关键量子和半导体商品、软件和技术实施许可要求，这些商品、软件和技术对美国国家安全至关重要",
+  "title_zh": "美国联邦公报：美国对某些关键量子和半导体实施许可要求",
+  "body": "美国联邦公报：美国对某些关键量子和半导体商品、软件和技术实施许可要求，这些商品、软件和技术对美国国家安全至关重要。",
+  "summary": "美国对关键量子和半导体商品、软件及技术实施许可要求。",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvccc6112930.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "可能影响半导体产业链相关公司股价及行业政策。",
+  "cluster_id": "1196fd5837dd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13690836821002573793,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "8026394788b40414",
+  "ts": "2026-12-12T03:02:50+08:00",
+  "title": "德勤9月遭遇网络事件，美国薪资数据遭黑客窃取",
+  "title_zh": "",
+  "body": "德勤9月遭遇网络事件，美国薪资数据遭黑客窃取。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvccc6112697.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e476ac2a3e24",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4666063499960289848,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "3f0711ba24b950ac",
+  "ts": "2026-12-12T03:02:32+08:00",
+  "title": "欧盟正试图借新一轮对乌450亿欧元贷款的契机，推动其发行的债券被指数提供商正式归类为“主权债务”",
+  "title_zh": "欧盟试图借对乌贷款推动债券归类为“主权债务”",
+  "body": "目前欧盟债券被定义为“超国家债券”（Supranational），若能跨入主权债指数，将极大拓宽投资者基础，并在全球借贷成本上升的背景下获得更稳定的买盘。为此，欧盟官员正力推将联合发债机制常态化，并纳入2028年起的七年期预算框架中。",
+  "summary": "欧盟推动将债券归类为主权债务，以拓宽投资者基础。",
+  "url": "https://wallstreetcn.com/livenews/3214281",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "可能影响全球债券市场，需关注相关指数调整对投资策略的影响。",
+  "cluster_id": "f72a8111e505",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13708890969299894793,
+  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "05c0a7ad37d8f8b6",
   "ts": "2026-12-12T03:01:38+08:00",
   "title": "OpenAI发布新的Astra AI模型GPT-6.3 Astra",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "60b5d11ea46e",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10154280532859440646,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "7f86216af45e7697",
@@ -85,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cd949c28b881",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13127535856814776131,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "544675a92f4b17e3",
@@ -502950,84 +503026,6 @@
   "pushed": false,
   "sh": 10695070334187258061,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c7527e3310780b7c",
-  "ts": "2026-12-05T17:22:26+08:00",
-  "title": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对",
-  "title_zh": "乌克兰总统泽连斯基：遗憾的是，弹道导弹依然难以应对",
-  "body": "我们需要为“爱国者”防空系统提供更多的拦截弹，以保护民众免受这种弹道导弹威胁。我们的合作伙伴继续提供援助至关重要。基辅和卡尼夫在昨晚及整个上午都遭到了袭击。不幸的是，此次袭击造成了四人死亡。",
-  "summary": "乌克兰总统表示弹道导弹难以应对，基辅和卡尼夫遭袭击，四人死亡。",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4930188.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "地缘政治紧张，或影响相关军工股表现。",
-  "cluster_id": "d9c00180bf1d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9408629250256953344,
-  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c634bca67df3b4a1",
-  "ts": "2026-12-05T17:20:50+08:00",
-  "title": "学习·故事丨习近平签发的这张毕业证，见证“格外关心、格外关注”",
-  "title_zh": "学习·故事丨习近平签发的这张毕业证，见证“格外关心、格外关注”",
-  "body": "“像你们这样的家庭，家里有人得了重病，是可以申请低保救助的……”近日，已从福建省闽清县残联退休的黄道亮在医院就诊时，遇到残疾人家庭，热心讲起助残政策。“碰到了，就多讲两句。”他说。",
-  "summary": "福建省闽清县残联退休人员黄道亮在医院向残疾人家庭介绍助残政策。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743288.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8ecc85343b7f",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10244005064157039127,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "20750e6569d91a43",
-  "ts": "2026-12-05T17:18:50+08:00",
-  "title": "欧洲称已做好准备与俄罗斯举行和谈",
-  "title_zh": "欧洲称已做好准备与俄罗斯举行和谈",
-  "body": "英国首相办公室4日表示，英国、法国、德国、意大利和波兰的国家安全顾问，乌克兰谈判代表以及欧盟和北约的高级官员，与美国总统特使威特科夫、总统女婿库什纳等举行了会谈。与会方持一致立场，并已做好充分准备与俄罗斯举行和谈，以结束俄乌冲突。谈判应尽快在乌克兰、俄罗斯、美国和欧洲的特使层面展开。对此，俄罗斯方面暂无回应。不过，据俄罗斯方面消息，俄罗斯总统普京此前表示，俄罗斯已通过外交渠道邀请欧洲国家相关人员访俄，阐述各自在地区安全问题上的立场。（央视新闻）",
-  "summary": "英国、法国、德国等欧洲国家与俄罗斯就和谈达成一致，谈判将尽快展开。",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4928407.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "国际局势缓和可能影响能源及农产品价格。",
-  "cluster_id": "a0bc46026761",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3011231635974357958,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  }
 ]
