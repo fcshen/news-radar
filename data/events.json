@@ -1,5 +1,29 @@
 [
  {
+  "id": "2d3c51bb836b0216",
+  "ts": "2026-12-12T07:31:05+08:00",
+  "title": "市场消息：OpenAI 11月对关键客户的销售额大幅下滑",
+  "title_zh": "",
+  "body": "市场消息：OpenAI 11月对关键客户的销售额大幅下滑。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvpsp3020775.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d580424b5d28",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9011281809220132954,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "0dfb30a872e4580c",
   "ts": "2026-12-12T07:24:26+08:00",
   "title": "周五美联储隔夜逆回购协议使用规模为3.76亿美元",
@@ -556,18 +580,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 17.7,
+  "score": 18.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "b337a1caef67",
   "sources": [
    "东方财富7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8238267455021739036,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502954,31 +502979,6 @@
   "pushed": false,
   "sh": 2535739527194266482,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2ca67e49955480ec",
-  "ts": "2026-12-05T23:54:36+08:00",
-  "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
-  "title_zh": "最高法院权衡枪支禁令和遣返规则",
-  "body": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its consideration of state bans on semiautomatic rifles. He also examines an upcoming case involving deportations to third countries and the political challenges surrounding potential Supreme Court vacancies. (Source: Bloomberg)",
-  "summary": "最高法院拒绝阻止福特霍德枪击案凶手执行死刑，考虑州级半自动步枪禁令，审议涉及第三国遣返的案件。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e09ad2cbdcf0",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 1610437538917724600,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
