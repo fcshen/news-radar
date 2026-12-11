@@ -1,5 +1,53 @@
 [
  {
+  "id": "047b5b6310c1f1b7",
+  "ts": "2026-12-11T08:09:43+08:00",
+  "title": "爱德万测试股价下跌5.8%",
+  "title_zh": "",
+  "body": "爱德万测试股价下跌5.8%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctemr3461870.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f1b0e2f9a0e2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15146954364608064272,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=4"
+ },
+ {
+  "id": "293a9cc16e77ce72",
+  "ts": "2026-12-11T08:08:55+08:00",
+  "title": "韩国交易所对KOSPI指数启动“侧车”机制，暂停程序化卖盘5分钟",
+  "title_zh": "",
+  "body": "韩国交易所对KOSPI指数启动“侧车”机制，暂停程序化卖盘5分钟。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261211/c682770130.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3a575ae2c34",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 12647701170055363483,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "702ddc7102452555",
   "ts": "2026-12-11T08:06:44+08:00",
   "title": "三星电子股价早盘下跌4.9%，报177,700韩元",
@@ -22,6 +70,31 @@
   "pushed": false,
   "sh": 9551060016847758760,
   "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=4"
+ },
+ {
+  "id": "27f6900c6b11209f",
+  "ts": "2026-12-11T08:06:00+08:00",
+  "title": "GameStop’s stock drops 13% after the company floats more than double its share count",
+  "title_zh": "GameStop 股价下跌 13%，公司增发股票",
+  "body": "GameStop says the proceeds of a massive stock offering could go toward matters like financing a bid for eBay.",
+  "summary": "GameStop 增发股票，筹集资金可能用于竞购 eBay。",
+  "url": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "增发股票可能影响市场流动性。",
+  "cluster_id": "d4d772cd92bc",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 9641186613577705057,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "a773bb46afcc2856",
@@ -62,17 +135,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "金融科技板块可能受关注，相关ETF或受益。",
   "cluster_id": "4243803880c4",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5221844225630946728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -112,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d0f1f0356a66",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17456444962405693934,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "392f2db902c4aa51",
@@ -270,6 +345,56 @@
   "pushed": false,
   "sh": 9841854200639212742,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=4"
+ },
+ {
+  "id": "065c8cf09f26f1b9",
+  "ts": "2026-12-11T08:01:00+08:00",
+  "title": "美国运通：退休储蓄计划进入黑窗期 董事和高管交易受限至2027年2月2日",
+  "title_zh": "美国运通：退休储蓄计划进入黑窗期 董事和高管交易受限至2027年2月2日",
+  "body": "【美国运通：退休储蓄计划进入黑窗期 董事和高管交易受限至2027年2月2日】美国运通（AmericanExpressCompany，纽约证券交易所：AXP）提交8-K报告，披露公司退休储蓄计划进入黑窗期。12月9日，公司员工福利管理委员会作为计划管理人发出通知，因计划第三方记录管理人近期发生安全事件导致服务临时中断，计划自12月4日起进入黑窗期，预计持续至记录管理人安全恢复系统，具体结束日期尚未确定。",
+  "summary": "美国运通退休储蓄计划因安全事件进入黑窗期，董事和高管交易受限。",
+  "url": "https://finance.eastmoney.com/a/202612113952987959.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响公司短期业绩预期。",
+  "cluster_id": "09869b2196da",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 12125644616470932362,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "260ca2fd35db7ada",
+  "ts": "2026-12-11T08:01:00+08:00",
+  "title": "花旗集团：董事会选举Charles Kaye为独立董事 2027年2月1日生效",
+  "title_zh": "花旗集团：董事会选举Charles Kaye为独立董事 2027年2月1日生效",
+  "body": "【花旗集团：董事会选举Charles Kaye为独立董事 2027年2月1日生效】花旗集团（CitigroupInc.，纽约证券交易所：C）提交8-K报告，披露12月9日董事会选举CharlesKaye为新任独立董事，任期自2027年2月1日开始，并将在就任后加入董事会风险管理委员会。Kaye现任华平投资（WarburgPincus）董事长，曾任该公司首席执行官，1986年加入华平，2000年至2019年担任联席首席执行官，2019年至2024年担任首席执行官。在其任职期间，华平管理资产规模从约100亿美元增长至超过1000亿美元。花旗董事会认定Kaye符合公司治理准则下的董事独立性标准，其薪酬将按照非雇员董事薪酬惯例执行。",
+  "summary": "花旗集团董事会选举Charles Kaye为独立董事，2027年2月1日生效。",
+  "url": "https://finance.eastmoney.com/a/202612113952988468.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "157efea1e098",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16485116004596821816,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "157d912a3042277d",
@@ -446,6 +571,31 @@
   "pushed": false,
   "sh": 6924252925319904490,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "ce47a89eea46840d",
+  "ts": "2026-12-11T07:59:00+08:00",
+  "title": "雅培：执行副总裁兼集团总裁Salvadori Daniel Gesua Sive行权并减持3.78万股 套现约409.82万美元",
+  "title_zh": "雅培：执行副总裁减持3.78万股 套现约409.82万美元",
+  "body": "【雅培：执行副总裁兼集团总裁Salvadori Daniel Gesua Sive行权并减持3.78万股 套现约409.82万美元】雅培（AbbottLaboratories，纽约证券交易所：ABT）执行副总裁兼集团总裁SalvadoriDanielGesuaSive提交Form4持股变动声明。12月8日，SalvadoriDanielGesuaSive行权获得37796股普通股，行权价44.40美元；同日通过公开市场卖出37796股，成交价格108.43美元，套现约409.82万美元。交易后，SalvadoriDanielGesuaSive直接持有公司普通股146377股。",
+  "summary": "雅培执行副总裁减持3.78万股，套现约409.82万美元。",
+  "url": "https://finance.eastmoney.com/a/202612113952987197.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "高管减持可能引发市场对管理层信心的关注。",
+  "cluster_id": "914974a16e90",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1432399783183848467,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502758,155 +502908,6 @@
   "pushed": false,
   "sh": 9805465723459543091,
   "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "549e89d1d71fc0cf",
-  "ts": "2026-12-04T15:02:35+08:00",
-  "title": "现货黄金失守3640美元/盎司，日内跌2.57%",
-  "title_zh": "",
-  "body": "现货黄金失守3640美元/盎司，日内跌2.57%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cba1b98b6bb0",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 234165015862487949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "3741b7a3dd7f31a9",
-  "ts": "2026-12-04T15:02:34+08:00",
-  "title": "九典制药：盐酸溴己新口服溶液获批上市",
-  "title_zh": "九典制药：盐酸溴己新口服溶液获批上市",
-  "body": "据九典制药消息，近日，公司收到国家药监局核发的盐酸溴己新口服溶液《药品注册证书》，注册分类为化学药品3类，获批后视同通过仿制药质量和疗效一致性评价。该产品适用于成人、青少年和6岁及以上儿童粘液分泌或粘液清除障碍相关呼吸系统疾病的对症治疗。",
-  "summary": "九典制药盐酸溴己新口服溶液获国家药监局批准上市。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "医药板块或受关注。",
-  "cluster_id": "74fe11101068",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5086982374077337674,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "055dee0fdc4c08ee",
-  "ts": "2026-12-04T15:02:01+08:00",
-  "title": "欧洲斯托克50指数期货下跌0.4%，德国DAX指数期货下跌0.06%，CAC 40期货下跌0.02%，英国富时100指数",
-  "title_zh": "",
-  "body": "期货上涨0.17%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e4bb54e2bacc",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13981777611700905454,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "e76a58a434221177",
-  "ts": "2026-12-04T15:01:59+08:00",
-  "title": "深交所：苏州法特迪科技股份有限公司创业板IPO审核状态变为“提交注册””",
-  "title_zh": "",
-  "body": "深交所：苏州法特迪科技股份有限公司创业板IPO审核状态变为“提交注册””。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5de2ada7b149",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12186419155461770566,
-  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "3d955431070204b2",
-  "ts": "2026-12-04T15:01:51+08:00",
-  "title": "伦锌日内跌超2.00%，现报3496.00美元/吨",
-  "title_zh": "",
-  "body": "伦锌日内跌超2.00%，现报3496.00美元/吨。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cdb35eb1ba85",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1163449901032991331,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "2851146c25f5f3ea",
-  "ts": "2026-12-04T15:01:15+08:00",
-  "title": "股指期货午盘收盘",
-  "title_zh": "股指期货午盘收盘",
-  "body": "沪深300股指期货（IF）主力合约跌1.63%，上证50股指期货（IH）主力合约跌0.30%，中证500股指期货（IC）主力合约跌3.00%，中证1000股指期货（IM）主力合约跌4.13%。",
-  "summary": "沪深300、上证50、中证500、中证1000股指期货主力合约午盘收盘均下跌。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "或引发市场情绪波动，或影响相关ETF表现。",
-  "cluster_id": "f2cbebdd7684",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1550466644132988257,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
