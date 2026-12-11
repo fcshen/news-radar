@@ -1,5 +1,30 @@
 [
  {
+  "id": "bac1367962fcb18a",
+  "ts": "2026-12-12T04:56:00+08:00",
+  "title": "Is the money in my 401(k) safe? What to know as Principal Financial locks people out of their retirement accounts.",
+  "title_zh": "Principal Financial 锁定客户退休账户，401(k) 资金安全引关注？",
+  "body": "Here are five questions you may be asking about this 401(k) disruption and what financial planners say to do.",
+  "summary": "Principal Financial 锁定客户退休账户，引发对401(k)资金安全的担忧。",
+  "url": "https://www.marketwatch.com/story/is-the-money-in-my-401-k-safe-what-to-know-as-principal-financial-locks-people-out-of-their-retirement-accounts-2af5770d?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ea24c2348c63",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 10062345515214679664,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "329e8d53ee6264e5",
   "ts": "2026-12-12T04:54:49+08:00",
   "title": "美军在东太平洋打击所谓“贩毒船”致2人死亡",
@@ -1009,17 +1034,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "美元指数波动或影响汇率及商品价格。",
   "cluster_id": "04256275f7f9",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 15265657393560003166,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502956,29 +502982,5 @@
   "sh": 5613107662264160283,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "651737b789b87e8e",
-  "ts": "2026-12-05T20:13:09+08:00",
-  "title": "据伊朗媒体报道，伊朗和沙特阿拉伯外长在多哈会晤",
-  "title_zh": "",
-  "body": "据伊朗媒体报道，伊朗和沙特阿拉伯外长在多哈会晤。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5acbae669387",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12777438213005337610,
-  "reason": "tier=55 ent=2['伊朗', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
