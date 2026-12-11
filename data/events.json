@@ -1,5 +1,53 @@
 [
  {
+  "id": "cd9cb8f8409f3cf8",
+  "ts": "2026-12-12T00:31:31+08:00",
+  "title": "标普500指数涨1.01%，现报7117.980点",
+  "title_zh": "",
+  "body": "道指涨0.63%，现报49460.480点；纳指涨1.59%，现报23704.941点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e9e5dc7bfef3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9694561225190558211,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "295891ef72cdcbb4",
+  "ts": "2026-12-12T00:30:51+08:00",
+  "title": "标普500指数扩大涨幅至1%",
+  "title_zh": "",
+  "body": "标普500指数扩大涨幅至1%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7343a7ef1607",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2793357883967303426,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "327d91f1aca60af3",
   "ts": "2026-12-12T00:30:36+08:00",
   "title": "SABI开发用于脑机接口的端侧AI模型，由AMD提供算力支持",
@@ -36,16 +84,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "外围股市下跌可能影响风险偏好，需关注相关板块表现",
   "cluster_id": "b7ee940604cc",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4759320335963685985,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -149,6 +198,31 @@
   "engine": "primary"
  },
  {
+  "id": "a53821421e140317",
+  "ts": "2026-12-12T00:26:27+08:00",
+  "title": "Speed Bumps to Slow AI Buildout, Make Growth 'More Rational,' Says Ed Yardeni",
+  "title_zh": "人工智能相关股票波动，市场情绪趋于平静",
+  "body": "Wall Street is ending a turbulent week on a quieter note, with stocks finding some respite as a drop in oil prices offset concerns about the outlook for the artificial-intelligence trade. Following an AI-led selloff, the Nasdaq 100 outperformed major benchmarks. Most companies in the S P 500 rose. Still, Nvidia Corp. erased the rally since Jensen Huang’s return to the helm of the giant chipmaker. Ed Yardeni, Founder of Yardeni Research, wraps up the week on markets where tech-trade volatility took center stage yet again. (Source: Bloomberg)",
+  "summary": "人工智能相关股票波动，纳斯达克100指数表现优于主要基准，Nvidia股价下跌。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-11/speed-bumps-to-slow-ai-buildout-says-ed-yardeni-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.5,
+  "level": "L0",
+  "impact": "市场对人工智能板块的担忧可能影响相关ETF和个股表现。",
+  "cluster_id": "e17f77aa13d7",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1004271822401056818,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6dd494f02673e28c",
   "ts": "2026-12-12T00:25:07+08:00",
   "title": "美国中央司令部部队继续严格执行对伊朗的封锁，截至12月11日已要求170艘商船改道以确保合规",
@@ -187,17 +261,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "AI行业政策变化可能影响相关企业业绩和投资风险。",
   "cluster_id": "afa6d22d293e",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6310840115357500098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502999,82 +503074,6 @@
   "pushed": false,
   "sh": 3119812287286331202,
   "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "9d900cb5d7323331",
-  "ts": "2026-12-05T13:54:21+08:00",
-  "title": "据日经新闻：韩国半导体巨头SK海力士宣布，将在日本新设人工智能（AI）相关的研发（R&D）中心",
-  "title_zh": "",
-  "body": "目前尚未披露具体的时间安排及规模等细节。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e6c29395a891",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6196562242446882371,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "28581b834057d26b",
-  "ts": "2026-12-05T13:53:59+08:00",
-  "title": "成渝地区智能网联新能源汽车集群进入“国家队”",
-  "title_zh": "成渝地区智能网联新能源汽车集群进入“国家队”",
-  "body": "从工业和信息化部官网获悉，经评审并向社会公示，公布上海人工智能集群等16个集群为国家先进制造业集群。其中，成渝地区智能网联新能源汽车集群上榜。至此，四川已培育形成6个国家级先进制造业集群，总数并列全国第三。近年来，四川将新能源汽车及动力电池产业链（含储能）列为“15+N”重点产业链，推动吉利科技四川公司在川成立，东风和华为联合研发团队、捷达科技整车研发团队相继落户，国汽智端车载智能系统中试平台投用。今年，奕境X9、凯翼T16A、捷达M6、沃尔沃EX90、沃尔沃ES90、领克20等6款新能源车型投产上市。四川时代4期、10期项目和中创新航自贡基地项目建成投产，德赛西威成都工业园开园。前10月，全省新能源汽车产量38.3万辆、同比增长63.7%。（四川日报）",
-  "summary": "成渝地区智能网联新能源汽车集群入选国家先进制造业集群，四川新能源汽车产量增长63.7%。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "新能源汽车产业链相关公司可能受益",
-  "cluster_id": "fb4267d3f321",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11743066779130388073,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4408bb0024a1ab60",
-  "ts": "2026-12-05T13:53:03+08:00",
-  "title": "伊朗：伊斯兰国家必须加强团结、凝聚共识与合作，共同抵制以色列的侵略行径，确保地区实现持久安全与稳定",
-  "title_zh": "伊朗：伊斯兰国家加强团结抵制以色列侵略",
-  "body": "伊朗：伊斯兰国家必须加强团结、凝聚共识与合作，共同抵制以色列的侵略行径，确保地区实现持久安全与稳定。",
-  "summary": "伊朗呼吁伊斯兰国家加强团结，共同抵制以色列侵略，确保地区安全稳定。",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsu8119444.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "中东地区局势影响能源价格，可能对相关行业及期货产生影响。",
-  "cluster_id": "89f6bdaaca15",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7939938005960081485,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
