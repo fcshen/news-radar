@@ -1,5 +1,79 @@
 [
  {
+  "id": "7fb4ed3719a01ef9",
+  "ts": "2026-12-11T14:22:51+08:00",
+  "title": "中钢协：11月下旬，重点统计钢铁企业钢材库存量1569万吨，环比上一旬减少154万吨",
+  "title_zh": "中钢协：11月下旬，重点统计钢铁企业钢材库存量1569万吨，环比上一旬减少154万吨",
+  "body": "2026年11月下旬，重点统计钢铁企业钢材库存量1569万吨，环比上一旬减少154万吨，下降8.9%；比年初增加155万吨，增长11.0%；比上月同旬增加102万吨，增长7.0%；比去年同旬增加141万吨，增长9.9%，比前年同旬增加254万吨，增长19.3%。",
+  "summary": "11月下旬，重点钢铁企业钢材库存环比降8.9%，同比增11.0%。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvit6348458.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "钢材库存下降，或影响相关钢铁股及期货价格。",
+  "cluster_id": "b1b8eef8e6cb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 889048210248029082,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "0a70a366a0763a02",
+  "ts": "2026-12-11T14:22:38+08:00",
+  "title": "12月10日芝加哥商业交易所（CME）能源类商品成交量报告已在金十数据中心更新",
+  "title_zh": "",
+  "body": "欢迎点击查看",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "32ffb2a35cd3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9286079805906490963,
+  "reason": "tier=55 ent=1['cme'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "61076f7a8de5bcf6",
+  "ts": "2026-12-11T14:22:16+08:00",
+  "title": "德银：预计欧洲央行下周或完成加息周期，3月仍存加息可能",
+  "title_zh": "德银：预计欧洲央行下周或完成加息周期，3月仍存加息可能",
+  "body": "金十数据12月11日讯，德意志银行经济学家在一份报告中表示，欧洲央行预计将在12月17日加息25个基点，从而结束本轮加息周期。届时，存款利率将升至2.75%。分析师指出，目前没有明确证据表明能源价格上涨正在向其他领域传导，能源价格也已从峰值回落，金融环境有所收紧，货币政策传导机制似乎正在有效发挥作用。不过，高度不确定性意味着欧洲央行仍需保留政策调整的灵活性。此外，明年3月欧洲央行将迎来新任行长，也增加了不确定性。分析师表示：“拉加德不会作出明确承诺，但会保留进一步加息的可能性。如果最终证明有必要，欧洲央行可在3月将利率上调至3%。”",
+  "summary": "德银预计欧洲央行下周加息25个基点，结束加息周期，存款利率升至2.75%，明年3月仍存加息可能。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 62,
+  "level": "L1",
+  "impact": "欧洲央行加息可能影响全球金融市场，需关注其对A股、ETF、期货的影响。",
+  "cluster_id": "257e3d1453f9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3046616023237161888,
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "317503a302ee0cbb",
   "ts": "2026-12-11T14:20:54+08:00",
   "title": "伊朗外交部长阿拉格齐当地时间10日在伊拉克接受采访时表示，从美国中期选举结果出炉至今，伊朗一直在等待美国方面作出决定，看",
@@ -62,18 +136,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "AI产业链相关公司可能受益",
   "cluster_id": "16d6d2033c93",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 300028296164620873,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -89,18 +164,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 74.2,
+  "score": 76.2,
   "level": "L2",
   "impact": "中东局势影响能源价格，可能影响相关ETF和期货。",
   "cluster_id": "4aafa9cf9673",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 8098041780738171920,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "28021bba5866b28e",
+  "ts": "2026-12-11T14:15:58+08:00",
+  "title": "从首届航展到三十载蓝天：试飞员赵士兵的记忆与传承",
+  "title_zh": "",
+  "body": "中新网珠海12月11日电 题：从首届航展到三十载蓝天：试飞员赵士兵的记忆与传承",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-11/10746831.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c1e6828ed580",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 4937227128401586986,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "df131a289dbcb9bf",
@@ -200,6 +300,31 @@
   "pushed": false,
   "sh": 10805039405757082719,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c842d66b0e50f1c4",
+  "ts": "2026-12-11T14:15:14+08:00",
+  "title": "洋浦海关多措并举安商惠企 助力海南自贸港“样板间”建设",
+  "title_zh": "洋浦海关多措并举安商惠企 助力海南自贸港“样板间”建设",
+  "body": "中新网儋州12月11日电 (张月和)“畅营自贸港 惠企在一线”安商惠企之先进制造业专场新闻发布会10日在海南洋浦经济开发区举行。洋浦海关综合业务处副处长林光会上介绍，洋浦海关锚定儋州洋浦海南自贸港“样板间”定位，统筹政策落地、监管创新和助企服务，着力把政策制度优势转化为企业发展实效。",
+  "summary": "洋浦海关举办新闻发布会，介绍助力海南自贸港建设的措施。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746819.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "海南自贸港政策或对相关行业带来正面影响。",
+  "cluster_id": "a57ee07517d3",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 2873270788677118994,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3293,16 +3418,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2c85c150d89e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3771807121130836694,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6ac90d5fc959a0a1",
@@ -8656,18 +8782,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "a2e6dc483fe1",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 7211987132782795153,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "0c306d5ba3f33e51",
@@ -502890,131 +503018,6 @@
   "pushed": false,
   "sh": 2180991471030984072,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "9dcfd2b80c130b3d",
-  "ts": "2026-12-04T17:49:26+08:00",
-  "title": "世茂集团累计合约销售额118.5亿元人民币",
-  "title_zh": "",
-  "body": "世茂集团累计合约销售额118.5亿元人民币。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizm5762069.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c9427aec3e02",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18327782462715597158,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "a3178616f93a49f6",
-  "ts": "2026-12-04T17:49:19+08:00",
-  "title": "光峰科技：核心技术人员发生变动",
-  "title_zh": "光峰科技：核心技术人员发生变动",
-  "body": "光峰科技公告称，公司结合发展规划及人才梯队建设，新增认定张宣布、侯海雄、唐云飞为核心技术人员；近日收到核心技术人员余新、郭祖强的书面辞职报告，余新因家庭原因、郭祖强因个人原因申请辞去核心技术人员职务，二人负责的工作已妥善交接，其辞职不会对公司研发实力、核心竞争力及持续经营能力造成不利影响。本次变动后公司核心技术人员共5名，分别为王则钦、黄泽耿、张宣布、侯海雄、唐云飞。",
-  "summary": "光峰科技核心技术人员余新、郭祖强辞职，新增张宣布等三人。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizh9583905.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响公司研发团队稳定性。",
-  "cluster_id": "a577c3e7c52f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12707007226241306031,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "309ece159b09c788",
-  "ts": "2026-12-04T17:48:34+08:00",
-  "title": "UK new car sales log strongest November since 2017, SMMT data shows",
-  "title_zh": "英国新车销量创2017年11月以来最强，SMMT数据显示",
-  "body": "",
-  "summary": "SMMT数据显示，英国11月新车销量为2017年11月以来最高。",
-  "url": "https://www.investing.com/news/stock-market-news/uk-new-car-sales-log-strongest-november-since-2017smmt-data-shows-5066669",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "873b74aed4ff",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14848739125357761360,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "981c091b31918ff4",
-  "ts": "2026-12-04T17:48:30+08:00",
-  "title": "华电能源：拟开展不超3亿元融资租赁售后回租业务",
-  "title_zh": "华电能源：拟开展不超3亿元融资租赁售后回租业务",
-  "body": "华电能源公告称，公司拟与国网国际融资租赁有限公司开展融资租赁售后回租业务，融资金额不超过3亿元，标的为公司佳木斯热电厂、富拉尔基热电厂部分发电及供热设备等固定资产，资金用于补充流动资金、偿还有息债务、投资项目和支付工程款等。本次交易不构成关联交易及重大资产重组，已经公司第十二届董事会第六次会议审议通过，融资额度自审批通过之日起12个月内有效。",
-  "summary": "华电能源拟与国网国际融资租赁公司开展融资租赁售后回租业务，融资金额不超3亿元，资金用途包括补充流动资金等。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizp2537778.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "公司财务状况或受关注，可能影响股价。",
-  "cluster_id": "a0371031efcc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7979495081207853167,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "43e9c1f0dffa9f4f",
-  "ts": "2026-12-04T17:48:26+08:00",
-  "title": "苏能股份：董事会提名于洋等6人为第四届董事会非独立董事候选人",
-  "title_zh": "苏能股份：董事会提名于洋等6人为第四届董事会非独立董事候选人",
-  "body": "苏能股份公告，公司第三届董事会第二十次会议审议通过关于提名第四届董事会非独立董事候选人的议案，提名于洋、陈伟东、张雷、陈创举、姚海洪、徐霖辰6人为第四届董事会非独立董事候选人，各候选人均获11票同意；同时审议通过提名杨思光、陈志斌、夏维剑、黄国良4人为第四届董事会独立董事候选人。上述议案尚需提交股东会审议。会议还审议通过下属子公司百贯沟煤业、新安煤业、白音华发电公司对外捐赠合计209.56万元的议案。",
-  "summary": "苏能股份提名于洋等6人为非独立董事候选人，提名杨思光等4人为独立董事候选人。",
-  "url": "https://news.10jqka.com.cn/20261204/c682563838.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 10.9,
-  "level": "L0",
-  "impact": "董事会成员变动可能影响公司治理和战略决策。",
-  "cluster_id": "6cfec68e2650",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7280323353075890632,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
