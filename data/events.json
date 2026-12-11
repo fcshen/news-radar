@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b80ec8db079a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4788515482393977793,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "fdb3dd387571aa8b",
@@ -36,16 +38,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "610ed41241fd",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11527772084036740276,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "795ee7f11ab84c72",
+  "ts": "2026-12-12T02:01:00+08:00",
+  "title": "What made the Fed change its tune on inflation — and start talking tough about raising rates",
+  "title_zh": "美联储转变通胀立场：原因及加息态度强硬",
+  "body": "Why are Federal Reserve officials suddenly talking and acting so aggressively after more than a year of stubbornly high U.S. inflation? In two words, spillover effects.",
+  "summary": "美联储官员在持续高通胀后，突然采取强硬态度，原因在于通胀溢出效应。",
+  "url": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 79.0,
+  "level": "L2",
+  "impact": "美联储加息预期增强，可能影响A股、ETF及期货市场利率敏感品种表现。",
+  "cluster_id": "51f9051d3090",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 7649655504515909045,
+  "reason": "tier=80 ent=1['the fed'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "948b7e61648a33d1",
@@ -60,16 +88,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3f6b861ad80c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10314159032903189962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "46e782bf36eca26d",
@@ -218,6 +247,31 @@
   "pushed": false,
   "sh": 6341508660359448661,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f8d986e9dc3a5969",
+  "ts": "2026-12-12T01:51:00+08:00",
+  "title": "Putin appears to forget Russian national anthem on live television",
+  "title_zh": "普京电视直播中似乎忘记国歌歌词",
+  "body": "Russian President Putin froze on live television as he appeared to forget the lyrics of Russia’s national anthem.",
+  "summary": "俄罗斯总统普京在电视直播中似乎忘记了国歌歌词。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3e0b8a19a8b6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 13936494678550308901,
+  "reason": "tier=55 ent=2['russia', 'putin'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502992,56 +503046,6 @@
   "pushed": false,
   "sh": 1182275488734544567,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d0da480c2d25a96e",
-  "ts": "2026-12-05T16:02:15+08:00",
-  "title": "2026腾冲科学家论坛开幕 链接国际创新智慧",
-  "title_zh": "2026腾冲科学家论坛开幕 链接国际创新智慧",
-  "body": "中新社云南腾冲12月5日电 (记者 韩帅南)以“科学·智创世界 绿引未来”为主题的2026腾冲科学家论坛12月5日在云南省腾冲市开幕。云南省委书记莫高义在论坛开幕式上致辞时表示，“弘扬科学家精神，传承西南联大刚毅坚卓的作风，以论坛汇聚全球创新智慧，加力推进新时代‘七彩云南’建设。”",
-  "summary": "2026腾冲科学家论坛在云南腾冲开幕，主题为‘科学·智创世界 绿引未来’。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743298.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf6220eecc0d",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10079245711005546871,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3e9f7fda94db80b3",
-  "ts": "2026-12-05T16:01:58+08:00",
-  "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
-  "title_zh": "冈比亚总统选举，现任总统巴罗领先",
-  "body": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
-  "summary": "冈比亚总统选举，现任总统巴罗领先民调。",
-  "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "105b6aae727b",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 325436518264679634,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
