@@ -1,5 +1,80 @@
 [
  {
+  "id": "de67afcde2cb1bb9",
+  "ts": "2026-12-12T02:17:55+08:00",
+  "title": "Trump invites new Israel PM Eisenkot to White House",
+  "title_zh": "特朗普邀请新任以色列总理艾森科特访白宫",
+  "body": "US President Donald Trump has invited new Israeli Prime Minister Gadi Eisenkot to visit the White House for a first meeting, according to a White House official speaking on condition of anonymity on Friday to discuss a conversation between the leaders. The timing of the meeting was not immediately clear. The official said Trump extended the invitation during a call Thursday after Israel’s parliament approved a new government in a narrow vote that ousted Benjamin Netanyahu as premier. Both Trump...",
+  "summary": "美国总统特朗普邀请新任以色列总理艾森科特访问白宫，讨论两国领导人之间的对话。",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3377806/trump-invites-new-israel-pm-eisenkot-white-house",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "f0f687a3695b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 3135904322442414129,
+  "reason": "tier=80 ent=3['white house', 'israel'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "779869cdd1d00be5",
+  "ts": "2026-12-12T02:17:53+08:00",
+  "title": "伊坎企业（Icahn Enterprises，IEP）一个债权人团体接触Gibson Dunn",
+  "title_zh": "伊坎企业（Icahn Enterprises，IEP）一个债权人团体接触Gibson Dunn",
+  "body": "另一个团体接触了Davis Polk & Wardwell。 伊坎企业将于2027年5月份面临14亿美元债务到期。（华尔街日报）",
+  "summary": "伊坎企业债权人团体接触Gibson Dunn，2027年5月面临14亿美元债务到期。",
+  "url": "https://wallstreetcn.com/livenews/3214270",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "可能影响相关债务投资和信用评级。",
+  "cluster_id": "2dac1290411d",
+  "sources": [
+   "华尔街见闻",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6253365907204115226,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2d8e24322ef16ea0",
+  "ts": "2026-12-12T02:16:56+08:00",
+  "title": "美联储在固定利率逆回购操作中总计接纳了2个对手方的3.76亿美元",
+  "title_zh": "",
+  "body": "美联储在固定利率逆回购操作中总计接纳了2个对手方的3.76亿美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 95.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "16364e3d3711",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16743216789160527566,
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "13d262238e354c97",
   "ts": "2026-12-12T02:16:32+08:00",
   "title": "周五（12月11日），美联储隔夜逆回购协议（RRP）使用规模为3.76亿美元（交易对手2家），上个交易日报26.45亿美",
@@ -60,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d919cee4ba77",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6105960898162297151,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "42a26c8ddd5759b1",
@@ -95,6 +171,31 @@
   "pushed": false,
   "sh": 8525914752548790939,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e1c388fb78c4bfb7",
+  "ts": "2026-12-12T02:14:03+08:00",
+  "title": "EU budget deal should be reached before March, Macron says",
+  "title_zh": "欧盟预算协议或于3月前达成，马克龙表示",
+  "body": "",
+  "summary": "马克龙表示欧盟预算协议有望在3月前达成。",
+  "url": "https://www.investing.com/news/economy-news/eu-budget-deal-should-be-reached-before-march-macron-says-93CH-5082494",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "可能影响欧盟经济政策及市场预期。",
+  "cluster_id": "22edad418dc7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 27181065671131794,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -323,6 +424,56 @@
   "engine": "primary"
  },
  {
+  "id": "2733a39cca6b3bd1",
+  "ts": "2026-12-12T02:08:04+08:00",
+  "title": "Lloyd’s of London cuts small number of jobs after restructure",
+  "title_zh": "劳合社伦敦缩减部分职位后重组",
+  "body": "",
+  "summary": "劳合社伦敦完成重组，减少少量职位。",
+  "url": "https://www.investing.com/news/company-news/lloyds-of-london-cuts-small-number-of-jobs-after-restructure-93CH-5082493",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "31bf8dbec6b5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11810695034669432921,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "903070b74318735e",
+  "ts": "2026-12-12T02:07:29+08:00",
+  "title": "Ukraine cannot issue new debt without risking IMF sustainability rules, sources say",
+  "title_zh": "乌克兰或无法发行新债，风险IMF可持续性规则",
+  "body": "",
+  "summary": "消息来源称，乌克兰发行新债可能违反国际货币基金组织（IMF）的可持续性规则。",
+  "url": "https://www.investing.com/news/economy-news/ukraine-cannot-issue-new-debt-without-risking-imf-sustainability-rules-sources-say-5082491",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "433b42c42197",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2462980929992821126,
+  "reason": "tier=55 ent=3['IMF', 'imf'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "80e7ba89d6bb09fe",
   "ts": "2026-12-12T02:06:12+08:00",
   "title": "俄罗斯联邦安全委员会副主席梅德韦杰夫表示，他与欧洲议会议员举行了会晤",
@@ -345,6 +496,31 @@
   "pushed": false,
   "sh": 637266013760159852,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "5186d54454a3e437",
+  "ts": "2026-12-12T02:05:39+08:00",
+  "title": "Why is Tidewater stock sliding today?",
+  "title_zh": "Tidewater 股价今日下跌原因",
+  "body": "",
+  "summary": "Tidewater 股价今日下跌，市场关注其业绩。",
+  "url": "https://www.investing.com/news/stock-market-news/why-is-tidewater-stock-sliding-today-93CH-5082489",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关航运股表现",
+  "cluster_id": "cafb2945869b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9269552229971149026,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "cce2088181af1a1c",
@@ -510,17 +686,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 79.0,
+  "score": 81.0,
   "level": "L2",
   "impact": "美联储加息预期增强，可能影响A股、ETF及期货市场利率敏感品种表现。",
   "cluster_id": "51f9051d3090",
   "sources": [
-   "MarketWatch"
+   "MarketWatch",
+   "Investing.com"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 7649655504515909045,
-  "reason": "tier=80 ent=1['the fed'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['the fed'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "948b7e61648a33d1",
@@ -596,6 +774,31 @@
   "pushed": false,
   "sh": 11456157446478795858,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "649b1b3a12f2daeb",
+  "ts": "2026-12-12T01:54:36+08:00",
+  "title": "Tidewater stock drops 7% on CEO succession announcement",
+  "title_zh": "Tidewater 股价因CEO继任宣布下跌7%",
+  "body": "",
+  "summary": "Tidewater 股价下跌7%，因宣布CEO继任。",
+  "url": "https://www.investing.com/news/stock-market-news/tidewater-stock-drops-7-on-ceo-succession-announcement-5082486",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响公司短期股价波动。",
+  "cluster_id": "6479a237dc58",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9518362234447745243,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "6bc89953ed9e2adf",
@@ -2601,16 +2804,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 60.0,
+  "score": 62.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "ff5bd5051622",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "MarketWatch"
   ],
   "pushed": false,
   "sh": 2420109896923260933,
-  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502843,207 +503047,5 @@
   "sh": 6709135919182991784,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
- },
- {
-  "id": "07c2f29e6feeb88b",
-  "ts": "2026-12-05T16:20:05+08:00",
-  "title": "提前26天！青茂口岸客流超去年全年",
-  "title_zh": "提前26天！青茂口岸客流超去年全年",
-  "body": "记者从青茂边检站获悉，截至12月5日上午8时，今年该站共查验出入境人员约3635万人次，超去年验放量总和，同比增长约8% ，创口岸开通五年来历史新高。（大湾区之声）",
-  "summary": "青茂口岸今年查验出入境人员超去年总和，同比增长约8%，创历史新高。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响边境贸易和物流相关行业表现。",
-  "cluster_id": "f9361cd7b659",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 331586907553202741,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "af9d81c8a6f6748b",
-  "ts": "2026-12-05T16:19:00+08:00",
-  "title": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-  "title_zh": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议",
-  "body": "金十数据12月5日讯，2026年12月4日，国际货币基金组织上海中心举办第二届年度研究会议。中国人民银行副行长宣昌能应邀出席并发表主旨演讲。宣昌能表示，今年以来中国经济展现出强劲韧性和活力，内需结构持续改善，外需走势保持稳健。“十五五”期间中方将进一步扩大有效内需，大力提振消费，坚持投资于物和投资于人紧密结合。近年来中国人民银行不断推进货币政策框架转型，完善利率体系，丰富货币政策工具箱，用好结构性货币政策工具，为中国经济稳定增长和金融市场的平稳运行营造良好的货币金融环境。宣昌能指出，应从更全面的视角看待所谓的全球经济失衡。全球贸易顺差与逆差的分布与全球分工格局演进、国际货币体系固有矛盾等密切相关，需要逆差国和顺差国共同努力，推动结构性改革和国际货币体系变革。同时，鼓励基金组织上海中心开展更多实地调研，更深入了解中国经济的竞争力与创新优势。",
-  "summary": "中国人民银行副行长宣昌能出席国际货币基金组织上海中心第二届年度研究会议，发表主旨演讲。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "货币政策框架转型可能影响市场利率和金融工具价格。",
-  "cluster_id": "658d5375f016",
-  "sources": [
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12412775821647095429,
-  "reason": "tier=55 ent=1['人民银行'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f6bf08ab818eb302",
-  "ts": "2026-12-05T16:17:54+08:00",
-  "title": "湖南中老班列累计开行934列 每周2至3列常态化开行",
-  "title_zh": "湖南中老班列累计开行934列 每周2至3列常态化开行",
-  "body": "陆海新通道运营(湖南)有限公司5日透露，中老铁路开通运营满五周年，怀化从零起步建设国际陆港，中老班列连续四年、冷链班列连续两年稳居第一方阵。截至今年11月，中老班列已累计开行934列，实现每周2至3列图定常态化开行。（中新网）",
-  "summary": "湖南中老班列累计开行934列，每周常态化开行2至3列。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能对相关物流、贸易类上市公司业绩产生影响。",
-  "cluster_id": "d17a59c2a7fd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14700901519258030606,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "43a411d7d1dc16a6",
-  "ts": "2026-12-05T16:17:42+08:00",
-  "title": "Nvidia reviews Taiwan chip shipments amid U.S. export compliance concerns",
-  "title_zh": "Nvidia审查台湾芯片出货量 美国出口合规担忧",
-  "body": "",
-  "summary": "Nvidia审查对台湾的芯片出货，因美国出口合规问题。",
-  "url": "https://www.investing.com/news/company-news/nvidia-reviews-taiwan-chip-shipments-amid-us-export-compliance-concerns-5068711",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "芯片出口限制可能影响相关产业链公司业绩。",
-  "cluster_id": "8bb527c56f96",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8736651949976669425,
-  "reason": "tier=55 ent=2['nvidia', 'taiwan'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "dbb4bb18e5e64b17",
-  "ts": "2026-12-05T16:17:36+08:00",
-  "title": "A year on, how schools are helping struggling pupils cope with trauma of Tai Po fire",
-  "title_zh": "香港旺角文福大厦火灾一周年：学校协助学生应对创伤",
-  "body": "For months after the deadly fire at Hong Kong’s Wang Fuk Court, nine-year-old survivor Bebe Suen* avoided looking at the estate and shunned any mention of the fire. It took a full year of counselling and community support before she was ready to face her old home again. As Bebe begins to find her footing with help from charities and mental health professionals, three schools in Tai Po are also supporting other children by giving them a role in rebuilding their campuses. Last month, a year after...",
-  "summary": "香港旺角文福大厦火灾后，学生接受心理辅导，学校参与重建。",
-  "url": "https://www.scmp.com/news/hong-kong/education/article/3376970/year-how-schools-are-helping-struggling-pupils-cope-trauma-tai-po-fire",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "297da09838d0",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9230598273220380820,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b747848fe0ff0270",
-  "ts": "2026-12-05T16:17:15+08:00",
-  "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
-  "title_zh": "巴黎圣日耳曼 10-0 击败图卢兹，赢得第十场 Ligue 1 连胜",
-  "body": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
-  "summary": "巴黎圣日耳曼客场2-0战胜图卢兹，赢得第十场法甲联赛连胜，领先优势扩大至九分。",
-  "url": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2bdfecd99470",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 134158083032779152,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5191ec8a775b6f62",
-  "ts": "2026-12-05T16:15:53+08:00",
-  "title": "Host Hotels & Resorts controller sells $393,272 in common stock",
-  "title_zh": "Host Hotels & Resorts 控制员出售393,272股普通股",
-  "body": "",
-  "summary": "Host Hotels & Resorts 控制员出售393,272股普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/host-hotels--resorts-controller-sells-393272-in-common-stock-93CH-5068710",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f6a4045d6641",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5963200454727042114,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "de123258cce76d38",
-  "ts": "2026-12-05T16:15:40+08:00",
-  "title": "币安：正在设立一个后量子支持计划，初始承诺投入不低于1000万美元",
-  "title_zh": "",
-  "body": "币安：正在设立一个后量子支持计划，初始承诺投入不低于1000万美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcanzh4894365.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0e90edf5ee2d",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 5444163403674210382,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
