@@ -1,5 +1,56 @@
 [
  {
+  "id": "38ed57951fcccd04",
+  "ts": "2026-12-11T13:00:00+08:00",
+  "title": "Semiannual Report on Currency and Monetary Control (Summary)",
+  "title_zh": "日本央行《货币与货币控制半年报》（摘要）",
+  "body": "",
+  "summary": "日本央行发布半年报，讨论货币政策和汇率控制。",
+  "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+  "source": "日本央行",
+  "tier": "official",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.0,
+  "level": "L0",
+  "impact": "可能影响日元汇率及日本股市表现。",
+  "cluster_id": "17bae248899c",
+  "sources": [
+   "日本央行"
+  ],
+  "pushed": false,
+  "sh": 16724447208200234361,
+  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6b93f588c6097da6",
+  "ts": "2026-12-11T12:59:59+08:00",
+  "title": "随着科技股抛售加剧，印度作为AI对冲标的的吸引力凸显",
+  "title_zh": "随着科技股抛售加剧，印度作为AI对冲标的的吸引力凸显",
+  "body": "周五亚洲股市普遍下跌，但印度股市展现出强劲的韧性，再次证明了其作为新兴市场中最清晰的避风港地位，以抵御AI相关股票的进一步下滑。印度Nifty指数早盘几乎持平。考虑到韩国和中国台湾股市跌幅均超过4%，这一表现尤为亮眼。此前在2026年打压印度股市的诸多不利因素正开始缓解。印度总理莫迪将于周六会见加拿大总理，两国正接近达成一项临时贸易协议。此外，原油价格持续走低，布伦特原油价格已稳稳跌破每桶90美元——这一点至关重要，因为2026年油价飙升曾对印度造成直接冲击。",
+  "summary": "印度股市在亚洲股市普遍下跌中表现强劲，Nifty指数持平，与韩国、中国台湾股市跌幅较大形成对比。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3337909.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "印度股市表现可能吸引部分资金流入，对相关ETF和期货市场产生间接影响。",
+  "cluster_id": "c1cc7dfb5b92",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 2462137221083329521,
+  "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "4a8da58d5b4f4627",
   "ts": "2026-12-11T12:58:19+08:00",
   "title": "渣打银行预计英国央行将在2026年12月加息25个基点，此前预测为2027年2月加息",
@@ -17,11 +68,12 @@
   "impact": "",
   "cluster_id": "0b674af0edc1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11757351760420804400,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '英国央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "797a4abd3318f294",
@@ -11708,7 +11760,8 @@
   "impact": "",
   "cluster_id": "quote:sz3990",
   "sources": [
-   "行情异动"
+   "行情异动",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 4622472788325438987,
@@ -502947,55 +503000,5 @@
   "pushed": false,
   "sh": 15447185501741951978,
   "reason": "tier=55 ent=2['BIS', 'bis'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=2 burst=3"
- },
- {
-  "id": "985140b75f7beea6",
-  "ts": "2026-12-04T17:12:21+08:00",
-  "title": "虹软科技：拟变更43.9万股回购股份用途为注销",
-  "title_zh": "虹软科技：拟变更43.9万股回购股份用途为注销",
-  "body": "虹软科技公告称，公司拟将2024年回购计划所回购的43.9万股股份用途，由“用于员工持股计划或股权激励”变更为“用于注销并相应减少注册资本”。该部分股份占当前总股本的0.11%，回购资金总额为1319.85万元。注销完成后，公司总股本将由40117.04万股减少至40073.14万股，注册资本相应减少。相关事项尚需股东会审议，待通过后将办理股份注销、工商变更登记及章程修订等手续。",
-  "summary": "虹软科技将回购股份用途由员工持股计划变更为注销。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizh9558823.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "公司股本减少，可能影响股价。",
-  "cluster_id": "ef7488ea9a66",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1465782448739405701,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "d33ce8a6a49d23b4",
-  "ts": "2026-12-04T17:12:17+08:00",
-  "title": "石药创新：SYS6010 III期临床研究结果公布 疾病进展或死亡风险显著降低64%",
-  "title_zh": "石药创新：SYS6010 III期临床研究结果公布 疾病进展或死亡风险显著降低64%",
-  "body": "【石药创新：SYS6010 III期临床研究结果公布 疾病进展或死亡风险显著降低64%】石药创新(300765.SZ)公告称，公司控股子公司巨石生物在2026年欧洲肿瘤内科学会亚洲年会上以优选口头报告形式公布了靶向EGFR抗体偶联药物SYS6010的III期临床研究期中分析结果，并同步发表于《柳叶刀》。研究显示，SYS6010组中位无进展生存期为10.1个月，化疗组为5.7个月，疾病进展或死亡风险显著降低64%。客观缓解率为57.3%，化疗组为38.5%。安全性可控，未报告治疗相关死亡。",
-  "summary": "石药创新公布SYS6010 III期临床研究结果，疾病进展或死亡风险降低64%，客观缓解率57.3%",
-  "url": "https://finance.eastmoney.com/a/202612043947730634.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "石药创新股价可能受积极研究数据提振",
-  "cluster_id": "675037871717",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7909867770160423726,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
