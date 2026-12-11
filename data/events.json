@@ -1,5 +1,30 @@
 [
  {
+  "id": "329e8d53ee6264e5",
+  "ts": "2026-12-12T04:54:49+08:00",
+  "title": "美军在东太平洋打击所谓“贩毒船”致2人死亡",
+  "title_zh": "美军在东太平洋打击所谓“贩毒船”致2人死亡",
+  "body": "美军南方司令部11日在社交媒体发布消息说，美军当天在东太平洋打击一艘“贩毒船”，打死船上2人。消息称，在美军南方司令部指挥下，美军“西半球联合特遣部队”对一艘在东太平洋“既定贩毒路线上”的低矮船只实施打击，打死2名“毒品恐怖分子”。(新华社)",
+  "summary": "美军在东太平洋打击贩毒船，打死2人。",
+  "url": "https://news.10jqka.com.cn/20261212/c682815377.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6da173b8431b",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 5272657624998298896,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e73ab640bfa4a0c3",
   "ts": "2026-12-12T04:52:43+08:00",
   "title": "密尔沃基伊斯兰中心发生枪击事件，造成一人死亡，一人受伤；枪手也被认为已经死亡",
@@ -22,6 +47,30 @@
   "pushed": false,
   "sh": 1230654830239182875,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "ba21691732cfe802",
+  "ts": "2026-12-12T04:52:36+08:00",
+  "title": "据Politico：白宫正考虑组建新的由行业支持的AI安全小组",
+  "title_zh": "",
+  "body": "据Politico：白宫正考虑组建新的由行业支持的AI安全小组。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5d1c9427298e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7508743329016759905,
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "d1471d6db8b58ac5",
@@ -61,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ba0286434b23",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11300614365604853787,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "e7cacf82004ec992",
@@ -283,16 +333,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "可能缓解年末资金市场压力，对市场情绪有正面影响。",
   "cluster_id": "485103872938",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14534309501210267259,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502922,56 +502973,5 @@
   "pushed": false,
   "sh": 11689095007504142586,
   "reason": "tier=55 ent=2['财政部', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "2f1eb9d35c5b4ba3",
-  "ts": "2026-12-05T20:10:25+08:00",
-  "title": "从舞台迈向工位 中国机器人开启“作业模式”",
-  "title_zh": "从舞台迈向工位 中国机器人开启“作业模式”",
-  "body": "中新社安徽马鞍山12月5日电 (记者 张俊)2026人形机器人与具身智能实景实训挑战赛5日在安徽省马鞍山市举行，百余支队伍围绕物流分拣、精密装配、酒店清洁等13个真实场景展开比拼。",
-  "summary": "安徽省马鞍山市举办人形机器人实训挑战赛，涉及物流、装配、清洁等场景。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743433.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "机器人产业发展或影响相关产业链公司业绩。",
-  "cluster_id": "f30c487d6d34",
-  "sources": [
-   "中新网财经",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10757699947323789529,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7f7013f3eda0025f",
-  "ts": "2026-12-05T20:09:29+08:00",
-  "title": "一湾蚝田连一条运河 广西钦州大蚝的绿色转身",
-  "title_zh": "一湾蚝田连一条运河 广西钦州大蚝的绿色转身",
-  "body": "中新网钦州12月5日电 (记者 冯抒敏)冬日，广西钦州市茅尾海海面上，连片新型环保蚝排顺着平陆运河的水脉向远海延伸，蚝农迎来大蚝肥美的丰收时节。12月5日，在运河出海口的钦州沙井岛蚝情广场，蚝农一早将采收的鲜蚝运来，与八方游客分享丰收喜悦。",
-  "summary": "广西钦州茅尾海海面新型环保蚝排丰收，蚝农在沙井岛蚝情广场分享喜悦。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743446.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f7bd4fdf269c",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 3622357510173296071,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
