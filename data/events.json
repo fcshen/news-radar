@@ -1,5 +1,29 @@
 [
  {
+  "id": "1786d2bf7d9abac6",
+  "ts": "2026-12-11T22:26:14+08:00",
+  "title": "博通美股盘前涨超2%",
+  "title_zh": "",
+  "body": "博通美股盘前涨超2%，现报329.123美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcusnx3280027.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e264fde97b42",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5768653744146538305,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "1e1981ca02225759",
   "ts": "2026-12-11T22:24:18+08:00",
   "title": "戴尔科技美股盘前跌6.7%，恐将连续第二个交易日下跌，此前英伟达宣布改变商业模式",
@@ -10077,16 +10101,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 52.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "子公司破产重整或影响金龙鱼财务状况。",
   "cluster_id": "6accf009da3f",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 314521366615941874,
-  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -503121,30 +503147,5 @@
   "pushed": false,
   "sh": 10285327386277726339,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "be5122101a919fa2",
-  "ts": "2026-12-05T08:37:00+08:00",
-  "title": "库克、苏姿丰、陈福阳亮相台积电新厂动土典礼",
-  "title_zh": "库克、苏姿丰、陈福阳亮相台积电新厂动土典礼",
-  "body": "台积电举行美国亚利桑纳州Fab21 P5新厂动土典礼，苹果董事会执行董事长库克、AMD CEO苏姿丰、博通执行长陈福阳及高通执行长Cristiano Amon上台致词祝贺时，希望台积电能提供更多产能。台积电于美国时间4日举行Fab21 P5新厂区动土典礼，库克上台致词祝贺时表示，我们很自豪能成为这座晶圆厂的第一个客户，也是最大的客户。苏姿丰表示，我要感谢总统特朗普及其政府对美国半导体产业的大力支持。当然也要感谢台积电，每当我们想要推动一项极具企图心、充满挑战的计划时，台积电总是我们第一个联系的合作伙伴。陈福阳指出，他常常向台积电董事长魏哲家说，希望能取得更多产能，因为博通订单动能相当强劲。",
-  "summary": "台积电美国亚利桑纳州新厂举行动土典礼，苹果、AMD、博通、高通高层出席。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "台积电产能扩张或影响半导体产业链供需。",
-  "cluster_id": "d07c23795559",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12282168919408032800,
-  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
