@@ -1,5 +1,30 @@
 [
  {
+  "id": "35bee33885a39aaf",
+  "ts": "2026-12-11T23:50:47+08:00",
+  "title": "比尔·盖茨批评特朗普推动黄仁勋复职 称政府干预“非常不寻常”",
+  "title_zh": "比尔·盖茨批评特朗普推动黄仁勋复职 称政府干预“非常不寻常”",
+  "body": "微软联合创始人比尔·盖茨批评美国总统唐纳德·特朗普推动黄仁勋重新担任英伟达首席执行官，称这一干预“非常不寻常”。“一个共和党政府告诉公司董事会该怎么做，这是非常不寻常的，”盖茨表示。“特朗普政府联系公司董事会并施加影响。我不了解英伟达事件的细节，但我认为事情不应该这样运作，”他补充说，并提及特朗普政府持有竞争对手芯片制造商英特尔的股份。盖茨还表示，即使黄仁勋不担任首席执行官，英伟达也能够继续蓬勃发展。“他做得非常出色，但英伟达有很多人才可以继续把工作做好，”他说。",
+  "summary": "比尔·盖茨批评特朗普干预英伟达董事会，称政府干预不寻常。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcuspa5870633.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "英伟达事件可能影响相关芯片行业公司股价。",
+  "cluster_id": "c9e4ea860ef3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9762924691632973001,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ac2a19d7e143bccb",
   "ts": "2026-12-11T23:49:03+08:00",
   "title": "市场消息：美国给予由俄方控股的塞尔维亚石油公司 NIS 制裁豁免",
@@ -46,6 +71,31 @@
   "pushed": false,
   "sh": 3698952354892444055,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4d90dcbc13d68622",
+  "ts": "2026-12-11T23:47:00+08:00",
+  "title": "Congress looks poised to avert a government shutdown — but get ready for more budget battles next year",
+  "title_zh": "国会避免政府关门，但明年预算战在即",
+  "body": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+  "summary": "民主党接管国会，明年预算战将加剧。",
+  "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "869bf704abb0",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 3881434520900903922,
+  "reason": "tier=80 ent=1['congress'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -187,17 +237,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8d88f62ca25f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7026147265702771791,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "ec42683aafca88cc",
@@ -503039,55 +503090,5 @@
   "pushed": false,
   "sh": 13325641805917007818,
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=10 burst=5"
- },
- {
-  "id": "292c61afee23d970",
-  "ts": "2026-12-05T12:18:04+08:00",
-  "title": "美国总统特朗普：他将于2027年1月1日出任新闻秘书",
-  "title_zh": "",
-  "body": "美国总统特朗普：他将于2027年1月1日出任新闻秘书。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c8493b5dc9dd",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14753500899726536458,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "18621390af764b05",
-  "ts": "2026-12-05T12:18:00+08:00",
-  "title": "闵行区与国网上海市电力公司共促经济社会发展合作协议签约仪式举行",
-  "title_zh": "闵行区与国网上海市电力公司共促经济社会发展合作协议签约",
-  "body": "【闵行区与国网上海市电力公司共促经济社会发展合作协议签约仪式举行】据“上海力道”公众号消息，12月3日，闵行区人民政府与国网上海市电力公司《关于“十五五”期间共同促进闵行区经济社会发展的合作协议》签约仪式举行。区委书记董依雯，国网上海市电力公司党委书记、董事长钟筱军见证签约并讲话。",
-  "summary": "闵行区政府与国网上海市电力公司签署合作协议，共同促进区域经济社会发展。",
-  "url": "https://finance.eastmoney.com/a/202612053948394175.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cbec52fbc247",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16740368116627299436,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
