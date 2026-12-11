@@ -62,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关企业投资布局。",
   "cluster_id": "411bc74951ab",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1022299481945433657,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -113,16 +114,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "电网优化可能影响相关电力设备股",
   "cluster_id": "c51632b53ed9",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17254617725985379219,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -198,6 +200,31 @@
   "pushed": false,
   "sh": 16528928889578907635,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "59f1d8c989771ee2",
+  "ts": "2026-12-11T09:51:12+08:00",
+  "title": "Under $2 a week: Get AI stock picks up to +462% before the sale ends",
+  "title_zh": "Under $2 a week: Get AI stock picks up to +462% before the sale ends",
+  "body": "",
+  "summary": "提供人工智能股票推荐，售价低于2美元/周，推荐股票涨幅可达462%，促销活动即将结束。",
+  "url": "https://www.investing.com/news/stock-market-news/under-2-a-week-get-ai-stock-picks-up-to-462-before-the-sale-ends-5080866",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能吸引投资者关注人工智能相关股票，影响相关ETF和期货交易。",
+  "cluster_id": "6cf3f4ef46cf",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 417040782558241371,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -300,6 +327,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "fba79cbfdc0501a7",
+  "ts": "2026-12-11T09:49:09+08:00",
+  "title": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+  "title_zh": "活动家利用新美国法律挑战Meta路易斯安那数据中心",
+  "body": "",
+  "summary": "活动家利用新美国法律挑战Meta在路易斯安那的数据中心建设。",
+  "url": "https://www.investing.com/news/stock-market-news/activists-invoke-new-us-law-to-challenge-metas-louisiana-data-centre-5080859",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6d32fc08a434",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 287740733871478789,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2da8d3f3e5bb7508",
   "ts": "2026-12-11T09:46:42+08:00",
   "title": "外交部阿富汗事务特使岳晓勇出席联合国阿富汗问题特使会议",
@@ -349,6 +401,56 @@
   "pushed": false,
   "sh": 9248780482557890459,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8c0dc8983b043c36",
+  "ts": "2026-12-11T09:46:09+08:00",
+  "title": "Caleres CEO John W Schmidt buys $175,763 in company stock",
+  "title_zh": "Caleres CEO 约翰·W·施密特购买17.6万美元公司股票",
+  "body": "",
+  "summary": "Caleres首席执行官约翰·W·施密特购买价值17.6万美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/caleres-ceo-john-w-schmidt-buys-175763-in-company-stock-93CH-5080855",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f69999b305b4",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10589670273692754675,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1199f3fa7c30bc53",
+  "ts": "2026-12-11T09:45:44+08:00",
+  "title": "Kimbell Royalty Partners controller sells $49,630 in common units",
+  "title_zh": "Kimbell Royalty Partners 控制员出售 49,630 股普通单位",
+  "body": "",
+  "summary": "Kimbell Royalty Partners 控制员出售 49,630 股普通单位。",
+  "url": "https://www.investing.com/news/insider-trading-news/kimbell-royalty-partners-controller-sells-49630-in-common-units-93CH-5080852",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "46a64ca4d9a3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10417547738101859522,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b326aea50b23748c",
@@ -447,6 +549,31 @@
   "pushed": false,
   "sh": 489490588248471980,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "94c666628a04c5e3",
+  "ts": "2026-12-11T09:42:30+08:00",
+  "title": "Uzbekistan’s Javokhir Sindarov wins World Chess Championship at 21",
+  "title_zh": "乌兹别克斯坦的贾沃基尔·辛达罗夫赢得世界象棋锦标赛",
+  "body": "Sindarov secured the title with a game to spare in the 14-game match against Gukesh Dommaraju of India.",
+  "summary": "乌兹别克斯坦棋手辛达罗夫在14盘比赛中击败印度棋手多马尔朱，赢得世界象棋冠军。",
+  "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "81f31e875692",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2907143947581411488,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "ee7913f12f42613f",
@@ -859,16 +986,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9360ed564d1b",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 255685004850662461,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2865,6 +2993,31 @@
   "engine": "primary"
  },
  {
+  "id": "d80700d329cfc0b0",
+  "ts": "2026-12-11T09:09:52+08:00",
+  "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+  "title_zh": "Anthropic称自动化AI研究带来的灾难性风险现'不确定'",
+  "body": "",
+  "summary": "Anthropic表示，自动化AI研究可能带来的灾难性风险目前存在不确定性。",
+  "url": "https://www.channelnewsasia.com/business/anthropic-says-catastrophic-risk-automated-ai-research-now-uncertain-6709191",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "df9b9e47747b",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 14196618309158943050,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "5209725c5e0c7440",
   "ts": "2026-12-11T09:09:51+08:00",
   "title": "广期所钯主力合约大跌5%",
@@ -4500,16 +4653,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "芯片安全担忧可能影响相关产业链公司股价。",
   "cluster_id": "d834b21932b6",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 14058163671418023029,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -11513,17 +11667,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 69.0,
-  "level": "L1",
+  "score": 71.0,
+  "level": "L2",
   "impact": "美元走强或影响人民币汇率，可能影响A股和期货市场。",
   "cluster_id": "a32f9a996c6d",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5310852272781459518,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "886e4530cf6065af",
@@ -502801,154 +502957,6 @@
   "pushed": false,
   "sh": 117450904889895947,
   "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "31338a110db5d6a8",
-  "ts": "2026-12-04T15:55:57+08:00",
-  "title": "中触媒：公司合成法高纯石英砂目前仍处于中试阶段，尚未进入试生产",
-  "title_zh": "中触媒：公司合成法高纯石英砂目前仍处于中试阶段，尚未进入试生产",
-  "body": "有投资者在互动平台向中触媒（688267.SH）提问，公司高纯石英砂氧化硅进入试产阶段了么？据调查，多家上市公司都有研究合成石英砂，江翰新材因为买不到高温设备而终止了该项目，公司合成高纯石英砂的路线是和其他上市公司的不同？该技术需要的高温设备公司能买到么？12月4日，公司回答表示，公司合成法高纯石英砂目前仍处于中试阶段，尚未进入试生产。",
-  "summary": "中触媒合成法高纯石英砂处于中试阶段，未进入试生产。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5794723.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "公司技术进展可能影响相关产业链投资预期。",
-  "cluster_id": "fd7e56f2c89b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10200702131853169057,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e895d644402e106e",
-  "ts": "2026-12-04T15:55:52+08:00",
-  "title": "河钢集团与中集集团深化战略合作",
-  "title_zh": "河钢集团与中集集团深化战略合作",
-  "body": "据河钢集团消息，12月3日，河钢集团与中集集团围绕深化战略合作开展深入交流。双方表示，将立足各自产业布局，围绕钢材供应链协同、装备技术服务共享、清洁能源项目开发、海外市场拓展等方向持续深化对接，拓展务实合作。",
-  "summary": "河钢集团与中集集团就深化战略合作进行交流，涉及钢材供应链、技术服务、清洁能源和海外市场。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5794686.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关产业链公司股价和业务合作预期。",
-  "cluster_id": "130656a7d28e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16939731494993186234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "dbd6ade76197e998",
-  "ts": "2026-12-04T15:55:01+08:00",
-  "title": "马斯克：SI和机器人将带来“全民高收入”",
-  "title_zh": "",
-  "body": "【马斯克：SI和机器人将带来“全民高收入”】12月4日，据财联社报道，在特斯拉股东大会上，马斯克预计，人形机器人将于2027年四季度前后实现规模化生产，并表示目前几乎所有制造设备均由特斯拉自主生产。据第一财经报道，马斯克在大会上还表示，超级智能（SI）和机器人技术光明的一面令人兴奋，未来有可能带来“全民高收入”，几乎任何人想要什么都能拥有。他同时提醒，也要警惕超级智能和机器人技术不好的一面。",
-  "summary": "",
-  "url": "http://finance.eastmoney.com/a/202612043947667660.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5127b84136e4",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7263888714755718606,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "200430188525dfb5",
-  "ts": "2026-12-04T15:54:56+08:00",
-  "title": "上海贝岭：BL1035产品目前已完成客户送样并进入客户验证阶段",
-  "title_zh": "上海贝岭：BL1035产品目前已完成客户送样并进入客户验证阶段",
-  "body": "12月4日，公司回答表示，公司无回购股份计划，公司已披露《上海贝岭2025年年度权益分派实施公告》，每股派发现金红利0.12元（含税），共计派发现金红利85,070,796.36元，占2025年年度归属于上市公司股东净利润的比例为36.01%。BL1035是公司推出的四通道模拟前端芯片产品，目前已完成客户送样并进入客户验证阶段，后续公司将密切关注客户导入验证情况及市场需求情况统筹安排产品生产和订单交付工作。公司通过多种渠道就公司经营发展动态和业绩信息等情况与投资者保持沟通。",
-  "summary": "上海贝岭BL1035芯片完成客户送样，进入验证阶段。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkaycth9826129.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "公司业绩分红，关注芯片产品进展可能影响股价。",
-  "cluster_id": "3ed83b143a6b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17078223053550390112,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3217d648e0f4da4d",
-  "ts": "2026-12-04T15:54:54+08:00",
-  "title": "德意志银行：将阿斯麦目标价从2150欧元下调至1750欧元",
-  "title_zh": "",
-  "body": "德意志银行：将阿斯麦目标价从2150欧元下调至1750欧元。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c388079323a5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8239712197845376900,
-  "reason": "tier=55 ent=1['阿斯麦'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "cf4cd1e9bcc22cdf",
-  "ts": "2026-12-04T15:54:47+08:00",
-  "title": "中曼石油：目前温宿油田处于稳产阶段，产量总体保持稳定",
-  "title_zh": "中曼石油：温宿油田稳产，产量稳定",
-  "body": "12月4日，公司回答表示，公司2026年前三季度温宿项目实现原油产量46.04万吨。目前温宿油田处于稳产阶段，产量总体保持稳定。后续公司将持续开展滚动勘探开发，按计划推进新井钻井投产，做好老井措施和注水开发等工作。",
-  "summary": "中曼石油2026年前三季度温宿油田产量46.04万吨，稳产阶段。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5793762.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "油田稳产或影响相关能源股表现。",
-  "cluster_id": "186b08d643b1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9872569242447294772,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
