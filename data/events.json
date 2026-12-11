@@ -1,5 +1,30 @@
 [
  {
+  "id": "e7d9b368ad81c89c",
+  "ts": "2026-12-12T00:14:32+08:00",
+  "title": "交易员基本取消了有关美联储 2027 年加息超过两次的押注",
+  "title_zh": "",
+  "body": "交易员基本取消了有关美联储 2027 年加息超过两次的押注。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcuwuy5752259.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 94.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "25a98936be75",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 11549396527463184626,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "79a2ae9f037c18e6",
   "ts": "2026-12-12T00:13:17+08:00",
   "title": "Japan's Sojitz to buy US food, beverage plant builder Dennis",
@@ -61,17 +86,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "75c220fecff9",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9889714239234049907,
-  "reason": "tier=55 ent=2['美联储', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['美联储', '白宫'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "c42f14d3f8310a4b",
+  "ts": "2026-12-12T00:11:27+08:00",
+  "title": "Blumenthal Urges Inquiry of Google for Potential School Tech ‘Monopoly’",
+  "title_zh": "Blumenthal 呼吁调查谷歌潜在学校技术垄断",
+  "body": "Federal agencies should investigate whether Google used its large presence in U.S. schools to push its A.I. into classrooms, the senator said.",
+  "summary": "参议员Blumenthal建议调查谷歌是否利用其在美学校的影响力推广AI技术。",
+  "url": "https://www.nytimes.com/2026/12/11/business/blumnethal-google-ai-schools.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "be2f139e2a9e",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 13920627685746314617,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "c0b9702c735cf861",
@@ -296,6 +347,31 @@
   "pushed": false,
   "sh": 2854106370295453241,
   "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6e62ba150b043569",
+  "ts": "2026-12-12T00:04:27+08:00",
+  "title": "Brazil Backs Lula Plan to Curb Spending, Tax Banks and Big Techs",
+  "title_zh": "巴西国会批准卢拉削减开支计划",
+  "body": "Brazil’s Congress granted final approval to President Luiz Inácio Lula da Silva’s plan to rein in mounting public debt, backing legislation to limit spending growth while raising taxes on bank profits and digital services from large technology firms.",
+  "summary": "巴西国会通过卢拉总统计划，限制支出增长，提高银行和大科技公司税收。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-11/brazil-backs-lula-plan-to-curb-spending-tax-banks-and-big-techs",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "巴西政策或影响相关行业盈利预期。",
+  "cluster_id": "bb1b1903636b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4634771769457969297,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502997,78 +503073,5 @@
   "sh": 9273764923224147478,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "7ad43d064f5e8797",
-  "ts": "2026-12-05T13:30:46+08:00",
-  "title": "金山软件：雷军与求伯君终止投票同意安排",
-  "title_zh": "金山软件：雷军与求伯君终止投票同意安排",
-  "body": "【金山软件：雷军与求伯君终止投票同意安排】12月4日，金山软件在港交所公告，公司董事会获悉，雷军与求伯君于当日签订终止协议，此前双方订立的投票同意安排已被终止，终止后雷军持股约23.41%。",
-  "summary": "金山软件雷军与求伯君终止投票同意安排，雷军持股约23.41%",
-  "url": "https://finance.eastmoney.com/a/202612053948409595.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "公司股权结构变动，或影响股价波动",
-  "cluster_id": "20b6c4ebb753",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17756889198540938981,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bd77f375d98604c4",
-  "ts": "2026-12-05T13:29:52+08:00",
-  "title": "Transnet：Transnet港口码头周五在其集装箱码头的一个操作系统中检测到恶意软件",
-  "title_zh": "",
-  "body": "网络威胁发生后，没有数据受到影响，德班门户码头未受影响。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkcahsr4687051.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ae141f86c9c8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17098976796305570408,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5b37385855f0734f",
-  "ts": "2026-12-05T13:29:42+08:00",
-  "title": "南非运输网络公司：遭遇网络威胁后未发生数据泄露，德班门户码头未受影响",
-  "title_zh": "",
-  "body": "南非运输网络公司：遭遇网络威胁后未发生数据泄露，德班门户码头未受影响。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "86f94199f867",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5607300131388412731,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
