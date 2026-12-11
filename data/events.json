@@ -1,5 +1,81 @@
 [
  {
+  "id": "8783b4ad74850d62",
+  "ts": "2026-12-11T21:20:25+08:00",
+  "title": "欧盟委员会主席冯德莱恩：现在可以看到俄罗斯承受的压力",
+  "title_zh": "欧盟委员会主席冯德莱恩：现在可以看到俄罗斯承受的压力",
+  "body": "2024年俄罗斯经济增长5%，2025年增长1%，今年增速再次减半。因此俄罗斯经济也承受着巨大压力，这归因于我们的制裁，当然也因为他们正将一切资源转向战争经济。",
+  "summary": "欧盟委员会主席冯德莱恩表示，俄罗斯经济因制裁和战争经济转向承受压力，2024年增长5%，2025年增长1%，今年增速减半。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "俄罗斯经济压力可能影响全球能源市场及大宗商品价格。",
+  "cluster_id": "20f394d1543a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 6475984230290324394,
+  "reason": "tier=55 ent=2['俄罗斯', '欧盟'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "31c19b69150ca363",
+  "ts": "2026-12-11T21:20:09+08:00",
+  "title": "非农录得负增长，CPI降温，1月真的还能加息吗",
+  "title_zh": "",
+  "body": "金十研究员高阳、文成双导师直播分析>",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 84.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "6b843b6891ad",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 16576172124777057346,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "202d99a1f3a399c4",
+  "ts": "2026-12-11T21:19:51+08:00",
+  "title": "公司未来是否升级、研究量子科技密码加密技术？世纪恒通回应",
+  "title_zh": "公司未来是否升级、研究量子科技密码加密技术？世纪恒通回应",
+  "body": "有投资者向世纪恒通（301428.SZ）提问，Anthropic（ANT.US）公开四篇格密码学理论论文，现有加密技术风险显现。公司未来是否升级、研究量子科技密码加密技术？12月11日，公司回答表示，公司未涉及量子科技领域相关业务。",
+  "summary": "世纪恒通否认涉量子科技密码加密技术。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcunfi4923684.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关概念股表现。",
+  "cluster_id": "40aa8de33807",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3122083770476728101,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ffce5fdccd21138c",
   "ts": "2026-12-11T21:17:29+08:00",
   "title": "贵阳农商银行“换帅”：张伟已出任党委书记、董事长人选",
@@ -137,16 +213,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "医疗器械板块可能受关注。",
   "cluster_id": "70a386354cf6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10235839011067069547,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -235,16 +312,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "05985242a41e",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4680593124929938409,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "27dcd37b829ac7d0",
@@ -343,6 +421,31 @@
   "pushed": false,
   "sh": 13852429166353598280,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e858c99c1021314e",
+  "ts": "2026-12-11T21:12:53+08:00",
+  "title": "Dollar set for seventh consecutive weekly rise as traders seek safety",
+  "title_zh": "美元连续第七周上涨，交易者寻求避险",
+  "body": "",
+  "summary": "美元连续第七周上涨，交易者寻求避险资产。",
+  "url": "https://www.channelnewsasia.com/business/dollar-set-seventh-consecutive-weekly-rise-traders-seek-safety-6709216",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "避险情绪可能推高部分资产价格。",
+  "cluster_id": "dfa315b638ae",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 8499101768192887927,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -496,6 +599,30 @@
   "sh": 1162359471284180106,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "38f783895b74bef4",
+  "ts": "2026-12-11T21:11:23+08:00",
+  "title": "（近观中国）从习近平引述的谚语，读懂G20合作之道",
+  "title_zh": "",
+  "body": "中新社北京12月11日电 题：从习近平引述的谚语，读懂G20合作之道",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747139.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "abc1d983bb58",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 12422410549272828269,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "e5eda4651e8051fd",
@@ -2538,16 +2665,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "国际油价波动可能影响能源类ETF表现。",
   "cluster_id": "e0bec0f268ac",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "BBC Business"
   ],
   "pushed": true,
   "sh": 412806548973830149,
-  "reason": "tier=55 ent=2['iran', 'netanyahu'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=8 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['iran', 'netanyahu'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=8 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -503014,127 +503142,6 @@
   "pushed": false,
   "sh": 14087627560761165569,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0be58e689d2890d8",
-  "ts": "2026-12-05T06:07:23+08:00",
-  "title": "惠誉：此次评级调整反映出惠誉的评估结果，即匈牙利新政府对改革的承诺将增强政策可信度",
-  "title_zh": "",
-  "body": "惠誉：此次评级调整反映出惠誉的评估结果，即匈牙利新政府对改革的承诺将增强政策可信度。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmnz4914117.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3a4a62ab2c91",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13703761249340149936,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "97c1f7b1d935faa0",
-  "ts": "2026-12-05T06:06:42+08:00",
-  "title": "亚马逊授予最多再购买20亿美元票据的选择权",
-  "title_zh": "",
-  "body": "亚马逊授予最多再购买20亿美元票据的选择权。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpe8399247.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "502e7dad312a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7422757028297221756,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "de90b85271da1286",
-  "ts": "2026-12-05T06:06:36+08:00",
-  "title": "亚马逊向合格机构买家发出票据发行要约",
-  "title_zh": "",
-  "body": "亚马逊向合格机构买家发出票据发行要约。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5250649.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a7e58e311f40",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15397963387700847469,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "8cc79235bc7f58c2",
-  "ts": "2026-12-05T06:06:26+08:00",
-  "title": "亚马逊拟发行130亿美元2030年到期可转换优先债券",
-  "title_zh": "",
-  "body": "亚马逊拟发行130亿美元2030年到期可转换优先债券。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-05/detail-inkazmpp5250554.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fffdff32f840",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9606746867448947549,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "acbd3db9c1d3205d",
-  "ts": "2026-12-05T06:06:02+08:00",
-  "title": "TCGX Acquisition Corp. II completes $100 million IPO and private placement",
-  "title_zh": "TCGX Acquisition Corp. II 完成 1 亿美元 IPO 及私募",
-  "body": "",
-  "summary": "TCGX Acquisition Corp. II 完成总额 1 亿美元的首次公开募股和私募。",
-  "url": "https://www.investing.com/news/sec-filings/tcgx-acquisition-corp-ii-completes-100-million-ipo-and-private-placement-93CH-5068171",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "36965f92d4a4",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4367739268683228465,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
