@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2df2dba00c6e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12795024861872457749,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -47,6 +49,31 @@
   "pushed": false,
   "sh": 4779478567455647811,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "039a4f77dfe6271c",
+  "ts": "2026-12-11T15:40:30+08:00",
+  "title": "机构：日元有升值空间，但走势或不平稳",
+  "title_zh": "机构：日元有升值空间，但走势或不平稳",
+  "body": "金十数据12月11日讯，普徕仕投资组合专家丹·赫尔利在一份报告中表示，随着市场预期日本央行将进一步加息，该机构预计日元将走强。赫尔利表示，随着日本与美国之间的利率差距收窄，美元兑日元仍处于150日元中段的水平，与两国利差的变化方向并不相符。普徕仕预计，日元将在2027年全年逐步升值，但升值过程可能并不平稳。LSEG数据显示，日本央行政策利率目前为1.25%，货币市场预计到2027年底累计加息56个基点。",
+  "summary": "普徕仕预计日元2027年将逐步升值，但过程可能不平顺。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "日元升值可能影响日元相关资产表现。",
+  "cluster_id": "85bc69dd2bae",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1894806040977242128,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -160,17 +187,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "中东地缘政治紧张可能影响能源市场。",
   "cluster_id": "eb205075f4ce",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11854248388744874188,
-  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -221,6 +249,31 @@
   "pushed": false,
   "sh": 15302502722384232450,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9ee61fad356eb31c",
+  "ts": "2026-12-11T15:39:11+08:00",
+  "title": "今年已有超440艘次邮轮从上海邮轮口岸出入境",
+  "title_zh": "今年已有超440艘次邮轮从上海邮轮口岸出入境",
+  "body": "中新社上海12月11日电 (陈静 卢姣)上海边检总站浦江边检站(下称：浦江边检站)方面11日披露，今年截至12月10日，该站累计查验出入境邮轮超440艘次、出入境旅客数超143万人次。",
+  "summary": "上海浦江边检站今年查验出入境邮轮超440艘次，旅客超143万人次。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746882.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e66d920caacd",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 16396383471668977350,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -523,6 +576,31 @@
   "engine": "primary"
  },
  {
+  "id": "590ac9470d611cd8",
+  "ts": "2026-12-11T15:37:18+08:00",
+  "title": "（经济观察）强化就业优先政策 中国筑牢民生底线",
+  "title_zh": "（经济观察）强化就业优先政策 中国筑牢民生底线",
+  "body": "中新社北京12月11日电 (记者 刘文文)中央经济工作会议12月9日至10日在北京举行。会议提出“强化就业优先政策”，并将就业优先战略与扩大内需战略一同置于做好明年经济工作的“突出位置”。受访专家表示，此举意在强化宏观政策协同，打通民生改善与经济发展的良性循环。",
+  "summary": "中央经济工作会议强调就业优先政策，与扩大内需战略并重。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746881.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "宏观政策协同可能影响市场预期，需关注就业相关板块表现。",
+  "cluster_id": "b9c7a0365f1a",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 6349980910619086721,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "aadd0c7ae59f21cd",
   "ts": "2026-12-11T15:36:59+08:00",
   "title": "金地集团：2026年11月签约金额16.7亿元，同比增长9.87%",
@@ -535,16 +613,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "房地产板块业绩表现或受关注。",
   "cluster_id": "cb10c6e6a5f6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14372082599259061479,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -609,16 +688,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fac6a6eb2d1d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11636627107174685251,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0585c0022525eb77",
@@ -643,6 +723,31 @@
   "pushed": false,
   "sh": 14417644905729695581,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "185a88a55a2e69a7",
+  "ts": "2026-12-11T15:36:41+08:00",
+  "title": "投行道明考恩将Strategy目标价从260美元下调至180美元",
+  "title_zh": "投行道明考恩将Strategy目标价从260美元下调至180美元",
+  "body": "【投行道明考恩将Strategy目标价从260美元下调至180美元】投行道明考恩(TD Cowen)将Strategy目标价从260美元下调至180美元。",
+  "summary": "道明考恩下调Strategy目标价至180美元。",
+  "url": "https://finance.eastmoney.com/a/202612113953442071.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响相关ETF和期货价格预期。",
+  "cluster_id": "b61caf6c432c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4640967614175139476,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1108,16 +1213,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "离岸金融试点可能影响相关金融产品发展。",
   "cluster_id": "83b6dc06535f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2691052511210291300,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1310,16 +1416,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响跨境资金流动，需关注监管政策变化。",
   "cluster_id": "80e4dc6b8ccf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2624555421989497865,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1384,16 +1491,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "地方金融组织监管加强，市场风险偏好可能调整。",
   "cluster_id": "d39b63b66f8f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8249921676579469032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1409,16 +1517,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "原料药上市可能影响公司业绩及行业竞争格局。",
   "cluster_id": "0487dfc7f770",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 297877056592782346,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1660,17 +1769,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能提升金融科技应用水平，影响相关科技股表现。",
   "cluster_id": "b991900dbb2b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14072870280436400424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -3437,16 +3547,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "41bb9ccdcc42",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16198198613032633354,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "7cd975c46f700ba5",
@@ -502926,105 +503037,5 @@
   "pushed": false,
   "sh": 429243492650383290,
   "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "3962d02c3586df24",
-  "ts": "2026-12-04T19:05:04+08:00",
-  "title": "印度与美国举行双边反恐会谈",
-  "title_zh": "",
-  "body": "印度与美国举行双边反恐会谈。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizp5232131.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ef5e09e9f9a6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1742932088872692015,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "8acc14a34618181c",
-  "ts": "2026-12-04T19:05:01+08:00",
-  "title": "四川长虹：公司称生产经营正常",
-  "title_zh": "四川长虹：公司称生产经营正常",
-  "body": "四川长虹公告，公司股票于2026年12月2日至4日连续三个交易日内日收盘价格涨幅偏离值累计超过20%，属于股票交易异常波动。截至12月4日收盘，股价为8.6元/股，滚动市盈率为991.4倍，显著高于所属行业27.97倍的滚动市盈率。公司称生产经营正常，市场环境或行业政策未发生重大调整，生产成本和销售等情况未出现大幅波动；经自查及向控股股东、实际控制人核实，不存在应披露而未披露的重大信息。",
-  "summary": "四川长虹股票连续三个交易日涨幅超20%，公司称生产经营正常，无重大信息未披露。",
-  "url": "https://news.10jqka.com.cn/20261204/c682566120.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能引发投资者关注，需关注公司基本面及行业动态。",
-  "cluster_id": "f37d0ee96dbc",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 9314220113889687970,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "90b2f484289a8d50",
-  "ts": "2026-12-04T19:04:38+08:00",
-  "title": "欧盟委员会：本次征求意见活动的开放时间为2026年12月4日至2027年1月22日",
-  "title_zh": "",
-  "body": "欧盟委员会：本次征求意见活动的开放时间为2026年12月4日至2027年1月22日。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizp5231823.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6299d1c97214",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2776142013630530825,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "da6405a1ea2c0031",
-  "ts": "2026-12-04T19:04:20+08:00",
-  "title": "大唐电信：抗量子密码芯片相关研发处于预研阶段尚未产品化",
-  "title_zh": "大唐电信：抗量子密码芯片研发预研阶段",
-  "body": "大唐电信公告，公司股票交易在2026年12月2日和3日连续2个交易日收盘价格涨幅偏离值累计达到20%，属于股票交易价格异常波动的情形，公司已于2026年12月4日披露了股票交易异常波动公告。2026年12月4日，公司股票价格以涨停价收盘，自2026年12月1日收盘以来，公司A股股票收盘价格累计涨幅约33.06%。公司注意到近期市场对抗量子密码概念的关注，目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化。公司2026年前三季度营业收入较去年同期下滑13.68%，归属于上市公司股东的净利润亏损1.47亿元。",
-  "summary": "大唐电信抗量子密码芯片研发处于预研阶段，尚未产品化，股票价格连续两日异常波动。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayizu5556875.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能引发市场对大唐电信股价的短期关注。",
-  "cluster_id": "47605c90760d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14724755696063786948,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
