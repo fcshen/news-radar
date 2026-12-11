@@ -1,5 +1,31 @@
 [
  {
+  "id": "870fc0d8f3572053",
+  "ts": "2026-12-11T11:46:56+08:00",
+  "title": "日本央行发布薪资调查结果，支持进一步加息",
+  "title_zh": "日本央行发布薪资调查结果，支持进一步加息",
+  "body": "金十数据12月11日讯，日本央行表示，明年强劲加薪的势头正从大城市扩展至其他地区的企业，这进一步增强了继续加息的理由。日本央行周五发布的一份报告称：“通过日本央行总行及各地分支机构开展的访谈发现，许多地方企业表示，预计在2027财年继续加薪，加薪幅度将与2026财年大致相当。”日本央行表示，企业“在薪资制定方面仍然保持积极态度”。调查结果支持日本央行的判断，即工资稳步增长与物价上涨的良性循环将持续下去。这是支撑日本央行继续沿着加息路径推进的关键因素。市场普遍预计，日本央行将在下周五将基准利率上调25个基点至1.5%，许多机构预计2027年还会进一步采取行动。",
+  "summary": "日本央行调查发现企业预计明年继续加薪，支持进一步加息。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "日元走强，日元计价资产受益；日元贬值，出口股受益。",
+  "cluster_id": "c7f19fe33ec2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 2959528579626592450,
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=2 conv=0 combo=37 rel=40 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "5f744fcc66cf6cbf",
   "ts": "2026-12-11T11:46:14+08:00",
   "title": "外交部部长助理刘彬会见国际热核聚变实验堆组织总干事巴拉巴斯基",
@@ -12,16 +38,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2ee8b92e65cc",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15970128205797233767,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -163,16 +191,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关保险股投资情绪。",
   "cluster_id": "a41523383d1b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9665135120971549610,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -300,6 +329,31 @@
   "pushed": false,
   "sh": 17423180008028434316,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d0cba2ec4d1cd7d2",
+  "ts": "2026-12-11T11:37:54+08:00",
+  "title": "Japan core inflation seen above BOJ price target for third month: Reuters poll",
+  "title_zh": "日本核心通胀连续三月高于日本央行目标：路透社调查",
+  "body": "",
+  "summary": "路透社调查预测日本核心通胀连续三月超出日本央行目标。",
+  "url": "https://www.channelnewsasia.com/business/japan-core-inflation-seen-above-boj-price-target-third-month-reuters-poll-6709501",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "02e7558f4b89",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 6178052096638225533,
+  "reason": "tier=55 ent=1['boj'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -5856,16 +5910,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4066c6d3ec36",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10233431372277784432,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "9010607eeeac276a",
@@ -502935,57 +502990,6 @@
   "pushed": false,
   "sh": 14947326986985437686,
   "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6f4f63f61369feef",
-  "ts": "2026-12-04T16:50:14+08:00",
-  "title": "OpenAI reportedly trails internal targets; Bitcoin slumps - what’s moving markets",
-  "title_zh": "OpenAI 内部目标未达；比特币价格下跌 - 市场动态",
-  "body": "",
-  "summary": "OpenAI 内部目标未达成，比特币价格下跌。",
-  "url": "https://www.investing.com/news/economy-news/openai-reportedly-trails-internal-targets-bitcoin-slumps--whats-moving-markets-5066513",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "可能影响加密货币相关ETF表现。",
-  "cluster_id": "044be9127dbe",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5363479707202693212,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e6d5bbeec1224b20",
-  "ts": "2026-12-04T16:49:54+08:00",
-  "title": "炬芯科技：搭载第二代存内计算技术的SoC芯片已于近期流片",
-  "title_zh": "炬芯科技：搭载第二代存内计算技术的SoC芯片已于近期流片",
-  "body": "有投资者向炬芯科技（688049.SH）提问，请问公司目前端侧芯片第二代存内计算技术研发取得重大进展，目前拓展至音频以外区域进展是否顺利，预计明年能否带来新的增量收入和利润12月4日，公司在互动平台回答表示，公司第二代存内计算技术研发已经完成，搭载第二代存内计算技术的SoC芯片已于近期流片，预计明年可实现客户终端产品上市销售。",
-  "summary": "炬芯科技第二代存内计算技术SoC芯片流片完成，预计明年上市。",
-  "url": "https://finance.sina.cn/7x24/2026-12-04/detail-inkayctp5838791.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "炬芯科技股价可能受技术进展影响。",
-  "cluster_id": "2dfb30d6eba3",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 218858790926930094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
