@@ -1,5 +1,79 @@
 [
  {
+  "id": "bbe7e5011053f5c2",
+  "ts": "2026-12-11T09:04:08+08:00",
+  "title": "ST佳缘：公司AI业务尚未形成规模化收入",
+  "title_zh": "ST佳缘：公司AI业务尚未形成规模化收入",
+  "body": "ST佳缘12月11日在互动平台表示，公司依托2025年初投运的算力中心，提供包括军工及医疗等核心场景的一体机、AI应用开发、算力中心建设等安全可控的一体化AI解决方案。截至目前，公司AI业务尚未形成规模化收入。",
+  "summary": "ST佳缘表示，其AI业务尚未实现规模化收入。",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctkts5985668.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI业务进展可能影响公司业绩预期。",
+  "cluster_id": "6e86a1df7a8d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6928205057014979594,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8c38d1ef908bdce1",
+  "ts": "2026-12-11T09:02:53+08:00",
+  "title": "氢氧化锂、碳酸锂主力合约直线下跌，日内跌幅均超3%，现分别报72280元/吨、82500元/吨",
+  "title_zh": "氢氧化锂、碳酸锂主力合约直线下跌，日内跌幅均超3%，现分别报72280元/吨、82500元/吨",
+  "body": "氢氧化锂、碳酸锂主力合约直线下跌，日内跌幅均超3%，现分别报72280元/吨、82500元/吨。",
+  "summary": "氢氧化锂、碳酸锂主力合约价格下跌，跌幅均超3%",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "相关产业链公司股价可能受影响",
+  "cluster_id": "195c4fe29a71",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14857870038094807143,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "ec3a4f41f2b428ff",
+  "ts": "2026-12-11T09:02:50+08:00",
+  "title": "美国副总统万斯：特朗普签署了针对境外极端主义的行政命令",
+  "title_zh": "",
+  "body": "美国副总统万斯：特朗普签署了针对境外极端主义的行政命令。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3376993.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3fe44e244fe5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3962397627047167016,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "e1e6077687d54799",
   "ts": "2026-12-11T09:02:10+08:00",
   "title": "12月10日313股获融资买入超亿元 中际旭创获买入17.75亿元居首",
@@ -239,17 +313,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 65.2,
+  "score": 67.2,
   "level": "L1",
   "impact": "期货市场波动可能影响相关板块股票表现",
   "cluster_id": "564bae41f5e1",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3937209966890093165,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -521,6 +596,31 @@
   "pushed": false,
   "sh": 7316352330228881938,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "542c5fb395aa464c",
+  "ts": "2026-12-11T08:55:47+08:00",
+  "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+  "title_zh": "Cointelegraph 三倍杠杆比特币ETF首日交易下跌16.5%",
+  "body": "The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether.",
+  "summary": "Cointelegraph新推出的三倍杠杆比特币ETF首日交易下跌16.5%，提供超过2倍杠杆。",
+  "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能吸引部分投资者关注杠杆ETF，需警惕风险。",
+  "cluster_id": "6a39729a3631",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 14369047290044680236,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "2ace340ce0acb5c3",
@@ -502831,105 +502931,6 @@
   "pushed": false,
   "sh": 16329133093436834620,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a2afa331675b00d8",
-  "ts": "2026-12-04T15:29:24+08:00",
-  "title": "印尼总统提议中国与印尼在南海主张重叠的地区进行联合开发，中方回应",
-  "title_zh": "印尼总统提议中印尼南海联合开发，中方回应",
-  "body": "12月4日，外交部发言人郭嘉昆主持例行记者会。 安塔拉记者提问，在新亚洲论坛上，印尼总统表示曾向中方提议两国在南海主张重叠的地区进行联合开发，他表示两国此后已经达成了协议。请问中方如何看待这一倡议对塑造南海争端整体解决思路的影响？ 郭嘉昆表示，共同开发是联合国海洋法公约倡导的划界前临时安排，不影响当事国法律立场，这与中方搁置争议共同开发的理念高度契合。中方始终致力于同包括印尼在内的周边海上邻国一道，通过海上共同开发更好管控争议、推进合作、维护稳定、实现共赢。相信中印尼有关海上合作将直接惠及两国和两国人民，并将为建设和平友好合作的南海发挥积极示范作用。（北京日报）",
-  "summary": "印尼总统提议中印尼在南海重叠区域联合开发，外交部表示支持。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "南海合作可能影响相关资源类股票表现。",
-  "cluster_id": "03b2a96d996f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13038151992929973260,
-  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5aea8f57b26361ad",
-  "ts": "2026-12-04T15:28:27+08:00",
-  "title": "从中华优秀传统廉政文化中汲取思想智慧",
-  "title_zh": "",
-  "body": "【学思践悟】",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-04/10742655.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bac3ae5a8d1c",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 17982083713448448871,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d8f898cf0817e192",
-  "ts": "2026-12-04T15:28:20+08:00",
-  "title": "于东来连更7条动态 称“做胖东来企业并不是我喜欢的、甚至有点讨厌”",
-  "title_zh": "于东来连更7条动态 称“做胖东来企业并不是我喜欢的、甚至有点讨厌”",
-  "body": "【于东来连更7条动态 称“做胖东来企业并不是我喜欢的、甚至有点讨厌”】12月4日上午，胖东来创始人于东来在其个人账号上连续发布7条动态。在和胖东来相关的动态里，于东来提到，未来的胖东来是走向文明的象征，越来越多的人会因为胖东来文化，活得更加轻松自信、勇敢真诚、自由美好。“其实！做胖东来企业并不是我喜欢的、甚至有点讨厌！但这个选择的价值放大着爱的力量......”",
-  "summary": "胖东来创始人于东来连续发布7条动态，表示对做胖东来企业有抵触情绪。",
-  "url": "http://finance.eastmoney.com/a/202612043947644935.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "211824811714",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10747000791058915160,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "51c91c5a83fa0564",
-  "ts": "2026-12-04T15:28:15+08:00",
-  "title": "豪掷4.71亿美元中期选举惨败 特朗普超级PAC资金所剩无几",
-  "title_zh": "豪掷4.71亿美元中期选举惨败 特朗普超级PAC资金所剩无几",
-  "body": "美国联邦最新申报文件显示：特朗普政治团队依靠其规模庞大的超级政治行动委员会（Super PAC）豪掷4.71亿美元，最终共和党在中期选举遭遇溃败；本次大选周期落幕时，该账户几乎耗尽资金。 周四晚间披露、覆盖选举日前最后冲刺阶段的联邦选举申报材料显示，特朗普旗下超级政治行动委员会MAGA Inc．在上月末的剩余资金不足350万美元。 特朗普阵营在本次中期选举创下高额开支纪录，但投入付诸东流。选民对特朗普普遍不满，加之由他挑起的对伊朗战争推高油价，拖累共和党候选人在全美各地选情。 接下来，特朗普将进入总统任期最后阶段，在白宫剩余两年里，他不再拥有雄厚的政治资金库，用来对抗民主党或是党内不服从他的共和党议员。",
-  "summary": "特朗普超级PAC耗尽4.71亿美元资金，中期选举共和党败北。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "特朗普资金减少，可能影响其政策推行，间接影响市场情绪。",
-  "cluster_id": "6266018f3ee3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16291544953202567772,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
