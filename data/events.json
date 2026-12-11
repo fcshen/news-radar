@@ -1,5 +1,30 @@
 [
  {
+  "id": "671fd563bf88ccac",
+  "ts": "2026-12-12T05:23:16+08:00",
+  "title": "乌克兰总统泽连斯基表示，基辅汽车炸弹袭击案的主要嫌疑人是一名与俄罗斯有关联的退休人员，该嫌疑人已离开该国",
+  "title_zh": "乌克兰总统泽连斯基表示，基辅汽车炸弹袭击案嫌疑人已离开",
+  "body": "乌克兰总统泽连斯基表示，基辅汽车炸弹袭击案的主要嫌疑人是一名与俄罗斯有关联的退休人员，该嫌疑人已离开该国。",
+  "summary": "基辅汽车炸弹袭击案嫌疑人与俄罗斯有关联，已离开乌克兰。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d7377cda86fa",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11357745470837922061,
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f148505f5eee2cbe",
   "ts": "2026-12-12T05:23:03+08:00",
   "title": "美国证券交易委员会提议修改拜登政府时期针对GameStop事件出台的卖空规则",
@@ -163,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5843a5f22db7",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1866870587606377751,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "d236b2363b847526",
@@ -502935,29 +502961,5 @@
   "sh": 492094818267202659,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "60d7bb29bb3cf1c2",
-  "ts": "2026-12-05T21:06:10+08:00",
-  "title": "河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
-  "title_zh": "",
-  "body": "中新网石家庄12月5日电 题：河北锚定“一地三区”，京津冀生态环境支撑区建设为何要系统性重塑？",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743510.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "59c19d70ea16",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 7172964401157470325,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
