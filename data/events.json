@@ -62,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "可能促进国企改革相关板块表现",
   "cluster_id": "51cfc230f8bd",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1769565927514980402,
-  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -97,6 +98,31 @@
   "pushed": false,
   "sh": 4574080088876091666,
   "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b5fcef1142e51739",
+  "ts": "2026-12-12T09:35:57+08:00",
+  "title": "Eyewitness recounts surviving the Milwaukee mosque shooting",
+  "title_zh": "Milwaukee清真寺枪击事件目击者回忆",
+  "body": "A witness recounts the attack at the Milwaukee Islamic Dawah Center, describing how rapid gunfire interrupted his prayer",
+  "summary": "Milwaukee伊斯兰传教中心发生枪击，目击者描述祈祷时遭遇枪声",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_eyewitness-milwaukee-mosque-shooting-111226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe8af03b244b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 996893038017602739,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -168,17 +194,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "医药行业政策变动，影响相关企业盈利预期。",
   "cluster_id": "da15e759a705",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12686668255904079918,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -246,18 +273,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能影响医保相关板块表现",
   "cluster_id": "21dde3322a73",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "中新网时政"
+   "中新网时政",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11909237504762677605,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -298,17 +326,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "医药板块或受政策影响，关注相关企业成本和盈利能力变化。",
   "cluster_id": "880ff2826641",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12761325474616043746,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503005,31 +503034,6 @@
   "pushed": false,
   "sh": 6603689749796244835,
   "reason": "tier=55 ent=2['特斯拉', '英特尔'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f407c1ee3776c437",
-  "ts": "2026-12-06T05:31:12+08:00",
-  "title": "Paycom sales officer reports $247,800 stock sale",
-  "title_zh": "Paycom销售官员报告247,800美元股票出售",
-  "body": "",
-  "summary": "Paycom销售官员出售247,800美元股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/paycom-sales-officer-reports-247800-stock-sale-93CH-5069245",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "45535a827ace",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10970911841425576792,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
