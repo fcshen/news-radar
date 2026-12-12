@@ -1,5 +1,54 @@
 [
  {
+  "id": "6586dd8227076ff6",
+  "ts": "2026-12-12T22:47:57+08:00",
+  "title": "以色列新任总理艾森科特已下令继续在加沙开展定点清除行动",
+  "title_zh": "",
+  "body": "以色列新任总理艾森科特已下令继续在加沙开展定点清除行动。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1ba4c859e183",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16429859873576986774,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "b5dbaed48b269e48",
+  "ts": "2026-12-12T22:47:19+08:00",
+  "title": "12月11日上午，自然资源部党组召开会议，传达学习中央经济工作会议精神，研究贯彻落实工作",
+  "title_zh": "自然资源部党组会议传达中央经济工作会议精神",
+  "body": "会议强调，要加强空间统筹和资源要素配置，保障“十五五”规划109项重大工程项目和“六张网”建设落地，推动存量土地盘活利用，全力支持经济大省挑大梁。要强化重大科技攻关，发展壮大矿业经济、海洋经济、林草产业、地理信息产业。要严守耕地保护红线，加力实施新一轮找矿突破战略行动，加强地质灾害防治和海洋灾害监测预警，增强极端气候条件下国土安全韧性。要健全山水林田湖草沙一体化保护和系统治理机制，深入实施“三北”工程集中攻坚行动。要坚持人类命运共同体理念，积极参与全球生态、资源、环境、气候治理。要统筹实施自然资源领域“十五五”各项规划，一体贯通落实年度计划、五年规划和长远战略。要切实抓好岁末年初安全生产、灾害防治等各项工作。",
+  "summary": "自然资源部传达中央经济工作会议精神，强调资源要素配置、科技攻关、耕地保护等。",
+  "url": "https://wallstreetcn.com/livenews/3214419",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响矿业、环保类ETF及相关板块表现。",
+  "cluster_id": "16d64290948f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 16890367885436060226,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "59c9352724bbbae2",
   "ts": "2026-12-12T22:46:47+08:00",
   "title": "据安徽省气象部门预报，12月12日夜间至13日，安徽省沿淮淮河以北有雨夹雪或中到大雪，部分地区暴雪",
@@ -88,17 +137,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "邻近中企受影响，关注相关产业链动态。",
   "cluster_id": "a7eeb43ab4c8",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4062442637542119879,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -114,17 +165,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "地缘政治紧张，可能影响能源及军工板块表现。",
   "cluster_id": "0cc9088221d5",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2373804259731092584,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -5721,18 +5774,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d5bbd1a382d",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5800956544721616011,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
  },
  {
   "id": "a230d7dab0dcd96f",
@@ -502915,54 +502969,5 @@
   "sh": 10290232722120770048,
   "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "b7b8d62000745c53",
-  "ts": "2026-12-06T20:12:49+08:00",
-  "title": "河南省气象台发布道路结冰黄色预警",
-  "title_zh": "河南省气象台发布道路结冰黄色预警",
-  "body": "河南省气象台6日下午发布道路结冰黄色预警。据悉，预计7日5时至8日5时，河南省淮河以北小雨转雨夹雪或小到中雪，其中西北部、中西部、东部有大雪，中西部局部暴雪，高海拔山区有冻雨或冰粒；其他县（市、区）有小到中雨。河南省西北部、中西部、西南部路表温度低于0℃，将出现对交通有较大影响的道路结冰，其中焦作西部、济源、三门峡、洛阳北部和南部、郑州西南部、平顶山西北部、南阳北部将出现对交通有较严重影响的道路结冰。河南省气象台提示上述地区及相邻的县（市、区）注意防范，交通运输、公安、市政等部门提前做好道路结冰应对准备工作，及时组织人力和机械设备清理积冰，必要时对危险路段采取临时交通管制措施；公众减少驾车出行，车辆应采取防滑措施，保持安全车距、减速慢行；尽量减少外出，注意防滑，老年人特别是骨质疏松患者尽可能不要出门。（新华社）",
-  "summary": "河南省发布道路结冰黄色预警，预计7日至8日淮河以北地区将出现雨夹雪或小到中雪，部分区域有大雪或暴雪，路表温度低于0℃，将对交通造成影响。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3889046.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响交通运输相关行业，需关注相关公司股价波动。",
-  "cluster_id": "306bae40a2c6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11050774587861173239,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "521cac827e37e858",
-  "ts": "2026-12-06T20:12:41+08:00",
-  "title": "也门政府军：对17个胡塞武装目标进行了军事行动",
-  "title_zh": "",
-  "body": "也门政府军：对17个胡塞武装目标进行了军事行动。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "177c6d72f025",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5233280790978547849,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
