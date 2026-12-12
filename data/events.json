@@ -1,5 +1,30 @@
 [
  {
+  "id": "20f1e37cdaf355c7",
+  "ts": "2026-12-12T18:10:40+08:00",
+  "title": "菲律宾一居民区发生大规模火灾",
+  "title_zh": "菲律宾一居民区发生大规模火灾",
+  "body": "据菲律宾媒体报道，菲律宾大马尼拉地区马拉邦市一居民区12日下午发生大规模火灾。目前尚不清楚伤亡情况。 据报道，事发后，火灾警报等级不断上升。截至当地时间下午3时48分，警报等级已达“阿尔法级”，这在菲火灾警报等级中意味着有上百栋房屋受灾。（新华社）",
+  "summary": "菲律宾大马尼拉地区马拉邦市一居民区发生火灾，警报等级达“阿尔法级”。",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwkwc2885422.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能影响当地经济及股市情绪。",
+  "cluster_id": "32e894d3a2fa",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4047701855055885288,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "bafff0e9fdcccadb",
   "ts": "2026-12-12T18:09:54+08:00",
   "title": "公募最新调仓路径聚焦CPO、半导体、高端装备三大主线",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "公募调仓可能影响相关板块个股表现。",
   "cluster_id": "c7ebf55d2986",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14855929345119935177,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -2676,16 +2702,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "231e5c7e8dff",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14893653700895313156,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502998,34 +503025,6 @@
   "pushed": false,
   "sh": 16856015766364112208,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ccdd42acde699fa0",
-  "ts": "2026-12-06T15:32:51+08:00",
-  "title": "*ST利源：实控人张源拟增持不低于5000万元股份",
-  "title_zh": "*ST利源：实控人张源拟增持不低于5000万元股份",
-  "body": "*ST利源公告称，公司实际控制人张源计划自公告披露之日起6个月内，以集中竞价、大宗交易或法律法规允许的其他方式增持公司股份，增持金额合计不低于5000万元，增持价格不超过2元/股，资金来源为自有或自筹资金。本次增持前张源未直接持有公司股份，其间接控制的倍有智能科技（长春）有限公司持有公司8亿股股份。本次增持计划可能因市场情况变化等因素存在延迟或无法实施的风险。",
-  "summary": "*ST利源实控人张源计划增持不低于5000万元股份，增持价格不超过2元/股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerxp3990492.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "可能引发市场对*ST利源股价的关注。",
-  "cluster_id": "a4eef9ba6594",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11695753620767264960,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  }
 ]
