@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "31688bb41377becb",
+  "ts": "2026-12-12T22:57:17+08:00",
+  "title": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+  "title_zh": "耶路撒冷日报：内塔尼亚胡自称‘以色列下任总理’",
+  "body": "Jerusalem Daily: Netanyahu calls himself ‘Israel’s next Prime Minister’",
+  "summary": "内塔尼亚胡在耶路撒冷日报上自称将是以色列的下任总理。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/jerusalem-daily-netanyahu-calls-himself-israels-next-prime?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4ba4c8013244",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1191133033617552394,
+  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "621fafb07cdc2823",
   "ts": "2026-12-12T22:53:02+08:00",
   "title": "方程豹汽车：钛9交付有所延迟 将提供延期交付补贴权益",
@@ -161,16 +186,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 81.0,
+  "score": 83.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "7ec713747b5b",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": true,
   "sh": 9166836441119415831,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502944,31 +502970,5 @@
   "pushed": false,
   "sh": 3656415397545005466,
   "reason": "tier=55 ent=4['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "45d838bab8f39771",
-  "ts": "2026-12-06T20:16:56+08:00",
-  "title": "国雄资本：将在两年内投入20亿元，重仓大湾区AI与硬科技",
-  "title_zh": "国雄资本：将在两年内投入20亿元，重仓大湾区AI与硬科技",
-  "body": "12月6日，界面新闻获悉，国雄资本有限公司董事长姚尚坤公开表示，未来两年计划在粤港澳大湾区投入20亿元专项资金。据悉，该笔投资将重点瞄准AI底层大模型、AI+生物医药、具身智能机器人及高端制造等赛道。",
-  "summary": "国雄资本计划两年内投入20亿元，重点投资大湾区AI和硬科技领域。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7507769.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "AI与硬科技板块可能受益，相关上市公司股价或受提振。",
-  "cluster_id": "c3586faa36c6",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4547965714438656283,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
