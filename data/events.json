@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "25f080c105b1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3023273846560420072,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "252e019ab79d409a",
+  "ts": "2026-12-13T01:44:19+08:00",
+  "title": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
+  "title_zh": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
+  "body": "【“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快】宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。北京时间12月10日晚间，勃肯CEO（首席执行官）Oliver Reichert在2026财年业绩电话会上坦言，公司在美国市场过度依赖单一爆款，销售规模扩张过快。接下来，公司将严格控制供货量，相关经营调整预计持续至2027财年末。",
+  "summary": "勃肯净利润同比下降6%，CEO承认扩张过快。",
+  "url": "https://finance.eastmoney.com/a/202612133954259245.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响相关消费类ETF和A股相关概念股。",
+  "cluster_id": "b56474407d20",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2068917503233096603,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "093c63ea0c8cd303",
@@ -502912,31 +502938,6 @@
   "pushed": false,
   "sh": 6569581405397956434,
   "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "408674751a721b6b",
-  "ts": "2026-12-06T22:12:52+08:00",
-  "title": "UK protesters demand more AI oversight",
-  "title_zh": "英国抗议者要求加强人工智能监管",
-  "body": "Protesters in London have voiced concerns over how AI may be erasing jobs and eroding quality of life.",
-  "summary": "伦敦抗议者对人工智能可能导致的失业和生活质量下降表示担忧。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b20ef3524eef",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9516668990808530968,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
