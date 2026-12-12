@@ -1,5 +1,30 @@
 [
  {
+  "id": "279e728aab3e72c0",
+  "ts": "2026-12-13T06:00:09+08:00",
+  "title": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
+  "title_zh": "G20会议：特朗普与习近平关系可能主导峰会",
+  "body": "Framed by palm trees, ocean views and manicured fairways, Miami is preparing to host a gathering of the world’s most powerful economies at a golf resort bearing US President Donald Trump’s name in a state he now calls home. But beyond the Florida sunshine and the spectacle of the setting, one relationship could dominate the Group of 20 (G20) summit on December 14 and 15 – that between Trump and Chinese President Xi Jinping. A fragile trade truce is set to expire next month, while Trump’s...",
+  "summary": "G20峰会将在特朗普名下高尔夫度假村举行，特朗普与习近平关系可能成为焦点。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "中美关系影响市场情绪",
+  "cluster_id": "027a433d9c1b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4649194361889411369,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b646dfa415c57d92",
   "ts": "2026-12-13T05:59:05+08:00",
   "title": "美国副总统万斯：（开玩笑说）除非你们签署一份血誓承诺，保证将其称为超级智能而非人工智能，否则谁都不许离开",
@@ -237,17 +262,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "中东地区安全局势影响原油供应，或对能源类ETF及期货价格产生影响。",
   "cluster_id": "57f343f0fd37",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5675407584514987205,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502898,30 +502924,5 @@
   "sh": 2864690507713966091,
   "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "94aabdb2f45ab047",
-  "ts": "2026-12-07T00:39:28+08:00",
-  "title": "马斯克：美国国际开发署曾是比尔・盖茨的不受正规监管的备用小金库",
-  "title_zh": "",
-  "body": "马斯克：美国国际开发署曾是比尔・盖茨的不受正规监管的备用小金库。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcfpcc3745487.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7f66e7604509",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10662976655525787054,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
