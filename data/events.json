@@ -1,5 +1,79 @@
 [
  {
+  "id": "37ccaac36c3167f0",
+  "ts": "2026-12-13T02:07:13+08:00",
+  "title": "据CNN：特朗普已签署法案，为联邦政府提供资金直至明年3月",
+  "title_zh": "",
+  "body": "据CNN：特朗普已签署法案，为联邦政府提供资金直至明年3月。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2acd276a02b9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15213943916656877806,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0d6e4a1465bb3cbf",
+  "ts": "2026-12-13T02:04:15+08:00",
+  "title": "筹划半年多后 王力安防终止定增！股价较年内高点腰斩",
+  "title_zh": "王力安防终止定增！股价较年内高点腰斩",
+  "body": "【筹划半年多后 王力安防终止定增！股价较年内高点腰斩】12月11日晚间，王力安防（605268）公告，公司决定终止2026年度向特定对象发行A股股票事项，并向上海证券交易所申请撤回相关文件。",
+  "summary": "王力安防终止2026年度定增计划，股价自年内高点下跌。",
+  "url": "https://finance.eastmoney.com/a/202612123954256756.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能影响相关投资者情绪，需关注定增终止对股价的短期影响。",
+  "cluster_id": "38c4cb3124d6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14343108190944886872,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c1742514c000cd6b",
+  "ts": "2026-12-13T02:00:19+08:00",
+  "title": "US calls Mexico’s manufacturing practices unreasonable, but defers new tariffs",
+  "title_zh": "美国指责墨西哥制造业做法不合理，但推迟新关税",
+  "body": "",
+  "summary": "美国对墨西哥制造业提出批评，暂缓实施新关税。",
+  "url": "https://www.investing.com/news/economy-news/uscalls-mexicos-manufacturing-practices-unreasonable-and-actionable-under-trade-practices-act-5083281",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "可能影响北美地区制造业相关股票及期货表现。",
+  "cluster_id": "c517c0222cc7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2863103729291479630,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1490941b583f2889",
   "ts": "2026-12-13T02:00:00+08:00",
   "title": "64% of Britons Say New Data Centers Would Hurt the Environment",
@@ -37,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8c1115279fdc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15451651192354633442,
-  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5b1a2488d0337a59",
@@ -502854,83 +502929,5 @@
   "sh": 1233212393949239296,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "753fe4abb1b4a500",
-  "ts": "2026-12-06T22:29:37+08:00",
-  "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-  "title_zh": "诺斯罗普·格鲁曼CEO：美国须为多场冲突做准备",
-  "body": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must maintain its strategic deterrent while investing in the military capabilities needed to respond to simultaneous conflicts. Speaking with Gura at the Reagan National Defense Forum, Warden also discusses growing demand from NATO allies for local defense production, competition from newer defense companies and the importance of protecting sensitive US technology from China. (Source: Bloomberg)",
-  "summary": "诺斯罗普·格鲁曼CEO凯西·沃登表示，美国需维持战略威慑力，同时投资应对多场冲突的军事能力。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "国防军工板块可能受关注",
-  "cluster_id": "eb28b03b4b3d",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 10116804787535112435,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c67f3c53ad4cf0c9",
-  "ts": "2026-12-06T22:28:55+08:00",
-  "title": "孟加拉国报告首例猴痘确诊病例",
-  "title_zh": "孟加拉国报告首例猴痘确诊病例",
-  "body": "孟加拉国卫生部门官员6日表示，孟加拉国已确认首例猴痘感染病例，患者为一名近期从沙特阿拉伯返回的海外务工人员，目前正在医院接受隔离治疗。孟加拉国流行病学、疾病控制与研究所负责人表示，该病例已正式向世界卫生组织报告。目前相关部门正在对患者家属及密切接触者进行追踪，并将在潜伏期内持续开展健康监测。（央视新闻）",
-  "summary": "孟加拉国确认首例猴痘病例，患者为从沙特返回的务工人员。",
-  "url": "https://news.10jqka.com.cn/20261206/c682582811.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响全球疫情相关概念股表现。",
-  "cluster_id": "1b9ddca2fa93",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 6913913673652180557,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cf656ce7cf1be9dd",
-  "ts": "2026-12-06T22:26:54+08:00",
-  "title": "通威与OK GROUP正式签署100MW合作协议",
-  "title_zh": "",
-  "body": "据通威集团消息，近期，通威与OK GROUP正式签署100MW合作协议，携手推动高效光伏组件在欧洲市场的应用。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfhwc7441653.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "37d86023bbf6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17474965697764657119,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
