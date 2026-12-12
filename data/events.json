@@ -100,6 +100,31 @@
   "engine": "primary"
  },
  {
+  "id": "e5ebbba91269ab08",
+  "ts": "2026-12-12T16:00:58+08:00",
+  "title": "Global GP buys $99,225 in Global Partners stock",
+  "title_zh": "全球私募基金买入Global Partners股票",
+  "body": "",
+  "summary": "全球私募基金购买Global Partners股票，金额达99,225美元。",
+  "url": "https://www.investing.com/news/insider-trading-news/global-gp-buys-99225-in-global-partners-stock-93CH-5083371",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4d71c3d605ec",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11011505842618576453,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fa7e9095cda15bbf",
   "ts": "2026-12-12T16:00:06+08:00",
   "title": "Why Niger is targeting China’s CNPC with sanctions in US$5 billion oil stand-off",
@@ -419,6 +444,31 @@
   "pushed": false,
   "sh": 5750946175110992759,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "98f2c2f5654ddee5",
+  "ts": "2026-12-12T15:48:29+08:00",
+  "title": "Egypt Wraps Up IMF Program and Unlocks $2.3 Billion in Financing",
+  "title_zh": "埃及完成IMF项目，释放23亿美元融资",
+  "body": "Egypt unlocked about $2.3 billion in International Monetary Fund financing after clearing the final review of a program that formed the cornerstone of a global economic bailout almost three years ago.",
+  "summary": "埃及完成IMF项目最终审查，释放约23亿美元融资。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "可能影响新兴市场货币及风险偏好。",
+  "cluster_id": "b66043166762",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5101462769944502647,
+  "reason": "tier=80 ent=2['IMF', 'imf'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -3938,16 +3988,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d5384a844d70",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4351676078963032189,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "517c6ac64a159a1b",
@@ -502991,58 +503042,5 @@
   "pushed": false,
   "sh": 18189936343176387660,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "ce1ad554e78fb842",
-  "ts": "2026-12-06T13:53:31+08:00",
-  "title": "德国经济研究所：2027年德预算赤字将超千亿欧元",
-  "title_zh": "德国经济研究所：2027年德预算赤字将超千亿欧元",
-  "body": "近日，德国经济研究所预测称，德国预算赤字在2027年将首次超过2000亿欧元，达到2170亿欧元，比今年高出270亿欧元，占德国国内生产总值的比重约为4.5%。与此同时，德国商业投资的下降趋势仍在继续，目前的投资额仍低于2019年的水平。德国经济研究所还警告称，高企的能源价格正在抑制德国经济增长，预计德国2027年的经济增长率仅为1%，比今年下降0.2个百分点。（央视新闻）",
-  "summary": "德国经济研究所预测2027年德国预算赤字将超千亿欧元，商业投资下降，能源价格高企抑制经济增长。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcemsp7680073.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "德国经济前景不确定性增加，可能影响欧洲市场及相关投资。",
-  "cluster_id": "c6771705ae5a",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1586064723613435354,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "763212f611eeb902",
-  "ts": "2026-12-06T13:49:23+08:00",
-  "title": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
-  "title_zh": "巴西首届华人电商生态展开幕 中巴共享数字经贸发展新机遇",
-  "body": "中新网圣保罗12月6日电 (记者 林春茵)2026巴西圣保罗首届华人电商生态展暨电商高峰论坛5日在圣保罗北方会展中心开幕。为期两天的展会汇聚中巴电商平台、供应链企业、专业服务商及华商卖家，旨在推动传统贸易数字化转型，促进中巴产业资源对接，共建健康、可持续的电商生态。",
-  "summary": "巴西圣保罗举办首届华人电商生态展，汇聚中巴电商平台及服务商。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743649.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "中巴电商合作或促进相关概念股表现。",
-  "cluster_id": "1647925eafbb",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 12284725546626792048,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
