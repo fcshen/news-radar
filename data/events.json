@@ -1,5 +1,30 @@
 [
  {
+  "id": "224d98f92a63fa3d",
+  "ts": "2026-12-12T22:25:20+08:00",
+  "title": "China’s giant CH-9 combat drone unveiled in full arsenal at Zhuhai air show",
+  "title_zh": "中国大型CH-9无人机在珠海航展亮相",
+  "body": "Drones have been on display this week across China’s largest air show, though few have taken centre stage on an exhibitor’s stand – let alone debuted in public in full combat configuration. One clear exception is the Caihong-9, the largest member of the “CH” drone family from China Aerospace Science and Technology Corporation (CASC). Dominating the state defence contractor’s stand at the Zhuhai air show, the unmanned aerial vehicle (UAV) features a nose painted to resemble a shark’s head, a nod...",
+  "summary": "中国航天科技集团公司（CASC）的CH-9无人机在珠海航展上展出，配备完整武器系统。",
+  "url": "https://www.scmp.com/news/china/military/article/3377848/chinas-giant-ch-9-combat-drone-unveiled-full-arsenal-zhuhai-air-show",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "c3a2831eb58c",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 129903456480550566,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "59ec66d5bc209761",
   "ts": "2026-12-12T22:23:40+08:00",
   "title": "维珍大西洋航空称约100名客户受到支付数据泄露事件影响",
@@ -46,6 +71,31 @@
   "pushed": false,
   "sh": 15814020141974075748,
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fb1a937d944ec744",
+  "ts": "2026-12-12T22:22:47+08:00",
+  "title": "英国核聚变机构遭网络攻击 欧洲网安风险警报不断",
+  "title_zh": "英国原子能管理局（UKAEA）遭网络攻击 欧洲网安风险警报不断",
+  "body": "【英国核聚变机构遭网络攻击 欧洲网安风险警报不断】当地时间12月12日，据英国《金融时报》报道，英国原子能管理局（UKAEA）遭遇网络安全事件。该机构负责牵头英国核聚变研发工作。英国原子能管理局表示，此次事件始于当地时间周三，目前已得到控制，恢复工作正在进行中。作为应对措施，该机构关闭了部分微软服务的访问权限。据《泰晤士报》援引泄露的内部文件报道，这场网络攻击直至周五晚间仍在处理过程中，内部通知提示员工，业务受干扰情况或将延续至下周。",
+  "summary": "英国原子能管理局遭遇网络安全事件，业务受干扰。",
+  "url": "https://finance.eastmoney.com/a/202612123954250488.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "欧洲网络安全事件可能影响相关科技股表现。",
+  "cluster_id": "f0220969fcf8",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2806211685744489306,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "10a3ebfa3ba6956f",
@@ -161,16 +211,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "40c39bdfdb71",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5119558019729859409,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "56ec27ab07e0685c",
@@ -271,6 +322,31 @@
   "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=39 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "76cd95316a45ebfd",
+  "ts": "2026-12-12T22:07:16+08:00",
+  "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+  "title_zh": "巴菲特去世或使伯克希尔哈撒韦易受激进投资者攻击——据华尔街日报报道",
+  "body": "The board of directors \"raised concerns internally that his death could make the company vulnerable to an attack by an activist investor,\" reports the WSJ.",
+  "summary": "华尔街日报报道，伯克希尔哈撒韦董事会内部对巴菲特去世可能使公司易受激进投资者攻击表示担忧。",
+  "url": "https://www.cnbc.com/2026/12/12/buffetts-death-may-leave-berkshire-more-vulnerable-to-activists.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "可能影响公司治理结构和投资策略。",
+  "cluster_id": "9822f5b015cb",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 9862258157503903805,
+  "reason": "tier=80 ent=1['berkshire'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "52a2a8b07dcc0926",
@@ -5138,7 +5214,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4573be888eb",
@@ -5147,11 +5223,12 @@
    "同花顺7×24",
    "中新网时政",
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14643127571990063094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=3"
  },
  {
   "id": "7bb8cf603dd46fa5",
@@ -502882,81 +502959,6 @@
   ],
   "pushed": false,
   "sh": 13838454996678486135,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e507bb2eb8d55a47",
-  "ts": "2026-12-06T19:52:07+08:00",
-  "title": "国元证券梁化彬：买方投顾须将薪酬与客户AUM、服务执行和满意度挂钩",
-  "title_zh": "国元证券梁化彬：买方投顾须将薪酬与客户AUM、服务执行和满意度挂钩",
-  "body": "金十数据12月6日讯， 由中国经济信息社主办，新华社广东分社支持的“2026广州投资顾问大会暨财富管理转型发展会议”，于12月5日至6日在广州黄埔隆重举行。在6日的“投顾人才培养与能力建设专题”平行会场，国元证券执行委员会委员、副总裁梁化彬表示，AI时代服务属性强的投顾岗位难以被替代，投顾在帮客户增值的同时，职业本身也应获得尊严与尊敬。他认为，要想把投资顾问这个行业做好，需要持续优化人才培养的供给结构，贴合市场真实需求。另外，向买方投顾转型，核心起点是调整一线薪酬机制，低底薪加高提成模式天然与客户对立，买方投顾须将薪酬与客户AUM、服务执行和满意度挂钩。",
-  "summary": "国元证券副总裁梁化彬在投资顾问大会上提出，买方投顾薪酬应与客户资产管理规模、服务执行和满意度挂钩。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "买方投顾激励机制可能影响其服务质量和客户选择。",
-  "cluster_id": "21d8706eb75b",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8453338865238097038,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c7c34514c47f0859",
-  "ts": "2026-12-06T19:50:32+08:00",
-  "title": "伊朗议会议长在与黎巴嫩议会议长通话时表示，真主党与阿迈勒运动之间的关系“符合黎巴嫩的利益”",
-  "title_zh": "伊朗议会议长表示真主党与阿迈勒运动关系符合黎巴嫩利益",
-  "body": "伊朗议会议长在与黎巴嫩议会议长通话时表示，真主党与阿迈勒运动之间的关系“符合黎巴嫩的利益”。",
-  "summary": "伊朗议会议长在与黎巴嫩议会议长通话中提及真主党与阿迈勒运动关系。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a0867a8ea869",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7205537535416475753,
-  "reason": "tier=55 ent=2['伊朗', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "6d1c5f72ad9eb27f",
-  "ts": "2026-12-06T19:50:04+08:00",
-  "title": "New Yorkers demand justice after Chinese chef dies from subway attack",
-  "title_zh": "纽约华人厨师地铁遭袭身亡，民众要求正义",
-  "body": "New Yorkers demand justice after Chinese chef dies from subway attack",
-  "summary": "纽约华人厨师在地铁遭袭身亡，当地民众要求正义。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "15040fa246a2",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 15757589842823715670,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
