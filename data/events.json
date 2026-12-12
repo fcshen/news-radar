@@ -1,5 +1,30 @@
 [
  {
+  "id": "7b122cc25e6dd9f8",
+  "ts": "2026-12-12T10:49:09+08:00",
+  "title": "US Senate passes bill to keep government open, sends it to Trump",
+  "title_zh": "美国参议院通过法案避免政府关门",
+  "body": "The Senate has passed stopgap legislation to keep the government open, averting a shutdown just hours before a midnight deadline. The bill funds most agencies through March 19, will now go to President Donald Trump’s desk. He has indicated he will sign it, saying in a post on Friday afternoon that he wanted the Senate to “keep focus” on making sure the government stays open. Senators voted on the narrower House legislation to keep the government open after trying to assemble a much broader...",
+  "summary": "美国参议院通过临时法案，避免政府关门，资金支持至3月19日。",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377812/us-senate-passes-bill-keep-government-open-sends-it-trump",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "665fc0843fd0",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 586824818728594237,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "90efc6b053c97d86",
   "ts": "2026-12-12T10:46:48+08:00",
   "title": "澳大利亚Woolworths超市货架空置 网络攻击冲击门店运营",
@@ -21,6 +46,31 @@
   ],
   "pushed": false,
   "sh": 17528014836145268984,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4ac0a25fc87efb8d",
+  "ts": "2026-12-12T10:43:32+08:00",
+  "title": "生态环境部：稳步落实碳排放双控制度 着力提升碳市场活力",
+  "title_zh": "生态环境部：稳步落实碳排放双控制度 着力提升碳市场活力",
+  "body": "【生态环境部：稳步落实碳排放双控制度 着力提升碳市场活力】生态环境部党组书记孙金龙12月11日主持召开部党组会议。会议指出，要全面实施“十五五”规划，统筹推进美丽中国建设系列行动，确保各项重点任务落地见效。要持续深入推进污染防治攻坚和生态系统优化，深入打好蓝天、碧水、净土保卫战，加强固体废物和新污染物综合治理，强化生态保护与修复监管。",
+  "summary": "生态环境部强调实施碳排放双控制度，提升碳市场活力。",
+  "url": "https://finance.eastmoney.com/a/202612123954178338.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "碳交易相关板块或受关注",
+  "cluster_id": "402cf7a06523",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5911563136192806160,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -215,16 +265,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "高铁建设可能影响相关基础设施建设及运输类上市公司。",
   "cluster_id": "0f40e63dbef9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9756720669194120075,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503018,54 +503069,5 @@
   "sh": 776436937237463345,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "8ebdfd00ce3ad7f4",
-  "ts": "2026-12-06T07:21:11+08:00",
-  "title": "美国中央情报局局长拉特克利夫：12月之后伊朗将没有石油收入",
-  "title_zh": "",
-  "body": "美国中央情报局局长拉特克利夫：12月之后伊朗将没有石油收入。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkccuua7600298.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e4dc4780dafc",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12439634669998416333,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "31d7e32c35ac2acc",
-  "ts": "2026-12-06T07:19:26+08:00",
-  "title": "法国巴黎奥赛博物馆庆祝建馆40周年",
-  "title_zh": "",
-  "body": "中新社巴黎12月5日电 (记者 李洋)法国巴黎奥赛博物馆自5日起举办多项活动，庆祝建馆40周年。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743562.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e5f666e199bd",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 7412323305423043592,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
