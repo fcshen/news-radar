@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ad5912aa7eee",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13801731413144791039,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f2e90824985618dc",
+  "ts": "2026-12-12T14:17:31+08:00",
+  "title": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
+  "title_zh": "自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）",
+  "body": "早高峰的广东广州天河区小鹏科技园，记者打开“悠游”小程序点击呼叫，几分钟后，一辆小鹏GX自动驾驶测试车稳稳停在面前。近30分钟行程，驾驶座的安全员无一次接管。",
+  "summary": "广州小鹏科技园测试自动驾驶新能源汽车，安全员未接管。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747403.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "新能源汽车产业链或受关注。",
+  "cluster_id": "3480e58b04c9",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 3658097354833237266,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503045,31 +503071,6 @@
   "pushed": false,
   "sh": 11401710320981526839,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dd545ecfd4f54aa1",
-  "ts": "2026-12-06T11:40:01+08:00",
-  "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-  "title_zh": "葡萄牙亚速尔群岛发生洪水，至少5人受伤，数十人疏散",
-  "body": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago s largest island.",
-  "summary": "葡萄牙亚速尔群岛发生洪水，造成至少5人受伤，数十人被迫疏散。",
-  "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ccc1e2f195df",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 11674913555309340802,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
