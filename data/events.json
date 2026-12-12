@@ -36,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4573be888eb",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 14643127571990063094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "7bb8cf603dd46fa5",
@@ -60,18 +62,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "地缘政治紧张，或影响相关能源价格。",
   "cluster_id": "76c641a32365",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5301119657349744705,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -173,6 +176,31 @@
   "pushed": false,
   "sh": 10750812064965036365,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "f0c399788fcb7764",
+  "ts": "2026-12-12T18:43:29+08:00",
+  "title": "天天学习｜从G20一个个“首次” 感受大国担当",
+  "title_zh": "天天学习｜从G20一个个“首次” 感受大国担当",
+  "body": "｜天天学习｜2026年12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密召开。作为国际经济合作主要论坛，G20汇聚了全球主要发达经济体和新兴市场经济体，肩负着推动世界经济增长、完善全球治理的重要使命。",
+  "summary": "2026年12月14日至15日，G20领导人第二十一次峰会在美国迈阿密举行。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747385.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "950d7a6bb348",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 12599119405544341698,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -1123,16 +1151,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 31.0,
+  "score": 33.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "2a596686129e",
   "sources": [
-   "中新网时政"
+   "中新网时政",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16846544787428196951,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "e22ab3a6983b1ce3",
@@ -502998,34 +503027,6 @@
   "pushed": false,
   "sh": 12264569593208556296,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3fac0be9363cf28a",
-  "ts": "2026-12-06T16:02:32+08:00",
-  "title": "亚虹医药：与Theramex独家授权许可协议正式生效",
-  "title_zh": "亚虹医药：与Theramex独家授权许可协议正式生效",
-  "body": "亚虹医药公告称，公司与Theramex就APL-1702（商品名：希维她®/CEVIRA®）签署的《独家授权许可协议》已满足全部生效条件，于近日正式生效。协议生效后，Theramex将获得APL-1702在欧洲国家及澳大利亚、新西兰、土耳其的独家权益，公司保留全球其余区域相关权益。本次交易公司将获得1500万美元首付款、1100万美元近期注册里程碑付款，及商业化里程碑付款与分级销售提成，交易总金额超2.5亿美元。APL-1702能否在授权区域获批上市、实际收款金额均存在不确定性。",
-  "summary": "亚虹医药与Theramex就APL-1702签署独家授权许可协议，协议正式生效。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerxp4013609.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "亚虹医药获得首付款及里程碑付款，交易总金额超2.5亿美元，可能影响公司业绩预期。",
-  "cluster_id": "dcdd8cbbe2a9",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 3046575095527835972,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  }
 ]
