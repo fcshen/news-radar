@@ -1,5 +1,29 @@
 [
  {
+  "id": "97930df9a62518a4",
+  "ts": "2026-12-12T08:32:03+08:00",
+  "title": "OpenAI不会按计划在2026年发布硬件设备",
+  "title_zh": "",
+  "body": "OpenAI不会按计划在2026年发布硬件设备。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvpsx6015618.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "44aeb454f7b8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11847405065566439662,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "6c7e379fcf42d463",
   "ts": "2026-12-12T08:30:24+08:00",
   "title": "Saudi-led coalition intercepts two Houthi missiles fired at Riyadh",
@@ -48,6 +72,31 @@
   "pushed": false,
   "sh": 11063885599090595673,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "6f842903d3541a3e",
+  "ts": "2026-12-12T08:28:21+08:00",
+  "title": "Ryanair, Jet2 and Wizz Air hit by data breaches",
+  "title_zh": "瑞安航空、Jet2 和 Wizz Air 遭遇数据泄露",
+  "body": "At least 575,000 customers affected by incidents at three European airlines",
+  "summary": "瑞安航空、Jet2 和 Wizz Air 数据泄露，影响至少 57.5 万客户",
+  "url": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6c5dbd840794",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 18383422225303540710,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502948,56 +502997,6 @@
   "pushed": false,
   "sh": 4900846333776216132,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "41b397bab83597c3",
-  "ts": "2026-12-06T01:43:52+08:00",
-  "title": "欧盟考虑强制大型石油公司储存碳",
-  "title_zh": "",
-  "body": "欧盟考虑强制大型石油公司储存碳。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcckez8020257.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d20563565c8c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9333904720546016,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "b48db9b5a0756ca3",
-  "ts": "2026-12-06T01:42:49+08:00",
-  "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp attack",
-  "title_zh": "巴基斯坦：矿山营地袭击致8人死，袭击者已全部被击毙",
-  "body": "Pakistan says all attackers are dead following a mining camp attack in which eight hostages died. Gunmen attacked a camp at a copper and gold mining project in Pakistan’s southwestern province of Balochistan, killing three foreign employees and five Pakistani civilians and taking about two dozen people hostage, officials said on Saturday. A Pakistani soldier was killed in the ensuing firefight. Pakistan’s government said the attackers recorded propaganda videos before killing the eight people....",
-  "summary": "巴基斯坦西南部矿山营地遭袭，8人遇难，袭击者被击毙。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.4,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3e5e0e848c08",
-  "sources": [
-   "SCMP",
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 16250878950419337164,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=10 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  }
 ]
