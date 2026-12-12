@@ -222,6 +222,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "a58e66104a3a33ef",
+  "ts": "2026-12-12T22:00:06+08:00",
+  "title": "Iran expands attacks to throttle Gulf oil exports",
+  "title_zh": "伊朗扩大对海湾石油出口的攻击，船东重新考虑转船系统",
+  "body": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
+  "summary": "伊朗袭击扩大，阿曼湾附近船只遭袭，船东重新考虑转船系统。",
+  "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 76.0,
+  "level": "L2",
+  "impact": "中东地区地缘政治风险增加，可能影响石油供应和价格。",
+  "cluster_id": "dd2f9d3b5e47",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": true,
+  "sh": 767393507351873723,
+  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "307c56b27e13f223",
   "ts": "2026-12-12T22:00:00+08:00",
   "title": "The Bitcoin Faithful Are Losing Their Religion and Cashing Out",
@@ -502936,30 +502962,5 @@
   "sh": 2430750636557659452,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "3f1139962217b69e",
-  "ts": "2026-12-06T19:45:00+08:00",
-  "title": "12月6日《新闻联播》主要内容",
-  "title_zh": "",
-  "body": "今天《新闻联播》主要内容有：1.【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章； 2.【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新空间； 3.我国电力装备出口结构持续优化； 4.抢抓工期 多个重大水利工程迎来新节点； 5.【铸牢共同体 中华一家亲】云南：心手相牵绘就幸福新画卷； 6.【一线调研】一场航展如何带动一条产业链； 7.大范围雨雪天气来袭 各地多举措防范； 8.国内联播快讯： （1）国务院安委办对福建泉州 山西太原开展安全生产约谈； （2）信息通信行业首个反诈自律公约发布； （3）我国首个重复使用火箭标准体系发布； （4）西渝高铁华蓥山特长隧道贯通； （5）北京口岸出入境客流创新高； （6）2026贺岁档票房已近4亿元； 9.伊朗外长：“非战非和”的局面是不可接受的 美军怀疑霍尔木兹海峡坠毁战机为己方火力击落； 10.国际联播快讯： （1）日本北海道民众集会反对部署长射程导弹； （2）联军和胡塞武装互袭 均要求民众撤离； （3）加沙地带遭多轮强降雨 超22万人受灾。",
-  "summary": "今天《新闻联播》主要内容有：1.【新思想引领新征程】担负起新的文化使命 谱写文艺事业繁荣发展新篇章； 2.【勇毅前行开新局——2026年中国经济回望】服务业扩能提质 拓展经济增长新…",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfaqf7491768.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "937639684889",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 417869178557964059,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "template"
  }
 ]
