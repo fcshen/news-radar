@@ -1,5 +1,78 @@
 [
  {
+  "id": "509320fed3853632",
+  "ts": "2026-12-13T02:35:35+08:00",
+  "title": "特朗普：我相信普京会遏制乌克兰战事升级",
+  "title_zh": "",
+  "body": "特朗普：我相信普京会遏制乌克兰战事升级。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxfzt2595197.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "279394b73535",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9378425051935279552,
+  "reason": "tier=55 ent=3['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "7e681d811c19fa50",
+  "ts": "2026-12-13T02:34:32+08:00",
+  "title": "加拿大财长：印度是全球增长最快的大型经济体",
+  "title_zh": "",
+  "body": "它也是加拿大在扩大商业活动方面的重要合作伙伴。 加拿大和印度正在为新时代建立新的伙伴关系。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d87c1a7270e7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15152270474327486785,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "f20134cd86425bc3",
+  "ts": "2026-12-13T02:34:23+08:00",
+  "title": "叙利亚阿拉伯通讯社援引叙利亚安全部门消息人士的话称，极端组织“伊斯兰国”（ISIS）的一名高级头目已被逮捕",
+  "title_zh": "叙利亚阿拉伯通讯社：IS高级头目被捕",
+  "body": "叙利亚阿拉伯通讯社援引叙利亚安全部门消息人士的话称，极端组织“伊斯兰国”（ISIS）的一名高级头目已被逮捕。",
+  "summary": "叙利亚安全部门称逮捕IS一名高级头目。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2a747fb241e9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10593762164750268443,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e0eb8d714862c22c",
   "ts": "2026-12-13T02:30:49+08:00",
   "title": "马斯克：（SpaceX星舰‑超重型助推器是）人类有史以来制造过的动力最强的运载装置",
@@ -12,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6ab2522fb667",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10692127040248818908,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "4c138b531d127dca",
@@ -222,6 +296,31 @@
   "engine": "primary"
  },
  {
+  "id": "106474c749451859",
+  "ts": "2026-12-13T02:12:54+08:00",
+  "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
+  "title_zh": "英国原子能署遭遇网络安全事件",
+  "body": "UK s cybersecurity agency working to assist the nuclear fusion research agency, which says its facilities remain secure.",
+  "summary": "英国原子能署遭遇网络安全事件，设施安全。",
+  "url": "https://www.aljazeera.com/news/2026/12/12/uk-atomic-energy-authority-hit-by-cybersecurity-incident?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "57b05f8c8cec",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9372844648286937168,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "37ccaac36c3167f0",
   "ts": "2026-12-13T02:07:13+08:00",
   "title": "据CNN：特朗普已签署法案，为联邦政府提供资金直至明年3月",
@@ -344,6 +443,31 @@
   "pushed": false,
   "sh": 15451651192354633442,
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "715637b25bc77dfd",
+  "ts": "2026-12-13T01:56:52+08:00",
+  "title": "Judge keeps 15-year-old girl in custody over fatal NYC subway attack",
+  "title_zh": "法官维持15岁女孩因纽约地铁袭击案拘留",
+  "body": "The judge said she could reconsider the teenager s release on Monday if her family arranges supervision.",
+  "summary": "纽约地铁袭击案中，法官决定维持15岁女孩的拘留状态。",
+  "url": "https://www.aljazeera.com/news/2026/12/12/judge-keeps-15-year-old-girl-in-custody-over-fatal-nyc-subway-attack?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d3c75eef3df7",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 11007952515116176118,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5b1a2488d0337a59",
@@ -502798,132 +502922,6 @@
   "pushed": false,
   "sh": 36279532947284527,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a5fb95783c8500bb",
-  "ts": "2026-12-06T22:47:20+08:00",
-  "title": "印尼警方称巴布亚局势趋稳 5人因传播虚假信息被捕",
-  "title_zh": "印尼警方称巴布亚局势趋稳 5人因传播虚假信息被捕",
-  "body": "中新社雅加达12月6日电 (记者 李志全)印度尼西亚警方6日表示，巴布亚地区骚乱后的安全局势已逐步得到控制，道路交通和机场运行恢复正常，部分避难民众已陆续返回住所。",
-  "summary": "印尼巴布亚地区骚乱后，安全局势逐步恢复，5人因传播虚假信息被捕。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743925.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7d12c871e58c",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 342663952115626235,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e485cd6780dab921",
-  "ts": "2026-12-06T22:46:44+08:00",
-  "title": "Man City leaders attacked in full misconduct ruling",
-  "title_zh": "曼城领导层在全面不当行为裁决中被攻击",
-  "body": "Independent commission finds chair ‘sanctioned and approved’ scheme to disguise owner funding",
-  "summary": "独立委员会发现主席批准了掩盖所有者资金的计划。",
-  "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 60.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3e62eeea75c6",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 41863671808204676,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ea6881632cd69df",
-  "ts": "2026-12-06T22:46:27+08:00",
-  "title": "Iran launches long-delayed motorcycle licensing scheme for women",
-  "title_zh": "伊朗启动女性摩托车驾照发放计划",
-  "body": "DUBAI, Dec 6 (Reuters) - Iran launched a long-delayed process to license women to ride motorcycles on Sunday, with police saying licences would begin being issued on December 22.Increasing numbers of Iranian women have taken to riding motorcycles in recent years, with the trend driven by changing social attitudes as well as practical considerations such as traffic congestion and the cost of owning a car.",
-  "summary": "伊朗将于12月22日开始发放女性摩托车驾照，近年女性骑摩托车人数增加。",
-  "url": "https://www.al-monitor.com/originals/2026/12/iran-launches-long-delayed-motorcycle-licensing-scheme-women",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "22cbba46a490",
-  "sources": [
-   "中东观察AlMonitor",
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 17816922109944064325,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "205941a09b501dc7",
-  "ts": "2026-12-06T22:46:22+08:00",
-  "title": "哈马斯证实该组织军事负责人纳菲兹·萨比赫身亡",
-  "title_zh": "哈马斯证实军事负责人纳菲兹·萨比赫身亡",
-  "body": "中新社北京12月6日电 综合消息：巴勒斯坦伊斯兰抵抗运动(哈马斯)高级官员巴塞姆·纳伊姆当地时间6日在社交媒体证实，该组织军事负责人纳菲兹·萨比赫身亡。以色列当日早些时候称，萨比赫在以方对加沙地带北部加沙城发动的空袭中被打死。",
-  "summary": "哈马斯证实其军事负责人纳菲兹·萨比赫在以色列空袭中身亡。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743923.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "44d8cde09d5d",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 8491379580309476835,
-  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "54373fcb46439c29",
-  "ts": "2026-12-06T22:45:55+08:00",
-  "title": "Gladstone Commercial director sells $100,364 in stock",
-  "title_zh": "Gladstone Commercial董事出售10万股股票",
-  "body": "",
-  "summary": "Gladstone Commercial董事出售价值10万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/gladstone-commercial-director-sells-100364-in-stock-93CH-5069654",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "de6392f4f4e1",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12720717507579875202,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
