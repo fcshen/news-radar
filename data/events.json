@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "e18ec496fbc810f8",
+  "ts": "2026-12-13T07:35:36+08:00",
+  "title": "Trump condemns Milwaukee mosque shooting",
+  "title_zh": "特朗普谴责密尔沃基清真寺枪击事件",
+  "body": "US President Donald Trump condemned the deadly Milwaukee mosque shooting, describing it as a terrible thing .",
+  "summary": "美国总统特朗普谴责了密尔沃基清真寺枪击事件。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "341dbe733c29",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5464468061085523889,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "b019d28ace3b1cb6",
   "ts": "2026-12-13T07:31:06+08:00",
   "title": "Oil States International director sells $125,136 in stock",
@@ -502910,29 +502935,5 @@
   "sh": 5305684934267566033,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "53c9fc6a07cac18c",
-  "ts": "2026-12-07T02:03:02+08:00",
-  "title": "北京解除暴雪黄色预警信号",
-  "title_zh": "",
-  "body": "目前北京市降雪已基本结束，市气象台2026年12月7日01时45分解除暴雪黄色预警信号。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftkz3648142.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d0c669d868a3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7933809272237656687,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
