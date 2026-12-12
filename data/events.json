@@ -1,5 +1,30 @@
 [
  {
+  "id": "676afa7800e6b990",
+  "ts": "2026-12-12T22:39:17+08:00",
+  "title": "朝鲜官员严厉谴责日本扩军活动",
+  "title_zh": "朝鲜官员严厉谴责日本扩军活动",
+  "body": "金十数据12月12日讯，据朝中社12日报道，朝鲜劳动党中央军事委员会委员、党中央委员会第一副部长金正植当天严厉谴责日本危险的扩军增兵活动，并警告称，日本“新型军国主义势力”的先发制人打击能力扩张活动给地区安全形势带来严重冲击。",
+  "summary": "朝鲜官员谴责日本扩军，警告地区安全受冲击。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "地区安全紧张可能影响相关军工企业股价。",
+  "cluster_id": "e2ee010f24c2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 933925066342523197,
+  "reason": "tier=55 ent=1['朝鲜'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "48eb263b37fe97d3",
   "ts": "2026-12-12T22:38:58+08:00",
   "title": "当地政府称，亚丁的也门海岸警卫队总部遭无人机袭击，造成四人死亡、两人失踪",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "64718ee24b3b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8098688937757920242,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7e7430bf345cd429",
@@ -98,6 +124,31 @@
   "engine": "primary"
  },
  {
+  "id": "a2e9da59ec95de8a",
+  "ts": "2026-12-12T22:32:47+08:00",
+  "title": "India tightens SIM-binding rules for messaging apps like WhatsApp days after dropping earlier proposal",
+  "title_zh": "印度加强SIM绑定规定，针对WhatsApp等消息应用",
+  "body": "",
+  "summary": "印度对WhatsApp等消息应用实施新的SIM绑定规定。",
+  "url": "https://www.channelnewsasia.com/business/india-tightens-sim-binding-rules-messaging-apps-whatsapp-days-after-dropping-earlier-proposal-6712096",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "a5213dba8bd9",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 13933646279344835663,
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1640d9eddb9797f3",
   "ts": "2026-12-12T22:32:33+08:00",
   "title": "中国电信柯瑞文：量子通信用户达900万 将加速“量子+”落地",
@@ -122,6 +173,31 @@
   "pushed": false,
   "sh": 6401031300783419672,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "db789e24d20f74ab",
+  "ts": "2026-12-12T22:32:17+08:00",
+  "title": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+  "title_zh": "黑龙江对俄农业结硕果 累计回运1500多万吨大豆",
+  "body": "中新网哈尔滨12月12日电(记者 王妮娜)12月12日，黑龙江省对俄农业产业协会第二届第四次理事会在哈尔滨召开。记者从会上获悉，该协会成立十三年来，会员企业已发展至122家，与俄方共同种植面积达1000多万亩，累计回运大豆1500多万吨，为保障国家粮食安全、推动黑龙江对俄农业合作高质量发展作出积极贡献。",
+  "summary": "黑龙江省对俄农业产业协会成立十三年，会员企业122家，累计回运大豆1500多万吨。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747618.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "大豆进口量或受影响，关注相关农业股动态。",
+  "cluster_id": "8977733be174",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 3656814368352413098,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502886,83 +502962,6 @@
   "pushed": false,
   "sh": 3658145376580663002,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b4c1e02b79a50439",
-  "ts": "2026-12-06T20:03:34+08:00",
-  "title": "英国海上贸易行动办公室表示，已收到一份报告，称在阿联酋豪尔费坎以东13海里处发生一起事件",
-  "title_zh": "",
-  "body": "英国海上贸易行动办公室表示，已收到一份报告，称在阿联酋豪尔费坎以东13海里处发生一起事件。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1327cf6399cb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3501517557136533909,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "7b44a4db116a411c",
-  "ts": "2026-12-06T20:03:34+08:00",
-  "title": "英国海事贸易行动办公室：一艘油轮在阿联酋附近海域遭不明抛射物击中",
-  "title_zh": "英国海事贸易行动办公室：一艘油轮在阿联酋附近海域遭不明抛射物击中",
-  "body": "12月6日，英国海事贸易行动办公室（UKMTO）发布通报称，一艘油轮在阿联酋豪尔费坎以东13海里处停泊时遭不明抛射物击中。目前所有船员均安全，未收到环境污染相关报告，有关部门正在展开调查。英国海事贸易行动办公室建议途经该海域的船只谨慎航行，并及时报告任何可疑活动。",
-  "summary": "英国海事贸易行动办公室通报，一艘油轮在阿联酋附近海域遭不明抛射物击中，船员安全。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapi3884096.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "海上安全事件可能影响能源运输成本。",
-  "cluster_id": "28bef1f594fc",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1627772721260996933,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b9b3c9107808b505",
-  "ts": "2026-12-06T20:01:05+08:00",
-  "title": "怒江峡谷再起高桥：瑞孟高速公路怒江特大桥双塔封顶",
-  "title_zh": "怒江峡谷再起高桥：瑞孟高速公路怒江特大桥双塔封顶",
-  "body": "中新网保山12月6日电 (曹庆阔)由云南省建设投资控股集团有限公司、中铁大桥局八公司施工的云南瑞(丽)孟(连)高速公路怒江特大桥主塔封顶，标志着大桥进入上部结构施工阶段。",
-  "summary": "云南瑞孟高速公路怒江特大桥主塔封顶，进入上部结构施工阶段。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743859.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "649f7a06f69c",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 3820346977894847674,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
