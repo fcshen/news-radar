@@ -1,5 +1,30 @@
 [
  {
+  "id": "7666ac72def39e03",
+  "ts": "2026-12-13T03:31:28+08:00",
+  "title": "Who should be responsible for ISIL-linked detainees?",
+  "title_zh": "美国呼吁各国从叙利亚和伊拉克遣返本国公民",
+  "body": "US wants countries to repatriate their citizens from Syria and Iraq.",
+  "summary": "美国要求各国将本国公民从叙利亚和伊拉克遣返。",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/12/who-should-be-responsible-for-isil-linked-detainees?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "727e986e72c9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 15114715317606653356,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7fda07ea3d203dd0",
   "ts": "2026-12-13T03:15:49+08:00",
   "title": "Artesian Resources director Dian C. Taylor sells $63,520 in stock",
@@ -432,16 +457,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d8699a5ca5d5",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 8680108228532960095,
-  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502897,30 +502923,5 @@
   "pushed": false,
   "sh": 372645953201780912,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "d09e71d2119205f4",
-  "ts": "2026-12-06T23:05:42+08:00",
-  "title": "俄罗斯国防部：使用无人机打击了为乌克兰军方运营的船只，并在敖德萨港击中一艘向基辅运送武器的船只",
-  "title_zh": "俄罗斯国防部：使用无人机打击乌克兰船只",
-  "body": "俄罗斯国防部：使用无人机打击了为乌克兰军方运营的船只，并在敖德萨港击中一艘向基辅运送武器的船只。",
-  "summary": "俄罗斯国防部称，使用无人机打击乌克兰军方船只，并在敖德萨港击中一艘向基辅运送武器的船只。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfhvn3873524.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "地缘政治紧张，可能影响相关军工股及能源股表现。",
-  "cluster_id": "4132c87b935a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11998248326066471564,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
