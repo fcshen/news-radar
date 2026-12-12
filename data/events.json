@@ -1,5 +1,30 @@
 [
  {
+  "id": "88c8610d584693a7",
+  "ts": "2026-12-12T09:18:14+08:00",
+  "title": "经济日报谈“三本账”：经济账要服务于文化账人心账，不能本末倒置",
+  "title_zh": "经济日报谈“三本账”：经济账要服务于文化账人心账，不能本末倒置",
+  "body": "经济日报刊文指出，文艺评价标尺是否科学、导向是否端正，落脚点正在于厘清经济账、文化账、人心账三者的辩证关系。经济账算的是产业循环、市场回报，关系文艺事业可持续发展的物质基础；文化账算的是文脉传承、审美创造、艺术创新，看一部作品能不能接续民族文化根脉、拓展艺术表达边界、丰富人民精神世界；人心账算的是价值引领、精神滋养，看作品能不能弘扬真善美、凝聚共识、温润心灵，能不能经得起人民评判、历史检验。三者之中，人心账是根本，文化账是内核，经济账是支撑；经济账要服务于文化账、人心账，而不能本末倒置。",
+  "summary": "经济日报指出文艺评价应关注经济、文化、人心三方面，强调人心账为根本。",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtyv5914823.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dacf0008c881",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6482415144698105898,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "83be35785205c2f2",
   "ts": "2026-12-12T09:16:25+08:00",
   "title": "开源证券中小盘首席分析师周佳：抗量子密码迁移提速 资产盘点与风险评估需求有望先行",
@@ -137,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "可能影响相关ETF和期货产品成分股。",
   "cluster_id": "cf84fbe9fdce",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2969354541066688189,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502980,33 +503006,6 @@
   "pushed": false,
   "sh": 1342369125033618296,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b92691532fcd84d7",
-  "ts": "2026-12-06T04:33:34+08:00",
-  "title": "以色列北部发生枪击事件 至少5人受伤",
-  "title_zh": "以色列北部发生枪击事件 至少5人受伤",
-  "body": "金十数据12月6日讯，当地时间5日，据以色列急救组织消息称，以色列北部城市拿撒勒附近的60号公路当天发生一起枪击事件，一辆汽车遭到枪击，造成车内5人受伤。以色列警方随后封锁拿撒勒附近60号公路路段并搜捕嫌疑人。另据以色列方面消息，除上述事件外，拿撒勒市内也发生枪击事件。",
-  "summary": "以色列北部发生枪击，5人受伤，警方搜捕嫌疑人。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "中东地区安全局势影响全球金融市场。",
-  "cluster_id": "7def0ec756c7",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15398382482684651977,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  }
 ]
