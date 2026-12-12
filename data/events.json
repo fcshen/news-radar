@@ -1,5 +1,29 @@
 [
  {
+  "id": "48eb263b37fe97d3",
+  "ts": "2026-12-12T22:38:58+08:00",
+  "title": "当地政府称，亚丁的也门海岸警卫队总部遭无人机袭击，造成四人死亡、两人失踪",
+  "title_zh": "",
+  "body": "当地政府称，亚丁的也门海岸警卫队总部遭无人机袭击，造成四人死亡、两人失踪。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwvni5723148.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b55bd625a2e7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5476716916179909266,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "0c7d7e922fd46c54",
   "ts": "2026-12-12T22:35:55+08:00",
   "title": "印度收紧WhatsApp等通讯软件SIM卡绑定规定",
@@ -47,6 +71,31 @@
   "pushed": false,
   "sh": 8098688937757920242,
   "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "7e7430bf345cd429",
+  "ts": "2026-12-12T22:33:47+08:00",
+  "title": "Netflix’s Greek Hit Highlights Global Streaming Appeal",
+  "title_zh": "Netflix希腊剧集走红，探讨全球流媒体吸引力",
+  "body": "Christopher Papakaliatis, creator, director and star of Netflix’s Maestro in Blue, joins Bloomberg This Weekend host Lisa Mateo to discuss the Greek television series’ international success ahead of its fourth and final season. Papakaliatis explores the business appeal of international programming for Netflix, the show’s impact on tourism in Greece and his plans to develop an English-language feature film. (Source: Bloomberg)",
+  "summary": "Netflix希腊剧集《Maestro in Blue》国际成功，创作者Papakaliatis探讨国际节目对Netflix的吸引力。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-12/netflix-s-greek-hit-highlights-global-streaming-appeal-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6014e28d3403",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2347080161435856900,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "1640d9eddb9797f3",
@@ -1306,16 +1355,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "地缘政治紧张或影响军工板块",
   "cluster_id": "2bb9fa38c321",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2154841714973055094,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502913,56 +502963,6 @@
   "pushed": false,
   "sh": 3820346977894847674,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ca1f39a2f2a83b40",
-  "ts": "2026-12-06T20:00:13+08:00",
-  "title": "报道：AI正在重塑美国劳动力市场，高级岗位招聘需求同比增长18%，初级岗位需求下降",
-  "title_zh": "报道：AI正在重塑美国劳动力市场，高级岗位招聘需求同比增长18%，初级岗位需求下降",
-  "body": "有报道指出，随着AI逐渐承担电子表格制作、演示文稿编写等基础工作，美国企业对初级员工的需求正在减少，而对能够监督AI工作、识别并纠正其错误的资深员工的需求不断增加。过去一年，美国高级岗位招聘数量增长了18%，而初级岗位招聘数量则小幅下降。这一趋势可能给美国经济带来长期风险：毕业后未能及时就业的年轻人可能在职业发展中长期处于劣势，而初级岗位的减少也将加大企业培养下一代资深员工的难度。",
-  "summary": "美国AI发展导致初级岗位需求下降，高级岗位需求上升。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcfapn7150771.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "AI相关行业公司可能受益，对依赖初级岗位的行业构成压力。",
-  "cluster_id": "6ba1631b559c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14963850300627266952,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "7ef65977eddb4214",
-  "ts": "2026-12-06T20:00:11+08:00",
-  "title": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-  "title_zh": "中国发现大型钨矿带，或翻倍钨储备",
-  "body": "Researchers in China have identified a vast, previously unknown reserve of tungsten – one of the world’s most strategically important yet overlooked metals, with applications ranging from artificial intelligence (AI) chips to advanced weapons. Confirmation of the world-class tungsten belt straddling northern Jiangxi and southern Anhui provinces in central China could strengthen the country’s position as the world’s largest producer of the metal and holder of the biggest reserves. China’s known...",
-  "summary": "中国研究人员发现大型未知钨矿带，位于江西北部和安徽南部。",
-  "url": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "钨价格变动可能影响相关产业链公司股价。",
-  "cluster_id": "bbad9d32235e",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9389939399483885869,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
