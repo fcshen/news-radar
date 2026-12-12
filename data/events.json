@@ -37,19 +37,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "关注中美汽车产业链合作动态。",
   "cluster_id": "34ea5d3ff79e",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 4500241033912833916,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "c33b74824a5f6416",
+  "ts": "2026-12-12T18:25:00+08:00",
+  "title": "“回到废墟上的家”",
+  "title_zh": "",
+  "body": "作者：李知默",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ca22bb37e3e4",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 10610625858987232777,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  },
  {
   "id": "df93089bdd986276",
@@ -503004,31 +503029,6 @@
   "pushed": false,
   "sh": 8454966663526966625,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ad992c800866a5bf",
-  "ts": "2026-12-06T15:44:15+08:00",
-  "title": "崔东树： 2026年1-11月真正的新车144款，相对各类上市车型总体448款的占比为32%",
-  "title_zh": "崔东树：2026年1-11月新车144款，占比32%",
-  "body": "乘联分会崔东树发文称，2026年1-11月真正的新车144款，相对各类上市车型总体448款的占比为32%。相对历年的新车占比在30%-34%区间，2026年的新车占比32%相对正常。今年1-11月的新品共144款，其中增程车型45款，较去年同期多21款；混合动力车型13款，较同期多13款；狭义插混车型37款，较同期少7款；纯电动车型79款，较同期多11款；常规燃油车10款，较同期少6款。这些新车有些是新车型，有些是改款改名字的新车型，更多的是新能源车型。近两年的汽油车的数量较前期明显减少，但今年很多混合动力新车推出，体现混合动力替代燃油车实现出口突破的新思路。今年1-11月豪华车新品有11款，合资19款，自主114款，自主的新品优势明显。从2024-2026年的数据来看，乘用车新车长度呈现出显著的“中大型化”趋势，市场重心正向5米区间集中。首先，SUV是绝对主力且疯狂膨胀。 SUV新车数量远超轿车和MPV，是上新最密集的品类。其5-5.5米大型化趋势最为夸张，占比从2024年的17%飙升至2026年的56%；而4.5-5米的中型SUV新品占比则从72%暴跌至45%。这说明SUV市场已全面转向中大型“大六座/七座”的高利润混战，紧凑型红利已被吃尽。",
-  "summary": "2026年1-11月，新车144款，占比32%，增程、混合动力车型增多，SUV市场转向中大型化。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerym7615897.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "汽车行业新品发布或影响相关产业链公司业绩。",
-  "cluster_id": "16714644500e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4837641620434858032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
