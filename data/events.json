@@ -1,5 +1,30 @@
 [
  {
+  "id": "0ee9bb0b55f7d094",
+  "ts": "2026-12-12T20:38:30+08:00",
+  "title": "也门新闻部长：胡塞武装在拦截一艘伊朗武器走私船后，袭击了亚丁海岸警卫队，造成多人受伤及设施受损",
+  "title_zh": "也门新闻部长：胡塞武装袭击亚丁海岸警卫队",
+  "body": "也门新闻部长：胡塞武装在拦截一艘伊朗武器走私船后，袭击了亚丁海岸警卫队，造成多人受伤及设施受损。",
+  "summary": "胡塞武装拦截伊朗武器走私船后袭击亚丁海岸警卫队，致多人受伤及设施受损。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "中东地区局势紧张，或影响相关地区能源供应。",
+  "cluster_id": "b4cfc35227fa",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 326037379624508823,
+  "reason": "tier=55 ent=2['伊朗', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e777d25459cfbb27",
   "ts": "2026-12-12T20:36:31+08:00",
   "title": "伊拉克总统：将武器控制在国家手中，并使所有武装组织接受法律约束，是我们共同的责任",
@@ -308,18 +333,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ec42608fe1d0",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6243245338897906874,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "5453626f7bea3208",
@@ -446,6 +472,57 @@
   "pushed": false,
   "sh": 4696297168234796033,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0c672bc5c5082022",
+  "ts": "2026-12-12T20:14:09+08:00",
+  "title": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+  "title_zh": "俄罗斯与乌克兰同意假期停火：能否维持？",
+  "body": "Moscow and Kyiv back two short truces and a 3,404-person prisoner swap after Trump calls Putin and Zelenskyy.",
+  "summary": "俄罗斯和乌克兰同意两个短期停火和3,404人囚犯交换，特朗普与普京及泽连斯基通话后达成。",
+  "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 81.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "8a88e8d6b644",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 648536011007673218,
+  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "78fcae07dc29d02e",
+  "ts": "2026-12-12T20:13:12+08:00",
+  "title": "The daily struggle of Sudanese families to access safe drinking water",
+  "title_zh": "苏丹家庭每日为安全饮用水而挣扎",
+  "body": "When the taps run dry in Ombada, Ibrahim Ahmed buys water for his family without knowing whether it is safe to drink.",
+  "summary": "苏丹Ombada地区家庭面临饮用水短缺问题。",
+  "url": "https://www.aljazeera.com/features/2026/12/12/the-daily-struggle-of-sudanese-families-to-access-safe-drinking-water?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6e81aa87c756",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 11380777722358276315,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1467,16 +1544,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "523d28bf6e89",
   "sources": [
-   "中新网财经"
+   "中新网财经",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 7855447802532960616,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -2192,16 +2270,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1d5bbd1a382d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5800956544721616011,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "a230d7dab0dcd96f",
@@ -502920,84 +502999,5 @@
   "pushed": false,
   "sh": 56733733392467066,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
- },
- {
-  "id": "db509a5a1eaf25c5",
-  "ts": "2026-12-06T18:03:08+08:00",
-  "title": "法国、爱沙尼亚、立陶宛、拉脱维亚联合声明，要求俄罗斯同意无条件、立即停火，以启动乌克兰和平谈判",
-  "title_zh": "法国、爱沙尼亚、立陶宛、拉脱维亚联合声明，要求俄罗斯停火谈判",
-  "body": "法国、爱沙尼亚、立陶宛、拉脱维亚联合声明，要求俄罗斯同意无条件、立即停火，以启动乌克兰和平谈判。",
-  "summary": "法国等四国要求俄罗斯无条件停火，启动乌克兰和平谈判。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewhi7571580.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "地缘政治紧张，影响全球市场情绪。",
-  "cluster_id": "43db90a8775c",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6539383637390043750,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "80658fef8ed9811b",
-  "ts": "2026-12-06T18:02:33+08:00",
-  "title": "海信家电：收到青岛证监局责令改正措施决定",
-  "title_zh": "海信家电：收到青岛证监局责令改正措施决定",
-  "body": "海信家电(000921.SZ)公告称，公司收到青岛证监局出具的《关于海信家电集团股份有限公司采取责令改正监管措施的决定》。该决定指出公司存在应收票据会计核算不规范、与集团财务公司业务往来管理不规范、公司治理不规范等问题。公司表示将严格按照监管要求积极整改，加强内部控制体系建设，本次行政监管措施不会影响公司正常经营管理活动。",
-  "summary": "海信家电收青岛证监局责令改正措施决定，涉及会计核算、业务往来、公司治理问题。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfm3954588.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "公司治理问题可能影响投资者信心。",
-  "cluster_id": "d756a02db44b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 342069754603444242,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "0becd78a513312db",
-  "ts": "2026-12-06T18:02:18+08:00",
-  "title": "My Boss Is Telling Me When to Use My P.T.O.",
-  "title_zh": "我的老板告诉我何时使用我的带薪休假",
-  "body": "Plus: Should I give a grad student my anti-uptalk talk?",
-  "summary": "员工被告知何时使用个人带薪休假。",
-  "url": "https://www.nytimes.com/2026/12/06/business/boss-pto-advice.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1f601db30cdb",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 14647079285840617648,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
