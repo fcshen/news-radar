@@ -1,5 +1,30 @@
 [
  {
+  "id": "a2ebd0fc0c91028d",
+  "ts": "2026-12-12T17:59:01+08:00",
+  "title": "伊朗革命卫队海军：昨晚在霍尔木兹海峡南部，一艘巨型油轮触雷后发生爆炸和火灾",
+  "title_zh": "",
+  "body": "伊朗革命卫队海军：昨晚在霍尔木兹海峡南部，一艘巨型油轮触雷后发生爆炸和火灾。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 71.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "f2a123b1dc0b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 6122171673432003049,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "30342bea44d8b736",
   "ts": "2026-12-12T17:53:02+08:00",
   "title": "国家金融研究院吴晓求严正声明：停止传播不实误导内容",
@@ -63,18 +88,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e0d72a9aefd3",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11458031343926077520,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=3"
  },
  {
   "id": "d64742ab425fc834",
@@ -503015,30 +503041,5 @@
   "pushed": false,
   "sh": 6384951807017943916,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "b6b5e7e0eb214004",
-  "ts": "2026-12-06T15:22:01+08:00",
-  "title": "美国印太司令部司令塞缪尔·帕帕罗：在伊朗的军事行动消耗了部分部队的战备能力，但国家正在就此做出明智的决定",
-  "title_zh": "美国印太司令部司令塞缪尔·帕帕罗：在伊朗的军事行动消耗了部分部队的战备能力，但国家正在就此做出明智的决定",
-  "body": "美国印太司令部司令塞缪尔·帕帕罗：在伊朗的军事行动消耗了部分部队的战备能力，但国家正在就此做出明智的决定。",
-  "summary": "美国印太司令部司令表示，伊朗军事行动影响部队战备能力，国家正做明智决策。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "国际局势影响全球市场情绪，可能影响相关投资风险偏好。",
-  "cluster_id": "d81fde651618",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7004651590237210010,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
