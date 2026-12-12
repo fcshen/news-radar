@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4cbfbe71d5d8",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4110649526300535413,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -462,16 +463,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "可能影响科技股投资情绪，需关注相关ETF和美股市场动态。",
   "cluster_id": "767d8caefd58",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11365968605254324243,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
