@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "f8e0a79f214856b6",
+  "ts": "2026-12-13T00:32:56+08:00",
+  "title": "11 dead and over 1,000 injured in Serbian arms factory explosions",
+  "title_zh": "塞尔维亚武器厂爆炸 11死千人伤",
+  "body": "Authorities are investigating potential sabotage as incident devastates small town south-west of Belgrade",
+  "summary": "塞尔维亚西南部小镇武器厂发生爆炸，造成11人死亡，1000多人受伤。",
+  "url": "https://www.ft.com/content/6ef8e7a7-37ca-4677-ae57-76dec6e21fd8?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6140efc064c4",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 10754610377231709536,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "47e96d9bc88ce118",
   "ts": "2026-12-13T00:32:55+08:00",
   "title": "重庆市启动重大气象灾害（低温雨雪冰冻）Ⅳ级应急响应",
@@ -42,7 +67,8 @@
   "impact": "可能影响交通运输和农业，需关注相关行业和区域板块表现。",
   "cluster_id": "6c68454fb6b6",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14618929938614187958,
@@ -502914,30 +502940,5 @@
   "pushed": false,
   "sh": 4767263239756317001,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "2e9249aef271581a",
-  "ts": "2026-12-06T21:40:49+08:00",
-  "title": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-  "title_zh": "伊朗称击落美F-16：伊朗或友军误伤？",
-  "body": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
-  "summary": "伊朗称击落美F-16，后称美友军误伤，华盛顿调查原因。",
-  "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "db7d6639c743",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 5713128925342692702,
-  "reason": "tier=55 ent=2['iran', 'hormuz'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
