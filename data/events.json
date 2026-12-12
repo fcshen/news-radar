@@ -1,5 +1,56 @@
 [
  {
+  "id": "ea5ffd9158cff451",
+  "ts": "2026-12-12T18:00:13+08:00",
+  "title": "China converts unused kindergartens into nursing homes as enrolment drops, elder care demand rises",
+  "title_zh": "中国将闲置幼儿园改造成养老院",
+  "body": "Amid falling birth rates and a growing elderly population, some Chinese cities are converting unused kindergartens into nursing homes. Many nurseries across the country have struggled to attract enough pupils in recent years. China had 21,400 fewer kindergartens in 2025 than the year before, according to the China Statistical Yearbook 2026. Rather than closing the facilities, cities have repurposed them to meet rising demand for elderly care, Red Star News reported. One example is Runnian Home...",
+  "summary": "中国因出生率下降和老龄化加剧，将部分闲置幼儿园改造成养老院。",
+  "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377817/china-converts-unused-kindergartens-nursing-homes-enrolment-drops-elder-care-demand-rises",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ba4a33563824",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9246350189672277176,
+  "reason": "tier=80 ent=1['lme'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "79ef21d86a4b6721",
+  "ts": "2026-12-12T18:00:09+08:00",
+  "title": "Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami",
+  "title_zh": "欧洲面临高风险G20考验，特朗普在迈阿密接待领导人",
+  "body": "As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week’s Group of 20 summit to a business-first focus on deregulation, energy supply chains and emerging technologies. For European leaders, however, the gathering in Miami brings with it anxieties far beyond economics. Arriving in the Florida city with what analysts describe as a “weak hand”, Europe’s overriding mission will be to keep Ukraine and the...",
+  "summary": "G20峰会聚焦去监管、能源供应链和新兴技术，欧洲领导人面临乌克兰战争和地区不稳定挑战。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 84.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "257daacd7594",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 906475496838092649,
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "a2ebd0fc0c91028d",
   "ts": "2026-12-12T17:59:01+08:00",
   "title": "伊朗革命卫队海军：昨晚在霍尔木兹海峡南部，一艘巨型油轮触雷后发生爆炸和火灾",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 71.2,
+  "score": 73.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "f2a123b1dc0b",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 6122171673432003049,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=3",
   "tries": 1
  },
  {
@@ -502992,54 +503044,5 @@
   "pushed": false,
   "sh": 9147247023612785932,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "03f5ec074fade6a8",
-  "ts": "2026-12-06T15:24:02+08:00",
-  "title": "美国代理海军部长Hung Cao：（谈伊朗）我们已保护了超过4000艘商船",
-  "title_zh": "美国代理海军部长Hung Cao：（谈伊朗）我们已保护了超过4000艘商船",
-  "body": "迄今为止，已有4000艘商船经由海峡通行。得益于我们在“史诗之怒”行动中所采取的举措，19亿桶石油得以顺利通过这些海峡。",
-  "summary": "美国代理海军部长称已保护4000艘商船通过海峡，19亿桶石油顺利通行。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "中东地区安全局势影响能源供应，可能影响相关期货价格。",
-  "cluster_id": "a999540285f1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2065344692048667299,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3dd6ba49bd350cbe",
-  "ts": "2026-12-06T15:22:26+08:00",
-  "title": "埃及电信：在沙姆沙伊赫实现首次海底光缆登陆，扩展西奈半岛海底网络",
-  "title_zh": "",
-  "body": "埃及电信：在沙姆沙伊赫实现首次海底光缆登陆，扩展西奈半岛海底网络。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerym7600613.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d4660e6b6e52",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6384951807017943916,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
