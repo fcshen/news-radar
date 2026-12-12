@@ -1,5 +1,30 @@
 [
  {
+  "id": "23295130343ce061",
+  "ts": "2026-12-12T09:39:35+08:00",
+  "title": "专家：明年美国经济增长将下降，通胀维持高位",
+  "title_zh": "专家：明年美国经济增长将下降，通胀维持高位",
+  "body": "中信证券首席经济学家明明在《财经》年会2027表示，从数据来看，美国经济明年增长会下降，但通胀会有黏性，这是每个中央银行都不愿意看到的组合。因此，明年对于美国经济，美国资本市场和美联储的挑战会更大。谈及国内，明明说，从国内的资本市场，特别是股票市场来看，长期发展的趋势仍具备确定性，但也需要关注短期全球资本市场波动的溢出效应。 （睿见）",
+  "summary": "中信证券首席经济学家预测美国明年经济增长下降，通胀高位，对资本市场和美联储构成挑战。",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtyv5930283.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "美经济下行或影响全球市场，需关注相关资产波动。",
+  "cluster_id": "2bff1a081b54",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7160202838716514699,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ed2b86dc3198b94c",
   "ts": "2026-12-12T09:36:05+08:00",
   "title": "国务院国资委党委传达学习中央经济工作会议精神坚决贯彻落实党中央决策部署 以国资央企发展成效促进经济持续向新向优向好发展",
@@ -37,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4ccc4c35a101",
   "sources": [
    "新浪财经7×24",
-   "中新网时政"
+   "中新网时政",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3760322057180530826,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -63,18 +89,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.0,
+  "score": 25.7,
   "level": "L0",
   "impact": "商业健康保险板块可能受关注。",
   "cluster_id": "5d1abd029360",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14994104940674686988,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -115,17 +142,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "可能影响医药行业现金流和投资策略",
   "cluster_id": "9df0c048f38b",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14994187056341603622,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -244,17 +272,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响医药行业资金流向。",
   "cluster_id": "38a7d48e53b2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16662216739903405816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502999,31 +503028,6 @@
   "pushed": false,
   "sh": 3459126940749791873,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2dc7d619dea30f53",
-  "ts": "2026-12-06T05:30:08+08:00",
-  "title": "Why UK and China are better off cooperating on financial services",
-  "title_zh": "伦敦金融城市长谈英中金融合作",
-  "body": "Speaking as a South African serving as lord mayor of the City of London, the origin of Standard Chartered resonates with me. It brought together a bank founded in 1853 to serve Asia and another founded to serve South Africa. Today, it is a global bank headquartered in London and a leading bank in the region, with more than 170 years of continuous operations in China. Few businesses better illustrate how interconnected the British and Chinese economies are. Chinese financial institutions, in...",
-  "summary": "伦敦金融城市长表示，汇丰银行等机构体现了英中经济互联互通。",
-  "url": "https://www.scmp.com/opinion/world-opinion/article/3376712/why-uk-and-china-are-better-cooperating-financial-services",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a3b213c2ad4f",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 13861332595844669228,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
