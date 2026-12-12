@@ -1,5 +1,30 @@
 [
  {
+  "id": "91b7b483af671872",
+  "ts": "2026-12-12T08:28:42+08:00",
+  "title": "金十数据整理：中东局势跟踪（12月12日）",
+  "title_zh": "金十数据整理：中东局势跟踪（12月12日）",
+  "body": "冲突情况：1. 伊朗革命卫队声称迫降3架美国“红龙”无人机。2. 胡塞武装称沙特主导联军空袭也门萨达，致多人死伤。3. 以军袭击加沙地带多地，致8死多伤。4. 沙特主导的多国联军称拦截两枚胡塞武装导弹。海峡情况：1. 美国能源部长赖特：霍尔木兹海峡的水雷问题并非零风险，美国希望霍尔木兹海峡有更多油轮通行。2. 美国中央司令部：截至12月11日，已引导170艘商船改变航线以确保其遵守禁令。美军将继续对伊朗实施封锁。3. 英国海事贸易组织：收到一份延迟报告，称在阿曼哈萨卜东北15海里处发生一起事件。一艘油轮在霍尔木兹海峡出港航行时，左舷遭不明发射物击中。其他情况：1. 曝特朗普将沙以关系正常化作为美沙核能合作前提。2. 报道称美国拟借人道援助重启对伊谈判，但遭革命卫队拒绝。3. 消息称以色列外交部正为欧盟外交与安全政策高级代表卡拉斯访以做准备。此前，内塔尼亚胡政府曾阻止她访问以色列。4. 据以色列广播局：以色列总理埃森科特访问华盛顿的具体日期尚未确定。伊朗问题仍在以色列-美国安全议程上。5. 消息人士称，伊拉克总统府将组织政府与库尔德斯坦自治区举行新一轮会谈。",
+  "summary": "伊朗迫降美无人机，胡塞武装袭击沙特，以军袭击加沙，霍尔木兹海峡油轮遭袭。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "中东局势紧张，可能影响能源市场及地缘政治风险。",
+  "cluster_id": "ffc1e2115273",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11063885599090595673,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "6d68def0a7eb244a",
   "ts": "2026-12-12T08:27:34+08:00",
   "title": "美国一名法官驳回了波士顿马拉松爆炸案凶手焦哈尔·察尔纳耶夫以陪审员偏见为由推翻死刑判决的请求",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4ed3032c4c74",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16145981830985409651,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "eff2ba5cc7098f10",
@@ -6459,17 +6485,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6da173b8431b",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 5272657624998298896,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502973,30 +503000,5 @@
   "pushed": false,
   "sh": 16140720766891433659,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "dfc0be9c36113d40",
-  "ts": "2026-12-06T01:38:50+08:00",
-  "title": "巴基斯坦矿区遭恐袭致9人死亡 人质解救工作已结束",
-  "title_zh": "巴基斯坦矿区遭恐袭致9人死亡 人质解救工作已结束",
-  "body": "【巴基斯坦矿区遭恐袭致9人死亡 人质解救工作已结束】当地时间12月5日晚，巴基斯坦政府发表声明称，该国俾路支省贾盖地区采矿项目营地遭恐袭事件中的人质解救和恐怖分子清剿行动已经结束。该起恐袭事件造成3名外籍员工、5名巴基斯坦公民及1名巴基斯坦士兵死亡。",
-  "summary": "巴基斯坦矿区遭恐怖袭击，造成9人死亡，人质解救结束。",
-  "url": "https://finance.eastmoney.com/a/202612063948469854.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eb119d1e5c1b",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1010171799136716595,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
