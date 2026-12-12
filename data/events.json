@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "a9cd91e7e77a7cad",
+  "ts": "2026-12-12T20:30:00+08:00",
+  "title": "Congress avoided a government shutdown — but get ready for more budget battles next year",
+  "title_zh": "国会避免政府关门，但明年预算战在即",
+  "body": "Budget battles are on deck next year as Democrats take over Congress and prepare to spar with President Donald Trump.",
+  "summary": "民主党将接管国会，明年将与特朗普总统就预算展开对抗。",
+  "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "明年财政政策不确定性增加，可能影响市场情绪。",
+  "cluster_id": "7488b50330a2",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 2687946568077418994,
+  "reason": "tier=80 ent=1['congress'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ceca22aef95d8519",
   "ts": "2026-12-12T20:29:32+08:00",
   "title": "中国驻朝鲜使馆祭扫九峰里中国人民志愿军烈士陵园",
@@ -502978,33 +503003,5 @@
   "sh": 729465130164094605,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "b1f57ce4718288a8",
-  "ts": "2026-12-06T17:55:12+08:00",
-  "title": "伊朗军队称，一艘油轮在霍尔木兹海峡以东海域触雷后起火",
-  "title_zh": "",
-  "body": "伊朗军队称，一艘油轮在霍尔木兹海峡以东海域触雷后起火。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcewfq7228300.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 77.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "a0b56e2d7115",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": true,
-  "sh": 12980713792014539844,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=6 burst=3",
-  "tries": 1
  }
 ]
