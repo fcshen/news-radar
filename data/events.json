@@ -1,5 +1,30 @@
 [
  {
+  "id": "dd20f10819782b1a",
+  "ts": "2026-12-12T21:05:25+08:00",
+  "title": "西班牙新政府拟重新审视英欧直布罗陀协议",
+  "title_zh": "西班牙新政府拟重新审视英欧直布罗陀协议",
+  "body": "金十数据12月12日讯，西班牙即将上任的政府计划重新审视欧盟与英国就直布罗陀达成的协议，这可能使一项旨在确定英国脱欧后直布罗陀地位的条约批准进程复杂化。上月赢得选举、长期反对该协议的人民党表示，西班牙新一届议会应就协议进行表决。这意味着，协议至少很可能面临延迟。不过，马德里方面也可能寻求重新开启有关这一英国海外领土地位的更广泛讨论。西班牙对直布罗陀的主权主张已持续三个多世纪。这一举动可能加剧西班牙与英国之间的紧张关系，也可能妨碍英国首相伯纳姆重建英国与欧盟关系的努力。伯纳姆曾表示，他希望英国有朝一日能够重新加入欧盟，但他也承认，欧洲各地极右翼政党的支持率不断上升，使他更难为这一目标铺路。",
+  "summary": "西班牙新政府计划重新审视英欧直布罗陀协议，可能影响协议批准进程。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "可能影响英国与欧盟关系，需关注相关政治事件对金融市场的影响。",
+  "cluster_id": "4c26c367cb30",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17871727482102417608,
+  "reason": "tier=55 ent=1['直布罗陀'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "659b8d24a5b747f5",
   "ts": "2026-12-12T21:02:10+08:00",
   "title": "In wake of Jacky Liang Jiecai’s death abroad, Enping emigrants demand rights",
@@ -72,6 +97,31 @@
   "pushed": false,
   "sh": 2559522886839224844,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3171fb09bcc64279",
+  "ts": "2026-12-12T21:00:06+08:00",
+  "title": "The Lavish Company Holiday Party is Back. $20,000 Tuna Anyone?",
+  "title_zh": "公司豪华圣诞派对回归。20,000美元金枪鱼？",
+  "body": "Larger and more expensive parties fit into a wider spending trend.",
+  "summary": "公司举办大型、昂贵圣诞派对，符合更广泛的消费趋势。",
+  "url": "https://www.nytimes.com/2026/12/12/business/dealbook/the-lavish-company-holiday-party-is-back-20000-tuna-anyone.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6fa948b03774",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 10014091496640746734,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -460,16 +510,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "eb9c6949886a",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 807540903964641716,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -511,16 +562,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "中东地区局势紧张，或影响相关地区能源供应。",
   "cluster_id": "b4cfc35227fa",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 326037379624508823,
-  "reason": "tier=55 ent=2['伊朗', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2467,18 +2519,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3fb4ef01645f",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 7972500935459516726,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502939,55 +502992,5 @@
   "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=36 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "a5cab5968331aefb",
-  "ts": "2026-12-06T18:22:40+08:00",
-  "title": "Hiker, 65, dies after collapsing on Hong Kong’s Wilson Trail",
-  "title_zh": "65岁徒步者香港威尔逊径徒步时猝死",
-  "body": "A 65-year-old hiker has died in hospital after collapsing while trekking with friends in Hong Kong’s Tai Tam Country Park. Police received a report at about 11.30am on Sunday that the man had suddenly fallen ill near the Twins, a pair of hills on southern Hong Kong Island, while hiking along Section 1 of the Wilson Trail with two friends, all aged in their 60s. The group had reportedly set off from Stanley when the man began to feel dizzy and vomit. He later lost consciousness, prompting his...",
-  "summary": "65岁徒步者在香港威尔逊径徒步时突然病倒，经抢救无效死亡。",
-  "url": "https://www.scmp.com/news/hong-kong/society/article/3377021/hiker-65-dies-after-collapsing-hong-kongs-wilson-trail",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "70347976bdde",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 8047709472761959801,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bc0c949365cc82e8",
-  "ts": "2026-12-06T18:22:37+08:00",
-  "title": "粤北翁源2230株精品国兰“飞”向美国",
-  "title_zh": "粤北翁源2230株精品国兰“飞”向美国",
-  "body": "中新网广东韶关12月6日电 (记者 王坚)据广东省韶关市政府6日消息，8个品种、共2230株国兰近日在“中国兰花之乡”粤北韶关翁源完成检疫、装箱，经空运发往美国。这是翁源兰花首单自主出口美国订单，标志着当地特色花卉正式打开北美高端花卉市场大门。",
-  "summary": "韶关翁源2230株国兰完成检疫装箱，首单出口美国。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743791.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ab4043678f5",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 328004675265462757,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
