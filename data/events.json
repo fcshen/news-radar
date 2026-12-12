@@ -1,5 +1,30 @@
 [
  {
+  "id": "77936c44308d6cc2",
+  "ts": "2026-12-13T00:24:59+08:00",
+  "title": "No announcements expected from Trump-Xi Miami meeting at G20, White House says",
+  "title_zh": "特朗普-习近平迈阿密G20会晤无重大公告预期",
+  "body": "The White House on Saturday said no major announcements were expected to emerge from next week’s bilateral meeting between US President Donald Trump and Chinese leader Xi Jinping on the sidelines of the Group of 20 (G20) summit in Miami. “Just like at Shenzhen, we are not expecting any announcements from this event,” said Anna Kelly, principal deputy press secretary at the White House, referencing the leaders’ meeting in the southern Chinese city last month. She added that Trump would host a...",
+  "summary": "白宫表示，下周特朗普与习近平在迈阿密G20峰会期间的会晤不会发布重大公告。",
+  "url": "https://www.scmp.com/news/us/diplomacy/article/3377852/no-announcements-expected-trump-xi-miami-meeting-g20-white-house-says",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cac87475081e",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 18195869440835506763,
+  "reason": "tier=80 ent=2['white house', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6ad944ce811e2aed",
   "ts": "2026-12-13T00:20:39+08:00",
   "title": "伊朗媒体：第59架美军先进MQ-9无人机在布什尔南部被击落",
@@ -502922,30 +502947,5 @@
   "pushed": false,
   "sh": 5286744544244248808,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "e9a3aac2d8364fb8",
-  "ts": "2026-12-06T21:24:40+08:00",
-  "title": "CIA Director Flags China Risks in Nvidia Scandal",
-  "title_zh": "美国中央情报局局长在英伟达丑闻中指出中国风险",
-  "body": "Atlantic staff writer Missy Ryan and Bloomberg Economics defense lead Becca Wasser join hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss CIA concerns about alleged Chinese intelligence links involving Nvidia CEO Jensen Huang and the national security implications of advanced chips. They also examine the Pentagon’s proposed $1.5 trillion defense budget, the growing role of AI in military technology and China’s reported test of a space-based weapon. (Source: Bloomberg)",
-  "summary": "《大西洋月刊》专栏作家Missy Ryan和彭博经济部国防事务负责人Becca Wasser做客《彭博周末版》，与主持人Christina Ruffini和Tim Stenovec一同讨论中央情报局对英伟达首席执行官黄仁勋涉嫌与中国情报部门有关联的担忧，以及先进芯片对国家安全的影响。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-06/cia-director-flags-china-risks-in-nvidia-scandal-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3f48ff8f35e5",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 2264706569055446854,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "template"
  }
 ]
