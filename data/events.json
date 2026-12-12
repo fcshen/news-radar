@@ -1,5 +1,29 @@
 [
  {
+  "id": "03d5d7d34511624c",
+  "ts": "2026-12-12T10:03:20+08:00",
+  "title": "市场消息：万斯拒绝提高联邦最低工资",
+  "title_zh": "",
+  "body": "市场消息：万斯拒绝提高联邦最低工资。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvtyt4497147.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c2611d3a410e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18168557925305824185,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "118dfa8f44327674",
   "ts": "2026-12-12T10:01:35+08:00",
   "title": "市场消息：美国副总统万斯支持对将工作岗位转移至海外的公司征收更高税率",
@@ -162,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 80.2,
+  "score": 82.2,
   "level": "L2",
   "impact": "可能影响市场对地缘政治风险的评估。",
   "cluster_id": "7ba3a445c285",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 13808072860054037975,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=40 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -503021,30 +503046,5 @@
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "2ed600a1360afb2f",
-  "ts": "2026-12-06T06:00:00+08:00",
-  "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
-  "title_zh": "特朗普官员称美国或从卢克石油交易中获得35亿美元",
-  "body": "The recently announced deal in which a U.S.-led consortium proposes to buy the international assets of Russia’s sanctioned oil giant Lukoil could yield over $3.5 billion for the United States if it goes through, The Associated Press reported this week, citing two senior government officials. The structure and the currently known parameters of the deal point to a very unusual and controversial agreement that raises red flags even as it settles definitively the fate of the Lukoil assets sprawling from refineries in Europe to upstream assets…",
-  "summary": "美国财团提议收购卢克石油国际资产，若交易成功，美国可获利35亿美元。",
-  "url": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "国际油价波动可能影响能源类ETF表现。",
-  "cluster_id": "44cf80c0b0e1",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 8132798331642499686,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
