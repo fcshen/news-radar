@@ -1,5 +1,29 @@
 [
  {
+  "id": "6ae6332e47d17ac7",
+  "ts": "2026-12-12T23:40:54+08:00",
+  "title": "白宫表示，特朗普将与二十国集团领导人讨论人工智能的应用",
+  "title_zh": "",
+  "body": "白宫表示，特朗普将与二十国集团领导人讨论人工智能的应用。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcwzuf5616565.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4249ad482abb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6045337749492668235,
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "9209dfcdc1ac43d1",
   "ts": "2026-12-12T23:38:07+08:00",
   "title": "白宫：特朗普将会见亚美尼亚、阿塞拜疆、乌兹别克斯坦和哈萨克斯坦领导人，签署关于“特朗普路线”的宣言",
@@ -119,6 +143,31 @@
   "pushed": false,
   "sh": 11829998339562099275,
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "d8d1a283ade376e7",
+  "ts": "2026-12-12T23:36:46+08:00",
+  "title": "Ritholtz Sees Cybersecurity as a Major Market Risk",
+  "title_zh": "Ritholtz 视网络安全为市场主要风险",
+  "body": "Barry Ritholtz, co-founder and chief investment officer of Ritholtz Wealth Management, joins Bloomberg This Weekend hosts David Gura and Lisa Mateo to discuss market resilience amid Nvidia-related volatility, the Federal Reserve’s latest interest rate increase and declining oil prices. Ritholtz also examines AI-related cybersecurity threats to Bitcoin and how AI adoption on Wall Street could reduce entry-level hiring and create future shortages of experienced professionals. (Source: Bloomberg)",
+  "summary": "Ritholtz 在 Bloomberg Markets 讨论网络安全风险，以及其对市场的影响。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-12/ritholtz-sees-cybersecurity-as-a-major-market-risk-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.8,
+  "level": "L1",
+  "impact": "网络安全事件可能影响相关科技股表现，需关注相关ETF和个股动态。",
+  "cluster_id": "705f82b0d011",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9245997194695955616,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=35 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "1329399ea9ed3548",
@@ -329,16 +378,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "66726f72e431",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 7896151017043581237,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502903,56 +502953,6 @@
   ],
   "pushed": false,
   "sh": 3556595863425244645,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fa8dbc89b8785d52",
-  "ts": "2026-12-06T21:00:37+08:00",
-  "title": "Could Change Affordable Housing in America",
-  "title_zh": "美国科罗拉多州丹佛市：市场租金低于政府补贴住房",
-  "body": "In Denver, something unexpected is happening: market-rate apartments are renting for less than subsidized affordable housing units, leaving government-supported properties with rising vacancies. A post-Covid building boom added nearly 20,000 units to the metro area in 2024 alone, pushing rents down almost 3% year over year. Josh Crawley of the Denver Housing Authority, University of Denver researcher Luke Teater, apartment manager Charlie Hogan, and LeaseLock CEO Janine Javonovic discuss what this means for affordable housing policy and whether the market is doing what government programs couldn't. (Source: Bloomberg)",
-  "summary": "丹佛市市场租金低于政府补贴住房，政府支持住房空置率上升。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-06/could-change-affordable-housing-in-america",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "26800938db76",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15076241107801648002,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "99f0e90a7129d890",
-  "ts": "2026-12-06T21:00:34+08:00",
-  "title": "海南自贸港封关后入境游火热 成部分国际游客来华首站",
-  "title_zh": "海南自贸港封关后入境游火热 成部分国际游客来华首站",
-  "body": "中新社海口12月6日电 (记者 王子谦)海南旅游发展研究院6日在海口发布的《2026年海南国际旅游消费中心建设年度报告》(简称：报告)显示，海南自贸港封关推动入境游客量大幅增长，多元化客源格局正在形成，海南已成为部分国际游客来华首站。",
-  "summary": "海南自贸港封关后，入境游增长显著，部分国际游客将其作为来华首站。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743874.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "海南旅游相关行业受益，可能影响相关A股和ETF表现。",
-  "cluster_id": "4ed4d196e247",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 8230236857130515891,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
