@@ -36,16 +36,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "美政府机构网络攻击或影响金融系统安全。",
   "cluster_id": "4dd66973e9ba",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2101120017563282018,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7f85444213190fb2",
+  "ts": "2026-12-12T14:34:34+08:00",
+  "title": "国际随笔丨这些中国乡村，何以“世界最佳”？",
+  "title_zh": "国际随笔丨这些中国乡村，何以“世界最佳”？",
+  "body": "新华社北京12月11日电(记者金正)当地时间12月10日，联合国旅游组织在阿根廷布宜诺斯艾利斯公布了2026年“最佳旅游乡村”名单，中国申报的浙江径山村、安徽西溪南村、海南博后村、云南芒景村成功入选。",
+  "summary": "联合国旅游组织公布2026年“最佳旅游乡村”名单，中国四村入选。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747413.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "54377cba867d",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 987603405483040419,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503040,31 +503066,6 @@
   ],
   "pushed": false,
   "sh": 15062668318005890120,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "408c18c817b7cb28",
-  "ts": "2026-12-06T12:00:21+08:00",
-  "title": "新加坡寻求达成能源安全协议",
-  "title_zh": "新加坡寻求达成能源安全协议",
-  "body": "金十数据12月6日讯，新加坡正寻求与其他国家签署双边供应链协议，以加强自身的能源安全。作为一个高度依赖进口的城市国家，新加坡正致力于提升应对全球冲击的韧性，以应对中东战事带来的挑战。据负责能源、贸易及工业事务的国务部长Gan Siow Huang透露，这个依赖能源进口的城市国家，正寻求达成更多类似于今年与新西兰所签署的那类供应链协议，旨在确保关键物资的双向流通。",
-  "summary": "新加坡寻求与其他国家签署双边供应链协议，加强能源安全。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "能源供应链协议可能影响相关能源股表现。",
-  "cluster_id": "2c2d02e4f827",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8127005133831507458,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
