@@ -1,5 +1,55 @@
 [
  {
+  "id": "cf94b8827c43598a",
+  "ts": "2026-12-12T14:04:21+08:00",
+  "title": "BYD's Racco struggles to break into Japan's EV market",
+  "title_zh": "比亚迪Racco在日本电动汽车市场面临挑战",
+  "body": "",
+  "summary": "比亚迪电动汽车Racco在日本市场推广遇阻。",
+  "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/byd-s-racco-struggles-to-break-into-japan-s-ev-market",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e87ffc4827d",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 114811161585932297,
+  "reason": "tier=80 ent=1['byd'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2fe24a88f920f2ae",
+  "ts": "2026-12-12T14:00:11+08:00",
+  "title": "以色列再袭加沙 前巴勒斯坦男篮运动员身亡",
+  "title_zh": "以色列再袭加沙 前巴勒斯坦男篮运动员身亡",
+  "body": "【以色列再袭加沙 前巴勒斯坦男篮运动员身亡】巴勒斯坦卫生官员说，以色列11日空袭加沙地带多地，导致至少10人死亡，其中包括一名前巴勒斯坦国家队篮球运动员。这是以色列新任总理艾森科特上台以来，以军首次袭击加沙地带。",
+  "summary": "以色列空袭加沙致10死，包括前巴勒斯坦男篮运动员。",
+  "url": "https://finance.eastmoney.com/a/202612123954209023.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "中东局势紧张，或影响相关能源及地缘政治板块。",
+  "cluster_id": "c53230a01aec",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4799386441011181795,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1bd15cc3154bf527",
   "ts": "2026-12-12T13:56:00+08:00",
   "title": "US rallies over Jacky Liang’s death spotlight rising Asian-American political voice",
@@ -22,6 +72,31 @@
   "pushed": false,
   "sh": 819484972900454471,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8f1d100ca70246d5",
+  "ts": "2026-12-12T13:55:02+08:00",
+  "title": "泽连斯基与特朗普通话 敦促美方持续援助",
+  "title_zh": "泽连斯基与特朗普通话 敦促美方持续援助",
+  "body": "【泽连斯基与特朗普通话 敦促美方持续援助】乌克兰总统泽连斯基11日晚说，他与美国总统特朗普进行了一次“重要通话”，乌方支持特朗普提出的“节日停火”，同时敦促美方持续对乌提供援助，尤其是“爱国者”防空系统。泽连斯基在社交媒体发文说，双方通话超过50分钟，乌克兰对外情报局局长乌梅罗夫以及美国国务卿鲁比奥、总统特使威特科夫、特朗普的女婿库什纳等也参与通话。",
+  "summary": "乌克兰总统泽连斯基与特朗普通话，敦促美方持续援助，包括爱国者防空系统。",
+  "url": "https://finance.eastmoney.com/a/202612123954208522.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "地缘政治紧张可能影响相关军工企业股价。",
+  "cluster_id": "948901e03ec9",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17807412039676416084,
+  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3055,17 +3130,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.8,
+  "score": 49.5,
   "level": "L0",
   "impact": "货币政策调整可能影响市场流动性及投资风险偏好。",
   "cluster_id": "a93e06eaed74",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9550325670543993164,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503001,82 +503077,6 @@
   "pushed": false,
   "sh": 14761270035088113613,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a4b957b9afd16d72",
-  "ts": "2026-12-06T11:09:32+08:00",
-  "title": "比特币升破44000美元，日内涨2.75%",
-  "title_zh": "",
-  "body": "比特币升破44000美元，日内涨2.75%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcefiw7437030.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8c23cadca347",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13947208811556320082,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "54b3f4a95663a872",
-  "ts": "2026-12-06T11:09:29+08:00",
-  "title": "韩国机构：越南成为韩国半导体供应链的关键枢纽",
-  "title_zh": "韩国机构：越南成为韩国半导体供应链的关键枢纽",
-  "body": "金十数据12月6日讯，越南正逐渐成为韩国半导体产业供应链中的一个关键枢纽。韩国超过14%的半导体出口流向越南；在当地，一个涵盖半导体后端加工及电子产品制造的供应链体系正在形成。根据韩国产业研究院（KIET）6日发布的一份报告，去年韩国对越南、马来西亚、菲律宾和印度的半导体出口总额为358.8亿美元，占其半导体出口总额的20.7%。该报告探讨了在应对全球供应链重组的背景下，韩国应如何与东盟主要国家及印度在半导体产业领域开展合作。在上述国家中，越南是韩国半导体最大的出口目的地，出口额达246亿美元（占比14.2%）；其次是马来西亚（50亿美元，占比2.9%）、印度（32亿美元，占比1.9%）和菲律宾（30亿美元，占比1.7%）。",
-  "summary": "韩国半导体出口至越南占比14%，越南成关键枢纽。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "韩国半导体出口变动可能影响相关产业链公司业绩。",
-  "cluster_id": "c6949fcec0f1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1289957002080271163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b4f3cc7bfdbde7cf",
-  "ts": "2026-12-06T11:07:56+08:00",
-  "title": "亿航智能EH216-S在西班牙利里亚完成应急响应飞行验证",
-  "title_zh": "亿航智能EH216-S在西班牙利里亚完成应急响应飞行验证",
-  "body": "【亿航智能EH216-S在西班牙利里亚完成应急响应飞行验证】据亿航智能消息，12月3日，亿航智能完成欧盟项目ALAIRE在西班牙瓦伦西亚自治区利里亚市的飞行验证活动，EH216-S无人驾驶载人航空器参与应急响应场景的综合应用示范。该项目重点研究领域包括无人驾驶航空器运行安全、U-space空域规划、5G通信网络及低空通信走廊、模块化垂直起降场，以及无人驾驶航空器与数字化空域管理平台的集成。",
-  "summary": "亿航智能EH216-S在西班牙完成应急响应飞行验证，参与欧盟项目ALAIRE。",
-  "url": "https://finance.eastmoney.com/a/202612063948499662.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "无人机应用拓展，关注相关产业链公司动态。",
-  "cluster_id": "61548cfb9a0c",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4902608237232435521,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
