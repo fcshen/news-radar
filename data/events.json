@@ -1,5 +1,55 @@
 [
  {
+  "id": "882c851c8be38e1e",
+  "ts": "2026-12-12T13:07:39+08:00",
+  "title": "第五届链博会在巴西推介 巴企冀对华产业链合作",
+  "title_zh": "第五届链博会在巴西推介 巴企冀对华产业链合作",
+  "body": "中新网圣保罗12月12日电(记者 林春茵)中国贸促会驻巴西代表处首席代表、巴西中资企业协会秘书长李东成11日接受中新社记者采访时表示，第五届中国国际供应链促进博览会(以下简称“链博会”)筹备工作已全面启动，巴西推介工作正积极展开。中国贸促会期待更多巴西企业借助链博会拓展对华合作，从传统商品贸易向产业链供应链深度协作延伸。",
+  "summary": "第五届链博会筹备启动，巴西企业期望拓展对华产业链合作。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747354.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "巴西企业对华合作增加，或影响相关产业链A股表现。",
+  "cluster_id": "483f50ede486",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 9433705381567858577,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f6b5d0b40c7c83ce",
+  "ts": "2026-12-12T13:07:27+08:00",
+  "title": "法国政府与巴黎机场集团签署82亿欧元投资合同",
+  "title_zh": "法国政府与巴黎机场集团签署82亿欧元投资合同",
+  "body": "中新网巴黎12月12日电 (龚梦婷)据法国媒体报道，法国政府与巴黎机场集团于当地时间10日签署“2027—2034年经济监管合同”，计划向戴高乐机场、奥利机场和布尔歇机场投资82亿欧元，资金将通过航空公司缴纳的机场费用筹集。法国交通部长菲利普·塔巴罗表示，这是一项致力于提升法国吸引力的庞大工程。",
+  "summary": "法国政府与巴黎机场集团签署2027-2034年经济监管合同，投资82亿欧元于戴高乐、奥利和布尔歇机场。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747336.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "航空股可能受益",
+  "cluster_id": "31fd3235cc3f",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 12048414139681800346,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ab5434e89b04173c",
   "ts": "2026-12-12T13:05:58+08:00",
   "title": "炬芯科技将携手艾聆科技 推动端侧AI产业创新与规模化应用",
@@ -48,6 +98,31 @@
   "pushed": false,
   "sh": 4945608129374347666,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "192b9e5b5c189bd0",
+  "ts": "2026-12-12T12:59:40+08:00",
+  "title": "SoftBank sold data center startup SkyVault over possible Alice Huang link, WSJ reports",
+  "title_zh": "软银出售数据中心初创公司SkyVault，WSJ报道",
+  "body": "",
+  "summary": "软银出售数据中心初创公司SkyVault，原因可能与关联人士Alice Huang有关。",
+  "url": "https://www.channelnewsasia.com/business/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-reports-6711736",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "843892c34681",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 8058447267028266751,
+  "reason": "tier=55 ent=1['softbank'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3438,11 +3513,12 @@
   "impact": "",
   "cluster_id": "ccd5d040c9eb",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 14622415810439887066,
-  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "tries": 1
  },
  {
@@ -502996,81 +503072,6 @@
   ],
   "pushed": false,
   "sh": 5133859054138237395,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d419a36db8f47232",
-  "ts": "2026-12-06T10:09:33+08:00",
-  "title": "字节跳动回应国产芯片采用进度：未来将支撑大规模训练",
-  "title_zh": "字节跳动回应国产芯片采用进度：未来将支撑大规模训练",
-  "body": "金十数据12月6日讯，字节跳动Seed团队近日对外分享了模型研发路线：不依赖蒸馏快速追赶，而是坚持自研、扩大预训练规模，并通过数据和训练效率提升模型能力。Seed管理层认为，蒸馏不仅难以长期持续，还可能掩盖模型研发中的真实反馈，让团队难以形成完整的方法论。同时，国产大模型与国产芯片的适配正在从能运行走向深度协同。厂商动作方面，字节跳动已在国产卡上完整跑通了预训练，DeepSeek与昇腾推进底层算子优化，MiniMax新模型也已在昇腾和国产芯片平台完成部署，行业模型竞争正从短期能力追赶转向数据、算法、算力和工程体系的长期积累。",
-  "summary": "字节跳动Seed团队分享模型研发路线，国产大模型与芯片适配走向深度协同。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "国产芯片需求或增，关注相关产业链公司表现。",
-  "cluster_id": "2e90943c842b",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8216885883154198893,
-  "reason": "tier=55 ent=1['字节跳动'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "45cbe7ee06c82e46",
-  "ts": "2026-12-06T10:07:48+08:00",
-  "title": "12月8日，《广东省智能网联汽车发展促进条例（征求意见稿）》听证会将召开，小马智行、文远知行、小鹏汽车、广汽集团等将出席",
-  "title_zh": "12月8日，《广东省智能网联汽车发展促进条例（征求意见稿）》听证会将召开，小马智行、文远知行、小鹏汽车、广汽集团等将出席",
-  "body": "据悉，广东拟推动车规级芯片、智能传感器、自动驾驶算法、感知通信技术、车路云一体化等关键核心技术突破。除了广东，近期，山东、浙江、重庆等多地发布支持智能网联汽车产业发展的新政。值得注意的是，杭州也将单独出台相关三年行动方案。根据征求意见稿，杭州将建成高级别自动驾驶示范区。（证券时报）",
-  "summary": "广东省将推动智能网联汽车关键技术突破，多地发布支持政策，杭州将建高级别自动驾驶示范区。",
-  "url": "https://wallstreetcn.com/livenews/3211054",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "智能汽车产业链相关公司受关注",
-  "cluster_id": "54acb3af9615",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 10976951118979522173,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f238fa603e271eea",
-  "ts": "2026-12-06T10:07:47+08:00",
-  "title": "告别AI客服答非所问 美国加州强制大企业提供人工客服转接服务",
-  "title_zh": "告别AI客服答非所问 美国加州强制大企业提供人工客服转接服务",
-  "body": "金十数据12月6日讯，从新年开始，美国加利福尼亚州的消费者将拥有要求转接人工客服、而非由AI聊天机器人提供服务的权利。美国媒体报道称，加州将于明年1月1日起正式实施《享有真人客服权法案》。根据该法案，加州居民在与AI聊天机器人沟通的过程中，可以要求转接人工客服。一旦用户提出此类要求，企业必须在15分钟内作出响应，或者在1个工作日内为用户预约咨询时间。此外，企业还必须以清晰且醒目的方式告知用户该聊天机器人为AI，严禁将其伪装成人类或欺骗用户。首次被查实违反该法律的企业，将被处以最高5000美元的罚款；此后每多被查出一次违规，将额外处以1万美元的罚款。不过，上述规定仅适用于年销售额在5亿美元及以上的大型企业。",
-  "summary": "加州明年1月1日起实施《享有真人客服权法案》，要求大型企业提供人工客服转接。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "93b97eb42e4d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5674126297541340074,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
