@@ -1,5 +1,53 @@
 [
  {
+  "id": "8b5515804c6a5cae",
+  "ts": "2026-12-12T18:52:46+08:00",
+  "title": "英国原子能管理局遭遇网络事件",
+  "title_zh": "",
+  "body": "英国原子能管理局遭遇网络事件。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1d5bbd1a382d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5800956544721616011,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "a230d7dab0dcd96f",
+  "ts": "2026-12-12T18:51:29+08:00",
+  "title": "国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省启动国家低温雨雪冰冻灾害四级应急响应",
+  "title_zh": "",
+  "body": "（新华社）",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3214394",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d4573be888eb",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14643127571990063094,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "7bb8cf603dd46fa5",
   "ts": "2026-12-12T18:50:42+08:00",
   "title": "胡塞武装称沙特主导联军空袭也门萨达 已致55人死亡",
@@ -12,16 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "地缘政治紧张，或影响相关能源价格。",
   "cluster_id": "76c641a32365",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5301119657349744705,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -793,16 +843,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3770c2949a85",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6499936840157792453,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "20c77c4e25af03cd",
@@ -502975,59 +503027,5 @@
   "sh": 3046575095527835972,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
- },
- {
-  "id": "ad83fd25929e0302",
-  "ts": "2026-12-06T16:01:08+08:00",
-  "title": "Talen Energy executive sells $5.6 million in common stock",
-  "title_zh": "Talen Energy高管出售56万美元普通股",
-  "body": "",
-  "summary": "Talen Energy高管出售价值56万美元的普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/talen-energy-executive-sells-56-million-in-common-stock-93CH-5069536",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "11a962e4fe7b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1367124202811425537,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6fcfe240af247e19",
-  "ts": "2026-12-06T16:00:51+08:00",
-  "title": "公安部原党委委员、副部长孟庆丰被查",
-  "title_zh": "",
-  "body": "公安部原党委委员、副部长孟庆丰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。（央视新闻）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcerxs7302022.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2328e87b7a28",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 14900292072743661697,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=1"
  }
 ]
