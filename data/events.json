@@ -1,5 +1,31 @@
 [
  {
+  "id": "6c7e379fcf42d463",
+  "ts": "2026-12-12T08:30:24+08:00",
+  "title": "Saudi-led coalition intercepts two Houthi missiles fired at Riyadh",
+  "title_zh": "沙特联军拦截胡塞武装向利雅得发射的导弹",
+  "body": "The Saudi-led coalition fighting Yemen's Houthis said Saturday its forces intercepted two ballistic missiles fired by the Iran-backed group at Riyadh, hours after the fighters said they planned to target the kingdom's capital. The Houthis issued evacuation warnings on Friday for the Saudi capital's financial district and the port of Jeddah, after reporting more than 50 killed in strikes by the Saudi-led coalition fighting in Yemen.",
+  "summary": "沙特联军拦截胡塞武装向利雅得发射的两枚弹道导弹，胡塞武装此前警告利雅得金融区和吉达港。",
+  "url": "https://www.al-monitor.com/originals/2026/12/saudi-led-coalition-intercepts-two-houthi-missiles-fired-riyadh",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 98.0,
+  "level": "L2",
+  "impact": "中东地区紧张局势可能影响能源市场。",
+  "cluster_id": "2918b01cfea1",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": true,
+  "sh": 903471465424374740,
+  "reason": "tier=80 ent=2['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=34 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "91b7b483af671872",
   "ts": "2026-12-12T08:28:42+08:00",
   "title": "金十数据整理：中东局势跟踪（12月12日）",
@@ -372,6 +398,31 @@
   "pushed": false,
   "sh": 14416248743922191130,
   "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "b03958df779fa21c",
+  "ts": "2026-12-12T08:12:43+08:00",
+  "title": "Thiel Associates Bought Large Mendoza Estate, Infobae Reports",
+  "title_zh": "Thiel Associates 购买门多萨省大型庄园",
+  "body": "Representatives in Argentina for billionaire Peter Thiel are part of a group that recently purchased a sprawling estate in the province of Mendoza, media outlet Infobae reported Friday.",
+  "summary": "Thiel Associates 在阿根廷代表参与购买了门多萨省的一处大型庄园。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-12/thiel-associates-bought-large-mendoza-estate-infobae-reports",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "33dcd3fa7be3",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 703787570383720306,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "cfa1414cee7b8eef",
@@ -502948,57 +502999,5 @@
   "sh": 16250878950419337164,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=10 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d8c653d0fbcca315",
-  "ts": "2026-12-06T01:42:13+08:00",
-  "title": "伊朗外长说伊美之间的局势仍然危险",
-  "title_zh": "伊朗外长称伊美局势危险",
-  "body": "伊朗外交部长阿拉格齐5日出席卡塔尔多哈论坛时表示，在伊朗和美国建立起一定程度的信任之前，伊美之间的局势仍然危险。如何推进下一步谈判，取决于美方。阿拉格齐说，伊方仍坚持此前提出的结束战争方案。该方案以伊美双方今年6月签署的谅解备忘录为基础。（新华社）",
-  "summary": "伊朗外长阿拉格齐表示，伊美局势危险，伊方坚持结束战争方案。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcckez8019559.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "中东地缘政治紧张可能影响能源市场。",
-  "cluster_id": "421ce99f811a",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8375716799545518903,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "51cd52b1b88ff7e6",
-  "ts": "2026-12-06T01:39:29+08:00",
-  "title": "俄罗斯国家原子能公司总干事：扎波罗热核电站的供电已恢复",
-  "title_zh": "",
-  "body": "俄罗斯国家原子能公司总干事：扎波罗热核电站的供电已恢复。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3fdc970f5c7f",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16140720766891433659,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
