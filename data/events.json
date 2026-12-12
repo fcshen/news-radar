@@ -1,5 +1,30 @@
 [
  {
+  "id": "acc80434d105a89b",
+  "ts": "2026-12-12T15:52:16+08:00",
+  "title": "Almost 1,500 Myanmar nationals sent back by Malaysia return amid safety concerns",
+  "title_zh": "近1500缅甸人从马来西亚遣返回国",
+  "body": "Nearly 1,500 Myanmar migrants arrived back home on Saturday, the second group repatriated by sea from Malaysia despite concerns about what awaits them in the war-ravaged country. Dozens of families had gathered from before dawn to greet their relatives back from Malaysia, which has long offered sanctuary to Myanmar exiles but which this year is sending thousands of them home. Three Myanmar Navy ships carrying 1,450 migrants docked in Thanlyin, south of the capital Yangon, a navy officer at the...",
+  "summary": "近1500缅甸非法移民周六从马来西亚返回，这是今年第二次通过海上遣返。",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377826/almost-1500-myanmar-nationals-sent-back-malaysia-return-amid-safety-concerns",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b2dbb9a5cc76",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 5672941857681575107,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "abdbf4ad3ece0013",
   "ts": "2026-12-12T15:48:52+08:00",
   "title": "杨利伟：关键性技术已突破，在2030年前一定会看到我国航天员在月球上的身姿",
@@ -367,17 +392,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "电网改造可能影响相关设备供应商股价。",
   "cluster_id": "e5fa75c7972d",
   "sources": [
    "中新网财经",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9562718719927604865,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -503024,31 +503050,6 @@
   "pushed": false,
   "sh": 8582569062452956185,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a7be9834c837593f",
-  "ts": "2026-12-06T13:22:05+08:00",
-  "title": "以色列组阁谈判拉锯持续",
-  "title_zh": "以色列组阁谈判拉锯持续",
-  "body": "以色列正直党领导人埃森科特当前正在组建新政府，期限截止到当地时间今天（12月6日）。以色列正直党5日晚发表声明称，以色列团结党6名议员已同意尽快加入正直党。届时，正直党在议会中的席位将由21席增至27席，与看守政府总理内塔尼亚胡领导的利库德集团在议会中的席位数持平。团结党今年4月由贝内特与“拥有未来”党领导人拉皮德组建。《以色列时报》报道称，随着团结党6名议员加入正直党，贝内特的党派实际上“解散”，贝内特将作为独立议员留在以色列议会当中。拥有5个席位的“拥有未来”党将重新成为独立政党。以色列总统赫尔佐格11月8日正式授权埃森科特组建新政府。根据以色列法律，埃森科特有28天时间组建新政府，期限截止到12月6日，必要时可申请最多延长14天。据以色列媒体此前报道，贝内特意图阻止新政府的组建，成为埃森科特组阁的“重大阻碍”。 （CCTV国际时讯）",
-  "summary": "以色列正直党领导人埃森科特组建新政府，团结党6名议员加入，组阁谈判持续。",
-  "url": "https://finance.sina.cn/7x24/2026-12-06/detail-inkcemrr4049970.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ff8b7c9d4fd9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15386696424483072516,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
