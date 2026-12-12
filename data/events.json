@@ -1,5 +1,30 @@
 [
  {
+  "id": "a33ba2f603599b02",
+  "ts": "2026-12-12T13:01:21+08:00",
+  "title": "南水北调东中线一期工程累计调水929亿立方米",
+  "title_zh": "南水北调东中线一期工程累计调水929亿立方米",
+  "body": "中国南水北调集团消息，截至今天（12月12日），南水北调东中线一期工程已通水十二年，累计向北方调水929亿立方米，为7省市近1.99亿人提供稳定可靠的水资源保障。此外，中线供水水质长期稳定在地表水Ⅱ类及以上，东线稳定在地表水Ⅲ类标准。",
+  "summary": "南水北调东中线一期工程通水十二年，累计调水929亿立方米，保障7省市近2亿人用水。",
+  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvyhr4465562.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关水利、环保板块公司业绩。",
+  "cluster_id": "2d0add63bdd5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4945608129374347666,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6696863eaf9fe76a",
   "ts": "2026-12-12T12:58:30+08:00",
   "title": "美国贸易代表办公室就墨西哥问题：将在未来某个日期就本次调查提出应对措施",
@@ -88,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "数据中心相关产业链或受影响",
   "cluster_id": "62c31795f003",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13725718344965571321,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -3300,18 +3326,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 82.2,
+  "score": 84.2,
   "level": "L2",
   "impact": "可能影响市场对地缘政治风险的评估。",
   "cluster_id": "7ba3a445c285",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网国际"
   ],
   "pushed": true,
   "sh": 13808072860054037975,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=40 sev=8 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=40 sev=8 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -503047,29 +503074,5 @@
   "sh": 866300386519167404,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "bb80381d1de43115",
-  "ts": "2026-12-06T10:03:32+08:00",
-  "title": "黄金重回下降楔形形态，为此前11月跌势为“假破位”的判断提供支持",
-  "title_zh": "",
-  "body": "不过，金价上方并非畅通无阻，这一水平附近汇集多重压力......点击查看...",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236945",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aad8b0cb4500",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4651033069293716294,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
