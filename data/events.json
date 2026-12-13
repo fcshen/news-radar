@@ -1,5 +1,31 @@
 [
  {
+  "id": "c8b07e1f6e243b4e",
+  "ts": "2026-12-13T21:40:54+08:00",
+  "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+  "title_zh": "伊朗称三艘油轮在霍尔木兹海峡遭水雷袭击起火",
+  "body": "Iran's Islamic Revolutionary Guard Corps Navy said the incidents happened despite U.S. military escorts of tankers through the economically crucial strait.",
+  "summary": "伊朗伊斯兰革命卫队海军称，三艘油轮在霍尔木兹海峡遭水雷袭击起火，尽管有美军护航。",
+  "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 89.0,
+  "level": "L2",
+  "impact": "中东地区地缘政治紧张，可能影响原油供应及价格。",
+  "cluster_id": "4ea7549a518a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": true,
+  "sh": 9787286613208428163,
+  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=2 conv=0 combo=37 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "16d0dd6f9b280a3f",
   "ts": "2026-12-13T21:36:31+08:00",
   "title": "华尔街银行看好新兴市场债券涨势，认为仍有上涨空间",
@@ -99,6 +125,31 @@
   "pushed": false,
   "sh": 4315927207522421071,
   "reason": "tier=80 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "97c4957358b5e7de",
+  "ts": "2026-12-13T21:32:36+08:00",
+  "title": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报",
+  "title_zh": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报",
+  "body": "下周资本市场大事提醒：A股多只重要指数样本股迎来调整；G20峰会开幕；甲骨文、美光将发布财报。",
+  "summary": "A股指数样本股调整，G20峰会召开，甲骨文、美光发布财报。",
+  "url": "https://finance.eastmoney.com/a/202612133954359281.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "指数成分股调整可能影响相关ETF表现，G20峰会关注全球经济政策，财报发布可能影响相关公司股价。",
+  "cluster_id": "8a0dee9e1873",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15006201466774937717,
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502814,56 +502865,5 @@
   "pushed": false,
   "sh": 15166844231561949237,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "dd45cc7b02f2bd6f",
-  "ts": "2026-12-07T10:58:15+08:00",
-  "title": "海信家电、海信视像在上海新公司 含通信设备销售业务",
-  "title_zh": "海信家电、海信视像在上海新公司 含通信设备销售业务",
-  "body": "企查查APP显示，近日，海信（上海）营销管理有限公司成立，法定代表人为顾士娟，注册资本为3000万元，经营范围包含：市场营销策划；家用电器销售；日用家电零售；通信设备销售；移动通信设备销售；供应链管理服务等。企查查股权穿透显示，该公司由海信营销管理有限公司全资持股，后者由海信家电、海信视像共同持股。",
-  "summary": "海信（上海）营销管理有限公司成立，注册资本3000万元，经营范围涵盖家用电器销售及通信设备销售等。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqu6642521.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响海信家电、海信视像股价及行业板块表现。",
-  "cluster_id": "3a3f6e4ced21",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5857371157265397938,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5d65e269f155254c",
-  "ts": "2026-12-07T10:57:00+08:00",
-  "title": "海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段",
-  "title_zh": "海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段",
-  "body": "【海达股份：参股中科触曼在柔性触感材料方面作布局 目前相关触感材料尚处研发阶段】海达股份在投资者关系活动中表示，公司参股的“中科触曼（深圳）科技有限公司”于2026年11月27日登记注册，参股目的是在柔性触感材料方面作一些布局。目前触感材料尚处研发阶段，主要有三大研究方向：汽车智能零部件、工业用智能柔性材料、具身智能和大模型训练多模态柔性皮肤等。",
-  "summary": "海达股份参股中科触曼布局柔性触感材料，相关材料研发中。",
-  "url": "https://finance.eastmoney.com/a/202612073948760387.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响公司研发进展及市场预期。",
-  "cluster_id": "8c2b885cf432",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14000152129599365589,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
