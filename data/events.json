@@ -1,5 +1,30 @@
 [
  {
+  "id": "0edbd328f8868169",
+  "ts": "2026-12-13T12:49:38+08:00",
+  "title": "US, China each have an Achilles' heel in the race to dominate AI",
+  "title_zh": "美中在人工智能竞赛中各有所短",
+  "body": "",
+  "summary": "美国和中国在人工智能领域竞赛中均存在弱点。",
+  "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f789f58a21f1",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 665943880366163658,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "626e67930ee738b1",
   "ts": "2026-12-13T12:45:24+08:00",
   "title": "美联储再次加息并释放进一步紧缩的信号，黄金却在剧震中维持区间整理",
@@ -1664,16 +1689,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b0298bed6ad7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7534865224532440181,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2114,17 +2140,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.4,
-  "level": "L0",
+  "score": 50.1,
+  "level": "L1",
   "impact": "",
   "cluster_id": "ce627a71fd95",
   "sources": [
    "Bloomberg Markets",
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 3238572037157191397,
-  "reason": "tier=80 ent=3['putin', 'zelensky'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=80 ent=3['putin', 'zelensky'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502903,31 +502930,6 @@
   "pushed": false,
   "sh": 6423018320746383528,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e968367b60364c39",
-  "ts": "2026-12-07T07:40:40+08:00",
-  "title": "从“看天”到“算天” AI气象模型探索应用空间",
-  "title_zh": "从“看天”到“算天” AI气象模型探索应用空间",
-  "body": "极端天气频发背景下，“气候适应”成为重要的话题，而AI气象模型是极端天气风险预测和防灾减灾的重要技术方向。近期，AI气象模型领域取得多项进展。专家表示，AI可提升气象预测效率、拓宽模型应用场景，但仍需破解“黑箱”难题，在保障数据安全的前提下推进数据开放共享，并建立配套评估标准。落地场景上，从应急防灾、新能源发电预测到大宗商品交易，AI正把难以预判的天气转化为可提前研判的变量。（中国证券报）",
-  "summary": "AI气象模型在极端天气预测和防灾减灾领域取得进展，应用场景拓宽。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchczt7126504.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "可能影响新能源、农业、大宗商品相关行业风险预测。",
-  "cluster_id": "867656b643f9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2912809183115256282,
-  "reason": "与市场无关",
   "engine": "primary"
  }
 ]
