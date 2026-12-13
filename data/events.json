@@ -1,5 +1,30 @@
 [
  {
+  "id": "66718c597e998ace",
+  "ts": "2026-12-13T14:33:13+08:00",
+  "title": "天风证券策略首席吴开达：稳增长调结构防风险惠民生，仍是明年基调",
+  "title_zh": "天风证券策略首席吴开达：稳增长调结构防风险惠民生，仍是明年基调",
+  "body": "12月以来重磅会议接连落地，市场对2027年政策走向的关注随之升温。天风证券策略首席吴开达在接受记者采访时表示，稳增长、调结构、防风险、惠民生大概率依然是明年的基调。在他看来，本次重磅会议在就业与民生、扩大内需、财政货币协同、地产表述四个方面释放了值得关注的变化信号。（每经）",
+  "summary": "天风证券策略首席吴开达表示，稳增长、调结构、防风险、惠民生将是明年基调，重磅会议释放就业、内需、财政货币等变化信号。",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5234439.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "政策预期影响市场情绪，可能影响相关板块表现",
+  "cluster_id": "ba9f8933067f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13120127812909738650,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2eba0638a2fd16dc",
   "ts": "2026-12-13T14:31:08+08:00",
   "title": "全长33641.8米 合武高铁庐安特大桥主体结构贯通",
@@ -86,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "AI技术发展或影响相关产业链公司表现。",
   "cluster_id": "600a06f86463",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12733867103275198922,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -450,6 +476,57 @@
   "tries": 1
  },
  {
+  "id": "06b7ced2242021d5",
+  "ts": "2026-12-13T14:00:01+08:00",
+  "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+  "title_zh": "BP应对收购传闻，投资者关注伊朗战争收益使用",
+  "body": "Investors are watching how BP deploys its Iran war windfall, weighing further debt cuts, investment in growth and a potential restart of share buybacks.",
+  "summary": "投资者关注BP如何使用伊朗战争收益，包括债务削减、增长投资和可能重启股票回购。",
+  "url": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 81.0,
+  "level": "L2",
+  "impact": "BP财务状况或影响相关投资产品表现",
+  "cluster_id": "ca113f063e3b",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": true,
+  "sh": 5673633041432797222,
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "913d586d0e39f7a5",
+  "ts": "2026-12-13T14:00:01+08:00",
+  "title": "Auto industry slump gives booming defense sector a hiring boost",
+  "title_zh": "德国汽车行业下滑助力国防企业招聘",
+  "body": "Germany’s auto slump is helping defense firms find skilled workers as they race to expand production, the CEO of tank transmission maker RENK told CNBC.",
+  "summary": "德国汽车行业下滑，国防企业招聘增加。",
+  "url": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "国防股可能受益于人才需求增加。",
+  "cluster_id": "767f42745fdd",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2023329067628070592,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "94c72b291617447c",
   "ts": "2026-12-13T13:59:43+08:00",
   "title": "Bitcoin trades above $48k as $30bn wallet migration reshapes crypto holdings",
@@ -613,18 +690,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "52a524f081be",
   "sources": [
    "同花顺7×24",
    "东方财富7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6634464270446751543,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502837,82 +502915,6 @@
   "pushed": false,
   "sh": 8224587640249776581,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ca684304e78e39d7",
-  "ts": "2026-12-07T08:24:55+08:00",
-  "title": "新交易机制落地后，美股原本用于后台结算、系统维护的8小时窗口被压缩到1小时",
-  "title_zh": "",
-  "body": "大型银行和资管机构担忧，交易时间延长可能加剧流动性分散、运营成本和结算风险。点击查看",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236957",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6bdd02ae3971",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 36521947983776306,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "1c57552d73cfaa84",
-  "ts": "2026-12-07T08:24:01+08:00",
-  "title": "中国银河证券：美股严选盈利确定性，同时关注美联储政策信号对估值的影响，捕捉可能的超跌修复机遇",
-  "title_zh": "中国银河证券：美股严选盈利确定性，同时关注美联储政策信号对估值的影响，捕捉可能的超跌修复机遇",
-  "body": "中国银河证券指出，权益方面美股严选盈利确定性，同时关注美联储政策信号对估值的影响，捕捉可能的超跌修复机遇。美债方面等待议息会议及通胀数据进一步明确方向。美元方面，短期仍有避险需求支撑，但通胀数据和美联储经济预测可能形成扰动。黄金方面，中长期配置逻辑仍成立，短期关注实际利率变化及避险资金流向。原油方面，地缘风险溢价与全球供需预期博弈下，预计短期仍维持高波动。",
-  "summary": "中国银河证券建议关注美股盈利确定性，美联储政策对估值影响，捕捉超跌修复机遇。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 71.2,
-  "level": "L2",
-  "impact": "关注美股及美联储政策，可能影响相关ETF及期货策略。",
-  "cluster_id": "a9c99c3cbaa0",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 15587589688260665951,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "62a143b0b0e284fd",
-  "ts": "2026-12-07T08:23:00+08:00",
-  "title": "中国生物科技服务：硼中子俘获治疗设备适应症获批扩展至复发性脑膜瘤",
-  "title_zh": "中国生物科技服务：硼中子俘获治疗设备适应症获批扩展至复发性脑膜瘤",
-  "body": "【中国生物科技服务：硼中子俘获治疗设备适应症获批扩展至复发性脑膜瘤】中国生物科技服务（08037.HK）发布自愿公告，2026年12月3日，海南省药品监督管理局出具批复，同意公司位于海南博鳌乐城国际医疗旅游先行区的旗舰项目鹏博（海南）硼中子医院所配备的硼中子俘获治疗加速器系统变更适用范围。其可治疗适应症已由“无法切除的局部晚期或局部复发性头颈癌”扩展至“无法切除的局部晚期或局部复发性头颈癌；复发性脑膜瘤”。此次适应症扩展将填补全球颅内难治肿瘤的医疗空白，进一步拓展公司硼中子俘获治疗业务的临床应用边界。",
-  "summary": "中国生物科技服务硼中子俘获治疗设备适应症扩展至复发性脑膜瘤。",
-  "url": "https://finance.eastmoney.com/a/202612073948677175.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "公司业务拓展，关注相关医疗设备板块表现。",
-  "cluster_id": "adeecaaaec59",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2963312199875520853,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
