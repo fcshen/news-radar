@@ -75,6 +75,31 @@
   "engine": "primary"
  },
  {
+  "id": "fd26c640f167c93a",
+  "ts": "2026-12-13T13:44:00+08:00",
+  "title": "多家央行料宣布加息",
+  "title_zh": "",
+  "body": "【多家央行料宣布加息】21财经12月13日电，按照日程安排，英国央行、欧洲央行将在北京时间下周四晚间先后公布利率决议，日本央行则将在周五登场。",
+  "summary": "",
+  "url": "https://forex.eastmoney.com/a/202612133954303286.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 94.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "b222a9d48e28",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 11752992066170262769,
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "20bf60499718d832",
   "ts": "2026-12-13T13:43:19+08:00",
   "title": "2026年韩国最富裕的20%家庭占全国家庭净资产的65.5%",
@@ -214,17 +239,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "83bc2c0f3286",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5498948343594222169,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "88e79c9344fa76b9",
@@ -502895,31 +502921,6 @@
   "pushed": false,
   "sh": 9814983674480494189,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ebed6dc091d4c7fe",
-  "ts": "2026-12-07T08:04:59+08:00",
-  "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-  "title_zh": "移动法庭：哈拉雷新法庭服务社区",
-  "body": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
-  "summary": "哈拉雷推出移动法庭，服务当地社区。",
-  "url": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8b8c6966fea4",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1372881335497888284,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
