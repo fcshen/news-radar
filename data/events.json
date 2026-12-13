@@ -188,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 83.2,
+  "score": 85.2,
   "level": "L2",
   "impact": "关联交易披露问题可能影响公司声誉及投资者信心。",
   "cluster_id": "81df1e0c97aa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 3809420720548880246,
-  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
