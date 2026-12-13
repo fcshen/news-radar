@@ -1,5 +1,29 @@
 [
  {
+  "id": "9762fde9ed1289f2",
+  "ts": "2026-12-14T01:26:09+08:00",
+  "title": "8个阿拉伯和伊斯兰国家发表联合声明：以色列持续违反加沙停火协议的行为正在加剧人道主义灾难",
+  "title_zh": "",
+  "body": "8个阿拉伯和伊斯兰国家发表联合声明：以色列持续违反加沙停火协议的行为正在加剧人道主义灾难。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "99c26cc969be",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17197540562495082772,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "588fd69b4d6d1b0f",
   "ts": "2026-12-14T01:15:38+08:00",
   "title": "以色列总理办公室：总理艾森科特宣布拟任命尼赞·阿隆将军担任国家安全委员会负责人",
@@ -3330,16 +3354,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "37b6db8522be",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 1086656410067355753,
-  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502784,32 +502809,6 @@
   "pushed": false,
   "sh": 2379877208517771303,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "192ee03259d4f485",
-  "ts": "2026-12-07T12:17:14+08:00",
-  "title": "维通利：产品定价存在铜价联动传导机制 铜价下跌不一定直接增厚毛利",
-  "title_zh": "维通利：产品定价存在铜价联动传导机制 铜价下跌不一定直接增厚毛利",
-  "body": "维通利在互动平台表示，铜价下跌理论上有利于原材料成本下降，但公司产品定价存在铜价联动传导机制，同时还要考虑存货减值、订单周期、市场竞争等因素，不一定直接增厚毛利。",
-  "summary": "维通利称产品定价与铜价联动，铜价下跌不必然增厚毛利。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "铜价波动可能影响相关产业链公司业绩预期。",
-  "cluster_id": "23b61a473744",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5907989674625117170,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
