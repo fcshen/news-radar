@@ -1,5 +1,31 @@
 [
  {
+  "id": "913125868b8f83f4",
+  "ts": "2026-12-13T11:07:56+08:00",
+  "title": "（新华社）英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+  "title_zh": "（新华社）英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
+  "body": "英国《金融时报》12日援引消息人士的话报道称，美国总统特朗普11日与乌克兰总统泽连斯基通电话时气氛“紧张”，特朗普不时“提高嗓门”，他指责泽连斯基阻碍结束俄乌冲突的努力，并质疑乌方是否真正致力于和平。报道援引了解通话情况的乌克兰和欧洲官员的话称，在长达50分钟的通话中，特朗普“有时嗓门很大、显得恼怒”，尤其是在谈到俄乌和平协议前景时。他数次敦促泽连斯基尽快与俄总统普京达成协议，并称泽连斯基应该“去莫斯科”与普京直接谈判。报道还援引一名乌克兰官员的话称，泽连斯基在通话中试图提出追加“爱国者”防空拦截弹的要求，但特朗普明确表示乌克兰不应期待更多供应。然而，特朗普12日在白宫接受媒体提问时称，他与泽连斯基的通话“氛围很好”。特朗普表示，他在通话中对泽连斯基说，“你得把协议办成，得签字，得了结。这场战争每月死2.5万人，你得结束这场战争”。当被问及是否访问乌克兰时，特朗普说：“总有一天会去。一旦他们实现和平，我就去。”(新华社)",
+  "summary": "特朗普与泽连斯基通话，气氛紧张，指责其阻碍俄乌冲突结束。",
+  "url": "https://news.10jqka.com.cn/20261213/c682822579.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "地缘政治紧张可能影响相关板块表现。",
+  "cluster_id": "2796f95f7a18",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 1363504183057707086,
+  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "329e75be1d7278bd",
   "ts": "2026-12-13T11:06:36+08:00",
   "title": "印度总理莫迪：印度和加拿大正将重新建立的信任转化为切实成果",
@@ -23,6 +49,30 @@
   "sh": 8267361483829916449,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "b2b2df6408c93cda",
+  "ts": "2026-12-13T11:06:33+08:00",
+  "title": "寻碑 守证",
+  "title_zh": "",
+  "body": "微纪录片｜寻碑 守证",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747671.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3f055345174a",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 6979802932950764996,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "715c411d1b7bdb27",
@@ -87,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "可能影响相关企业网络安全，需关注相关安全事件进展。",
   "cluster_id": "9d2fdfa73320",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9087138043397988590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502891,55 +502942,5 @@
   "sh": 1267511683424591460,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "c8ac4bcda2dd06e5",
-  "ts": "2026-12-07T06:52:43+08:00",
-  "title": "联合国特使：当前也门局势比以往任何时候都更加复杂",
-  "title_zh": "联合国特使：当前也门局势比以往任何时候都更加复杂",
-  "body": "【联合国特使：当前也门局势比以往任何时候都更加复杂】当地时间6日，联合国也门问题特使格伦德贝里表示，自也门胡塞武装与也门政府冲突升级后，也门局势进入了一个非常危险的阶段。各方都明确表示愿意考虑谈判的可能性，但实际情况很困难，并不意味着能立即转化为谈判。",
-  "summary": "联合国也门问题特使称局势进入危险阶段，各方虽愿谈判但实际困难。",
-  "url": "https://finance.eastmoney.com/a/202612073948643070.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "中东地缘政治紧张可能影响能源市场。",
-  "cluster_id": "cc1fcb7fa8c5",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10671867637468152118,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "93cf851c4a0fc9d1",
-  "ts": "2026-12-07T06:50:41+08:00",
-  "title": "距离美联储公布利率决议仅剩数日，特朗普再次公开施压，要求大幅降息，甚至声称美国不存在真正的通胀",
-  "title_zh": "",
-  "body": "然而，能源价格等因素仍推高物价，本周加息概率已超95%。点击查看",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236953",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "",
-  "cluster_id": "0264452e9758",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 6682541284722162178,
-  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
-  "tries": 1
  }
 ]
