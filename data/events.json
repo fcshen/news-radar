@@ -98,6 +98,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
+  "id": "966758a9a2b20475",
+  "ts": "2026-12-13T22:41:10+08:00",
+  "title": "Lapid says Gaza suffering contributes nothing to Israel’s security",
+  "title_zh": "拉皮德称加沙地带苦难对以色列安全无益",
+  "body": "Israel s foreign minister outlined the goal of living in peace with Palestinians, but ruled out Palestinian statehood.",
+  "summary": "以色列外长提出与巴勒斯坦和平共处目标，排除巴勒斯坦建国。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/lapid-says-gaza-suffering-contributes-nothing-to-israels-security?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a7a94c57881b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 560311195321821251,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a1711be9572ab1ae",
   "ts": "2026-12-13T22:39:39+08:00",
   "title": "格里尔表示，与加拿大的谈判仍有一些悬而未决的问题",
@@ -502836,29 +502861,5 @@
   "sh": 10842364344038193967,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "227e86ddbd5fb039",
-  "ts": "2026-12-07T11:21:22+08:00",
-  "title": "疲软非农没能压低美指，但投机多头提前撤退",
-  "title_zh": "",
-  "body": "澳洲联储正在承受激进加息的“恶果”，同样的两难境地，美联储会不会接着走一遍？",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/236975",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "5fe9419ededf",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 86313038139410522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
