@@ -1,5 +1,81 @@
 [
  {
+  "id": "b8343d5e4ecb5fbb",
+  "ts": "2026-12-13T12:01:41+08:00",
+  "title": "菲律宾发生运钞车劫案",
+  "title_zh": "菲律宾发生运钞车劫案",
+  "body": "据菲律宾媒体13日报道，该国甲米地省日前发生一起运钞车劫案，7名武装人员劫持运钞车并抢走大约2亿菲律宾比索（约合312万美元）的现金，目前案件正在调查中。 据菲《世界日报》报道，被抢运钞车属于当地一家专业安保运输公司。初步调查显示，运钞工作人员10日晚在押运途中将车停在一处商场旁，随后去就餐，返回车辆时遭不明身份武装人员劫持。劫匪在抢走上述金额现金后，释放了运钞车工作人员。（新华社）",
+  "summary": "菲律宾甲米地省发生运钞车劫案，7名武装人员抢走约2亿比索现金。",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycfi2333224.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5c04be022989",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18053426401538945379,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f062387cd7cc8cb9",
+  "ts": "2026-12-13T12:00:15+08:00",
+  "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
+  "title_zh": "香港多数数据泄露企业未披露受影响人数",
+  "body": "About 70 per cent of organisations that disclosed data breaches in Hong Kong this year did not say how many people were affected, with many also not mentioning what information was compromised, the South China Morning Post has found. The findings prompted cybersecurity specialists to warn that incomplete disclosures could prevent affected individuals from protecting themselves in time. Education, retail, insurance, healthcare and financial services were among the hardest-hit sectors. Industry...",
+  "summary": "香港今年约70%数据泄露企业未公开受影响人数及泄露信息。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1bdc8af06bc8",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 16812122334658290219,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a4aa158540069b0d",
+  "ts": "2026-12-13T12:00:12+08:00",
+  "title": "Guns over Gaza? Why India’s political elite need Israel",
+  "title_zh": "印度政治精英为何需要以色列",
+  "body": "With any answer Rahul Gandhi gave about India’s relationship with Israel, a political storm was practically guaranteed. Asked about bilateral ties at a panel discussion in the United States last month, India’s main opposition leader spoke of his country’s need for Israeli weaponry – as well as his unease over the war in Gaza and the Hamas attacks that triggered it. “As far as the relationship with Israel goes, there are strategic reasons why we have a relationship with them … why we buy weapons...",
+  "summary": "印度反对党领袖拉胡尔·甘地在美国讨论中提及印度与以色列的战略关系和武器购买。",
+  "url": "https://www.scmp.com/week-asia/politics/article/3377781/guns-over-gaza-why-indias-political-elite-need-israel",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "ede369e8cc7b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 1953722986143163468,
+  "reason": "tier=80 ent=2['israel', 'india'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "fad40c9f2f1735df",
   "ts": "2026-12-13T12:00:09+08:00",
   "title": "Why African students are choosing China for degrees – but not for jobs",
@@ -63,16 +139,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "英伟达股价走低，散户大举抄底，或影响相关ETF及期货交易情绪。",
   "cluster_id": "59ab529bc54f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12401436379787432998,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502861,83 +502938,6 @@
   "pushed": false,
   "sh": 6322081312640661097,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "f8e39c1956d0b1f9",
-  "ts": "2026-12-07T07:23:10+08:00",
-  "title": "主动权益基金年度业绩争夺进入最后冲刺阶段 近一个月收益波动大",
-  "title_zh": "主动权益基金年度业绩争夺进入最后冲刺阶段 近一个月收益波动大",
-  "body": "2026年仅剩下19个交易日，主动权益基金年度业绩争夺进入最后冲刺阶段。截至12月4日，年内收益最高的主动权益基金回报为87.06%，和上半年“翻倍基”频出盛况相比，头部基金的年内收益已明显回落。上半年风光无限的翻倍基金已全部消失，下半年部分基金守住了部分收益，因此业绩排名前列。但近一个月绩优基金内部竞争更趋激烈，业绩居前的两只基金近一个月出现明显回撤，追赶者同期则上涨超过10%。加上个别排名靠前的基金临阵换帅，让基金年度冠军争夺再添变数。",
-  "summary": "主动权益基金年度业绩争夺激烈，部分基金收益回落，近一个月业绩波动大。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchcyv3500747.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "基金业绩波动可能影响投资者情绪，需关注相关基金净值变动。",
-  "cluster_id": "49e5a0297c1b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11281685579539705149,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "72f39cb7434409f4",
-  "ts": "2026-12-07T07:22:38+08:00",
-  "title": "韩国改革委员会对道尔证券股权出售表示担忧",
-  "title_zh": "韩国改革委员会对道尔证券股权出售表示担忧",
-  "body": "根据一份声明，韩国资本市场转型委员会对Eugene Investment & Securities计划收购道尔投资证券（Daol Investment & Securities）控股权一事表示担忧，称该交易未能平等对待股东。Eugene已同意从最大股东及其他四位股东手中，以约3002亿韩元的价格收购道尔证券53.5%的表决权股份。其中，最大股东将获得每股13,007韩元的收购价，较道尔证券11月24日的收盘价溢价309%；而其他卖方获得的平均价格为每股5,511韩元，溢价率为73%。该委员会表示，这笔交易表明，目前正在讨论的强制要约收购制度可能无法充分保护小股东的利益——如果允许收购方在小股东出售其股份之前，就取得“50%加一股”的多数股权的话。该委员会承诺将加快监管改革步伐，以防止股东受到不平等待遇，从而解决所谓的“韩国折价（Korea discount）”问题。",
-  "summary": "韩国资本市场转型委员会对Eugene Investment & Securities收购道尔证券股权表示担忧，称交易未平等对待股东。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchcyy6731307.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 19.8,
-  "level": "L0",
-  "impact": "韩国监管改革可能影响中韩证券合作与投资。",
-  "cluster_id": "8d003d2cff0d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11312508672812021414,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6a3cf358f408e5b8",
-  "ts": "2026-12-07T07:21:12+08:00",
-  "title": "“矿紧冶松”短期难扭转 倒逼铜产业创新突围",
-  "title_zh": "“矿紧冶松”短期难扭转 倒逼铜产业创新突围",
-  "body": "金十数据12月7日讯，铜价高位震荡之下，深度“负加工费”撕开了铜产业链上下游利润失衡的口子。卓创资讯监测数据显示，2026年铜现货加工费跌入负值，外购精矿冶炼企业亏损压力持续放大，矿端供给不足、冶炼产能持续扩张的结构性错配，推动利润大幅向资源端集中。面对当前失衡格局，铜产业链上下游积极谋变，通过稳原料供给、优化采购策略、灵活排产、加码高端铜材研发落地对冲风险。行业人士认为，短期“矿紧冶松”格局难快速逆转，行业突围核心是把握算力、储能增量机遇，向高端化转型，构建协同稳定的产业链生态。",
-  "summary": "铜价高位震荡，加工费跌入负值，产业链利润失衡，企业亏损压力加大。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "铜产业链企业面临压力，或推动相关股票、ETF、期货价格波动。",
-  "cluster_id": "a28e80f1190d",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2589910086308475447,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  }
 ]
