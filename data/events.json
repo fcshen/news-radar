@@ -1,5 +1,30 @@
 [
  {
+  "id": "21a71c01b066197a",
+  "ts": "2026-12-14T00:46:28+08:00",
+  "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+  "title_zh": "以色列新外长：与巴勒斯坦关系非零和博弈",
+  "body": "By Alexander CornwellJERUSALEM, Dec 13 (Reuters) - Israeli Foreign Minister Yair Lapid on Sunday ruled out Palestinian statehood \"in the coming years\" but said there were other ways to improve relations with the Palestinians.In his first major policy speech since taking office, Lapid vowed to engage with states whose ties with Israel deteriorated under former Prime Minister Benjamin Netanyahu, including France, while rejecting accusations of genocide and apartheid.",
+  "summary": "以色列外长Lapid表示未来几年不承认巴勒斯坦建国，但寻求改善关系。",
+  "url": "https://www.al-monitor.com/originals/2026/12/israels-new-foreign-minister-says-relations-palestinians-not-zero-sum-game",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3cb19da54826",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 55565114840706497,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1037b7b401d565ba",
   "ts": "2026-12-14T00:45:24+08:00",
   "title": "美联储卡什卡利：人工智能领域短期内会不会出现波折和错误投资？我确信会有",
@@ -60,16 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 91.2,
+  "score": 93.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "51c394627a89",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 7316915086525868048,
-  "reason": "tier=55 ent=2['以色列', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['以色列', '欧盟'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "c905263f1a34d553",
@@ -502793,31 +502820,6 @@
   ],
   "pushed": false,
   "sh": 11241783568855890493,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6ecf115e7212806d",
-  "ts": "2026-12-07T12:02:28+08:00",
-  "title": "Ecuador arrests former Chilean police major over dictatorship-era murders",
-  "title_zh": "厄瓜多尔逮捕前智利警察上校",
-  "body": "Ecuador’s interior minister says the retired Chilean police officer was wanted for murders committed 53 years ago.",
-  "summary": "厄瓜多尔逮捕前智利警察上校，涉嫌53年前谋杀。",
-  "url": "https://www.aljazeera.com/news/2026/12/7/ecuador-arrests-former-chilean-police-major-over-dictatorship-era-murders?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6b3a068809b2",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 234478208190915921,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
