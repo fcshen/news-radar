@@ -1,5 +1,54 @@
 [
  {
+  "id": "b8aec6b0db81b911",
+  "ts": "2026-12-14T00:36:32+08:00",
+  "title": "伊朗总统佩泽希齐扬：我们将努力解决当前的担忧和问题",
+  "title_zh": "",
+  "body": "伊朗总统佩泽希齐扬：我们将努力解决当前的担忧和问题。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "814d7374fe26",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16158442379056368987,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "66e4f4ac779e7e49",
+  "ts": "2026-12-14T00:32:36+08:00",
+  "title": "Jerusalem Daily: Israelis protest new government",
+  "title_zh": "耶路撒冷日报：以色列人抗议新政府",
+  "body": "Ousted politician Itamar Ben-Gvir was among Israelis protesting Eisenkot’s new government.",
+  "summary": "前政客本-古尔等以色列人抗议艾森科特的新政府。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "be2e987937c1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4228743715429773586,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "904f143c2823160f",
   "ts": "2026-12-14T00:31:45+08:00",
   "title": "约旦外交部长对以色列外长表示，要实现积极的改变，就必须解决以色列前政府政策所带来的“影响”",
@@ -236,16 +285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "f423521b9015",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9433649647145864023,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f537134df6ca5214",
@@ -367,6 +417,31 @@
   "pushed": false,
   "sh": 17378927829486402842,
   "reason": "tier=55 ent=1['伊朗'] pred=2 conv=0 combo=31 rel=21 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c861a9cc44def0e2",
+  "ts": "2026-12-14T00:15:49+08:00",
+  "title": "Artivion officer Amy Horton sells $125,401 in company stock",
+  "title_zh": "Artivion高管Amy Horton出售12.54万美元公司股票",
+  "body": "",
+  "summary": "Artivion高管Amy Horton出售价值约12.54万美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fff35170c82e",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10637239949967257458,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502751,83 +502826,6 @@
   "pushed": false,
   "sh": 769265211263159688,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9729772380b3cf94",
-  "ts": "2026-12-07T12:00:12+08:00",
-  "title": "四川航空订购20架C919高原型飞机",
-  "title_zh": "四川航空订购20架C919高原型飞机",
-  "body": "记者从中国商飞获悉，在今日举行的第十六届中国国际航空航天博览会上，四川航空订购20架C919高原型飞机，并与中国商飞签署合作框架协议。据中国商飞方面介绍，未来双方将围绕大飞机规模化运营、维修保障、人才培养及产业链协同开展全面深化合作，共同推动国产商用飞机在西南地区的商业化运营与产业生态建设。 (财联社)",
-  "summary": "四川航空在航展上订购20架C919高原型飞机，与中国商飞签署合作框架协议。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqw3469330.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "航空股可能受关注",
-  "cluster_id": "e808938e85b3",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1330519101119977454,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "415e8bbfe8aa16c9",
-  "ts": "2026-12-07T11:59:35+08:00",
-  "title": "Wheat Slumps to Near Two-Week Low on Stronger Supply Outlook",
-  "title_zh": "小麦价格跌至近两周低点，加拿大和阿根廷产量预期增加",
-  "body": "Wheat fell to its lowest in nearly two weeks as expectations of larger crops in Canada and Argentina weakened the attractiveness of US exports.",
-  "summary": "小麦价格下跌，因加拿大和阿根廷产量预期增加，削弱美国出口吸引力。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-07/wheat-slumps-to-near-two-week-low-on-stronger-supply-outlook",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 28.1,
-  "level": "L0",
-  "impact": "小麦期货价格波动可能影响相关ETF表现。",
-  "cluster_id": "9c789c20565c",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 10495898473668987293,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "05737393684fbc7d",
-  "ts": "2026-12-07T11:58:36+08:00",
-  "title": "中国商飞发布《中国商飞公司市场预测年报(2026—2045)》",
-  "title_zh": "中国商飞发布《中国商飞公司市场预测年报(2026—2045)》",
-  "body": "《年报》分析认为，未来20年，中国客机机队规模将达到10306架，占全球客机机队19.9%；喷气客机机队年均增长率为4.4%，将有9706架喷气客机交付，其中支线客机756架、单通道客机7300架、双通道客机1650架，中国旅客周转量（RPKs）将以每年5.8%的速度增长。中国有望成为全球最大的单一航空运输市场。",
-  "summary": "中国商飞预测未来20年中国客机机队规模将达10306架，旅客周转量年增5.8%。",
-  "url": "https://wallstreetcn.com/livenews/3211242",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "航空设备制造商股价可能受影响",
-  "cluster_id": "72ddb67abe71",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13919974074111785167,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
