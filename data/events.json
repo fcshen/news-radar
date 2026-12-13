@@ -1,5 +1,30 @@
 [
  {
+  "id": "0c0f84897bb98380",
+  "ts": "2026-12-13T09:08:39+08:00",
+  "title": "12月12日，华为副总裁、计算产品线总裁张熙伟在2026昇腾开源软件大会发表致辞",
+  "title_zh": "12月12日，华为副总裁张熙伟在2026昇腾开源软件大会致辞",
+  "body": "张熙伟表示，明年，国内大模型参数规模从T级加速迈向10T级规模，昇腾超节点也已逐步成为国内大模型训练与推理部署的共同选择。当前，已有T级SOTA大模型基于昇腾原生训练并开源，也带动了越来越多的新模型选择昇腾技术路线。（界面）",
+  "summary": "华为副总裁张熙伟表示，国内大模型参数规模将迈向10T级，昇腾超节点成为大模型训练与推理部署选择。",
+  "url": "https://wallstreetcn.com/livenews/3214434",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "人工智能领域发展或影响相关产业链公司业绩。",
+  "cluster_id": "a4f316676a9e",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6932416962150556944,
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "6f05ef1ad73799bb",
   "ts": "2026-12-13T09:07:51+08:00",
   "title": "华为副总裁张熙伟：明年国内大模型参数规模从T级加速迈向10T级规模",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "大模型技术发展或影响相关产业链公司业绩。",
   "cluster_id": "c343a52304d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12688585125869234178,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -136,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "军事活动可能影响相关海域航运，需关注航运业相关股票表现。",
   "cluster_id": "9ae5f742892b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18225775008724263969,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502902,31 +502929,6 @@
   "pushed": false,
   "sh": 11366547463570250890,
   "reason": "tier=55 ent=4['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "68fc4a1bc8395d7f",
-  "ts": "2026-12-07T04:13:40+08:00",
-  "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
-  "title_zh": "Vitalik Buterin：以太坊验证者背后的加密技术不再安全",
-  "body": "Buterin said \"whisper networks\" point to elliptic curves, the math behind most crypto signatures, having been \"significantly weakened.\"",
-  "summary": "以太坊创始人Buterin表示，以太坊验证者背后的椭圆曲线加密技术已被显著削弱。",
-  "url": "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "560e2a5f5055",
-  "sources": [
-   "The Block"
-  ],
-  "pushed": false,
-  "sh": 9647723801316750403,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
