@@ -136,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "",
   "cluster_id": "9e40e77a735c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5740385889230799130,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=3"
  },
  {
   "id": "f1bd842c60059b32",
@@ -245,6 +246,31 @@
   "pushed": false,
   "sh": 4501853093741103484,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=3"
+ },
+ {
+  "id": "7331be392eaa2fee",
+  "ts": "2026-12-13T19:05:33+08:00",
+  "title": "LIVE: Arsenal vs Bournemouth – Premier League",
+  "title_zh": "阿森纳VS伯恩茅斯 - 英超联赛",
+  "body": "Previews, team news and live text commentary as Arsenal host Bournemouth in football s English Premier League.",
+  "summary": "阿森纳主场迎战伯恩茅斯，英超联赛即将开赛。",
+  "url": "https://www.aljazeera.com/sports/liveblog/2026/12/13/live-arsenal-vs-bournemouth-premier-league?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7cf6718edd0d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5789421611897340166,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "ab2e29292ef4028a",
@@ -502856,31 +502882,6 @@
   "pushed": false,
   "sh": 10177699233165396021,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ec28dd4c9ca55b94",
-  "ts": "2026-12-07T10:15:22+08:00",
-  "title": "Standard Chartered restores digital banking services in some countries after outage",
-  "title_zh": "渣打银行部分国家恢复数字银行业务",
-  "body": "Standard Chartered said Singapore and Hong Kong were the first to go live again as its largest businesses are based there.",
-  "summary": "渣打银行在新加坡和香港恢复数字银行业务，因最大业务基地位于两地。",
-  "url": "https://www.channelnewsasia.com/business/standard-chartered-bank-restores-digital-services-outage-some-countries-6607971",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e2bd819f9575",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 4879065595365563828,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
