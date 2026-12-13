@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响东微半导股价及投资者情绪。",
   "cluster_id": "6dc1d44c9047",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12996770066681900256,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -47,6 +48,80 @@
   "pushed": false,
   "sh": 905754597841446269,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a995b9565adee64d",
+  "ts": "2026-12-13T15:59:08+08:00",
+  "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
+  "title_zh": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
+  "body": "中新网福建泰宁12月13日电 (熊明欢)近日，在福建省泰宁县朱口镇神后垅，县级种子加工共享平台车间机器轰鸣，收购、加工包装、仓储等功能区全线运转。这座共享平台，正为当地水稻制种产业补齐加工仓储短板，推动种业全链条升级。",
+  "summary": "福建泰宁县建成种子加工共享平台，推动当地种业全链条升级。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "595da40b1691",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 17594841448201113483,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "8b6ceeb9d10d2fb4",
+  "ts": "2026-12-13T15:58:28+08:00",
+  "title": "第十八届中国MBA年会暨2026商学院年度盛典在长沙举行",
+  "title_zh": "",
+  "body": "中新网长沙12月13日电(唐小晴 王昭静 廖锟)12日，第十八届中国MBA年会暨2026商学院年度盛典在长沙启幕。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747835.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "becdb90598eb",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 9922863983105827397,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a55087aac33b9ae6",
+  "ts": "2026-12-13T15:56:54+08:00",
+  "title": "黄河进入封河关键期",
+  "title_zh": "黄河进入封河关键期",
+  "body": "中新社郑州12月13日电 (记者 阚力)中国水利部黄河水利委员会(简称黄委)13日消息，受持续冷空气影响，当日8时，黄河内蒙古河段出现本年度首次封河，标志着黄河进入封河关键期。",
+  "summary": "黄河内蒙古河段出现本年度首次封河，标志着黄河进入封河关键期。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747847.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响农业、水利相关板块。",
+  "cluster_id": "1dd053396b7b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 9557927069483361555,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -532,17 +607,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 46.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "e6547c150479",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9866402409435196647,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=6 burst=1"
  },
  {
   "id": "555d9a9ca88fb4a0",
@@ -502823,83 +502900,5 @@
   "pushed": false,
   "sh": 11743672403285990969,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=4"
- },
- {
-  "id": "09abe2081f9654fd",
-  "ts": "2026-12-07T09:05:51+08:00",
-  "title": "韩国综指跌幅扩大至2%",
-  "title_zh": "",
-  "body": "韩国综指跌幅扩大至2%，现报5136.14点。个股方面，SK海力士跌超3%，三星电子跌超2%。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261207/c682587942.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0168291b6381",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14589092154309347691,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=4"
- },
- {
-  "id": "cecb374cf96c3afc",
-  "ts": "2026-12-07T09:05:16+08:00",
-  "title": "甲醇连续主力合约日内跌1%，现报3353.00元",
-  "title_zh": "",
-  "body": "甲醇连续主力合约日内跌1%，现报3353.00元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkhw6668756.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "973a73edf90d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13572175898617908067,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "acfd8e0ecfb1e363",
-  "ts": "2026-12-07T09:05:00+08:00",
-  "title": "Anger grows in Nepal over sluggish flood rebuilding aid: ‘we don’t need bags of rice’",
-  "title_zh": "尼泊尔洪水重建援助缓慢，民众愤怒",
-  "body": "One hundred days since devastating flooding killed thousands of people in Nepal, survivors were still waiting to rebuild their homes and lives as many expressed frustration with the government’s response. Suresh Babu Dangol, who built a four-storey house on the banks of the Trishuli River, was digging through debris and mud on Saturday as he tried to make the house habitable again for his family. “The people here are really angry at the government. Authorities came here initially to give some...",
-  "summary": "尼泊尔洪水遇难者等待重建家园，对政府反应表示不满。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3377048/anger-grows-nepal-over-sluggish-flood-rebuilding-aid-we-dont-need-bags-rice",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "37eda871ee14",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 13480826889043060188,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
