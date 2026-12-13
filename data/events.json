@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7ef57f189992",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6817260069705673835,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "bb1a9ca835cd2765",
@@ -36,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "b073455a9a2e",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4247633325864031017,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "99d65a4eae32b5ac",
@@ -72,6 +74,56 @@
   "pushed": false,
   "sh": 12991724397975178025,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "7bbb5f39e0cc7fc2",
+  "ts": "2026-12-13T22:06:59+08:00",
+  "title": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+  "title_zh": "Bosco Bakery：支持尼日利亚儿童中心的日常面包",
+  "body": "Bosco Bakery: The daily bread that supports a Nigerian children’s centre",
+  "summary": "尼日利亚Bosco面包店通过日常面包销售支持当地儿童中心。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/bosco-bakery-the-daily-bread-that-supports-a-nigerian-childrens-centre?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2f6f71a59f3c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 469254437588210698,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "67e633eba841ea07",
+  "ts": "2026-12-13T22:06:03+08:00",
+  "title": "Trump, Obama and the fight over racial segregation in US",
+  "title_zh": "特朗普、奥巴马与美种族隔离斗争",
+  "body": "On Deja Vu, Nikole Hannah-Jones explores the legacy of segregation and the unfinished US fight for civil rights.",
+  "summary": "尼科尔·汉娜-琼斯探讨种族隔离遗产及美国民权斗争未竟之事。",
+  "url": "https://www.aljazeera.com/video/deja-vu-2/2026/12/13/trump-obama-and-the-fight-over-racial-segregation-in-us?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e4cf1dcb65fe",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3050378378584024407,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "61b2ab90305985ee",
@@ -502816,55 +502868,5 @@
   "pushed": false,
   "sh": 11982632508364295078,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "3b7f2517bcc8beba",
-  "ts": "2026-12-07T11:11:21+08:00",
-  "title": "Baird 将埃森哲列为新看跌标的",
-  "title_zh": "",
-  "body": "Baird 将埃森哲列为新看跌标的。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqrp7061225.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f54179568aa0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11759621092804692980,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "b1b3adfcba74033b",
-  "ts": "2026-12-07T11:09:34+08:00",
-  "title": "豆包关联公司增资至1000万",
-  "title_zh": "豆包关联公司增资至1000万",
-  "body": "天眼查App显示，近日，豆包关联公司北京春田知韵科技有限公司发生工商变更，注册资本由100万人民币增至1000万人民币，增幅900%，同时，经营范围新增第一类增值电信业务。北京春田知韵科技有限公司成立于2023年7月，法定代表人为郭昶。股东信息显示，该公司由北京抖音信息服务有限公司全资持股。",
-  "summary": "豆包关联公司注册资本增至1000万，经营范围新增增值电信业务。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqrp7059521.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2513bacb8528",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1457148764865782670,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
