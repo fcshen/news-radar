@@ -1,5 +1,30 @@
 [
  {
+  "id": "a563bbe3515f82f7",
+  "ts": "2026-12-14T01:32:46+08:00",
+  "title": "美联储卡什卡里重申通胀过高 央行将履行遏制通胀的职责",
+  "title_zh": "美联储卡什卡里重申通胀过高 央行将履行遏制通胀的职责",
+  "body": "明尼阿波利斯联邦储备银行行长尼尔·卡什卡里表示，美联储致力于降低通胀。“归根结底，通胀仍然过高，”卡什卡里周日表示。“美国民众不喜欢通胀，他们正在为此付出代价。我们有自己的职责，也将履行这些职责。”美联储官员周三实施了今年第二次加息，力图遏制近六年来一直高于2%目标水平的通胀。大多数决策者预计，明年至少还需要加息两次。",
+  "summary": "美联储卡什卡里重申通胀过高，预计明年至少加息两次。",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyz3360973.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "美联储加息预期增强，或影响全球金融市场。",
+  "cluster_id": "dc1e61b9b508",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9952137958571286644,
+  "reason": "tier=55 ent=2['央行', '美联储'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ba4af9fe295d91d0",
   "ts": "2026-12-14T01:30:39+08:00",
   "title": "以色列官员：正在安排以色列总理埃森科特下周前往马阿拉戈，与特朗普会面",
@@ -718,6 +743,31 @@
   "sh": 9826538715747527394,
   "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "template"
+ },
+ {
+  "id": "a8ac2b81370b6519",
+  "ts": "2026-12-14T00:39:06+08:00",
+  "title": "G20 in Miami, Lutnick in the Hot Seat",
+  "title_zh": "G20迈阿密峰会，Lutnick受关注",
+  "body": "The news doesn’t stop when markets close. Hosts David Gura, Christina Ruffini and Lisa Mateo bring clarity, context and a bit of humor to the weekend’s biggest headlines, LIVE from New York. Joined by Dan Tannebaum, Oliver Wyman, Global Head of Geostrategy Practice, Michelle Meyer, MasterCard Economics Institute, Chief Economist, Neil Bradley, US Chamber of Commerce, Executive Vice President, Nicholas Burns, Fmr. US Ambassador to China & NATO, Nick Harkaway, Author “The Taper Man”, Rep. Mike Quigley, (D-Illinois), Intelligence Committee, Madison Fernandez, Politico, Reporter & Co-author New York Playbook. (Source: Bloomberg)",
+  "summary": "Bloomberg Markets报道G20迈阿密峰会，多位专家参与讨论。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-13/bloomberg-this-weekend-12-13-2026-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cd288e5fc7f2",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 550599457102116545,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b8aec6b0db81b911",
@@ -502755,59 +502805,5 @@
   "pushed": false,
   "sh": 15647868952567402789,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "b983fb258d1090fc",
-  "ts": "2026-12-07T12:21:52+08:00",
-  "title": "浦银金租订购100架C919飞机",
-  "title_zh": "浦银金租订购100架C919飞机",
-  "body": "【浦银金租订购100架C919飞机】从中国商飞获悉，今日在第十六届中国国际航空航天博览会上，浦银金租与中国商飞签署100架C919飞机买卖协议，浦银金租因此成为国内首家签署C919飞机买卖协议的金融租赁公司。",
-  "summary": "浦银金租与商飞签署100架C919飞机买卖协议。",
-  "url": "https://finance.eastmoney.com/a/202612073948795766.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "航空租赁行业或受影响。",
-  "cluster_id": "cbf490a00158",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1940025406436637577,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "77e8173d7e323348",
-  "ts": "2026-12-07T12:20:49+08:00",
-  "title": "中国商飞签署一批C919、C909订单",
-  "title_zh": "中国商飞签署一批C919、C909订单",
-  "body": "12月7日，在第十六届中国国际航空航天博览会上，中国商飞签署一批订单，包括：中国国航签署20架C919高原型飞机订单；四川航空签署20架C919高原型飞机订单并签署合作框架协议；东海集团签署20架C919飞机订单；华夏航空签署30架C909飞机机型确认意向书。此外，浦银金租与中国商飞签署100架C919飞机买卖协议；中银金租签署60架飞机订单，包括50架C919飞机和10架C909飞机。",
-  "summary": "中国商飞在航展上签署C919和C909飞机订单，包括国航、川航等，订单量达200架以上。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqr3504671.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "航空板块或受订单影响，关注相关航空股动态。",
-  "cluster_id": "55091f6dfa22",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4620180878808612057,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary"
  }
 ]
