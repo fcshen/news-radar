@@ -1,5 +1,30 @@
 [
  {
+  "id": "aaab1067ad40e406",
+  "ts": "2026-12-13T09:55:43+08:00",
+  "title": "‘Globalism is over’, Vance says as vice-president sets tone for US hosting G20",
+  "title_zh": "美国副总统Vance称全球化时代结束，为G20峰会定调",
+  "body": "US Vice-President J.D. Vance declared on Saturday that “the era of globalism is over”, setting an assertive tone for Washington’s economic priorities as leaders of the world’s largest economies and partner nations prepared to gather in Miami for the Group of 20 (G20) summit. “We are in a new economic era, a new economic paradigm,” Vance told American business leaders at a Business Roundtable gathering in Miami, adding that the United States would never return to a time when “factory closing was...",
+  "summary": "美国副总统Vance表示全球化时代结束，将影响美国经济优先事项。",
+  "url": "https://www.scmp.com/news/us/politics/article/3377859/globalism-over-vance-says-vice-president-sets-tone-us-hosting-g20",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "全球经济政策变动可能影响全球资产配置。",
+  "cluster_id": "5ee2d2d37332",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 276357310199688387,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "85793829fe0b20db",
   "ts": "2026-12-13T09:52:27+08:00",
   "title": "分析公司Crisil Coalition Greenwich发布的研究显示，在其调查的美国机构股票交易员中，60%表示对",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "CARVYKTI疗效数据可能影响相关生物制药股表现。",
   "cluster_id": "d06a3cb15025",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4151336232421047981,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -137,16 +163,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9c5ea1521f7e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 614178913528450066,
-  "reason": "tier=55 ent=1['海关总署'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['海关总署'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -162,16 +190,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "LNG加注量增加，或影响相关能源股表现。",
   "cluster_id": "ac04e5c067a1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6363574735435894410,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -223,6 +252,31 @@
   "pushed": false,
   "sh": 18029935475234705283,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6988d46a7c059c4f",
+  "ts": "2026-12-13T09:44:50+08:00",
+  "title": "Nearly 1,000 Santas take over London streets for charity ride",
+  "title_zh": "近千名圣诞老人伦敦街头慈善骑行",
+  "body": "Nearly 1,000 people dressed as Santa Claus took to the streets of central London for a festive charity ride.",
+  "summary": "近千名圣诞老人在伦敦街头进行慈善骑行活动。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c79481ae3f85",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 16451750285406679114,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -894,16 +948,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 71.2,
+  "score": 73.2,
   "level": "L2",
   "impact": "可能影响农产品出口和投资流向。",
   "cluster_id": "d93b2ba02ed6",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": true,
   "sh": 2498330089974435480,
-  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -1295,17 +1350,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "指数成分股变动可能影响相关ETF和期货合约表现。",
   "cluster_id": "6b8064b6ea54",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5238919072451882026,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502880,56 +502936,6 @@
   "pushed": false,
   "sh": 11710494453159504003,
   "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a7a0abe8c7a73c36",
-  "ts": "2026-12-07T05:30:07+08:00",
-  "title": "Responding to G20 snub, Zelensky expresses doubt over Trump’s stance on Putin",
-  "title_zh": "泽连斯基未受邀G20，对特朗普立场表示怀疑",
-  "body": "Ukrainian President Volodymyr Zelensky confirmed that he had not been invited to the G20 summit in the United States and wondered out loud whether it was Donald Trump or Vladimir Putin who was calling the shots. Zelensky’s comments, made in an interview published on Sunday, risk further angering Trump, with whom he has long had a fraught relationship, as US envoys seek to broker peace talks with Russia, which invaded Ukraine in 2022. “Who is [the] boss in the room? Putin or Trump?” Zelensky said...",
-  "summary": "乌克兰总统泽连斯基未受邀参加G20峰会，对特朗普在俄乌冲突中的立场表示质疑。",
-  "url": "https://www.scmp.com/news/world/europe/article/3377045/responding-g20-snub-zelensky-expresses-doubt-over-trumps-stance-putin",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "0e3f4694aff0",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 3059509924267218951,
-  "reason": "tier=80 ent=3['putin', 'zelensky'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "bec571280b7c2c88",
-  "ts": "2026-12-07T05:30:06+08:00",
-  "title": "What will a future China look like?",
-  "title_zh": "未来中国将如何？",
-  "body": "Back in September, historian Xu Guoqi told me Beijing would go big in November for the 160th anniversary of Sun Yat-sen’s birth. He was right. On November 12, President Xi Jinping led a grand ceremony at the Great Hall of the People to honour Sun. Xi hailed him as “a great national hero, a great patriot, and a great pioneer of China’s democratic revolution”. Chinese Communists, he said, are “the most steadfast supporters, the most loyal collaborators and the most faithful successors” to Sun’s...",
-  "summary": "9月，历史学家徐国琦预测北京将在孙中山诞辰160周年时举行盛大活动，11月12日，习近平主持纪念孙中山的大会。",
-  "url": "https://www.scmp.com/opinion/china-opinion/article/3376604/what-will-future-china-look",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9a47e156cb3b",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9944002658858018180,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
