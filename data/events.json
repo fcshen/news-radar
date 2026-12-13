@@ -1,5 +1,29 @@
 [
  {
+  "id": "ebd8c7f8e9377c54",
+  "ts": "2026-12-13T11:11:09+08:00",
+  "title": "韩国总统李在明：首尔主要地区明年的综合不动产税将减少，预计后年的综合不动产税将进一步大幅减少",
+  "title_zh": "",
+  "body": "政府将不惜一切力量，务必使不正常的投机房价恢复正常。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycft5259351.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d7c078026118",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11075494509877980424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "02eead9c83c9d470",
   "ts": "2026-12-13T11:09:59+08:00",
   "title": "梁杰财案已暂停募捐，募款已达1233万美元",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "地缘政治紧张可能影响相关板块表现。",
   "cluster_id": "2796f95f7a18",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 1363504183057707086,
-  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['泽连斯基', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502914,33 +502939,6 @@
   "pushed": false,
   "sh": 10410153030510464705,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "4decc3f063e18406",
-  "ts": "2026-12-07T07:00:00+08:00",
-  "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
-  "title_zh": "华尔街新交易周：亚洲时段开市",
-  "body": "Major US stock exchanges are switching to 23-hour trading, five days a week, opening for business on Monday morning in Asia when markets across the region are in full swing.",
-  "summary": "美国主要证券交易所将实行每周五天23小时交易，周一亚洲时段开盘。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.0,
-  "level": "L0",
-  "impact": "美股市交易时间调整可能影响跨时交易策略。",
-  "cluster_id": "431f1b80832c",
-  "sources": [
-   "Bloomberg Markets",
-   "CNA Business",
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 560615403027560756,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  }
 ]
