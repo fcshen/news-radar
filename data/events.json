@@ -1,5 +1,81 @@
 [
  {
+  "id": "88228ee82bc36139",
+  "ts": "2026-12-13T22:00:06+08:00",
+  "title": "How will China’s navy balance Sichuan’s role as drone carrier and amphibious landing ship?",
+  "title_zh": "中国首艘076型无人机航母四川舰将服役",
+  "body": "Hours before China’s premier defence show opened in Zhuhai last Monday, the PLA Navy announced that the Sichuan, the nation’s pioneering Type 076 drone carrier, would enter service soon. In the main exhibition hall, a model of the vessel with a number of drones and helicopters on the deck drew massive crowds throughout the week-long air show. The Sichuan is widely recognised as the world’s first amphibious assault ship equipped with an electromagnetic catapult and carries the world’s first...",
+  "summary": "中国宣布首艘无人机航母四川舰即将服役，展示模型在珠海航展上吸引关注。",
+  "url": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "ca28c825590b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 244814118975445125,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8740dcfb3235f26e",
+  "ts": "2026-12-13T22:00:06+08:00",
+  "title": "拼多多创始人黄峥拟减持，涉及股份市值约5.81亿元",
+  "title_zh": "拼多多创始人黄峥拟减持，涉及股份市值约5.81亿元",
+  "body": "金十数据12月13日讯，拼多多(PDD.O)创始人黄峥关联持股主体拟出售部分拼多多股份，拟出售股份总市值折合人民币达到约5.81亿元。美国证券交易委员会（SEC）披露的一份文件显示，当地时间12月11日，黄峥关联持股主体Walnut Street Investment, Ltd.提交拟出售证券通知，计划出售95万份拼多多美国存托股份（ADS）。每份ADS代表4股A类普通股，本次拟出售股份对应约380万股普通股。按照12月11日拼多多最新收盘价91.52美元测算，这批ADS对应市值约8694.4万美元，折合人民币约5.81亿元。截至发稿，拼多多方面就黄峥减持一事暂无回应。",
+  "summary": "拼多多创始人黄峥关联持股主体拟出售约95万份ADS，市值约5.81亿元。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "可能引发市场对拼多多股价波动预期。",
+  "cluster_id": "9a69ea5d8a6f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 4805098072847198528,
+  "reason": "tier=55 ent=1['拼多多'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "f71a56d1e559c9ff",
+  "ts": "2026-12-13T22:00:00+08:00",
+  "title": "Markets fear tighter Fed policy will choke economic growth. These gauges show it’s already happening.",
+  "title_zh": "市场担忧美联储政策收紧将抑制经济增长 市场指标显示已开始显现",
+  "body": "Financial markets are flashing several warning signs about the U.S. economy’s resilience.",
+  "summary": "金融市场出现多个美国经济韧性预警信号。",
+  "url": "https://www.marketwatch.com/story/markets-fear-tighter-fed-policy-will-choke-economic-growth-these-gauges-show-its-already-happening-d8c20cd4?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 63.0,
+  "level": "L1",
+  "impact": "美联储政策预期影响市场情绪，可能影响风险资产表现。",
+  "cluster_id": "3058418fb120",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 836911833549991330,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7d4fc51b3e5264ce",
   "ts": "2026-12-13T21:59:19+08:00",
   "title": "特朗普将于12月16日出席商业峰会，并与科技公司CEO会面",
@@ -12,16 +88,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3b03d71ec7ae",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9329758547568517243,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "3a1a2c4f222ba5e2",
@@ -123,6 +202,31 @@
   "engine": "primary"
  },
  {
+  "id": "9f66c2331a937bdc",
+  "ts": "2026-12-13T21:54:56+08:00",
+  "title": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+  "title_zh": "也门胡塞武装无人机在利雅得附近被击落，塔伊兹冲突加剧",
+  "body": "Yemen s armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+  "summary": "也门军队称在塔伊兹对胡塞武装发动68次攻击，第四天争夺城市控制权。",
+  "url": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1caf00a849b3",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 87297825508202658,
+  "reason": "tier=55 ent=1['houthi'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0ec1409880d13aca",
   "ts": "2026-12-13T21:52:09+08:00",
   "title": "Residents remain in shock after Serbia’s Baric explosion",
@@ -210,16 +314,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响交通运输相关行业，需关注相关企业股价波动。",
   "cluster_id": "fe37e418e10a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11754982485445462545,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502760,105 +502865,5 @@
   "pushed": false,
   "sh": 1307055720768263018,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d1b3b6398dd97444",
-  "ts": "2026-12-07T11:05:56+08:00",
-  "title": "小马智行在东莞成立新公司 注册资本2000万",
-  "title_zh": "小马智行在东莞成立新公司 注册资本2000万",
-  "body": "【小马智行在东莞成立新公司 注册资本2000万】天眼查App显示，12月1日，东莞小马智行科技有限公司成立，法定代表人为莫璐怡，注册资本2000万人民币，经营范围包括人工智能应用软件开发、软件开发、智能机器人的研发等，由广州小马智行科技有限公司全资持股。",
-  "summary": "小马智行在东莞成立新公司，注册资本2000万，涉人工智能应用软件开发等。",
-  "url": "https://finance.eastmoney.com/a/202612073948762727.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4c79f7fb5021",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 606610011530024058,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f0c62900e515393e",
-  "ts": "2026-12-07T11:05:53+08:00",
-  "title": "比亚迪方程豹鲨鱼正式在国内上市，售价21.68万元",
-  "title_zh": "比亚迪方程豹鲨鱼正式上市 售价21.68万元",
-  "body": "比亚迪方程豹鲨鱼正式在国内上市，售价21.68万元。在刚刚过去的11月，方程豹月销量50258台。随着海外皮卡回归，补齐方程豹皮卡品类。（新浪科技）",
-  "summary": "比亚迪方程豹鲨鱼上市，售价21.68万元，11月销量50258台。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchqqr3439441.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "比亚迪销量提升或影响汽车板块表现。",
-  "cluster_id": "d79fc841935c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2626391244917966912,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e3bfc4a6ff3d44e0",
-  "ts": "2026-12-07T11:05:12+08:00",
-  "title": "人民领袖｜那年冬天，总书记送了他一件棉大衣",
-  "title_zh": "",
-  "body": "“总书记来的时候天特别冷，前一天刚下了雪，路上积了厚厚一层。”",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744004.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "54e321d1152b",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10899089718539124939,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "304633bdb2d86805",
-  "ts": "2026-12-07T11:04:49+08:00",
-  "title": "Death toll in central Nigeria village attacks rises to 98",
-  "title_zh": "尼日利亚中部村庄袭击死亡人数升至98人",
-  "body": "Community leader says more bodies have been discovered in different locations following the attacks.",
-  "summary": "尼日利亚中部村庄袭击死亡人数增至98人，社区领袖称发现更多尸体。",
-  "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7656cab469a2",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9348395741235513588,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
