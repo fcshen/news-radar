@@ -1,5 +1,30 @@
 [
  {
+  "id": "02eead9c83c9d470",
+  "ts": "2026-12-13T11:09:59+08:00",
+  "title": "梁杰财案已暂停募捐，募款已达1233万美元",
+  "title_zh": "梁杰财案募捐暂停，募款1233万美元",
+  "body": "据大象新闻报道，12月13日上午9时许，记者注意到，此前由梁杰财表弟在募款平台发起的筹款已显示捐赠暂停，募款金额已达到1233万美元（约合人民币8200万元）。 据悉该募款旨在帮助梁杰财亲属赴美奔丧，并为其家庭提供生活支持。 梁杰财表弟此前在接受采访时回应，对是否会考虑成立基金会的问题他还没有了解过，“这段时间我也需要学习很多东西，我不会贸然做决定，因为某些决定不是随随便便就可以做的，我自己明白，希望交给专业的人去处理这样的事。” （南方日报）",
+  "summary": "梁杰财案募款平台显示捐赠暂停，募款金额达1233万美元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycft5258731.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "35064965e869",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14422184090852643901,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "913125868b8f83f4",
   "ts": "2026-12-13T11:07:56+08:00",
   "title": "（新华社）英媒：特朗普指责泽连斯基阻碍结束俄乌冲突的努力",
@@ -324,6 +349,31 @@
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "592adee72497fd51",
+  "ts": "2026-12-13T10:54:44+08:00",
+  "title": "Trump Says Putin Will ‘Zoom’ Into G20, Sidelines Zelenskyy",
+  "title_zh": "特朗普称普京将虚拟参会G20，泽连斯基被边缘化",
+  "body": "President Donald Trump said his Russian counterpart Vladimir Putin would take part virtually in the two-day Group of 20 summit, while Ukraine’s leader has been sidelined from the gathering.",
+  "summary": "特朗普表示普京将虚拟参会G20，乌克兰总统泽连斯基被排除在外。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-13/trump-says-putin-will-zoom-into-g20-sidelines-zelenskyy",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce627a71fd95",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3238572037157191397,
+  "reason": "tier=80 ent=3['putin', 'zelensky'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "47a6356868663dfb",
   "ts": "2026-12-13T10:51:42+08:00",
   "title": "GoFundMe平台表示，梁杰财家属发起的筹款活动已成为该平台2026年最大的筹款项目",
@@ -445,6 +495,31 @@
   "pushed": false,
   "sh": 16774566698632974551,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "1d210f34e2c7df8e",
+  "ts": "2026-12-13T10:46:00+08:00",
+  "title": "China’s Xi Leaves for G20 Summit in US, CCTV Reports",
+  "title_zh": "习近平赴美出席G20峰会",
+  "body": "Chinese President Xi Jinping departed Beijing Sunday morning for the Group of 20 leaders’ summit in Miami at the invitation of US President Donald Trump, state broadcaster China Central Television reported.",
+  "summary": "中国主席习近平应美国总统特朗普邀请，前往美国迈阿密参加G20峰会。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-13/china-s-xi-leaves-for-g20-summit-in-us-cctv-reports",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "04b6fd6b6a30",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 780622107195104582,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "eaf99fd49b1d04fc",
@@ -605,17 +680,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "医药板块或受关注。",
   "cluster_id": "8c41436ba4e3",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7467292737776620021,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502865,82 +502941,6 @@
   "pushed": false,
   "sh": 560615403027560756,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e70b6eef72679085",
-  "ts": "2026-12-07T06:56:21+08:00",
-  "title": "美国现货比特币ETF上周净流出约18亿美元 三只香港上市比特币现货ETF周跌约18%",
-  "title_zh": "美国现货比特币ETF上周净流出约18亿美元 三只香港上市比特币现货ETF周跌约18%（Farside Investors/SoSoValue/TheBlock）",
-  "body": "【美国现货比特币ETF上周净流出约18亿美元 三只香港上市比特币现货ETF周跌约18%】据FarsideInvestors、SoSoValue、TheBlock数据，11月30日至12月4日当周，美国现货比特币ETF合计净流出约18亿美元，五个交易日中有四日净流出，其中贝莱德旗下IBIT基金贡献约85%。周流出规模与6月22日至26日当周（约17.9亿美元）相当，低于2025年2月下旬单周约26.1亿美元的高点。",
-  "summary": "美国现货比特币ETF上周净流出约18亿美元，香港三只比特币ETF周跌约18%。",
-  "url": "https://hk.eastmoney.com/a/202612063948600945.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "比特币ETF资金流向可能影响相关市场情绪。",
-  "cluster_id": "eb50435ce8b6",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12335245025614750747,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a242801d89fd668f",
-  "ts": "2026-12-07T06:55:49+08:00",
-  "title": "AI担忧加剧，周一亚股或跟随美股下跌",
-  "title_zh": "AI担忧加剧，周一亚股或跟随美股下跌",
-  "body": "金十数据12月7日讯，受美国股市下跌拖累，加上疲软的就业数据以及市场对人工智能投资热潮再度产生担忧，年末行情反弹的希望减弱，亚洲股市周一开盘可能走低。AMP首席经济学家兼投资策略主管肖恩·奥利弗在一份报告中写道：“在人工智能泡沫担忧、通胀顽固以及央行加息压力的共同作用下，市场面临进一步回调的风险。不过，就目前而言，这更可能只是一次市场调整，而非新一轮熊市，因为经济仍在持续增长，出现经济衰退的可能性较低。”",
-  "summary": "美股市下跌，就业数据疲软，AI投资担忧升温，亚洲股市周一或低开。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "市场回调风险增加，需关注AI相关板块表现。",
-  "cluster_id": "3164e651bdd6",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5847908406857622384,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "01deb78385f03024",
-  "ts": "2026-12-07T06:53:08+08:00",
-  "title": "US military kills 2 ‘narco-terrorists’ in Caribbean boat strike",
-  "title_zh": "美军在加勒比海击毙两名‘毒品恐怖分子’",
-  "body": "The US military said on Sunday it had killed two people it called “narco-terrorists” in a strike on a boat in the Caribbean. The strike is the latest in a series of attacks on boats that the US military says are involved in drug-running, which rights groups and legal experts have said may amount to extrajudicial killings. US Southern Command (SOUTHCOM) said the “go-fast vessel” was “operating along established narco-trafficking routes” and that “confirmed intelligence” linked it to drug...",
-  "summary": "美军在加勒比海击毙涉嫌毒品走私的两人。",
-  "url": "https://www.scmp.com/news/world/americas/article/3377047/us-military-kills-2-narco-terrorists-caribbean-boat-strike",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 43.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf917be8b964",
-  "sources": [
-   "SCMP",
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1267511683424591460,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
