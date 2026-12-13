@@ -1,5 +1,30 @@
 [
  {
+  "id": "cbc96ccd413db9a8",
+  "ts": "2026-12-13T20:20:02+08:00",
+  "title": "本周两融余额增幅最大：华电能源两融余额：0.42亿元，余额增幅：177.52%，融资买入额：0.39亿元，融券卖出量：3",
+  "title_zh": "本周两融余额增幅最大：华电能源两融余额：0.42亿元，余额增幅：177.52%，融资买入额：0.39亿元，融券卖出量：3",
+  "body": "万；大唐电信两融余额：1.57亿元，余额增幅：114.55%，融资买入额：1.1亿元，融券卖出量：0",
+  "summary": "华电能源、大唐电信两融余额大幅增长，华电能源增幅177.52%，融资买入额0.39亿元。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "部分投资者可能关注融资余额变化，影响相关股票交易情绪。",
+  "cluster_id": "aeee81c62a73",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14473688442431496575,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "afdd29bd0d842bf3",
   "ts": "2026-12-13T20:18:52+08:00",
   "title": "以色列外长称将履行加沙停火计划",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "8918f5ca1cdd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2214263071905292598,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -73,6 +99,31 @@
   "sh": 14015716913020437072,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "be0411a538f1de6f",
+  "ts": "2026-12-13T20:15:00+08:00",
+  "title": "Sports betting reportedly linked to increases in US bankruptcy, suicide",
+  "title_zh": "据报道，体育博彩与美国破产、自杀率的上升有关",
+  "body": "“For the average citizen, online sports betting is inescapable,” the report said.",
+  "summary": "报告指出：“对于普通公民来说，在线体育博彩是不可避免的。”",
+  "url": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eec00673771f",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 4621979926066636852,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "template"
  },
  {
   "id": "2875b5d72c2b4378",
@@ -502838,53 +502889,5 @@
   "sh": 12869189926227273786,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "cbe8598ee8451c5f",
-  "ts": "2026-12-07T10:31:30+08:00",
-  "title": "美军称霍尔木兹海峡坠毁F-16战机系遭误击",
-  "title_zh": "",
-  "body": "中新社华盛顿12月6日电 美军中央司令部6日发布声明称，4日在霍尔木兹海峡附近坠毁的一架美军F-16战机系遭另一架美军飞机误击。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744016.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "664da7b22df9",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 9621307813971038216,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c9145aa06abf8ad9",
-  "ts": "2026-12-07T10:31:21+08:00",
-  "title": "日经指数早盘收跌0.04%，报59,918.48点",
-  "title_zh": "",
-  "body": "日经指数早盘收跌0.04%，报59,918.48点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchkhw6751508.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bcff8b50aeec",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1955764831530374373,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
