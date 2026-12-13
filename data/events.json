@@ -1,5 +1,80 @@
 [
  {
+  "id": "b8595c95df3e2437",
+  "ts": "2026-12-13T08:42:23+08:00",
+  "title": "当地时间12日，也门胡塞武装发表声明称，对沙特阿拉伯多处目标发动了打击",
+  "title_zh": "也门胡塞武装对沙特发动打击 沙特防空系统拦截",
+  "body": "同一天，沙特主导的多国联军发言人发表声明称，沙特防空系统当天拦截并摧毁了胡塞武装发射的导弹和无人机。 也门胡塞武装发表的声明称，胡塞武装实施了五次军事行动，分别打击了沙特能源设施、港口以及部队驻地等，所有军事行动均实现预定目标。沙特方面暂无回应。（央视新闻）",
+  "summary": "也门胡塞武装对沙特能源设施等目标发动五次打击，沙特防空系统拦截。",
+  "url": "https://wallstreetcn.com/livenews/3214429",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "中东地区地缘政治紧张可能影响能源市场。",
+  "cluster_id": "41d8b8f61a65",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14313735272019751752,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "4afdf8371303fbe9",
+  "ts": "2026-12-13T08:41:43+08:00",
+  "title": "当地时间12月12日，美国总统特朗普在社交媒体“真实社交”上发文，就中国公民梁杰财遇袭身亡案再次表态",
+  "title_zh": "美国总统特朗普就梁杰财遇袭案表态",
+  "body": "特朗普称，涉案未成年嫌疑人可能面临的一年半拘禁期限过轻，必须尽快修改有关未成年人犯罪的法律规定。特朗普还称，这名嫌疑人未来仍可能对社会构成威胁，呼吁立即解决这一问题，而非等到类似事件再次发生。（央视新闻）",
+  "summary": "特朗普称涉案未成年嫌疑人拘禁期限过轻，呼吁修改未成年人犯罪法律。",
+  "url": "https://wallstreetcn.com/livenews/3214428",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2f78e8cacaa4",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9560503123055562030,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "b91b904f78c0bedf",
+  "ts": "2026-12-13T08:41:11+08:00",
+  "title": "江阴港又一条外贸集装箱新航线开通",
+  "title_zh": "江阴港又一条外贸集装箱新航线开通",
+  "body": "据无锡发布，日前，装载503台特种集装箱、150台国产锂电池储能柜的“宏福”轮从江阴起航，驶往英国格里诺克港，标志着江阴港至英国集装箱新航线正式开通。这也是继比利时、墨西哥、澳大利亚航线之后，江阴港开通的又一条外贸集装箱新航线。",
+  "summary": "江阴港开通至英国格里诺克港的外贸集装箱新航线。",
+  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxwxv5305271.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "外贸航线增加，可能影响相关物流股表现。",
+  "cluster_id": "4e3604bb936b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16601643017249018498,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "daf13f746b9ab8e9",
   "ts": "2026-12-13T08:40:52+08:00",
   "title": "当地时间12月12日，美国总统特朗普签署短期拨款法案，避免联邦政府停摆，并为大部分联邦政府机构提供资金至2027年3月1",
@@ -1768,18 +1843,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ec92022eaaec",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1865285742612711698,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502859,81 +502935,5 @@
   "sh": 3721556732604263457,
   "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
- },
- {
-  "id": "6b276af26414e0f6",
-  "ts": "2026-12-07T03:28:45+08:00",
-  "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
-  "title_zh": "艾森科特称以色列紧急政府成立，取代内塔尼亚胡",
-  "body": "Gadi Eisenkot had been tasked by Israel s president to form a new government after election in October.",
-  "summary": "以色列总统委托艾森科特组建新政府，取代内塔尼亚胡。",
-  "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 58.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "0794c18340db",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 3766557567056161027,
-  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "aa79f06443ca20d8",
-  "ts": "2026-12-07T03:28:27+08:00",
-  "title": "中国地震台网自动测定：12月07日03时26分在新疆吐鲁番市鄯善县附近（北纬43.29度，东经90.71度）发生4.4级",
-  "title_zh": "",
-  "body": "左右地震，最终结果以正式速报为准。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcftkz3676429.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "78c525b815a0",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7987853904089037341,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "e040599381dad234",
-  "ts": "2026-12-07T03:27:30+08:00",
-  "title": "伊朗外长阿拉格齐：我们提出了一个完全合理的方案，正在等待美国的回应；这个方案涵盖了我们的要求和美国的要求",
-  "title_zh": "",
-  "body": "如果他们满足我们的要求，霍尔木兹海峡将迅速开放，谈判将开始以达成最终协议。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a97b443714a0",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11735134745849670929,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
