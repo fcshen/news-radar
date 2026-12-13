@@ -3394,17 +3394,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "可能影响农产品出口和投资流向。",
   "cluster_id": "8b737812bc0c",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2569824734061168280,
-  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "725a4b28b83c30c9",
