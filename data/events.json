@@ -1969,16 +1969,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 89.0,
+  "score": 91.0,
   "level": "L2",
   "impact": "中东地区地缘政治紧张，可能影响原油供应及价格。",
   "cluster_id": "4ea7549a518a",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "Investing.com"
   ],
   "pushed": true,
   "sh": 9787286613208428163,
-  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=2 conv=0 combo=37 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=2 conv=0 combo=37 rel=19 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
