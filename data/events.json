@@ -1,5 +1,54 @@
 [
  {
+  "id": "ce3e1ffe6ec0b741",
+  "ts": "2026-12-15T01:58:24+08:00",
+  "title": "雪佛龙：帕斯卡古拉炼油厂在12月12日周日发生工艺异常后启动了安全火炬",
+  "title_zh": "",
+  "body": "无人受伤，工艺异常后社区不存在危险。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufz4522827.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "41e1a637afec",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14879188914067271679,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "730fe1691cbe090e",
+  "ts": "2026-12-15T01:57:24+08:00",
+  "title": "湖北多地启动低温雨雪冰冻灾害三级应急响应",
+  "title_zh": "湖北多地启动低温雨雪冰冻灾害三级应急响应",
+  "body": "据湖北省应急管理厅消息，根据气象部门最新预报，受强冷空气持续影响，预计今天（15日），湖北省降雪和冻雨范围扩大、强度增强，大部分地区有大到暴雪、局地大暴雪，南部地区有冻雨或冰粒，致灾风险高。根据会商研判，湖北省多地启动低温雨雪冰冻灾害三级应急响应：襄阳市：12月14日20时启动低温雨雪冰冻灾害三级应急响应。荆州市：12月14日22时将低温雨雪冰冻灾害四级应急响应提升至三级。宜昌市：12月14日23时启动低温雨雪冰冻灾害三级应急响应。恩施州：12月14日23时启动低温雨雪冰冻灾害三级应急响应。",
+  "summary": "湖北省多地启动低温雨雪冰冻灾害三级应急响应，预计降雪和冻雨范围扩大。",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufx2809145.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响交通运输和农业生产",
+  "cluster_id": "38b7a9bc1c84",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12503336683677891547,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d20c6963a8469d9e",
   "ts": "2026-12-15T01:55:04+08:00",
   "title": "意大利总理梅洛尼：普京应接受持久停火并展开谈判",
@@ -60,16 +109,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "98779b521917",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17500799677015114833,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "e62bfde4695643ac",
@@ -159,18 +209,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "366383b08867",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7253919357747069714,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "866046d92bd37aad",
@@ -887,16 +938,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "科技股可能受关注，英伟达未来动态受关注。",
   "cluster_id": "9386ed7bd83c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6946035265846986603,
-  "reason": "tier=55 ent=4['苹果', '特斯拉'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=4['苹果', '特斯拉'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1462,17 +1514,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "49e3a60b2ae4",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13120970169083075221,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502740,56 +502793,6 @@
   "pushed": false,
   "sh": 276585063138796039,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d9cefe2421d20646",
-  "ts": "2026-12-08T13:00:08+08:00",
-  "title": "Investment-grade inflation",
-  "title_zh": "投资级通胀：高评级助力AI热潮融资，退休储蓄或受影响",
-  "body": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
-  "summary": "高评级信用助力AI行业融资，退休储蓄可能面临风险。",
-  "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "AI相关股票和ETF可能受益，需关注通胀对债券市场影响。",
-  "cluster_id": "21584769da53",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 4425386685813925050,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "87ea63540fe4d536",
-  "ts": "2026-12-08T13:00:00+08:00",
-  "title": "新华三签署联合国全球契约组织联合倡议 共筑共享、包容、可持续的数字未来",
-  "title_zh": "新华三签署联合国全球契约组织联合倡议 共筑共享、包容、可持续的数字未来",
-  "body": "【新华三签署联合国全球契约组织联合倡议 共筑共享、包容、可持续的数字未来】12月3日，2026联合国全球契约组织（UNGC）中国年会于北京举办，紫光股份旗下新华三集团现场签署《全球企业关于营造共享、包容、可持续发展环境的联合倡议》，积极响应联合国可持续发展目标。",
-  "summary": "新华三签署联合国全球契约组织联合倡议，响应可持续发展目标。",
-  "url": "https://finance.eastmoney.com/a/202612083949912947.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "企业社会责任表现或受关注。",
-  "cluster_id": "0a789ef44803",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17462872501879412344,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
