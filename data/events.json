@@ -1,5 +1,54 @@
 [
  {
+  "id": "ed6a2a6ff1dcf2d6",
+  "ts": "2026-12-14T09:22:11+08:00",
+  "title": "港股汽车股多股高开，长城汽车(02333.HK)开涨9.42%，吉利汽车(00175.HK)开涨3.48%，蔚来-SW(",
+  "title_zh": "",
+  "body": "09866.HK)、理想汽车(02015.HK)等跟涨。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0388293c4589",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16576695135943386933,
+  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f3441f8b8ad1d0f7",
+  "ts": "2026-12-14T09:21:59+08:00",
+  "title": "14 dead, rescuers mobilised after 5.8-magnitude earthquake in northwest China",
+  "title_zh": "中国西北甘肃发生5.8级地震 14人死亡",
+  "body": "An earthquake with a magnitude of 5.8 struck Gansu province in northwestern China on Monday morning, killing 14 people, state media said. The quake hit Huining county in Baiyin city at 5am, striking at a depth of 10km (6.2 miles), according to the China Earthquake Networks Centre. Xinhua reported that some rural homes near the epicentre were damaged and rescue efforts were under way. More to follow...",
+  "summary": "中国西北甘肃发生5.8级地震，已致14人死亡，救援行动正在进行。",
+  "url": "https://www.scmp.com/news/china/politics/article/3377928/14-dead-rescuers-mobilised-after-58-magnitude-earthquake-northwest-china",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "561dc54cf3f9",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 12154714024402618981,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8e2202225824e72d",
   "ts": "2026-12-14T09:21:14+08:00",
   "title": "中国央行进行 3,190 亿元人民币隔夜逆回购操作，操作利率1.25%",
@@ -12,18 +61,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 99.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "785ff81acbf8",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 17144034517804204582,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=8 burst=5",
   "tries": 1
  },
  {
@@ -295,17 +346,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5e1d13c6a292",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13207727120887874031,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "eeaca5a896d8eede",
+  "ts": "2026-12-14T09:15:00+08:00",
+  "title": "普莱得：公司产品通过下游客户以其自有品牌销售的方式提供给特斯拉或比亚迪使用",
+  "title_zh": "普莱得：公司产品通过下游客户以其自有品牌销售的方式提供给特斯拉或比亚迪使用",
+  "body": "【普莱得：公司产品通过下游客户以其自有品牌销售的方式提供给特斯拉或比亚迪使用】普莱得在互动平台表示，公司产品通过下游客户以其自有品牌销售的方式提供给特斯拉或比亚迪使用。",
+  "summary": "普莱得产品通过下游客户品牌销售给特斯拉或比亚迪。",
+  "url": "https://finance.eastmoney.com/a/202612143954471312.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "特斯拉、比亚迪供应链变动可能影响相关产业链公司业绩。",
+  "cluster_id": "6cf261322735",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8187952590052544292,
+  "reason": "tier=55 ent=2['比亚迪', '特斯拉'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b96d9db8cfce1964",
@@ -502733,84 +502811,6 @@
   "pushed": false,
   "sh": 4972067766294185665,
   "reason": "tier=55 ent=1['软银'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ae60319222ed8554",
-  "ts": "2026-12-07T15:22:34+08:00",
-  "title": "九典制药：公司目前暂无纳米级载药透皮贴剂的相关开发",
-  "title_zh": "九典制药：公司目前暂无纳米级载药透皮贴剂的相关开发",
-  "body": "九典制药12月7日在互动平台表示，公司目前暂无纳米级载药透皮贴剂的相关开发。子公司九典宏阳正探索以生物催化替代传统化学合成，相关项目目前仅处于研发阶段，尚未实现产业化，对公司当前经营业绩未产生影响。",
-  "summary": "九典制药表示无纳米级载药透皮贴剂开发，子公司项目研发中。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchuwp3507278.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "子公司研发项目影响待定",
-  "cluster_id": "63c5b92274aa",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12444050242259124202,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e83f0df282c33785",
-  "ts": "2026-12-07T15:22:15+08:00",
-  "title": "阿里云：根据上游服务商 Meta（WhatsApp）的官方政策，自 2027 年 1 月 1 日起，WhatsApp 消",
-  "title_zh": "",
-  "body": "息费率将进行调整。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1201638b4b3d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16483794902023595010,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "608e31a073bba33c",
-  "ts": "2026-12-07T15:21:59+08:00",
-  "title": "Modexus shares surge on report of Samsung in talks to buy it",
-  "title_zh": "Modexus 股价飙升：三星洽谈收购",
-  "body": "",
-  "summary": "Modexus 股价因三星收购谈判而上涨。",
-  "url": "https://www.investing.com/news/stock-market-news/modexus-shares-surge-on-report-samsung-in-talks-to-buy-it-5070044",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "三星收购可能影响相关产业链公司股价。",
-  "cluster_id": "fa5bc20c97f7",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12192558120089043356,
-  "reason": "tier=55 ent=1['samsung'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
