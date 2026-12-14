@@ -1,5 +1,79 @@
 [
  {
+  "id": "cd898b8890610521",
+  "ts": "2026-12-15T04:32:26+08:00",
+  "title": "美国法官认定，司法部错过了科米涉密信息泄露案的截止期限",
+  "title_zh": "",
+  "body": "美国法官认定，司法部错过了科米涉密信息泄露案的截止期限。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2f1e37f92427",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6733099309397945780,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "d1e85a56c9efb209",
+  "ts": "2026-12-15T04:32:08+08:00",
+  "title": "OCC opens stablecoin license window ahead of GENIUS Act, setting up holiday crunch for issuers",
+  "title_zh": "OCC 开放稳定币许可窗口，在GENIUS法案前",
+  "body": "The Office of the Comptroller of the Currency is urging stablecoin issuers to submit applications for federal licensing in the coming weeks.",
+  "summary": "美国货币监理署敦促稳定币发行商提交联邦许可申请。",
+  "url": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3bfc8d9efcef",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 7918136303563672272,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4577a4639f1a7c6e",
+  "ts": "2026-12-15T04:30:41+08:00",
+  "title": "Tax Loophole at Center of US ETF Industry to Cost $240B",
+  "title_zh": "美国ETF行业税收漏洞或致政府损失2400亿美元",
+  "body": "An unintentional tax break underpinning the US ETF industry is set to cost the government $240 billion over five years, according to a new estimate from a group of nonpartisan congressional scorekeepers. Bloomberg’s Zachary Mider joins Scarlet Fu and Eric Balchunas on “Bloomberg ETF IQ.” (Source: Bloomberg)",
+  "summary": "美国非党派国会评分机构估计，美国ETF行业的税收漏洞将使政府在未来五年内损失2400亿美元。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-14/tax-loophole-at-center-of-us-etf-industry-to-cost-240b-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "可能影响美国ETF市场税收政策调整，间接影响相关投资策略。",
+  "cluster_id": "193c1ae2cb67",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 951903025870961118,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "186e41fdf559c2cb",
   "ts": "2026-12-15T04:30:25+08:00",
   "title": "Saudi-led coalition ‘thwarts Houthi drone attack on Riyadh tower’",
@@ -61,16 +135,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "066327945b62",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10822867944294361509,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -223,6 +299,31 @@
   "pushed": false,
   "sh": 3138379664832236839,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "fe46b60c3c20ef21",
+  "ts": "2026-12-15T04:21:54+08:00",
+  "title": "Trump says US to sign trade deals with India and Vietnam",
+  "title_zh": "特朗普称美国将与印度和越南签署贸易协议",
+  "body": "Several world leaders condemn Russia’s war against Ukraine as Putin takes aim at sanctions and Kyiv’s leadership",
+  "summary": "特朗普表示美国将签署与印度和越南的贸易协议，多国领导人谴责俄罗斯对乌克兰的战争。",
+  "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4632f4b35f93",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 125418625873890493,
+  "reason": "tier=80 ent=2['india', 'trump'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -448,6 +549,31 @@
   "pushed": false,
   "sh": 482600832159775851,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "2ebbadb4cb8ce1a3",
+  "ts": "2026-12-15T04:11:51+08:00",
+  "title": "Putin appearance at G20 overshadows Trump’s Miami summit",
+  "title_zh": "普京G20发言盖过特朗普迈阿密峰会，欧洲领导人谴责强硬言论",
+  "body": "Russian president’s hardline comments condemned by European leaders",
+  "summary": "普京在G20峰会上的强硬言论被欧洲领导人谴责。",
+  "url": "https://www.ft.com/content/a9ad3da2-286c-49b8-8b18-df141e93b50c?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "国际政治局势影响市场情绪。",
+  "cluster_id": "ab941ea5435f",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 7982017365601999367,
+  "reason": "tier=80 ent=2['putin', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "9fc44956f1e7a5b1",
@@ -502595,131 +502721,5 @@
   "pushed": false,
   "sh": 9773141667722222248,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "84577edbf09e1a0e",
-  "ts": "2026-12-08T14:31:45+08:00",
-  "title": "全国农产品批发市场猪肉平均价格比昨天下降0.5%",
-  "title_zh": "全国农产品批发市场猪肉平均价格比昨天下降0.5% 农业农村部",
-  "body": "金十期货12月8日讯，据农业农村部监测，12月8日“农产品批发价格200指数”为114.19，比昨天上升0.33个点，“菜篮子”产品批发价格指数为114.29，比昨天上升0.39个点。截至今日14:00时，全国农产品批发市场猪肉平均价格为15.31元/公斤，比昨天下降0.5%；牛肉75.78元/公斤，比昨天下降0.2%；羊肉67.71元/公斤，比昨天下降1.2%；鸡蛋9.08元/公斤，比昨天上升0.6%；白条鸡17.07元/公斤，比昨天下降1.8%。",
-  "summary": "12月8日，全国猪肉平均价格下降0.5%，牛肉、羊肉价格亦有所下降。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "猪肉价格下降可能影响相关养殖股及期货价格。",
-  "cluster_id": "240132268aca",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 485936580999115642,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1f1174751fdcb858",
-  "ts": "2026-12-08T14:31:37+08:00",
-  "title": "日韩股市集体收涨",
-  "title_zh": "",
-  "body": "日经225指数收涨0.65%，报60012.33点。韩国综指收涨2.00%，报5328.41点。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261208/c682648960.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fd01a8c25e6b",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13945856317932712389,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "86f871c7a2e9aa8f",
-  "ts": "2026-12-08T14:31:04+08:00",
-  "title": "12月8日：“农产品批发价格200指数”比昨天上升0.33个点",
-  "title_zh": "12月8日：“农产品批发价格200指数”比昨天上升0.33个点",
-  "body": "据农业农村部监测，12月8日“农产品批发价格200指数”为114.19，比昨天上升0.33个点，“菜篮子”产品批发价格指数为114.29，比昨天上升0.39个点。截至今日14:00时，全国农产品批发市场猪肉平均价格为15.31元/公斤，比昨天下降0.5%；牛肉75.78元/公斤，比昨天下降0.2%；羊肉67.71元/公斤，比昨天下降1.2%；鸡蛋9.08元/公斤，比昨天上升0.6%；白条鸡17.07元/公斤，比昨天下降1.8%。重点监测的28种蔬菜平均价格为4.34元/公斤，比昨天上升1.6%；重点监测的6种水果平均价格为6.80元/公斤，比昨天下降0.3%。鲫鱼18.52元/公斤，比昨天下降0.7%；鲤鱼13.45元/公斤，比昨天上升0.2%；白鲢鱼10.25元/公斤，比昨天上升1.4%；大带鱼43.62元/公斤，比昨天上升0.7%。今日，国内鲜活农产品批发市场重点监测的46个品种中，与昨天相比价格升幅前五名的是西葫芦、青椒、黄瓜、花鲢鱼和生菜，幅度分别为4.8%、4.2%、4.1%、3.7%和3.6%；价格降幅前五名的是西瓜、巨峰葡萄、白条鸡、洋白菜和大黄花鱼，幅度分别为3.0%、1.8%、1.8%、1.6%和1.3%。",
-  "summary": "12月8日，农产品批发价格200指数及菜篮子产品批发价格指数均较昨日上升，猪肉、羊肉价格下降，鸡蛋、白条鸡价格上涨。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3033394.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "农产品价格波动可能影响相关农业股及食品加工股表现。",
-  "cluster_id": "2aad8bb255f5",
-  "sources": [
-   "新浪财经7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 2921922214049993598,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "39f8f98f17913b0f",
-  "ts": "2026-12-08T14:29:58+08:00",
-  "title": "Nvidia unlikely to ship RTX Pro 5500 to China as chip smuggling shifts to Europe - report",
-  "title_zh": "Nvidia可能不会向中国发货RTX Pro 5500芯片 - 报告",
-  "body": "",
-  "summary": "Nvidia可能不会向中国发货RTX Pro 5500芯片，芯片走私转向欧洲。",
-  "url": "https://www.investing.com/news/stock-market-news/nvidia-unlikely-to-ship-rtx-pro-5500-to-china-as-chip-smuggling-shifts-to-europe--report-93CH-5072614",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "芯片供应变化可能影响相关产业链公司业绩预期。",
-  "cluster_id": "43531caa5e76",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 808081682653807669,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "937073188427f1d3",
-  "ts": "2026-12-08T14:29:40+08:00",
-  "title": "肯尼亚法院：导致达成并执行与美国的卫生资金协议的程序不符合宪法第十条的要求",
-  "title_zh": "",
-  "body": "肯尼亚法院：导致达成并执行与美国的卫生资金协议的程序不符合宪法第十条的要求。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6651332.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6a078663ae12",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15585976785982770270,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
