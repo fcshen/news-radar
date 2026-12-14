@@ -1,5 +1,55 @@
 [
  {
+  "id": "690682c4a98dba01",
+  "ts": "2026-12-15T01:40:15+08:00",
+  "title": "Jack Mallers pushes back against freezing Satoshi’s bitcoin: ‘We do not confiscate people’s property’",
+  "title_zh": "Jack Mallers 反对冻结比特币：我们不没收个人财产",
+  "body": "Mallers warned that compromising property rights would make Bitcoin (BTC) forever irrelevant to the world.",
+  "summary": "Mallers 警告，侵犯财产权将使比特币永远与世界无关。",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-14-jack-mallers-pushes-back-against-freezing-satoshi-bitcoin-we-do-not-confiscate-peoples-property-455324",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "比特币财产权争议可能影响加密货币市场情绪。",
+  "cluster_id": "980a97fc75de",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 6240230456606115073,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1c93c0f85cb649ce",
+  "ts": "2026-12-15T01:40:02+08:00",
+  "title": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始",
+  "title_zh": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始",
+  "body": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始。",
+  "summary": "波音计划于2027年1月和2月分两批裁员，共835人。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "波音裁员或影响其供应链及业绩预期。",
+  "cluster_id": "8a5124f335ba",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12306000162492900329,
+  "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d29369dfaee808ee",
   "ts": "2026-12-15T01:39:10+08:00",
   "title": "波音公司在12月10日发布的WARN通知中表示，将在华盛顿州的各个地点裁减约835名员工",
@@ -50,6 +100,31 @@
   "engine": "primary"
  },
  {
+  "id": "f4d56e77fb8b51e3",
+  "ts": "2026-12-15T01:38:43+08:00",
+  "title": "马斯克（特斯拉与SpaceX的CEO）、Altman（OpenAI的CEO）、库克（苹果公司高管Tim Cook）出现在",
+  "title_zh": "马斯克、Altman、库克等出席G20餐会",
+  "body": "二十国集团（G20）餐会的客人名单上。 Amodei（Anthropic的CEO）、Pichai（谷歌母公司Alphabet的CEO）。 但黄仁勋（英伟达CEO）和英伟达的代表们并不在名单上。（福克斯新闻）",
+  "summary": "马斯克、Altman、库克等科技界高管出席G20餐会，黄仁勋未在名单上。",
+  "url": "https://wallstreetcn.com/livenews/3215079",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "科技股可能受关注，英伟达未来动态受关注。",
+  "cluster_id": "9386ed7bd83c",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6946035265846986603,
+  "reason": "tier=55 ent=4['苹果', '特斯拉'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a34e40a932bfe70d",
   "ts": "2026-12-15T01:38:19+08:00",
   "title": "微软表示，已确认影响多个Microsoft 365服务的问题由西欧Azure DNS网络问题引起，该问题现已解决",
@@ -87,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d3a884d2c052",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7259879605620891693,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "444d0bf6d5143ef0",
@@ -147,6 +223,31 @@
   "pushed": false,
   "sh": 9996130084563092249,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4e81f989efcfd3c7",
+  "ts": "2026-12-15T01:35:33+08:00",
+  "title": "Trump Media Shareholders Approve Merger With Nuclear Fusion Company",
+  "title_zh": "特朗普公司合并核聚变技术公司",
+  "body": "President Trump’s company is merging with TAE Technologies at a time of financial strain for Trump Media, the parent of Truth Social.",
+  "summary": "特朗普媒体公司合并TAE Technologies，母公司 Truth Social 财务紧张。",
+  "url": "https://www.nytimes.com/2026/12/14/business/trump-media-tae-technologies-merger.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3e15415c40da",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 7049685846775877553,
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502686,106 +502787,5 @@
   "pushed": false,
   "sh": 15599700978342014113,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c9eaaaba0a3da55a",
-  "ts": "2026-12-08T12:41:02+08:00",
-  "title": "特朗普：永远不会忘记日本偷袭珍珠港",
-  "title_zh": "特朗普：永远不会忘记日本偷袭珍珠港",
-  "body": "中新网12月8日电 综合报道，85年前的12月7日，日本偷袭美国海军基地珍珠港，并同时对东南亚多地发动攻击，太平洋战争全面爆发。当地时间7日，美国总统特朗普就日本偷袭美国珍珠港在社交媒体发文称，永远不会忘记85年前遭遇的这一惨烈袭击。",
-  "summary": "特朗普社交媒体发文纪念珍珠港事件，强调不忘历史。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2f9e9167c35d",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 8844718695571022310,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d9b7ee9e6d632b08",
-  "ts": "2026-12-08T12:40:59+08:00",
-  "title": "吉利汽车(00175)公布，于2026年12月8日因集团僱员根据认股权计划行使认股权而发行1万股股份，每股发行价9.56",
-  "title_zh": "",
-  "body": "港元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvu2899038.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7bbc2f44891d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13901013392553412365,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "84dcf9e30ee91bbd",
-  "ts": "2026-12-08T12:40:23+08:00",
-  "title": "印尼上游监管机构负责人西斯万托 (Djoko Siswanto) 周二表示，埃克森美孚将退出印尼塞普油气区块",
-  "title_zh": "印尼上游监管机构负责人西斯万托表示，埃克森美孚将退出印尼塞普油气区块",
-  "body": "西斯万托补充道，印尼国有能源公司佩尔塔米纳（Pertamina， [RIC:RIC:PERTM.UL]）已表示有意接手埃克森美孚在塞普区块的权益。",
-  "summary": "印尼监管机构负责人称埃克森美孚将退出印尼塞普油气区块，印尼国有能源公司有意接手。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvs6121556.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "印尼油气资源变动可能影响相关能源股及期货价格。",
-  "cluster_id": "318ea9ee6e5b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12037350129751581074,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "622163afccfb0d36",
-  "ts": "2026-12-08T12:39:24+08:00",
-  "title": "伊朗外长称核武器禁令已不复存在",
-  "title_zh": "伊朗外长称核武器禁令已不复存在",
-  "body": "当地时间12月7日，美国知名媒体人塔克·卡尔森发布了采访伊朗外长阿拉格齐的视频。阿拉格齐在采访中说，已故伊朗最高领袖阿里·哈梅内伊曾发布过一道教令，明确禁止核武器等各类大规模杀伤性武器。然而，美国和以色列却暗杀了他。他指出，现在那道教令已经不复存在了。阿拉格齐还表示，伊朗在经历了与美以的冲突后变得更加强大，已经对装备和武器进行了调整，排除了所有的技术缺陷和薄弱环节，做好了全面防御的准备。",
-  "summary": "伊朗外长阿拉格齐称，伊朗核武器禁令已不存在，伊朗已加强防御。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvs6121056.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "中东地缘政治紧张，影响能源市场及相关投资。",
-  "cluster_id": "0736ca6313e1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 8481002092791310486,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
