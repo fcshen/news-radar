@@ -1,5 +1,29 @@
 [
  {
+  "id": "2a9e46488ec9481a",
+  "ts": "2026-12-15T02:58:31+08:00",
+  "title": "伊朗革命卫队称，今日两艘触雷油轮当时处于美国护航之下",
+  "title_zh": "",
+  "body": "伊朗革命卫队称，今日两艘触雷油轮当时处于美国护航之下。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufz4551121.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6ab1b384a6a7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1473029502910311554,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "95667e7e1fbbbcf6",
   "ts": "2026-12-15T02:56:56+08:00",
   "title": "美英会谈内容包括与伊朗制裁相关的行动",
@@ -134,17 +158,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "ba2b36da6d28",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13330587465680135961,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "c9696a049b556aa5",
@@ -555,16 +581,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d9574b09b99d",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14645820505487329762,
-  "reason": "tier=55 ent=2['苹果', 'apple'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['苹果', 'apple'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "dddecdedc2747fc5",
@@ -502744,32 +502771,6 @@
   "pushed": false,
   "sh": 3268418281949701203,
   "reason": "tier=55 ent=1['blackrock'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "53b6a95559d54356",
-  "ts": "2026-12-08T13:39:23+08:00",
-  "title": "鲸锐AI平台联合首发阿里HappyWan",
-  "title_zh": "鲸锐AI平台联合首发阿里HappyWan",
-  "body": "12月8日，阿里巴巴新一代视频生成大模型HappyWan正式发布，虎鲸文娱集团旗下AI影视制作与管理平台“鲸锐AI”联合首发上线。用户登录鲸锐AI平台，可在创作流程中直接调用该模型，与平台的制作与管理能力协同使用。",
-  "summary": "阿里巴巴发布新一代视频生成大模型HappyWan，鲸锐AI平台联合首发。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxwm6746893.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "AI技术发展可能影响相关行业公司业绩。",
-  "cluster_id": "f657e8fb126b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5928105322879697218,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
