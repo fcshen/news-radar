@@ -1,5 +1,30 @@
 [
  {
+  "id": "1f527bd8f150f89a",
+  "ts": "2026-12-15T01:09:38+08:00",
+  "title": "韩国总统李在明表示，韩国将投资芯片、人工智能数据中心和物理人工智能",
+  "title_zh": "",
+  "body": "韩国总统李在明表示，韩国将投资芯片、人工智能数据中心和物理人工智能。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufx2791147.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 29.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c717f2e585ec",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 694735795872129347,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
   "id": "1f0b34797f84aee6",
   "ts": "2026-12-15T01:08:48+08:00",
   "title": "巴拿马运河管理局局长：运河或将下调吃水限制，目前暂不考虑缩减通航量",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "28d2ac9ab020",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 957000117191809,
-  "reason": "tier=55 ent=1['巴拿马运河'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['巴拿马运河'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "20ed7146de016b82",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "40fa7b7f1fe0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7313033020787622699,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "802c7046c7861012",
@@ -70,6 +97,31 @@
   "pushed": false,
   "sh": 11551105411359834220,
   "reason": "与市场无关"
+ },
+ {
+  "id": "47170feadf801404",
+  "ts": "2026-12-15T01:06:54+08:00",
+  "title": "AI Hackers Exploit Microsoft Flaw to Breach NASA, US Government Agencies",
+  "title_zh": "AI黑客利用微软漏洞入侵NASA及美国政府机构",
+  "body": "Researchers uncovered an AI-assisted hacking campaign targeting dozens of U.S. government agencies, days after Microsoft released a patch for the vulnerability.",
+  "summary": "研究人员发现AI辅助黑客攻击数十家美国政府机构，微软发布补丁后数日。",
+  "url": "https://decrypt.co/385072/ai-hackers-exploit-microsoft-flaw-breach-nasa-government",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "05a647ae1abf",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 4846865846623970141,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "e8704375c4dcaa75",
@@ -170,6 +222,31 @@
   "engine": "primary"
  },
  {
+  "id": "5ad8f75d6fb097bd",
+  "ts": "2026-12-15T01:05:25+08:00",
+  "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
+  "title_zh": "阿玛尼筹划欧洲业务重组，为出售15%股份做准备",
+  "body": "Giorgio Armani SpA is working on a plan to restructure its European business ahead of an imminent deal to sell a 15% stake in the company, according to a person familiar with the matter.",
+  "summary": "阿玛尼计划在欧洲业务重组，为出售15%股份做准备。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/armani-works-on-european-restructuring-plan-ahead-of-stake-sale",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能影响奢侈品行业相关股票表现。",
+  "cluster_id": "149bc984338d",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 793571697327393976,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e02e2d423bd815f4",
   "ts": "2026-12-15T01:04:18+08:00",
   "title": "Perplexity CEO unveils $35B valuation, Nvidia backing in year-end business update",
@@ -192,6 +269,31 @@
   "pushed": false,
   "sh": 6162687156269092101,
   "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c386ca2430112312",
+  "ts": "2026-12-15T01:03:56+08:00",
+  "title": "Fintech giant Circle seeks Brazil license and opens local office",
+  "title_zh": "Circle寻求巴西许可并开设当地办公室",
+  "body": "",
+  "summary": "金融科技公司Circle计划在巴西申请许可证并设立办事处。",
+  "url": "https://www.channelnewsasia.com/business/fintech-giant-circle-seeks-brazil-license-and-opens-local-office-6715731",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f46642525df5",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 8560671216728315248,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502694,106 +502796,6 @@
   "pushed": false,
   "sh": 15068138269462749092,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f90aa660fe8b3178",
-  "ts": "2026-12-08T12:18:40+08:00",
-  "title": "工业和信息化部等五部门：推进数智提质改造 培育一批智能工厂 搭建行业高质量数据库",
-  "title_zh": "工业和信息化部等五部门：推进数智提质改造 培育一批智能工厂 搭建行业高质量数据库",
-  "body": "工业和信息化部等五部门印发《乳制品产业提质升级指导意见》。推进数智提质改造。引导企业综合运用大数据、人工智能、工业互联网、柔性制造等技术，敏捷响应、精准匹配市场需求。指导地方加大对智能农机、数字化加工装备、自动化冷链设施等更新改造支持力度，推进工业控制系统更新换代。拓展智能技术在牧场管理、研发设计、生产运营等环节应用，培育一批智能工厂。搭建行业高质量数据库，围绕母乳研究、乳制品配方设计、新型消费等打造专用大模型和智能应用。",
-  "summary": "工信部等五部门发布乳制品产业提质升级指导意见，推进数智化改造，培育智能工厂。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvp3071135.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "乳制品行业智能化升级可能影响相关设备供应商和软件服务商。",
-  "cluster_id": "15f10ba67298",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 456994742692782337,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "699d7dc34cb6ff1e",
-  "ts": "2026-12-08T12:18:21+08:00",
-  "title": "韩国发布公共机构招考防AI作弊指南",
-  "title_zh": "韩国发布公共机构招考防AI作弊指南",
-  "body": "近期，韩国发生多起在全国性考试中利用人工智能（AI）工具作弊事件，引发各界广泛担忧。韩国企划财政部7日发布《公共机构考试防AI作弊指南》，以加强防范公共机构招聘流程中的作弊行为。据韩联社报道，这份指南涉及招聘流程各阶段，包括考试前和考试后的相关措施，并结合了各机构的具体情况。指南在发布后立即生效。（新华社）",
-  "summary": "韩国企划财政部发布防AI作弊指南，针对公共机构招聘考试。",
-  "url": "https://news.10jqka.com.cn/20261208/c682645275.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3acecf309e1f",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 12205160576370981506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e01fbc10cd156b17",
-  "ts": "2026-12-08T12:18:21+08:00",
-  "title": "牛津经济研究院：软件需求有望支撑日本企业投资",
-  "title_zh": "牛津经济研究院：软件需求有望支撑日本企业投资",
-  "body": "金十数据12月8日讯，牛津经济研究院经济学家Norihiro Yamaguchi表示，受持续的软件需求支撑，日本投资活动可能继续保持稳健。不过，美国人工智能相关投资对日本出口的提振作用预计将逐步减弱。日本政府周二早些时候公布的国内生产总值（GDP）数据显示，7月至9月当季企业投资增幅小幅上修至1.8%；出口降幅则明显扩大，环比下降0.9%，而初值为下降0.2%。数据显示，日本整体经济的萎缩程度也超过此前初步估算。",
-  "summary": "牛津经济研究院经济学家称，软件需求支撑日本企业投资，GDP数据显示企业投资增幅上修，出口降幅扩大。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "日本出口影响或波及相关出口企业，需关注相关行业动态。",
-  "cluster_id": "759bdc11c9f1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2649438620253005440,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bf0d47d2e7c9bac5",
-  "ts": "2026-12-08T12:17:18+08:00",
-  "title": "瑞穗：实际工资温和增长有望缓冲日本消费下滑",
-  "title_zh": "瑞穗：实际工资温和增长有望缓冲日本消费下滑",
-  "body": "金十数据12月8日讯，瑞穗证券经济学家片木亮介表示，日本第三季度国内生产总值数据显示，私人消费已连续两个季度下滑，而中东冲突引发的生活成本上涨预计将继续挤压家庭预算。不过，他补充称，实际工资温和增长可能有助于避免消费出现大幅下滑。日本政府周二公布的其他数据显示，10月家庭支出同比下降1.4%，经通胀调整后的实际工资同比增长0.9%，连续第10个月实现增长。",
-  "summary": "日本第三季度GDP显示私人消费连续下滑，实际工资增长或缓解消费下降。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 33.4,
-  "level": "L0",
-  "impact": "日元汇率及日股可能受影响",
-  "cluster_id": "f991a6315027",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13182863681893333547,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
