@@ -1,5 +1,30 @@
 [
  {
+  "id": "482237a478dd2ed5",
+  "ts": "2026-12-14T09:43:07+08:00",
+  "title": "戴盟机器人再获数亿元战略融资 半年累计融资10亿元",
+  "title_zh": "戴盟机器人再获数亿元战略融资 半年累计融资10亿元",
+  "body": "近日，戴盟机器人宣布完成数亿元战略轮融资，本轮投资方包括某全球光模块公司、鲲鹏资本、湖南能源集团等头部产业资本，以及国信资本、天启资本等财务投资机构，老股东国中资本超额追投。据统计，戴盟机器人在近6个月内连续完成多轮融资，累计金额达10亿元，蚂蚁集团、中国移动、中国电信、联想创投、汇川产投、招商局资本、招银国际等产业巨头位列股东。",
+  "summary": "戴盟机器人完成数亿元战略轮融资，累计融资10亿元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaher3066784.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "机器人行业投资增加，可能影响相关产业链公司股价。",
+  "cluster_id": "f44a0e7e5e1a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5055951856677690887,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "52be35fdbedce622",
   "ts": "2026-12-14T09:41:37+08:00",
   "title": "尽管石油配额谈判陷入僵局 伊拉克称仍将留在OPEC",
@@ -409,16 +434,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "可能影响生猪养殖股及相关期货品种价格。",
   "cluster_id": "8b9d480cc56e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 932101757560836698,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -458,18 +484,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2d168432221b",
   "sources": [
    "金十数据",
    "华尔街见闻",
-   "行情异动"
+   "行情异动",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3238873302033072914,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "61caf659addfe01a",
@@ -2304,16 +2331,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "58f56da96d20",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2210074674216254061,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=2 burst=4"
  },
  {
   "id": "a95d032250b9b8a3",
@@ -9764,16 +9792,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 29.0,
+  "score": 31.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "79594451df50",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 3628108033580288193,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502778,31 +502807,5 @@
   "pushed": false,
   "sh": 17385426571172217803,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "7db8e6be0f171a31",
-  "ts": "2026-12-07T15:35:43+08:00",
-  "title": "高盛：2028年盈利担忧正在压制估值",
-  "title_zh": "高盛：2028年盈利担忧正在压制估值",
-  "body": "高盛表示，近期股价与估值倍数回落，反映市场对2028年及以后盈利前景的不确定性。由本·斯奈德牵头的策略师团队写道，当前标普500指数每股收益增长有一半来自AI投资支出，市场对2027年盈利信心较强，但2028年预期的波动区间明显扩大。报告预计，标普500每股收益增速将从2026年约30%，放缓至2027年18%、2028年11%。报告指出，前十大贡献企业在2027年标普500每股收益一致预期增长中占约70%，2028年占60%。团队认为，AI普及会带来新的盈利利好，但转型过程漫长，同时伴随新增成本与风险。尽管已有迹象显示AI投资开始产生回报，但目前一致预期中，大型云厂商盈利增速几乎没有提速。报告称，在当前利率与通胀环境下，如果股本回报率从历史高位回落至十年均值，标普500市盈率17倍是合理水平。",
-  "summary": "高盛指出，市场对2028年盈利前景担忧，预计标普500指数每股收益增速放缓。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchzfi7012040.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "市场对盈利前景担忧可能影响相关资产估值。",
-  "cluster_id": "eb168593d1f9",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15619483829085234643,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
