@@ -1,5 +1,81 @@
 [
  {
+  "id": "6cd8ccc8fcee5a47",
+  "ts": "2026-12-15T03:56:58+08:00",
+  "title": "Brazil echoes China in dismissing US overcapacity agenda at G20 as Mexico avoids clash",
+  "title_zh": "巴西在G20上呼应中国，反对美国关于产能过剩议程，墨西哥避免冲突",
+  "body": "Brazilian President Luiz Inacio Lula da Silva used a hard-hitting G20 speech in Miami on Monday to attack trade barriers, the failures of international institutions and the push against industrial overcapacity, which Washington has cited among its grounds for proposed new tariffs on China. Speaking at the summit’s first session on growth and deregulation, Lula compared the G20 to a man who loses his keys on a dark stretch of road but searches for them under a lamp post because the light is...",
+  "summary": "巴西总统在G20会议上抨击贸易壁垒和工业产能过剩问题，与美国立场相左。",
+  "url": "https://www.scmp.com/news/china/article/3378064/brazil-echoes-china-dismissing-us-overcapacity-agenda-g20-mexico-avoids-clash",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "可能影响中美贸易关系，对相关行业及投资情绪有间接影响。",
+  "cluster_id": "4cc329ae08c8",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 746915647326939399,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2811941f03d1a864",
+  "ts": "2026-12-15T03:55:43+08:00",
+  "title": "特朗普：习主席深受大家尊敬 尤其是我",
+  "title_zh": "特朗普：习主席深受大家尊敬 尤其是我",
+  "body": "当地时间12月14日上午，国家主席习近平在迈阿密出席二十国集团领导人第二十一次峰会。在G20第一阶段会议上，美国总统特朗普向与会政要介绍习近平主席，特朗普说：“接下来要跟大家介绍的是一位我的好朋友，我们今年见了好多次，我想应该是创下了纪录。我每次跟他见面都很开心，也有很好的成效。我希望先请习主席来开场，他深受大家尊敬，尤其是我。”（央视新闻）",
+  "summary": "特朗普在G20峰会上称赞习近平主席，称其为好朋友，深受尊敬。",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypx4445500.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "中美关系动态可能影响市场情绪。",
+  "cluster_id": "bbc51e512bce",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16265383599918230684,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "180256683d70418e",
+  "ts": "2026-12-15T03:53:41+08:00",
+  "title": "Canadian yields fall as traders pick up bonds after better-than-expected CPI data",
+  "title_zh": "加拿大收益率下降，交易者在预期之外的CPI数据后买入债券",
+  "body": "",
+  "summary": "加拿大交易者在CPI数据好于预期后买入债券，收益率下降。",
+  "url": "https://www.investing.com/news/stock-market-news/canadian-yields-fall-as-traders-pick-up-bonds-after-betterthanexpected-cpi-data-5085785",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能提振全球债券市场，间接影响相关ETF表现。",
+  "cluster_id": "2fee399c006a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11917089806085373005,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6fea8e825e6048e6",
   "ts": "2026-12-15T03:52:49+08:00",
   "title": "Under Armour股价跌幅扩大至11%，创2010年以来新低",
@@ -36,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "96d5d0569833",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 234821967149417401,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "288236fae07e6122",
@@ -244,6 +321,31 @@
   "pushed": false,
   "sh": 16492559634852963552,
   "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "caea2c8bfe0037e6",
+  "ts": "2026-12-15T03:39:36+08:00",
+  "title": "Principal Financial restores customer account access after cyberattack",
+  "title_zh": "Principal Financial恢复客户账户访问权限",
+  "body": "",
+  "summary": "Principal Financial在遭受网络攻击后，已恢复客户账户访问。",
+  "url": "https://www.investing.com/news/stock-market-news/principal-financial-restores-customer-account-access-after-cyberattack-5085779",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fa435c73afed",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7035225195989762121,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "53e04f344c05e027",
@@ -957,16 +1059,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "中东局势紧张可能影响能源市场。",
   "cluster_id": "36b4dcfcbbe2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2364574811103498643,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502624,107 +502727,5 @@
   "sh": 8238214128202825796,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2811910e0bbdf873",
-  "ts": "2026-12-08T14:20:00+08:00",
-  "title": "澳债收益率跌至16个月低位，市场加大2027年降息押注",
-  "title_zh": "澳债收益率跌至16个月低位，市场加大2027年降息押注",
-  "body": "金十数据12月8日讯，周二，在一项调查显示企业信心恶化、澳洲联储决定维持利率不变后，澳大利亚三年期国债收益率一度跌至4.41%，使其与澳洲联储现金利率之间的利差扩大至负44个基点，为2025年8月以来最大负值。债券上涨反映出投资者越来越确信，澳洲联储将转向降息，以遏制日益加剧的房地产市场低迷以及不断上升的失业率。数据显示，市场当前预计澳洲联储明年将两次降息，每次25个基点，首次降息在5月实施的概率约为60%。太平洋投资管理公司澳大利亚投资组合管理主管亚当·鲍表示：“国内需求疲软以及日益紧缩的金融环境，最终将促使澳洲联储在2027年下半年开始下调现金利率。降息启动时间可能会更早，且最终利率水平也可能低于当前市场的定价预期。”",
-  "summary": "澳三年期国债收益率跌至4.41%，市场预期2027年澳洲联储将降息。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 84.2,
-  "level": "L3",
-  "impact": "可能影响澳元汇率及相关资产表现。",
-  "cluster_id": "23f7cf1ac326",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": true,
-  "sh": 15208131456292030216,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=38 sev=8 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "a952a2c3c5abd2a6",
-  "ts": "2026-12-08T14:18:25+08:00",
-  "title": "天津：打造北方国际化汽车赛事高地",
-  "title_zh": "天津：打造北方国际化汽车赛事高地",
-  "body": "据天津日报消息，日前，市商务局会同市体育局、市文化和旅游局、市教委联合印发《天津市推动汽车赛事经济发展实施方案》（简称《实施方案》），明确天津将立足汽车产业基础、港口流通优势和京津冀区位禀赋，打造“为了一场赛，奔赴一座城”的京津冀汽车休闲消费目的地和北方国际化汽车赛事高地，推动赛事流量转化为消费增量，为加快建设国际消费中心城市、构建“大消费”格局注入新动能。根据《实施方案》，天津将构建全域赛事矩阵，分层布局国际高端、本土品牌、大众全民三类赛事，每年落地国际国内A、B类汽车赛事3至5场，培育1至2个全国知名自有汽车赛事品牌。",
-  "summary": "天津发布《实施方案》，旨在打造京津冀汽车赛事高地，每年举办3-5场国际国内A、B类赛事。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3022452.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "汽车相关板块可能受益于赛事经济带动",
-  "cluster_id": "350d335fb431",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10524677181925265695,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "3660201f4342ac0b",
-  "ts": "2026-12-08T14:18:09+08:00",
-  "title": "Japan Bonds Rally as Demand for Long-Dated Debt Improves",
-  "title_zh": "日本国债上涨，长期债务需求改善",
-  "body": "Japanese government bonds rallied across the curve on Tuesday, reflecting an improvement in investor appetite for long-dated debt, as an auction of 30-year debt drew strong demand.",
-  "summary": "日本30年期国债拍卖需求强劲，推动国债全债收益率下跌。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-08/japan-bonds-jgb-rally-demand-for-long-dated-debt-improves",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cae25e126257",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15515463677754801365,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1979ae1e3434486f",
-  "ts": "2026-12-08T14:17:00+08:00",
-  "title": "南非表示，美国已就《非洲增长与机会法案》资格问题发来信函",
-  "title_zh": "",
-  "body": "南非表示，美国已就《非洲增长与机会法案》资格问题发来信函。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6640515.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3743dcf115b0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4033346261421565307,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  }
 ]
