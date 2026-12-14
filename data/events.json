@@ -1,5 +1,54 @@
 [
  {
+  "id": "acb81f4d54c1b3db",
+  "ts": "2026-12-14T22:15:12+08:00",
+  "title": "巴西国家石油公司称已恢复阿尔巴科拉油田生产",
+  "title_zh": "",
+  "body": "巴西国家石油公司称已恢复阿尔巴科拉油田生产。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2b45ef390d25",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14152963713617281073,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "20540ec008f311dc",
+  "ts": "2026-12-14T22:14:09+08:00",
+  "title": "也门胡塞武装向沙特阿拉伯吉达港发出疏散警告",
+  "title_zh": "",
+  "body": "也门胡塞武装向沙特阿拉伯吉达港发出疏散警告。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9836340612e8",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13953367106242034085,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "1c55359a44535e62",
   "ts": "2026-12-14T22:14:07+08:00",
   "title": "墨西哥外交部长埃布拉德否认与美国的谈判陷入僵局",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fbd9327d4860",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3128069206687739203,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "581995ac1597e404",
@@ -185,16 +235,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "71e60b402a60",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15919060219988668734,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "fe7a1ac1621a6c0c",
@@ -294,6 +345,31 @@
   "pushed": false,
   "sh": 2909767955097321932,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cdf086f5e335ef22",
+  "ts": "2026-12-14T22:03:10+08:00",
+  "title": "Apollo's Athene reveals data breach as AI-fuelled hacks surge",
+  "title_zh": "Apollo的Athene泄露数据泄露，AI驱动黑客攻击激增",
+  "body": "",
+  "summary": "Apollo的Athene披露数据泄露事件，AI驱动黑客攻击活动增加。",
+  "url": "https://www.channelnewsasia.com/business/apollos-athene-reveals-data-breach-ai-fuelled-hacks-surge-6715366",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能引发对网络安全关注，影响相关公司股价。",
+  "cluster_id": "183828624e44",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 7593192919570150737,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502864,82 +502940,5 @@
   "pushed": false,
   "sh": 15067547832347062425,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "74007566cfba079f",
-  "ts": "2026-12-08T09:23:27+08:00",
-  "title": "中国央行逆回购操作当日实现净回笼1190亿元",
-  "title_zh": "中国央行逆回购操作当日实现净回笼1190亿元",
-  "body": "金十数据12月8日讯，中国央行今日开展1855亿元隔夜逆回购操作，因今日有3045亿元隔夜逆回购到期，当日实现净回笼1190亿元。看公开市场资金流向，到“数据库-中国央行数据”查看>>",
-  "summary": "央行今日开展1855亿元逆回购操作，3045亿元到期，净回笼1190亿元。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 100.0,
-  "level": "L2",
-  "impact": "短期资金面或受影响，需关注流动性变化。",
-  "cluster_id": "fa7475402e19",
-  "sources": [
-   "金十数据",
-   "中新网财经"
-  ],
-  "pushed": true,
-  "sh": 1233925617146138853,
-  "reason": "tier=55 ent=1['央行'] pred=3 conv=0 combo=36 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "9acba256ef90df0c",
-  "ts": "2026-12-08T09:22:14+08:00",
-  "title": "融通基金总经理商小虎离职",
-  "title_zh": "",
-  "body": "融通基金12月8日发布公告，商小虎因个人原因离任总经理，副总经理杜国彦代任总经理，首席经济学家李少君升任副总经理。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpft3143899.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "24b91169d44c",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15001554733616282156,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "b02e6377d6092c93",
-  "ts": "2026-12-08T09:21:50+08:00",
-  "title": "央行公开市场今日净回笼1,190亿元人民币",
-  "title_zh": "",
-  "body": "央行公开市场今日净回笼1,190亿元人民币。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckpft3143467.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 79.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "abec3ac99041",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 16412023214215542902,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
-  "tries": 1
  }
 ]
