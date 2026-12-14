@@ -1,5 +1,30 @@
 [
  {
+  "id": "ff3c29be952b666e",
+  "ts": "2026-12-15T04:46:28+08:00",
+  "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
+  "title_zh": "伊朗发布命令突破美海军封锁",
+  "body": "DUBAI, Dec 14 (Reuters) - Tehran has issued orders aimed at breaking a US naval blockade that tell its armed forces to strike US ships \"if they come closer then a certain distance,\" top Iranian security official Mohsen Rezaei said in an interview with state TV broadcast on Monday. Washington reimposed a naval blockade on Iran and added new aviation and land transport restrictions through subsequent sanctions after an interim agreement to end the war stalled in July.",
+  "summary": "伊朗发布命令，指示武装部队若美舰靠近至一定距离则攻击，回应美对伊海军封锁及新制裁。",
+  "url": "https://www.al-monitor.com/originals/2026/12/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "中东地缘政治紧张，影响相关能源价格及市场情绪。",
+  "cluster_id": "7cc817893bd6",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 14920302833592462034,
+  "reason": "tier=80 ent=1['iran'] pred=3 conv=0 combo=36 rel=37 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0cc33a0dee8fd802",
   "ts": "2026-12-15T04:45:04+08:00",
   "title": "特朗普：不想透露S-400系统的去向",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "07fb9034c662",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1915789768010193724,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "a6809fc913e0d4bb",
@@ -87,16 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3fe4de1dff5f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11017461028860845386,
-  "reason": "tier=55 ent=2['土耳其', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['土耳其', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "284d568e956b6aa0",
@@ -2081,18 +2109,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "58d7aa41d3cd",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13325809142165619754,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "7f88f9a9c330704c",
@@ -502685,33 +502714,6 @@
   "pushed": false,
   "sh": 3920748565093686616,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dba644605a792b37",
-  "ts": "2026-12-08T14:40:40+08:00",
-  "title": "占全球六成！我国变压器产能全球第一",
-  "title_zh": "占全球六成！我国变压器产能全球第一",
-  "body": "中国电力企业联合会最新数据显示，今年以来，依托完整的产业体系、产品解决方案和科技创新能力，中国电力装备出口结构持续优化，高端产品出海步伐加快。今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。数据显示，今年前十个月，我国变压器出口总值为642亿元，同比增长23%。今年以来，中国电力装备的出口结构不断升级，不再只靠性价比取胜，而是靠创新能力和高附加值赢得市场。中国电力企业联合会秘书长郝英杰：我国已构建起垂直整合、高效协同的变压器产业集群，产能约占全球六成，是全球第一大变压器生产国。（央视新闻）",
-  "summary": "我国变压器产能全球第一，出口总值增长23%，高端产品出海加速。",
-  "url": "https://news.10jqka.com.cn/20261208/c682649192.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "电力设备行业出口增长，可能影响相关上市公司业绩。",
-  "cluster_id": "c31cc206bf4d",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12916727205054722379,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
