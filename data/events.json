@@ -1,5 +1,54 @@
 [
  {
+  "id": "cac3979da93a7c99",
+  "ts": "2026-12-14T11:11:36+08:00",
+  "title": "马斯克：在特斯拉上即可使用你的Grok机器人",
+  "title_zh": "",
+  "body": "马斯克：在特斯拉上即可使用你的Grok机器人。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1803975.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d7c2ae953f59",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17450170222199764741,
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "635a4aa6b9de6377",
+  "ts": "2026-12-14T11:10:30+08:00",
+  "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+  "title_zh": "特朗普称美国可能对伊朗采取‘攻势’",
+  "body": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+  "summary": "特朗普表示美国可能对伊朗采取军事行动，引发对年度国防预算的争议。",
+  "url": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.5,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "9fb4272f75cc",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 2793808597082787993,
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0edddaf652ff8f36",
   "ts": "2026-12-14T11:09:15+08:00",
   "title": "大商所：2026-10-30 关于就修改液化石油气交割质量标准相关规则公开征求意见的公告",
@@ -480,16 +529,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "中东局势影响国际油价及地缘政治风险。",
   "cluster_id": "fefdbc6c9db0",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2435289231061757025,
-  "reason": "tier=55 ent=2['特朗普', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['特朗普', '内塔尼亚胡'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502761,53 +502811,5 @@
   "sh": 15634728737958762679,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "d1e5c20f06ea8aed",
-  "ts": "2026-12-07T16:29:32+08:00",
-  "title": "伊朗：其他国家正在提出想法并作出努力",
-  "title_zh": "",
-  "body": "伊朗：其他国家正在提出想法并作出努力。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4310f3392bfe",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2816520550747249944,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "291e2f226c63a236",
-  "ts": "2026-12-07T16:29:17+08:00",
-  "title": "欧洲隧道公司发行5.28亿欧元欧盟债券",
-  "title_zh": "",
-  "body": "欧洲隧道公司发行5.28亿欧元欧盟债券。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchzfi7063401.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "624293b5f4d3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7212001005042213679,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
