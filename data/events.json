@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0ad5bcde54f5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17784954373557363443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "fea6caae92ebeeb7",
@@ -392,6 +393,31 @@
   "pushed": false,
   "sh": 16681323139506931453,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "f44a12ac9d770beb",
+  "ts": "2026-12-15T06:53:11+08:00",
+  "title": "Inghams Withdraws Guidance as Woolworths Hack Hits Poultry Sales",
+  "title_zh": "Inghams Group Ltd. 预计因 Woolworths 零售商网络攻击受影响",
+  "body": "Australian poultry producer Inghams Group Ltd. is anticipating a financial hit of as much as A$20 million ($13 million) due to supply chain disruptions, after cyberattacks on supermarket operator Woolworths Group Ltd. led to empty shelves and a glut at farm gates.",
+  "summary": "Inghams 预计因 Woolworths 网络攻击导致供应链中断，损失高达 2000 万澳元。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "供应链中断或影响相关农产品价格",
+  "cluster_id": "4fed9717c887",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14024527893641362476,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "68e8bd980ac46ca3",
@@ -2474,17 +2500,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "银行股分红增加，可能吸引投资者关注。",
   "cluster_id": "f03d9b464f2d",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 133412453045670372,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502638,31 +502665,6 @@
   ],
   "pushed": false,
   "sh": 5127749108158969562,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "582565ed02dc937b",
-  "ts": "2026-12-08T15:49:24+08:00",
-  "title": "美发布罗曼空间望远镜传回的首批图像",
-  "title_zh": "美发布罗曼空间望远镜传回的首批图像",
-  "body": "美国航空航天局7日在官网发布声明说，此前发射的南希·格蕾丝·罗曼空间望远镜传回了首批图像，展现了该望远镜以高分辨率快速观测宇宙的强大能力，同时验证了未来将用于直接拍摄太阳系外行星的多项新技术。（新华社）",
-  "summary": "罗曼空间望远镜传回首批图像，展现高分辨率观测能力。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecq6123762.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bce58eb6bc2e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9486061580180538994,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
