@@ -311,16 +311,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "AI监管政策可能影响科技股表现。",
   "cluster_id": "16b1a3a11ed5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6171141444631675355,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -414,17 +415,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 38.5,
+  "score": 40.2,
   "level": "L0",
   "impact": "或提振银行板块ETF表现，期货市场关注银行股走势。",
   "cluster_id": "118f160241d7",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4626195662249414859,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=Y spread=2 burst=4",
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=Y spread=4 burst=4",
   "engine": "primary"
  },
  {
