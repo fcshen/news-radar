@@ -1,5 +1,54 @@
 [
  {
+  "id": "8faaf74710b16c54",
+  "ts": "2026-12-15T05:40:37+08:00",
+  "title": "以色列军方表示，在识别到这些地点有真主党“活动”后，实施了打击",
+  "title_zh": "",
+  "body": "以色列军方表示，在识别到这些地点有真主党“活动”后，实施了打击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevv4371914.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aa743a45cb9d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8046240464083224667,
+  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "59fe89ac7fea12ac",
+  "ts": "2026-12-15T05:39:00+08:00",
+  "title": "Boeing’s turnaround hits turbulence as an engine fix threatens cash-flow ramp",
+  "title_zh": "波音转型遇波折 新型飞机发动机问题影响现金流",
+  "body": "Fresh production delays are in stock for Boeing, this time impacting a new model of one of its most storied, and massive, airplanes.",
+  "summary": "波音新型飞机生产延迟，影响现金流",
+  "url": "https://www.marketwatch.com/story/boeings-turnaround-hits-turbulence-as-an-engine-fix-threatens-cash-flow-ramp-30984bb0?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "波音股价波动可能影响航空股及航空ETF",
+  "cluster_id": "55b4cb8a6705",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 10065898857545612333,
+  "reason": "tier=80 ent=1['boeing'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6dff9a9d711a21a6",
   "ts": "2026-12-15T05:38:44+08:00",
   "title": "以色列军方称，打击了黎巴嫩东部贝卡地区真主党使用的“地下基础设施”",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4fe37e48e4b0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8030964684852904061,
-  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "9a8137fa8cb0d26b",
@@ -427,6 +477,31 @@
   "sh": 14141214847209114796,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "template"
+ },
+ {
+  "id": "f88971566c112632",
+  "ts": "2026-12-15T05:27:46+08:00",
+  "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
+  "title_zh": "欧盟外交官Kallas将访问以色列与新政府会谈",
+  "body": "EU s chief diplomat calls first signs from new Israeli government on Gaza and occupied West Bank positive .",
+  "summary": "欧盟外交官Kallas将访问以色列，与新政府就加沙和被占领的西岸问题进行会谈。",
+  "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3bccf6fc205f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 14062322887659997369,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "cf9425873ddd2ca8",
@@ -502624,78 +502699,5 @@
   "sh": 9801416546070911393,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "6bfaf4783497e561",
-  "ts": "2026-12-08T15:11:04+08:00",
-  "title": "绥芬河片区：多项“首”字成果领跑沿边开放",
-  "title_zh": "绥芬河片区：多项“首”字成果领跑沿边开放",
-  "body": "中新网绥芬河12月8日电 (田晓慧)中国(黑龙江)自由贸易试验区绥芬河片区(以下简称“绥芬河片区”)8日对外发布消息，今年以来，绥芬河片区形成制度创新案例83项，多项成果为全国、全省“首例”，为沿边高水平开放注入强劲动能。",
-  "summary": "绥芬河片区发布制度创新案例83项，多项成果为全国首例。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744842.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能促进区域经济发展，影响相关行业公司表现。",
-  "cluster_id": "df1f94fcfef7",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 5189202689879118105,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3c6d56b1a3c3cf8a",
-  "ts": "2026-12-08T15:10:53+08:00",
-  "title": "英国文化大臣南迪：关于社交媒体禁令，我们希望各公司在五月禁令实施前对其产品进行调整",
-  "title_zh": "",
-  "body": "英国文化大臣南迪：关于社交媒体禁令，我们希望各公司在五月禁令实施前对其产品进行调整。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6690662.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "06736d39da6b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10330351636661476814,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "49135504af562da8",
-  "ts": "2026-12-08T15:10:46+08:00",
-  "title": "根据最新经纪商挂单数据，国际现货黄金持续震荡，上方关注多个多单挂单密集区",
-  "title_zh": "",
-  "body": "镑美警惕一个空单挂单密集区……点击查看最新报告",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237117",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a5bd24f5c575",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1101725445274685695,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
