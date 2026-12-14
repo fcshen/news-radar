@@ -17,11 +17,37 @@
   "impact": "可能影响当地交通和农业，需关注相关行业动态。",
   "cluster_id": "c1975e89fbf8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1646093100731952962,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "36ab8e89142ec0b8",
+  "ts": "2026-12-14T13:09:49+08:00",
+  "title": "“岚”字当选日本2026年度汉字",
+  "title_zh": "“岚”字当选日本2026年度汉字",
+  "body": "金十数据12月14日讯，位于日本京都的清水寺公布“岚”字为2026年日本年度汉字，该字的意思为“风暴\"或“猛烈”。2025和2024年的年度汉字分别为“熊”和“金”，反映的是日本全国范围内熊出没和伤人事件数量呈增长趋势，以及日本政坛的政治黑金问题。",
+  "summary": "清水寺公布‘岚’字为2026年日本年度汉字，意为‘风暴’或‘猛烈’。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "724c9c2d7331",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 327566584734117895,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -61,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "85449617fd6f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8044801816274609332,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "9d13daa4d926bea9",
@@ -110,17 +137,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "特斯拉中国业务动态可能影响相关产业链公司股价。",
   "cluster_id": "ccc03d5b3b6d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6927774614682349388,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f3e923888495cbf2",
+  "ts": "2026-12-14T13:07:24+08:00",
+  "title": "“AI教父”辛顿再发警告：大型银行可能被AI攻陷 已将个人存款分散至三家银行",
+  "title_zh": "“AI教父”辛顿再发警告：大型银行可能被AI攻陷 已将个人存款分散至三家银行",
+  "body": "【“AI教父”辛顿再发警告：大型银行可能被AI攻陷 已将个人存款分散至三家银行】据《南华早报》报道，2024年诺贝尔物理学奖得主、被誉为“AI教父”的杰弗里·辛顿（Geoffrey Hinton）近日在接受未来生命研究所采访时警告，人工智能的发展速度已经超出预期，未来可能引发大规模失业，甚至对全球金融系统造成严重冲击。",
+  "summary": "杰弗里·辛顿警告AI可能攻陷大型银行，已分散存款。",
+  "url": "https://finance.eastmoney.com/a/202612143954581330.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能引发市场对金融科技风险的关注。",
+  "cluster_id": "e55b502b3f4f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4718435720396854954,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1435,6 +1488,31 @@
   "pushed": false,
   "sh": 17172424278300431658,
   "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2899d85483ea9278",
+  "ts": "2026-12-14T12:45:19+08:00",
+  "title": "Anthropic boss says 'we don't know how' AI models work",
+  "title_zh": "Anthropic CEO称‘我们不知道AI模型如何工作’",
+  "body": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+  "summary": "Anthropic CEO表示，AI模型的工作原理更像种植植物而非设计桥梁。",
+  "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8d18f3d025e6",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 17224523269129242718,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502706,80 +502784,5 @@
   "pushed": false,
   "sh": 5940336263102683441,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "14ae4be2428b7c14",
-  "ts": "2026-12-07T17:14:33+08:00",
-  "title": "贝莱德（BlackRock）对万洲国际的多头持仓比例降至6.68%",
-  "title_zh": "贝莱德（BlackRock）对万洲国际的多头持仓比例降至6.68%",
-  "body": "据香港交易所披露，贝莱德（BlackRock）对万洲国际有限公司的多头持仓比例于2026年12月2日从7.15%降至6.68%。",
-  "summary": "贝莱德减持万洲国际多头持仓至6.68%",
-  "url": "https://news.10jqka.com.cn/20261207/c682615011.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "万洲国际股价波动可能受影响",
-  "cluster_id": "35a3f2500ac4",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4592292786561917887,
-  "reason": "tier=55 ent=2['贝莱德', 'blackrock'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=8 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c24b0fe7cb826b62",
-  "ts": "2026-12-07T17:14:29+08:00",
-  "title": "土耳其向做市商出售230亿里拉（约合30.1亿元人民币）四年期债券",
-  "title_zh": "",
-  "body": "土耳其向做市商出售230亿里拉（约合30.1亿元人民币）四年期债券。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchzem3480962.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ab5a009790d6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16564367707528854646,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "1f8642d25745ad82",
-  "ts": "2026-12-07T17:14:22+08:00",
-  "title": "纳指ETF嘉实：因二级市场溢价风险 12月8日临停后复牌",
-  "title_zh": "纳指ETF嘉实：因二级市场溢价风险 12月8日临停后复牌",
-  "body": "纳指ETF嘉实公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月7日，本基金二级市场收盘价为1.996元，收盘时基金份额参考净值为1.6873元。为保护投资者利益，本基金将于2026年12月8日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若当日二级市场交易价格溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续停牌等措施。",
-  "summary": "嘉实纳指ETF因二级市场溢价风险，12月8日停牌后复牌。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "可能引发ETF市场关注，需关注相关ETF交易动态。",
-  "cluster_id": "b39fd77a0608",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5957224238126791571,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
