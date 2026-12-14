@@ -1,5 +1,30 @@
 [
  {
+  "id": "e4787c53e5899717",
+  "ts": "2026-12-14T23:46:31+08:00",
+  "title": "UK, said to oppose UAE diplomat for top UN job, says it will push stance at G20",
+  "title_zh": "英国反对阿联酋外交官担任联合国高级职务",
+  "body": "By Elizabeth PiperMIAMI, United States, Dec 14 (Reuters) - Britain, said to have opposed a UAE diplomat as candidate to lead the United Nations, will seek support for its position over the issue during the G20 summit this week, Prime Minister Andy Burnham said on his way to the meeting.The United Kingdom is the only veto-wielding UN power that has consistently opposed the candidacy of United Arab Emirates diplomat Lana Nusseibeh because of her country's support for Sudanese paramilitaries accused of genocide, sources following the contest say.",
+  "summary": "英国反对阿联酋外交官Lana Nusseibeh担任联合国高级职务，称将在G20峰会期间推动其立场。",
+  "url": "https://www.al-monitor.com/originals/2026/12/uk-said-oppose-uae-diplomat-top-un-job-says-it-will-push-stance-g20",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "43ca469aff2d",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 407489465051208663,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "67ec84bc5097e504",
   "ts": "2026-12-14T23:43:05+08:00",
   "title": "阿莫代伊：Claude将部分临床试验工作从数月缩短至数天",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "01c208ccfb7e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16538255554993393395,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7187844fc2e88e88",
@@ -312,16 +338,67 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
+  "score": 50.0,
+  "level": "L1",
   "impact": "科技股表现可能影响相关ETF表现，通胀数据影响市场情绪。",
   "cluster_id": "a5d6a5a0c9d2",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 1396910401432833844,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ce219e566c8e88ad",
+  "ts": "2026-12-14T23:36:39+08:00",
+  "title": "Fed’s Cook not under Justice Department criminal investigation, White House aide says",
+  "title_zh": "美联储库克未受司法部刑事调查，白宫助手称",
+  "body": "",
+  "summary": "白宫助手表示，美联储官员库克未受到司法部刑事调查。",
+  "url": "https://www.investing.com/news/economy-news/feds-cook-not-under-justice-department-criminal-investigation-white-house-aide-says-5085621",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e5907ffcfc31",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9641565537067067457,
+  "reason": "tier=55 ent=1['white house'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "0f15f4a1469c2383",
+  "ts": "2026-12-14T23:36:34+08:00",
+  "title": "Anthropic and AMD among market cap stock movers on Monday",
+  "title_zh": "Anthropic和AMD周一市值变动",
+  "body": "",
+  "summary": "Anthropic和AMD周一市值变动。",
+  "url": "https://www.investing.com/news/stock-market-news/anthropic-and-amd-among-market-cap-stock-movers-on-monday-93CH-5085620",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "相关公司股价可能受影响。",
+  "cluster_id": "ffe24d1a6e4c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1533761695330424562,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502793,83 +502870,5 @@
   "sh": 12314304762970596922,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "66a644bfeee9565e",
-  "ts": "2026-12-08T10:55:09+08:00",
-  "title": "有色板块早盘大涨 有色ETF易方达（560470）+3.05%",
-  "title_zh": "有色板块早盘大涨 有色ETF易方达（560470）+3.05%",
-  "body": "【有色板块早盘大涨 有色ETF易方达（560470）+3.05%】截至2026年12月8日10时36分，有色ETF易方达（560470）上涨3.05%，报0.675元；该ETF今开0.655元、昨收0.655元，盘中最高触及0.676元、最低下探0.652元，成交额约415.4万元，盘初震荡走高后最新价逼近日内高点。",
-  "summary": "有色ETF易方达（560470）上涨3.05%，成交额约415.4万元。",
-  "url": "https://finance.eastmoney.com/a/202612083949868847.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "有色ETF上涨可能吸引资金流入相关板块。",
-  "cluster_id": "3edb091e5cab",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4337072957589905869,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "74174fa44a97f929",
-  "ts": "2026-12-08T10:55:08+08:00",
-  "title": "深证成指涨1.01%，现报10706.421点",
-  "title_zh": "",
-  "body": "上证指数涨0.35%，现报3613.047点；创业板指涨0.87%，现报2321.081点。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "59ae36529506",
-  "sources": [
-   "新浪财经7×24",
-   "行情异动",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15339895978782294559,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "d241ffbfd15d3fae",
-  "ts": "2026-12-08T10:54:55+08:00",
-  "title": "财政部拟于12月9日发行600亿元贴现国债 期限为91天",
-  "title_zh": "财政部拟于12月9日发行600亿元贴现国债 期限为91天",
-  "body": "财政部拟于12月9日发行2026年记账式贴现（七十九期）国债。本期国债为期限91天的贴现债，竞争性招标面值总额600亿元，进行甲类成员追加投标，发行价格通过竞争性招标确定，以低于票面金额的价格贴现发行。",
-  "summary": "财政部计划12月9日发行600亿元91天贴现国债。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktpr3115031.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "短期资金面或受影响",
-  "cluster_id": "30d715bb37f1",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 16509799265290958079,
-  "reason": "tier=55 ent=1['财政部'] pred=1 conv=0 combo=26 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
