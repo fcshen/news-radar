@@ -1,5 +1,54 @@
 [
  {
+  "id": "84678f495c2d85d8",
+  "ts": "2026-12-15T04:49:37+08:00",
+  "title": "特朗普：我想我会为卢特尼克放弃行政特权",
+  "title_zh": "",
+  "body": "特朗普：我想我会为卢特尼克放弃行政特权。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2f169e9f65df",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15605257752529937484,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a3c270952c800b13",
+  "ts": "2026-12-15T04:49:00+08:00",
+  "title": "周一（12月14日）纽约尾盘，欧元兑美元跌0.38%，报1.0745，逼近2025年3月5日底部1.0602、当年2月3",
+  "title_zh": "周一（12月14日）纽约尾盘，欧元兑美元跌0.38%，报1.0745，逼近2025年3月5日底部1.0602、当年2月3日底部1.0141",
+  "body": "日底部1.0141，9月份以来这一波跌势的累计幅度达到7.56%。 英镑兑美元跌0.37%，报1.0744，11月初以来累计下跌4.8%。 美元兑瑞郎涨0.43%，报0.8666，11月下旬以来累计上涨4.37%。 商品货币对中，澳元兑美元跌1%，报0.6458，逼近2025年11月21日底部0.6421，10月底以来累计下跌8.44%；纽元兑美元跌0.6%，美元兑加元涨0.29%。 瑞典克朗兑美元跌0.87%，挪威克朗兑美元跌跌1.03%，丹麦克朗兑美元跌0.42%。 波兰兹罗提兑美元跌0.35%，美元兑匈牙利福林涨0.41%。 土耳其里拉兑美元跌0.05%，南非兰特兑美元跌0.98%，墨西哥比索兑美元持平——实现V形走势，巴西雷亚尔兑美元跌0.32%，美元兑哥伦比亚比索跌0.3%。",
+  "summary": "欧元兑美元等货币对下跌，逼近历史低点。",
+  "url": "https://wallstreetcn.com/livenews/3215136",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "69bed31a8db8",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14306624294153389018,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ff3c29be952b666e",
   "ts": "2026-12-15T04:46:28+08:00",
   "title": "Iran issues orders aimed at breaking the US naval blockade, top security official says",
@@ -113,18 +162,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3fe4de1dff5f",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11017461028860845386,
-  "reason": "tier=55 ent=2['土耳其', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=2['土耳其', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "284d568e956b6aa0",
@@ -1196,6 +1246,31 @@
   ],
   "pushed": false,
   "sh": 10009674487413670106,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "aaa8acade36f0922",
+  "ts": "2026-12-15T04:12:53+08:00",
+  "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+  "title_zh": "谷歌深化AI代理，迪士尼欢迎TikTok视频",
+  "body": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+  "summary": "Investing Club每日发布Homestretch，提供交易时段末尾的操作性更新。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c4c93cee1a25",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 16745092138667574439,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
@@ -502637,83 +502712,6 @@
   "pushed": false,
   "sh": 9814842996387537740,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1ccd887b2d652ee5",
-  "ts": "2026-12-08T14:41:45+08:00",
-  "title": "群益证券(香港)：山西汾酒估值仍处于合理偏低位置，予“买进”建议",
-  "title_zh": "群益证券(香港)：山西汾酒估值仍处于合理偏低位置，予“买进”建议",
-  "body": "群益证券(香港)研报指出，山西汾酒以年轻化为引擎，以全国化为硬核，汾酒复兴进入第二阶段。在复兴第一阶段，公司基本完成全国化布局，省外市场稳步拓展，2022-2025年，省外营收年均复合增长率约为16.3%，长江以南核心市场实现显著增长。2027年，市场工作将重点围绕“三度工程”展开：1）广度工程，实现全国2800个县级行政区95%以上覆盖；2）深度工程，环山西市场、长三角、珠三角市场持续下沉，实现乡镇行政区全覆盖；3）力度工程，持续完善考核机制，从“收入考核”转向“收入、利润双考核”，并细化省级、县级具体考核机制。年轻化为引擎，打造未来消费者底座。产品端，青花30、青花25动销均表现出色，而玻汾为代表的大众价位产品仍表现扎实，反映两头大单品支撑能力出色，经营底盘稳固，在走出周期底部后有望获得更稳健的增长动力。估值仍处于合理偏低位置，予以“买进”的投资建议。",
-  "summary": "群益证券研报称山西汾酒估值合理偏低，建议买进。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3042989.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能提振山西汾酒股价，关注白酒板块动态。",
-  "cluster_id": "292675844350",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5352544281208489879,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6417d006b95e0bf8",
-  "ts": "2026-12-08T14:41:29+08:00",
-  "title": "苏垦农发：今年夏粮单产处于历史较高水平",
-  "title_zh": "苏垦农发：今年夏粮单产处于历史较高水平",
-  "body": "苏垦农发在12月8日举行的2026年第三季度业绩说明会上表示，公司耕地经营规模总体稳定，今年夏粮单产处于历史较高水平。今年三季度毛利率的改善，主要源于夏粮单产提升带动单位成本下降，叠加自产粮及良种销售占比提高带来的结构优化。",
-  "summary": "苏垦农发表示，今年夏粮单产高，毛利率改善。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3042724.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "夏粮产量影响粮食价格，可能对相关农业股及期货产生影响。",
-  "cluster_id": "db725c4670aa",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14292000546466095460,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "322edb57770d3e67",
-  "ts": "2026-12-08T14:41:19+08:00",
-  "title": "慕尼黑再保险遭网络攻击 全球对外联网系统逐步恢复",
-  "title_zh": "慕尼黑再保险遭网络攻击 全球对外联网系统逐步恢复",
-  "body": "慕尼黑再保险表示，上周发现旗下多个业务实体遭到网络攻击，促使这家德国再保险公司采取预防措施，关闭全球所有面向互联网的系统。该公司周一在一份声明中表示，除母公司外，此次系统关闭还影响了旗下原保险业务子公司ERGO和资产管理公司MEAG。慕尼黑再保险周一开始逐步恢复服务，根据各系统对业务的重要程度确定恢复顺序。部分服务仍无法使用，公司警告称，所有系统完全恢复正常运行可能需要“相当长的时间”。",
-  "summary": "慕尼黑再保险全球系统遭网络攻击，逐步恢复服务。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3042491.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响再保险公司业务及市场信心",
-  "cluster_id": "5c2cd2085faa",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3920748565093686616,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
