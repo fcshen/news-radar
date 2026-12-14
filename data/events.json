@@ -1,5 +1,30 @@
 [
  {
+  "id": "8c573feca4756841",
+  "ts": "2026-12-15T05:52:00+08:00",
+  "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+  "title_zh": "美股市场抛售临近临界点，分析师未见明显反弹迹象",
+  "body": "The latest bout of weakness in the U.S. stock market Monday pushed major indexes like the S P 500 and the Nasdaq Composite past a critical, make-or-break threshold.",
+  "summary": "美股主要指数如S&P 500和纳斯达克综合指数跌穿关键点位。",
+  "url": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "可能引发市场情绪波动，需关注相关资产表现。",
+  "cluster_id": "e930d5fdfb3a",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 2083302065267837512,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "aa3a0e33a7b1ec6e",
   "ts": "2026-12-15T05:51:26+08:00",
   "title": "12月14日，乌克兰武装部队总参谋部通报，12月11日基辅发生一起乌方认定为俄方实施的恐怖袭击，事件造成四人身亡，其中包",
@@ -790,17 +815,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 82.0,
+  "score": 84.0,
   "level": "L2",
   "impact": "可能提振航空股，关注越南相关出口企业表现。",
   "cluster_id": "64fadd9f5819",
   "sources": [
-   "Nikkei Asia"
+   "Nikkei Asia",
+   "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 3651735312081110032,
-  "reason": "tier=80 ent=1['boeing'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['boeing'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "7ac6d8c39155abed",
@@ -3427,17 +3454,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 31.0,
+  "score": 33.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "01a3ed10b2c5",
   "sources": [
    "CNBC Top",
-   "SCMP"
+   "SCMP",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 9620404599045506149,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -4091,11 +4119,12 @@
   "sources": [
    "Financial Times",
    "Investing.com",
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 125418625873890493,
-  "reason": "tier=80 ent=2['india', 'trump'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=4 burst=1",
+  "reason": "tier=80 ent=2['india', 'trump'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502673,30 +502702,5 @@
   "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=36 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "741b51c07330e2ce",
-  "ts": "2026-12-08T15:14:39+08:00",
-  "title": "日本京都通过巴士“双重票价”议案，游客票价为市民1.8倍",
-  "title_zh": "日本京都通过巴士“双重票价”议案，游客票价为市民1.8倍",
-  "body": "日本京都市议会12月8日召开全体会议，表决通过市营巴士采用“双重票价”制度的条例修正案，游客等非市民的票价定为市民的1.8倍，力争2027年度内启动。京都市公交巴士现行的成人票价为230日元（约合人民币9.6元）。新制度实施后，非市民票价将上调至360日元，市民则可享受200日元优惠票价。",
-  "summary": "京都市议会通过市营巴士双重票价制度，游客票价为市民1.8倍。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3075784.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6b58c2e26325",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16263328298358122376,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
