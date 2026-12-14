@@ -1,5 +1,78 @@
 [
  {
+  "id": "11c5a49053cf812c",
+  "ts": "2026-12-14T22:40:01+08:00",
+  "title": "美股涨幅迅速扩大，纳斯达克综合指数涨超1%",
+  "title_zh": "",
+  "body": "美股涨幅迅速扩大，纳斯达克综合指数涨超1%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8cccd3ba8321",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 766854600160990896,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "4b3df00f698d7688",
+  "ts": "2026-12-14T22:39:26+08:00",
+  "title": "意大利10月广告支出同比下降0.4%",
+  "title_zh": "",
+  "body": "意大利10月广告支出同比下降0.4%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "54613a89f126",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 854879145237488779,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a9f51f72b6a8b96e",
+  "ts": "2026-12-14T22:39:11+08:00",
+  "title": "Tom Lee says risk-asset selloff is ‘largely behind us’ as Bitmine buys another 7,578 ETH, repurchases $121M in shares",
+  "title_zh": "Tom Lee：Bitmine增持7,578 ETH，回购1.21亿美元股份，风险资产抛售“基本结束”",
+  "body": "The firm's total ether holdings now stand at approximately 6.11 million ETH, including 5.23 million ETH in staked assets.",
+  "summary": "Bitmine增持7,578 ETH，总持有量达611万ETH，回购1.21亿美元股份。",
+  "url": "https://www.theblock.co/news/business/2026-12-14-tom-lee-says-risk-asset-selloff-largely-behind-us-bitmine-buys-7578-eth-repurchases-121-million-in-shares-455142",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "加密货币市场动态可能影响相关ETF表现。",
+  "cluster_id": "1a22b629316c",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 12841093046674667765,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d596bf58881441d6",
   "ts": "2026-12-14T22:38:38+08:00",
   "title": "Syndax Pharmaceuticals股价暴跌16%后停牌",
@@ -61,16 +134,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0493894725d3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9705332032535004927,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "93a4ff0b93b17a83",
@@ -207,17 +281,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 58.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "634c02c2d088",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10441460605173842889,
-  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['沙特'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "06f1e3cec3900807",
@@ -468,6 +543,31 @@
   "engine": "primary"
  },
  {
+  "id": "957ab78f1fc48d1c",
+  "ts": "2026-12-14T22:32:19+08:00",
+  "title": "The Deepening Challenges Facing A.I. Data Center Companies",
+  "title_zh": "《纽约时报商业版》：面临挑战的“新云”AI数据中心公司",
+  "body": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
+  "summary": "“新云”AI基础设施公司面临融资担忧。",
+  "url": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e53040db535",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 10323725243485650008,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8b0f5bd5422d8b52",
   "ts": "2026-12-14T22:32:18+08:00",
   "title": "以中国之稳 应世界之变",
@@ -578,16 +678,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3cfb7bdeb87a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16946912612476674909,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=2 burst=5"
  },
  {
   "id": "3c9d21e6d97ae0b9",
@@ -502816,104 +502917,5 @@
   "sh": 1611166455694899261,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2c09ca51bfa17866",
-  "ts": "2026-12-08T10:00:44+08:00",
-  "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-  "title_zh": "原油价格下跌，过剩担忧盖过霍尔木兹海峡航运风险",
-  "body": "",
-  "summary": "原油价格持续下跌，市场对供应过剩的担忧超过了对霍尔木兹海峡航运风险的担忧。",
-  "url": "https://www.investing.com/news/commodities-news/oil-extends-decline-as-surplus-concern-outweighs-hormuz-shipping-risk-5072314",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "原油价格下跌可能影响能源相关ETF和期货价格。",
-  "cluster_id": "83a413aa7966",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 16361871016129489491,
-  "reason": "tier=55 ent=1['hormuz'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5211069251542a54",
-  "ts": "2026-12-08T10:00:27+08:00",
-  "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-  "title_zh": "五角大楼准备暂停对乌援助，若国会无预算协议，欧洲部队将撤回",
-  "body": "",
-  "summary": "五角大楼备忘录称，若国会未达成预算协议，将暂停对乌克兰的援助并撤回欧洲部队",
-  "url": "https://www.investing.com/news/economy-news/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-in-congress-memo-says-5072313",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 59.7,
-  "level": "L1",
-  "impact": "可能影响地缘政治局势，需关注相关军工和地缘政治主题ETF表现",
-  "cluster_id": "f66a98db5413",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1948567874366899138,
-  "reason": "tier=55 ent=2['congress', 'ukraine'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5f8d831759aae740",
-  "ts": "2026-12-08T10:00:08+08:00",
-  "title": "Why China plays down immediate threat from AI’s ability to crack encryption",
-  "title_zh": "中国淡化AI破解加密的即时威胁",
-  "body": "Recent AI breakthroughs capable of exposing cracks in next-generation encryption have reportedly prompted the US to consider research curbs – even as China’s researchers and state media play down the immediate risk. Concerns over artificial intelligence’s growing cryptographic capabilities intensified last week after Anthropic disclosed that its unreleased models had discovered a theoretical method to attack certain forms of post-quantum cryptography – security techniques designed to withstand...",
-  "summary": "美国考虑限制AI研究，中国淡化AI破解加密的即时风险。",
-  "url": "https://www.scmp.com/tech/tech-trends/article/3377149/why-china-plays-down-immediate-threat-ais-ability-crack-encryption",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "22de1003d2d3",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 4714548299318723338,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "669214a0a8d47fa4",
-  "ts": "2026-12-08T09:59:33+08:00",
-  "title": "港股科网股震荡走强，BOSS直聘(02076.HK)涨超4%，小米集团(01810.HK)涨超3%，腾讯控股(00700",
-  "title_zh": "",
-  "body": ".HK)涨超2%，哔哩哔哩(09626.HK)涨近2%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e0f72c9ed598",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3077805966154134006,
-  "reason": "tier=55 ent=2['腾讯', '小米'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=4 op=N spread=0 burst=5"
  }
 ]
