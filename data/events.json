@@ -1,5 +1,79 @@
 [
  {
+  "id": "9f356f8b209ea123",
+  "ts": "2026-12-14T13:20:46+08:00",
+  "title": "Japan passes 2-year food tax cut as fiscal pressures rise",
+  "title_zh": "日本通过两年食品税减免应对财政压力",
+  "body": "",
+  "summary": "日本通过法案，实施两年食品税减免以缓解财政压力。",
+  "url": "https://asia.nikkei.com/economy/japan-passes-2-year-food-tax-cut-as-fiscal-pressures-rise",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能影响食品相关行业及消费市场。",
+  "cluster_id": "187dc941cf9c",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 14147714547005005621,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2d633e4ba91f6859",
+  "ts": "2026-12-14T13:20:30+08:00",
+  "title": "蜜雪集团盘中涨近14% 蜜雪冰城加码景区市场布局",
+  "title_zh": "",
+  "body": "12月14日，蜜雪集团盘中大幅上涨近14%。消息面上，蜜雪冰城近日宣布加码景区市场布局，提出将门店开到更多景区。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4729974.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "75ea8e3029f6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17772059657095535840,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "1860301e4e39bb06",
+  "ts": "2026-12-14T13:17:31+08:00",
+  "title": "瑞银：长城汽车海外税务政策补贴已落袋 维持H股“买入”评级",
+  "title_zh": "瑞银：长城汽车海外税务政策补贴已落袋 维持H股“买入”评级",
+  "body": "【瑞银：长城汽车海外税务政策补贴已落袋 维持H股“买入”评级】12月14日，瑞银发表研报指，长城汽车（02333.HK）上周五(11日)公布已收取海外税务政策补贴42亿元，相当于该行2026年预测净利约57%，以及其H股市值约11%。该行认为，有关补贴显示俄罗斯继续为公司正面盈利贡献来源，当地制造亦有助长城汽车在该市场建立竞争优势。",
+  "summary": "长城汽车已收海外税务补贴42亿元，瑞银维持H股“买入”评级。",
+  "url": "https://finance.eastmoney.com/a/202612143954588118.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "长城汽车H股表现可能影响相关ETF及期货交易。",
+  "cluster_id": "382c689d5cf3",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 294007492451087552,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "628d784e86b8e8d4",
   "ts": "2026-12-14T13:17:30+08:00",
   "title": "微软就 Azure 存储问题发表声明：在 Azure 存储中断影响部分客户后，服务已恢复",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9fd5012ca140",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16674708247952171416,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "cc991b22db7ee63f",
@@ -62,17 +137,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "078f7a36c8b0",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14043281613688209794,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3422,16 +3498,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.0,
+  "score": 42.7,
   "level": "L0",
   "impact": "",
   "cluster_id": "0093a795b87c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4615586550747104595,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=2 burst=5"
  },
  {
   "id": "4feee5b01711beec",
@@ -502713,78 +502790,5 @@
   "pushed": false,
   "sh": 9947859134781027117,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "f0da2446130de4e9",
-  "ts": "2026-12-07T17:18:11+08:00",
-  "title": "中科环保(301175)：中科环保：关于开展外汇套期保值业务的公告",
-  "title_zh": "",
-  "body": "中科环保(301175)：中科环保：关于开展外汇套期保值业务的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-07/eb96d325-40a6-4443-962b-59eebb6b3d43.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f56221b76174",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 14648169682334350567,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "c2b43c3d060bde5d",
-  "ts": "2026-12-07T17:18:08+08:00",
-  "title": "奥飞数据(300738)：奥飞数据：关于回购股份注销完成暨股份变动公告",
-  "title_zh": "",
-  "body": "奥飞数据(300738)：奥飞数据：关于回购股份注销完成暨股份变动公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-07/844ff002-f5f9-42c7-ad7d-1a4a63fb4cbd.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 56.6,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ef6e2151a04d",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 470508991505195301,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "7279b3b503d17f3e",
-  "ts": "2026-12-07T17:17:02+08:00",
-  "title": "非农转负推动远期加息预期松动，但12月加息仍是基准",
-  "title_zh": "",
-  "body": "系统性卖盘逐步退潮，AI板块却面临收入兑现不及预期、融资成本攀升与信用利差扩大的新一轮考验。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237027",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "f7c7bff8fbf6",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 11609030894734053848,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=0 burst=3",
-  "tries": 1
  }
 ]
