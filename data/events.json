@@ -1,5 +1,102 @@
 [
  {
+  "id": "1085fd6e23a8af90",
+  "ts": "2026-12-15T02:13:40+08:00",
+  "title": "惠誉：欧洲住房市场2027年价格分化将进一步加剧",
+  "title_zh": "",
+  "body": "惠誉：欧洲住房市场2027年价格分化将进一步加剧。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fb67e03b759c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2246128190947489665,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e75d165032bf77a8",
+  "ts": "2026-12-15T02:13:34+08:00",
+  "title": "英国竞争与市场管理局网站显示，该局对Meta是否违反英国竞争法的调查仍在进行中",
+  "title_zh": "",
+  "body": "英国竞争与市场管理局网站显示，该局对Meta是否违反英国竞争法的调查仍在进行中。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2237354.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9658570ac3a9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8788424600205928646,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e7889571322125f2",
+  "ts": "2026-12-15T02:13:34+08:00",
+  "title": "印度总理莫迪：需要以人为本的增长",
+  "title_zh": "",
+  "body": "印度总理莫迪：需要以人为本的增长。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5798288ff1f6",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13984471526528070673,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f17b8b29a57a732a",
+  "ts": "2026-12-15T02:12:51+08:00",
+  "title": "今年以来9家券商拿下北交所做市业务“入场券”",
+  "title_zh": "今年以来9家券商拿下北交所做市业务“入场券”",
+  "body": "【今年以来9家券商拿下北交所做市业务“入场券”】当前，做市业务正成为券商优化收入结构、打造差异化优势的重要抓手。今年以来，已有9家券商拿到北交所做市业务“入场券”。",
+  "summary": "9家券商获得北交所做市业务资格。",
+  "url": "https://finance.eastmoney.com/a/202612143955038736.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "券商收入结构优化，可能影响相关ETF和期货产品策略。",
+  "cluster_id": "853eb1e1726c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4880932737534283357,
+  "reason": "tier=55 ent=1['北交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "03e5c712f3e87c9f",
   "ts": "2026-12-15T02:12:16+08:00",
   "title": "英国竞争与市场管理局责令Meta允许竞争对手的AI代理接入WhatsApp",
@@ -12,16 +109,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "03dd900489d8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17908506430081878278,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "2ffa59a02abf1d84",
@@ -864,6 +963,31 @@
   "pushed": false,
   "sh": 11087934507596545124,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cf84a093781eb03a",
+  "ts": "2026-12-15T01:49:29+08:00",
+  "title": "欧洲股市周一小幅下跌，矿业股连续第三个交易日走低，比利时和法国的政局变化也影响了市场走势",
+  "title_zh": "欧洲股市周一小幅下跌，矿业股连续第三个交易日走低，比利时和法国政局变化影响市场",
+  "body": "斯托克欧洲600指数收盘下跌0.2%。随着铜和贵金属价格下跌，矿业分类指数下跌2.7%。电信和房地产板块表现领先，医疗保健以及旅游和休闲板块表现落后。 比利时BEL 20指数下跌1%，此前首相Bart de Wever突然辞职，该国陷入政治危机。希腊雅典证交所综合指数大跌3.4%，随后因泛欧交易所雅典市场的数据传输服务出现技术问题，交易暂停。 法国CAC 40指数表现平淡。法国总理塞巴斯蒂安·勒科尔尼挺过四场不信任投票。在玛丽娜·勒庞领导的极右翼政党放弃推翻政府的威胁后，2027年预算案有望顺利获通过。 个股方面，彪马跌幅居前，重挫15%，此前这家运动服饰公司警告称，其北美授权合作伙伴无法履行付款义务。",
+  "summary": "欧洲股市下跌，矿业股走低，比利时首相辞职，法国预算案通过预期。",
+  "url": "https://wallstreetcn.com/livenews/3215083",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "关注欧洲股市波动对相关行业影响。",
+  "cluster_id": "1ceb75e4df10",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13491810574549179178,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502657,129 +502781,5 @@
   "pushed": false,
   "sh": 13357401568444540332,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3d1a1ecc42ce9311",
-  "ts": "2026-12-08T13:06:27+08:00",
-  "title": "AI正在加速发现加密算法中的安全漏洞，美国国家安全局却据称考虑收紧相关研究等限制性措施",
-  "title_zh": "",
-  "body": "专家认为，限制独立研究可能适得其反，让美国错失发现和修复漏洞的机会。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237092",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6658df0da089",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5551888952549893700,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f1d5efffad32e36e",
-  "ts": "2026-12-08T13:06:02+08:00",
-  "title": "海光信息午后拉升一度涨超5%",
-  "title_zh": "",
-  "body": "消息面上，海光信息本月将发布国产高端GPU深算四号，超节点性能或对标国际旗舰。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "85db7c430604",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2799903667825490485,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
- },
- {
-  "id": "5fe2bdcc4322640a",
-  "ts": "2026-12-08T13:06:00+08:00",
-  "title": "峰飞航空在中国航展发布“1+9”座载人构型eVTOL",
-  "title_zh": "峰飞航空在中国航展发布“1+9”座载人构型eVTOL",
-  "body": "【峰飞航空在中国航展发布“1+9”座载人构型eVTOL】峰飞航空12月8日在第十六届中国国际航空航天博览会（中国航展）首次发布V5000天际龙“1+9”座载人构型eVTOL（电动垂直起降航空器）。",
-  "summary": "峰飞航空在中国航展发布V5000天际龙“1+9”座载人构型eVTOL。",
-  "url": "https://finance.eastmoney.com/a/202612083949920254.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "da9be1c95c50",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13961161765487393200,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b2464971a4c3773c",
-  "ts": "2026-12-08T13:06:00+08:00",
-  "title": "“铁道2222”将于12月15日付息",
-  "title_zh": "“铁道2222”将于12月15日付息",
-  "body": "【“铁道2222”将于12月15日付息】中国国家铁路集团有限公司公告，“铁道2222”将于2026年12月15日付息。本期债券债权登记日为2026年12月14日。本期债券票面利率为3.50%，每100元面值派发利息3.50元。",
-  "summary": "铁道2222债券将于12月15日付息，票面利率3.50%，债权登记日12月14日。",
-  "url": "https://bond.eastmoney.com/a/202612083949922976.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关债券价格及市场流动性。",
-  "cluster_id": "f9f198096024",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9386598207585161323,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7d9a8a5881548919",
-  "ts": "2026-12-08T13:05:18+08:00",
-  "title": "渣打遭网路攻击后 手机银行及网银服务已大致恢复",
-  "title_zh": "渣打遭网络攻击后 手机银行及网银服务已大致恢复",
-  "body": "渣打银行表示，该行先前遭到网路攻击，导致服务长时间中断，目前正持续恢复各主要市场的网路银行服务。渣打发言人在声明中表示，服务已大致恢复，几乎所有主要市场的手机银行及网路银行服务都已恢复运作。渣打在侦测到“异常”活动后，于周末关闭手机银行及网路银行服务，以防止事态扩大。根据网站故障监测平台Downdetector周一汇整的数据，服务异常持续约45小时。数据显示，巴基斯坦、新加坡、印度、香港及肯亚均有用户通报服务中断。",
-  "summary": "渣打银行网银服务受网络攻击影响，现已基本恢复。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响渣打银行相关金融产品交易。",
-  "cluster_id": "16736f05c0b8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13257592393328243058,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
