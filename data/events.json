@@ -1,5 +1,79 @@
 [
  {
+  "id": "07139995389636fe",
+  "ts": "2026-12-14T08:42:42+08:00",
+  "title": "Top German arms maker Rheinmetall eyes Japan as export hub: CEO",
+  "title_zh": "德国顶级军火商莱茵金属CEO：视日本为出口枢纽",
+  "body": "",
+  "summary": "德国莱茵金属CEO表示考虑日本作为出口中心。",
+  "url": "https://asia.nikkei.com/editor-s-picks/interview/top-german-arms-maker-rheinmetall-eyes-japan-as-export-hub-ceo",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3e305246770d",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 13209186302381617209,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "c3c1e3f30ee12f98",
+  "ts": "2026-12-14T08:42:03+08:00",
+  "title": "特朗普谈胡塞武装袭击沙特：胡塞武装不应该对沙特采取目前的行动；我们可能不得不有所行动",
+  "title_zh": "",
+  "body": "特朗普谈胡塞武装袭击沙特：胡塞武装不应该对沙特采取目前的行动；我们可能不得不有所行动。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3214530",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "f49116417e47",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7098756207743429573,
+  "reason": "tier=55 ent=3['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "9542bcd0673fafe1",
+  "ts": "2026-12-14T08:41:57+08:00",
+  "title": "摩根大通全球外汇策略联席主管Meera Chandan等分析师预测，由于美元保持“收益率优势”，欧元将在2027年跌至1",
+  "title_zh": "摩根大通预测：欧元2027年跌至1.05美元",
+  "body": ".05美元，并估计美债利率与其他国家国债利率之间的差距将很快达到1980年代以来的最大水平。“我认为我们应该以开放的心态看待美元正处于多年牛市周期这一观点，”Chandan说。",
+  "summary": "摩根大通分析师预测美元收益率优势将持续，欧元将跌至1.05美元。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "美元走强可能影响全球资产配置，需关注汇率变动对相关资产的影响。",
+  "cluster_id": "ed9242a0fc87",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15162006858705080594,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e127798e1eff0e3f",
   "ts": "2026-12-14T08:40:36+08:00",
   "title": "普洛药业：获欧洲权威质量认可 两款特色原料药“出海”",
@@ -260,17 +334,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "可能影响相关产业链投资情绪。",
   "cluster_id": "581b1ee32f5a",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 581817989330152898,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -386,16 +461,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "南海火箭发射可能影响相关海域航运，需关注航运股动态。",
   "cluster_id": "be96dbd0bd4d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5908967001051005456,
-  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -1531,6 +1607,31 @@
   "pushed": false,
   "sh": 8464437409279036647,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "d7272db7a86eb995",
+  "ts": "2026-12-14T08:07:44+08:00",
+  "title": "Xi Holds Talks With EU Chiefs as Brussels Toughens Trade Stance",
+  "title_zh": "习近平与欧盟领导人会谈，布鲁塞尔加强贸易立场",
+  "body": "President Xi Jinping met with European Union leaders in Miami on Sunday, as Brussels steps up efforts to shield its industries from Chinese competition and reduce its reliance on the world’s second-largest economy.",
+  "summary": "习近平在迈阿密与欧盟领导人会晤，布鲁塞尔加强保护本国产业，减少对中国经济的依赖。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "欧盟贸易政策变动可能影响中欧贸易，对相关行业及出口企业产生影响。",
+  "cluster_id": "02725c3d4ff4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 16799843512144877175,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -502686,107 +502787,6 @@
   "pushed": false,
   "sh": 109641320051651859,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "99490bea233808c2",
-  "ts": "2026-12-07T14:47:55+08:00",
-  "title": "韩国央行委员金镇一：反对加息者各有顾虑",
-  "title_zh": "韩国央行委员金镇一：反对加息者各有顾虑",
-  "body": "金十数据12月7日讯，韩国央行新任理事金镇一表示，上月反对加息的两名委员各自有不同的担忧。这一表态揭示了韩国央行内部在货币紧缩问题上的分歧，尽管韩国经济在半导体行业的带动下实现扩张，但这种增长并不均衡。两名反对加息的委员中，一人质疑整体经济前景，另一人则担心，尽管宏观经济数据表现强劲，但家庭和企业仍面临脆弱性。在被问及韩国半导体行业的繁荣是否使韩国央行能够更加独立于美联储制定货币政策时，金镇一承认，芯片产业的强劲表现可能是近期两家央行政策分化的原因之一。但仍需开展更多研究，才能确定两者之间究竟存在因果关系，还是仅仅表现为相关性。他还谈及，三星电子和SK海力士的繁荣不可能永远持续下去；对比半导体行业繁荣前、繁荣期间及繁荣后的韩国货币政策，有助于判断近期韩国央行与美联储政策分化在多大程度上归因于芯片产业。",
-  "summary": "韩国央行内部在加息问题上存在分歧，两名委员反对加息，理由各异。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 98.2,
-  "level": "L3",
-  "impact": "韩国央行政策变动可能影响韩元汇率及韩国股市，进而影响相关ETF表现。",
-  "cluster_id": "bde37589f971",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 8913827224829618,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "cd24be3d96cf8d2f",
-  "ts": "2026-12-07T14:47:35+08:00",
-  "title": "1. 4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送",
-  "title_zh": "1. 4万元特斯拉TAD辅助驾驶面向中国大陆车主分批推送",
-  "body": "2. 特斯拉上海工厂500万辆整车下线，占世界市场二分之一。3. 特斯拉美国上调Model Y L价格和Cybertruck定金。4. 国产储能产品海外爆单，储能产品订单火到按小时发货。5. 奔驰与德国员工达成协议避免关闭德国工厂。6. 多地出台智能网联汽车产业新政，加速布局L3、L4级高阶自动驾驶。7. 崔东树：电动车正在成为越来越多普通百姓的绝对刚需。8. 乘联分会：10月乘用车市场销量为159.8万辆，同比下降24.0%。9. 崔东树：1-10月的中国海外市场自主品牌可统计销量481万台，同比增长71%。10. 重庆：对充电基础设施等新型能源设施给予财政资金补助。11. 泰国推出汽车置换补贴，鼓励使用生物燃料。12. 比亚迪巴西工厂员工规模突破1万人，累计下线新能源车16万辆。13. 小鹏悠游Robotaxi本月正式对公众开放，获L4级自动驾驶示范运营资质。14. 里程碑：欧盟纯电动汽车全年销量首次超过汽油车。15. 贾跃亭回应“法拉第未来被通知退市”：已按期向纳斯达克申请听证，积极推进整改。",
-  "summary": "特斯拉TAD辅助驾驶在中国大陆分批推送，价格4万元。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "特斯拉股价及产业链相关ETF可能受关注。",
-  "cluster_id": "01266da14517",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17040291377671142228,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "abab1148d54f131f",
-  "ts": "2026-12-07T14:47:23+08:00",
-  "title": "浙商证券：首予马应龙“买入”评级，治痔现金牛筑基，新成长曲线提速",
-  "title_zh": "浙商证券：首予马应龙“买入”评级，治痔现金牛筑基，新成长曲线提速",
-  "body": "浙商证券日前研报指出，马应龙中华老字号肛肠健康龙头，财务基础扎实。痔疮患病率跨40年稳定于49%-52%，患者规模约5.3亿人支撑需求，外用药为一线首选方案；终端渠道由院端向零售迁移，公司以42%的零售份额稳居第一、最为受益。公司为我国治痔药品龙头，治痔主业基本盘稳健，盈利&现金流优异。新成长曲线中卫生湿巾已进入高增放量周期，对成长贡献有望逐步增强。眼霜、眼膏等2027年也有望加速成长。看好公司受益新成长曲线进入加速兑现期，成长提速。首次覆盖，给予“买入”评级。",
-  "summary": "浙商证券给予马应龙“买入”评级，看好其治痔业务及新成长曲线。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchuwp3471834.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "马应龙股价可能受评级影响，关注相关ETF及期货产品表现。",
-  "cluster_id": "b47f038df921",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 727492574156952332,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6ee91f851d37d444",
-  "ts": "2026-12-07T14:46:31+08:00",
-  "title": "巴克莱：预计韩元持续升值，明年年底兑美元为1230",
-  "title_zh": "巴克莱：预计韩元持续升值，明年年底兑美元为1230",
-  "body": "金十数据12月7日讯，巴克莱预计，随着韩国企业将半导体出口收入所得的美元兑换成韩元，韩元升值趋势将持续。目前约为1313的美元兑韩元汇率预计将在明年底降至1230。这意味着，美元兑韩元汇率较当前水平下降6.3%（即韩元升值6.3%），较今年6月创下的1559韩元高点下降21%。",
-  "summary": "巴克莱预计韩元将持续升值，明年年底兑美元将达1230。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "韩元升值可能影响韩国出口企业，进而影响相关产业链。",
-  "cluster_id": "830c429eb4f1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8874257375988895769,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
