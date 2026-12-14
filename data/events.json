@@ -1,5 +1,55 @@
 [
  {
+  "id": "4b9f3e80eb922f77",
+  "ts": "2026-12-15T03:42:00+08:00",
+  "title": "美国中央司令部：在伊朗封锁行动中，170艘商船被改道",
+  "title_zh": "",
+  "body": "美国中央司令部：在伊朗封锁行动中，170艘商船被改道。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecyqa7590331.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "61f4523f49aa",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13663032433014992523,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "b76d771baa31eafa",
+  "ts": "2026-12-15T03:41:45+08:00",
+  "title": "美国中央司令部：最近几个月，超过4500艘商船在美国军方的保护下通过霍尔木兹海峡",
+  "title_zh": "",
+  "body": "美国中央司令部：最近几个月，超过4500艘商船在美国军方的保护下通过霍尔木兹海峡。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "74ff0c09bab8",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16492559634852963552,
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "53e04f344c05e027",
   "ts": "2026-12-15T03:39:35+08:00",
   "title": "在迈阿密特朗普国家多拉尔度假村报道G20峰会的记者，在场地内的\"媒体咖啡厅\"用餐和饮品需自费",
@@ -37,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "22ce2759ecdc",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15235994608935953335,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "196fe1f1bfa80907",
@@ -502681,56 +502732,6 @@
   "pushed": false,
   "sh": 3176487679003233954,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "eb8301112463cc00",
-  "ts": "2026-12-08T14:13:02+08:00",
-  "title": "波斯湾航线安全风险令传统船东趋于谨慎，部分影子船队油轮因此获得承运正常中东原油的机会",
-  "title_zh": "",
-  "body": "与此同时，老旧船舶安全隐患与遇袭风险，也给这场运力转移埋下隐忧。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237096",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8cc14318254a",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12502670525958051380,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "201ed85ab95e6977",
-  "ts": "2026-12-08T14:12:57+08:00",
-  "title": "TrendForce：AI运算架构走向多元化，硅光子与CPO /NPO架构加速光互连进展",
-  "title_zh": "TrendForce：AI运算架构走向多元化，硅光子与CPO /NPO架构加速光互连进展",
-  "body": "TrendForce集邦咨询针对2027年科技产业发展，整理十大重点趋势。其中提到，随着AI集群规模扩大，GPU间数据交换需求攀升，传统铜互连面临传输距离、带宽密度与功耗限制。硅光子搭配CPO/NPO光引擎，可缩短高速电信号路径、降低传输损耗与能耗，预期2027年加速导入Scale-out交换机，支持跨机柜连接。高端AI训练模型需单一运算域涵盖更多加速器，Scale-up网络亦面临带宽、延迟与布线挑战，促使厂商加速开发光互连。因Scale-up对低延迟、可靠度与封装整合要求更高，初期将依传输距离采铜光混合，随着光引擎、外部激光与光耦合技术成熟，逐步扩大光互连应用。与CPU端RDIMM的协同运用，通过数据配置与调度，兼顾高速运算与大容量存储器需求。NAND方面，频繁读取的Token与长文本Context存储需求快速成长，提升SCM SSD与Nearline QLC SSD的重要性。在DRAM供应短缺与成本高涨下，数据中心将重新配置HBM、DRAM与NAND的分层架构，依存取频率与延迟需求分配资源，在推理效能与整体拥有成本（TCO）间取得平衡。",
-  "summary": "TrendForce预测2027年AI运算架构多元化，硅光子与CPO/NPO架构加速光互连技术发展。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvs6176140.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "光互连技术发展可能影响相关设备制造商股价。",
-  "cluster_id": "b125a0fdb9b6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5548380251967448592,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
