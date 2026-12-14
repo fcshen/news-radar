@@ -1,5 +1,30 @@
 [
  {
+  "id": "324c84105935cd5f",
+  "ts": "2026-12-15T03:46:31+08:00",
+  "title": "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace",
+  "title_zh": "梵蒂冈高级官员与伊朗总统通话，呼吁和平对话",
+  "body": "By Joshua McElweeVATICAN CITY, Dec 14 (Reuters) - A top Vatican official expressed Pope Leo's concern about the situation in the Middle East to Iranian President Masoud Pezeshkian on Monday, the Vatican said, in an unusual direct phone contact between senior Vatican and Iranian officials.Cardinal Pietro Parolin, the Vatican's Secretary of State, reiterated the Vatican's position that only dialogue can lead to a lasting peace in the region, the Vatican said in a statement.",
+  "summary": "梵蒂冈高级官员与伊朗总统通话，强调对话是中东地区持久和平的唯一途径。",
+  "url": "https://www.al-monitor.com/originals/2026/12/top-vatican-cardinal-holds-call-iranian-president-urges-dialogue-peace",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9170c5420056",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 2329559385673631849,
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "009e0a9cbb162fbc",
   "ts": "2026-12-15T03:44:44+08:00",
   "title": "市场资讯：百事公司CEO的妻子列席会议，令员工感到不安",
@@ -1104,17 +1129,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 92.0,
+  "score": 94.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "70ecad06ecca",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "中东观察AlMonitor"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9179940226589054327,
-  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "f2793b7a4f6c3b84",
@@ -502705,31 +502732,6 @@
   "pushed": false,
   "sh": 9268721465079163457,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "09656221341fd6af",
-  "ts": "2026-12-08T14:15:11+08:00",
-  "title": "Elanco Animal Health stock rating upgraded by Morgan Stanley on pipeline strength",
-  "title_zh": "Elanco动物健康股票评级上调：摩根士丹利看好产品管线",
-  "body": "",
-  "summary": "摩根士丹利上调Elanco动物健康股票评级，认为其产品管线强劲。",
-  "url": "https://www.investing.com/news/analyst-ratings/elanco-animal-health-stock-rating-upgraded-by-morgan-stanley-on-pipeline-strength-93CH-5072570",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "可能提振相关生物制药ETF表现。",
-  "cluster_id": "569aec24e79a",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6703124947864535753,
-  "reason": "tier=55 ent=1['morgan stanley'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
