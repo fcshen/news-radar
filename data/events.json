@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "798a6dd6b5ee99f6",
+  "ts": "2026-12-15T02:44:48+08:00",
+  "title": "EU imposes new sanctions on Iran citing supermarket hacks",
+  "title_zh": "欧盟以超市黑客行为为由对伊朗实施新制裁",
+  "body": "Brussels sanctions IRGC s offensive cyber unit Shahid Kaveh for attacks that sparked fires and wasted food.",
+  "summary": "欧盟对伊朗伊斯兰革命卫队网络部队Shahid Kaveh实施制裁，因其网络攻击引发火灾和食物浪费。",
+  "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "292ee9d1c905",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6930886294761150735,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7bd9ab73078ad9fb",
   "ts": "2026-12-15T02:43:35+08:00",
   "title": "墨西哥11月同店零售额同比增长0.2%",
@@ -511,16 +536,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "da0ef04009ad",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 10562111473323688374,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7416,17 +7442,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.0,
+  "score": 49.0,
   "level": "L0",
   "impact": "AI 领域投资情绪可能升温。",
   "cluster_id": "f2664b22fb3a",
   "sources": [
    "MarketWatch",
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 136665613598155858,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502742,31 +502769,5 @@
   "pushed": false,
   "sh": 6227892910830980611,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "12eb6fb2fad1cc46",
-  "ts": "2026-12-08T13:34:08+08:00",
-  "title": "山东：聚焦量子科技、具身智能、脑机接口等产业方向 每年培育8个左右省级未来产业加速园",
-  "title_zh": "山东：聚焦量子科技等产业方向 每年培育8个左右省级未来产业加速园",
-  "body": "据山东发布，近日，山东省人民政府办公厅印发《关于支持先进制造业高质量发展的若干措施》。《若干措施》提到，在未来产业方面，山东将聚焦量子科技、生物制造、深海极地、元宇宙、具身智能、脑机接口、氢能等产业方向，通过省自然基金项目予以稳定支持。每年培育8个左右省级未来产业加速园，按规定给予每个最高400万元支持。",
-  "summary": "山东省将聚焦量子科技等产业，每年培育8个省级未来产业加速园，最高支持400万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkckxvp3124808.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能推动相关产业链发展，影响相关概念股表现",
-  "cluster_id": "03dc2ee71a6c",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7023317050689179623,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
