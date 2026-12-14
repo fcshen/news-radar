@@ -1,5 +1,80 @@
 [
  {
+  "id": "70d5cfb190467235",
+  "ts": "2026-12-15T07:25:16+08:00",
+  "title": "武汉市教育局：全市停课一天",
+  "title_zh": "武汉市教育局：全市停课一天",
+  "body": "12月15日，武汉市教育局紧急通知：因雨雪较大，15日（今天）全市幼儿园、小学、初中停课一天。全体教职员工正常上班，家中无人照看的学生在确保交通安全的前提下可送学校托管。三至九年级启动线上教学预案。居家学生请特别关注用电、用气安全。后续，将根据天气情况及时调整教育教学安排。",
+  "summary": "武汉市因雨雪天气，全市幼儿园、小学、初中停课一天，三至九年级启动线上教学。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响学生家长出行，间接影响部分相关行业。",
+  "cluster_id": "01f32ab338ad",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11518770499379456120,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "3c2a408d5237c0da",
+  "ts": "2026-12-15T07:24:47+08:00",
+  "title": "中际旭创：相关网络传闻均不属实，公司已采取法律措施",
+  "title_zh": "中际旭创：相关网络传闻均不属实，公司已采取法律措施",
+  "body": "中际旭创：经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。此类信息不仅严重损害公司及管理层个人声誉，也扰乱了正常的市场信息传播秩序。",
+  "summary": "中际旭创否认网络传闻，称信息不实，已采取法律措施。",
+  "url": "https://wallstreetcn.com/livenews/3215191",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能影响公司股价及投资者情绪。",
+  "cluster_id": "bd23a7682e6f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 8651951464186300190,
+  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "edefd6a1167c1229",
+  "ts": "2026-12-15T07:23:24+08:00",
+  "title": "中际旭创辟谣并向公安机关报案",
+  "title_zh": "中际旭创辟谣并向公安机关报案",
+  "body": "金十数据12月15日讯，中际旭创15日凌晨发布声明称，公司关注到，2026年12月14日晚间，部分网络平台出现涉及公司管理层的不实信息，相关内容被传播扩散，引发市场关注。经核实，网络传播的涉及公司管理层的相关信息均无事实依据，系恶意编造的不实信息。针对上述恶意编造、传播不实信息的行为，公司已向公安机关报案，并对相关信息及传播线索进行了证据留存与保全。公司将持续跟进相关事项，并依据法律法规追究相关主体的法律责任，坚决维护公司及全体股东的合法权益。",
+  "summary": "中际旭创否认管理层不实信息，已报案。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "可能影响公司股价及市场信心。",
+  "cluster_id": "0a89ee29723c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16002240367934156302,
+  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "aec9d4af7d030278",
   "ts": "2026-12-15T07:22:18+08:00",
   "title": "巴菲特遗嘱惠及20多名员工 助理和CFO各得300万和200万美元",
@@ -48,6 +123,31 @@
   "pushed": false,
   "sh": 2414530341718233756,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=4"
+ },
+ {
+  "id": "f59b74d174c48307",
+  "ts": "2026-12-15T07:19:24+08:00",
+  "title": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%",
+  "title_zh": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%",
+  "body": "【甲骨文2027财年第二季度总营收221亿美元，同比增长38%】当地时间12月1日，甲骨文公布2027财年第二季度财报，营收与利润均实现强劲增长。公司第二季度总营收同比增长38%，达到221亿美元；云业务营收同比增长80%，达到143亿美元。其中，云基础设施营收增长146%，达100亿美元；云应用营收增长10%，达43亿美元。",
+  "summary": "甲骨文2027财年第二季度总营收221亿美元，同比增长38%，云业务营收增长显著。",
+  "url": "https://finance.eastmoney.com/a/202612153955101157.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "科技股可能受此消息提振。",
+  "cluster_id": "417603cde077",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11980610627782861891,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "c0dc617ff23c6e8a",
@@ -728,6 +828,31 @@
   "engine": "primary"
  },
  {
+  "id": "4bb3b7cdc5a9bba9",
+  "ts": "2026-12-15T07:07:51+08:00",
+  "title": "贾跃亭All in具身机器人！2027年出货或翻倍 多股业绩倍增可期(名单)",
+  "title_zh": "贾跃亭All in具身机器人！2027年出货或翻倍 多股业绩倍增可期(名单)",
+  "body": "【贾跃亭All in具身机器人！2027年出货或翻倍 多股业绩倍增可期(名单)】贾跃亭宣布FF不再造车、全面转向具身机器人，人形机器人赛道再添变量。机构预计，2027年全球人形机器人出货量有望翻倍至20万台。",
+  "summary": "贾跃亭宣布FF转向具身机器人，预计2027年全球人形机器人出货量翻倍。",
+  "url": "https://finance.eastmoney.com/a/202612153955093640.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "机器人概念股可能受益",
+  "cluster_id": "383adfd79f3a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8584445194295987840,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "84c75ad1b1a4ac11",
   "ts": "2026-12-15T07:07:35+08:00",
   "title": "Florida joins states investigating Meta's Muse AI agent over privacy concerns",
@@ -776,6 +901,31 @@
   "pushed": false,
   "sh": 13286848233802205361,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "2679995affe1a002",
+  "ts": "2026-12-15T07:05:51+08:00",
+  "title": "UK PM warns world ‘possibly weeks away’ from dangerous AI incident",
+  "title_zh": "英国首相警告：全球可能几周内发生危险AI事件",
+  "body": "Andy Burnham met with tech leaders ahead of G20 summit in Miami",
+  "summary": "英国首相与科技领袖会面，G20峰会前警告全球可能几周内发生危险AI事件。",
+  "url": "https://www.ft.com/content/7d55e808-1d68-4d2e-85e1-c3288b8e4f08?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "87b65abec363",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 7710602747706753148,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -1165,17 +1315,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 34.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能引发投资者对公司管理层信任度评估。",
   "cluster_id": "04a65ac4afbc",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8824074788503202456,
-  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -4842,16 +4994,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 43.4,
+  "score": 45.0,
   "level": "L0",
   "impact": "土耳其军事采购或影响军工企业股价。",
   "cluster_id": "1bc12184c670",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 10084917509282236701,
-  "reason": "tier=80 ent=2['turkey', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=80 ent=2['turkey', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502525,155 +502678,5 @@
   "sh": 1218662943183899142,
   "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "b78aded77483ef50",
-  "ts": "2026-12-08T15:57:32+08:00",
-  "title": "澜起科技发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x",
-  "title_zh": "澜起科技发布投资者关系活动记录表公告，公司旗下的DDR5第五子代RCD芯片、第二子代MRCD/MDD芯片、PCIe6.x/CXL 3.x Retimer芯片及CXL 3.2 MXC芯片均已在第六代AMD EPYC CPU（Venice）上完成了互操作性测试与验证。",
-  "body": "/CXL 3.x Retimer芯片及CXL 3.2 MXC芯片均已在第六代AMD EPYC CPU（Venice）上完成了互操作性测试与验证。这标志着公司的高速互连芯片解决方案已与AMD最新一代服务器处理器实现深度协同，可为数据中心客户提供经过充分验证的高性能、高可靠性产品组合。",
-  "summary": "澜起科技芯片产品通过AMD EPYC CPU互操作性测试。",
-  "url": "https://wallstreetcn.com/livenews/3212021",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "芯片行业相关ETF或个股可能受益。",
-  "cluster_id": "77be7655d7e4",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3083242953132761298,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "06101d94fd8b4387",
-  "ts": "2026-12-08T15:57:23+08:00",
-  "title": "沃尔玛投资的PhonePe据悉计划本月更新IPO申报材料",
-  "title_zh": "沃尔玛投资的PhonePe计划本月更新IPO申报材料",
-  "body": "沃尔玛参股的PhonePe有限公司准备最早于本月更新首次公开发行申报文件，重启募资约10亿美元的上市计划。该公司打算在招股草案中补充最新财务报表，并于1月第一周启动投资者路演，目标在2月正式挂牌。本次IPO拟发售5070万股，全部为老股转让、不发行新股，将成为印度2027年日渐丰富的IPO储备项目之一。",
-  "summary": "PhonePe计划本月更新IPO申报材料，重启募资约10亿美元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecs2907573.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "印度金融科技板块动态，可能影响相关ETF表现。",
-  "cluster_id": "040dea55f959",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12672444505609810739,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fabc6787f667fa19",
-  "ts": "2026-12-08T15:57:03+08:00",
-  "title": "宁夏未来五年交通“补网强链”清单明晰",
-  "title_zh": "宁夏未来五年交通“补网强链”清单明晰",
-  "body": "在12月8日召开的“十五五”建设美丽新宁夏系列主题新闻发布会上，相关部门披露了未来五年宁夏综合交通项目清单。与“十四五”侧重成网不同，“十五五”项目更突出“联网补网强链”和“扩容提质”，铁路扩能、高速公路扩容成为两大主战场。",
-  "summary": "宁夏发布未来五年交通项目清单，强调铁路扩能和高速公路扩容。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6738154.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响区域交通建设相关行业投资。",
-  "cluster_id": "3b9949d7f0df",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4648792647709820129,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "82a2274bc33ff162",
-  "ts": "2026-12-08T15:56:50+08:00",
-  "title": "SK海力士再度回应：无意出售重庆封装厂股权",
-  "title_zh": "SK海力士再度回应：无意出售重庆封装厂股权",
-  "body": "SK海力士12月8日公告，再次回应“拟出售重庆封装厂部分股权，交易估值约4万亿韩元”相关报道称，公司正探索各种旨在增强封装业务竞争力的举措，但并无计划出售重庆封装厂股权。SK海力士此前曾于今年8月和9月先后公告称，正研究多种加强封装业务竞争力的方案，但尚未确定任何具体事项。",
-  "summary": "SK海力士否认出售重庆封装厂股权计划。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6738000.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "半导体设备与材料板块或受影响。",
-  "cluster_id": "9ba644c80067",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3000992481525971046,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d53c3d73a811edc7",
-  "ts": "2026-12-08T15:56:38+08:00",
-  "title": "格科微：聘任张辰为公司董事会秘书",
-  "title_zh": "格科微：聘任张辰为公司董事会秘书",
-  "body": "格科微公告称，公司第三届董事会第一次会议审议通过议案，同意聘任张辰女士担任公司董事会秘书，任期自该次会议审议通过之日起至第三届董事会届满之日止。张辰已取得上海证券交易所科创板董事会秘书资格证书，任职资格符合相关监管规定，不存在不得担任上市公司高级管理人员的情形，未兼任总经理、分管经营业务的副总经理及财务负责人。",
-  "summary": "格科微董事会通过聘任张辰女士为公司董事会秘书。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecq6129857.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 12.7,
-  "level": "L0",
-  "impact": "公司管理层变动，可能影响投资者对公司未来发展的信心。",
-  "cluster_id": "2018c006ce9b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5287481076720097836,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b1f8b7d33d7ccfde",
-  "ts": "2026-12-08T15:56:36+08:00",
-  "title": "Duerr shares fall premarket after margin forecast cut on BBS Automation costs",
-  "title_zh": "杜尔公司因BBS Automation成本导致利润率预期下调，盘前股价下跌",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/earnings/duerr-shares-fall-premarket-after-margin-forecast-cut-on-bbs-automation-costs-5072725",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0a38df5ee78e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 17447615747568577037,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
