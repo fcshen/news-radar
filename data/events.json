@@ -171,6 +171,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "cf2cfd36c0f16157",
+  "ts": "2026-12-15T01:15:23+08:00",
+  "title": "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
+  "title_zh": "加拿大银行可能上调中性利率预估，CIBC称",
+  "body": "Economists at one of the country’s largest lenders said the Bank of Canada will likely raise its estimate of the neutral rate of interest — the level that neither stimulates nor restricts economic growth.",
+  "summary": "加拿大银行可能上调中性利率预估。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/boc-likely-to-raise-neutral-rate-estimate-in-april-cibc-says",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "可能影响加拿大货币政策和利率预期。",
+  "cluster_id": "078281a8042a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 407118414074882534,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ab90b7e5b801def1",
   "ts": "2026-12-15T01:12:13+08:00",
   "title": "美国贸易代表办公室称，世贸组织成员未能履行透明度义务",
@@ -3748,17 +3773,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 70.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "中东地区油轮事故可能影响全球原油供应。",
   "cluster_id": "fa0fcb6f34e4",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 11944065023608568044,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502758,32 +502785,6 @@
   "pushed": false,
   "sh": 5531300018961358958,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d387acf7b4ce4cc2",
-  "ts": "2026-12-08T12:25:07+08:00",
-  "title": "巴西一摩天轮倒塌 13人受伤",
-  "title_zh": "巴西一摩天轮倒塌 13人受伤",
-  "body": "当地时间12月6日晚，巴西阿拉戈斯州一处游乐园内的摩天轮在运行期间突然倒塌，当地警方和消防部门随后前往现场展开救援。警方通报称，事故造成13人受伤，目前仍有7人住院治疗。事故原因正在调查中。(CCTV国际时讯)",
-  "summary": "巴西阿拉戈斯州游乐园摩天轮倒塌，13人受伤，7人住院。",
-  "url": "https://news.10jqka.com.cn/20261208/c682645571.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9bc3f38bfdc3",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9493130698115857820,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
