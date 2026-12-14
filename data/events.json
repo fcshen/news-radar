@@ -1,5 +1,30 @@
 [
  {
+  "id": "2f49309d1277ca31",
+  "ts": "2026-12-14T09:17:48+08:00",
+  "title": "上一交易日ETF两市融资融券余额1275.25亿元",
+  "title_zh": "上一交易日ETF两市融资融券余额1275.25亿元",
+  "body": "截至12月11日，ETF两市融资融券余额1275.25亿元，分类型来看，股票型ETF两融余额786.94亿元，债券型ETF两融余额67.55亿元，商品型ETF两融余额104.42亿元，QDII型ETF两融余额316.33亿元。其中，两融余额最高的非货币型ETF分别是恒生科技ETF（513180）、创业板ETF（159915）、黄金ETF（518880），两融余额分别为77.29亿元、58.49亿元、51.72亿元。",
+  "summary": "12月11日，ETF两市融资融券余额1275.25亿元，股票型ETF占比最高。",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahen4025200.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "ETF两融余额变化可能反映市场情绪。",
+  "cluster_id": "92ebaaf9c685",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11974130393578647094,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "aa21674722d39467",
   "ts": "2026-12-14T09:16:39+08:00",
   "title": "A股复牌提示：1股今日复牌",
@@ -22,6 +47,32 @@
   "pushed": false,
   "sh": 637894014067139474,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f66caf92d12eb322",
+  "ts": "2026-12-14T09:16:21+08:00",
+  "title": "1. 财政部：明年要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
+  "title_zh": "1. 财政部：明年要实施更加积极有效的财政政策，更加注重惠民生、促消费、增后劲",
+  "body": "2. 沪深北交易所：住宅房地产开发企业可以发行公司债券募集资金用于偿还存量债券。3. 消息称OpenAI计划明年年初启动IPO。4. 华为今年营收有望首次突破万亿元，昇腾发货量已超百万。5. 沪深300及中证A500等指数调仓正式生效。6. 深市四大指数今日调样，多只科技股获纳入。7. 纳指科技ETF景顺溢价逼近38%，14日停牌至10:30。8. 纳指ETF易方达溢价超19%，14日停牌至10:30。9. 纳指ETF广发溢价达16.54%，14日停牌至10:30。10. 纳指ETF汇添富溢价超15%，14日停牌至10:30。11. 纳斯达克100ETF大成溢价超13%，14日停牌至10:30。12. 标普500ETF国泰溢价近11%，14日停牌至10:30。",
+  "summary": "财政部明年将实施积极财政政策，强调民生、消费和增长。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "可能提振市场信心，关注政策对消费和投资的影响。",
+  "cluster_id": "55bc521e7c1b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 17120461872022894009,
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "3091f8a761a74980",
@@ -114,16 +165,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5e1d13c6a292",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13207727120887874031,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "b96d9db8cfce1964",
@@ -236,16 +288,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1f5391d0aed0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18153134335624782791,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502754,54 +502807,5 @@
   "sh": 11907905548318857563,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "980c2738f0159016",
-  "ts": "2026-12-07T15:20:08+08:00",
-  "title": "非洲资管巨头看好新兴市场基础设施迎来跨时代机遇",
-  "title_zh": "非洲资管巨头Ninety One看好新兴市场基础设施机遇",
-  "body": "总部起源于南非、全球管理规模 2300 亿美元的资管机构 Ninety One 首席执行官表示，随着多个国家推进经济重建与现代化改造，新兴市场基础设施领域迎来历史性投资窗口。首席执行官亨德里克·杜·托伊特在阿布扎比金融周期间接受彭博电视采访时称：“我们看到一个跨时代机遇，而且这一机遇并不取决于 AI 行情好坏，机会来自新兴市场基础设施重建，或是为基建项目再融资。”",
-  "summary": "Ninety One首席执行官认为新兴市场基础设施领域迎来历史性投资窗口。",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchuwp3504598.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "新兴市场基建投资可能影响相关行业ETF表现。",
-  "cluster_id": "53c89842d576",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3722832230185545136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e22da905be6b8278",
-  "ts": "2026-12-07T15:19:06+08:00",
-  "title": "2026中国经济新数据",
-  "title_zh": "",
-  "body": "习近平总书记指出，“中国经济保持向新向优向好发展态势，展现出强大韧性和活力。”",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744139.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7a4cc2fa75ed",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 5877069672068940175,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
