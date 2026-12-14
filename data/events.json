@@ -1,5 +1,102 @@
 [
  {
+  "id": "bc41754118a20308",
+  "ts": "2026-12-15T00:24:51+08:00",
+  "title": "特朗普谈俄罗斯：刚刚和总统通了电话",
+  "title_zh": "",
+  "body": "特朗普谈俄罗斯：刚刚和总统通了电话。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecpxz2902047.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3bd6a9d41a97",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 204900307202989644,
+  "reason": "tier=55 ent=2['俄罗斯', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "36712b529c61075e",
+  "ts": "2026-12-15T00:24:47+08:00",
+  "title": "LME伦铜日内跌超2.00%，现报11680.500美元/吨",
+  "title_zh": "",
+  "body": "LME伦铜日内跌超2.00%，现报11680.500美元/吨。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1547201611b8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1793386578719861603,
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "59fa64a59511acb4",
+  "ts": "2026-12-15T00:24:33+08:00",
+  "title": "东南水务推迟原计划的5年期英镑债券发行",
+  "title_zh": "",
+  "body": "东南水务推迟原计划的5年期英镑债券发行。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecpyf2315032.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9525fd485600",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 36798667369623886,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "25698e2244786127",
+  "ts": "2026-12-15T00:24:01+08:00",
+  "title": "美国总统特朗普：伊朗永远不会获得核武器",
+  "title_zh": "",
+  "body": "美国总统特朗普：伊朗永远不会获得核武器。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1bd4e5e935e7",
+  "sources": [
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1152574775552585134,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "e593baff2b27fb4e",
   "ts": "2026-12-15T00:23:47+08:00",
   "title": "A Sense of Unease in the Financial System",
@@ -86,18 +183,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "499d56b2b279",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1351563943432578475,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "ff7b69562c7cc307",
@@ -142,11 +240,12 @@
   "impact": "",
   "cluster_id": "063297c36735",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11687767751175847947,
-  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "a83802a99a34d828",
@@ -219,6 +318,31 @@
   ],
   "pushed": false,
   "sh": 8583032468182271298,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5c76f7fe2113d691",
+  "ts": "2026-12-15T00:14:58+08:00",
+  "title": "Oruka Therapeutics stock rating reiterated Buy by TD Cowen on strong trial data",
+  "title_zh": "Oruka Therapeutics 股票评级维持买入 - TD Cowen 强调试验数据",
+  "body": "",
+  "summary": "TD Cowen 对 Oruka Therapeutics 股票评级维持买入，基于强劲的试验数据。",
+  "url": "https://www.investing.com/news/analyst-ratings/oruka-therapeutics-stock-rating-reiterated-buy-by-td-cowen-on-strong-trial-data-93CH-5085643",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "医药ETF可能受影响，关注相关个股动态。",
+  "cluster_id": "2f53ba44f67f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14733269035277861598,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -320,6 +444,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "07ef3ba917bb7fc5",
+  "ts": "2026-12-15T00:13:08+08:00",
+  "title": "India, US likely to sign trade deal on Monday afternoon, ANI reports",
+  "title_zh": "印度、美国可能于周一下午签署贸易协议，ANI报道",
+  "body": "",
+  "summary": "ANI报道，印度和美国可能在周一下午签署贸易协议。",
+  "url": "https://www.investing.com/news/stock-market-news/india-us-likely-to-sign-trade-deal-on-monday-afternoon-ani-reports-5085641",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b5cef87d201a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 81506872698211454,
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "446ae8058241c70f",
   "ts": "2026-12-15T00:12:55+08:00",
   "title": "苹果可能在2027年停止生产配备Mini-LED屏幕的MacBook Pro机型",
@@ -344,6 +493,31 @@
   "pushed": false,
   "sh": 10209362608773413786,
   "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "2fe3679216619dd0",
+  "ts": "2026-12-15T00:12:39+08:00",
+  "title": "J&J names CFO Joe Wolk as vice chairman, medtech chief retires",
+  "title_zh": "强生任命CFO Joe Wolk为副主席，医疗设备部门负责人退休",
+  "body": "",
+  "summary": "强生宣布任命CFO Joe Wolk为副主席，医疗设备部门负责人退休。",
+  "url": "https://www.investing.com/news/stock-market-news/jj-names-cfo-joe-wolk-as-vice-chairman-medtech-chief-retires-5085608",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6a04b4c8a4af",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 755215642584356941,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "205e3c5dd4b5e174",
@@ -3842,16 +4016,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "汽车行业供应链受影响，相关零部件供应商可能受波及。",
   "cluster_id": "19d7ea9d824e",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 11351182302885462117,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7557,16 +7732,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "市场情绪可能受期货上涨影响，短期波动可能加剧。",
   "cluster_id": "1c231dac86b1",
   "sources": [
-   "CNBC Top"
+   "CNBC Top",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 10556829101991545075,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502655,178 +502831,5 @@
   "pushed": false,
   "sh": 1953445340915962040,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "211b15796709ac8e",
-  "ts": "2026-12-08T11:32:01+08:00",
-  "title": "澳洲联储：鉴于通胀前景，委员会认为，在一段时间内保持金融条件具有限制性是合适的，以支持通胀回归目标",
-  "title_zh": "澳洲联储：通胀前景下，维持金融条件限制性",
-  "body": "澳洲联储：鉴于通胀前景，委员会认为，在一段时间内保持金融条件具有限制性是合适的，以支持通胀回归目标。",
-  "summary": "澳洲联储表示，为支持通胀回归目标，将维持金融条件具有限制性。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktpr3155966.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "可能影响澳元汇率及相关资产表现",
-  "cluster_id": "3efb837b6f91",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4295363700977677076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3b93138f52c95ec0",
-  "ts": "2026-12-08T11:31:58+08:00",
-  "title": "中证500 +2.63% 报 6521.88",
-  "title_zh": "",
-  "body": "中证500（sh000905）当前 6521.88，涨跌幅 +2.63%，触及 ±2.4% 档位。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/realstock/company/sh000905/nc.shtml",
-  "source": "行情异动",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "quote",
-  "score": 74.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "quote:sh0009",
-  "sources": [
-   "行情异动"
-  ],
-  "pushed": true,
-  "sh": 10065114211084151267,
-  "reason": "行情触发",
-  "tries": 1
- },
- {
-  "id": "f72907ca06f78c58",
-  "ts": "2026-12-08T11:31:55+08:00",
-  "title": "澳元兑美元下跌0.49%，报0.6550，此前澳洲央行如预期维持利率不变",
-  "title_zh": "",
-  "body": "澳元兑美元下跌0.49%，报0.6550，此前澳洲央行如预期维持利率不变。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktpr3155818.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "b5d779a8adb4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5696951718668240303,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2ba5575a24fad425",
-  "ts": "2026-12-08T11:31:50+08:00",
-  "title": "澳洲联储：通胀持续高企的时期延长，将对通胀预期构成上行风险",
-  "title_zh": "",
-  "body": "澳洲联储：通胀持续高企的时期延长，将对通胀预期构成上行风险。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6a4f31270d0e",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14356951366813550499,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "b267df1522d84903",
-  "ts": "2026-12-08T11:31:43+08:00",
-  "title": "连涨三个交易日之后，周一金价在3800附近停下脚步",
-  "title_zh": "",
-  "body": "央行已经连续25个月增持，ETF资金流出也大幅减缓，但资金还没站到同一边。本周两场大消息，能让谁先下定决心？",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237082",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5680de0eb35c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3606486276672919074,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "1320244c15d4539e",
-  "ts": "2026-12-08T11:31:33+08:00",
-  "title": "澳洲联储：自上次会议以来，数据已证实通胀仍处于高位且范围广泛",
-  "title_zh": "",
-  "body": "澳洲联储：自上次会议以来，数据已证实通胀仍处于高位且范围广泛。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktqp6774388.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3bd1754ece09",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12520030092377793080,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "cf258e445f4e854a",
-  "ts": "2026-12-08T11:31:25+08:00",
-  "title": "澳洲联储：失业率上升幅度略超预期，预计还将进一步上升",
-  "title_zh": "",
-  "body": "澳洲联储：失业率上升幅度略超预期，预计还将进一步上升。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcktqp6774211.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.3,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a4624af294c6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9171122628517621424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  }
 ]
