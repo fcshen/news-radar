@@ -1,5 +1,30 @@
 [
  {
+  "id": "99d33f7b82bd60f0",
+  "ts": "2026-12-14T13:32:56+08:00",
+  "title": "韩国政府力推AI本土化“全民AI”免费服务将于周二上线",
+  "title_zh": "韩国政府力推AI本土化“全民AI”免费服务将于周二上线",
+  "body": "金十数据12月14日讯，据外媒报道，韩国周一公布了一项由政府支持的免费人工智能服务的详细信息，该服务将于周二上线，旨在为用户提供海外AI服务的本土替代选择。韩国科学技术信息通信部今日播放了名为“全民AI”（AI for All）的首批服务演示视频。该部门正与电信运营商SK电讯、KT以及科技公司Kakao合作，利用韩国自主开发的AI模型推出这项服务。相关服务将于当地时间周二上午10点起通过应用程序和网站向公众开放。这些服务将提供股票价格等实时信息以及基于地理位置的推荐，还将接入公共服务系统。部长裴庆勋本月曾表示，该服务的性能已达到海外付费服务的近90%，但未说明具体对标服务或评估标准。测试平台Artificial Analysis数据显示，截至周一，“全民AI”服务运营商所使用的底层模型在该平台智能指数中的得分介于8至11分之间，而排名第一的Anthropic模型得分为65分。",
+  "summary": "韩国政府推出“全民AI”免费服务，提供实时股票信息及推荐，与SK电讯、KT、Kakao合作。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能提升韩国AI应用普及，间接影响相关行业数据服务需求。",
+  "cluster_id": "3ccc488fd669",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 388577056868991450,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "56f50dde04214158",
   "ts": "2026-12-14T13:31:52+08:00",
   "title": "多家跨界车企退出造车",
@@ -123,6 +148,31 @@
   "pushed": false,
   "sh": 9268952479118413391,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "216ce2e0558b9c54",
+  "ts": "2026-12-14T13:29:25+08:00",
+  "title": "1570公里奔赴海港 银川“客车化”货物班列助化工产品出海",
+  "title_zh": "1570公里奔赴海港 银川“客车化”货物班列助化工产品出海",
+  "body": "中新网银川12月14日电 (记者 杨迪)12月13日晚，一列满载3000吨、编组48辆的纯碱集装箱图定班列，从中国铁路兰州局银川铁路物流中心银川南货场鸣笛启程，驶向1570公里外的济南局黄岛站。班列抵达后可无缝衔接海运，运往华东市场，进一步打通了该品类货物通往东部沿海港口的铁海联运通道。",
+  "summary": "银川至济南黄岛班列启程，运纯碱至华东市场。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748247.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "化工产品运输效率提升，可能影响相关产业链公司业绩。",
+  "cluster_id": "579ffaaea040",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 3534914507391713540,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2163,16 +2213,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4403530057e2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5412188338451955795,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "92635e55f66b737b",
@@ -502745,56 +502796,5 @@
   "pushed": false,
   "sh": 10300831487263199850,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "fb54eac402826038",
-  "ts": "2026-12-07T17:23:54+08:00",
-  "title": "龙芯中科：公司目标是龙芯6600系列CPU通过二进制翻译流畅运行X86/Windows及其应用",
-  "title_zh": "龙芯中科：公司目标是龙芯6600系列CPU通过二进制翻译流畅运行X86/Windows及其应用",
-  "body": "金十数据12月7日讯，龙芯中科12月7日在互动平台表示，公司持续优化二进制翻译效率，目前已实现3A6000运行Windows 7可用，运行Windows 10基本可用。公司持续关注AI大模型对二进制翻译效率的助力，公司的目标是龙芯6600系列CPU通过二进制翻译流畅运行X86/Windows及其应用。",
-  "summary": "龙芯中科优化二进制翻译，3A6000运行Windows 7可用，Windows 10基本可用。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "芯片行业技术进步或影响相关公司股价。",
-  "cluster_id": "20b94915a64d",
-  "sources": [
-   "金十数据",
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14075195370133167959,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a862a5088e107375",
-  "ts": "2026-12-07T17:23:08+08:00",
-  "title": "两大商品指数将于2027年1月8日至14日调仓",
-  "title_zh": "",
-  "body": "花旗预计金银期货买盘合计约81亿美元，实际规模取决于12月底价格。点击查看…",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237028",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "acae70560482",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12151768153572614665,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
