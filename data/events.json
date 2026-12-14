@@ -1,5 +1,55 @@
 [
  {
+  "id": "baa1854d27d8cf57",
+  "ts": "2026-12-14T11:16:51+08:00",
+  "title": "本周欧洲、英国、日本央行可能进一步收紧，叠加美联储的鹰派指引，全球同步紧缩的风险尚未解除",
+  "title_zh": "",
+  "body": "几大央行同时收水，对金价的压制会不会叠加放大？",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237516",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "cb73bcd835a7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 5342971155111180176,
+  "reason": "tier=55 ent=3['央行', '美联储'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "99e58e4b5656648d",
+  "ts": "2026-12-14T11:16:36+08:00",
+  "title": "宁夏财政已预拨2000万元抗震应急救灾款 救灾物资已陆续到达",
+  "title_zh": "宁夏财政预拨2000万元抗震救灾款 救灾物资陆续到达",
+  "body": "12月14日5时13分，甘肃白银市会宁县发生5.8级地震，震中距宁夏西吉县约37公里。宁夏西吉、隆德等县震感明显。截至目前，地震造成西吉县两人遇难、三人受伤。地震发生后，宁夏地震局立即启动三级应急响应。自治区财政已预拨2000万元抗震应急救灾款，救灾物资已陆续到达。目前，震区抢险救灾工作正在紧急推进，西吉县人员伤亡和财产损失情况仍在摸排中。（央视新闻）",
+  "summary": "甘肃白银市会宁发生5.8级地震，宁夏西吉等县震感明显，两人遇难，三人受伤。宁夏财政预拨2000万元救灾款，物资陆续到达。",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahen4133805.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "地震可能影响当地基础设施建设，相关行业或受影响。",
+  "cluster_id": "731f8c70cece",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9558217842086343955,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "73f06dbbb26645e7",
   "ts": "2026-12-14T11:16:13+08:00",
   "title": "伊朗新闻电视台：伊朗伊斯兰革命卫队对科威特阿里·萨利姆空军基地的美国无线电控制通信中心发动了导弹和无人机袭击",
@@ -37,16 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "国债做市操作可能影响短期国债收益率和流动性。",
   "cluster_id": "af3bf3821d0c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17238968860965896267,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -62,16 +114,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能吸引投资者关注相关行业公司。",
   "cluster_id": "7dbc3b5edc73",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12551585413550587418,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502760,57 +502813,6 @@
   "pushed": false,
   "sh": 10496408199817380642,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "48244be6c4a7102a",
-  "ts": "2026-12-07T16:30:51+08:00",
-  "title": "在岸人民币兑美元收盘报6.6651，较上一交易日上涨59点",
-  "title_zh": "",
-  "body": "在岸人民币兑美元收盘报6.6651，较上一交易日上涨59点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkchzfi7064326.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b9612ae9f368",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2749660570811728947,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "03baf1f590a99e82",
-  "ts": "2026-12-07T16:30:40+08:00",
-  "title": "European shares edge lower as tech weighs; GDP data, Fed in focus",
-  "title_zh": "欧洲股市微跌，科技股拖累；GDP数据、美联储受关注",
-  "body": "",
-  "summary": "欧洲股市小幅下跌，科技股表现不佳；关注GDP数据和美联储动态。",
-  "url": "https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "关注欧洲股市波动，可能影响相关ETF表现；期货市场可能受美联储政策预期影响。",
-  "cluster_id": "ba721b86b489",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 680592956907863873,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
