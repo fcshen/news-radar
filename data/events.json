@@ -1,5 +1,78 @@
 [
  {
+  "id": "63b1dfd115237206",
+  "ts": "2026-12-15T06:35:29+08:00",
+  "title": "甲骨文(ORCL.N)联席CEO：当前需求环境比以往任何时候都更为强劲",
+  "title_zh": "",
+  "body": "更广泛的客户群体带来了大量训练和推理算力需求。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5b6e5286536f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9249538596143165169,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "fadd8710c623b74e",
+  "ts": "2026-12-15T06:34:49+08:00",
+  "title": "'Japanese First' Sanseito wins local seats with tough immigration message",
+  "title_zh": "‘日本优先’三势党以严格移民政策赢得地方席位",
+  "body": "",
+  "summary": "日本三势党在地方选举中获胜，强调移民政策。",
+  "url": "https://asia.nikkei.com/politics/japanese-first-sanseito-wins-local-seats-with-tough-immigration-message",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3f10398e9352",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 9436591390735958285,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "80e17ba108cd472b",
+  "ts": "2026-12-15T06:34:20+08:00",
+  "title": "比特币跌破46000美元，日内跌4.03%",
+  "title_zh": "",
+  "body": "比特币跌破46000美元，日内跌4.03%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevx2112776.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "da2693df5988",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7303259063268221206,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=1"
+ },
+ {
   "id": "c95ed182225ebc18",
   "ts": "2026-12-15T06:33:45+08:00",
   "title": "甲骨文首席财务官表示，对向OpenAI提供算力有信心",
@@ -60,16 +133,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3fdad60a2727",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4155699814063017634,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "6d47a98b27d46e22",
@@ -91,9 +165,10 @@
   "sources": [
    "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1379527342951811033,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=12 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=12 op=N spread=0 burst=1",
+  "tries": 1
  },
  {
   "id": "953e0cd289ec26bc",
@@ -193,6 +268,31 @@
   "pushed": false,
   "sh": 7605718285932733509,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "74fbd11820be8e47",
+  "ts": "2026-12-15T06:29:25+08:00",
+  "title": "Massachusetts top court upholds ban on Kalshi sports contracts",
+  "title_zh": "马萨诸塞州最高法院维持对Kalshi体育合同的禁令",
+  "body": "The ruling comes as prediction markets face growing scrutiny over consumer protections, including their ability to offer sports contracts to users under 21.",
+  "summary": "马萨诸塞州最高法院维持对Kalshi体育合同的禁令，涉及对预测市场消费者保护的审查。",
+  "url": "https://cointelegraph.com/news/massachusetts-top-court-upholds-ban-kalshi-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ffabaa28f517",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 14341524048895590572,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6d388864111b4111",
@@ -519,6 +619,31 @@
   "engine": "primary"
  },
  {
+  "id": "062031d69133ab04",
+  "ts": "2026-12-15T06:19:53+08:00",
+  "title": "Asian Tech Stocks May Get Support From Oracle Beat: Markets Wrap",
+  "title_zh": "亚洲科技股或受Oracle业绩提振：市场综述",
+  "body": "Asian stocks were poised to decline Tuesday as US chipmakers tumbled on doubts over the artificial intelligence trade before Oracle Corp. reported revenue growth that beat analysts’ estimates.",
+  "summary": "亚洲股市周二可能下跌，美国芯片制造商因人工智能交易疑虑下跌，Oracle营收增长超出分析师预期。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "Oracle业绩或提振相关科技股，需关注人工智能板块动态。",
+  "cluster_id": "14ddc82cc03d",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14549272978529540466,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "480150086f7c292d",
   "ts": "2026-12-15T06:19:11+08:00",
   "title": "甲骨文联席CEO：沙克尔福德、萨林数据中心项目已获全面许可",
@@ -531,17 +656,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "68b98fa432a9",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10461441584387337459,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "e5b8b18241ed746b",
@@ -690,6 +816,31 @@
   "pushed": false,
   "sh": 12003619740058729559,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "72deea962356d15a",
+  "ts": "2026-12-15T06:16:24+08:00",
+  "title": "What are the powers of Israel’s new October 7 commission?",
+  "title_zh": "以色列10月7日新委员会权力何在？",
+  "body": "The inquiry announced by Prime Minister Gadi Eisenkot s government is due to have a broad scope and consequences.",
+  "summary": "以色列政府宣布成立调查委员会，范围广泛。",
+  "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "483756270a41",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1118270189142657626,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502528,157 +502679,6 @@
   "pushed": false,
   "sh": 9294780614858697780,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3c3b7e92e8537398",
-  "ts": "2026-12-08T15:38:51+08:00",
-  "title": "关税波动对公司在北美的业务是否有影响？浙江鼎力回应",
-  "title_zh": "关税波动对公司在北美的业务是否有影响？浙江鼎力回应",
-  "body": "12月8日，公司回答表示，公司目前生产经营一切正常。关税持续波动，对北美市场毛利率造成一定影响，但面对海外多变的贸易摩擦，公司一直积极研发新产品，加快产品创新，加速布局海外非贸易摩擦新兴市场，加强内控管理，提升内部抗压能力，将挑战变机遇，推动公司稳步发展。",
-  "summary": "浙江鼎力回应关税波动影响北美市场毛利率，积极应对贸易摩擦。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmeei6718110.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "关税波动可能影响相关行业出口，需关注相关公司业绩及股价表现。",
-  "cluster_id": "4d78cab072a3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2520194457572134189,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c09e07bdaa205d22",
-  "ts": "2026-12-08T15:38:42+08:00",
-  "title": "酿成加州最大人为山火男子获刑至少34年",
-  "title_zh": "酿成加州最大人为山火男子获刑至少34年",
-  "body": "美国一名男子因纵火引发加利福尼亚州规模最大人为山火，日前被判处入狱34年至终身监禁。当地时间7日，加州比尤特县检方称，该县高等法院法官对现年44岁的伦尼·迪安·斯托特作出上述判决，这是加州针对山火纵火案所作最重宣判之一。检方说，2024年7月，在加州北部奇科市附近，斯托特驾驶的车辆滑出路面，他一怒之下将起火的汽车推到沟里，由此引燃“帕克”山火。（央视新闻）",
-  "summary": "美国男子因纵火引发加州最大山火，被判34年至终身监禁。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5b2ec838cabe",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16232074800887341898,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "eb33489bcb0067dd",
-  "ts": "2026-12-08T15:38:39+08:00",
-  "title": "AFC Invests $306 Million in African Power Developer Gridworks",
-  "title_zh": "非洲金融公司投资3.06亿美元于Gridworks",
-  "body": "Africa Finance Corp. is investing $306 million in electricity developer Gridworks Development Partners LLP, to help fund the construction and expansion of transmission and distribution networks across the continent.",
-  "summary": "非洲金融公司向Gridworks投资3.06亿美元，支持非洲电力传输和分配网络建设。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-08/afc-invests-306-million-in-african-power-developer-gridworks",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "非洲电力行业投资增加，可能影响相关产业链公司表现。",
-  "cluster_id": "ace3ea1b3766",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 2521267475136351397,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3687fcfc2be0e68c",
-  "ts": "2026-12-08T15:38:28+08:00",
-  "title": "大和：重申康方生物“买入”评级，目标价升至130港元",
-  "title_zh": "大和：重申康方生物“买入”评级，目标价升至130港元",
-  "body": "大和发表报告指，康方生物全球合作伙伴Summit于11月30日公布，ivonescimab于全球第3期HARMONi-3研究一线鳞状非小细胞肺癌的无进展生存期取得成功。该行认为，此结果代表ivonescimab于全球市场最重要适应症取得成功，并反映其对全球患者具良好可转译性。在中国第3期HARMONi-6一线鳞状非小细胞肺癌成功后，H3鳞状队列被视为ivo全球最重要适应症之一，亦是观察其全球可转译性的关键指标。该行指，全球H3的PFS风险比与中国H6结果大致一致，整体安全性亦大致符合中国H6。该行重申康方生物“买入”评级，目标价由120港元升至130港元。该行将ivo一线鳞状非小细胞肺癌适应症的成功概率由70%上调至80%。",
-  "summary": "大和重申康方生物“买入”评级，上调目标价至130港元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecq6113174.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "康方生物股价可能受提振。",
-  "cluster_id": "b0afd845298e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9883838256784688596,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "68d0febdadbe14f0",
-  "ts": "2026-12-08T15:38:25+08:00",
-  "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
-  "title_zh": "比特币老矿工转移8.79亿美元BTC后暂停：链上分析师",
-  "body": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
-  "summary": "比特币老矿工将8.79亿美元BTC从旧地址转移到新地址，以防范量子威胁。",
-  "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能引发市场对量子计算威胁的关注。",
-  "cluster_id": "1498a2355343",
-  "sources": [
-   "The Block"
-  ],
-  "pushed": false,
-  "sh": 11481649348487676500,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "faf91a3cdb4e1214",
-  "ts": "2026-12-08T15:38:23+08:00",
-  "title": "华盛锂电：披露回购股份事项前十大股东持股情况",
-  "title_zh": "华盛锂电：披露回购股份事项前十大股东持股情况",
-  "body": "华盛锂电公告称，公司于2026年12月2日召开第三届董事会第十四次会议，审议通过以集中竞价交易方式回购股份的方案。根据相关规定，公司披露2026年12月2日（董事会决议公告前一个交易日）登记在册的前十大股东及前十大无限售条件股东持股情况：第一大股东均为张家港金农联实业有限公司，持股2194.45万股，持股比例13.76%；沈锦良持股1748.57万股，占比10.96%，位列第二。",
-  "summary": "华盛锂电董事会通过回购股份方案，披露前十大股东持股情况。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "可能影响公司股价及投资者情绪。",
-  "cluster_id": "f1479ab583db",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 17901899848354532,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
