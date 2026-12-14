@@ -1,5 +1,78 @@
 [
  {
+  "id": "9bdd1a0680c59e2d",
+  "ts": "2026-12-15T04:53:39+08:00",
+  "title": "特朗普：（谈芯片出口管制）立法很困难",
+  "title_zh": "",
+  "body": "特朗普：（谈芯片出口管制）立法很困难。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecyqa7620305.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 83.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "f78d35e36a57",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1342189152945380748,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "61c9a0dc4af10ac0",
+  "ts": "2026-12-15T04:53:23+08:00",
+  "title": "特朗普谈普京：有人喜欢普京，有人不喜欢，存在不同看法",
+  "title_zh": "",
+  "body": "默茨不喜欢普京。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecypv2749286.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b4464f2e911",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1289335594945235482,
+  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "9d62ad106e9a8976",
+  "ts": "2026-12-15T04:52:05+08:00",
+  "title": "Tariffs vs open trade: Trump, Xi set out competing visions before Tuesday meeting",
+  "title_zh": "特朗普与习近平在G20峰会前阐述贸易政策差异",
+  "body": "US President Donald Trump on Monday defended his decision to impose global tariffs during his opening address at the G20 leaders’ summit at his Florida resort, even as Chinese leader Xi Jinping offered a pointed critique of protectionism without directly naming Washington. “The tariffs are rewarding businesses because when you build in the United States, there’s no tariff,” Trump said while addressing the first plenary session on “growth and deregulation”. “So as soon as your plant opens and you...",
+  "summary": "特朗普在G20峰会开幕式上为全球关税辩护，习近平未点名批评保护主义。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378067/tariffs-vs-open-trade-trump-xi-set-out-competing-visions-tuesday-meeting",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 92.0,
+  "level": "L2",
+  "impact": "中美贸易摩擦可能影响市场情绪。",
+  "cluster_id": "6903efcb9128",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 17052047658222342969,
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "95789d5554869f3d",
   "ts": "2026-12-15T04:51:26+08:00",
   "title": "周一（12月14日）纽约尾盘，彭博电动汽车价格回报指数涨1.97%，报2673.51点，日内绝大部分时间高位企稳，亚太早",
@@ -62,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2f169e9f65df",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15605257752529937484,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "a3c270952c800b13",
@@ -435,17 +509,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "ad067404fbf6",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6678843386807929312,
-  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "46b0a7367ea25298",
@@ -535,18 +610,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 79.2,
+  "score": 81.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "7506d38f9200",
   "sources": [
    "金十数据",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 4233061485472238702,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=6 burst=1",
   "tries": 1
  },
  {
@@ -502633,86 +502709,5 @@
   "reason": "tier=80 ent=1['hormuz'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "5fe34f43dd67872d",
-  "ts": "2026-12-08T14:43:40+08:00",
-  "title": "我国西北地区海拔最高风电项目全容量并网",
-  "title_zh": "我国西北地区海拔最高风电项目全容量并网",
-  "body": "今天（8日），我国西北地区海拔最高风电项目在新疆全容量并网发电，为区域能源安全保障增添绿色新动能。华能克州阿合奇县30万千瓦风电项目位于新疆克孜勒苏柯尔克孜自治州，规划建设45台单机容量6.7兆瓦的风电机组，最高机位海拔3700米，配套建设1座30兆瓦/60兆瓦时电化学储能站。华能克州阿合奇县30万千瓦风电项目负责人董国强：项目投产后每年可提供清洁电能6.1亿千瓦时，减排二氧化碳超50万吨，可满足33万户家庭全年的用电需求，对增强地方能源供应、推动区域能源绿色低碳转型具有重要意义。（央视新闻）",
-  "summary": "新疆华能克州阿合奇县30万千瓦风电项目全容量并网，年提供清洁电能6.1亿千瓦时。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmecm3044852.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "新能源板块或受关注。",
-  "cluster_id": "c53625a5804a",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3633809878436382288,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a74605991ec30a18",
-  "ts": "2026-12-08T14:43:18+08:00",
-  "title": "前日本央行委员：日元若跌破160，日本或采取单边干预",
-  "title_zh": "前日本央行委员：日元若跌破160，日本或采取单边干预",
-  "body": "金十数据12月8日讯，日本央行前政策委员会委员白井早由里周二表示，如果日元兑美元汇率大幅跌破160，日本可能出手干预汇市，但此类行动很可能由日本单独实施，而非与美国政府协调行动。白井表示，由于美国共和党在中期选举中失利，导致特朗普政府实力受损，华盛顿方面恐怕无意参与联合干预，以支持日本提振日元的努力。她表示：“如果日本单边干预，提振日元的效果将十分有限。”白井认为，日元持续疲软的部分原因在于，日本政府和日本央行未能明确传达出遏制日元跌势的决心。白井表示：“日本央行必须更明确地释放信号，表明其决心继续加息，以遏制日元过度贬值。”",
-  "summary": "日本前央行委员称，日元若跌至160，日本可能单独干预汇市。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "日元贬值可能影响出口企业，日元波动或影响全球金融市场。",
-  "cluster_id": "2713c78ffdaf",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 11110084463432130294,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "4053735f8860803d",
-  "ts": "2026-12-08T14:43:03+08:00",
-  "title": "美高官：特朗普没有近日下令打击伊朗意图",
-  "title_zh": "美高官：特朗普没有近日下令打击伊朗意图",
-  "body": "据以色列方面7日消息，有美国高级官员透露，美国总统特朗普没有在未来几天下令对伊朗发动打击的意图，并在几天前拒接了以色列看守政府总理内塔尼亚胡的电话。该官员表示，“内塔尼亚胡似乎在试图挑起战争”。另一名美国高级官员称，特朗普不希望在确定以色列新一任总理是谁之前对伊朗采取军事行动。对于特朗普拒接内塔尼亚胡电话等说法，以色列方面7日消息称，白宫已予以否认。（央视新闻）",
-  "summary": "美国高级官员透露，特朗普未下令打击伊朗，拒接内塔尼亚胡电话。",
-  "url": "https://news.10jqka.com.cn/20261208/c682649250.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "中东局势不确定性影响能源市场，可能影响相关ETF表现。",
-  "cluster_id": "b0bfad482078",
-  "sources": [
-   "同花顺7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13144576193781521669,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
