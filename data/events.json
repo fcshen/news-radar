@@ -1,5 +1,79 @@
 [
  {
+  "id": "42b4425517a1ac12",
+  "ts": "2026-12-14T16:22:43+08:00",
+  "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+  "title_zh": "英国称俄罗斯几乎肯定参与能源网络攻击",
+  "body": "The impact of the cyberattack was limited and did not threaten Britain's energy supply, but \"the hostile intent was clear,\" the U.K. government said.",
+  "summary": "英国政府称网络攻击影响有限，无威胁能源供应，攻击意图明显。",
+  "url": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.7,
+  "level": "L1",
+  "impact": "国际关系紧张可能影响能源市场情绪。",
+  "cluster_id": "5af41477e2e4",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 389482857394080321,
+  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9b6e57c9f10cf500",
+  "ts": "2026-12-14T16:21:50+08:00",
+  "title": "天风证券：完成发行30亿元2026年度第二期短期融资券",
+  "title_zh": "",
+  "body": "天风证券公告称，公司2026年度第二期短期融资券发行完毕，实际发行总额30亿元，发行价格100元/张，票面利率1.71%，期限360天，起息日为2026年12月14日，兑付日期为2027年12月9日。",
+  "summary": "天风证券公告称，公司2026年度第二期短期融资券发行完毕，实际发行总额30亿元，发行价格100元/张，票面利率1.71%，期限360天，起息日为2026年12月14日，兑付日期为2…",
+  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxae3963049.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dc94396bf963",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11455918214571458126,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "template"
+ },
+ {
+  "id": "47b7b922ca79bbc2",
+  "ts": "2026-12-14T16:21:26+08:00",
+  "title": "印尼国家石油公司预计假期汽油需求将增长4%",
+  "title_zh": "",
+  "body": "印尼国家石油公司预计假期汽油需求将增长4%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e0738ae976d3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7109914518194808483,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=Y spread=0 burst=1"
+ },
+ {
   "id": "91b848219b83c025",
   "ts": "2026-12-14T16:20:36+08:00",
   "title": "巴克莱将保时捷的目标价从47.5欧元上调至52.5欧元",
@@ -1364,7 +1438,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "可能促进市场公平竞争，影响相关行业政策环境。",
   "cluster_id": "b0849fa40d2b",
@@ -1372,11 +1446,12 @@
    "金十数据",
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 578300384808445696,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -502696,78 +502771,5 @@
   "pushed": false,
   "sh": 17476717466995993561,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "f0cd39884ee84834",
-  "ts": "2026-12-07T19:40:23+08:00",
-  "title": "欧洲央行管委斯图纳拉斯：希腊经济增长率在2028年前将维持在约2%",
-  "title_zh": "",
-  "body": "欧洲央行管委斯图纳拉斯：希腊经济增长率在2028年前将维持在约2%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcifnn6613997.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3a52f784266e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2993470286429273561,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "4d593fc20e730e59",
-  "ts": "2026-12-07T19:39:50+08:00",
-  "title": "调查显示英国就业市场持续降温",
-  "title_zh": "英国招聘与就业联合会&毕马威：英国就业市场持续降温",
-  "body": "中新社伦敦12月7日电 (记者 欧阳开宇)英国招聘与就业联合会和毕马威7日发布招聘调查显示，英国就业市场11月再度走弱，已是连续第二个月降温，企业招聘整体趋于审慎。",
-  "summary": "英国11月就业市场连续第二个月降温，企业招聘趋于审慎。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744436.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "可能影响英国相关行业投资情绪。",
-  "cluster_id": "bb79ffbf65c1",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 10679774127039462998,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "065eaed89b29b723",
-  "ts": "2026-12-07T19:39:18+08:00",
-  "title": "诺和诺德公司发布股票回购计划",
-  "title_zh": "",
-  "body": "诺和诺德公司发布股票回购计划。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-07/detail-inkcifni3459581.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "188c4672f066",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9256511020412785634,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
