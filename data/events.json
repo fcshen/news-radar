@@ -86,18 +86,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 74.2,
+  "score": 76.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "d6e9dd8bbbcc",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 611996824302142518,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=6 burst=1",
   "tries": 1
  },
  {
@@ -173,6 +174,31 @@
   "pushed": false,
   "sh": 16017096777519161433,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d1c8f11d5470f14b",
+  "ts": "2026-12-16T06:46:33+08:00",
+  "title": "Explainer-What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+  "title_zh": "解释：什么是OpenAI的Skydive，以及它是如何让ChatGPT运行在您的电脑上的？",
+  "body": "",
+  "summary": "OpenAI推出Skydive，允许ChatGPT在用户电脑上运行。",
+  "url": "https://www.channelnewsasia.com/business/explainer-what-openais-skydive-and-how-does-it-let-chatgpt-run-your-computer-6718826",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4c08b4742c73",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 10331301724354331063,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502505,29 +502531,5 @@
   "sh": 7566194312166393931,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "dc801df2b3c6fdd5",
-  "ts": "2026-12-09T17:08:11+08:00",
-  "title": "腾远钴业(301219)：腾远钴业：关于回购公司股份方案的公告暨回购股份报告书",
-  "title_zh": "",
-  "body": "腾远钴业(301219)：腾远钴业：关于回购公司股份方案的公告暨回购股份报告书",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-09/b839fb9a-c68b-45e1-89d9-9dd2b9d69dd4.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 56.6,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d7712616f73f",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 6394972132991109425,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
