@@ -1,5 +1,78 @@
 [
  {
+  "id": "49b4a79c6312b9ee",
+  "ts": "2026-12-16T05:05:38+08:00",
+  "title": "金十图示：2026年12月15日（周二）华尔街恐惧与贪婪指数（美盘后）",
+  "title_zh": "",
+  "body": "金十图示：2026年12月15日（周二）华尔街恐惧与贪婪指数（美盘后）",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ee44153dd91c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11720218660588739951,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "ac127afcc393017e",
+  "ts": "2026-12-16T05:05:37+08:00",
+  "title": "道琼斯指数12月15日（周二）收盘下跌786.04点，跌幅1.62%，报47713.51点",
+  "title_zh": "道琼斯指数12月15日收盘下跌786.04点，跌幅1.62%，报47713.51点",
+  "body": "标普500指数12月15日（周二）收盘下跌91.11点，跌幅1.30%，报6893.47点；纳斯达克综合指数12月15日（周二）收盘下跌202.32点，跌幅0.87%，报23106.43点。",
+  "summary": "道琼斯、标普500、纳斯达克指数收盘均下跌。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "外围股市下跌，可能影响投资者情绪。",
+  "cluster_id": "d747576aea43",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4874727113125092202,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c3f698a96470fe7b",
+  "ts": "2026-12-16T05:05:35+08:00",
+  "title": "金十图示：2026年12月15日（周二）美股热门股票行情一览（美股收盘）",
+  "title_zh": "",
+  "body": "金十图示：2026年12月15日（周二）美股热门股票行情一览（美股收盘）",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "422bcadc42f7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9317812766222639967,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d053b8a1ed98904a",
   "ts": "2026-12-16T05:04:14+08:00",
   "title": "智利央行表示，预计本国经济将在2027年前后重获增长动能，但不能排除当前疲软态势比预期更为持久的可能",
@@ -12,16 +85,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 41.9,
   "level": "L0",
   "impact": "智利经济前景影响相关资源类ETF表现",
   "cluster_id": "a1f0b25b948b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8950676913223998563,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "df88a14838ce5582",
+  "ts": "2026-12-16T05:04:00+08:00",
+  "title": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+  "title_zh": "道指和纳指2026年转跌，市场卖家掌控局面",
+  "body": "‘The bottom line is we are in a downtrend,’ says Interactive Brokers’ Steve Sosnick.",
+  "summary": "道指和纳指2026年转跌，Interactive Brokers的Steve Sosnick表示市场处于下跌趋势。",
+  "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "市场情绪可能受影响，需关注相关资产波动。",
+  "cluster_id": "b9da65e66e2c",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 9930542966601739483,
+  "reason": "tier=80 ent=1['nasdaq'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -282,17 +381,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "13e85fbd7049",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 460357149942735740,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "0140e75838254e15",
@@ -502443,108 +502543,6 @@
   "pushed": false,
   "sh": 9537672313554357347,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e1f1d5b0d839f187",
-  "ts": "2026-12-09T16:24:23+08:00",
-  "title": "展鹏科技：选举高杰为董事长 聘任黄敏为总经理",
-  "title_zh": "展鹏科技：选举高杰为董事长 聘任黄敏为总经理",
-  "body": "展鹏科技公告称，公司第五届董事会第九次会议审议通过多项议案：选举高杰为董事长、董事会战略委员会主任委员及法定代表人；聘任黄敏为公司总经理；聘任晏百安为公司财务总监；授权董事长高杰代行董事会秘书职责，代行期限至聘任新任董秘之日止。上述人员任期均至第五届董事会任期届满之日止。",
-  "summary": "展鹏科技董事会通过选举高杰为董事长及聘任黄敏为总经理等议案。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6360365.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 15.9,
-  "level": "L0",
-  "impact": "公司管理层变动可能影响公司战略及执行力。",
-  "cluster_id": "1969c4cf22ca",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3769723626830249356,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "abbf158ad5062ea2",
-  "ts": "2026-12-09T16:24:20+08:00",
-  "title": "阿波罗：投资级数据中心投资需求旺盛",
-  "title_zh": "阿波罗：投资级数据中心投资需求旺盛",
-  "body": "阿波罗全球管理基础设施业务全球负责人奥利维娅·瓦塞纳表示，数据中心融资需求并未降温。瓦塞纳称：“当下市场出现明显的择优配置趋势。”她提到，资金持续青睐规模更大、资金实力更充足的项目。瓦塞纳表示，阿波罗重点布局两大方向：芯片融资以及更广范围的数据中心开发，尤其聚焦电力供给环节。她称，投资级标的供给充足，公司无需下调信用门槛。",
-  "summary": "阿波罗全球管理基础设施业务负责人表示，数据中心融资需求旺盛，资金青睐规模大、资金实力强项目。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5598193.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "数据中心相关概念股可能受益",
-  "cluster_id": "cb3041834aad",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10289525949025756739,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a1883897e808b615",
-  "ts": "2026-12-09T16:24:20+08:00",
-  "title": "前11月四川货物贸易进出口总值突破万亿元 同比增长9.3%",
-  "title_zh": "前11月四川货物贸易进出口总值突破万亿元 同比增长9.3%",
-  "body": "中新网成都12月9日电 (记者 张浪)9日，成都海关发布统计数据显示，今年前11个月，四川货物贸易进出口总值10213.8亿元，历史同期首次突破万亿元，同比增长9.3%。其中出口5538.2亿元，增长0.5%；进口4675.6亿元，增长21.9%。",
-  "summary": "四川前11月货物贸易进出口总值超万亿，同比增长9.3%，出口增长0.5%，进口增长21.9%",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745579.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响四川相关出口企业及进口替代行业",
-  "cluster_id": "d39ac89bb12f",
-  "sources": [
-   "中新网财经",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4623697922063138482,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "86f044f947908e47",
-  "ts": "2026-12-09T16:23:33+08:00",
-  "title": "思特威：拟以5亿-10亿元回购股份并注销",
-  "title_zh": "思特威：拟以5亿-10亿元回购股份并注销",
-  "body": "思特威公告称，公司拟通过集中竞价交易方式回购部分A股股份，回购资金总额为5.00亿元-10.00亿元，回购价格不超过149元/股，预计回购股份数量为335.57万股-671.14万股，占公司总股本的0.76%-1.52%。回购股份将用于注销并减少注册资本，资金来源为自有资金，回购实施期限为自股东会审议通过回购方案之日起不超过12个月。该事项尚需公司2026年第二次临时股东会审议。",
-  "summary": "思特威拟回购5-10亿元A股股份，用于注销并减少注册资本。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2740570.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "公司回购可能提振股价，投资者可关注相关ETF表现。",
-  "cluster_id": "28b2ee1a0d56",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4710590729737745344,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
