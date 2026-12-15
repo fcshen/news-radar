@@ -1,5 +1,29 @@
 [
  {
+  "id": "4a8bdaa45319535f",
+  "ts": "2026-12-16T06:56:46+08:00",
+  "title": "美国总统特朗普：伊朗永远不会拥有核武器",
+  "title_zh": "",
+  "body": "美国总统特朗普：伊朗永远不会拥有核武器。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5ec7e340995c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4538749239513171358,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "94f0b48b94d16a86",
   "ts": "2026-12-16T06:53:15+08:00",
   "title": "US lawmakers question TikTok’s independence from China’s ByteDance",
@@ -1689,17 +1713,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "",
   "cluster_id": "bea686994320",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5764249627042621764,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "2f7e1fab090e9f74",
@@ -502504,31 +502529,6 @@
   ],
   "pushed": false,
   "sh": 7227946540803949887,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "fee0830f9f78085c",
-  "ts": "2026-12-09T17:08:37+08:00",
-  "title": "上海临港升级AI出海服务体系",
-  "title_zh": "上海临港升级AI出海服务体系",
-  "body": "中新社上海12月9日电 (记者 李姝徵)人工智能出海正在从数据传输迈向词元、模型和智能体跨境服务。中国(上海)自由贸易试验区临港新片区(临港新片区)9日发布覆盖数据链路、技术对接、规则对接和场景落地的AI出海服务体系，推动数据跨境服务从“建通道”向“全链条”升级。",
-  "summary": "上海临港新片区发布AI出海服务体系，涵盖数据链路、技术对接等。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745623.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "AI行业相关企业可能受益",
-  "cluster_id": "35443328d5ec",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 7566194312166393931,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
