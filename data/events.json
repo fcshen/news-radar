@@ -1,5 +1,103 @@
 [
  {
+  "id": "eca37e0f9ccf7af3",
+  "ts": "2026-12-16T00:53:56+08:00",
+  "title": "Japan bond yields fall as foreign investors reassess fiscal risks",
+  "title_zh": "日本国债收益率下降 外资重新评估财政风险",
+  "body": "",
+  "summary": "日本国债收益率下降，外资重新评估财政风险。",
+  "url": "https://asia.nikkei.com/business/markets/bonds/japan-bond-yields-fall-as-foreign-investors-reassess-fiscal-risks",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "外资对日本国债态度可能影响全球债市情绪。",
+  "cluster_id": "00808dd28b0c",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1490764822168780381,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f871abfb612880e9",
+  "ts": "2026-12-16T00:53:10+08:00",
+  "title": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路",
+  "title_zh": "",
+  "body": "德国金属工业工会首席谈判代表：难以想象谈判委员会不会推进，以为警告性罢工铺路。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6efc7cee243e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11874605265426641459,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "712f51b1bf882174",
+  "ts": "2026-12-16T00:52:24+08:00",
+  "title": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中",
+  "title_zh": "",
+  "body": "伊拉克总理扎伊迪：取消第45、46、47旅的真主党，并将其合并到其他编制中。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "44e794e92df2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7985728139544596804,
+  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "420c132b21ed4d71",
+  "ts": "2026-12-16T00:50:31+08:00",
+  "title": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中，于1月19日开始接受庭审前证词询问",
+  "title_zh": "美联社：特朗普针对BBC诽谤案证词询问1月19日开始",
+  "body": "据美联社：美国总统特朗普将在针对英国广播公司提起的100亿美元诽谤诉讼中，于1月19日开始接受庭审前证词询问。",
+  "summary": "美国总统特朗普针对英国广播公司提起的100亿美元诽谤诉讼，将于1月19日开始庭审前证词询问。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "243e8882f196",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1358490217846153263,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "076e453714c97251",
   "ts": "2026-12-16T00:49:22+08:00",
   "title": "欧盟天然气协调小组表示，欧盟已为冬季做好准备",
@@ -36,16 +134,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "11b341205a7c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2806805345071854082,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "97c5181cd0d69039",
@@ -297,6 +396,31 @@
   "engine": "primary"
  },
  {
+  "id": "71dd1610764669ee",
+  "ts": "2026-12-16T00:42:27+08:00",
+  "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+  "title_zh": "CNBC Top（权威）- 原油价格跌至3月初以来最低，但12月中旬仍偏高",
+  "body": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
+  "summary": "近期油价下跌，但中东供应情况脆弱，伊朗持续攻击油轮。",
+  "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "能源板块可能受影响",
+  "cluster_id": "a07e20b23c5d",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 104262892113750996,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8694cfc09f97eee1",
   "ts": "2026-12-16T00:42:14+08:00",
   "title": "加拿大总理卡尼表示，他不会签署任何仅以保护美国汽车行业为目的的贸易协议，而此前距离华盛顿表示将提高对加拿大该行业进口产品",
@@ -309,16 +433,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 33.4,
+  "score": 35.1,
   "level": "L0",
   "impact": "北美贸易紧张局势可能加剧。",
   "cluster_id": "010e83a5a41b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3530539890041916286,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -4920,16 +5045,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "67d31e2abc8d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14736045751131193163,
-  "reason": "tier=55 ent=2['以色列', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['以色列', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "4e75e6a45abb7ffa",
@@ -502475,131 +502601,6 @@
   "pushed": false,
   "sh": 9971663648769079199,
   "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "51687dd0ba3262bd",
-  "ts": "2026-12-09T14:46:54+08:00",
-  "title": "机构：美联储面临核心CPI超预期与能源价格下跌的两难局面",
-  "title_zh": "机构：美联储面临核心CPI超预期与能源价格下跌的两难局面",
-  "body": "金十数据12月9日讯，Indosuez Wealth Management策略师Lucas Meric在一份报告中表示，美联储周三公布利率决议前正面临两种截然不同的经济走势。这位跨资产策略师指出，核心通胀已连续三次高于预期，最新公布的10月数据也显示，通胀压力已不再局限于能源价格上涨的影响范围，同时经济活动和劳动力市场依然表现得相当强劲。另一方面，自10月底美联储上次议息会议以来，汽油和柴油价格已下跌近15%，表明通胀预期出现明显回落。Meric表示：“与此同时，随着股市下跌，金融环境有所收紧，但这种收紧的程度似乎还不足以实质性改变美联储的政策决策方向。”",
-  "summary": "美联储面临核心CPI超预期与能源价格下跌双重压力。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "美联储政策不确定性增加，可能影响市场情绪。",
-  "cluster_id": "6c457acb1757",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 448392103754986618,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5359dcf95015a594",
-  "ts": "2026-12-09T14:46:52+08:00",
-  "title": "South Korea’s governing party files motion to impeach chief justice",
-  "title_zh": "韩国执政党提交弹劾最高法院院长动议",
-  "body": "Democratic Party has accused Supreme Court Chief Justice Jo Hee-de of constitutional violations.",
-  "summary": "韩国民主党指控最高法院院长 Jo Hee-de 违宪。",
-  "url": "https://www.aljazeera.com/news/2026/12/9/south-koreas-governing-party-files-motion-to-impeach-chief-justice?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "254ee21bb1c3",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 141760485151512864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a83345bc592a9b1d",
-  "ts": "2026-12-09T14:46:49+08:00",
-  "title": "越南VN指数上涨1%至1659.45",
-  "title_zh": "",
-  "body": "越南VN指数上涨1%至1659.45。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2423661.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "981c2d953ae5",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11574321465128495130,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "7ac2e6d52dbfc045",
-  "ts": "2026-12-09T14:46:28+08:00",
-  "title": "Exclusive-Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
-  "title_zh": "独家：伊拉克领导人同意伊朗支持的民兵暂留要地",
-  "body": "By Ahmed Rasheed and Maha El DahanBAGHDAD, Dec 9 (Reuters) - Iraqi Prime Minister Ali al-Zaidi has accepted that a powerful pro-Iranian militia will not immediately leave a key stronghold as he had demanded — another setback for his drive to assert central control after the semi-autonomous Kurdish region defied his threat to send troops to take charge of oil revenues.",
-  "summary": "伊拉克总理阿利·扎伊迪接受伊朗支持的民兵不会立即撤离其关键据点。",
-  "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "883e893025e8",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 14205595137247456420,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "868b104425aa8e50",
-  "ts": "2026-12-09T14:46:26+08:00",
-  "title": "India’s Big Firms Have Cash but Lack Places to Invest, S&P Says",
-  "title_zh": "印度大型企业资金充裕但投资机会稀缺——标普全球评级",
-  "body": "India’s biggest companies have plenty of money to fund their next phase of growth without relying heavily on debt but the larger struggle is finding sufficient and diverse investment opportunities, according to S P Global Ratings.",
-  "summary": "印度最大企业资金充足，但面临投资机会不足挑战。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/india-companies-cash-invest-sp-global-ratings",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.1,
-  "level": "L0",
-  "impact": "可能影响新兴市场投资情绪。",
-  "cluster_id": "a9bdbec5746a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 271764181945092233,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
