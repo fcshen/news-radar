@@ -12,16 +12,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2d684add9cb2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5437607406604673803,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "d3f4274991f807bf",
@@ -86,16 +89,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "0b3d3f745cdd",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 12363615443956019594,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "734429b67e9cfe8b",
@@ -209,17 +213,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 53.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "c2ac9daa5252",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9986180735808780930,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "d4b600c452dd8810",
@@ -718,6 +724,31 @@
   "pushed": false,
   "sh": 9329623571792945695,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fe5bef87613e420d",
+  "ts": "2026-12-16T02:02:45+08:00",
+  "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+  "title_zh": "哈佛教授、前奥巴马经济顾问贾森·弗尔曼调整万国基金投资组合以节省税收",
+  "body": "Splitting up core stock market exposure between domestic and world ETFs like Vanguard's VTI and VXUS can lead to tax savings, but don't expect a windfall.",
+  "summary": "哈佛教授及前奥巴马经济顾问调整万国基金投资组合，通过分散国内外ETF投资降低税负。",
+  "url": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能引发投资者关注ETF分散投资策略",
+  "cluster_id": "bd8f8a876643",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 9262305611592157229,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5b8fe92e08c55678",
@@ -502527,31 +502558,6 @@
   "pushed": false,
   "sh": 12902863350219473661,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fedeb3609992a751",
-  "ts": "2026-12-09T15:27:58+08:00",
-  "title": "Open3D新架构智能芯片软硬件生态联盟发起",
-  "title_zh": "Open3D新架构智能芯片软硬件生态联盟发起",
-  "body": "【Open3D新架构智能芯片软硬件生态联盟发起】2026腾冲科学家论坛期间，Open3D新架构智能芯片软硬件生态联盟正式发起。清微智能、北京智源人工智能研究院、中国科学院软件研究所、中国计算机行业协会人工智能产业工作委员会、无问芯穹、商汤科技、澎峰科技等相关人员共同启动联盟。",
-  "summary": "2026腾冲科学家论坛期间，Open3D新架构智能芯片软硬件生态联盟正式成立。",
-  "url": "https://finance.eastmoney.com/a/202612093951099653.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1dc67677d684",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1767886924026545665,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
