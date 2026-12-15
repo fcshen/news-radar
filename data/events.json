@@ -1,5 +1,56 @@
 [
  {
+  "id": "9a32ce122756976f",
+  "ts": "2026-12-15T09:48:20+08:00",
+  "title": "Burnham seeks to draw era of cold relations with China to an end as he meets Xi",
+  "title_zh": "英国首相Burnham与习近平会面，寻求结束冷关系",
+  "body": "British Prime Minister Andy Burnham held his first face-to-face meeting with Chinese President Xi Jinping on Monday on the sidelines of the G20 summit in Miami, pledging a “long-term and consistent” approach to China and a partnership “unaffected by temporary matters”. Burnham told Xi that Britain attached great importance to relations with Beijing and wanted to advance a long-term, stable comprehensive strategic partnership based on mutual trust, understanding and respect, according to a...",
+  "summary": "英国首相Burnham在G20峰会期间与习近平会面，承诺对华采取长期稳定的外交政策。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378080/burnham-seeks-draw-era-cold-relations-china-end-he-meets-xi",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3abe1741fad2",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 699326909248884021,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1ba18bc5b88edd4c",
+  "ts": "2026-12-15T09:47:11+08:00",
+  "title": "光大期货：加息预期升温叠加美元八连涨，黄金失守3700美元",
+  "title_zh": "光大期货：加息预期升温叠加美元八连涨，黄金失守3700美元",
+  "body": "12月14日，贵金属承压回落。COMEX黄金收报3686.5美元/盎司，跌幅1.53%；内盘沪金主力夜盘下跌1.01%，报收792.06元/克，白银跌幅较大，工业属性使其波动显著大于黄金。 压制金价的核心变量，是加息预期的二次发酵与美元的持续强势。 市场对1月再度加息25个基点的定价已升至85%，穆萨莱姆等官员明确表示仍需进一步加息。美元指数上涨0.39%至105.919，周线有望连续第八周上涨。一个值得注意的细节是：10年期美债收益率当日反而下行约3个基点至4.859%，但美元走强完全抵消了收益率回落的利好，金价因此未能获得有效支撑。美股回吐涨幅、资金流向美元避险，也从流动性端构成温和压力。地缘层面，胡塞武装袭扰沙特、油轮遇袭等事件通过“油价→通胀→加息”链条传导，对黄金仍是压制而非支撑。 资金与持仓信号同样偏弱。 全球最大黄金ETF SPDR Gold Trust持仓较前一日减少5.12吨至1028.73吨；CFTC数据显示黄金管理基金净多头虽有所增加，但白银净空头进一步扩大，反映资金配置倾向出现分化，贵金属整体的反弹尚缺乏增量资金的确认。（光大期货）",
+  "summary": "COMEX黄金收跌1.53%，沪金主力夜盘下跌1.01%，美元指数上涨，黄金ETF持仓减少。",
+  "url": "https://news.10jqka.com.cn/20261215/c682880289.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 84.2,
+  "level": "L3",
+  "impact": "黄金价格波动可能影响相关ETF和期货产品表现。",
+  "cluster_id": "4106ce2768a4",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 15214786506166540089,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "c9ed0a1eb2af899d",
   "ts": "2026-12-15T09:45:39+08:00",
   "title": "OPENAI首席执行官萨姆·奥特曼出席了在海湖庄园举行的 G20 晚宴",
@@ -12,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ef675e1d3249",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2930862397292554284,
-  "reason": "tier=55 ent=1['openai'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['openai'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "20dbcaa79ea947ce",
@@ -36,16 +88,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "AI视频创作平台可能受益",
   "cluster_id": "fc7049dc264e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12560385113387986945,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1951,17 +2004,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6c127ef67804",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2370360578903820647,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "3c065d4165c7573b",
@@ -2124,16 +2178,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "可能影响市场情绪和预期，需关注后续政策动向。",
   "cluster_id": "425e8ac94361",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1333920413467616406,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502640,58 +502695,6 @@
   "pushed": false,
   "sh": 16892782972627063183,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "85152499aacd0e8e",
-  "ts": "2026-12-08T17:11:36+08:00",
-  "title": "李在明将携三星、SK掌门人赴光州 四座半导体晶圆厂计划提速",
-  "title_zh": "李在明将携三星、SK掌门人赴光州 四座半导体晶圆厂计划提速",
-  "body": "金十数据12月8日讯，据韩媒报道，韩国总统李在明预计将于下月初与三星电子会长李在镕、SK集团会长崔泰源一同访问全罗南道光州特别市，签署半导体国家产业园区入驻协议，并讨论湖南地区半导体工厂的具体建设方案。外界预计，李在明此前称其押上政治前途推动的湖南地区半导体产业发展，将由此进入实质性推进阶段。据韩国财界8日消息，李在镕和崔泰源正协调行程，计划最早于下月第二周访问光州。原定于12月第二周举行的签约仪式，因需要协调企业及政府主要出席人员的日程，已推迟至明年1月。随着签约时间推迟，两家公司也在考虑制定更具体的项目计划，并于签约当天公布，包括投资规模、晶圆厂建设时间表以及追加投资的可能性，以推动项目从意向确认转向实质性实施。目前公布的官方计划是在光州军用机场搬迁预定用地周边约250万坪土地上，由三星电子和SK海力士各建设两座存储芯片生产厂，总计四座晶圆厂。两家企业的用地分配方向也已初步明确，SK海力士拟获得交通条件相对便利的北部约100万坪土地，三星电子则拟获得南部约120万坪土地。",
-  "summary": "韩国总统李在明将访问光州，与三星、SK签署半导体园区入驻协议，讨论湖南地区半导体工厂建设方案。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "韩国半导体产业加速，可能影响相关产业链公司业绩。",
-  "cluster_id": "5825da24ad02",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1564679566167763195,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f6fb1be6b69ec637",
-  "ts": "2026-12-08T17:10:42+08:00",
-  "title": "时代新材：截至11月电池封装产品年内新签订单超15亿元",
-  "title_zh": "时代新材：截至11月电池封装产品年内新签订单超15亿元",
-  "body": "时代新材(600458)12月8日在互动平台表示，公司电池封装产品截至11月年内新签订单超15亿元，其中储能领域占比超30%。自下半年以来，公司电池封装产品生产能力持续改善提升，整体产线利用率稳定在良好水平。",
-  "summary": "时代新材电池封装产品11月新签订单超15亿元，储能领域占比超30%，产线利用率稳定。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmknf6669883.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "公司业绩提升，可能影响相关产业链股票表现。",
-  "cluster_id": "c705be6a1b8b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16228086279876235458,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
