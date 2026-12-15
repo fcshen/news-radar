@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0227787884de",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2004635295115486865,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "e1bf69862f36c260",
@@ -121,6 +122,31 @@
   "pushed": false,
   "sh": 4218484256884517514,
   "reason": "tier=55 ent=2['沙特', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6436f101d700a8c0",
+  "ts": "2026-12-16T03:10:43+08:00",
+  "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+  "title_zh": "以太坊测试更快质押退出，20亿美元ETH待提取",
+  "body": "The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price.",
+  "summary": "以太坊Glamsterdam升级可能将每日提取容量提高五倍以上。",
+  "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响以太坊价格波动。",
+  "cluster_id": "d295e76cf26e",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 15004920201148661493,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -1314,6 +1340,31 @@
   "pushed": false,
   "sh": 3131419158621869342,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "55df1e6f1781de7a",
+  "ts": "2026-12-16T02:39:10+08:00",
+  "title": "LA Lakers’ cable-TV brawl mixes sport with high drama",
+  "title_zh": "洛杉矶湖人队有线电视斗殴，查特通信面临取消转播协议威胁",
+  "body": "Charter Communications, under pressure from mobile video and streaming services, threatens to pull plug on broadcast deal",
+  "summary": "洛杉矶湖人队有线电视斗殴事件，查特通信面临取消与球队转播协议威胁。",
+  "url": "https://www.ft.com/content/d416e7fc-2f2e-4ec0-b7d1-2f726cb066a6?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e9a36c073d7f",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 10161012601690665368,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502500,55 +502551,5 @@
   "pushed": false,
   "sh": 100185469755936843,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "84fcd17573b866c6",
-  "ts": "2026-12-09T15:48:29+08:00",
-  "title": "振东制药(300158)：振东制药：关于收购广东龙创基药业有限公司股权进展暨完成第一期工商变更登记的公告",
-  "title_zh": "振东制药(300158)：振东制药：关于收购广东龙创基药业有限公司股权进展暨完成第一期工商变更登记的公告",
-  "body": "振东制药(300158)：振东制药：关于收购广东龙创基药业有限公司股权进展暨完成第一期工商变更登记的公告",
-  "summary": "振东制药完成收购广东龙创基药业有限公司股权第一期工商变更登记。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-09/43a83779-268c-44ad-a84f-01ce9de42665.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52,
-  "level": "L1",
-  "impact": "可能影响振东制药股价及行业板块表现。",
-  "cluster_id": "57882a16fd55",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 9285336665583860190,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4e8f01ad5fe4199d",
-  "ts": "2026-12-09T15:47:58+08:00",
-  "title": "Diageo stock rating upgraded by BNP Paribas Exane on cost savings, upside potential",
-  "title_zh": "帝亚吉欧股价获BNP Paribas Exane上调评级",
-  "body": "",
-  "summary": "BNP Paribas Exane因成本节约和上行潜力上调帝亚吉欧股票评级。",
-  "url": "https://www.investing.com/news/analyst-ratings/diageo-stock-rating-upgraded-by-bnp-paribas-exane-on-cost-savings-upside-potential-93CH-5075538",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能提振相关股票表现",
-  "cluster_id": "8b74ff988d18",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 16017411293238428758,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
