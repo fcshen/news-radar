@@ -1,5 +1,54 @@
 [
  {
+  "id": "94f0b48b94d16a86",
+  "ts": "2026-12-16T06:53:15+08:00",
+  "title": "US lawmakers question TikTok’s independence from China’s ByteDance",
+  "title_zh": "美国议员质疑TikTok与字节跳动独立性",
+  "body": "Nearly a year after a new joint venture allowed TikTok to continue operating in the United States after major restructuring to safeguard national security, House lawmakers from both parties on Tuesday pressed the company on whether it was truly independent from China’s ByteDance. “If TikTok still depends on ByteDance to operate its algorithm, conduct its advertising business or power its commercial platform, then this may not be divestiture at all,” Jill Tokuda, a Democrat from Hawaii, said,...",
+  "summary": "TikTok新合资公司成立近一年，美国议员质疑其是否真正独立于字节跳动。",
+  "url": "https://www.scmp.com/news/us/article/3378230/us-lawmakers-question-tiktoks-independence-chinas-bytedance",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a79386b26bcd",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 203089323898230854,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c4ee01c929cdd3fc",
+  "ts": "2026-12-16T06:52:29+08:00",
+  "title": "德国总理默茨：与土耳其的关系潜力巨大，无论是在经济和能源，还是在外交和安全政策方面",
+  "title_zh": "",
+  "body": "德国总理默茨：与土耳其的关系潜力巨大，无论是在经济和能源，还是在外交和安全政策方面。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c5906f9f8baf",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17202646142089541437,
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "b8e558efdb7a2b10",
   "ts": "2026-12-16T06:50:57+08:00",
   "title": "特朗普将美股年内涨幅回吐归咎于选举",
@@ -37,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "d6e9dd8bbbcc",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 611996824302142518,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -2087,17 +2137,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a5d7c5e4e1f2",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 7416327728271523138,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "740a356f026a9515",
@@ -7215,17 +7266,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "519432809da6",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3631968532917808533,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "096f6edb1cf656aa",
@@ -502477,54 +502529,5 @@
   "pushed": false,
   "sh": 6394972132991109425,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "48a7a550b74e4318",
-  "ts": "2026-12-09T17:08:04+08:00",
-  "title": "国台办：阻挠两岸旅游交流只会错失大陆客源红利",
-  "title_zh": "国台办：阻挠两岸旅游交流只会错失大陆客源红利",
-  "body": "中新社北京12月9日电 (记者 刘大炜 李百加)国务院台办发言人朱凤莲9日在北京指出，民进党当局出于谋“独”本性和政治私利，以种种借口干扰阻挠两岸旅游交流合作，只会错失大陆庞大的客源红利，损害岛内旅游业者和广大民众利益福祉。",
-  "summary": "国台办发言人指出，民进党当局干扰阻挠两岸旅游交流，损害旅游业者和民众利益。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745619.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "两岸旅游交流受阻可能影响相关行业投资情绪",
-  "cluster_id": "5d0d355405cf",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 161286636668460182,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "262caae81f4e6427",
-  "ts": "2026-12-09T17:07:49+08:00",
-  "title": "Navan公司上调全年营收和营业利润预期，其盘前股价上涨13%",
-  "title_zh": "",
-  "body": "Navan公司上调全年营收和营业利润预期，其盘前股价上涨13%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5628922.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e2a5cd90caf0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12049908651784110878,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3"
  }
 ]
