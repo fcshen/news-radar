@@ -1,5 +1,53 @@
 [
  {
+  "id": "6d149d89357ed999",
+  "ts": "2026-12-15T23:25:35+08:00",
+  "title": "特朗普：（对阿塞拜疆、亚美尼亚总统阿利耶夫与帕希尼扬）接下来两年，你们会顺顺利利",
+  "title_zh": "",
+  "body": "在此之后，如果有需要，我来担任你们的调解人，可以吗？任何问题，我们都能解决。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "59984b465dc6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5348598815520809612,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "7c74cda6444c7fc2",
+  "ts": "2026-12-15T23:23:16+08:00",
+  "title": "SC原油主力合约日内跌超2.00%，现报532.90元/桶",
+  "title_zh": "",
+  "body": "SC原油主力合约日内跌超2.00%，现报532.90元/桶。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6a84c9df7c67",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12397149211912054883,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "be1f669db1d70e5c",
   "ts": "2026-12-15T23:23:04+08:00",
   "title": "美国贸易代表格里尔：（谈可能与加拿大达成的贸易协议）认为目前一切已推进到五码线附近",
@@ -72,6 +120,31 @@
   "pushed": false,
   "sh": 13267167429461375069,
   "reason": "tier=55 ent=2['印度', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "1f4c67c6e0577c85",
+  "ts": "2026-12-15T23:21:47+08:00",
+  "title": "In Trade Rivalry, the U.S. Has the Chips but China Controls the Robots",
+  "title_zh": "在贸易竞争中，美国拥有芯片，但中国控制着机器人",
+  "body": "In a world in which supply chains are being weaponized, countries are looking for the next technological choke points that they can control.",
+  "summary": "全球供应链武器化，各国寻求控制下一技术瓶颈。",
+  "url": "https://www.nytimes.com/2026/12/15/business/us-china-trade-war-chips-robots.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.0,
+  "level": "L0",
+  "impact": "供应链紧张可能影响相关产业链公司业绩。",
+  "cluster_id": "2968a682fc19",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 271672752427566283,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "6f4e3e3b650a10b1",
@@ -3299,16 +3372,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "37bc745cc601",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2509275129361253617,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "5458e2651f163f3f",
@@ -502634,82 +502708,6 @@
   "pushed": false,
   "sh": 8593049939012232273,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "645430bffdec164a",
-  "ts": "2026-12-09T13:08:26+08:00",
-  "title": "日本就5500亿美元投资计划争端向美国提出抗议",
-  "title_zh": "日本就5500亿美元投资计划争端向美国提出抗议",
-  "body": "金十数据12月9日讯，据英国金融时报报道，随着围绕一项5500亿美元投资计划的紧张局势升级，日本已正式提出抗议，反对美方要求其为小型模块化核反应堆及关键矿产项目提供资金。该投资计划是日本此前为争取关税减免而与美国谈判达成的协议。据两名知情人士透露，日本经济产业大臣赤泽亮正已致函美国商务部长卢特尼克，要求美国撤回资金申请。美国要求日本在45天内为上述两个项目支付资金，但东京方面认为这一要求并不合理，因为双方尚未就核事故责任问题达成一致，两个关键矿产项目的商业可行性也尚未得到确认。付款期限预计将在圣诞节前几天到期。知情人士补充称，美国高级官员尚未对这两封信函作出回应。",
-  "summary": "日本抗议美国要求其资金支持小型核反应堆和关键矿产项目，双方未就核事故责任和项目可行性达成一致。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "可能影响美日贸易关系及两国相关产业投资。",
-  "cluster_id": "3534711212c2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5961594256408116921,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0c69e9951ef41d45",
-  "ts": "2026-12-09T13:07:55+08:00",
-  "title": "罗罗在珠海航展签署多项发动机服务协议",
-  "title_zh": "罗罗在珠海航展签署多项发动机服务协议",
-  "body": "12月9日，据罗尔斯罗伊斯消息，罗尔斯-罗伊斯在第十六届中国国际航空航天博览会期间，与南航国际融资租赁有限公司及广州航润技术集团股份有限公司分别签署发动机服务协议。根据协议，罗罗为南航租赁将新引进的空客A350飞机搭载的遄达XWB-84发动机提供相关服务及资产管理支持。此外，罗罗与航润技术签署SelectCare发动机服务协议，覆盖航润技术旗下搭载8台遄达700发动机的机队。",
-  "summary": "罗尔斯-罗伊斯与南航租赁及航润技术签署发动机服务协议，涉及空客A350和遄达700发动机。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpias2359705.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "航空发动机服务协议可能影响相关航空股和航空设备供应商股价。",
-  "cluster_id": "962a02a0150b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4696301123926005214,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "58192959d2f5eb20",
-  "ts": "2026-12-09T13:07:50+08:00",
-  "title": "国际金融协会：全球债务规模持续攀升 多重风险凸显",
-  "title_zh": "国际金融协会：全球债务规模持续攀升 多重风险凸显",
-  "body": "国际金融协会8日发布报告显示，全球债务规模继续升高，再融资成本上升让私募股权债务、美国消费者信贷和人工智能投资等领域暴露出脆弱性。报告指出，截至今年9月底，全球债务规模比2025年底增加16万亿美元，达到372万亿美元，占全球国内生产总值（GDP）的比重从2025年底的309%升至接近311%。其中，政府债务占全球GDP的比重从去年底的93.6%升至95.1%。新兴市场政府债务占其GDP的比重升至78%。法国、比利时、芬兰和挪威等国政府债务占GDP比重升高。",
-  "summary": "全球债务规模持续增长，政府债务占比上升，新兴市场债务负担加重。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2699746.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "全球债务风险可能影响市场情绪和流动性。",
-  "cluster_id": "326a1769d5b2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1611221008811973595,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
