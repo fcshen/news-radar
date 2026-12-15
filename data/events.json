@@ -1,5 +1,29 @@
 [
  {
+  "id": "b591cb28138df782",
+  "ts": "2026-12-16T07:36:40+08:00",
+  "title": "泽连斯基表示，如果辞职有助于结束俄乌冲突，他愿立即离任且不再参选",
+  "title_zh": "",
+  "body": "与此同时，乌方愿意以现有战线为界冻结冲突，但要求获得美国支持的安全保障。点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237700",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 42.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a9ac89967cf5",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4573343741678166911,
+  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=4"
+ },
+ {
   "id": "a9c7a36e7bf309d5",
   "ts": "2026-12-16T07:35:10+08:00",
   "title": "国际货币基金组织：阿根廷已做出额外调整，旨在吸引新的投资流",
@@ -46,6 +70,31 @@
   "pushed": false,
   "sh": 13739574078421217455,
   "reason": "tier=55 ent=2['IMF', 'imf'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "e38ea9165c752716",
+  "ts": "2026-12-16T07:34:10+08:00",
+  "title": "发债重启释放政策暖意 多家房企化债取得新进展",
+  "title_zh": "发债重启释放政策暖意 多家房企化债取得新进展",
+  "body": "【发债重启释放政策暖意 多家房企化债取得新进展】近段时间以来，房企化债进入集中窗口期，也陆续取得新进展。业内人士认为，债务重组并非“免死金牌”，多数出险房企也面临“二次闯关”，原因在于重组方案的诸多假设建立在销售回暖与资产顺利变现的预期之上。多数方案以销售回款作为后续偿债的主要来源，意图以时间换空间。",
+  "summary": "房企化债进入集中窗口期，多家房企取得新进展。",
+  "url": "https://bond.eastmoney.com/a/202612163956192473.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "房企债务重组可能影响相关股票和债券表现。",
+  "cluster_id": "51512d994412",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14500100030730114186,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "d325f914c2dbdefc",
@@ -183,16 +232,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "国产芯片需求增长，相关产业链公司受益。",
   "cluster_id": "8f1427d0a07a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4866290047908143924,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -317,6 +367,31 @@
   "pushed": false,
   "sh": 2337233808352258664,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "bfd1ddac985f2090",
+  "ts": "2026-12-16T07:30:11+08:00",
+  "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
+  "title_zh": "债券市场衰退信号，倒挂收益率曲线，这次不令人恐慌",
+  "body": "For the first time in about two years, the bond market’s favorite recession indicator is close to flashing a warning sign — except this time, it’s not really scaring anybody.",
+  "summary": "债券市场衰退指标首次两年内接近发出警告，但此次未引起恐慌。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "可能引发对经济衰退担忧，影响市场情绪。",
+  "cluster_id": "beb55d19921d",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5066564920688410678,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -592,6 +667,31 @@
   "engine": "primary"
  },
  {
+  "id": "705d9dd47bd27729",
+  "ts": "2026-12-16T07:22:40+08:00",
+  "title": "习言道｜坚持把发展经济的着力点放在实体经济上",
+  "title_zh": "习言道｜坚持把发展经济的着力点放在实体经济上",
+  "body": "12月16日出版的《求是》杂志发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《扎扎实实建设现代化产业体系》。这是习近平总书记2017年10月至2026年1月期间有关重要论述的节录。",
+  "summary": "习近平发表文章强调实体经济是发展经济的着力点。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749406.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "可能强化对实体经济的政策支持，影响相关板块表现。",
+  "cluster_id": "0c105e3dbd7a",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 8119044114824187728,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e26b12b9fecba3e1",
   "ts": "2026-12-16T07:22:34+08:00",
   "title": "11月社零增速小幅回升，未来能否延续？",
@@ -805,16 +905,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能影响交通和物流，对部分行业如农业、运输等产生短期影响。",
   "cluster_id": "55147715656e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11854179371566762703,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502402,107 +502503,6 @@
   "pushed": false,
   "sh": 7919689417704538618,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dd98c07b21547263",
-  "ts": "2026-12-09T17:29:46+08:00",
-  "title": "晶晨股份：BIS新规对公司没有影响",
-  "title_zh": "晶晨股份：BIS新规对公司无影响",
-  "body": "晶晨股份在12月9日举行的2026年第三季度业绩说明会上表示，公司持续关注相关产业政策及外部环境变化，目前各项生产经营活动正常，BIS新规对公司没有影响。",
-  "summary": "晶晨股份表示，BIS新规对其无影响，生产经营正常。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2795540.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "晶晨股份业绩稳定，可能对相关产业链个股表现有正面影响。",
-  "cluster_id": "c96ec631f45e",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2521069480099791123,
-  "reason": "tier=55 ent=2['BIS', 'bis'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "cd8855a1301ee7c2",
-  "ts": "2026-12-09T17:29:44+08:00",
-  "title": "B&M Shares Head for Record Year as Turnaround Takes Hold",
-  "title_zh": "B&M 股票迈向创纪录年度，转型成功",
-  "body": "A turnaround at UK discount retailer B M is delivering a stock-market revival, putting the shares on track for their best year on record.",
-  "summary": "英国折扣零售商B&M股价回升，有望创历史最佳年度表现。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/b-m-shares-head-for-record-year-as-turnaround-takes-hold",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "可能提振相关零售股表现",
-  "cluster_id": "4545c9bd4aad",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15518774512367222358,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "b6858bc85d02f3ff",
-  "ts": "2026-12-09T17:29:29+08:00",
-  "title": "欧空局局长约瑟夫·阿施巴赫：用于载人航天能力的100亿欧元所需估算尚未包含业界共同出资",
-  "title_zh": "",
-  "body": "欧空局局长约瑟夫·阿施巴赫：用于载人航天能力的100亿欧元所需估算尚未包含业界共同出资。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ff962e77464",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13516573664684645398,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "39031ca325f90bc2",
-  "ts": "2026-12-09T17:29:14+08:00",
-  "title": "欧洲空间局局长约瑟夫·阿施巴赫表示，欧洲空间局估计需要10年内获得100亿欧元资金，以建设载人航天能力",
-  "title_zh": "欧洲空间局局长约瑟夫·阿施巴赫表示，欧洲空间局估计需要10年内获得100亿欧元资金，以建设载人航天能力",
-  "body": "欧洲空间局局长约瑟夫·阿施巴赫表示，欧洲空间局估计需要10年内获得100亿欧元资金，以建设载人航天能力。",
-  "summary": "欧洲空间局预计10年内需100亿欧元资金建设载人航天能力。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6414278.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "可能影响航天相关产业链投资。",
-  "cluster_id": "1fe3a71529e1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14645082773272730910,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  }
 ]
