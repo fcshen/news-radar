@@ -1,5 +1,55 @@
 [
  {
+  "id": "11dd2ebe90f6bdbb",
+  "ts": "2026-12-16T02:54:14+08:00",
+  "title": "也门近海一散货船遭非法登船 船长已重新取得控制权",
+  "title_zh": "也门近海一散货船遭非法登船 船长已重新取得控制权",
+  "body": "据英国海上贸易行动办公室15日通报，一艘散货船当天在也门附近海域遭非法登船。目前，船长和船员已重新取得船只控制权，但该船驾驶台受损。（新华社）",
+  "summary": "一艘散货船在也门近海遭非法登船，船长已恢复控制，驾驶台受损。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8ca096309c2a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9816074978713153033,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "634afd00c6f04be7",
+  "ts": "2026-12-16T02:52:58+08:00",
+  "title": "内蒙古新发现长城遗迹20处",
+  "title_zh": "内蒙古新发现长城遗迹20处",
+  "body": "据内蒙古自治区文物考古研究院消息，2026年考古人员在内蒙古鄂尔多斯市、呼和浩特市南部片区进行考古调查，共登记新增长城遗迹20处，其中长城墙体（壕堑）7段、烽火台13座。（央视新闻）",
+  "summary": "内蒙古考古发现20处长城遗迹，包括墙体和烽火台。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehcnz1950008.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "474cf3f7c3e5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5197531755460063384,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "13062fdbe64b0634",
   "ts": "2026-12-16T02:52:35+08:00",
   "title": "美联储威廉姆斯：关税推高了美国通胀，而非其他国家的通胀",
@@ -70,6 +120,31 @@
   "pushed": false,
   "sh": 3965100236137340644,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "716b4a563d7765f6",
+  "ts": "2026-12-16T02:51:03+08:00",
+  "title": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
+  "title_zh": "美联储威廉姆斯：需进一步加息以抑制通胀",
+  "body": "Federal Reserve Bank of New York President John Williams said interest rates will need to be raised further by the US central bank to rein in inflation that he called “persistently too high.” Williams spoke Tuesday at a Bloomberg event. (Source: Bloomberg)",
+  "summary": "纽约联邦储备银行行长威廉姆斯表示，为控制“持续过高”的通胀，美国联邦储备银行需要进一步加息。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-15/fed-s-williams-more-tightening-needed-to-curb-inflation-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.6,
+  "level": "L1",
+  "impact": "美联储加息预期增强，可能影响风险资产表现。",
+  "cluster_id": "ea526ae0b22e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 328412040964761648,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "8ba131ab35c2d1d5",
@@ -1204,16 +1279,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "3a375889025c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10350999199522279778,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "b946a3121a7904ba",
@@ -502469,80 +502545,5 @@
   "pushed": false,
   "sh": 16323764225229972736,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "f7d93604ec693b34",
-  "ts": "2026-12-09T15:42:29+08:00",
-  "title": "恒光股份(301118)：恒光股份：关于为全资子公司提供担保的进展公告",
-  "title_zh": "",
-  "body": "恒光股份(301118)：恒光股份：关于为全资子公司提供担保的进展公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-09/fd8d8bb6-f3c0-43a6-8675-948a55b7de59.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2e7857d2e610",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 4808084524408905163,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "f11f71743456f7bb",
-  "ts": "2026-12-09T15:42:24+08:00",
-  "title": "机构：DRAM市场将在2027年持续紧缺",
-  "title_zh": "机构：DRAM市场将在2027年持续紧缺",
-  "body": "TrendForce集邦咨询资深研究副总经理吴雅婷日前表示，在AI基建需求推动下，DRAM市场将在2027年持续紧缺。供应端而言，即便DRAM供应商积极扩产，2027年晶圆投片增长预估仅15%、并且显著的位元增长贡献需至2028年方显现。需求端则呈现消费级产品弱、Server强的趋势，其中，HBM、Server DRAM、Server LPDRAM在2027年仍将供不应求，促使AI Server、General Server需求端陆续下修搭载规格，带动低容量RDIMM、8hi HBM需求回升。",
-  "summary": "TrendForce预测，AI基建需求推动下，2027年DRAM市场持续紧缺，供应增长有限，需求端Server DRAM等供不应求。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "芯片相关股票或ETF可能受影响",
-  "cluster_id": "e289a20c4ea2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10898733226915840769,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1bf272fc0db65636",
-  "ts": "2026-12-09T15:42:08+08:00",
-  "title": "采油现场产出“风光能”",
-  "title_zh": "",
-  "body": "中新网兰州12月9日电 (李颖)采油现场里，如何产出风电和光电？",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745544.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b869732401d2",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 5260292607046642982,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
