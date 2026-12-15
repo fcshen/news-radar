@@ -150,6 +150,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
+  "id": "ed53a301471e1723",
+  "ts": "2026-12-16T02:51:59+08:00",
+  "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+  "title_zh": "特朗普将接待新任以色列总理Gadi Eisenkot",
+  "body": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
+  "summary": "美国总统特朗普确认将在未来一周接待新当选的以色列总理Gadi Eisenkot。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e259849b0724",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3672653645623982105,
+  "reason": "tier=55 ent=2['israel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "716b4a563d7765f6",
   "ts": "2026-12-16T02:51:03+08:00",
   "title": "Fed’s Williams Says More Tightening Needed to Curb ‘Too High’ Inflation",
@@ -502523,31 +502548,6 @@
   "pushed": false,
   "sh": 3322927106554291695,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b8afce88e9230d01",
-  "ts": "2026-12-09T15:42:37+08:00",
-  "title": "Samsung to buy Modexus in record $14.5 billion deal, its latest bet on data centre cooling",
-  "title_zh": "三星以145亿美元收购Modexus，加码数据中心冷却技术",
-  "body": "",
-  "summary": "三星以145亿美元收购数据中心冷却技术公司Modexus。",
-  "url": "https://www.investing.com/news/stock-market-news/samsung-electronics-to-buy-modexus-solutions-for-145-billion-in-its-biggest-acquisition-5075049",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "数据中心相关产业链或受关注。",
-  "cluster_id": "8e107a82c2c6",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 11059846052839326636,
-  "reason": "tier=55 ent=1['samsung'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
