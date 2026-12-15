@@ -1,5 +1,56 @@
 [
  {
+  "id": "e9ae0e3feccce49b",
+  "ts": "2026-12-16T07:26:01+08:00",
+  "title": "6G商用后无线网络上下行速率将再上台阶 将成AI原生时代基础设施",
+  "title_zh": "6G商用后无线网络上下行速率将再上台阶 将成AI原生时代基础设施",
+  "body": "移动通信技术每十年迭代一次，站在2026年末的时点，6G窗口已然打开。近日，证券时报记者从业内人士处获悉，按照目前的时间规划，全球范围6G标准有望于2029年3月冻结，届时，6G将正式迈入商用阶段；而在本月，一场围绕6G原生AI（人工智能）究竟如何落地的标准制定会议，将继续上演各方博弈。从国内政策牵引来看，今年6月，工业和信息化部发布6G创新发展部省协同试点专项行动的通知，确立了国家统筹、地方差异化探索的试点机制；11月，工业和信息化部同意在8省市开展6G试点，该试点工作已正式启动。根据《新一代通信网建设实施方案》，6G也被纳入国家新型信息基础设施建设整体布局。记者注意到，自9月中国移动与高通完成3GPP定义下U6G频段6G原型基站与终端原型对接测试以来，多家厂商已利用云化基站、原型终端等设备打通6G试验链路。业内反馈，6G商用后，无线网络上下行速率将再上台阶，下行速率超万兆，上行速率可接近千兆，满足AI时代更多的上传需求。",
+  "summary": "6G标准预计2029年冻结，商用后网络速率大幅提升，支持AI需求。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqav1837977.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "通信设备、芯片行业受益",
+  "cluster_id": "b28c2a8df313",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 3311044296762659855,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "54ae1c5a9d84fbdd",
+  "ts": "2026-12-16T07:24:19+08:00",
+  "title": "Ukraine, AI, energy security dominate final day of G20 discussions",
+  "title_zh": "乌克兰、人工智能、能源安全主导G20最后一天讨论",
+  "body": "Ukraine was a focus of the G20 summit despite being excluded from the two-day meeting of global leaders in Miami.",
+  "summary": "乌克兰成为G20峰会焦点，尽管其未参加在迈阿密的两天会议。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dcf47552f7cf",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5264010085401624666,
+  "reason": "tier=55 ent=1['ukraine'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e26b12b9fecba3e1",
   "ts": "2026-12-16T07:22:34+08:00",
   "title": "11月社零增速小幅回升，未来能否延续？",
@@ -22,6 +73,31 @@
   "pushed": false,
   "sh": 181749900377802308,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "c5ad29e0f94bfb11",
+  "ts": "2026-12-16T07:22:31+08:00",
+  "title": "Palestinian VP urges Israel to lift Gaza siege and end settler violence",
+  "title_zh": "巴勒斯坦副总统呼吁以色列解除加沙封锁及结束定居者暴力",
+  "body": "Palestinian VP Hussein al-Sheikh urged Israel to allow aid into Gaza and end settler violence.",
+  "summary": "巴勒斯坦副总统希森·阿尔·谢赫呼吁以色列允许援助进入加沙并结束定居者暴力。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/palestinian-vp-urges-israel-to-lift-gaza-siege-and-end-settler-violence?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3020050722bd",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2672926057197473039,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "d1b2af53ca77c68e",
@@ -62,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "张雪机车出口业务增长或影响相关产业链公司业绩。",
   "cluster_id": "8bcebcdeb57c",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11674367348588428324,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -619,6 +696,30 @@
   "sh": 2434907835649733988,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "76b8589d392089bd",
+  "ts": "2026-12-16T07:09:30+08:00",
+  "title": "习言道｜合力实现全球能源共享富足的美好愿景",
+  "title_zh": "",
+  "body": "当地时间12月15日，国家主席习近平在二十国集团领导人迈阿密峰会第二阶段会议关于“能源富足”议题的讲话中指出——",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749407.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "efe7ca656c79",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 17905439722072945207,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
   "id": "a9a9a307eeac09d2",
@@ -1379,7 +1480,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5ec7e340995c",
@@ -1387,11 +1488,12 @@
    "金十数据",
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4538749239513171358,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=1"
  },
  {
   "id": "c50e77597588af3d",
@@ -502407,109 +502509,6 @@
   "pushed": false,
   "sh": 4797193430805524480,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "4b00fbeef59172c0",
-  "ts": "2026-12-09T17:22:54+08:00",
-  "title": "Twenty-five years of China in the WTO",
-  "title_zh": "中国加入WTO二十五年",
-  "body": "–",
-  "summary": "中国加入世界贸易组织（WTO）已满25年。",
-  "url": "https://www.scmp.com/plus/economy/china-economy/article/3377429/twenty-five-years-china-wto",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.0,
-  "level": "L0",
-  "impact": "可能影响中国对外贸易和外资政策，间接影响相关行业表现。",
-  "cluster_id": "66f8855327fe",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9456482567621969922,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "4f557301f0be30ee",
-  "ts": "2026-12-09T17:22:29+08:00",
-  "title": "具体拟实施方式包括：1、通过直接或者通过合伙企业受让公司全资子公司上海岩思类脑人工智能研究院有限公司及西藏岩山科技有限公",
-  "title_zh": "具体拟实施方式包括：1、通过直接或者通过合伙企业受让公司全资子公司上海岩思类脑人工智能研究院有限公司及西藏岩山科技有限公",
-  "body": "司（曾用名：西藏岩山投资管理有限公司）持有的神思动量股权，受让现有股权方式将构成神思动量股权激励。2、通过相关知识产权作价入股增资等方式实现持股，公司将根据增资入股时实际确定的作价，结合相关法律法规、上市规则及《公司章程》等有关规定，判断是否需要就该事项单独履行相应的审议程序。 本次增资扩股及股权激励实施后，公司将根据神思动量业务发展需要对其持续投入，并推动更多前沿方向研发。 本次增资扩股及现有股东转让股权的形式实施团队成员持股将分阶段进行，本次整体方案实施完毕后，公司将持有不低于神思动量目前注册资本的30%。",
-  "summary": "神思动量股权激励，公司增资扩股，持股比例将达30%",
-  "url": "https://wallstreetcn.com/livenews/3212684",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响公司研发投入和业绩预期",
-  "cluster_id": "e01f25624a00",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2736964279649791878,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "d84a98a28fd5bdc2",
-  "ts": "2026-12-09T17:22:05+08:00",
-  "title": "华为混合云联合产业发布企业数智能化转型报告",
-  "title_zh": "华为混合云联合产业发布企业数智化转型报告",
-  "body": "12月9日，华为混合云联合产业界共同发布《先进混合云赋能企业数智化转型研究报告》。报告指出，企业数智化转型已成为发展新质生产力、培育智能经济的关键引擎。随着大模型与智能体加速走向生产一线，企业数智化建设正从“应用驱动”向“智能驱动”演进，对数据自主自治、AI自主调度的需求持续提升。混合云兼顾安全管控与弹性算力供给，能够更好适配企业转型需求。",
-  "summary": "华为发布《先进混合云赋能企业数智化转型研究报告》，强调企业数智化转型重要性。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2789857.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "企业数智化转型可能推动相关技术及服务需求增长。",
-  "cluster_id": "3025b4996cf4",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4924630862392052898,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "5e6d0a088e137fdf",
-  "ts": "2026-12-09T17:22:04+08:00",
-  "title": "首开股份：拟非公开发行公司债券规模不超过188亿元",
-  "title_zh": "首开股份：拟非公开发行公司债券规模不超过188亿元",
-  "body": "首开股份公告，公司第十一届董事会第六次会议审议通过多项议案。公司拟面向专业投资者非公开发行公司债券，票面总额不超过188亿元，期限不超过10年，募集资金用于偿还到期、回售或赎回的公司债券及阶段性补充流动资金等，该议案尚需提请股东会审议。同时，公司拟对部分中期票据实施现金要约收购，收购规模合计不超过24亿元。此外，董事会同意为福州首融房地产开发有限公司申请融资提供担保，该笔贷款余额16.49亿元，到期日拟由2028年11月2日调整至2032年5月2日。",
-  "summary": "首开股份拟非公开发行债券，规模188亿元，用于偿还债务及补充流动资金。",
-  "url": "https://news.10jqka.com.cn/20261209/c682708755.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "公司债发行可能影响市场资金面，需关注投资者情绪。",
-  "cluster_id": "6acc06aef4e6",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15396588242737175913,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
