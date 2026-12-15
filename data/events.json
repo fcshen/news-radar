@@ -1,5 +1,54 @@
 [
  {
+  "id": "f3291fe234804dd3",
+  "ts": "2026-12-16T01:33:08+08:00",
+  "title": "丰田在美国召回约12.2万辆Tundra和Sequoia汽车",
+  "title_zh": "",
+  "body": "丰田在美国召回约12.2万辆Tundra和Sequoia汽车。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4f866ba3aaf9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1321477492639926153,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "83e44024b9439ab8",
+  "ts": "2026-12-16T01:29:27+08:00",
+  "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+  "title_zh": "Anthropic 股票解锁，英伟达领导层风波推动 Decrypt 交易，比特币和以太坊上涨，NEAR 下跌",
+  "body": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid.",
+  "summary": "Anthropic 股票解锁，英伟达领导层变动，比特币和以太坊上涨，NEAR 下跌。",
+  "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "1eb844487d18",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 9610800361071197857,
+  "reason": "tier=55 ent=1['nvda'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b6820b61c637d766",
   "ts": "2026-12-16T01:28:24+08:00",
   "title": "美国信安金融集团（Principal Financial Group）表示，其系统已恢复，客户重新获得了账户访问权限，结",
@@ -502535,56 +502584,6 @@
   "pushed": false,
   "sh": 16881525980932641878,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1e74c56974ddfb7b",
-  "ts": "2026-12-09T15:03:28+08:00",
-  "title": "金十图示：2026年12月09日（周三）上海金午盘价为806.13元/克，较国际金价(805.8元/克)，高0.33元/",
-  "title_zh": "",
-  "body": "克",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "935ac2450e23",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 83849397796393243,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "124f41bfea343e3f",
-  "ts": "2026-12-09T15:03:27+08:00",
-  "title": "Only half of euro zone workers find AI useful, ECB poll shows",
-  "title_zh": "欧洲央行调查：仅一半欧元区员工认为AI有用",
-  "body": "",
-  "summary": "欧洲央行调查显示，仅一半欧元区员工认为人工智能对工作有帮助。",
-  "url": "https://www.channelnewsasia.com/business/only-half-euro-zone-workers-find-ai-useful-ecb-poll-shows-6647451",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bfbba213970e",
-  "sources": [
-   "CNA Business",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7695113155125575959,
-  "reason": "tier=55 ent=1['ecb'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
