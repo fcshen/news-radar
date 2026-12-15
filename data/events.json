@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "35e5d89ffa12",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6226900014722744428,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6ef296153bb71896",
@@ -46,6 +47,31 @@
   "pushed": false,
   "sh": 8121093548600488612,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9603f5adb748e93d",
+  "ts": "2026-12-16T01:52:00+08:00",
+  "title": "Trump talks up nuclear fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+  "title_zh": "特朗普赞扬核聚变潜力，特朗普媒体股东批准融合公司合并",
+  "body": "In a discussion with the president, Energy Secretary Chris Wright said the fusion industry is “going to be huge.”",
+  "summary": "特朗普总统赞扬核聚变潜力，能源部长表示融合产业将巨大。",
+  "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "可能引发对相关科技股的关注。",
+  "cluster_id": "d3bf9e552880",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4810341025932170001,
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -85,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "82d4c9805dcd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13955980961505337167,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502543,31 +502570,6 @@
   "pushed": false,
   "sh": 14762029347740000352,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "071c218d9bd1d916",
-  "ts": "2026-12-09T15:16:08+08:00",
-  "title": "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
-  "title_zh": "美联储鹰派情绪或达顶点：市场分析",
-  "body": "The worries about tight US monetary policy are probably at a peak, especially considering that equities have de-rated like rarely before in the run-up to today’s meeting.",
-  "summary": "美联储紧缩货币政策担忧可能达顶，股市提前调整。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/fed-hawkishness-is-peaking-and-looks-priced-in-taking-stock",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "市场对美联储政策预期可能影响风险偏好。",
-  "cluster_id": "e941ac1c97ad",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 38285691865837538,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
