@@ -1,5 +1,55 @@
 [
  {
+  "id": "6d12d2fa179d2b1b",
+  "ts": "2026-12-16T03:21:33+08:00",
+  "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+  "title_zh": "CNBC调查：各年龄段人群AI使用率均上升",
+  "body": "Every single demographic has increased its use of artificial intelligence in the past year, a new CNBC survey finds",
+  "summary": "CNBC调查发现，过去一年中，所有年龄段人群的人工智能使用率均有所增加。",
+  "url": "https://www.cnbc.com/2026/12/15/ai-usage-survey.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0bface30b13e",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 702704215367918122,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5d860e527797c83b",
+  "ts": "2026-12-16T03:16:03+08:00",
+  "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+  "title_zh": "Anthropic股价上涨：Claude制作者签署19亿澳元数据中心租赁协议",
+  "body": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally.",
+  "summary": "Anthropic签署悉尼15年数据中心租赁，股价创新高。",
+  "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "AI公司投资增加，或影响相关ETF表现。",
+  "cluster_id": "7d8c8f628118",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 1563971865539000145,
+  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0049c55ffbc22e42",
   "ts": "2026-12-16T03:15:45+08:00",
   "title": "墨西哥总统辛鲍姆敦促二十国集团帮助古巴解决能源获取问题",
@@ -3914,16 +3964,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "e0ad3a48219a",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 462518521771977440,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c8b2daeb862788dd",
@@ -502504,54 +502555,5 @@
   "sh": 12692768943635256282,
   "reason": "与市场无关",
   "engine": "primary"
- },
- {
-  "id": "0cd0434ac80008d9",
-  "ts": "2026-12-09T15:48:46+08:00",
-  "title": "纽约梅隆银行：欧元区经济分化加剧，或令欧元面临进一步上行限制",
-  "title_zh": "纽约梅隆银行：欧元区经济分化加剧，或令欧元面临进一步上行限制",
-  "body": "金十数据12月9日讯，纽约梅隆银行高级策略师Geoff Yu在一份报告中表示，尽管欧元区整体经济数据表现稳健，但成员国之间的经济分化日益明显，因此该行对欧元仍持谨慎态度。他表示：“欧元区整体经济数据表现强劲，但掩盖了成员国之间的显著分化，法国和意大利经济正在走弱，而德国则表现领先。”他指出，欧洲央行采取统一的货币政策立场，难以适应所有成员国的不同经济状况。该行预计，即将上任的欧洲央行行长人选德科斯可能采取谨慎的“托底”策略，限制进一步收紧货币政策的空间，从而限制欧元的上行潜力。Yu表示：“总体而言，我们仍对欧元表现持谨慎态度，更倾向于相对价值交易，而非押注单一方向；此外，当市场波动状况改善时，我们仍认为欧元是套利交易中首选的融资货币。”",
-  "summary": "纽约梅隆银行认为欧元区经济分化加剧，欧元上行受限。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "欧元波动或影响相关外币计价资产表现。",
-  "cluster_id": "e8af6fa59530",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15819687514454581210,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f453570fe3bc41c4",
-  "ts": "2026-12-09T15:48:30+08:00",
-  "title": "英镑兑美元抹去跌幅，当日最后持平于1.3019美元",
-  "title_zh": "",
-  "body": "英镑兑美元抹去跌幅，当日最后持平于1.3019美元。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "50849b00ade7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 100185469755936843,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
