@@ -1,5 +1,54 @@
 [
  {
+  "id": "f59226d9193b4136",
+  "ts": "2026-12-15T21:58:04+08:00",
+  "title": "据俄罗斯方面消息，兰特拉托娃表示，俄罗斯正计划进行新的战俘交换",
+  "title_zh": "",
+  "body": "据俄罗斯方面消息，兰特拉托娃表示，俄罗斯正计划进行新的战俘交换。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefsxi9536491.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c48355a40247",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2086262904494760912,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "845f11701a865aba",
+  "ts": "2026-12-15T21:56:43+08:00",
+  "title": "Hezbollah protesters stage sit-in at Beirut courthouse",
+  "title_zh": "黎巴嫩贝鲁特法庭外真主党抗议者静坐",
+  "body": "Military presence tightens as demonstrators demand release of detainees linked to explosives case.",
+  "summary": "黎巴嫩贝鲁特法庭外，真主党支持者静坐，要求释放与爆炸案有关的嫌疑人。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/hezbollah-protesters-stage-sit-in-at-beirut-courthouse?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cc55a8cd9cbb",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 13120164070015320161,
+  "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "5bde046abe00f77e",
   "ts": "2026-12-15T21:55:02+08:00",
   "title": "美国至12月12日当周红皮书商业零售销售年率 9.8%，前值9.6%",
@@ -233,17 +282,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d90b182b6bc0",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3491178862194283188,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "6f4d3b893324ced4",
@@ -283,16 +333,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "可能提振股价，关注回购进展。",
   "cluster_id": "9c8f2180f36e",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5068776736325858479,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1058,6 +1109,31 @@
   "pushed": false,
   "sh": 6710407848378721488,
   "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2f3fee4251530e5b",
+  "ts": "2026-12-15T21:40:36+08:00",
+  "title": "Europe Headed for Record Monthly LNG Imports as Demand Surges",
+  "title_zh": "欧洲液化天然气进口创新高，需求激增",
+  "body": "Europe’s imports of liquefied natural gas are set to hit a record this month, with an armada of tankers heading to the region following a surge in demand.",
+  "summary": "欧洲液化天然气进口量本月将创纪录，需求激增，大量船只运往该地区。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 50.0,
+  "level": "L1",
+  "impact": "天然气相关股票和期货可能受影响",
+  "cluster_id": "17fcf21371bc",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 13840311797138631860,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2596,17 +2672,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "ee4404ca0779",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3924636261081725854,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "295f9789a2e4771e",
@@ -502744,81 +502821,5 @@
   "pushed": false,
   "sh": 17332640270622417582,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "53dc10b9f5fafbf6",
-  "ts": "2026-12-09T10:46:16+08:00",
-  "title": "Major holder buys $324,657 in Ark Restaurants stock",
-  "title_zh": "Ark Restaurants 股东买入 32.5 万美元股票",
-  "body": "",
-  "summary": "Ark Restaurants 主要股东购买价值 32.5 万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/major-holder-buys-324657-in-ark-restaurants-stock-93CH-5075260",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能引发投资者关注Ark Restaurants股票动态。",
-  "cluster_id": "d4786f62b7aa",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12720871246057841989,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "20d79fbd20731c77",
-  "ts": "2026-12-09T10:46:00+08:00",
-  "title": "Accel Entertainment chairman sells $1.22 million in common stock",
-  "title_zh": "Accel Entertainment 董事长出售价值 122 万美元的普通股",
-  "body": "",
-  "summary": "Accel Entertainment 董事长出售 122 万美元普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/accel-entertainment-chairman-sells-122-million-in-common-stock-93CH-5075259",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "23f8cf4754e7",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10588385385647982083,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "2b04c2aee9e1eeeb",
-  "ts": "2026-12-09T10:45:29+08:00",
-  "title": "国台办：奉劝民进党当局不要阻挠限制两岸旅游交流合作",
-  "title_zh": "国台办：奉劝民进党当局不要阻挠限制两岸旅游交流合作",
-  "body": "国台办发言人朱凤莲表示，大陆旅游市场规模巨大，红利巨大。据统计，仅今年三季度大陆居民出境达到4850.8万人次，相关数据的落差再次表明，民进党当局出于谋“独”本性和政治私利，以种种借口干扰阻挠两岸旅游交流合作，只会错失大陆庞大的客源红利，损害岛内旅游业者和广大民众的利益福祉。我们始终秉持“两岸一家亲”理念，积极推动恢复扩大两岸旅游交流合作，已经陆续恢复了上海、福建居民赴金门、马祖旅游，推动恢复上海、福建居民赴台湾本岛个人游试点。奉劝民进党当局正视岛内业界和民众呼声，停止政治操弄，不要再以各种站不住的借口来阻挠限制两岸的旅游交流合作。",
-  "summary": "国台办发言人表示，民进党当局干扰阻挠两岸旅游交流合作，损害旅游业者和民众利益。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpauu2385987.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "两岸旅游交流受限可能影响相关行业投资",
-  "cluster_id": "86556e295422",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5682861717269382657,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
