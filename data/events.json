@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de2f9064dbf6",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5013556951071500164,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4"
  },
  {
   "id": "bf6a0f68a5b0a0ae",
@@ -137,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "乳业相关股票或受益，期货价格可能受影响。",
   "cluster_id": "9f738649efcc",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 581185226090815,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -4229,17 +4231,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "可能影响对日资股及出口相关板块的判断。",
   "cluster_id": "28d16cdc9d61",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 15481502415597608426,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
