@@ -1,5 +1,54 @@
 [
  {
+  "id": "cf7f4fed401d3f86",
+  "ts": "2026-12-15T20:43:30+08:00",
+  "title": "美银调查：全球经济增长前景降至4月以来最悲观水平",
+  "title_zh": "美银调查：全球经济增长前景降至4月以来最悲观水平",
+  "body": "金十数据12月15日讯，美国银行全球基金经理调查显示，12月投资者对全球经济增长前景的预期降至今年4月以来最悲观的水平。调查显示，未来12个月内，净25%的投资者预计全球经济增长将放缓，高于上个月调查中的14%。调查报告指出：“基金经理对经济增长持悲观预期的情况，与股市持续繁荣的局面很少同时出现。”此外，调查显示，12月多数投资者还预计全球经济将陷入滞胀，即经济增长低于趋势水平，同时通胀高于趋势水平。",
+  "summary": "美银调查显示，全球经济增长预期降至4月来最低，多数投资者预计滞胀。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "全球经济预期悲观可能影响风险资产表现。",
+  "cluster_id": "c951a8a02b64",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17421830791684836937,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "1909ca4afb623765",
+  "ts": "2026-12-15T20:43:28+08:00",
+  "title": "美股纳斯达克100指数期货涨超1%",
+  "title_zh": "",
+  "body": "美股纳斯达克100指数期货涨超1%，标普500指数期货涨0.79%，道琼斯指数期货涨0.57%。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261215/c682914533.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "59e46a6abcd8",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 10128951872669108150,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "99964c657fbc2bbf",
   "ts": "2026-12-15T20:42:26+08:00",
   "title": "英国石油公司预计2026年第四季度天然气、低碳能源领域的勘探资产减值最高达1亿美元，石油生产与运营领域的勘探资产减值在1",
@@ -22,6 +71,55 @@
   "pushed": false,
   "sh": 15027325263532552772,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "56aa4d066856b216",
+  "ts": "2026-12-15T20:42:20+08:00",
+  "title": "英国首相发言人凯特·西蒙斯：英国对俄罗斯的立场没有软化",
+  "title_zh": "",
+  "body": "英国首相发言人凯特·西蒙斯：英国对俄罗斯的立场没有软化。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "edc873b2c069",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9563360432928342097,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "d82726848d770923",
+  "ts": "2026-12-15T20:42:06+08:00",
+  "title": "Sainsbury's latest business to be hit by data breach",
+  "title_zh": "Sainsbury's 遭遇数据泄露",
+  "body": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
+  "summary": "Sainsbury's 食品订购网站客户数据遭泄露，包括姓名、电话、电子邮箱和住址。",
+  "url": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cbd39561f4c3",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 10490962194422119552,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "e72cd021a5db6531",
@@ -146,6 +244,31 @@
   "pushed": false,
   "sh": 16656162344977830675,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "229da08665d3685b",
+  "ts": "2026-12-15T20:40:07+08:00",
+  "title": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+  "title_zh": "从前11个月“成绩单”看中国经济“稳中有进”向新向优",
+  "body": "央视网消息：国家统计局发布的最新数据显示，全年全国粮食产量14447亿斤，比上年增加149.4亿斤，增长1.0%，连续3年稳定在1.4万亿斤以上。",
+  "summary": "全国粮食产量连续3年稳定在1.4万亿斤以上，同比增长1.0%",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-15/10749271.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "粮食产量稳定或对农业相关板块有正面影响",
+  "cluster_id": "eb8ff30294e0",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 8381413114696263816,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -488,17 +611,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "公司订单规模较大，可能影响业绩预期。",
   "cluster_id": "1f8d65b5c19a",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17460626114399208291,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502761,132 +502885,5 @@
   "pushed": false,
   "sh": 12123453402657073955,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "f7760389de6a724e",
-  "ts": "2026-12-09T09:02:39+08:00",
-  "title": "新西兰联储：全球经济面临的风险依然显著，新西兰的经济复苏可能强于或弱于预期",
-  "title_zh": "",
-  "body": "新西兰联储：全球经济面临的风险依然显著，新西兰的经济复苏可能强于或弱于预期。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "af8b434967d0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10557258980012123522,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "2a018ebd3c39d644",
-  "ts": "2026-12-09T09:02:32+08:00",
-  "title": "公安机关成功摧毁一个向境外非法销售敏感化学品违法犯罪网络",
-  "title_zh": "",
-  "body": "公安机关成功摧毁一个向境外非法销售敏感化学品违法犯罪网络。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnwnw2422987.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "52a4877dfe27",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 17951594516119432810,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
- },
- {
-  "id": "a97166ac8be8837a",
-  "ts": "2026-12-09T09:02:27+08:00",
-  "title": "新西兰联储：此前的官方现金利率上调正逐步传导至家庭和企业的借贷成本",
-  "title_zh": "",
-  "body": "新西兰联储：此前的官方现金利率上调正逐步传导至家庭和企业的借贷成本。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcnwnr2728806.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e4edc4a96ba2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16999735712869748386,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "3e38c5f1cce5a96f",
-  "ts": "2026-12-09T09:02:23+08:00",
-  "title": "Gorilla Technology seeks $1.7 bln loan for Nvidia-backed India AI hub- Bloomberg",
-  "title_zh": "Gorilla Technology寻求17亿美元贷款支持Nvidia印度AI中心-Bloomberg",
-  "body": "",
-  "summary": "Gorilla Technology计划申请17亿美元贷款，用于支持Nvidia在印度的AI中心建设。",
-  "url": "https://www.investing.com/news/stock-market-news/gorilla-technology-seeks-17-bln-loan-for-nvidiabacked-india-ai-hub-bloomberg-93CH-5075147",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "19c5aa11f4ba",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9439618892859179034,
-  "reason": "tier=55 ent=2['nvidia', 'india'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6e54b89a74bc83a7",
-  "ts": "2026-12-09T09:02:08+08:00",
-  "title": "新西兰联储：可能需要进一步提高利率",
-  "title_zh": "",
-  "body": "新西兰联储：可能需要进一步提高利率。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f5a53db46b88",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14635537496828443590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  }
 ]
