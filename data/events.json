@@ -1,5 +1,29 @@
 [
  {
+  "id": "2f7e1fab090e9f74",
+  "ts": "2026-12-16T06:11:04+08:00",
+  "title": "美国总统特朗普：委内瑞拉宣布将释放所有政治犯",
+  "title_zh": "",
+  "body": "美国总统特朗普：委内瑞拉宣布将释放所有政治犯。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehive1315896.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6801025e2e90",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12320813443988497416,
+  "reason": "tier=55 ent=2['委内瑞拉', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "4213c682dd1c0e5a",
   "ts": "2026-12-16T06:08:21+08:00",
   "title": "秘鲁多地因水资源短缺风险进入紧急状态",
@@ -312,11 +336,12 @@
   "impact": "可能影响美元走势及全球金融市场，需关注相关资产表现。",
   "cluster_id": "c20251a1a939",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 9383753510148051635,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -5906,18 +5931,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "南美地缘政治紧张，或影响相关国家贸易和投资。",
   "cluster_id": "3af78744a2c6",
   "sources": [
    "东方财富7×24",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 12895399257680143111,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502496,29 +502522,5 @@
   "sh": 16834000103525419849,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "a917690a0e212612",
-  "ts": "2026-12-09T16:57:00+08:00",
-  "title": "“六张网”加快织就",
-  "title_zh": "",
-  "body": "“十五五”开局之年，“六张网”顶层部署密集出台、重大项目接续起势。从通江达海的运河水道，到高速运转的智算集群；从跨省跨区的特高压大动脉，到不断延伸的城市地下管网……贯通城乡、融合数实、赋能全局的现代化基础设施立体网络加快织就。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745610.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "600212a4b788",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 4871358163959490150,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
