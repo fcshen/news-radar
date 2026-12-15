@@ -1,5 +1,29 @@
 [
  {
+  "id": "3c9cdaccda8b8b5a",
+  "ts": "2026-12-15T21:52:57+08:00",
+  "title": "Absci股价盘前飙升52%，此前一项试验公布了脱发数据",
+  "title_zh": "",
+  "body": "Absci股价盘前飙升52%，此前一项试验公布了脱发数据。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefsxh7296168.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a27c21d245f0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 294925329677157315,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
   "id": "ab32ae60c9934d4e",
   "ts": "2026-12-15T21:51:56+08:00",
   "title": "瑞萨电子以850亿日元收购夏普一地产 计划量产半导体",
@@ -124,6 +148,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
+  "id": "2e1e9bbfb264b1f4",
+  "ts": "2026-12-15T21:49:49+08:00",
+  "title": "UK battles Hamas in court over ‘terror group’ designation",
+  "title_zh": "英国在法庭上就将哈马斯列为“恐怖组织”一事与哈马斯展开争辩",
+  "body": "UK home secretary seeks to dismiss Hamas appeal challenging its designation as a terrorist group in the UK.",
+  "summary": "英国内政大臣寻求驳回哈马斯对英国将其列为恐怖组织的决定提出的上诉。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/uk-battles-hamas-in-court-over-terror-group-designation?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2aea756e5cb1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6568335722082102776,
+  "reason": "tier=55 ent=1['hamas'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
+ },
+ {
   "id": "f1e0ccb88a4281de",
   "ts": "2026-12-15T21:49:33+08:00",
   "title": "高盛公司将福耀玻璃A股评级上调至买进；目标价65元人民币",
@@ -136,16 +185,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d90b182b6bc0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3491178862194283188,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "6f4d3b893324ced4",
@@ -393,6 +443,31 @@
   "pushed": false,
   "sh": 17793286020432063481,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1f33f8cb4dc78692",
+  "ts": "2026-12-15T21:46:22+08:00",
+  "title": "India opens rare-earth magnet facility: Why that matters",
+  "title_zh": "印度开设稀土永磁设施：为何重要",
+  "body": "India currently imports all of its rare-earth permanent magnets, and 90 percent come from China.",
+  "summary": "印度目前进口所有稀土永磁体，90%来自中国。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/india-opens-rare-earth-magnet-facility-why-that-matters?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "稀土进口依赖或影响相关产业链。",
+  "cluster_id": "1253a3b1b7fc",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 265292834810889192,
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -19989,16 +20064,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "52f6a4dfcbd3",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14536481372752972132,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "9bc4139ad4ae23fd",
@@ -502745,84 +502821,6 @@
   "pushed": false,
   "sh": 12980863556316235827,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5f83866da1f41f9d",
-  "ts": "2026-12-09T10:44:03+08:00",
-  "title": "商汤大装置与昆明市呈贡区签约 共建国产智算中心并探索Token工厂运营模式",
-  "title_zh": "商汤大装置与昆明市呈贡区签约 共建国产智算中心并探索Token工厂运营模式",
-  "body": "商汤科技消息，近日，云南省昆明市呈贡区与商汤大装置正式签约，商汤云南智算集群建设项目落地呈贡区。 双方将携手在呈贡区，共建国产智算中心并探索Token工厂运营模式。项目分阶段推进，预计今年年内完成一期4100P国产算力建设；后续将分期扩容至10000P算力规模，打造商汤西南地区高性能智算集群标杆，并逐步建设成为面向西南、服务南亚的区域算力枢纽。",
-  "summary": "商汤与昆明市呈贡区签约共建智算中心，探索Token工厂模式。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpaup2709893.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能推动人工智能板块相关股票表现。",
-  "cluster_id": "96f6137b00a1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14157634223367008363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e39a6d49e63729b3",
-  "ts": "2026-12-09T10:43:56+08:00",
-  "title": "美国国会否决特朗普将五角大楼更名为“战争部”的提议",
-  "title_zh": "美国国会否决特朗普将五角大楼更名为“战争部”的提议",
-  "body": "金十数据12月9日讯，据华盛顿邮报报道，美国国会议员否决了特朗普政府将国防部重新命名为“战争部”的提议，将这一极具争议的条款从年度五角大楼政策法案中剔除。此举使特朗普在军事领域的一项重点优先事项面临搁浅。周二晚间公布的《国防授权法案》最终定稿版本，涵盖五角大楼向军人支付的薪酬以及武器采购等事项，但没有提及此前出现在众议院和参议院早期法案草案中的更名提议。该法案是参众两院经过数月谈判达成的成果，预计将在本月底前进行表决。随后，该法案将提交至白宫，等待最终批准。目前尚不清楚特朗普是否会签署这项《国防授权法案》并使其正式生效。",
-  "summary": "美国国会否决特朗普提议，将国防部更名为“战争部”的条款从法案中剔除。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "1ed6dd4974bb",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9869938416184686203,
-  "reason": "tier=55 ent=2['美国国会', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "445f96fbf2a34bb9",
-  "ts": "2026-12-09T10:42:38+08:00",
-  "title": "加拿大统计局：加对美国以外国家出口持续增长",
-  "title_zh": "加拿大统计局：加对美国以外国家出口持续增长",
-  "body": "加拿大统计局8日发布的数据显示，今年10月，加拿大对美国以外国家的出口额环比增长7.3%。数据显示，加拿大对美国以外国家的出口占其总出口的比重从9月的29.8%升至10月的32.5%。在2024年和2025年，这一月均占比分别为24.3%和28.5%，而2026年以来的月均占比已升至31.7%。数据同时显示，加拿大10月自美国以外国家的进口额环比增长1.3%。同期，加拿大对美国出口额环比下降5.4%，自美进口额下降1.2%。总体看，10月加拿大商品出口总额环比下降1.6%，进口总额微降0.2%。受此影响，加拿大全球商品贸易顺差从9月的57亿加元（约合40亿美元）收窄至10月的45亿加元。加拿大统计局数据还显示，10月加元对美元平均汇率较9月下跌0.9美分。若以美元计价，10月加拿大出口额环比下降2.8%，进口额下降1.4%。美加最近一轮贸易谈判于8月破裂，双方关系持续承压。加拿大正寻求与美国以外的多方伙伴加强贸易和安全联系，争取10年内实现对美国以外市场的出口额翻一番。(新华社)",
-  "summary": "加拿大10月对美国以外国家出口环比增7.3%，占比升至32.5%，对美出口下降5.4%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpaup2708272.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "加拿大贸易顺差收窄，可能影响相关出口企业业绩。",
-  "cluster_id": "57ba991230b6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14410813767652881828,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
