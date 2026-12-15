@@ -1,5 +1,30 @@
 [
  {
+  "id": "058322b383a0de8a",
+  "ts": "2026-12-16T06:32:35+08:00",
+  "title": "年末港股交投连续缩量，流动性修复动能正在积蓄",
+  "title_zh": "年末港股交投连续缩量，流动性修复动能正在积蓄",
+  "body": "12月15日，港股三大指数集体收跌，市场成交额缩量至1658亿港元，较上一交易日再降约64亿港元。最近7个交易日中，除了12月11日以外，其余6个交易日的日成交额均不足2000亿港元，12月9日，单日成交量降至1560.73亿港元的阶段低位。多位受访人士认为，临近年底，港股基金的调仓行为，可能为市场成交额带来阶段性支撑。待海外利率扰动因素下降后，增量资金或进一步流入港股市场。（上证报）",
+  "summary": "港股三大指数收跌，成交额缩量，市场调仓行为或支撑市场。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1198406.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "港股市场流动性变化可能影响相关投资机会。",
+  "cluster_id": "45e3a59f7b06",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16476457276744466433,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f82fddf7707e5e10",
   "ts": "2026-12-16T06:32:25+08:00",
   "title": "12月15日，港股三大指数集体收跌，市场成交额缩量至1658亿港元，较上一交易日再降约64亿港元",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8a0579be452d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1922442781733322196,
-  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "a5803bd8e36edf1a",
@@ -61,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a7472c66efe4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8614707696567182818,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "d315d2000802fa49",
@@ -502500,31 +502527,5 @@
   "pushed": false,
   "sh": 5806164746126502312,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=3"
- },
- {
-  "id": "53fa81341b02b1ae",
-  "ts": "2026-12-09T17:03:52+08:00",
-  "title": "蚂蚁开源：基于Ling-3.0-tiny，LingDT-Decision-Fast-1.0正式发布",
-  "title_zh": "蚂蚁开源：基于Ling-3.0-tiny，LingDT-Decision-Fast-1.0正式发布",
-  "body": "金十数据12月9日讯，近日，蚂蚁数科基于百灵Ling-3.0-tiny进行后训练，正式推出决策与信息抽取模型LingDT-Decision-Fast-1.0，目前模型已经开源，并上线到Openrouter。模型支持二元判断、单选、评分和原生信息抽取四类能力。经过针对性的后训练，LingDT-Decision-Fast-1.0可以承担更具体的工作：为客服工单选择处理部门，为Agent选择工具，从原文中提取订单号、时间等信息，供后续程序使用。",
-  "summary": "蚂蚁数科推出基于Ling-3.0-tiny的决策与信息抽取模型LingDT-Decision-Fast-1.0，已开源并上线。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a51feea91ec7",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17133137450962805191,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
