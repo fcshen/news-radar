@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "808eaed96d40",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16354765455122264605,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "8694cfc09f97eee1",
@@ -46,6 +47,31 @@
   "pushed": false,
   "sh": 3530539890041916286,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8b50df179c4f21f3",
+  "ts": "2026-12-16T00:41:35+08:00",
+  "title": "欧洲主要股指集体收跌 德国DAX30指数跌1.12%",
+  "title_zh": "欧洲主要股指集体收跌 德国DAX30指数跌1.12% 东方财富7×24",
+  "body": "【欧洲主要股指集体收跌 德国DAX30指数跌1.12%】欧洲主要股指集体收跌，德国DAX30指数跌1.12%，英国富时100指数跌1.43%，法国CAC40指数跌1.12%，欧洲斯托克50指数跌1.14%。",
+  "summary": "欧洲主要股指集体下跌，德国DAX30指数跌幅1.12%，英国富时100指数跌1.43%，法国CAC40指数跌1.12%，欧洲斯托克50指数跌1.14%。",
+  "url": "https://finance.eastmoney.com/a/202612163956162924.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "外围股市下跌可能影响风险偏好，需关注相关板块表现。",
+  "cluster_id": "65a2cbb19939",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13999161340085875676,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502584,31 +502610,5 @@
   "sh": 1926660680170331044,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "template"
- },
- {
-  "id": "6f8c34bddb5d5031",
-  "ts": "2026-12-09T14:39:43+08:00",
-  "title": "硅来半导体国内首台套蓝宝石激光打码新机交付",
-  "title_zh": "硅来半导体国内首台套蓝宝石激光打码新机交付",
-  "body": "据中国光谷消息，近日，硅来半导体（武汉）有限公司宣布公司自主研发的国内首台套310mm方片蓝宝石激光打码机完成装车，正式发运交付。该设备面向大尺寸方片蓝宝石衬底，解决了双面抛光晶片激光打标时另一面易留烧灼痕迹的行业工艺难题。",
-  "summary": "硅来半导体交付国内首台310mm方片蓝宝石激光打码机。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpici6385062.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "半导体设备行业技术进步，可能影响相关设备制造商股价。",
-  "cluster_id": "764a595a6f3c",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10967410011751015992,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
