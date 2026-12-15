@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "08cbddbd8b7e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10562368559114115139,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "8b0a2d7730c6eafa",
@@ -196,6 +197,31 @@
   "pushed": false,
   "sh": 16628405400939043787,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b0c110821106e6d6",
+  "ts": "2026-12-16T02:33:11+08:00",
+  "title": "US regulators tell Congress consumers' money is safe amid rising cyber risks",
+  "title_zh": "美国监管机构告知国会：在网络安全风险上升之际消费者资金安全",
+  "body": "",
+  "summary": "美国监管机构向国会保证，尽管网络安全风险上升，消费者资金安全。",
+  "url": "https://www.channelnewsasia.com/business/us-regulators-tell-congress-consumers-money-safe-amid-rising-cyber-risks-6718521",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7290f7a452fb",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 3113821510025480679,
+  "reason": "tier=55 ent=1['congress'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "ea71815353581b17",
@@ -420,6 +446,31 @@
   "engine": "primary"
  },
  {
+  "id": "f4ed68493ebd1d7c",
+  "ts": "2026-12-16T02:30:10+08:00",
+  "title": "Principal Financial restores systems after nearly two-week cyber disruption",
+  "title_zh": "Principal Financial 恢复系统，结束近两周网络中断",
+  "body": "",
+  "summary": "Principal Financial 完成系统恢复，结束近两周网络中断。",
+  "url": "https://www.channelnewsasia.com/business/principal-financial-restores-systems-after-nearly-two-week-cyber-disruption-6718526",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f2204d6c20c0",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 2567249861200789595,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "36c4bbc2665010a2",
   "ts": "2026-12-16T02:30:02+08:00",
   "title": "上期所原油期货夜盘收跌2.98%，报527.60元人民币/桶",
@@ -467,6 +518,31 @@
   "pushed": false,
   "sh": 1420194270675617845,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6a91fe5fbc1a4ec1",
+  "ts": "2026-12-16T02:27:29+08:00",
+  "title": "Colombia Raises 2027 Minimum Wage 10.1%, Pressuring Central Bank",
+  "title_zh": "哥伦比亚明年最低工资上调10.1%，施压央行",
+  "body": "Colombia will raise its minimum wage by 10.1% next year, potentially adding to pressure on the central bank to keep interest rates higher for longer.",
+  "summary": "哥伦比亚明年最低工资上调10.1%，可能增加对央行维持高利率的压力。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/colombia-raises-2027-minimum-wage-10-1-pressuring-central-bank",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 72.0,
+  "level": "L2",
+  "impact": "可能影响新兴市场货币和商品价格。",
+  "cluster_id": "bd4163bdd0ab",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 11909875188612752914,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502477,82 +502553,6 @@
   "pushed": false,
   "sh": 2303308485942626664,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "66d8446128a4546d",
-  "ts": "2026-12-09T15:36:09+08:00",
-  "title": "Mamdani unveils plan to tax the super rich",
-  "title_zh": "Mamdani公布对超级富豪征税计划",
-  "body": "New York Mayor Zohran Mamdani campaigned on taxing the rich, and on Tuesday, he unveiled his plan to do just that.",
-  "summary": "纽约市长Mamdani公布对超级富豪征税计划。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c2c04f5fb9b7",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 848436246316918549,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "63d2b2b5c2e0636f",
-  "ts": "2026-12-09T15:36:08+08:00",
-  "title": "东亚药业：马来酸曲美布汀原料药获印度注册证书，2027年到期",
-  "title_zh": "东亚药业：马来酸曲美布汀原料药获印度注册证书，2027年到期",
-  "body": "东亚药业公告，公司近日收到印度中央药品标准控制组织卫生与家庭福利部签发的原料药品注册证书，药品名称为马来酸曲美布汀I.P.,E.P.，证书编号RC/BD-002248，发证日期2026年12月3日，有效期至2027年6月7日。相关数据显示，马来酸曲美布汀片2025年全国医疗机构和实体药店销售额约2.8亿元，全球销售额约2.1亿美元。",
-  "summary": "东亚药业获得马来酸曲美布汀原料药印度注册证书，有效期至2027年6月7日。",
-  "url": "https://news.10jqka.com.cn/20261209/c682696986.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "公司产品出口潜力提升，关注相关业务板块表现。",
-  "cluster_id": "bfca99b1e1e9",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10820823146537521668,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a76157d97994c819",
-  "ts": "2026-12-09T15:35:58+08:00",
-  "title": "公司的智能清扫机器人目标销量多少？福龙马回应",
-  "title_zh": "福龙马智能清扫机器人销量目标回应",
-  "body": "12月9日，公司回答表示，公司积极推进城市服务机器人业务、海外业务市场开拓，具体经营信息请以公司在指定信息披露媒体发布的公告为准。其中，公司无人环卫相关产品已实现示范运营及小规模商业化销售，2025年、2026年上半年分别实现销售收入990.97万元、495.13万元，整体销售金额仍较小，规模化应用尚需持续推进，敬请广大投资者关注相关风险。同时，公司重视投资者关系管理，持续通过定期报告、业绩说明会、投资者互动平台等多种渠道加强与投资者的沟通交流。",
-  "summary": "福龙马无人环卫产品小规模商业化销售，2025年、2026年上半年销售收入分别为990.97万元、495.13万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkn5557485.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "公司业务拓展，关注环卫机器人市场表现。",
-  "cluster_id": "143537b0e1f1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4803484848289502277,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
