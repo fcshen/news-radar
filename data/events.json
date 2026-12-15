@@ -1,5 +1,79 @@
 [
  {
+  "id": "c9436ab6a9ba4783",
+  "ts": "2026-12-16T06:01:19+08:00",
+  "title": "美国总统特朗普：我们必须继续引领人工智能领域",
+  "title_zh": "",
+  "body": "美国总统特朗普：我们必须继续引领人工智能领域。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a5d7c5e4e1f2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7416327728271523138,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "bc6504a76acdf09b",
+  "ts": "2026-12-16T06:00:15+08:00",
+  "title": "As the US-China AI race heats up, is Beijing happy playing second fiddle?",
+  "title_zh": "中美AI竞赛升温，北京是否满足于扮演第二梯队？",
+  "body": "In the high-stakes US-China race for artificial intelligence supremacy, many in Silicon Valley and Washington have long judged victory by one elusive milestone: which country will be first to achieve artificial general intelligence (AGI). But some analysts argue that Beijing is playing a different game. Instead of matching the US dollar for dollar in a capital-intensive sprint to build the most cutting-edge models, China has prioritised rapidly deploying affordable, open-weight AI systems across...",
+  "summary": "中美在AI竞赛中，中国优先部署低成本AI系统，而非与美国在资本密集型模型竞赛。",
+  "url": "https://www.scmp.com/tech/tech-war/article/3378162/us-china-ai-race-heats-beijing-happy-playing-second-fiddle",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.0,
+  "level": "L0",
+  "impact": "AI行业相关股票可能受影响",
+  "cluster_id": "6e25876e165d",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 1053880426865100354,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "81c5f3fcae8d3f96",
+  "ts": "2026-12-16T06:00:11+08:00",
+  "title": "Why an ex-Microsoft AI materials scientist joined the brain drain from US to China",
+  "title_zh": "前微软AI材料科学家加入中国创业潮",
+  "body": "A Chinese researcher who left Microsoft to launch his own company in Hangzhou is betting on China’s fast path from lab to market to win the race to invent new materials. MIT-trained chemist Duan Chenru co-founded Deep Principle in 2024 with fellow MIT graduate Jia Haojun. The AI start-up now has its own robotic testing facility and works on everything from longer-lasting sunscreen to coolants for overheating data centres. At Microsoft, where he joined the AI for Science team in 2022, Duan could...",
+  "summary": "前微软AI材料科学家杜安陈若在杭州创立Deep Principle，专注于新材料研发。",
+  "url": "https://www.scmp.com/news/china/science/article/3378129/why-ex-microsoft-ai-materials-scientist-joined-brain-drain-us-china",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "293cd9a3472f",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 807026394169615964,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6004a98cab34edca",
   "ts": "2026-12-16T06:00:02+08:00",
   "title": "澳大利亚12月标普全球综合PMI初值 42.4，前值46.3",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10459da24b66",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12131506358358188968,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "967b385a85613d1e",
@@ -661,16 +736,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "可能影响人工智能监管政策，间接影响相关行业合规成本。",
   "cluster_id": "fc91c32a771a",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 8604841779845501264,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502456,79 +502532,5 @@
   "pushed": false,
   "sh": 7866418751939362861,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "d55bb28f7bfeb07d",
-  "ts": "2026-12-09T16:52:52+08:00",
-  "title": "山西焦煤：目前公司在产矿井均正常生产",
-  "title_zh": "山西焦煤：目前公司在产矿井均正常生产",
-  "body": "有投资者在互动平台向山西焦煤（000983.SZ）提问，公司2026年二、三季度煤炭产销量受安全检查、证照换发及停产减产影响较大。请问截至目前，受影响矿井是否已全部恢复正常生产？实际产能利用率恢复至什么水平？10月、11月原煤产量、商品煤产量及销量分别是多少？是否已恢复至停产前正常水平？预计2027年煤炭产销量能否恢复至2025年水平？12月9日，公司回答表示，目前公司在产矿井均正常生产。",
-  "summary": "山西焦煤回应，目前所有在产矿井均恢复正常生产。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2394375.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "可能影响煤炭行业供需及价格预期。",
-  "cluster_id": "2f05e0fb02d7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5163041095133952302,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "28140bd99405b53e",
-  "ts": "2026-12-09T16:52:52+08:00",
-  "title": "学习时节｜卅载长空展风华 海陆空天砺重器",
-  "title_zh": "",
-  "body": "第十六届中国国际航空航天博览会(下称“航展”)于12月7日在珠海开幕，本届航展恰逢创办30周年，近50个国家和地区、超1100家企业参展，参展装备超3000件，约10%为“首展”“首秀”。三十载长空砺剑，新时代重器列阵。循着习近平总书记指引，我国航空航天事业和国防科技工业坚持自立自强、自主创新，从歼-20A、运-20B到福建舰舰载机编队，从100坦克到新型防空反导体系，一大批大国重器集中亮相，一组组硬核数据见证跨越。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745583.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "201eaf139b5e",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 17063340162158224715,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "7de10d71eebf1b3d",
-  "ts": "2026-12-09T16:52:47+08:00",
-  "title": "从中国国家铁路集团有限公司获悉，12月28日零时起，全国铁路将实行2027年一季度列车运行图",
-  "title_zh": "中国国家铁路集团：12月28日起实行2027年一季度列车运行图",
-  "body": "调图后，京沪高铁列车将全部采用复兴号动车组担当，按时速350公里高标运行，平均旅行速度提升3.6%，全线客座能力提升13%。",
-  "summary": "12月28日起，全国铁路实行2027年一季度列车运行图，京沪高铁采用复兴号动车组，350公里高标运行。",
-  "url": "https://wallstreetcn.com/livenews/3212664",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "铁路运行图调整可能影响相关铁路设备、运输服务类ETF表现。",
-  "cluster_id": "4c0ad12c32aa",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14298734764127306389,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
