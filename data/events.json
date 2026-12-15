@@ -1,5 +1,29 @@
 [
  {
+  "id": "d29e250de7a90248",
+  "ts": "2026-12-16T06:42:57+08:00",
+  "title": "美国总统特朗普：古巴是一个非常失败的国家，未来两年他们那边会发生一些事情",
+  "title_zh": "",
+  "body": "美国总统特朗普：古巴是一个非常失败的国家，未来两年他们那边会发生一些事情。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "86d69011cadf",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10011069618655841291,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "1e87285e77b757d7",
   "ts": "2026-12-16T06:42:20+08:00",
   "title": "美国总统特朗普谈及泽连斯基时表示，如果他想要卸任，就让他卸任",
@@ -46,6 +70,31 @@
   "pushed": false,
   "sh": 8485418328809210920,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ebc1845c9f048ffb",
+  "ts": "2026-12-16T06:40:47+08:00",
+  "title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
+  "title_zh": "TRIPP：特朗普在G20扩大的亚洲-欧洲贸易走廊",
+  "body": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
+  "summary": "哈萨克斯坦、乌兹别克斯坦和土耳其加入美国支持的绕过俄罗斯和伊朗的贸易走廊。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1694b5f7dbd2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3091071113633585151,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -384,16 +433,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "12bd38dd2be6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14368882205850255038,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0ab6609585ef1f26",
@@ -671,6 +721,31 @@
   "pushed": false,
   "sh": 962222920355538632,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "25d5b9168b880896",
+  "ts": "2026-12-16T06:23:41+08:00",
+  "title": "Trump says Erdogan’s Turkiye to finally get F-35s. What changed at G20?",
+  "title_zh": "特朗普宣布土耳其将获得F-35战机",
+  "body": "Reversing a decision from his first term, Trump says at the G20 that Ankara will get F-35s and F-16s quickly .",
+  "summary": "特朗普在G20峰会上宣布，土耳其将迅速获得F-35和F-16战机。",
+  "url": "https://www.aljazeera.com/news/2026/12/15/trump-says-erdogans-turkiye-to-finally-get-f-35s-what-changed-at-g20?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.3,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "77e16c69792e",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 136729271896557830,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502450,82 +502525,5 @@
   "sh": 9606451808945831739,
   "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "8a852d391642bba6",
-  "ts": "2026-12-09T17:05:17+08:00",
-  "title": "Investors Pile Into Adani’s Latest Retail Bond Sale on First Day",
-  "title_zh": "阿达尼集团零售债券首日售罄",
-  "body": "The latest bond issuance by the flagship company of Indian billionaire Gautam Adani targeting retail investors was oversubscribed on the first day they were offered, in a boost to the nation’s public debt market.",
-  "summary": "阿达尼集团最新零售债券首日售罄，受投资者追捧。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/investors-pile-into-adani-s-latest-retail-bond-sale-on-first-day",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "可能提升阿达尼集团及关联企业债券市场信心",
-  "cluster_id": "a39303453a38",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 12324343532373702665,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c3bc6dbf758414d2",
-  "ts": "2026-12-09T17:05:04+08:00",
-  "title": "亿维特航空等单位参与《共建低空经济合作框架协议》",
-  "title_zh": "亿维特航空等单位参与《共建低空经济合作框架协议》",
-  "body": "第十六届中国国际航空航天博览会（简称“中国航展”）12月7日至13日在珠海举行。中国航展期间，亿维特航空与中航工业集团宏光空降装备有限公司、天创航空导航控制科技有限公司共同参与南京市秦淮区人民政府与张家界市永定区人民政府《共建低空经济合作框架协议》。根据框架协议，各方将依托航空研发制造、融资运营等优势，推进天门山低空文旅及装备制造项目建设，协同设立重点产业基金，并开展科创孵化与人才培养。据介绍，张家界市永定区山地峡谷风场复杂，是山地低空装备、应急物资空投与救生系统的理想试验场景。",
-  "summary": "亿维特航空等与南京市秦淮区、张家界市永定区共建低空经济合作框架协议。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppkq2403449.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关航空装备制造和低空经济概念股表现。",
-  "cluster_id": "6a6123c83694",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16190705315156332279,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "743847a2d2e8f95f",
-  "ts": "2026-12-09T17:04:55+08:00",
-  "title": "谷歌与东京电力和住友达成水电协议，用于日本数据中心",
-  "title_zh": "",
-  "body": "谷歌与东京电力和住友达成水电协议，用于日本数据中心",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppmf6394386.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "045d7e420647",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2245249243784523370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  }
 ]
