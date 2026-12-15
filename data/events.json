@@ -12,16 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1e53e8923c8a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11414828654561116210,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "64d1b2adef182f0a",
+  "ts": "2026-12-16T03:35:48+08:00",
+  "title": "巴西全国谷物出口商协会（ANEC）预计12月巴西大豆出口量将达303万吨，此前一周预估为304万吨",
+  "title_zh": "巴西全国谷物出口商协会（ANEC）预计12月巴西大豆出口量将达303万吨，此前一周预估为304万吨",
+  "body": "巴西全国谷物出口商协会（ANEC）预计12月巴西大豆出口量将达303万吨，此前一周预估为304万吨。",
+  "summary": "ANEC预计12月巴西大豆出口量303万吨，较上周预估下调。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "大豆出口量下调或影响大豆期货价格。",
+  "cluster_id": "0641a1fb6c48",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8403199532880271241,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "b018d9ef0eaa31db",
@@ -502532,33 +502558,6 @@
   "pushed": false,
   "sh": 11959094513790537441,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6d9ffc59b486a793",
-  "ts": "2026-12-09T15:55:45+08:00",
-  "title": "我国将建立全国统一的数字人身份标识体系",
-  "title_zh": "我国将建立全国统一的数字人身份标识体系",
-  "body": "记者从中国电子技术标准化研究院了解到，我国元宇宙领域首个强制性国家标准——《元宇宙 分类与标识 数字人身份标识要求》正式立项，这意味着我国将建立全国统一的数字人身份标识体系。据了解，数字人是用户在元宇宙中的交互入口与身份载体，是元宇宙的重要组成部分；元宇宙为数字人提供存在空间、规则、社交环境和经济体系。专家指出，人工智能生成、虚拟仿真、三维重建等技术在推动元宇宙产业发展的同时，也带来了数字人形象仿冒、成果盗用、内容篡改等安全问题。该标准将明确数字人身份编码规则，提出标识注册和呈现要求，适用于人工智能生成、扫描重建、手工建模等所有建模方式生成的数字人，推动产业规范化、精细化发展。目前中国电子技术标准化研究院已经面向全社会广泛征集相关单位参与标准研制，工业和信息化部等部门也在加紧制定国家元宇宙产业标准体系。（央视新闻）",
-  "summary": "中国电子技术标准化研究院立项首个元宇宙国家标准，规范数字人身份标识。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcppki2714872.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "元宇宙相关概念股可能受关注。",
-  "cluster_id": "422ef5f695b9",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11941313157072464501,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  }
 ]
