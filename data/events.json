@@ -1,5 +1,29 @@
 [
  {
+  "id": "edb05b7557d08ceb",
+  "ts": "2026-12-15T22:41:56+08:00",
+  "title": "欧盟国家批准特斯拉辅助驾驶功能在欧洲推广后，特斯拉股价上涨4.1%",
+  "title_zh": "",
+  "body": "欧盟国家批准特斯拉辅助驾驶功能在欧洲推广后，特斯拉股价上涨4.1%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4d05fea12b91",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13418322317196784588,
+  "reason": "tier=55 ent=2['特斯拉', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "f9705c3cbb2982b4",
   "ts": "2026-12-15T22:39:51+08:00",
   "title": "Dave & Buster's Entertainment第三季度营收超出预期，股价上涨5.4%",
@@ -96,6 +120,31 @@
   "pushed": false,
   "sh": 9260141733480536890,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "64646d7e4a82a6bb",
+  "ts": "2026-12-15T22:38:00+08:00",
+  "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+  "title_zh": "MarketWatch：我的朋友暂停偿还6.1万美元学生贷款多年，专家建议这样做",
+  "body": "We know it’s scary, but recent changes to federal loans mean now is the time to check on your repayment plan — no matter how long it’s been",
+  "summary": "专家建议检查联邦贷款还款计划，无论已暂停多久。",
+  "url": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "251ea58b8a1d",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 6139198116292164645,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "c38a9f91e9169392",
@@ -897,16 +946,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "铜价波动可能影响相关ETF和期货价格。",
   "cluster_id": "249ada890d6c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14701404839262337184,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1083,6 +1133,31 @@
   "pushed": false,
   "sh": 4645114093655885841,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d10a4fdd350877a4",
+  "ts": "2026-12-15T22:23:26+08:00",
+  "title": "Denmark’s Biggest Pension Fund Buys Local Stocks, Cuts US Assets",
+  "title_zh": "丹麦最大养老基金增持本地股票，减持美资",
+  "body": "Denmark’s largest pension fund has ramped up investments in local stocks, financing the purchases mainly by selling US equities as it seeks to capitalize on cheap valuations at home and reduce concentration risk.",
+  "summary": "丹麦最大养老基金增加本地股票投资，主要通过减持美国股票实现。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-15/denmark-s-biggest-pension-fund-buys-local-stocks-cuts-us-assets",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能提振丹麦股市，间接影响相关ETF表现。",
+  "cluster_id": "f4464f4cd91c",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7764019942935059536,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502684,80 +502759,5 @@
   "pushed": false,
   "sh": 5154878120662083883,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
- },
- {
-  "id": "62e7fb2430b7003d",
-  "ts": "2026-12-09T12:04:37+08:00",
-  "title": "12月9日午间新闻精选",
-  "title_zh": "12月9日午间新闻精选",
-  "body": "【12月9日午间新闻精选】1、截至午间收盘，上证指数跌0.57%，深证成指跌1.39%，创业板指跌1.81%。2、港股午间收盘，恒生指数跌1.01%，恒生科技指数跌1.40%。",
-  "summary": "上证、深证、创业板指午间收盘均下跌，恒生及恒生科技指数亦跌。",
-  "url": "https://finance.eastmoney.com/a/202612093951023890.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "市场情绪可能受影响，需关注后续消息面变化。",
-  "cluster_id": "9d9b71603b36",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3280527045620420057,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c9556660748da779",
-  "ts": "2026-12-09T12:02:26+08:00",
-  "title": "隆基绿能李振国：塔克拉玛干沙漠全装上光伏，转化成淀粉能满足全人类能量需求",
-  "title_zh": "隆基绿能李振国：塔克拉玛干沙漠全装上光伏，转化成淀粉能满足全人类能量需求",
-  "body": "在今天举行的2026光伏储能融合发展大会上，隆基绿能创始人、首席技术官、中央研究院院长李振国表示，最近两三年，储能技术的进步和成本降低速度同样是超预期的，所以在构建新型电力系统当中，光储结合已变成了可以进行的选项。坚持持续创新，仍然是实现下一步目标的最主要逻辑。李振国还谈到，新能源不仅仅在构建新型电力系统当中起到重要甚至是支撑性的作用，对区域的能源安全和粮食安全都会起到重要作用。他表示，就技术而言，光伏产生绿电转化成绿氢，再之后转换成绿色甲醇，再转换成淀粉的技术路径已经实现。“就今天中国7亿吨粮食产量，产生5亿吨淀粉而言，如果通过这种方式，其实1/4的塔克拉玛干沙漠装上光伏，转换成绿色甲醇最后变成淀粉的量就够了，那就意味着一个塔克拉玛干沙漠装上光伏，转化成淀粉产生的食物能量，就是全人类现在总体需要能量的总和，这一点是可以验证的。”李振国指出，将来在人类可持续发展过程当中，光伏不仅仅是解决传统的电力、能源问题，甚至还有民生、粮食安全问题，这个行业将来大有可为。（新浪科技）",
-  "summary": "隆基绿能李振国表示，塔克拉玛干沙漠光伏发电可满足全人类能量需求。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpaup2780025.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "新能源技术进步可能影响相关产业链投资。",
-  "cluster_id": "e215f3e5c9b4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7380554091288760007,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "537b03caea706b6e",
-  "ts": "2026-12-09T12:02:05+08:00",
-  "title": "Ocean Park’s deficit up 40% to HK$385 million on back of lower investment income",
-  "title_zh": "香港海洋公园2025-26财年亏损385百万港元，较上年增长40%",
-  "body": "Hong Kong’s Ocean Park has registered a HK$385 million (US$49.2 million) deficit in the 2025-26 financial year, a 40 per cent increase from HK$274.7 million a year earlier, as it received lower investment income and felt the pinch of locals travelling across the border to mainland China for leisure. The amusement park and conservation non-profit organisation in Southern district said on Wednesday that investment income declined 39.6 per cent to HK$38.2 million in the year ending June 30 from...",
-  "summary": "香港海洋公园2025-26财年亏损385百万港元，较上年增长40%，主要因投资收益下降及内地游客减少。",
-  "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377377/ocean-parks-deficit-40-hk385-million-back-lower-investment-income",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "59e3104de61c",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9638019914150674469,
-  "reason": "与市场无关",
-  "engine": "primary"
  }
 ]
