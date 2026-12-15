@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "大豆出口量下调或影响大豆期货价格。",
   "cluster_id": "0641a1fb6c48",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8403199532880271241,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -87,17 +88,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c4c8ef8e94f5",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17013452213313733755,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "5505fe5a3b784178",
@@ -148,6 +150,31 @@
   "pushed": false,
   "sh": 10320019557152491241,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "e5903a3293855190",
+  "ts": "2026-12-16T03:33:46+08:00",
+  "title": "Israeli forces kill Palestinian man during raid in the occupied West Bank",
+  "title_zh": "以色列军队在约旦河西岸占领区袭击巴勒斯坦营地时击毙一名男子",
+  "body": "Israeli forces killed Abdulkarim Saqqa by beating him during a raid of the Balata refugee camp in eastern Nablus.",
+  "summary": "以色列军队在纳布卢斯东部巴拉塔难民营袭击中击毙巴勒斯坦男子阿卜杜勒卡里姆·萨卡。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/israeli-forces-kill-palestinian-man-during-raid-in-the-occupied-west-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "ff7afd711bff",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1821466193058407040,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "dcd6efea57f79f69",
@@ -502534,30 +502561,5 @@
   "pushed": false,
   "sh": 16757716430085962693,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "6928b3367d3df04b",
-  "ts": "2026-12-09T15:55:57+08:00",
-  "title": "Apollo Says Power a Bottleneck for Data Center Projects",
-  "title_zh": "Apollo称电力成为数据中心项目瓶颈",
-  "body": "Olivia Wassenaar, Global Head of Infrastructure at Apollo says they've been focusing on the power end of the data center build out. 'There is such a voracious need for power globally right now'. She speaks to Anna Edwards and Tom Mackenzie on 'The Opening Trade' in the lead up to her appearance at the Bloomberg Women, Money and Power event in London. (Source: Bloomberg)",
-  "summary": "Apollo全球基础设施负责人Olivia Wassenaar表示，全球对电力需求强烈，公司正关注数据中心建设中的电力问题。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-09/apollo-says-power-a-bottleneck-for-data-center-projects-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.4,
-  "level": "L0",
-  "impact": "数据中心建设受电力限制，可能影响相关设备供应商和能源行业",
-  "cluster_id": "764d7fb1b542",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 11959094513790537441,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
  }
 ]
