@@ -1,5 +1,55 @@
 [
  {
+  "id": "97669a24e3edbf31",
+  "ts": "2026-12-15T13:25:43+08:00",
+  "title": "澳大利亚国民银行（NAB）：继续与政府、监管机构及行业伙伴密切合作，以加强网络安全防护并保障澳大利亚金融体系安全",
+  "title_zh": "澳大利亚国民银行（NAB）：继续与政府、监管机构及行业伙伴密切合作，以加强网络安全防护并保障澳大利亚金融体系安全",
+  "body": "澳大利亚国民银行（NAB）：继续与政府、监管机构及行业伙伴密切合作，以加强网络安全防护并保障澳大利亚金融体系安全。",
+  "summary": "澳大利亚国民银行加强网络安全合作。",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtr2109038.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "336cb729e04b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7141235585120575593,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a7a59cddfeb48a05",
+  "ts": "2026-12-15T13:25:33+08:00",
+  "title": "澳大利亚国民银行（NAB）表示，没有证据表明其客户账户或数据因近期的分布式拒绝服务（DDoS）攻击事件而受到影响",
+  "title_zh": "澳大利亚国民银行（NAB）表示，没有证据表明其客户账户或数据因近期的分布式拒绝服务（DDoS）攻击事件而受到影响",
+  "body": "澳大利亚国民银行（NAB）表示，没有证据表明其客户账户或数据因近期的分布式拒绝服务（DDoS）攻击事件而受到影响。",
+  "summary": "NAB称未受近期DDoS攻击影响",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtr2108939.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "可能影响金融科技板块，需关注相关公司安全措施",
+  "cluster_id": "eefee7ab219b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8322272269008513018,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "924e9fede1724ea6",
   "ts": "2026-12-15T13:25:04+08:00",
   "title": "纳基拉特：阿尔哈萨号于2026年12月14日星期一穿越霍尔木兹海峡时被不明物体击中",
@@ -811,18 +861,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "03a43ab2942b",
   "sources": [
    "华尔街见闻",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 7143044037659421397,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "4ac06dd56a4eaa54",
@@ -1390,16 +1441,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.0,
+  "score": 58.0,
   "level": "L1",
   "impact": "芯片行业供应链或受影响",
   "cluster_id": "1737d6f55c53",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 307911331077759743,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502669,59 +502721,6 @@
   ],
   "pushed": false,
   "sh": 12476821191304712247,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a07cb493f3314067",
-  "ts": "2026-12-08T19:30:46+08:00",
-  "title": "J&J sees growth accelerating in 2029 on strength of recently launched drugs",
-  "title_zh": "强生：近期新药助力，2029年增长加速",
-  "body": "",
-  "summary": "强生预计2029年增长加速，得益于近期新药推出。",
-  "url": "https://www.investing.com/news/stock-market-news/jj-sees-growth-accelerating-in-2029-on-strength-of-recently-launched-drugs-5073152",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "医药股可能受益，关注相关ETF表现。",
-  "cluster_id": "1cc7dc08e8eb",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 518856433024829580,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ca5aacd117e4c16b",
-  "ts": "2026-12-08T19:30:42+08:00",
-  "title": "新亚电子：拟向特定对象发行股票募资不超3亿元",
-  "title_zh": "新亚电子：拟向特定对象发行股票募资不超3亿元",
-  "body": "新亚电子公告称，公司拟以简易程序向特定对象发行股票，发行对象不超过35名，发行数量不超过发行前总股本的30%，募集资金总额不超过3.00亿元，扣除发行费用后拟全部投入通信线缆及数据线材研发及生产项目。本次发行定价基准日为发行期首日，发行价格不低于定价基准日前20个交易日公司股票交易均价的80%，发行对象认购股份自发行结束之日起6个月内不得转让。本次发行相关事项已经2025年年度股东会授权及第三届董事会第十八次会议审议通过，尚需上交所审核通过及中国证监会同意注册后方可实施。",
-  "summary": "新亚电子拟以简易程序向特定对象发行股票，募资不超3亿元，用于通信线缆及数据线材研发。",
-  "url": "https://finance.sina.cn/7x24/2026-12-08/detail-inkcmquc6661051.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "公司募资可能影响股价及行业相关ETF表现。",
-  "cluster_id": "46748e930ca0",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11560347574485673709,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  }
