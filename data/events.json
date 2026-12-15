@@ -1,5 +1,78 @@
 [
  {
+  "id": "6f112cc3247b2f11",
+  "ts": "2026-12-15T23:06:09+08:00",
+  "title": "巴西、加拿大和墨西哥宣布建立三边伙伴关系",
+  "title_zh": "",
+  "body": "巴西、加拿大和墨西哥宣布建立三边伙伴关系。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "739da4aad6e0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1074610283718943769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "02724e2f27141d1b",
+  "ts": "2026-12-15T23:05:19+08:00",
+  "title": "美国驻北约大使：普京在G20期间的讲话显示他似乎并不想结束俄乌冲突",
+  "title_zh": "美国驻北约大使：普京G20讲话或不愿结束俄乌冲突",
+  "body": "美国驻北约大使Matthew Whitaker接受采访时表示，从俄罗斯总统普京周一通过视频连线在G20峰会上发表的讲话来看，他“似乎并不想结束”俄乌冲突。Whitaker表示：“他没有亲自出席会议，而是通过视频连线发言，讲完就挂断了，我认为这并不是强势的表现。这不像是一位手握所有筹码的领导人的做法。”",
+  "summary": "美国驻北约大使Matthew Whitaker表示，普京G20视频讲话表现或不愿结束俄乌冲突。",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefsxi9584200.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "地缘政治紧张或影响全球金融市场，需关注相关板块动态。",
+  "cluster_id": "3f7f4607fb7e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1407752315458966276,
+  "reason": "tier=55 ent=2['普京', '北约'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d1f2f2e422edb5cb",
+  "ts": "2026-12-15T23:04:41+08:00",
+  "title": "眼看高频次网络攻击成为常态，里士满联储主席巴尔金罕见发出严厉警告：一旦关键系统停摆，美国或许根本没有足够的能力应对……点",
+  "title_zh": "",
+  "body": "击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237697",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b96a9085499a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9445828837601579801,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f7a4711c2a6172ae",
   "ts": "2026-12-15T23:03:47+08:00",
   "title": "英伟达股价下跌0.7%，较历史最高收盘价下跌近50%",
@@ -12,17 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "0552aba3d039",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15209958539006320971,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=5"
  },
  {
   "id": "18b609766d7ee09f",
@@ -160,17 +234,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "3e38e5cb7ae1",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11397946747824849006,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "505d0e67c1600abb",
@@ -221,6 +296,31 @@
   "pushed": false,
   "sh": 1360447810258170755,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "642459af89c04025",
+  "ts": "2026-12-15T23:00:23+08:00",
+  "title": "When does a hate crime become terrorism?",
+  "title_zh": "当仇恨犯罪成为恐怖主义？",
+  "body": "After the deadly Milwaukee shooting, how does the US distinguish hate crimes from terrorism, and why does it matter?",
+  "summary": "密尔沃基枪击事件后，美国如何区分仇恨犯罪与恐怖主义。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/when-does-a-hate-crime-become-terrorism?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ef53b90013c7",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2179797512618093246,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -294,6 +394,30 @@
   ],
   "pushed": false,
   "sh": 18059985869421441995,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f0dadd691c39324e",
+  "ts": "2026-12-15T22:58:36+08:00",
+  "title": "美股走弱",
+  "title_zh": "",
+  "body": "美股走弱，截至目前，道琼斯指数跌0.30%，标普500指数涨0.05%，纳斯达克综合指数涨0.38%。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612153956129569.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "da467377ec43",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5799644538926071794,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
@@ -502612,137 +502736,6 @@
   "pushed": false,
   "sh": 17238268280754002292,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4d882d8b78841c3e",
-  "ts": "2026-12-09T12:47:28+08:00",
-  "title": "媒体：俄罗斯正考虑提升港口燃料进口能力",
-  "title_zh": "媒体：俄罗斯正考虑提升港口燃料进口能力",
-  "body": "据《生意人报》援引一位知情人士透露，在一场12月会议的纪要中，俄罗斯副总理亚历山大·诺瓦克已指示各部委着手准备扩大成品油海运进口能力的提案，其中包括将部分出口码头转为进口燃料使用。报道还指出，各部委正在研究对出口转运关税征收“投资附加费”，以资助进口基础设施的建设。这项措施将主要适用于受国家监管的俄罗斯国家石油管道运输公司（Transneft），该公司运营着包括科兹米诺（Kozmino）港和普里莫尔斯克（Primorsk）港在内的多个码头。",
-  "summary": "俄罗斯副总理指示扩大成品油海运进口能力，研究对出口转运关税征收投资附加费。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "俄罗斯燃料进口能力提升可能影响能源类ETF表现。",
-  "cluster_id": "100668d8690e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 920130389986607720,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ac81f42b98ccefd9",
-  "ts": "2026-12-09T12:46:03+08:00",
-  "title": "赵乐际将访问阿尔及利亚、印度尼西亚",
-  "title_zh": "赵乐际将访问阿尔及利亚、印度尼西亚",
-  "body": "应阿尔及利亚国民议会议长布费德什、印度尼西亚国会议长布安邀请，全国人大常委会委员长赵乐际将于12月12日至18日对阿尔及利亚、印度尼西亚进行正式友好访问。（新华社）",
-  "summary": "全国人大常委会委员长赵乐际应邀请将访问阿尔及利亚和印度尼西亚。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpaup2813272.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c6b5b2a37e0b",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "同花顺7×24",
-   "金十数据",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 11359423446874271801,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "830b3efcdee0c452",
-  "ts": "2026-12-09T12:45:03+08:00",
-  "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
-  "title_zh": "欧盟准备在与中国贸易战情况下启用“关闭开关”",
-  "body": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
-  "summary": "欧盟准备实施快速进口禁令和供应链规则，减少对中国依赖。",
-  "url": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "供应链调整可能影响相关行业和公司",
-  "cluster_id": "5359fb3321b4",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 120950313159363711,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2a7084e9cd7040bd",
-  "ts": "2026-12-09T12:42:14+08:00",
-  "title": "Thai auto industry hunts Middle East trade deals to revive exports",
-  "title_zh": "泰国汽车业寻求中东贸易协议以恢复出口",
-  "body": "",
-  "summary": "泰国汽车制造商寻求与中东签订贸易协议，以提振出口。",
-  "url": "https://asia.nikkei.com/business/automobiles/thai-auto-industry-hunts-middle-east-trade-deals-to-revive-exports",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "汽车行业出口增长可能影响相关出口型汽车股表现。",
-  "cluster_id": "a27d1ffc965f",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 4226570911244347441,
-  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c0ce296a69c9cb39",
-  "ts": "2026-12-09T12:41:22+08:00",
-  "title": "美国“战争部”更名条款，删了",
-  "title_zh": "美国“战争部”更名条款，删了",
-  "body": "美国国会两党谈判代表8日公布拨款规模达1.15万亿美元的2027财年《国防授权法案》妥协版本。其中显示，共和党政府寻求从法律上把国防部正式更名为“战争部”这一条款已被删除。按彭博社、《政治报》等美国媒体说法，总统特朗普和国防部长赫格塞思把“战争部”这一名称永久化的努力基本告吹。随着民主党将在明年1月掌控国会参众两院，更名计划将更难实现。尽管白宫可以继续把俗称五角大楼的国防部称为“战争部”、把赫格塞思称为“战争部长”，但新一届政府可轻易将其改回原名。早在中期选举前，国会民主党人就反对把国防部改称“战争部”。这是《国防授权法案》在参众两院受阻的原因之一。两院共和党人6月在各自版本的草案中写入更名条款，但与民主党人谈判数月后，为确保法案在年底前获得通过，最终同意删除。目前尚不清楚，删除更名条款是否会促使特朗普威胁否决《国防授权法案》。（新华社）",
-  "summary": "美国2027财年国防授权法案中更名国防部的条款被删除。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "490565540a7a",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6659740323426263299,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
