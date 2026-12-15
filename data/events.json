@@ -1,5 +1,79 @@
 [
  {
+  "id": "c7ab4bd90096eec5",
+  "ts": "2026-12-15T23:49:09+08:00",
+  "title": "特朗普：别忘了，土耳其是北约成员国",
+  "title_zh": "特朗普：别忘了，土耳其是北约成员国",
+  "body": "我们忘了这一点。老实说，因为他不是那种典型的北约成员国，对吧？但他的军队非常强大，有数百万士兵。土耳其拥有世界上最强大的军队之一。但他是北约成员国，而且实际上是北约的一个好成员。",
+  "summary": "特朗普强调土耳其是北约成员国，军队强大。",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefxfk1399518.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "715166bc365d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12545975266287508746,
+  "reason": "tier=55 ent=3['土耳其', '北约'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fef39819aeba2d5f",
+  "ts": "2026-12-15T23:48:07+08:00",
+  "title": "标普将英国交通运输集团FirstGroup的评级展望调整为正面 并确认其“BBB”长期信用评级",
+  "title_zh": "标普将FirstGroup评级展望调整为正面",
+  "body": "标普将英国交通运输集团FirstGroup的评级展望调整为正面，并确认其“BBB”长期信用评级。",
+  "summary": "标普将英国交通运输集团FirstGroup评级展望调整为正面，确认其“BBB”长期信用评级。",
+  "url": "https://finance.eastmoney.com/a/202612153956148564.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "可能影响相关行业投资情绪。",
+  "cluster_id": "2c5805394d59",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 486249326011753378,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "87acae055d9dbb5b",
+  "ts": "2026-12-15T23:48:02+08:00",
+  "title": "通用电气航空航天公司：新工厂预计将创造 250 个就业岗位",
+  "title_zh": "",
+  "body": "通用电气航空航天公司：新工厂预计将创造 250 个就业岗位。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefxfc1997607.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b2927eba084",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6207622704060714458,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "bd0382375393b38d",
   "ts": "2026-12-15T23:47:43+08:00",
   "title": "通用电气航空航天公司将扩建设施，扩大美国军用先进发动机的生产规模",
@@ -60,16 +134,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d3a09bf3cd1a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3389196694941128010,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "7d7ee06ecdbf9392",
+  "ts": "2026-12-15T23:47:00+08:00",
+  "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
+  "title_zh": "Principal Financial 401(k)计划恢复在线服务",
+  "body": "Retirement customers are now able to conduct transactions after a cybersecurity incident locked thousands out of their accounts.",
+  "summary": "Principal Financial 401(k)计划因网络安全事件暂停服务后，现已恢复。",
+  "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7e698422d622",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4996340455090225361,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "814b2c4593f566a2",
@@ -5082,16 +5182,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "可能影响中印贸易关系及两国股市表现。",
   "cluster_id": "5b985c1236a2",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 99504970257530933,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502582,104 +502683,5 @@
   "sh": 11547194406155249214,
   "reason": "tier=55 ent=1['英特尔'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "8dc8685ba88efb58",
-  "ts": "2026-12-09T13:44:07+08:00",
-  "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
-  "title_zh": "以太坊量子测试网运行18小时",
-  "body": "Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization.",
-  "summary": "以太坊开发者测试网络处理更大量子抗性验证签名的能力。",
-  "url": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d5822a1b6d9d",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 4774177900319194177,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9c42c8e30efd7204",
-  "ts": "2026-12-09T13:42:33+08:00",
-  "title": "（乡村行·看振兴）湖北咸丰：“一黑一白”串起绿色富民链",
-  "title_zh": "",
-  "body": "中新网恩施12月9日电 题：湖北咸丰：“一黑一白”串起绿色富民链",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745442.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "65e7aaef6c45",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11310529527760085811,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5451a8e62423a4be",
-  "ts": "2026-12-09T13:42:17+08:00",
-  "title": "澳大利亚零售商伍尔沃斯表示，目前尚未确定线上服务恢复的时间表",
-  "title_zh": "",
-  "body": "澳大利亚零售商伍尔沃斯表示，目前尚未确定线上服务恢复的时间表。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiam2721847.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7ea03f3ac647",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8490207114316128312,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "da05c2158a828553",
-  "ts": "2026-12-09T13:40:26+08:00",
-  "title": "美元兑日元USD/JPY突破161，日内涨0.17%",
-  "title_zh": "",
-  "body": "美元兑日元USD/JPY突破161，日内涨0.17%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpiaq5601833.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "364e21ce8b87",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5030453197121344935,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
