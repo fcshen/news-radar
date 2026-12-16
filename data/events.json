@@ -1,5 +1,29 @@
 [
  {
+  "id": "60ad77a1ba5ae1fa",
+  "ts": "2026-12-17T02:04:29+08:00",
+  "title": "以色列总理埃森科特与美国驻耶路撒冷大使会晤",
+  "title_zh": "",
+  "body": "以色列总理埃森科特与美国驻耶路撒冷大使会晤。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1eff63520e6b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5704027194227427332,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "8df12a6670b371a8",
   "ts": "2026-12-17T02:03:54+08:00",
   "title": "IFOP民调：法国极右翼国民联盟主席勒庞在总统选举第二轮假设性对决中，以51%对49%的支持率领先法国右翼共和党阵营的戛",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 8077009323381815300,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d217b780cabe3988",
+  "ts": "2026-12-17T02:00:53+08:00",
+  "title": "苹果公司正大幅缩减售价3,699美元的 Vision Pro 头显的销售与生产",
+  "title_zh": "苹果公司缩减Vision Pro头显销售与生产",
+  "body": "目前，美国99%的零售门店已不再提供该设备的线上下单与门店自提服务，且现有库存告急，短期内无补货计划。 除零售端收缩外，苹果已大幅放缓新一代 Vision Pro 硬件的研发，取消了部分软件项目，并将核心工程师团队重新分配至智能眼镜和 Siri AI 助手等高优先级产品线。 内部员工与供应链数据均表明，该设备正面临“清库存”状态，标志着苹果在空间计算领域的战略重心正发生实质性转移。",
+  "summary": "苹果缩减Vision Pro头显销售，零售端收缩，库存告急，研发放缓。",
+  "url": "https://wallstreetcn.com/livenews/3216403",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "苹果战略转移或影响相关产业链",
+  "cluster_id": "f27e7a4b568f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17114214215204436191,
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "13166c075dce5d4a",
@@ -184,17 +233,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b4f49e632494",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16540792325675588987,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "c484206b4972475a",
@@ -247,6 +298,31 @@
   "pushed": false,
   "sh": 6066516160181610937,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8486a2a1cbaa071b",
+  "ts": "2026-12-17T01:55:22+08:00",
+  "title": "Emerging markets lose their shine as Fed tests two-year rally",
+  "title_zh": "美联储测试两年牛市，新兴市场失去光泽",
+  "body": "",
+  "summary": "美联储测试两年新兴市场牛市，市场表现不佳。",
+  "url": "https://www.channelnewsasia.com/business/emerging-markets-lose-their-shine-fed-tests-two-year-rally-6721161",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "新兴市场相关投资可能承压。",
+  "cluster_id": "107ae563cf05",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 12860851269348376535,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "99c5349ff3003c51",
@@ -502261,87 +502337,6 @@
   ],
   "pushed": false,
   "sh": 16225067132501252706,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6a06c86254f35422",
-  "ts": "2026-12-10T14:44:03+08:00",
-  "title": "小艺输入法成首款安装量破亿鸿蒙应用",
-  "title_zh": "小艺输入法成首款安装量破亿鸿蒙应用",
-  "body": "12月10日，鸿蒙应用市场界面显示，小艺输入法安装量突破1亿次，成首款安装量破亿的鸿蒙应用。小艺输入法支持语音输入、拍摄输入、快捷翻译、小艺帮写等能力。",
-  "summary": "小艺输入法成为首款鸿蒙应用市场安装量破亿的应用。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3705488.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3461570f4aa6",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7405888115340657668,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8628ae6a972b342f",
-  "ts": "2026-12-10T14:43:23+08:00",
-  "title": "再一只半导体ETF破纪录！中韩半导体ETF华泰柏瑞刷新历史天量",
-  "title_zh": "再一只半导体ETF破纪录！中韩半导体ETF华泰柏瑞刷新历史天量",
-  "body": "中韩半导体ETF华泰柏瑞（513310）今日再度天量成交，全天成交额超435亿元，最新涨幅为2.31%，此前一度涨超9%，该ETF近一月四次刷新成交记录，此前最高成交额为11月30日的433亿元。截至发稿前，今日科创半导体ETF华夏（588170）、科创半导体ETF华泰柏瑞（588710）均刷新单只ETF单日历史最高成交额记录",
-  "summary": "中韩半导体ETF华泰柏瑞成交额超435亿元，刷新历史天量。",
-  "url": "https://news.10jqka.com.cn/20261210/c682741951.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "半导体ETF成交活跃，可能反映市场对半导体板块的关注度提升。",
-  "cluster_id": "431f972b7c3e",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "华尔街见闻",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5622349292594711786,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d6c605dd9d8b62a2",
-  "ts": "2026-12-10T14:43:11+08:00",
-  "title": "韩国总统李在明警告房价可能出现剧烈波动",
-  "title_zh": "韩国总统李在明警告房价可能出现剧烈波动",
-  "body": "韩国总统李在明周四警告称，房地产市场可能出现剧烈波动，并指示相关官员制定措施，确保住房市场稳定，保障民众住房需求。李在明当天在首尔青瓦台与主要幕僚举行会议时表示，以首尔南部江南地区为起点，房地产市场已出现明显的趋势逆转迹象。据韩国房地产院数据，11月第五周，首尔公寓平均成交价格较前一周下跌0.01%，为约两年零八个月以来首次下跌。李在明表示：“所有泡沫最终都会破裂，但房地产市场急剧下行可能抑制投资意愿，并对整个经济造成冲击。”他呼吁对市场可能出现的剧烈波动保持高度警惕。李在明指出，韩国房地产市场的剧烈波动往往并非由实际需求驱动，而是由投机行为所致，所有政策决策都应将这一因素纳入考量。他还指示相关官员制定政策措施，包括保持住房供应的稳定性和连续性，以确保民众能够获得稳定的居住条件。",
-  "summary": "韩国总统李在明警告房地产市场可能剧烈波动，指示制定稳定措施。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "韩国房地产市场波动可能影响相关投资，需关注相关企业动态。",
-  "cluster_id": "f00e071e0541",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9814288210548802885,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
