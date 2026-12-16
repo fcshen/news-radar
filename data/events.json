@@ -1,5 +1,54 @@
 [
  {
+  "id": "3162480a966b9fac",
+  "ts": "2026-12-16T23:40:44+08:00",
+  "title": "消息人士：美国联邦贸易委员会官员称，谷歌将支付10亿美元，就联邦贸易委员会有关人工智能和儿童数据的指控达成和解",
+  "title_zh": "",
+  "body": "谷歌将在和解中允许学校选择退出人工智能模式。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dbd77ed37062",
+  "sources": [
+   "金十数据",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 6198244845946676091,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "efd8024d3c33b93e",
+  "ts": "2026-12-16T23:40:06+08:00",
+  "title": "美国联邦贸易委员会一名官员表示，谷歌将在与FTC的和解协议中允许学校选择退出AI模式",
+  "title_zh": "",
+  "body": "谷歌将支付10亿美元以就涉及人工智能和儿童数据的指控达成和解。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaek1191722.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3e4dc7573058",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11037715044677058923,
+  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "6288fd29dfdf8dbc",
   "ts": "2026-12-16T23:38:36+08:00",
   "title": "市场消息：亚马逊针对美国国家劳动关系委员会（NLRB）强制参会规则发起的司法挑战败诉",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8ae0fd7e012a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 8573322851446564013,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "a10b1e89a6d68709",
@@ -1370,16 +1420,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ee58a5273626",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6016122282776723825,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5c3e55aa46461f5f",
@@ -502370,56 +502421,6 @@
   "pushed": false,
   "sh": 561205478729787466,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a2c9b7f2e8a9940b",
-  "ts": "2026-12-10T12:18:23+08:00",
-  "title": "多家车企宣布将对智驾收费 权责边界要厘清",
-  "title_zh": "",
-  "body": "智驾收费的权责边界要厘清",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746037.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3c1592d2a814",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 12254807326538658571,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5a525df26121b86a",
-  "ts": "2026-12-10T12:18:16+08:00",
-  "title": "Sinopec Sees Record Drop in Chinese Oil Demand After Iran War",
-  "title_zh": "中国石化：伊朗战争后中国石油需求创纪录下降",
-  "body": "China has seen its biggest-ever drop in oil demand, after the Iran war disrupted imports and the economy accelerated its shift to alternative fuel sources, according to a researcher at the country’s largest refiner.",
-  "summary": "中国最大炼油商研究员称，伊朗战争导致中国石油需求大幅下降。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-10/sinopec-sees-record-drop-in-chinese-oil-demand-after-iran-war",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响石油相关股票和期货价格。",
-  "cluster_id": "ce93e993a872",
-  "sources": [
-   "Bloomberg Markets",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14888677681717472982,
-  "reason": "tier=80 ent=2['opec', 'iran'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  }
 ]
