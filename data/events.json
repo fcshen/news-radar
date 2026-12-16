@@ -1,5 +1,80 @@
 [
  {
+  "id": "3e6437e63b05e8bf",
+  "ts": "2026-12-16T08:12:30+08:00",
+  "title": "高盛：将台积电的目标价上调6%至3,500新台币，因在广泛的人工智能资本支出引发的科技股抛售中，该股价格走低，提供了一个",
+  "title_zh": "",
+  "body": "具有吸引力的买入时机。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 75.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "ec17968b2d63",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 8320687659510157942,
+  "reason": "tier=55 ent=2['台积电', '高盛'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=8 op=N spread=0 burst=4",
+  "tries": 1
+ },
+ {
+  "id": "131c9839d3631eda",
+  "ts": "2026-12-16T08:11:40+08:00",
+  "title": "阿联酋迪拜：空中出租车完成垂直起降机场间试飞",
+  "title_zh": "阿联酋迪拜：空中出租车完成垂直起降机场间试飞",
+  "body": "当地时间12月14日，阿联酋迪拜道路与交通管理局与一家美国垂直起降空中出租车开发商协作，完成迪拜国际机场与迪拜码头两座垂直起降场之间有人驾驶运营试飞。这是两座专门建造的垂直起降机场之间首次运行测试，机上搭载一名飞行员。该航段全长约32公里，飞行时间约10分钟。本次试飞主要检验两座新建垂直起降机场的地面周转流程、充电系统效率、飞行器与机场空管体系之间的协同能力。这项空中出租车商业客运服务计划于2027年晚些时候启动，具体时间取决于认证进度与监管审批结果。迪拜规划初期建成四座垂直起降机场，另外两处选址迪拜市中心、朱美拉棕榈岛，全部接入当地现有公共交通网络。 （央视财经）",
+  "summary": "阿联酋迪拜完成空中出租车机场间试飞，全长32公里，飞行10分钟。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqav1877577.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能刺激相关科技股表现",
+  "cluster_id": "44a2cde576c2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3210878136327746315,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "88c0a2eb8651ca51",
+  "ts": "2026-12-16T08:10:43+08:00",
+  "title": "中信证券：2027年美股科技股下行风险大于上行空间",
+  "title_zh": "中信证券：2027年美股科技股下行风险大于上行空间",
+  "body": "金十数据12月16日讯，中信证券研报称，我们认为，AI仍是未来十年最重要的产业趋势，但当前股价和投资规模隐含的商业化预期仍然偏高，2027年美股科技股下行风险大于上行空间。科网泡沫时期，思科股价与下游资本开支增速同在2000年见顶，2026年或已重现这一情形。把整个AI产业视作一家公司，利润表上，应用变现放缓，编程以外足以支撑本轮投资的下一个万亿美元级市场仍在探索中。资产负债表上，算力资产扩张快于终端付费，按样本测算，扣除运营成本后的终端收入仅能覆盖新增资产年折旧约一半。现金流量表上，扩建支出持续增加，2027年新云厂商经营现金流仅能覆盖约一半资本开支，而外部融资压力正在不断上升。若商业回报迟迟未能兑现，市场将重新审视过去数年AI投资的合理性，调整或从硬件股蔓延至整个美股科技板块。",
+  "summary": "中信证券研报指出，2027年美股科技股下行风险大于上行空间，AI商业化预期偏高。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "美科技股下行风险可能影响相关ETF表现。",
+  "cluster_id": "17601abdc91e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10736608670273327729,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "8e9d9a1261fdc7a9",
   "ts": "2026-12-16T08:09:16+08:00",
   "title": "中信证券：消费税征收后移，产业链利润或再分配",
@@ -61,17 +136,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3905e128a259",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15569720787874725893,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "d9d6cd4d4b62a4ef",
@@ -86,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 19.8,
+  "score": 21.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "c8d76034b14a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13636283754778337823,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4"
  },
  {
   "id": "26e8a122c84a9b1d",
@@ -134,16 +211,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bd46385d2d51",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13991490130973371883,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "69bc1e9247c9d665",
@@ -168,6 +247,32 @@
   "pushed": false,
   "sh": 18364352473322039759,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "3482f9c7cdb70403",
+  "ts": "2026-12-16T08:06:07+08:00",
+  "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+  "title_zh": "日本11月出口增长大幅低于预期，进口超预期",
+  "body": "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations.",
+  "summary": "日本11月出口增长11.5%，低于市场预期，进口增长超预期。",
+  "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+  "source": "CNBC Economy",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "可能影响出口相关行业和日元汇率。",
+  "cluster_id": "8439aabd2f91",
+  "sources": [
+   "CNBC Economy",
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 6883488101714460146,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -2242,17 +2347,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "半导体行业投资增加，可能影响相关A股、ETF表现。",
   "cluster_id": "559d327b8221",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16969483789837929553,
-  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -7252,17 +7358,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "黄金价格变动可能影响相关ETF表现。",
   "cluster_id": "061ea742c8ec",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1175217642141749960,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=39 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=39 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502387,106 +502494,6 @@
   "pushed": false,
   "sh": 12886432123715216098,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "96a0aca3251216f3",
-  "ts": "2026-12-09T17:54:11+08:00",
-  "title": "凯旺科技(301182)：凯旺科技：关于2026年度以简易程序向特定对象发行股票摊薄即期回报、采取填补措施及相关主体承诺（修订稿）的公告",
-  "title_zh": "凯旺科技(301182)：凯旺科技：关于2026年度以简易程序向特定对象发行股票摊薄即期回报、采取填补措施及相关主体承诺",
-  "body": "凯旺科技(301182)：凯旺科技：关于2026年度以简易程序向特定对象发行股票摊薄即期回报、采取填补措施及相关主体承诺（修订稿）的公告",
-  "summary": "凯旺科技拟2026年以简易程序向特定对象发行股票，可能摊薄即期回报。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-09/8affea2c-5384-437b-9474-538b327439a7.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司股价及投资者预期。",
-  "cluster_id": "a68283caca65",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 13386273852141545933,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "95bfc20bb46850a2",
-  "ts": "2026-12-09T17:54:07+08:00",
-  "title": "凯文教育：拟续聘鹏盛事务所为2026年度审计机构，7票全票通过",
-  "title_zh": "凯文教育：拟续聘鹏盛事务所为2026年度审计机构，7票全票通过",
-  "body": "凯文教育公告，公司第七届董事会第五次会议审议通过《关于续聘公司2026年度审计机构的议案》，拟续聘鹏盛会计师事务所（特殊普通合伙）为2026年度审计机构，聘期一年，为其提供2026年度年报审计和内部审计工作，表决结果为7票同意、0票反对、0票弃权，该议案尚需提交2026年第三次临时股东会审议。会议同时审议通过修订《公司章程》及《对外担保管理制度》，增加公司及子公司不得为非海淀区区属国有企业提供任何形式担保的表述，并定于2026年12月25日召开2026年第三次临时股东会。",
-  "summary": "凯文教育董事会通过续聘鹏盛事务所为2026年度审计机构，修订公司章程及担保管理制度。",
-  "url": "https://news.10jqka.com.cn/20261209/c682710764.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "审计机构续聘或影响公司财务透明度。",
-  "cluster_id": "b9354d3f9396",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 11466519847272509132,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "3447e2fa1a60e200",
-  "ts": "2026-12-09T17:54:04+08:00",
-  "title": "新乳业：新乳转债将于2026年12月18日摘牌，到期兑付110元/张",
-  "title_zh": "新乳业：新乳转债将于2026年12月18日摘牌，到期兑付110元/张",
-  "body": "新乳业公告，公司此前发行的“新乳转债”将于2026年12月17日到期，到期兑付价格为110元/张（含税及最后一期利息），到期兑付资金发放日及摘牌日均为2026年12月18日。最后交易日为2026年12月14日，自2026年12月15日起停止交易；停止交易后至转股期结束前（2026年12月15日至2026年12月17日），持有人仍可按17.5元/股转股。截至2026年12月17日收市后仍未转股的“新乳转债”将被强制赎回，赎回完成后在深圳证券交易所摘牌。",
-  "summary": "新乳转债将于2026年12月18日摘牌，到期兑付110元/张，最后交易日12月14日。",
-  "url": "https://news.10jqka.com.cn/20261209/c682710761.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "新乳转债到期可能影响相关ETF持仓和期货合约。",
-  "cluster_id": "240e2c48c72b",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 975808720787769197,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "64c00d80e4e465db",
-  "ts": "2026-12-09T17:53:59+08:00",
-  "title": "唐人神：拟注册发行不超过5亿元永续中期票据",
-  "title_zh": "唐人神：拟注册发行不超过5亿元永续中期票据",
-  "body": "唐人神公告，公司于2026年12月8日召开第十届董事会第十六次会议，审议通过了《关于拟申请注册发行永续中期票据的议案》，为拓宽融资渠道、优化债务结构、降低融资成本，公司拟向中国银行间市场交易商协会申请注册发行永续中期票据，拟注册规模为不超过5亿元（含5亿元），发行期限无固定到期期限。本次申请注册永续中期票据事宜尚需提交公司股东会审议批准，并在中国银行间市场交易商协会接受发行注册后在注册有效期内实施。",
-  "summary": "唐人神拟申请注册发行不超过5亿元永续中期票据，拓宽融资渠道。",
-  "url": "https://news.10jqka.com.cn/20261209/c682710758.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响公司债务结构和融资成本，需关注公司财务状况及市场反应。",
-  "cluster_id": "ccec398ce8a5",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 16309755090506642556,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
