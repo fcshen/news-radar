@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 79.2,
+  "score": 83.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "8cc362a1c3b1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 3634582331232989198,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=4 burst=5",
   "tries": 1
  },
  {
@@ -47,6 +49,32 @@
   "pushed": false,
   "sh": 2350134392560622634,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "0c48d5c3ae560af5",
+  "ts": "2026-12-16T13:01:38+08:00",
+  "title": "微纳星空超精细敏捷SAR卫星成功发射 全球最大多折伞天线在轨展开",
+  "title_zh": "微纳星空超精细敏捷SAR卫星成功发射 全球最大多折伞天线在轨展开",
+  "body": "【微纳星空超精细敏捷SAR卫星成功发射 全球最大多折伞天线在轨展开】记者从微纳星空获悉，12月16日中午11时21分，微纳星空自主研制的泰景六号卫星，搭乘力箭一号遥十六运载火箭在山东附近海域成功发射，卫星顺利入轨，太阳翼和伞天线顺利展开，发射任务取得圆满成功。",
+  "summary": "微纳星空泰景六号卫星成功发射，太阳翼和伞天线展开。",
+  "url": "https://finance.eastmoney.com/a/202612163956751589.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "可能刺激航天产业链相关概念股表现。",
+  "cluster_id": "d01fbb3f8c6b",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3645627757386011350,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -97,6 +125,31 @@
   "pushed": false,
   "sh": 181627798207221504,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "405aeb78a96d17aa",
+  "ts": "2026-12-16T13:00:25+08:00",
+  "title": "How should Europe deal with a mercantilist China?",
+  "title_zh": "如何应对经济实力增强的中国？",
+  "body": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+  "summary": "欧盟对中国经济实力的反应不能仅仅是防御性的。",
+  "url": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "可能影响欧洲与中国的贸易关系，进而影响相关投资。",
+  "cluster_id": "2e5738518686",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 725257111683106226,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "ec51628564d0344a",
@@ -195,6 +248,81 @@
   ],
   "pushed": false,
   "sh": 5991500136094776530,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3dd00515b7351cb1",
+  "ts": "2026-12-16T13:00:06+08:00",
+  "title": "The battle to end Eurostar’s monopoly",
+  "title_zh": "结束Eurostar垄断之战",
+  "body": "New entrants promise more routes and better services. But the incumbent is digging in",
+  "summary": "新进入者承诺更多路线和更好服务，现有运营商加强抵抗。",
+  "url": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15f855e44f50",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 509538310380616753,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a320134c7ec8811c",
+  "ts": "2026-12-16T13:00:06+08:00",
+  "title": "What climate change can teach us about AI",
+  "title_zh": "气候变化与人工智能：教训对比",
+  "body": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
+  "summary": "当局未能控制人类创造的第一种威胁，对第二种威胁亦无改变迹象。",
+  "url": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "70ba8d15bca8",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 730027249088676182,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "56d5e22a7e9921a5",
+  "ts": "2026-12-16T13:00:00+08:00",
+  "title": "AI-Fueled Deals Drive Wall Street to Brink of $5 Trillion Year",
+  "title_zh": "人工智能驱动交易推动华尔街迈向5万亿美元交易记录",
+  "body": "Wall Street came to the cusp of a dealmaking record in 2026, after another year of blockbuster M A tied to the rapid and still largely unchecked rise of artificial intelligence.",
+  "summary": "2026年，华尔街因人工智能相关的大规模并购交易，接近创下5万亿美元交易记录。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能引发对AI相关行业投资兴趣增加",
+  "cluster_id": "20e1b18869c2",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 696058084201988180,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -311,16 +439,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "行业规范化或影响相关公司业绩",
   "cluster_id": "a0ce160a02f8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14361450490722304,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -373,6 +502,32 @@
   "sh": 370486118236682769,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "1d675f0619c4eff1",
+  "ts": "2026-12-16T12:54:18+08:00",
+  "title": "Nvidia stock halves from October’s record high",
+  "title_zh": "英伟达股价自10月创纪录高点腰斩",
+  "body": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+  "summary": "英伟达市值蒸发约2.9万亿美元，因AI硬件贸易及中美竞争担忧加剧。",
+  "url": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "半导体板块可能承压",
+  "cluster_id": "90dcf0595462",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": true,
+  "sh": 10666424837003644995,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "3446cd3c3453f84e",
@@ -1198,17 +1353,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "可能影响对印度经济及出口的预期，进而影响相关行业投资。",
   "cluster_id": "533d7c96b9e4",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 10977388529143521624,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502435,153 +502591,5 @@
   "reason": "tier=55 ent=2['iran', 'hormuz'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "aa7628ee27a567f0",
-  "ts": "2026-12-09T21:05:22+08:00",
-  "title": "共和党参议员里基茨将提议禁止官员购买股票",
-  "title_zh": "",
-  "body": "共和党参议员里基茨将提议禁止官员购买股票。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0067492.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "336c957d6db4",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 13035026680734012911,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "5194cfafee8e55f0",
-  "ts": "2026-12-09T21:05:10+08:00",
-  "title": "无人机厂商拟签约37亿元销售合同，金额超上年度营收",
-  "title_zh": "",
-  "body": "锂业龙头披露澳洲税务审查进展；动力电池企业旗下公司拟增资并引入战投……今日盘后有哪些值得关注的公告？",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237248",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d778a4efb980",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11282856136312972444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "51d33f6b3feff911",
-  "ts": "2026-12-09T21:05:02+08:00",
-  "title": "英国前外交官：美国持续散布控制霍尔木兹海峡的假消息",
-  "title_zh": "英国前外交官：美国持续散布控制霍尔木兹海峡的假消息",
-  "body": "金十数据12月9日讯，据俄罗斯卫星通讯社报道，英国前外交官克雷格·默里表示，由于美国和以色列在最初目标失败后不敢再次攻击伊朗，他们转而采取欺骗策略，让西方受众相信伊朗已败、美国控制了霍尔木兹海峡。他指出，抵制这些谎言的最佳方式，是展示海峡附近伊朗人民平静生活的真实画面，这与美以的说法相反。默里强调：“阿巴斯港是一个充满活力的地方。人们过着正常的生活，商店货品充足，人们很快乐。我在那里受到了当地民众极其热情和友好的接待。”",
-  "summary": "英国前外交官克雷格·默里称美国散布霍尔木兹海峡控制假消息。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "中东地区局势不确定性可能影响能源市场。",
-  "cluster_id": "4220fa13694f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17140733512779535222,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "176dd29aa7a39f0e",
-  "ts": "2026-12-09T21:04:50+08:00",
-  "title": "雄塑科技：芯源新材料烧结银产品覆盖超90%下游功率模块封装厂客户",
-  "title_zh": "雄塑科技：芯源新材料烧结银产品覆盖超90%下游功率模块封装厂客户",
-  "body": "雄塑科技在投资者关系活动记录表中表示，芯源新材料是国内第一家烧结银系列产品量产上车的国产供应商，产品覆盖超过90%的下游功率模块封装厂客户；与比亚迪业务合作正常开展，订单按双方既有框架执行，框架协议持续至2027年。",
-  "summary": "芯源新材料烧结银产品覆盖超90%功率模块封装厂，与比亚迪合作正常。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "半导体设备行业可能受益",
-  "cluster_id": "1832720f695a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2716102228515391766,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f2ee6b0a832c5c28",
-  "ts": "2026-12-09T21:04:47+08:00",
-  "title": "BTCS：2月2日，美国国家安全局指示美国国家安全系统加速向抗量子密码学过渡",
-  "title_zh": "",
-  "body": "BTCS：2月2日，美国国家安全局指示美国国家安全系统加速向抗量子密码学过渡。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "276571aaad55",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14788716189802481513,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "15a280e9fbf04af5",
-  "ts": "2026-12-09T21:04:37+08:00",
-  "title": "AMC Robotics Corp表示，将于2027年第一季度在越南工厂启动生产",
-  "title_zh": "",
-  "body": "AMC Robotics Corp表示，将于2027年第一季度在越南工厂启动生产。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0066950.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ba8d50a3bc37",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12990546110040437405,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  }
 ]
