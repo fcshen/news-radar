@@ -1,5 +1,80 @@
 [
  {
+  "id": "1328515d50ec7ebc",
+  "ts": "2026-12-16T11:23:37+08:00",
+  "title": "美的已与华为小米完成智能互通验证",
+  "title_zh": "美的已与华为小米完成智能互通验证",
+  "body": "《智能家居互联互通》强制性国家标准正式进入产业化落地阶段——11月，全国首次联调联试落地美的。 在近日与新浪科技《智客星球》独家对话中，美的集团全屋智能总经理尚喆坦言，“标准正式从文本协议走向产品落地，这个进度远超我们的预期，家电互联互通的步伐比预想的更为坚定和迅速”。 尚喆称，美的与华为、小米等已打通互联互通链路并完成互操作验证。 尚喆表示：“美的与华为、小米、TCL、海信等多家企业都打通了互联互通链路，顺利完成互操作验证——这是标准实施及产品上市前最关键的技术验证环节。一旦联调测试通过，后续完成国标认证，产品即可准备上市。具体时间表遵循工作组整体安排，但我们期待最快明年，首批符合国标的互联互通产品能与消费者见面。”（新浪科技）",
+  "summary": "美的与华为、小米等完成智能互联互通验证，国标认证产品预计明年上市。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehysw1228538.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "智能家居产业链或受影响",
+  "cluster_id": "31ff535f26f3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17562084641916346796,
+  "reason": "tier=55 ent=2['华为', '小米'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c0c255055e99d40c",
+  "ts": "2026-12-16T11:23:26+08:00",
+  "title": "台积电创始人称赴海外设厂原因之一是台湾缺电 国台办：民进党当局导致岛内频繁停电、缺电，众多企业深受其害",
+  "title_zh": "",
+  "body": "12月16日，国务院台办举行例行新闻发布会，有记者问，台积电创始人张忠谋近日接受采访时称，台积电赴海外设厂的原因之一是台湾缺电，这再度引发岛内舆论和民众对能源问题的担忧，呼吁台当局检视能源政策。请问发言人对此有何评论？发言人陈斌华表示，民进党当局以一党之私念，置民生于不顾，导致岛内近年来频繁停电、缺电，众多企业深受其害、广大台胞生活大受影响，可谓苦之久矣。台湾经济发展面临的结构性问题，完全可以通过加强两岸合作，实现应通尽通获得解决。",
+  "summary": "12月16日，国务院台办举行例行新闻发布会，有记者问，台积电创始人张忠谋近日接受采访时称，台积电赴海外设厂的原因之一是台湾缺电，这再度引发岛内舆论和民众对能源问题的担忧，呼吁台当局…",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "9053695c0761",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17528457865801865734,
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
+ },
+ {
+  "id": "7a539ac8d72a5b81",
+  "ts": "2026-12-16T11:22:41+08:00",
+  "title": "Copper Rebounds From One-Year Low on Risks to Chinese Imports",
+  "title_zh": "铜价自一年低点反弹，权衡中国进口风险",
+  "body": "Copper rebounded from a one-year low as investors weighed supply disruptions to China, while concerns lingered over artificial intelligence spending and Federal Reserve tightening.",
+  "summary": "铜价自一年低点反弹，因投资者权衡中国进口中断风险，同时人工智能支出和美联储紧缩担忧持续。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/copper-rebounds-from-one-year-low-on-risks-to-chinese-imports",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "可能影响相关金属股及期货价格",
+  "cluster_id": "211e86bdb92b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 11794168408758467135,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "5c0de0454bd0dc31",
   "ts": "2026-12-16T11:22:30+08:00",
   "title": "中证500 +1.24% 报 6638.23",
@@ -22,7 +97,10 @@
   "pushed": true,
   "sh": 10367348319457520118,
   "reason": "行情触发",
-  "tries": 1
+  "tries": 1,
+  "alts": [
+   "中证1000 +1.22% 报 6271.29"
+  ]
  },
  {
   "id": "3e013e2196193296",
@@ -267,7 +345,8 @@
   "impact": "可能影响交通、旅游行业，相关板块波动",
   "cluster_id": "6d72b611264d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9807224185025004290,
@@ -1791,16 +1870,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "528880ce54c2",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 8298937644258045780,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502457,79 +502537,5 @@
   "sh": 650879944494799849,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
- },
- {
-  "id": "11a05f5597bca631",
-  "ts": "2026-12-09T20:12:55+08:00",
-  "title": "Lululemon shares tumble as new CEO’s warning stokes worries about lengthy turnaround",
-  "title_zh": "Lululemon 股价下跌 新任 CEO 警告引发长期转型担忧",
-  "body": "",
-  "summary": "Lululemon 股价下跌，新任 CEO 警告关于长期转型问题引发市场担忧。",
-  "url": "https://www.investing.com/news/stock-market-news/lululemon-shares-tumble-as-new-ceos-warning-stokes-worries-about-lengthy-turnaround-5076179",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "或影响相关服装行业股票表现",
-  "cluster_id": "d9dd24982b9f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7156927054948194373,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e3554f6001b5130e",
-  "ts": "2026-12-09T20:12:49+08:00",
-  "title": "MBX Biosciences stock jumps 30% on positive obesity drug trial data",
-  "title_zh": "MBX Biosciences 股价因肥胖症药物试验数据积极上涨30%",
-  "body": "",
-  "summary": "MBX Biosciences 股价上涨30%，因肥胖症药物试验数据积极。",
-  "url": "https://www.investing.com/news/stock-market-news/mbx-biosciences-stock-jumps-30-on-positive-obesity-drug-trial-data-5076171",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "医药ETF可能受益于积极试验数据。",
-  "cluster_id": "0213158bb573",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10966564319211276981,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "af7ecad5c51cf74b",
-  "ts": "2026-12-09T20:12:48+08:00",
-  "title": "Aldeyra Therapeutics receives FDA information request on dry eye disease drug appeal",
-  "title_zh": "Aldeyra Therapeutics收到FDA关于干眼症药物申诉的信息请求",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/sec-filings/aldeyra-therapeutics-receives-fda-information-request-on-dry-eye-disease-drug-appeal-93CH-5076178",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "19336ea5a864",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1230002217520697346,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
