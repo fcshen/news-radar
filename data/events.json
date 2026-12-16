@@ -1,5 +1,78 @@
 [
  {
+  "id": "100f9aae5fa3275b",
+  "ts": "2026-12-16T13:35:20+08:00",
+  "title": "台湾加权指数12月16日（周三）收盘上涨764.46点，涨幅2.12%，报36866.52点",
+  "title_zh": "台湾加权指数12月16日收盘上涨764.46点，涨幅2.12%，报36866.52点",
+  "body": "台湾加权指数12月16日（周三）收盘上涨764.46点，涨幅2.12%，报36866.52点。",
+  "summary": "台湾加权指数16日收盘上涨764.46点，涨幅2.12%，报36866.52点。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能提振投资者信心，关注相关板块表现。",
+  "cluster_id": "062b1b20a132",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9369334975809929817,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b41528f88d4b1fe0",
+  "ts": "2026-12-16T13:35:11+08:00",
+  "title": "台湾证交所加权股价指数收高2.1%报36,866.52",
+  "title_zh": "",
+  "body": "台湾证交所加权股价指数收高2.1%报36,866.52。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1805161.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ff035826d8b2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15567062635802468866,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "388b62ba65adbb8c",
+  "ts": "2026-12-16T13:34:15+08:00",
+  "title": "沥青连续主力合约日内涨3%，现报4075.00元",
+  "title_zh": "",
+  "body": "沥青连续主力合约日内涨3%，现报4075.00元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu7985884.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6b7d868210d8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8937466124016814699,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "637fd851cca83cef",
   "ts": "2026-12-16T13:32:45+08:00",
   "title": "日经指数抹去跌幅；最新上涨0.1%，报58236.05点",
@@ -36,17 +109,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "新能源汽车产业链相关股票可能受关注。",
   "cluster_id": "0c624a864f0a",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13957928392022385173,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -62,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "AI芯片行业技术进步，或影响相关上市公司业绩预期。",
   "cluster_id": "6ad4d1fcc6af",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12832973908388133929,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -96,6 +172,31 @@
   ],
   "pushed": false,
   "sh": 4709112773627257176,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ec96b150c359b7e7",
+  "ts": "2026-12-16T13:28:45+08:00",
+  "title": "标准、材料、设备三重共振！电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，冲击三连阳",
+  "title_zh": "标准、材料、设备三重共振！电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，冲击三连阳",
+  "body": "【标准、材料、设备三重共振！电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，冲击三连阳】今日A股早盘低开高走，电池板块延续近日强势：电池ETF永赢（158019）盘中涨超2.24%，创业板电池ETF永赢（158081）盘中涨超1.69%，此前两个交易日板块已连续收涨，今日有望冲击三连阳。",
+  "summary": "电池ETF永赢（158019）及创业板电池ETF永赢（158081）盘中涨幅超2.24%和1.69%，板块连续两日上涨。",
+  "url": "https://finance.eastmoney.com/a/202612163956763082.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "电池板块表现强劲，可能影响相关ETF及期货产品表现。",
+  "cluster_id": "be4bab05883a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9580191531791050438,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -6714,16 +6815,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "两岸关系紧张可能影响相关行业投资情绪。",
   "cluster_id": "271479bd8099",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 9518832967179717415,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7893,16 +7995,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "两岸关系影响相关行业投资情绪",
   "cluster_id": "3f28790638be",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 7420557265905208454,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502505,106 +502608,6 @@
   ],
   "pushed": false,
   "sh": 4840877181964387092,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d4ff6d8e56493beb",
-  "ts": "2026-12-09T21:17:40+08:00",
-  "title": "Meta挑战欧盟定向广告数据禁令遭驳回",
-  "title_zh": "Meta挑战欧盟定向广告数据禁令遭驳回",
-  "body": "Meta Platforms在欧盟一场隐私诉讼中败诉。该公司此前试图推翻一项禁令，该禁令不允许其使用Facebook和Instagram用户的部分个人数据投放定向广告。欧盟普通法院周三裁定，欧洲数据保护委员会(EDPB)的决定合法，后者要求爱尔兰隐私监管机构禁止Meta为投放行为定向广告而处理用户个人数据。这家位于卢森堡的法院驳回了Meta试图推翻2023年10月决定的诉求，支持欧盟隐私监管机构在成员国监管部门未能解决涉嫌违反欧盟数据保护规定的问题时，采取紧急干预措施的权力。Meta可向欧盟最高司法机构欧洲法院提出上诉。",
-  "summary": "Meta败诉，欧盟法院支持禁令，禁止使用用户数据定向广告。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzh6852054.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "可能影响数据隐私相关公司股价及广告业务。",
-  "cluster_id": "4debcf80ab1a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13389025017387032128,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "38bef11659d795b4",
-  "ts": "2026-12-09T21:17:28+08:00",
-  "title": "'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
-  "title_zh": "FBI警告：黑客利用AI可在3小时内发动攻击",
-  "body": "\"Being able to defend at machine speed is extremely important,\" the FBI's Cyber Division's Deputy Assistant Director Jason Bilnoski told CNBC.",
-  "summary": "FBI警告黑客可利用AI在3小时内发动攻击，需加强网络安全防御。",
-  "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 60.0,
-  "level": "L1",
-  "impact": "网络安全风险提升，需关注相关IT和网络安全板块动态。",
-  "cluster_id": "cf2a2f416bb8",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 4140430199880560212,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fc33ef660ea93d4b",
-  "ts": "2026-12-09T21:16:54+08:00",
-  "title": "宁夏开发区改革释放强劲动能 撑起当地八成工业经济",
-  "title_zh": "宁夏开发区改革释放强劲动能 撑起当地八成工业经济",
-  "body": "中新网银川12月9日电 (记者 李佩珊)记者9日从宁夏工信厅获悉，宁夏近年来持续深化开发区体制机制系统性改革，通过优化管理模式、盘活土地资源、重塑产业布局，激活园区经济活力。目前，宁夏开发区规上工业总产值、利润、用工规模占全自治区规上工业比重均超八成，成为支撑宁夏工业经济高质量发展的核心主力。",
-  "summary": "宁夏开发区改革激活经济活力，规上工业产值、利润、用工规模占比超八成。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745787.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "宁夏工业经济表现或影响相关产业链公司业绩。",
-  "cluster_id": "288d4fe68486",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 7267370539392447506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8165c086f325599d",
-  "ts": "2026-12-09T21:16:50+08:00",
-  "title": "欧普康视：公司目前未直接涉入脑机接口产品和项目",
-  "title_zh": "欧普康视：公司目前未直接涉入脑机接口产品和项目",
-  "body": "有投资者在互动平台向欧普康视（300595.SZ）提问，咱们公司和脑机接口慨念有什么关系？12月9日，公司回答表示，公司目前未直接涉入脑机接口产品和项目，但对与生命健康关联的脑机接口新技术一直在跟踪评估，后续若有相关布局，会按照规则披露。公司通过参股基金投资的合肥哈工艾斯德康是一家脑机接口技术初创企业，已有产品获得医疗器械注册许可。敬请注意投资风险。",
-  "summary": "欧普康视未直接涉入脑机接口产品，但跟踪相关新技术。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxyz6314503.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "关注公司未来布局及医疗器械注册许可进展。",
-  "cluster_id": "3465cbafdbb8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7045595692648438575,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
