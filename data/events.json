@@ -381,16 +381,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "91191947797b",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8593087729521844913,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f509d8a3f9bc59e4",
@@ -713,6 +714,31 @@
   "pushed": false,
   "sh": 6945535704572886142,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2391af5baa3bc262",
+  "ts": "2026-12-17T02:15:01+08:00",
+  "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+  "title_zh": "哈佛心理学家：用5句话应对假期家庭“罪恶陷阱”",
+  "body": "Clinical psychologist Sabrina Romanoff shares phrases for handling unsolicited advice, unfair comparisons and claims on your time during the holiday season.",
+  "summary": "哈佛心理学家Sabrina Romanoff分享应对假期家庭不请自来的建议、不公平比较和时间要求的语句。",
+  "url": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fa0e9c4ff245",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 9571393972674331153,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502296,31 +502322,5 @@
   "sh": 1382495600065635004,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "ff4c86e8aab8d522",
-  "ts": "2026-12-10T14:59:07+08:00",
-  "title": "国家发改委：2026年12月10日国内成品油价格不作调整",
-  "title_zh": "",
-  "body": "国家发改委：2026年12月10日国内成品油价格不作调整。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3718421.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "a12aefbf2b53",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4845825676864834364,
-  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
