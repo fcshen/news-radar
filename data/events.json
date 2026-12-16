@@ -1,5 +1,54 @@
 [
  {
+  "id": "ce58e36911351d08",
+  "ts": "2026-12-17T00:12:31+08:00",
+  "title": "据美联社：美国劳工部将与Anthropic(ANT.O)和英伟达(NVDA.O)等公司合作",
+  "title_zh": "美联社：美国劳工部与Anthropic、英伟达合作",
+  "body": "据美联社：美国劳工部将与Anthropic(ANT.O)和英伟达(NVDA.O)等公司合作。",
+  "summary": "美国劳工部将与Anthropic和英伟达等公司合作。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "科技股可能受关注。",
+  "cluster_id": "ebe2515028f7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4996208208867795851,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "2a72175c9a78f397",
+  "ts": "2026-12-17T00:12:08+08:00",
+  "title": "市场消息：乌克兰寻求更换央行第一副行长谢尔盖·尼古拉伊丘克",
+  "title_zh": "",
+  "body": "市场消息：乌克兰寻求更换央行第一副行长谢尔盖·尼古拉伊丘克。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d7e6c63da611",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5984208754971931648,
+  "reason": "tier=55 ent=2['央行', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "fb1f0eb33896a00f",
   "ts": "2026-12-17T00:10:41+08:00",
   "title": "美国三大股指悉数下跌，道指、纳指跌超0.1%",
@@ -21,6 +70,30 @@
   ],
   "pushed": false,
   "sh": 5386383387307913187,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5f1836cb0ef9f028",
+  "ts": "2026-12-17T00:10:28+08:00",
+  "title": "梵蒂冈：教皇利奥敦促赫尔佐格恢复外交对话，推动实现“公正持久的和平”",
+  "title_zh": "",
+  "body": "梵蒂冈：教皇利奥敦促赫尔佐格恢复外交对话，推动实现“公正持久的和平”。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "39d77c525d2b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14808617860059924523,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
@@ -1482,6 +1555,31 @@
   "pushed": false,
   "sh": 4705610269172000134,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "db05a73a0a92861e",
+  "ts": "2026-12-17T00:00:00+08:00",
+  "title": "Lutnick ‘LFG’ Hearing to Amplify Calls for Tougher US Chip Curbs",
+  "title_zh": "卢特尼克面临国会听证：加强美国芯片限制呼吁",
+  "body": "Commerce Secretary Howard Lutnick lashed out at critics and defended his actions ahead of a congressional hearing Thursday where he’s expected to face tough bipartisan questioning about how Nvidia Corp.’s advanced microchips reached China on his watch.",
+  "summary": "美国商务部长霍华德·卢特尼克将在国会听证会上就英伟达微芯片出口中国问题进行辩护。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/lutnick-lfg-hearing-to-amplify-calls-for-tougher-us-chip-curbs",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "可能影响芯片行业和相关公司股价",
+  "cluster_id": "ff4fcb6d3366",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1992703886184418552,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "ce22fb773012c25a",
@@ -502289,106 +502387,6 @@
   "pushed": false,
   "sh": 15047726761994540535,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1ab03224b1a37460",
-  "ts": "2026-12-10T13:25:49+08:00",
-  "title": "轰-6K飞行员穆特发·艾利：装备不等人 飞行员要适应新变化",
-  "title_zh": "轰-6K飞行员穆特发·艾利：装备不等人 飞行员要适应新变化",
-  "body": "中新社广东珠海12月10日电 (李纯 刘梦青)第十六届中国国际航空航天博览会正在珠海举行。中国空军首位维吾尔族轰-6K飞行员穆特发·艾利在航展期间接受中新社记者专访时表示，空军飞行员要多学习前沿知识，时刻做好准备，“因为装备不等人，它会一直更新”。",
-  "summary": "中国空军飞行员穆特发·艾利强调飞行员需学习前沿知识，适应装备更新。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746083.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bb2872de7c63",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 15626263524881063516,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6aefc1ce95244696",
-  "ts": "2026-12-10T13:25:22+08:00",
-  "title": "Honda Replaces C.E.O. After a Costly Bet on EVs Falters",
-  "title_zh": "本田更换CEO，电动汽车投资受挫",
-  "body": "Honda is bringing on a younger engineer to lead its turnaround efforts, though analysts warn the outgoing chief executive may remain in control behind the scenes.",
-  "summary": "本田任命年轻工程师领导转型，分析师警告前任CEO可能幕后操控。",
-  "url": "https://www.nytimes.com/2026/12/10/business/honda-new-ceo.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "292bbb5564ce",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 16808019512445420785,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a941508eb81b5568",
-  "ts": "2026-12-10T13:24:44+08:00",
-  "title": "Is Lebanon’s political system reaching breaking point?",
-  "title_zh": "黎巴嫩政治体系面临破裂？",
-  "body": "The confrontation over Hezbollah’s weapons is testing a decades-old formula for resolving crises.",
-  "summary": "黎巴嫩就真主党武器问题引发危机，考验长期危机解决公式。",
-  "url": "https://www.aljazeera.com/opinions/2026/12/10/is-lebanons-political-system-reaching-breaking-point?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "760fdb79b5a0",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1631710587723581604,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "13b6ba6033d95d85",
-  "ts": "2026-12-10T13:24:19+08:00",
-  "title": "Barclays sees Fed hiking rates through March 2027 after hawkish policy meeting",
-  "title_zh": "巴克莱预计美联储将加息至2027年3月",
-  "body": "",
-  "summary": "巴克莱在政策会议后预计美联储将持续加息至2027年3月。",
-  "url": "https://www.investing.com/news/economy-news/barclays-sees-fed-hiking-rates-through-march-2027-after-hawkish-policy-meeting-5078169",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.4,
-  "level": "L0",
-  "impact": "可能影响美联储加息预期，进而影响全球金融市场。",
-  "cluster_id": "cc918ae99c6c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13979880240538150080,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
