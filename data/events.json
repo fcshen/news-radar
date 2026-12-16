@@ -1,5 +1,55 @@
 [
  {
+  "id": "1ba543421659e067",
+  "ts": "2026-12-17T00:53:35+08:00",
+  "title": "JPMorgan, BofA to finance $21bn Japan-backed chip fabs in New York",
+  "title_zh": "摩根大通、美银将融资210亿美元纽约芯片厂",
+  "body": "",
+  "summary": "摩根大通和美银将为日本支持的纽约芯片工厂提供210亿美元融资。",
+  "url": "https://asia.nikkei.com/business/finance/jpmorgan-bofa-to-finance-21bn-japan-backed-chip-fabs-in-new-york2",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "可能影响半导体行业投资和股价。",
+  "cluster_id": "bfc0c94bb6dc",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1415859717323229437,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c00927262fa4904a",
+  "ts": "2026-12-17T00:51:57+08:00",
+  "title": "Anthropic与Arm合作制定AI操控硬件标准",
+  "title_zh": "Anthropic与Arm合作制定AI操控硬件标准",
+  "body": "金十数据12月17日讯，Anthropic(ANT.O)与Arm(ARM.O)联合开发MHS软件标准，让Claude等AI智能体能够远程操控工厂设备、实验室仪器及机器人，并支持同时操作多台设备。目前已有约200家企业使用该协议。双方还在标准中加入可审计的操作记录和安全限制，防止AI未经授权执行动作，例如限制机器人移动方向和活动范围。",
+  "summary": "Anthropic与Arm联合开发MHS软件标准，支持AI远程操控多台设备，已有200家企业使用。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "AI技术发展或影响相关产业链公司业绩。",
+  "cluster_id": "1592547e4495",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15289601981348223210,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "55e3a07b84dc0f3c",
   "ts": "2026-12-17T00:51:50+08:00",
   "title": "英国政府：该措施将于2026年12月17日起生效",
@@ -36,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "b6168e3354d0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10195475736962216246,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=12 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=12 op=N spread=2 burst=5"
  },
  {
   "id": "165ea908bc1f8ca9",
@@ -85,18 +136,45 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 52.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "f944e455caa0",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11331257428045087285,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=5"
+ },
+ {
+  "id": "b5dc206bede8aa8a",
+  "ts": "2026-12-17T00:46:20+08:00",
+  "title": "1-2 Hikes Not Enough to Stop 'Steamroller of an Economy,' Says Win Thin",
+  "title_zh": "纳萨乌银行首席经济学家Win Thin：两次加息不足以阻止经济‘碾压机’",
+  "body": "Fed officials voted unanimously to raise interest rates by a quarter percentage point last week in the second such move this year as they try to dent inflation that’s been above their 2% target for nearly six years. Win Thin, Chief Economist at the Bank of Nassau, discusses the US economy and his outlook for the Fed as they continue their inflation fight. (Source: Bloomberg)",
+  "summary": "美联储官员上周一致投票加息0.25个百分点，试图降低持续高于2%目标的通胀。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-16/one-to-two-hikes-not-enough-says-win-thin-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "美联储加息预期可能影响市场流动性，需关注对A股、ETF及期货的影响。",
+  "cluster_id": "7c1f0453285a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10140004695912287066,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d6d68c91f87c63c4",
@@ -171,6 +249,31 @@
   "pushed": false,
   "sh": 11987753499181508707,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a4b3afe8ae46ad7a",
+  "ts": "2026-12-17T00:44:53+08:00",
+  "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus",
+  "title_zh": "欧佩克主席否认全球石油过剩预测",
+  "body": "OPEC’s top official said the group is “absolutely not” expecting a global oil surplus despite widespread forecasts that markets will be oversupplied.",
+  "summary": "欧佩克最高官员否认全球石油过剩预测。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/opec-chief-rejects-widespread-forecasts-for-global-oil-surplus",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "国际油价波动可能影响能源类ETF表现。",
+  "cluster_id": "e503be058116",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 15327589510552397837,
+  "reason": "tier=80 ent=2['OPEC', 'opec'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1892,6 +1995,31 @@
   "pushed": false,
   "sh": 5040041051693019292,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "540a57f57619177a",
+  "ts": "2026-12-17T00:07:06+08:00",
+  "title": "在帝国品牌（Imperial Brands Plc）拒绝了此前的两次报价后，奥驰亚集团（Altria Group Inc",
+  "title_zh": "帝国品牌拒绝奥驰亚集团和日本烟草285亿英镑收购要约",
+  "body": ".）和日本烟草公司（Japan Tobacco Inc.）提交了一份价值285亿英镑的加码收购要约。据奥驰亚称，新报价折合每股38英镑，较帝国品牌11月25日的收盘价溢价25.4%。根据声明中的拟议方案，奥驰亚将全面接管帝国品牌，而日本烟草则将收购这家英国公司的美国业务。 周三晚些时候在伦敦市场，帝国品牌股价收跌1.8%，报35.84英镑，此前盘中一度大跌5.4%。",
+  "summary": "奥驰亚集团和日本烟草提交285亿英镑收购要约，溢价25.4%，帝国品牌股价下跌。",
+  "url": "https://wallstreetcn.com/livenews/3216360",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "68a3092abbe8",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4727531998881690836,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502244,134 +502372,6 @@
   "pushed": false,
   "sh": 14978705627223196646,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "80b489b15ac08e17",
-  "ts": "2026-12-10T13:59:24+08:00",
-  "title": "何小鹏：小鹏GX正式迎来第40000台交付",
-  "title_zh": "",
-  "body": "何小鹏：小鹏GX正式迎来第40000台交付。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnar8971327.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8363e8d889ca",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4342657954286339608,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "38b7c1fc83a3da27",
-  "ts": "2026-12-10T13:58:01+08:00",
-  "title": "日媒：日本央行12月拟加息至1.5%，2027年或继续加息",
-  "title_zh": "日媒：日本央行12月拟加息至1.5%，2027年或继续加息",
-  "body": "金十数据12月10日讯，据日经新闻报道，日本央行计划在12月17日至18日举行的货币政策会议上，将政策利率从目前的1.25%上调至1.5%。继6月和9月之后，日本央行将延续其“每三个月加息一次”的节奏。日本央行重点关注的基础通胀率已达到2%的目标水平，此次加息旨在防止通胀进一步超出目标。为防范日元贬值向通胀传导，日本央行准备在2027年继续加息。预计行长植田和男及执行层将提出加息方案，并有望在9名政策委员中获得多数赞成票通过。若政策利率升至1.5%，将创下1995年以来31年新高。若年内实现第三次加息，则将创下1989年泡沫经济时期以来37年首次纪录。",
-  "summary": "日本央行计划12月加息至1.5%，2027年可能继续加息。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "日元走强，可能影响出口企业盈利；日元升值可能影响外资流入。",
-  "cluster_id": "7cac813f12e8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 16668476377222228628,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "cd451d41f3100393",
-  "ts": "2026-12-10T13:57:38+08:00",
-  "title": "Israeli who lost parents on October 7 holds government accountable",
-  "title_zh": "以色列遇难者家属要求政府负责10月7日袭击调查",
-  "body": "Gadi Eisenkot’s pledge to investigate the October 7 attacks would be a relief for victims’ families.",
-  "summary": "以色列遇难者家属要求政府调查10月7日袭击事件。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "66f1acce9cac",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1446311112492148269,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9a74c24ce0e526a3",
-  "ts": "2026-12-10T13:57:17+08:00",
-  "title": "印度政府首席经济顾问纳格斯瓦兰表示，经济增长前景非常强劲",
-  "title_zh": "",
-  "body": "印度政府首席经济顾问纳格斯瓦兰表示，经济增长前景非常强劲。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnar8969710.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.5,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "56019f2a2a76",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7532817257137554578,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
- },
- {
-  "id": "b6b9c6a483727f09",
-  "ts": "2026-12-10T13:56:26+08:00",
-  "title": "TSMC’s November sales jump as AI chip demand stays strong",
-  "title_zh": "台积电11月销售额飙升，AI芯片需求强劲",
-  "body": "TSMC's November sales jump as global demand for AI chips remains strong.",
-  "summary": "台积电11月销售额同比增长，全球AI芯片需求旺盛。",
-  "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 53.0,
-  "level": "L1",
-  "impact": "AI芯片需求旺盛可能影响相关产业链公司业绩。",
-  "cluster_id": "eba44ed0f3ce",
-  "sources": [
-   "CNBC Top",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10323872081613027569,
-  "reason": "tier=80 ent=1['tsmc'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
