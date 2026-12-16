@@ -1,5 +1,29 @@
 [
  {
+  "id": "4b393e10bd0f752f",
+  "ts": "2026-12-17T06:02:34+08:00",
+  "title": "Meta推出Muse Video 2和Muse Image 2模型",
+  "title_zh": "",
+  "body": "Meta推出Muse Video 2和Muse Image 2模型。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa0993324.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c598cb0a8c6c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14458932693331406643,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "cbc484a4fb36f0fc",
   "ts": "2026-12-17T06:00:12+08:00",
   "title": "A reunified Taiwan could keep its electoral practices, mainland academics suggest",
@@ -410,16 +434,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "古巴与美国关系紧张可能影响两国贸易及地区安全。",
   "cluster_id": "f155fb1768f1",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2087742262485082163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502204,31 +502229,5 @@
   "sh": 10155854483787176066,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "template"
- },
- {
-  "id": "c4e54076a3c22c2e",
-  "ts": "2026-12-10T16:20:11+08:00",
-  "title": "世界黄金协会：预计2027年全球央行购金量将高于约700吨的十年平均水平",
-  "title_zh": "世界黄金协会：预计2027年全球央行购金量将高于约700吨的十年平均水平",
-  "body": "世界黄金协会12月10日发布的《2027年全球黄金市场展望：曲折前行》提出，预计2027年全球央行购金量将高于约700吨的十年平均水平，中国和印度市场的政策动向也将影响全球黄金需求。新兴市场黄金储备占比较低，低于发达经济体水平，长期仍有进一步配置空间。",
-  "summary": "世界黄金协会预计2027年全球央行购金量将超十年平均水平，中国和印度政策影响需求。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc5971980.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.7,
-  "level": "L0",
-  "impact": "全球央行购金量增加可能影响黄金价格，进而影响相关ETF和期货产品。",
-  "cluster_id": "b95830426f52",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1418156584282781229,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary"
  }
 ]
