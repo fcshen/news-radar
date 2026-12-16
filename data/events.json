@@ -1,5 +1,55 @@
 [
  {
+  "id": "18f326ca7eeb5f75",
+  "ts": "2026-12-16T22:26:45+08:00",
+  "title": "美联储理事鲍曼：我们可能会看到形势发生重大变化，无论是上行还是下行",
+  "title_zh": "",
+  "body": "美联储理事鲍曼：我们可能会看到形势发生重大变化，无论是上行还是下行。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeivwf1870821.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "bd8916d617d5",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14617309044603109047,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "9adbc673b215490e",
+  "ts": "2026-12-16T22:26:33+08:00",
+  "title": "Apple announces $8.5 billion deal with Micron for memory",
+  "title_zh": "苹果宣布与美光签订85亿美元内存协议",
+  "body": "Micron will manufacture specialty memory for Apple's cellular modems at its facility in Virginia.",
+  "summary": "苹果与美光签订85亿美元协议，美光将在弗吉尼亚州工厂为苹果制造专用内存。",
+  "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "47ebce0a6bea",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10191770056250789265,
+  "reason": "tier=80 ent=2['apple', 'micron'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a61cdb9402782d83",
   "ts": "2026-12-16T22:25:30+08:00",
   "title": "联合健康集团高管在企业峰会上表示，公司已审慎预估2027年医疗成本将出现高个位数增长，反映出成本压力依然高企",
@@ -37,17 +87,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "6a8f8c090abb",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 840939664992271064,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "5b2868a75b15958d",
+  "ts": "2026-12-16T22:25:06+08:00",
+  "title": "美联储理事米歇尔·鲍曼：应给予能源市场足够时间进行调整",
+  "title_zh": "",
+  "body": "美联储理事米歇尔·鲍曼表示，应给予能源市场足够时间进行调整，并在再次加息前密切关注经济状况。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612163957177146.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "72ac15d05753",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10970067359037918874,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "038bc2f823576c67",
@@ -359,16 +434,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f6c5d1a3c604",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 647261076196076443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "2ea5863d43195acb",
@@ -502392,81 +502468,5 @@
   "pushed": false,
   "sh": 10712026767852044975,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "026bc4bc7d2b95de",
-  "ts": "2026-12-10T10:53:21+08:00",
-  "title": "安培龙等在深圳投资成立创投基金",
-  "title_zh": "安培龙等在深圳投资成立创投基金",
-  "body": "企查查APP显示，近日，深圳市光明聚智创业投资基金合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）；以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由安培龙等共同出资。",
-  "summary": "深圳市光明聚智创业投资基金成立，安培龙等出资。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrfus6504967.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能增加市场资金供应，影响相关投资机会。",
-  "cluster_id": "40d2b807aec6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3321352591025197618,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e88c7c223d66ef73",
-  "ts": "2026-12-10T10:53:17+08:00",
-  "title": "中新网评：别让民生刚需沦为抱团涨价筹码",
-  "title_zh": "中新网评：别让民生刚需沦为抱团涨价筹码",
-  "body": "中新网北京12月10日电(记者 查志远 实习生 邹巧艺)机动车年检与民生息息相关，是刚性需求。按时给爱车做“体检”，也是每一位机动车车主必须履行的法定义务。",
-  "summary": "机动车年检与民生相关，为刚性需求，车主需履行法定义务。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746018.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响汽车相关产业链股价波动。",
-  "cluster_id": "7b59812c8699",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 18123250354450636331,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e4ac1f7c5f83ce45",
-  "ts": "2026-12-10T10:53:15+08:00",
-  "title": "国产算力赛道新品动态密集释放，芯片ETF东财上涨5.29%",
-  "title_zh": "国产算力新品密集发布，芯片ETF东财涨5.29%，拓荆科技等跟涨超7%",
-  "body": "【国产算力赛道新品动态密集释放，芯片ETF东财上涨5.29%】截至今日10:51，芯片ETF东财（159599）盘中上涨5.29%，报价2.370元，成交额8768万，换手率5.13%。跟踪指数成分股中，拓荆科技、珂玛科技、北方华创、佰维存储、燕东微、中微公司、长川科技等多只个股跟涨超7%。消息面上，据财联社报道，中科曙光即将推出搭载全新国产GPU的系列超节点产品，旗舰型号在峰值算力、HBM 带宽等核心指标上可部分对标英伟达GB300 NVL72，完整参数将在发布会上正式揭晓。另据证券时报消息，海光信息计划于本月发布新一代高端GPU深算四号（DCU-4G），基于该芯片打造的新一代超节点性能有望对标国际主流旗舰产品，实际规格与商用表现仍待正式发布验证。",
-  "summary": "芯片ETF东财上涨5.29%，拓荆科技等个股跟涨超7%，中科曙光、海光信息新品发布。",
-  "url": "https://finance.eastmoney.com/a/202612103952139388.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "芯片ETF及相关个股可能受益，关注新品发布对行业影响。",
-  "cluster_id": "62d8393497be",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15535346156748306221,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
