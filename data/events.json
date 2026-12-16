@@ -1,5 +1,29 @@
 [
  {
+  "id": "97b1c96a89a0630b",
+  "ts": "2026-12-16T08:26:27+08:00",
+  "title": "印尼经济部：美国和印尼签署贸易协定修正案",
+  "title_zh": "",
+  "body": "印尼经济部：美国和印尼签署贸易协定修正案。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a4691b0f5235",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10701631384968930099,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "23cc5718a9b3bc1b",
   "ts": "2026-12-16T08:25:09+08:00",
   "title": "中信证券指出，2027年起，五个品目消费税征收环节后移，标志着本轮消费税改革由预期进入实质落地阶段，中长期有望增强地方促",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 9602390364478836244,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f255dca0e5c858d6",
+  "ts": "2026-12-16T08:24:45+08:00",
+  "title": "Japan’s exports rise in November, but surging imports weigh on trade balance",
+  "title_zh": "日本11月出口增长，但进口激增拖累贸易平衡",
+  "body": "",
+  "summary": "日本11月出口同比增长，但进口增长更快，导致贸易顺差收窄。",
+  "url": "https://www.investing.com/news/economy-news/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance-5088637",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "日元可能承压，影响相关出口型股票表现。",
+  "cluster_id": "745b9da0a353",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2875492275969790004,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -50,6 +99,31 @@
   "engine": "primary"
  },
  {
+  "id": "b1c4afcc099c0d10",
+  "ts": "2026-12-16T08:24:32+08:00",
+  "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
+  "title_zh": "LIS Technologies 在纳斯达克定价 IPO 股票为每股 6 美元",
+  "body": "",
+  "summary": "LIS Technologies 在纳斯达克定价 IPO 股票为每股 6 美元",
+  "url": "https://www.investing.com/news/company-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-93CH-5088636",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "09c4568a8c3c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 12477278293663958029,
+  "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "4c630e7e9091894c",
   "ts": "2026-12-16T08:24:27+08:00",
   "title": "巴西总统卢拉：与墨西哥和加拿大的会晤是一项重要进展，之所以举行是因为特朗普的关税",
@@ -62,17 +136,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 78.2,
+  "score": 80.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "cc8fc6d68a8f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 11514669049618736428,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=4",
   "tries": 1
+ },
+ {
+  "id": "e9196f79c70d546b",
+  "ts": "2026-12-16T08:24:14+08:00",
+  "title": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+  "title_zh": "Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与",
+  "body": "【Anthropic 加码生物科研 AI，CEO 阿莫迪深度参与】12 月 16 日消息，据彭博社报道，Anthropic 联合创始人杰克 · 克拉克（Jack Clark）透露，Anthropic PBC 首席执行官达里奥 · 阿莫迪（Dario Amodei）已“深度参与”公司让 AI 模型在生物学研究中发挥更大作用的工作，这也表明这些项目正成为该公司的核心要务。",
+  "summary": "Anthropic CEO 阿莫迪深度参与生物科研 AI 项目。",
+  "url": "https://finance.eastmoney.com/a/202612163956418118.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ff76f8d0057a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7020133213254048811,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "ba7353084082e3fd",
@@ -149,6 +249,30 @@
   "pushed": false,
   "sh": 13979529553878263166,
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "6984c351c8aa017a",
+  "ts": "2026-12-16T08:23:37+08:00",
+  "title": "欧美股指期货集体走低",
+  "title_zh": "",
+  "body": "纳斯达克指数期货下跌0.4%，标准普尔500指数期货下跌0.3%。欧洲斯托克50指数期货下跌1.2%，德国DAX指数期货下跌1.3%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1288348.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9f4929688c72",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9476993167073482215,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
   "id": "86f78a1d7e94e418",
@@ -297,6 +421,31 @@
   ],
   "pushed": false,
   "sh": 5220518224812090535,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "b4667ecaa7db0d42",
+  "ts": "2026-12-16T08:20:25+08:00",
+  "title": "Gossan Resources closes C$1.1M flow-through share offering",
+  "title_zh": "Gossan Resources完成1100万加元流通股发行",
+  "body": "",
+  "summary": "Gossan Resources完成1100万加元流通股发行",
+  "url": "https://www.investing.com/news/company-news/gossan-resources-closes-c11m-flowthrough-share-offering-93CH-5088634",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "97b42bc3ba43",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 14276771529990678051,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
@@ -497,6 +646,31 @@
   "pushed": false,
   "sh": 9024395770658117429,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "d5ced60a77a2767f",
+  "ts": "2026-12-16T08:16:11+08:00",
+  "title": "Fluence Energy director Ricardo Manuel Falu buys $50,000 in stock",
+  "title_zh": "Fluence Energy董事Ricardo Manuel Falu购买5万美元股票",
+  "body": "",
+  "summary": "Fluence Energy董事Ricardo Manuel Falu购买价值5万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/fluence-energy-director-ricardo-manuel-falu-buys-50000-in-stock-93CH-5088628",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能引发投资者关注公司管理层动态。",
+  "cluster_id": "09511d07d465",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10864084352045449054,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -1065,16 +1239,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 78.2,
+  "score": 80.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "e9f776a0d43d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 13758199876941008644,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=4",
   "tries": 1
  },
  {
@@ -2133,16 +2308,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 19.8,
+  "score": 21.5,
   "level": "L0",
   "impact": "阿根廷经济前景不确定性增加，可能影响相关投资",
   "cluster_id": "2a259580e445",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 14305688174158299275,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -5530,16 +5706,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 35.9,
+  "score": 37.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "4c08b4742c73",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 10331301724354331063,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502313,182 +502490,6 @@
   "pushed": false,
   "sh": 2477208681565540001,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "079a87d8c4f062e0",
-  "ts": "2026-12-09T18:02:15+08:00",
-  "title": "Are You Thinking About Retiring? We Want to Hear From You.",
-  "title_zh": "纽约时报征询考虑退休人士意见",
-  "body": "The New York Times is looking to interview people who are considering retirement about how they are weighing the decision.",
-  "summary": "纽约时报寻求采访考虑退休人士，了解其决策考量。",
-  "url": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b03272cc08fa",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 7177592234191601965,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "00dbcd30450415de",
-  "ts": "2026-12-09T18:02:00+08:00",
-  "title": "SEB任命Jonas Ahlstrom为总裁兼首席执行官",
-  "title_zh": "",
-  "body": "SEB任命Jonas Ahlstrom为总裁兼首席执行官。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsf2691436.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0b3d30a2c498",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3476076591697962260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "e3cf69d1279cbedf",
-  "ts": "2026-12-09T18:01:42+08:00",
-  "title": "Anthropic和Lightspeed重新投资Punctua",
-  "title_zh": "",
-  "body": "Anthropic和Lightspeed重新投资Punctua。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcptsn2311021.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ecff3a29db12",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2323008819969308434,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "e51fc1546f45aa37",
-  "ts": "2026-12-09T18:01:40+08:00",
-  "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
-  "title_zh": "俄罗斯印度炼油厂助莫斯科补充燃料",
-  "body": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
-  "summary": "俄罗斯拥有的大型炼油厂将燃料运回国内，行程16000英里。",
-  "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 58.0,
-  "level": "L1",
-  "impact": "国际油市供需可能受影响",
-  "cluster_id": "d7b97ff9c03b",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 1198451338015542469,
-  "reason": "tier=80 ent=2['russia', 'india'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bb186f9056204f7b",
-  "ts": "2026-12-09T18:01:37+08:00",
-  "title": "市场监管总局印发《电能表计量智慧管理工作指南》",
-  "title_zh": "市场监管总局印发《电能表计量智慧管理工作指南》",
-  "body": "记者今天了解到，市场监管总局印发《电能表计量智慧管理工作指南》，为供电企业开展电表计量智慧管理、各地市场监管部门实施智慧监管提供工作指引，从基本信息、属地管理、用量分析、状态预警、问题销号等五个维度，建立生产、检定、管理、使用的“五维四级”责任体系，推动电表计量管理向“事前预防、动态管控、闭环处置”转变。电表计量准不准直接关系每家每户的电费。它是列入《实施强制管理的计量器具目录》的工作计量器具，监管方式为型式批准和强制检定。《指南》明确，供电企业要落实电能表智慧计量管理主体责任，按照“一表一码、一表一档”为每只电能表建立唯一电子档案和追溯管理，实行状态评价信息“颗粒化”标签管理，对数据质量负责，确保真实、准确、完整，并实施分级访问控制与操作审核。管理平台与监管平台按统一接口规范共享必要数据，并按统一规则实行分级风险预警，预警信息由供电企业及时研判处置，属地市场监管部门依法督促查处。对用户关心的电费问题，《指南》要求供电企业通过营业厅、官网、移动应用程序等公示电价收费标准和投诉举报方式，每月推送电子电费结算单；建立计量投诉和纠纷处置制度，及时受理投诉，配合开展仲裁检定，依法依规办理电费退补。（央视新闻）",
-  "summary": "市场监管总局发布《电能表计量智慧管理工作指南》，规范电表计量智慧管理。",
-  "url": "https://news.10jqka.com.cn/20261209/c682710995.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响电力行业相关企业电表计量管理效率。",
-  "cluster_id": "d5fdf876161d",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 7857981055630279406,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "acd27a3e155bd0e5",
-  "ts": "2026-12-09T18:01:37+08:00",
-  "title": "华鑫股份公告，仪电集团以13.85元/股向国盛集团转让22.00%股份、向国茂控股转让4.99%股份，价款合计39.66",
-  "title_zh": "华鑫股份公告，仪电集团转让股份给国盛集团及国茂控股",
-  "body": "亿元。转让后国盛集团及一致行动人合计控制29.99%股份成为控股股东，实际控制人仍为上海市国资委。尚需国资批准或备案、中国证监会核准国盛集团证券公司控股股东资格、上交所合规确认及过户登记。",
-  "summary": "仪电集团向国盛集团及国茂控股转让华鑫股份股份，总价39.66亿元。",
-  "url": "https://wallstreetcn.com/livenews/3212716",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "国盛集团可能成为华鑫股份控股股东，影响公司股权结构。",
-  "cluster_id": "d7287362df44",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1319485459250176010,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "1d0f2fea0aa7548b",
-  "ts": "2026-12-09T18:01:29+08:00",
-  "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
-  "title_zh": "Cboe 与 Ondo 合作探索美国代币化股票交易平台",
-  "body": "Cboe and Ondo are also weighing plans to bring US-listed stocks and exchange-traded funds onchain for eligible investors overseas.",
-  "summary": "Cboe 与 Ondo 计划将美国上市股票和ETF代币化，面向海外合格投资者。",
-  "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能增加海外投资者对相关股票和ETF的兴趣。",
-  "cluster_id": "9ac12761d794",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 14354581258958498111,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
