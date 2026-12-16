@@ -1,5 +1,55 @@
 [
  {
+  "id": "2b15488c870055b1",
+  "ts": "2026-12-16T23:31:12+08:00",
+  "title": "美国至12月11日当周EIA车用汽油总产量引伸需求数据 938.49万桶/日，前值962.04万桶/日",
+  "title_zh": "美国至12月11日当周EIA车用汽油总产量引伸需求数据 938.49万桶/日，前值962.04万桶/日",
+  "body": "美国至12月11日当周EIA车用汽油总产量引伸需求数据 938.49万桶/日，前值962.04万桶/日。",
+  "summary": "美国EIA车用汽油产量引伸需求数据下降至938.49万桶/日，较前值减少。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "能源需求变化可能影响原油价格及相关期货。",
+  "cluster_id": "54850da61da8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15280701748279305001,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fca3d90eed284711",
+  "ts": "2026-12-16T23:30:30+08:00",
+  "title": "金十数据整理：美国当周EIA库存数据六大看点一览",
+  "title_zh": "金十数据整理：美国当周EIA库存数据六大看点一览",
+  "body": "1. EIA报告：12月11日当周美国原油出口增加74.6万桶/日至428.4万桶/日。2. EIA报告：12月11日当周美国国内原油产量减少1.3万桶/日至1420.2万桶/日。3. EIA报告：12月11日当周除却战略储备的商业原油库存减少207.4万桶至4.22亿桶，降幅0.49%。4. EIA报告：12月11日当周美国原油产品四周平均供应量为2059.4万桶/日，较去年同期增加0.4%。5. EIA报告：12月11日当周美国战略石油储备（SPR）库存减少396.4万桶至2.63亿桶，降幅1.48%。6. EIA报告：12月11日当周美国除却战略储备的商业原油进口550万桶/日，较前一周减少94.4万桶/日。",
+  "summary": "美国当周EIA原油出口增加，产量减少，商业原油库存下降，战略石油储备减少。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "原油库存变动可能影响油价，进而影响相关A股、ETF和期货产品。",
+  "cluster_id": "114808c6f66b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 593428557918799257,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a2d91993832a4951",
   "ts": "2026-12-16T23:30:08+08:00",
   "title": "美国能源信息署（EIA）：美国上周EIA原油库存下降207万桶，彭博用户预计增加72.5万桶、分析师预期增长228.47",
@@ -62,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5901a5594312",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1990129616904511784,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ac74812e57e1a387",
@@ -111,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "570b1ab61aa6",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9368354938222874880,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "b8d4aebc55cd96bd",
@@ -170,6 +222,31 @@
   "pushed": false,
   "sh": 9891455145776257539,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4962cc2fa3686275",
+  "ts": "2026-12-16T23:28:00+08:00",
+  "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+  "title_zh": "WNBA 寻求新专员，五届MVP A'ja Wilson 提出建议",
+  "body": "The WNBA is searching for a new commissioner. Five-time MVP A'ja Wilson has some ideas.",
+  "summary": "WNBA 正在寻找新专员，五次MVP得主A'ja Wilson建议新专员应以球员为中心。",
+  "url": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8938c0558386",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 9639516211236136668,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502339,80 +502416,5 @@
   "sh": 4713299037499425263,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "73933d8ea820c639",
-  "ts": "2026-12-10T12:09:19+08:00",
-  "title": "黄仁勋降薪 英伟达股价在亚洲时段基本持平",
-  "title_zh": "黄仁勋降薪 英伟达股价在亚洲时段基本持平",
-  "body": "英伟达股价在亚洲交易时段持平，买入报价为132.70美元。截至北京时间上午11:40，约有32.1万股成交。英伟达在周三延迟提交的季度文件中表示，首席执行官黄仁勋在短暂离任时放弃了1.89亿美元的股权奖励，并且直到2028财年结束都将领取1美元薪酬，不领取现金奖励或新的股权奖励。英伟达还详细披露了多起股东诉讼。该股周三在美国市场收涨2.3%，报132.82美元。",
-  "summary": "英伟达CEO黄仁勋放弃股权奖励，降薪至1美元，股价亚洲时段持平。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnam3713863.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "英伟达股价波动可能影响相关ETF和期货产品。",
-  "cluster_id": "c418e747b41a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3752471083737990728,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "26dc2027401f9591",
-  "ts": "2026-12-10T12:08:43+08:00",
-  "title": "Colombia’s president says drone missed him but killed a woman",
-  "title_zh": "哥伦比亚总统称无人机袭击未击中其直升机，但造成一名妇女死亡",
-  "body": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
-  "summary": "哥伦比亚总统直升机遭无人机袭击，无人机未击中总统，却造成一名妇女死亡。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7a1838a0c8a7",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 451813141899968642,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "03f9b04f39f40d2d",
-  "ts": "2026-12-10T12:08:25+08:00",
-  "title": "泽连斯基批评特朗普政府不希望乌克兰获胜，遭美国国务卿鲁比奥强硬回击",
-  "title_zh": "",
-  "body": "他与CIA局长均对短期和平协议持谨慎态度，特朗普政府内部的不同表态引发关注。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237283",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "302cace93a38",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14370620051716502751,
-  "reason": "tier=55 ent=3['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
