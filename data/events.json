@@ -171,6 +171,55 @@
   "engine": "primary"
  },
  {
+  "id": "ebfcf89c69fdc689",
+  "ts": "2026-12-16T23:45:05+08:00",
+  "title": "比特币跌幅扩大至5% 以太坊跌7.5%",
+  "title_zh": "",
+  "body": "【比特币跌幅扩大至5% 以太坊跌7.5%】比特币跌5.36%，报42778美元；以太坊跌7.50%，报1316美元。",
+  "summary": "",
+  "url": "https://stock.eastmoney.com/a/202612163957230296.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "76a674ce2976",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14148755869441597792,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "00e6b85056bf2d17",
+  "ts": "2026-12-16T23:45:00+08:00",
+  "title": "US Oil Inventory Rise Falters",
+  "title_zh": "美国原油库存下降，EIA数据发布",
+  "body": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The decrease brings commercial stockpiles to 422.5 million barrels, according to government data, which is now just 1% below the five-year average for this time of year. The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inventories had risen by 1.432 million barrels…",
+  "summary": "美国EIA数据显示，截至12月11日当周，原油库存减少210万桶，降至4.225亿桶，仅比五年平均水平低1%。",
+  "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "原油库存下降可能对能源相关ETF和期货价格产生正面影响。",
+  "cluster_id": "0fc3eef81716",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 5565188907009244178,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "15356e34c92a212d",
   "ts": "2026-12-16T23:44:10+08:00",
   "title": "达拉斯联储调查显示，得克萨斯州、路易斯安那州和新墨西哥州的油气活动在第四季度增速放缓",
@@ -333,16 +382,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 58.0,
+  "score": 59.7,
   "level": "L1",
   "impact": "",
   "cluster_id": "3e4dc7573058",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11037715044677058923,
-  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "6288fd29dfdf8dbc",
@@ -502368,56 +502418,6 @@
   "pushed": false,
   "sh": 7922692679409996019,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "42181dc3a4d373e8",
-  "ts": "2026-12-10T12:30:26+08:00",
-  "title": "Honda’s new boss wants to restore ’youthfulness’ at struggling automaker",
-  "title_zh": "本田新任总裁欲重振萎靡不振的汽车制造商",
-  "body": "",
-  "summary": "本田新任总裁计划恢复公司活力，应对市场挑战。",
-  "url": "https://www.investing.com/news/stock-market-news/hondas-new-boss-wants-to-restore-youthfulness-at-struggling-automaker-5078127",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "汽车行业动态可能影响相关股票表现。",
-  "cluster_id": "40fafb39efa5",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 3147945877098711121,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "36c27f4dc74ea45c",
-  "ts": "2026-12-10T12:30:07+08:00",
-  "title": "悉尼面临严峻热浪，电网或将承受重压",
-  "title_zh": "悉尼面临严峻热浪，电网或将承受重压",
-  "body": "下周初，澳大利亚悉尼及周边沿海地区预计将迎来严重至极端的高温天气。随着制冷需求激增，当地电网可能面临巨大压力。据Atmospheric G2的数据，新南威尔士州的气温周一可能突破35摄氏度，远高于该时节约22摄氏度的历史平均水平。此次热浪紧随上周的高温天气而来——当时悉尼气温曾突破40摄氏度，导致数千户居民断电。极端高温的再次来袭引发了人们对全国电力储备的担忧。澳大利亚能源市场运营商（AEMO）本周发布通知称，高温天气可能导致电网供电能力降至无法抵消两大主力发电机故障的水平。AEMO预计，南半球夏季的电力供应将保持充足，但警告称，如果极端高温恰逢发电或输电设备停机，或是可再生能源发电量偏低，将会给电网运行带来严峻挑战。",
-  "summary": "悉尼及周边地区将迎来严重高温，电网面临压力，AEMO发布警告。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnaq6456704.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "能源需求增加，关注电力相关板块表现。",
-  "cluster_id": "12333fdef6b7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3583051152711136388,
-  "reason": "与市场无关",
   "engine": "primary"
  }
 ]
