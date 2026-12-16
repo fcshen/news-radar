@@ -1,5 +1,54 @@
 [
  {
+  "id": "f2a24ad2336e67e9",
+  "ts": "2026-12-17T04:57:45+08:00",
+  "title": "EU weighs excluding Japan, South Korea auto parts from EV incentives",
+  "title_zh": "欧盟考虑排除日本、韩国汽车零部件从电动车激励措施中",
+  "body": "",
+  "summary": "欧盟正在考虑将日本和韩国的汽车零部件排除在电动车激励措施之外。",
+  "url": "https://asia.nikkei.com/business/automobiles/eu-weighs-excluding-japan-south-korea-auto-parts-from-ev-incentives",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "汽车零部件出口商股价可能波动",
+  "cluster_id": "b8928b59538d",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 6409209328060971296,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "451f567c766d731c",
+  "ts": "2026-12-17T04:56:53+08:00",
+  "title": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计",
+  "title_zh": "",
+  "body": "报道：SpaceX正与博通自研芯片，计划2028年年初完成设计。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3216449",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "08dfb76020d0",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2984444704201286689,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d6ce0d2356789ccc",
   "ts": "2026-12-17T04:54:06+08:00",
   "title": "消息人士透露，SpaceX正与博通合作开发内部人工智能芯片，并计划由台积电负责制造该芯片",
@@ -12,18 +61,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d59dac171ec1",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3981489667121927498,
-  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "af9e58dd9dc1fbd9",
@@ -122,6 +172,31 @@
   "pushed": false,
   "sh": 11341445822027337169,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "938bdfc57d21253f",
+  "ts": "2026-12-17T04:50:26+08:00",
+  "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+  "title_zh": "Committee to Protect Journalist称2026年以色列为世界第二差记者拘留国",
+  "body": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
+  "summary": "2026年，37名巴勒斯坦记者被以色列拘留。",
+  "url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 28.3,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "672abb885749",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9916944188072855686,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -668,6 +743,31 @@
   "pushed": false,
   "sh": 7632417783379601413,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2c0a588e6b8bf37c",
+  "ts": "2026-12-17T04:35:55+08:00",
+  "title": "Alaska says no criminality in same-name US Senate race investigation",
+  "title_zh": "阿拉斯加否认共和党参议院竞选调查有犯罪行为",
+  "body": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
+  "summary": "阿拉斯加否认民主党招募与共和党候选人同名者参选，称无违法证据。",
+  "url": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3db6fd1ab8cc",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1525368417284026211,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502164,110 +502264,6 @@
   "pushed": false,
   "sh": 3176673443899529267,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "af540734d9b42c5f",
-  "ts": "2026-12-10T15:58:58+08:00",
-  "title": "中白政府间合作委员会海关检验检疫合作分委会第六次会议在大连召开",
-  "title_zh": "中白政府间合作委员会海关检验检疫合作分委会第六次会议在大连召开",
-  "body": "12月9日，海关总署副署长张宝峰与白俄罗斯共和国国家海关委员会第一副主席瓦利耶夫、农业与食品部副部长斯米利金在大连共同主持召开中白政府间合作委员会海关检验检疫合作分委会第六次会议。 会议回顾总结上次会议以来双方落实中白元首重要共识推进务实合作取得的积极成效，就深化智慧海关、 AEO互认、支持中欧班列便利通行、加强动物疫病防控、 促进农食产品贸易合作等议题进行深入讨论，达成广泛共识，签署合作文件。 白俄罗斯共和国驻华大使切尔维亚科夫出席会议。",
-  "summary": "中白海关检验检疫合作分委会第六次会议在大连召开，双方就深化合作达成共识。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3791122.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能促进中白贸易合作，影响相关行业公司业绩。",
-  "cluster_id": "c5f6da39687b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14142306397365893248,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c7a7931019270642",
-  "ts": "2026-12-10T15:58:52+08:00",
-  "title": "翔港科技：首次回购公司股份5万股 支付金额47.62万元",
-  "title_zh": "翔港科技：首次回购公司股份5万股 支付金额47.62万元",
-  "body": "翔港科技公告称，公司回购股份方案拟使用2000万元-3000万元自有或自筹资金，以集中竞价方式回购股份用于维护公司价值及股东权益，回购实施期限为2026年11月30日至2027年2月28日。2026年12月10日，公司首次回购股份5万股，占总股本的0.0118%，回购价格区间为9.48元/股-9.59元/股，累计支付总金额47.6236万元（不含交易费用）。后续公司将在回购期限内择机推进回购。",
-  "summary": "翔港科技首次回购5万股股份，支付金额47.62万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskp8944682.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "公司回购可能提升投资者信心。",
-  "cluster_id": "63f511c27904",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4949718871997092550,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "025ba8502ab38737",
-  "ts": "2026-12-10T15:58:28+08:00",
-  "title": "*ST华鹏：债权人所持公司债权挂牌到期撤牌",
-  "title_zh": "*ST华鹏：债权人所持公司债权挂牌到期撤牌",
-  "body": "*ST华鹏公告称，公司收到第二大股东山东发展投资控股集团有限公司转达的告知函，获悉其及权属公司所持公司及子公司债权（挂牌底价7.86亿元）的公开挂牌公告期届满，期间未征集到意向受让方，到期撤牌，后续进展将及时函告公司。后续该债权是否继续挂牌转让存在不确定性，即便转让完成，标的债权核心条款维持不变，公司将继续按原协议履行还款义务。公司2025年度经审计期末净资产为负，股票已被实施退市风险警示；2026年1-9月净亏损1.17亿元，截至2026年9月30日净资产为-2.84亿元。",
-  "summary": "*ST华鹏第二大股东所持债权挂牌到期撤牌，后续转让存在不确定性。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskp8944442.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响公司财务状况及退市风险。",
-  "cluster_id": "2b7a4a091fd7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5128383532398496799,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "95c9d6de143f9dd8",
-  "ts": "2026-12-10T15:58:11+08:00",
-  "title": "Indonesia arrests suspected mastermind of Malaysian military drug-smuggling ring",
-  "title_zh": "印尼逮捕涉嫌马来西亚军事毒品走私团伙主谋",
-  "body": "The main suspect behind the drug syndicate that allegedly used Malaysian military assets to transport drugs has been arrested by Indonesian authorities. Malaysia’s Narcotics Crime Investigation Department director Hussein Omar Khan said that the suspect, Devid Udin, was arrested in North Kalimantan on Wednesday. “For your information, acting on intelligence shared by the police’s Narcotics Criminal Investigation Department (NCID) on December 9, 2026, the Indonesian National Police’s (Polri)...",
-  "summary": "印尼警方逮捕涉嫌利用马来西亚军事资产走私毒品的主谋Devid Udin。",
-  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3377570/indonesia-arrests-suspected-mastermind-malaysian-military-drug-smuggling-ring",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "99f08698c134",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1562900057578052112,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
