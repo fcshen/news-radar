@@ -1,5 +1,53 @@
 [
  {
+  "id": "60099ab382866242",
+  "ts": "2026-12-17T05:17:40+08:00",
+  "title": "美国纽约州总检察长就英伟达及黄仁勋丑闻展开调查",
+  "title_zh": "",
+  "body": "美国纽约州总检察长就英伟达及黄仁勋丑闻展开调查。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "0e68df8a6d6c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2528072307682905940,
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "3b912db2b0f768ca",
+  "ts": "2026-12-17T05:17:29+08:00",
+  "title": "标普500指数的11个板块中，信息技术/科技板块收涨2.53%，电信板块涨1.43%，能源板块涨0.52%，日用消费品板",
+  "title_zh": "",
+  "body": "块跌0.3%。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3216464",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9e7e76957fc7",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10251400421743207690,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "bc1aa21d55842608",
   "ts": "2026-12-17T05:16:08+08:00",
   "title": "OpenAI最新一轮融资仍未完成",
@@ -46,6 +94,31 @@
   "pushed": false,
   "sh": 1866782493930489669,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "bc6e31b73cb8e6eb",
+  "ts": "2026-12-17T05:15:00+08:00",
+  "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+  "title_zh": "45岁退休，身家5000万美元，为何只能享受公务舱旅行？",
+  "body": "“I cannot get my head around spending.”",
+  "summary": "一位45岁退休者，身家5000万美元，无负债，却难以接受奢侈消费。",
+  "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "66d6af362dbc",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 7357483225945252899,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "ad25f8298d9b51fd",
@@ -109,16 +182,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能影响芯片行业及相关产业链公司股价。",
   "cluster_id": "0d585d132a48",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 460705763035344911,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502151,82 +502225,6 @@
   ],
   "pushed": false,
   "sh": 531613896527227962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a3221ee28f366246",
-  "ts": "2026-12-10T16:06:10+08:00",
-  "title": "加拿大一研究显示：议员发言有“AI味”",
-  "title_zh": "加拿大一研究显示：议员发言有“AI味”",
-  "body": "加拿大一项研究显示，2023年1月至2026年6月，241名国会众议员总计1099篇发言稿或声明中，至少部分利用人工智能（AI）工具撰写，约占检测文本的十分之一，其中176篇似乎完全由AI生成。加拿大独立新闻机构调查新闻基金会9日说，其与加拿大广播公司利用高精度AI痕迹探查软件“Pangram”联合开展的这项研究还显示，总理卡尼和反对党保守党领导人皮埃尔·普瓦列夫尔各有一篇众议院讲话稿存在AI生成痕迹。（央视新闻）",
-  "summary": "加拿大研究发现议员发言稿部分或全部由AI撰写。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrski3798380.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "96b97e1c68a6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 963923213883479104,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1bd7f59496720ccc",
-  "ts": "2026-12-10T16:05:53+08:00",
-  "title": "8 syndicate members arrested over HK$2 million theft using remote card fraud",
-  "title_zh": "香港警方逮捕8人涉嫌利用远程卡欺诈盗取2000万港元",
-  "body": "Hong Kong police have arrested eight people after dismantling an alleged fraud and money-laundering syndicate that tricked victims into sharing card authentication data, resulting in losses of more than HK$2 million (US$255,400). The six men and two women, aged between 22 and 44, were arrested over the past two days on suspicion of conspiracy to defraud and money laundering. Police said the group had allegedly laundered more than HK$18 million in suspected crime proceeds between February and...",
-  "summary": "香港警方逮捕8人，涉嫌通过远程卡欺诈盗取超过200万港元，涉及洗钱18百万港元。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377571/8-syndicate-members-arrested-over-hk2-million-theft-using-remote-card-fraud",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7c89c284591f",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 5391137010931117955,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "eb3e7ebdddbea85e",
-  "ts": "2026-12-10T16:05:42+08:00",
-  "title": "北京市规模最大机器人高端智造基地落子大兴",
-  "title_zh": "北京市规模最大机器人高端智造基地落子大兴",
-  "body": "大兴区正以魏善庄镇为主阵地，全力打造5000亩机器人产业基地。未来，这里将成为北京规模最大的机器人高端智造产业基地。作为全市唯一纳入国家首批新型工业化示范区创建的行政区，大兴2026年产业用地供地预计完成1966亩；工业固定资产投资预计完成141.8亿元，预计同比增长151%。在产业用地和投资强劲增长的背景下，具身智能（机器人）产业成为大兴抢滩布局的新赛道。（北京日报）",
-  "summary": "大兴区打造5000亩机器人产业基地，预计2026年产业用地供地1966亩，工业固定资产投资141.8亿元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "机器人产业投资增长或影响相关产业链公司业绩。",
-  "cluster_id": "735f171aa0fa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6920854786196137537,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
