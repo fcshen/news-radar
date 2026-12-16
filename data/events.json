@@ -1,5 +1,57 @@
 [
  {
+  "id": "c5d0d342c52e4029",
+  "ts": "2026-12-16T09:30:07+08:00",
+  "title": "Trump tariffs merely rerouted US dependence on China",
+  "title_zh": "特朗普关税仅改变美国对中国依赖路径",
+  "body": "US President Donald Trump’s tariffs were meant to bring factories home, narrow the US trade deficit and loosen China’s grip on the US economy. The latest figures tell a more complicated story. In October, US imports rose 5.8 per cent to a record US$451.6 billion, while the goods and services deficit widened 15 per cent to US$120.3 billion. Capital goods imports also reached a record US$172.5 billion as demand for artificial intelligence (AI) infrastructure surged. This does not mean tariffs have...",
+  "summary": "特朗普关税目标未实现，美国贸易逆差扩大，资本货物进口创新高。",
+  "url": "https://www.scmp.com/opinion/asia-opinion/article/3377938/trump-tariffs-merely-rerouted-us-dependence-china",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 91.0,
+  "level": "L2",
+  "impact": "关税政策影响复杂，需关注相关行业及贸易数据变化。",
+  "cluster_id": "8cd7c1afe98e",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 3133127176389019694,
+  "reason": "tier=80 ent=1['trump'] pred=2 conv=0 combo=31 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "f8571470c1d076e4",
+  "ts": "2026-12-16T09:29:57+08:00",
+  "title": "Trimble将以22亿美元现金出售其运输与物流业务部门",
+  "title_zh": "Trimble将以22亿美元现金出售其运输与物流业务部门",
+  "body": "当地时间12月15日，科技公司Trimble已同意通过两笔独立交易出售其运输与物流业务部门，总对价为22亿美元现金。上述交易预计于2027年上半年完成。",
+  "summary": "Trimble同意以22亿美元现金出售运输与物流业务部门，预计2027年上半年完成。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehuky1225788.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "可能影响相关行业公司估值和投资策略",
+  "cluster_id": "a15ca06f7214",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 5185174518829801217,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "90b5a46bdc9d0b95",
   "ts": "2026-12-16T09:29:16+08:00",
   "title": "日本小笠原群岛附近发生6.0级地震",
@@ -149,6 +201,31 @@
   "tries": 1
  },
  {
+  "id": "fa3f659c57eddac5",
+  "ts": "2026-12-16T09:26:11+08:00",
+  "title": "MLCC供不应求 村田1万亿日元投资计划“存在上调空间”",
+  "title_zh": "MLCC供不应求 村田1万亿日元投资计划“存在上调空间”",
+  "body": "【MLCC供不应求 村田1万亿日元投资计划“存在上调空间”】针对MLCC的1万亿日元投资计划，村田制作所社长中岛规巨15日在接受专访时称，相关投资规模“存在上调空间”。受MLCC供不应求影响，中岛规巨透露，如果借助AI提升生产效率，公司有可能追加投资。谈及MLCC供需形势，中岛规巨表示：“我们拿到的订单已经远超供货能力。”",
+  "summary": "村田制作所社长表示，MLCC投资计划可能上调，订单超供货能力。",
+  "url": "https://finance.eastmoney.com/a/202612163956654688.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "电子行业相关ETF或受提振",
+  "cluster_id": "23860bc5fae3",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1075186289360417488,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f6d4ee3b26b8998a",
   "ts": "2026-12-16T09:25:48+08:00",
   "title": "港股医药股走强 瑞博生物涨超14%",
@@ -161,16 +238,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "相关概念股可能受提振。",
   "cluster_id": "ee4d0e1de363",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10968115272849349382,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "634deb059540f013",
+  "ts": "2026-12-16T09:25:42+08:00",
+  "title": "日本11月逆差超预期 外需未能支撑经济",
+  "title_zh": "日本11月逆差超预期 外需未能支撑经济",
+  "body": "【日本11月逆差超预期 外需未能支撑经济】日本财务省16日公布的初步数据显示，11月贸易逆差达1.2166万亿日元（约合75.2亿美元），连续第7个月出现逆差，规模创2025年1月以来最大，高于市场预期的6021亿日元逆差。",
+  "summary": "日本11月贸易逆差达1.2166万亿日元，连续7个月逆差，创2025年1月来最大。",
+  "url": "https://forex.eastmoney.com/a/202612163956650445.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "日元贬值预期增强，可能影响出口型A股和日元计价资产。",
+  "cluster_id": "d4921b988fca",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6237083213173405064,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -263,17 +366,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能提升科兴制药国际化业务预期",
   "cluster_id": "1d0346fbe6da",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10412331395663154574,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -1777,17 +1882,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 75.2,
+  "score": 77.2,
   "level": "L2",
   "impact": "期货价格波动可能影响相关板块投资。",
   "cluster_id": "6d73b8722e4e",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 12585102690805656296,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=4 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -502402,108 +502508,6 @@
   "pushed": false,
   "sh": 7413466976414775008,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "44a5d701b2b77dde",
-  "ts": "2026-12-09T18:41:28+08:00",
-  "title": "沈阳化工：2026年度投资计划调整至2.84亿元",
-  "title_zh": "沈阳化工：2026年度投资计划调整至2.84亿元",
-  "body": "沈阳化工公告，公司第十届董事会第二十次会议审议通过《关于公司2026年度投资计划年中调整的议案》，该议案尚需提交公司股东会审议。2026年度投资计划由2.73亿元调整至2.84亿元，其中经营性资产由1084万元调整至2907万元，投资项目由2.63亿元调整至2.54亿元，包括调增糊树脂脱瓶颈、污水治理回用等项目金额，调减分布式光伏发电等项目金额。",
-  "summary": "沈阳化工2026年度投资计划由2.73亿元调整至2.84亿元，涉及多个项目金额调整。",
-  "url": "https://news.10jqka.com.cn/20261209/c682712070.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "公司投资计划调整可能影响业绩预期。",
-  "cluster_id": "d519b6e75338",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7508363358438989667,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "5b2ecaa81b5fc123",
-  "ts": "2026-12-09T18:40:47+08:00",
-  "title": "Ghana’s Economy Expands 6.9% in Third Quarter from Year Ago",
-  "title_zh": "加纳经济第三季度同比增长6.9%",
-  "body": "Ghana’s economy advanced 6.9% on an annual basis in the three months through September, Government Statistician Alhassan Iddrisu told reporters in the capital, Accra, on Wednesday. That compared with a previously reported 6% in the prior quarter.",
-  "summary": "加纳第三季度GDP同比增长6.9%，较前值6%有所提升。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/ghana-s-economy-expands-6-9-in-third-quarter-from-year-ago",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.0,
-  "level": "L0",
-  "impact": "可能影响新兴市场国家相关投资情绪。",
-  "cluster_id": "578b247895b3",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 381695376279477895,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ce98be65b468f059",
-  "ts": "2026-12-09T18:40:41+08:00",
-  "title": "葡萄牙表示，关于将TAP出售给汉莎航空的谈判必须立即启动",
-  "title_zh": "",
-  "body": "葡萄牙表示，关于将TAP出售给汉莎航空的谈判必须立即启动。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttc6341700.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0b397af8f171",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1551833505962668885,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3"
- },
- {
-  "id": "14a8d1abdd1294d5",
-  "ts": "2026-12-09T18:40:29+08:00",
-  "title": "ST迪威迅(300167)：ST迪威迅：关于公司及子公司银行账户被冻结暨股票交易叠加实施其他风险警示的公告",
-  "title_zh": "ST迪威迅(300167)：ST迪威迅：关于公司及子公司银行账户被冻结暨股票交易叠加实施其他风险警示的公告",
-  "body": "ST迪威迅(300167)：ST迪威迅：关于公司及子公司银行账户被冻结暨股票交易叠加实施其他风险警示的公告",
-  "summary": "ST迪威迅及子公司银行账户被冻结，股票交易实施风险警示。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-09/41e5fb39-d268-4169-a4d3-92dc9b696cb0.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 62.6,
-  "level": "L1",
-  "impact": "公司财务风险增加，投资者需关注财务状况及股票波动。",
-  "cluster_id": "7dda05e454d1",
-  "sources": [
-   "深交所公告",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7027215377053613338,
-  "reason": "tier=96 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=8 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
