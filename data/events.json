@@ -1,5 +1,54 @@
 [
  {
+  "id": "5acf8cd05c8cffc7",
+  "ts": "2026-12-16T23:27:41+08:00",
+  "title": "市场消息：威特科夫与特朗普女婿库什纳乘坐的飞机已从戈梅利起飞",
+  "title_zh": "",
+  "body": "市场消息：威特科夫与特朗普女婿库什纳乘坐的飞机已从戈梅利起飞。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaee6823713.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8f92ead70953",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3962409428896525348,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f2fd7d293e387892",
+  "ts": "2026-12-16T23:27:00+08:00",
+  "title": "参议员沃伦：联邦政府需要加强人工智能立法",
+  "title_zh": "",
+  "body": "参议员沃伦：联邦政府需要加强人工智能立法。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaeq1034216.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cb89b89f3663",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15291097248921817120,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "cf6431c73927cebf",
   "ts": "2026-12-16T23:25:26+08:00",
   "title": "加拿大至10月1日12个月的总人口增长0.3%，增速创1947年以来最慢，至4190万",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 14973321410156258121,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "b2840b2daf5bef20",
+  "ts": "2026-12-16T23:25:20+08:00",
+  "title": "Khelif empowering a new generation of female boxers",
+  "title_zh": "Khelif 培养新一代女拳击手",
+  "body": "Khelif empowering a new generation of female boxers",
+  "summary": "Khelif致力于培养新一代女性拳击运动员。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/khelif-empowering-a-new-generation-of-female-boxers?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "214834b94f75",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 335944823716971416,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "7c4de9e30f44b16c",
@@ -60,17 +134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "56b8a6c0477b",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1470853399135642257,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "03f307d0e7fbc759",
@@ -109,18 +184,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4d2ce86be485",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13742746673402745659,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=6 burst=5"
  },
  {
   "id": "2da9e24db2d642b9",
@@ -210,18 +286,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 52.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "952e981e00cd",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12016118246802319996,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "b524a61b4981c0da",
@@ -502341,83 +502419,6 @@
   "pushed": false,
   "sh": 1311678236369890033,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7349af89ed769e19",
-  "ts": "2026-12-10T11:59:52+08:00",
-  "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-  "title_zh": "",
-  "body": "Huang's conduct has led to several investigations into Nvidia's operations.",
-  "summary": "",
-  "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 90.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "9daa8ef942d2",
-  "sources": [
-   "BBC Business",
-   "Investing.com",
-   "Bloomberg Markets"
-  ],
-  "pushed": true,
-  "sh": 9506609533970619465,
-  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "template",
-  "tries": 1
- },
- {
-  "id": "b403d64dcbd62bdf",
-  "ts": "2026-12-10T11:59:31+08:00",
-  "title": "澳大利亚审慎监管局（APRA）：欢迎宣布对金融监管评估机构进行审查，并任命审查小组",
-  "title_zh": "",
-  "body": "澳大利亚审慎监管局（APRA）：欢迎宣布对金融监管评估机构进行审查，并任命审查小组。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnai5996926.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0426df114c3e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16157465119928214393,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "9da67c7b997a812c",
-  "ts": "2026-12-10T11:58:48+08:00",
-  "title": "A股午评：大奇迹日，超5100只个股飘红，三大指数集体大涨",
-  "title_zh": "A股午评：大奇迹日，超5100只个股飘红，三大指数集体大涨",
-  "body": "A股午评：大奇迹日，超5100只个股飘红，三大指数集体大涨；半导体爆发，存储芯片集体走强，白酒、通信设备上涨；油气、银行下跌",
-  "summary": "今日A股超5100只个股上涨，三大指数均大幅上涨，半导体、白酒、通信设备板块领涨，油气、银行板块下跌。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746063.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "市场情绪可能转暖，关注相关板块表现。",
-  "cluster_id": "975f9acc24c4",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 288531349350743169,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
