@@ -1,5 +1,30 @@
 [
  {
+  "id": "be8a28134c8d452d",
+  "ts": "2026-12-17T01:00:00+08:00",
+  "title": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+  "title_zh": "G20峰会：特朗普与欧洲在俄罗斯问题上存在深刻分歧",
+  "body": "World leaders directly challenged Russian President Vladimir Putin over the war in Ukraine, rejecting Moscow's justification for the invasion and pressing him to bring the fighting to an end. Putin addressed the G20 summit on December 14 by video link from Moscow, disputed the fact that Russia invaded its neighbor -- calling it instead an effort to protect the \"legitimate rights\" of people seeking self-determination -- and argued Ukraine must hold elections before a peace deal can be reached. His remarks drew immediate and sharp responses from…",
+  "summary": "G20峰会，各国领导人就乌克兰战争向普京施压，普京称俄乌冲突为保护自决权，要求乌克兰先举行选举。",
+  "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "24559fd2e935",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 7946549619262158205,
+  "reason": "tier=55 ent=2['russia', 'trump'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c6b443813d9522d2",
   "ts": "2026-12-17T00:58:02+08:00",
   "title": "市场消息：美国司法部遭人工智能驱动的网络攻击浪潮",
@@ -4121,17 +4146,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4953fe4810c3",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4073475981278264400,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "3a3bb8a0b2ccff6b",
@@ -502344,33 +502370,6 @@
   "pushed": false,
   "sh": 5054404142550271531,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0530838851e3aa03",
-  "ts": "2026-12-10T14:00:29+08:00",
-  "title": "我国新能源汽车月度新车销量占比持续提升",
-  "title_zh": "中国汽车工业协会：新能源汽车月度销量占比持续提升",
-  "body": "中国汽车工业协会10日发布数据显示，2026年11月，我国汽车产销量均超过300万辆，环比实现增长，其中新能源汽车产销量双超200万辆，新能源汽车市场主体地位进一步巩固，月度新车销量占比持续提升，达到66.4%。具体来看，11月，汽车产销分别完成317.2万辆和309万辆，其中新能源汽车产销分别完成210.9万辆和205万辆，同比分别增长12.2%和12.5%。整体来看，前11个月，汽车产销分别完成2949万辆和2937.6万辆，其中新能源汽车产销分别完成1661.8万辆和1646.1万辆，同比分别增长11.5%和11.4%，新能源汽车新车销量累计占比进一步上升至56%。出口延续快速增长态势。11月，汽车出口103.2万辆，同比增长41.8%，其中新能源汽车出口56.2万辆，同比增长86.9%。前11个月，汽车累计出口1030.3万辆，同比增长62.4%，其中新能源汽车出口517.4万辆，同比增长1.2倍。",
-  "summary": "2026年11月，中国新能源汽车产销量双超200万辆，月度新车销量占比达66.4%，同比增12.2%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnaq6511307.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "新能源汽车销量增长或提振相关产业链股票表现。",
-  "cluster_id": "6074c4a02397",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16340582289603870743,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
