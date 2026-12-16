@@ -1,5 +1,29 @@
 [
  {
+  "id": "2abcd012e410c370",
+  "ts": "2026-12-16T13:27:12+08:00",
+  "title": "派杰桑德勒将宝洁评级从中性上调至增持；目标价从167美元上调至194美元",
+  "title_zh": "",
+  "body": "派杰桑德勒将宝洁评级从中性上调至增持；目标价从167美元上调至194美元。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1f9ffe964607",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3566540352067656424,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "45af386893503974",
   "ts": "2026-12-16T13:25:20+08:00",
   "title": "派珀·桑德勒将 百事可乐 评级从“增持”下调至“中性”；目标价从140美元下调至134美元",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响百事可乐股价及相关ETF表现。",
   "cluster_id": "923a994aa67a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1331524420137144970,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -162,16 +187,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 65.0,
+  "score": 67.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "dfd0040026c1",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Nikkei Asia"
   ],
   "pushed": false,
   "sh": 3325294263217813947,
-  "reason": "tier=80 ent=2['taiwan', 'trump'] pred=0 conv=0 combo=8 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['taiwan', 'trump'] pred=0 conv=0 combo=8 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "template"
  },
  {
@@ -401,6 +427,31 @@
   "engine": "primary"
  },
  {
+  "id": "bcc4bd1e9900ec40",
+  "ts": "2026-12-16T13:16:02+08:00",
+  "title": "Ranger Energy Services CFO buys $99k in stock",
+  "title_zh": "Ranger Energy Services CFO 购买 9.9 万美元股票",
+  "body": "",
+  "summary": "Ranger Energy Services 首席财务官购买价值 9.9 万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/ranger-energy-services-cfo-buys-99k-in-stock-93CH-5088918",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "219dd1d3d9fa",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1213781712611059744,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f6e19a41a24e850a",
   "ts": "2026-12-16T13:16:00+08:00",
   "title": "上市公司员工在食堂打包被通报批评 并扣奖金100元 创始人回应：收回处分",
@@ -423,6 +474,31 @@
   "pushed": false,
   "sh": 8221803940349739397,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d971b5c19e73e249",
+  "ts": "2026-12-16T13:15:49+08:00",
+  "title": "BlackRock ESG Capital director sells $287,479 in stock",
+  "title_zh": "BlackRock ESG资本总监出售28.7万美元股票",
+  "body": "",
+  "summary": "BlackRock ESG资本总监出售价值28.7万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/blackrock-esg-capital-director-sells-287479-in-stock-93CH-5088917",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3302230da6e0",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3572204620764049026,
+  "reason": "tier=55 ent=1['blackrock'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -628,6 +704,56 @@
   "engine": "primary"
  },
  {
+  "id": "702ba8f3eef6462f",
+  "ts": "2026-12-16T13:12:45+08:00",
+  "title": "Asia FX weakens as dollar holds at 21-mth peak on rate hike bets",
+  "title_zh": "亚洲外汇走弱 美元维持21个月高点受加息预期支撑",
+  "body": "",
+  "summary": "亚洲外汇市场走弱，美元维持21个月高点，因市场预期加息。",
+  "url": "https://www.investing.com/news/forex-news/asia-fx-weakens-as-dollar-holds-at-21mth-peak-on-rate-hike-bets-5088908",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "美元走强可能影响人民币汇率，进而影响A股和期货市场。",
+  "cluster_id": "d523d31be9d2",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8464816216305376821,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8a805285d90c330a",
+  "ts": "2026-12-16T13:12:21+08:00",
+  "title": "Analysis-US-style activism bears fruit at UK companies as investors push for change",
+  "title_zh": "美国式股东积极主义在英国公司取得成效 投资者推动变革",
+  "body": "",
+  "summary": "英国公司面临投资者推动的变革，美国式股东积极主义显现成效。",
+  "url": "https://www.investing.com/news/stock-market-news/analysisusstyle-activism-bears-fruit-at-uk-companies-as-investors-push-for-change-5088906",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "投资者行为可能影响英国公司治理结构，间接影响相关投资机会。",
+  "cluster_id": "0b6f2e2a4e97",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16244785191619947765,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "393c75cfefecea77",
   "ts": "2026-12-16T13:12:15+08:00",
   "title": "国台办驳斥岛内所谓“介选”指控：完全是无中生有、造谣抹黑",
@@ -776,6 +902,31 @@
   "pushed": false,
   "sh": 12768851365060180509,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3ffae578771ab538",
+  "ts": "2026-12-16T13:06:57+08:00",
+  "title": "+96% since July and still holding: The AI pick most investors might have sold",
+  "title_zh": "自7月以来上涨96%：投资者可能已抛售的AI选择",
+  "body": "",
+  "summary": "自7月以来，某AI选择上涨96%，投资者可能已抛售。",
+  "url": "https://www.investing.com/news/stock-market-news/96-since-july-and-still-holding-the-ai-pick-most-investors-might-have-sold-5088907",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能引发对AI相关ETF和个股的关注。",
+  "cluster_id": "dce688cc1690",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13187995691311526474,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502454,156 +502605,6 @@
   "pushed": false,
   "sh": 1278795216632964692,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f4e5bbd9f67ceb5a",
-  "ts": "2026-12-09T21:15:52+08:00",
-  "title": "宁夏援贝宁“光明行”医疗队为315名患者复明",
-  "title_zh": "宁夏援贝宁“光明行”医疗队为315名患者复明",
-  "body": "中新网银川12月9日电 (记者 杨迪)12月9日，2026年中国(宁夏)援贝宁“光明行”医疗队(下称“医疗队”)圆满完成公益眼科诊疗援助任务，并对最后一批术后患者进行复查评估。援助期间，医疗队联合贝宁医务人员累计筛查患者近700人次、完成白内障手术315例，帮助数百名患者重见光明。",
-  "summary": "宁夏医疗队为贝宁315名患者完成白内障手术。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-09/10745783.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "675c1d17e8e4",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 12805870448022986464,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "11ad1211f402cb47",
-  "ts": "2026-12-09T21:15:50+08:00",
-  "title": "亚美尼亚将于2027年就选择欧亚经济联盟还是欧盟举行全民公投",
-  "title_zh": "",
-  "body": "亚美尼亚将于2027年就选择欧亚经济联盟还是欧盟举行全民公投。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc4021436.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "837c4b670a10",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10110057075967066928,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "9af79e0dcb475d4e",
-  "ts": "2026-12-09T21:15:47+08:00",
-  "title": "Opal Fuels co-CEO Adam Comora buys $26,100 in stock",
-  "title_zh": "Opal Fuels 联合CEO Adam Comora 购入26,100美元股票",
-  "body": "",
-  "summary": "Opal Fuels联合CEO Adam Comora购买价值26,100美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/opal-fuels-coceo-adam-comora-buys-26100-in-stock-93CH-5076467",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能引发投资者关注公司管理层的信心和公司股价波动。",
-  "cluster_id": "bf16f137af39",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1782581222466156534,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c01c7f204272e9be",
-  "ts": "2026-12-09T21:15:37+08:00",
-  "title": "LULU vs NKE: earnings risks and valuation compared",
-  "title_zh": "LULU 对比 NKE：盈利风险与估值分析",
-  "body": "",
-  "summary": "Investing.com比较了LULU和NKE的盈利风险及估值。",
-  "url": "https://www.investing.com/news/stock-market-news/lulu-vs-nke-earnings-risks-and-valuation-compared-93CH-5076466",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "投资者可能关注相关股票的估值和风险因素。",
-  "cluster_id": "ee5d99e4c9e1",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 3755233631397307676,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "00228b6bded6067e",
-  "ts": "2026-12-09T21:15:11+08:00",
-  "title": "德国总理默茨：如果没有移民，我们的劳动力市场将无法运转",
-  "title_zh": "",
-  "body": "德国总理默茨：如果没有移民，我们的劳动力市场将无法运转。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzf0073468.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bb8b72bfd33d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18313469935753667971,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "cdbdf089821e4cf9",
-  "ts": "2026-12-09T21:15:07+08:00",
-  "title": "欧盟拟设12年过渡期逐步淘汰蛋鸡笼养",
-  "title_zh": "欧盟拟设12年过渡期逐步淘汰蛋鸡笼养",
-  "body": "欧盟委员会将于9日公布一项立法提案，为逐步淘汰蛋鸡笼养设定12年过渡期。据法新社报道，这项提案旨在全面禁止在欧盟境内进行蛋鸡笼养。目前，欧盟各成员国的笼养蛋鸡合计超过1.43亿只，占蛋鸡总数的34.5%。欧盟自2012年起禁用传统鸡笼饲养蛋鸡，但仍允许使用空间较大、提供栖木和巢箱等空间的改良鸡笼。动物福利倡议人士特雷莎·邦尼奇说，12年过渡期太长，完成转型只需5年。一些动物福利组织呼吁欧盟出资支持养殖户转型，并对进口产品执行同样标准。部分养殖户则担心，转型会增加成本，使他们难以与不受同样规则约束的非欧盟生产商竞争，尤其是与仍普遍笼养蛋鸡的乌克兰生产商竞争。（新华社）",
-  "summary": "欧盟拟立法设12年过渡期，逐步淘汰蛋鸡笼养，目前笼养蛋鸡超1.43亿只。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc4020964.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "可能影响畜牧业相关企业成本及竞争力。",
-  "cluster_id": "d460a51293da",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16584068662877707544,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
