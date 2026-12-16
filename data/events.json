@@ -378,6 +378,31 @@
   "engine": "primary"
  },
  {
+  "id": "47965958aaa7bc9a",
+  "ts": "2026-12-16T12:58:12+08:00",
+  "title": "国台办：从六个方面支持台商台企在大陆发展",
+  "title_zh": "国台办：从六个方面支持台商台企在大陆发展",
+  "body": "中新社北京12月16日电 (记者 黄欣欣 张杨彬)就国台办如何贯彻落实中央经济工作会议部署，国务院台办发言人陈斌华16日表示，将从六个方面支持台商台企在大陆发展，深化两岸经济交流合作、融合发展。",
+  "summary": "国台办表示将从六个方面支持台商台企在大陆发展，深化两岸经济交流合作。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749575.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "台企投资增加可能影响相关行业表现",
+  "cluster_id": "8ba38e11966b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 2789847662077495424,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "fed2e01dc426953e",
   "ts": "2026-12-16T12:58:10+08:00",
   "title": "India Salary Review May Stall Fiscal Repair, Morgan Stanley Says",
@@ -439,17 +464,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "行业规范化或影响相关公司业绩",
   "cluster_id": "a0ce160a02f8",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14361450490722304,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -622,11 +648,12 @@
   "impact": "可能影响美联储加息节奏，需关注其对市场流动性及风险偏好的影响。",
   "cluster_id": "bfb2fa963400",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 13892217443610133147,
-  "reason": "tier=55 ent=2['高盛', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['高盛', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502565,31 +502592,5 @@
   "sh": 3109691457846808146,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2f2db6dc11c86ef9",
-  "ts": "2026-12-09T21:05:31+08:00",
-  "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
-  "title_zh": "伊朗宣布霍尔木兹海峡将永远受其控制",
-  "body": "Iran’s Revolutionary Guards spokesperson says Tehran will maintain control of the Strait of Hormuz ‘forever’.",
-  "summary": "伊朗革命卫队发言人称，伊朗将永远控制霍尔木兹海峡。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 70.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "28a22cd73b30",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 15873963021188815369,
-  "reason": "tier=55 ent=2['iran', 'hormuz'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
