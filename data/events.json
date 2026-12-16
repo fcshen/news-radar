@@ -1,5 +1,31 @@
 [
  {
+  "id": "efb66d6c077a055a",
+  "ts": "2026-12-16T13:55:59+08:00",
+  "title": "The key questions Lutnick could face over Nvidia scandal",
+  "title_zh": "Nvidia丑闻中Lutnick面临的关键问题",
+  "body": "Commerce Secretary Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on the company's chips and China.",
+  "summary": "美国商务部长Lutnick将出席参议院银行委员会作证，预计将就公司芯片和中国问题受到质询。",
+  "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "f22cfdcd1eb7",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": true,
+  "sh": 2288985214662414411,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "91a52a949d2542b1",
   "ts": "2026-12-16T13:54:57+08:00",
   "title": "长约到期迎涨价窗口 大摩：美光HBM售价明年有望翻倍",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.6,
+  "score": 56.3,
   "level": "L1",
   "impact": "美光股价及内存芯片相关ETF可能受益",
   "cluster_id": "4cc014039c32",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15857372888601086735,
-  "reason": "tier=55 ent=1['美光'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['美光'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502584,31 +502611,6 @@
   "pushed": false,
   "sh": 9285719301503848979,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "712ec6edcc6ba5cb",
-  "ts": "2026-12-09T21:28:21+08:00",
-  "title": "希拉里·克林顿谈伊朗：我们采取经济封锁政策，这似乎不太奏效",
-  "title_zh": "希拉里·克林顿谈伊朗：我们采取经济封锁政策，这似乎不太奏效",
-  "body": "他们没有战略。我不知道他们在椭圆形办公室开会时都做些什么。我真的不知道，因为他们没有对该地区有深入了解的人。他们没有会说当地语言的人。这毫无道理，而且正在伤害我们。我们变得更弱了。",
-  "summary": "希拉里·克林顿批评美国对伊朗的经济封锁政策效果不佳。",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpxzc4028239.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "中东地区地缘政治紧张可能影响能源市场。",
-  "cluster_id": "d40829270385",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3132659330651737877,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
