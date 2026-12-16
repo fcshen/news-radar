@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "d64e5df7d115111f",
+  "ts": "2026-12-17T04:36:03+08:00",
+  "title": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?",
+  "title_zh": "清华研究员用OpenAI攻击比特币加密，应否担忧？",
+  "body": "A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's signatures without quantum computers. The method is still slower than existing attacks on Bitcoin.",
+  "summary": "清华大学研究员发现新方法攻击比特币签名数学，方法比现有攻击慢。",
+  "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4898a8aff1ee",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 7632417783379601413,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ce48b8cd3909f624",
   "ts": "2026-12-17T04:33:43+08:00",
   "title": "华纳：计划开展为期60天的冲刺，以制定实际的AI护栏",
@@ -2902,17 +2927,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.0,
+  "score": 48.7,
   "level": "L0",
   "impact": "",
   "cluster_id": "7719ecb7de51",
   "sources": [
    "Investing.com",
-   "Al Jazeera"
+   "Al Jazeera",
+   "Bloomberg Markets"
   ],
   "pushed": false,
   "sh": 490876959273113709,
-  "reason": "tier=55 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=2 burst=1",
+  "reason": "tier=55 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502247,30 +502273,6 @@
   ],
   "pushed": false,
   "sh": 9344313021195083357,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "dae5a00313cb8891",
-  "ts": "2026-12-10T15:50:48+08:00",
-  "title": "Inventiva stock rating cut by TD Cowen on trial data reliability concerns",
-  "title_zh": "由于对试验数据可靠性的担忧，TD Cowen下调了Inventiva的股票评级",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/analyst-ratings/inventiva-stock-rating-cut-by-td-cowen-on-trial-data-reliability-concerns-93CH-5078316",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7664e1ec1b97",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14728780826598987845,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
