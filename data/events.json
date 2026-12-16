@@ -1,5 +1,105 @@
 [
  {
+  "id": "9267bdeded84f9a6",
+  "ts": "2026-12-16T19:50:24+08:00",
+  "title": "西屋电气公司：与TVO签订长期合同，为奥尔基洛托3号核电站的水反应堆供应核燃料，合同期限至2037年",
+  "title_zh": "西屋电气公司与TVO签订长期合同",
+  "body": "西屋电气公司：与TVO签订长期合同，为奥尔基洛托3号核电站的水反应堆供应核燃料，合同期限至2037年。",
+  "summary": "西屋电气公司与TVO签订长期合同，为奥尔基洛托3号核电站供应核燃料至2037年。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqi1887981.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9b73eacaa3bb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17581446184384712815,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "ae4459e46d0925c8",
+  "ts": "2026-12-16T19:49:07+08:00",
+  "title": "国际黄金反弹受阻，上方抛压迟迟未能消化，是在蓄力还是走弱？眼下该盯紧什么？Richard正在多角度剖析，点击马上看",
+  "title_zh": "国际黄金反弹受阻，Richard多角度剖析",
+  "body": "国际黄金反弹受阻，上方抛压迟迟未能消化，是在蓄力还是走弱？眼下该盯紧什么？Richard正在多角度剖析，点击马上看！",
+  "summary": "国际黄金反弹遇阻，上方压力未消。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "关注黄金价格波动，可能影响相关ETF和期货产品。",
+  "cluster_id": "94ae853b11e8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8260113558144554860,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "69f8108db57c1a75",
+  "ts": "2026-12-16T19:48:50+08:00",
+  "title": "欧元/英镑一日波动率在欧洲央行和英国央行会议前触及一年高点9.66%",
+  "title_zh": "",
+  "body": "欧元/英镑一日波动率在欧洲央行和英国央行会议前触及一年高点9.66%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqs4604521.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 71.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "0a14ad6014a9",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 1049129175263181528,
+  "reason": "tier=55 ent=3['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=12 op=N spread=2 burst=3",
+  "tries": 1
+ },
+ {
+  "id": "7a9e17f727b70db6",
+  "ts": "2026-12-16T19:48:38+08:00",
+  "title": "据报道，白俄罗斯和俄罗斯已明确双方在跨境贸易中的协作程序，并将SPOT系统纳入相关安排",
+  "title_zh": "",
+  "body": "（SPOT是俄罗斯推出的“预期货物交付确认系统”）",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c64aeb570e67",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15320108754735253923,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "663484ec3c36fcf6",
   "ts": "2026-12-16T19:47:38+08:00",
   "title": "ST华谊：股价异动，公司及子公司华谊电影均处于预重整阶段，已确定华人文化为重整产业投资人",
@@ -12,16 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关股票及ETF表现，需关注后续重整进展。",
   "cluster_id": "14578625b4e0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15093030207747861174,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -121,6 +223,31 @@
   "pushed": false,
   "sh": 17685848546082115950,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "b5de320fbdd97bbb",
+  "ts": "2026-12-16T19:46:23+08:00",
+  "title": "四川：2026年前11月新能源汽车产量同比增长72.5%",
+  "title_zh": "四川：2026年前11月新能源汽车产量同比增长72.5%",
+  "body": "中新网成都12月16日电 (袁牟知博)四川省统计局16日发布的2026年1—11月四川省国民经济主要指标数据显示，1—11月，四川省规模以上工业增加值同比增长6.9%，规模以上工业企业产品销售率为95.4%；新能源汽车产量同比增长72.5%。",
+  "summary": "四川省2026年前11月新能源汽车产量同比增长72.5%，规模以上工业增加值增长6.9%，产品销售率95.4%",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749950.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "新能源汽车产业链相关公司业绩可能受益",
+  "cluster_id": "a7cd17768cdf",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 17491678909188128359,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -880,16 +1007,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "公司业绩或受项目中标影响",
   "cluster_id": "065d3ad85e5d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12798672035107084610,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -7061,16 +7189,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 22.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "关注相关股票波动，可能影响相关ETF和期货合约。",
   "cluster_id": "ddc1a978d268",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14131114296087716134,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502566,132 +502697,5 @@
   "sh": 14431619152938076682,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "63cb281b998c7f85",
-  "ts": "2026-12-10T07:05:26+08:00",
-  "title": "澳大利亚S&P/ASX 200指数在早盘上涨0.1%，报9,093.70点",
-  "title_zh": "",
-  "body": "澳大利亚S&P/ASX 200指数在早盘上涨0.1%，报9,093.70点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqver6093033.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "307484e0c9da",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6333611991584942237,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "a925c064fa368ccd",
-  "ts": "2026-12-10T07:05:22+08:00",
-  "title": "Can $34,000 buy you a decent job in China? This family thought so",
-  "title_zh": "中国毕业生求职骗局损失数百万美元",
-  "body": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-  "summary": "BBC调查发现，中国毕业生在求职骗局中损失数百万美元。",
-  "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c8efefc376bc",
-  "sources": [
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 1049699059921757836,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "b56597a8cfaece56",
-  "ts": "2026-12-10T07:04:21+08:00",
-  "title": "美联储明年1月加息25个基点的概率为73.5%",
-  "title_zh": "美联储明年1月加息25个基点概率73.5%（东方财富7×24）",
-  "body": "【美联储明年1月加息25个基点的概率为73.5%】据CME“美联储观察”，美联储明年1月维持利率不变的概率为26.5%，加息25个基点的概率为73.5%。美联储到明年3月维持利率不变的概率为7%，累计加息25个基点的概率为38.9%，累计加息50个基点的概率为54.2%。",
-  "summary": "CME‘美联储观察’显示，美联储明年1月加息25个基点概率为73.5%，维持利率概率为26.5%，累计加息50个基点概率为54.2%。",
-  "url": "https://forex.eastmoney.com/a/202612103951637252.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "美联储加息预期或影响美元及风险资产表现。",
-  "cluster_id": "539053caaf75",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "中新网财经"
-  ],
-  "pushed": true,
-  "sh": 9410634370692285106,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=4 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "b7f00c38da12bda6",
-  "ts": "2026-12-10T07:02:18+08:00",
-  "title": "Latest Oil Market News and Analysis for Dec. 10",
-  "title_zh": "Bloomberg Markets：12月10日最新油市新闻和分析",
-  "body": "Oil steadied in thin trading as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East.",
-  "summary": "原油交易清淡，供应前景强于中东油轮袭击事件升级。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.4,
-  "level": "L0",
-  "impact": "可能影响能源相关ETF和期货价格。",
-  "cluster_id": "17b48008ac9a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15117850859643087593,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "05905a9629295f90",
-  "ts": "2026-12-10T07:01:49+08:00",
-  "title": "市场消息：特斯拉在本德堡郡收购 1345 英亩土地",
-  "title_zh": "",
-  "body": "市场消息：特斯拉在本德堡郡收购 1345 英亩土地。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "a81629b6ade9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2226059561641858584,
-  "reason": "tier=55 ent=1['特斯拉'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
