@@ -1,5 +1,30 @@
 [
  {
+  "id": "1a4277a46b5f05a2",
+  "ts": "2026-12-17T07:30:06+08:00",
+  "title": "Trump Media Explores Spinning Off Truth Social, Again",
+  "title_zh": "特朗普媒体探索分拆 Truth Social，再次",
+  "body": "Trump Media made the announcement about President Trump’s social media platform after merging with a nuclear fusion company.",
+  "summary": "特朗普媒体在合并核聚变公司后宣布考虑分拆其社交媒体平台。",
+  "url": "https://www.nytimes.com/2026/12/16/business/trump-media-truth-social-spinoff.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6c0752af55fe",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 8273209398688485813,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "622f23bf6d12683b",
   "ts": "2026-12-17T07:29:37+08:00",
   "title": "Entergy公司获路易斯安那州批准，将为Meta建设天然气发电厂",
@@ -46,6 +71,31 @@
   "pushed": false,
   "sh": 10547810845682635272,
   "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "d53a4d290398fc5a",
+  "ts": "2026-12-17T07:28:49+08:00",
+  "title": "王一博刷屏！获得超2000万市值的股份激励",
+  "title_zh": "王一博刷屏！获得超2000万市值的股份激励",
+  "body": "【王一博刷屏！获得超2000万市值的股份激励】乐华娱乐日前在港交所发布公告称，公司于2026年12月14日完成向公司委任的受托人转让2000万股股份，相当于2026年股份激励计划项下计划授权限额的全部股份，其中包括授予“王先生”的1250万份受限制股份单位，供受托人根据2026年股份激励计划管理股份奖励的授出及归属。转让完成后，相关库存股份不再为库存股份，并成为公司已发行股份。乐华娱乐披露的“王先生”即公司签约艺人王一博。",
+  "summary": "乐华娱乐向王一博转让2000万股股份，激励计划授权限额全部授予。",
+  "url": "https://finance.eastmoney.com/a/202612173957298574.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b51990380e3a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 67074657790369760,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -237,16 +287,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "70487f1e90dc",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17788739317047413732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -2391,6 +2442,31 @@
   "pushed": false,
   "sh": 15937843674694568075,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "df1d2db1645463c6",
+  "ts": "2026-12-17T06:46:09+08:00",
+  "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
+  "title_zh": "Tailwater Capital支持的天然气管道运营商通过私募市场融资3亿美元",
+  "body": "A natural gas pipeline operator backed by buyout firm Tailwater Capital has sold $300 million in bonds via the private-placement market to fund capital investment.",
+  "summary": "Tailwater Capital支持的天然气管道运营商通过私募市场发行3亿美元债券，用于资本投资。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/texas-pipeline-raises-300-million-in-private-debt-for-expansion",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "能源行业投资增加，可能影响相关ETF表现。",
+  "cluster_id": "85204077443d",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1167771130885882402,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502123,80 +502199,6 @@
   "pushed": false,
   "sh": 5109076035316896914,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "42490841d0ebd5bf",
-  "ts": "2026-12-10T17:00:10+08:00",
-  "title": "正业科技(300410)：正业科技：关于为全资孙公司提供担保的进展公告",
-  "title_zh": "",
-  "body": "正业科技(300410)：正业科技：关于为全资孙公司提供担保的进展公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-10/7e07f7c2-ae6f-4a31-9434-0dca339ebad6.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "04a16620cf86",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 6742960273287173260,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "6bcebd78bfe354cf",
-  "ts": "2026-12-10T16:59:13+08:00",
-  "title": "连跨两个万亿级台阶 苏州外贸首破4万亿元",
-  "title_zh": "连跨两个万亿级台阶 苏州外贸首破4万亿元",
-  "body": "金十数据12月10日讯，据苏州海关最新数据，今年前11个月，苏州累计进出口达4.01万亿元，比去年同期增长57.5%，增速高于全国、全省36.7个、22.8个百分点，对全国、全省外贸增长的贡献度为17.1%、78.1%。这是苏州外贸进出口额单年首次突破4万亿元大关，实现了一年内连跨3万亿元、4万亿元两个万亿级台阶。11月当月，苏州全市进出口4740亿元，增长78.2%，其中进口2046.5亿元，增长109.6%，单月进口规模首次超2000亿元、增速继2010年1月份增长126.3%后再次翻番；当月出口2693.5亿元，增长60%。",
-  "summary": "苏州前11个月外贸进出口达4.01万亿元，同比增长57.5%，增速高于全国和全省。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "苏州外贸增长可能影响相关出口企业盈利预期。",
-  "cluster_id": "d1b252dc1f85",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4318850022325794859,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7725df27e3934956",
-  "ts": "2026-12-10T16:59:08+08:00",
-  "title": "上能电气组串式构网型储能PCS辅助煤电机组黑启动试验成功",
-  "title_zh": "上能电气组串式构网型储能PCS辅助煤电机组黑启动试验成功",
-  "body": "据上能电气消息，上能电气协同华能济南黄台发电有限公司（简称“黄台电厂”）、西安热工研究院，在挪威船级社DNV亚太储能团队的现场见证下，一次性成功完成组串式构网型储能电站辅助330MW煤电机组黑启动试验。完整的数据链和稳定的动态过程证明，黄台项目已具备黑启动能力，为后续存量储能电站的功能拓展提供了可复制的工程路径，也为行业内组串式构网型储能电站应用于煤电机组黑启动提供了可参照的范本。",
-  "summary": "上能电气与黄台电厂、西安热工研究院合作，成功完成330MW煤电机组黑启动试验。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3713775.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "储能行业技术进步，可能影响相关企业股价。",
-  "cluster_id": "b1990e013f8e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16705913477948041414,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
