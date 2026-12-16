@@ -1,5 +1,78 @@
 [
  {
+  "id": "13f6731ba570c9a4",
+  "ts": "2026-12-16T17:59:43+08:00",
+  "title": "Global South voice fades at G20 summit with US focus on energy, trade",
+  "title_zh": "G20峰会：南方声音被忽视，美国聚焦能源和贸易",
+  "body": "As world leaders wrapped up the G20 summit in Miami on Tuesday, one voice was largely unheard – that of the Global South, sidelined after the US excluded major world bodies and replaced climate and debt priorities with deregulation and energy security on the agenda. In a major departure from past summits and what observers rue as a missed opportunity for the Global South, the White House did not invite the heads of the UN, the International Monetary Fund and the World Bank, stating they were not...",
+  "summary": "G20峰会，南方国家声音被忽视，美国未邀请联合国、IMF和世界银行。",
+  "url": "https://www.scmp.com/week-asia/economics/article/3378332/global-south-voice-fades-g20-summit-us-focus-energy-trade",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f7fec5695001",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 3253243260252571955,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "fffc419efa85cb61",
+  "ts": "2026-12-16T17:59:17+08:00",
+  "title": "欧股股指跌幅扩大，西班牙IBEX35指数、法国CAC40指数日内跌幅达1.00%",
+  "title_zh": "",
+  "body": "欧股股指跌幅扩大，西班牙IBEX35指数、法国CAC40指数日内跌幅达1.00%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "71169cc0d2c7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16294040764140845152,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "c220158a8bfe6fc0",
+  "ts": "2026-12-16T17:59:05+08:00",
+  "title": "市场消息：长和旗下屈臣氏据称计划年底前提交IPO申请",
+  "title_zh": "",
+  "body": "市场消息：长和旗下屈臣氏据称计划年底前提交IPO申请。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqq1203043.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7e296ebde097",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11829989228679300417,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "424936dde7326467",
   "ts": "2026-12-16T17:58:21+08:00",
   "title": "建研院：瀚启投资要约收购期限届满，预受要约股份占总股本28.00%，股票12月17日复牌",
@@ -38,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "车市企稳或影响汽车股及相关产业链表现。",
   "cluster_id": "f58ad9b961dc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1585318844818749095,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -3662,17 +3736,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "子公司新药临床试验获批，可能对公司研发实力和市场前景产生积极影响。",
   "cluster_id": "1bc4a5c38b9c",
   "sources": [
    "东方财富7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5907926451680729282,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502640,83 +502715,6 @@
   "pushed": false,
   "sh": 9594523286210308163,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b2a5c2dc98bcc4cc",
-  "ts": "2026-12-10T03:41:01+08:00",
-  "title": "美联储主席沃什：反映未来通胀预期的市场化指标已朝正确方向发展",
-  "title_zh": "",
-  "body": "美联储主席沃什：反映未来通胀预期的市场化指标已朝正确方向发展。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3828718.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "46125be5a2e7",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 5806663934474126000,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=1"
- },
- {
-  "id": "5463ab7b5ef8472e",
-  "ts": "2026-12-10T03:40:24+08:00",
-  "title": "美联储主席沃什：在被迫将整体金融环境描述为紧缩时处境艰难",
-  "title_zh": "",
-  "body": "美联储主席沃什：在被迫将整体金融环境描述为紧缩时处境艰难。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcqqwv3828524.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "182321208e37",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11157683734443404176,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "ee59f1c62d3482c9",
-  "ts": "2026-12-10T03:40:21+08:00",
-  "title": "Bob Michele Says Fed’s Dot Plot Reveals ‘How Wrong We All Were’",
-  "title_zh": "摩根大通鲍勃·米歇尔：美联储点阵图显示‘我们都错了’",
-  "body": "JPMorgan Asset Management’s Bob Michele said Federal Reserve policymakers’ forecast exposed their concern over the need for more interest-rate increases and taught Wall Street “how wrong we all were” about the outlook for 2027.",
-  "summary": "摩根大通鲍勃·米歇尔表示，美联储的点阵图显示了对更多加息的担忧，并向华尔街揭示了2027年展望的错误。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-09/bob-michele-says-fed-s-dot-plot-reveals-how-wrong-we-all-were",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.4,
-  "level": "L0",
-  "impact": "美联储加息预期影响市场利率预期，可能影响A股、ETF及期货市场。",
-  "cluster_id": "4ed9739a76be",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 831033552574131225,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
