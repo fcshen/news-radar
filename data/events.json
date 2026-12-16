@@ -1,5 +1,30 @@
 [
  {
+  "id": "eca013e545aa6ff2",
+  "ts": "2026-12-16T09:58:33+08:00",
+  "title": "Modi in Brussels to ink EU trade pact after clinching US, Canada deals",
+  "title_zh": "莫迪在布鲁塞尔签署欧盟贸易协定，此前已与美国、加拿大达成协议",
+  "body": "",
+  "summary": "印度总理莫迪在布鲁塞尔签署欧盟贸易协定，此前已与美国和加拿大达成贸易协议。",
+  "url": "https://asia.nikkei.com/economy/trade/modi-in-brussels-to-ink-eu-trade-pact-after-clinching-us-canada-deals",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能影响区域贸易关系，需关注相关行业和公司动态。",
+  "cluster_id": "87db5195510d",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 120386124179228764,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "4fa08f3c3be1ceab",
   "ts": "2026-12-16T09:57:38+08:00",
   "title": "泽连斯基称愿为停战辞职并不再参选，特朗普：光说不做",
@@ -109,16 +134,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关企业投资布局。",
   "cluster_id": "6448cd169f28",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4907972546306070202,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -134,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关设备制造及服务行业",
   "cluster_id": "85a6e93abdbd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 358611517106969066,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -406,16 +433,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "煤炭板块可能受关注。",
   "cluster_id": "f52d40b00c7b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14644851925102665005,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502472,31 +502500,6 @@
   "pushed": false,
   "sh": 2572061132545688117,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a930aef8d779c2fb",
-  "ts": "2026-12-09T19:00:00+08:00",
-  "title": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake.",
-  "title_zh": "英伟达10-Q报告延期至今天，专家称将面临违规",
-  "body": "If Nvidia misses the Wednesday deadline to file its 10-Q , the company will be found in noncompliance, an expert says",
-  "summary": "英伟达10-Q报告截止日期为周三，如未按时提交，将面临违规。",
-  "url": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 64.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "26e60af8c498",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 5171786778114637857,
-  "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
