@@ -1,5 +1,79 @@
 [
  {
+  "id": "ba949b9f59360f87",
+  "ts": "2026-12-17T00:42:57+08:00",
+  "title": "西班牙对外银行墨西哥子公司计划为墨西哥基础设施融资提供约三分之一的资金",
+  "title_zh": "",
+  "body": "西班牙对外银行墨西哥子公司计划为墨西哥基础设施融资提供约三分之一的资金。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0bc1676e59cb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4754548574985152287,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f018565ca626aceb",
+  "ts": "2026-12-17T00:41:51+08:00",
+  "title": "Businessweek In January: The Year Ahead",
+  "title_zh": "1月《商业周刊》：展望新的一年",
+  "body": "What’s next for Nvidia CEO Jensen Huang? The tech giant was on top of the world before revelations of an affair with an alleged Chinese spy rocked the company. In Businessweek’s The Year Ahead issue, reporters dive into the future of Nvidia and Huang, and what comes next for artificial intelligence. Brad Stone has more (Source: Bloomberg)",
+  "summary": "英伟达首席执行官黄仁勋接下来将面临什么？在与一名疑似中国间谍的婚外情被曝光之前，这家科技巨头曾处于巅峰状态。在《商业周刊》的《展望未来一年》一期中，记者深入探讨了英伟达和黄仁勋的未来，以及人工智能的下一步发展。Brad Stone有更多报道（来源：彭博社）",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-16/businessweek-in-january-the-year-ahead",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9752d8bc17ca",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 450893538523089876,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template"
+ },
+ {
+  "id": "f8f06c8259b23134",
+  "ts": "2026-12-17T00:41:00+08:00",
+  "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+  "title_zh": "Salesforce 股票可能落后于竞争对手，分析师警告",
+  "body": "An analyst worries that IT teams could shift budget dollars away from Salesforce as they look to fund AI investments and meet growing cybersecurity needs.",
+  "summary": "分析师担忧，IT团队可能将预算从Salesforce转向AI投资和网络安全需求。",
+  "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.0,
+  "level": "L1",
+  "impact": "Salesforce 股价可能受影响，关注相关IT服务及AI领域投资动态。",
+  "cluster_id": "b011eed7ed66",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 9894584468827754601,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "608826e96d060746",
   "ts": "2026-12-17T00:37:23+08:00",
   "title": "Anthropic携手Arm开发软件标准 助力AI智能体远程操控实体设备",
@@ -661,16 +735,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "英伟达芯片需求增加，或影响相关产业链公司业绩预期。",
   "cluster_id": "839a10a215dc",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9798359881150203252,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502298,82 +502373,6 @@
   "pushed": false,
   "sh": 13188651674375039381,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "caed65e8b70a5b36",
-  "ts": "2026-12-10T13:47:36+08:00",
-  "title": "A股猪肉板块午后走强，东瑞股份涨近8%，巨星农牧涨超4%，天域生物、天康生物、唐人神、神农集团、金新农跟涨",
-  "title_zh": "A股猪肉板块午后走强，东瑞股份涨近8%，巨星农牧涨超4%，天域生物、天康生物、唐人神、神农集团、金新农跟涨",
-  "body": "A股猪肉板块午后走强，东瑞股份涨近8%，巨星农牧涨超4%，天域生物、天康生物、唐人神、神农集团、金新农跟涨。",
-  "summary": "猪肉板块午后上涨，东瑞股份涨近8%，巨星农牧涨超4%，多股跟涨。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "猪肉板块上涨可能吸引资金关注。",
-  "cluster_id": "2eb4cb8bd452",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11728695179253475752,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "97171653f8fc50ef",
-  "ts": "2026-12-10T13:46:51+08:00",
-  "title": "据日经新闻：日本央行计划在12月召开的货币政策会议上，将政策利率从目前的1.25%上调至1.5%",
-  "title_zh": "",
-  "body": "与此同时，出于对日元贬值向通胀传导的担忧，日本央行准备在2027年继续推进加息。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "131d59360eb7",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 7844025205180150194,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
-  "tries": 1
- },
- {
-  "id": "f9f2c1fb9d51e209",
-  "ts": "2026-12-10T13:46:46+08:00",
-  "title": "美联储加息落地，国产链情绪再度升温，叠加2027年晶圆代工价格有望再次调涨，科创50ETF广发（588060）标的指数大涨超4%",
-  "title_zh": "美联储加息落地，国产链情绪升温，2027年晶圆代工价格调涨预期，科创50ETF广发（588060）指数大涨超4%",
-  "body": "【美联储加息落地，国产链情绪再度升温，叠加2027年晶圆代工价格有望再次调涨，科创50ETF广发（588060）标的指数大涨超4%】12月10日，美联储加息落地，国产链情绪再度升温，半导体板块异动拉升，截至发稿，上证科创板50成份指数(000688.SH)上涨4.6%，该指数成份股中，拓荆科技上涨超14%，中微公司上涨近10%，中科飞测与盛美上海上涨超9%。科创50ETF广发（588060）紧密跟踪上证科创板50成份指数（000688.SH），该指数由上海证券交易所科创板中市值大、流动性好的50只证券组成，反映最具市场代表性的一批科创企业的整体表现。该ETF配备了场外联接基金，联接A（013810），联接C（013811）。",
-  "summary": "美联储加息，国产链情绪升温，晶圆代工价格调涨预期，科创50ETF广发（588060）指数大涨。",
-  "url": "https://finance.eastmoney.com/a/202612103952200338.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 62,
-  "level": "L1",
-  "impact": "半导体板块可能受益，关注相关ETF表现",
-  "cluster_id": "659d1fa20867",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10345280308665638224,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=4 op=Y spread=0 burst=5",
   "engine": "primary"
  }
 ]
