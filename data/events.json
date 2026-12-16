@@ -1,5 +1,29 @@
 [
  {
+  "id": "5e25282db0ce7c05",
+  "ts": "2026-12-16T10:22:06+08:00",
+  "title": "A股CRO概念短线走强，康龙化成涨超4%，药明康德涨超2%，药石科技、昭衍新药等跟涨",
+  "title_zh": "",
+  "body": "A股CRO概念短线走强，康龙化成涨超4%，药明康德涨超2%，药石科技、昭衍新药等跟涨。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "94882e0100b8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17050618524557991269,
+  "reason": "tier=55 ent=1['药明康德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "2846149cff97f5e5",
   "ts": "2026-12-16T10:21:34+08:00",
   "title": "山东统筹农业科技资源力量，加快培育农业新质生产力",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 2586905945185782149,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9307b5def68c6be9",
+  "ts": "2026-12-16T10:21:12+08:00",
+  "title": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
+  "title_zh": "两岸青年媒体人锦州行：市井烟火牵起两岸情缘",
+  "body": "中新网锦州12月16日电(姜月恒)14至15日，两岸青年媒体人辽宁冰雪行参访团走进锦州。活动以“冰雪映红山，青春叙辽情”为主题，22名两岸青年自媒体达人齐聚锦州，以镜头为笔、文字为媒，记录辽宁冰雪经济发展活力，感受辽西小城的温暖底色。",
+  "summary": "22名两岸青年媒体人参访锦州，记录辽宁冰雪经济发展。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749494.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0d9532c76b2f",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 6406336718004208304,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -136,16 +185,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "字节跳动业务增长或影响相关科技股表现。",
   "cluster_id": "59f30d77f49a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4846151931845938340,
-  "reason": "tier=55 ent=1['字节跳动'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['字节跳动'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "26530a8369c4a23d",
+  "ts": "2026-12-16T10:20:08+08:00",
+  "title": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
+  "title_zh": "封关一年企业算三笔海南自贸港“红利账”：省钱、提速、拓市场",
+  "body": "中新网海南澄迈12月16日电 (陈英清)“政策让我们省了多少？快了多少？又给我们打开了多大的市场？”明阳集团副总裁、海南战略示范区董事长文宏15日在海南自贸港企业获得感案例分享会(民营企业专场)上算起三笔账，细数企业享受到的自贸港红利。",
+  "summary": "明阳集团在海南自贸港企业获得感案例分享会上，分享了企业享受到的省钱、提速、拓市场三方面红利。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749491.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "海南自贸港政策可能影响相关行业企业成本和市场拓展，需关注相关企业动态。",
+  "cluster_id": "ce7639cb9646",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 5158744778623056048,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "55ca3707e601358a",
+  "ts": "2026-12-16T10:19:30+08:00",
+  "title": "China’s 10-Year Bond Yield Drops Below 1.5% on PBOC Easing Bets",
+  "title_zh": "中国10年期国债收益率首次跌破1.5%，PBOC宽松预期升温",
+  "body": "China’s benchmark 10-year bond yield fell below the key 1.5% level for the first time on record this week, as fresh signs of economic weakness prompted investors to raise bets on monetary easing.",
+  "summary": "中国10年期国债收益率首次跌破1.5%，投资者预期货币政策宽松。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-10-year-bond-yield-drops-below-1-5-on-pboc-easing-bets",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "市场可能对宽松政策反应积极，关注利率和流动性变化。",
+  "cluster_id": "ea7ff2f48739",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14179947262071808085,
+  "reason": "tier=80 ent=1['pboc'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -198,6 +298,30 @@
   "sh": 8245935085990504751,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "7a18aeee0cec6ffd",
+  "ts": "2026-12-16T10:17:52+08:00",
+  "title": "增势强劲的新动能，就是转型发展的硬实力",
+  "title_zh": "",
+  "body": "“我国经济处在转型发展的关键时期”——中央经济工作会议作出的这一重大判断，在15日发布的11月份国民经济“成绩单”中再次得到印证。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749492.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "872b6a58a655",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 12891801064107597473,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "a2202ef071bdd00d",
@@ -262,17 +386,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "厦门与金门交通改善可能促进区域经济发展，影响相关航空股。",
   "cluster_id": "e582ebec9b4c",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 807085071731825546,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -288,16 +413,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "96778ffb0ebc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11780731055785595968,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "00f719eb7f9cfb6b",
@@ -4975,16 +5101,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2ebf2adfbee7",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 577676196161844307,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502363,132 +502490,6 @@
   "pushed": false,
   "sh": 5489791983345349577,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "7158a45f5f4f4dcc",
-  "ts": "2026-12-09T19:20:48+08:00",
-  "title": "乌克兰国防部认为，2027年国防资金缺口达400亿欧元",
-  "title_zh": "",
-  "body": "乌克兰国防部认为，2027年国防资金缺口达400亿欧元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-09/detail-inkcpttf4077858.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "22a3d0e5b527",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1303240369619310740,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "644dbf4be6bced5c",
-  "ts": "2026-12-09T19:20:10+08:00",
-  "title": "克里姆林宫：美国中东问题特使威特科夫与特朗普高级顾问库什纳同普京助手进行了通话",
-  "title_zh": "",
-  "body": "克里姆林宫：美国中东问题特使威特科夫与特朗普高级顾问库什纳同普京助手进行了通话。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a6ccf75184c9",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11311457381883019242,
-  "reason": "tier=55 ent=2['普京', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "e173775373ada263",
-  "ts": "2026-12-09T19:19:57+08:00",
-  "title": "中证协召开投资银行专业委员会全体会议",
-  "title_zh": "中证协召开投资银行专业委员会全体会议",
-  "body": "中国证券业协会投资银行专业委员会全体会议2026年11月27日在北京召开。会议认为，当前大国博弈持续向科技、金融领域延伸，跨境资本流动波动性增强，资本市场外部环境的复杂性、不确定性显著上升。投资银行要切实扛起“看门人”职责，坚守中国特色金融发展之路，发挥好企业培育与价值发现功能，助推产业转型升级。执业过程中，要持续健全内控机制和廉洁风险防控体系，强化业务全链条管控，严把项目质量关口，不断夯实执业根基，切实发挥资本市场中介桥梁作用，持续提升服务实体经济质效。下一步，委员会将服务好科技创新和新质生产力发展，完善执业标准，围绕重点领域开展前瞻性研究。统筹好功能发挥与风险防控，引导行业规范稳健发展。搭建好行业交流、经验共享平台，服务资本市场稳健运行和证券行业高质量发展。",
-  "summary": "中证协投资银行专业委员会全体会议召开，强调资本市场中介桥梁作用。",
-  "url": "https://news.10jqka.com.cn/20261209/c682713248.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能加强资本市场中介监管，影响投资银行业务规范。",
-  "cluster_id": "dfe2e902f474",
-  "sources": [
-   "同花顺7×24",
-   "华尔街见闻",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16928946443563309659,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "8a371b3218878c6f",
-  "ts": "2026-12-09T19:19:51+08:00",
-  "title": "银诺医药宣布，其自主研发的依苏帕格鲁肽α注射液（商品名：怡诺轻）药品补充申请已获中国国家药品监督管理局（NMPA）批准，",
-  "title_zh": "银诺医药依苏帕格鲁肽α注射液补充申请获批",
-  "body": "新增3mg每两周一次给药方案，用于成人2型糖尿病治疗。当前获批的GLP-1药物基本都需要每周一次，每周两次的给药可进一步减少注射频次，对于需要长期治疗的2型糖尿病而言，这意味着更好的便利性和灵活性。（澎湃新闻）",
-  "summary": "银诺医药依苏帕格鲁肽α注射液补充申请获NMPA批准，新增3mg每两周一次给药方案。",
-  "url": "https://wallstreetcn.com/livenews/3212766",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d8e389b810ce",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 6383676318530529799,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "84face1159ef7444",
-  "ts": "2026-12-09T19:19:43+08:00",
-  "title": "安徽省今年累计发行政府债券3952.67亿元",
-  "title_zh": "安徽省今年累计发行政府债券3952.67亿元",
-  "body": "金十数据12月9日讯，日前，安徽2026年第十一批政府债券110.59亿元在上海成功发行，标志着安徽省年度债券发行工作顺利收官。今年，安徽省累计发行政府债券3952.67亿元，总规模暂居全国第10位。其中，新增债券1888.52亿元、再融资债券2064.15亿元；债券平均发行期限14.89年，较上年延长2.13年，期限结构优化；平均发行利率2.04%。专项债券资金聚焦支持市政园区、交通、社会事业等领域1676个项目，涉及总投资1.6万亿元，有效保障引江济淮二期等重大项目建设。",
-  "summary": "安徽省今年发行政府债券3952.67亿元，期限结构优化，专项债券支持多个项目。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "地方债发行规模增加，可能影响债市及部分相关行业投资。",
-  "cluster_id": "08b40f38169e",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17391126528557732334,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
