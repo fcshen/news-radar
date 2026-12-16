@@ -1,5 +1,54 @@
 [
  {
+  "id": "7c2fdc136f25008f",
+  "ts": "2026-12-16T19:05:12+08:00",
+  "title": "冯飞会见香港新华集团主席蔡冠深",
+  "title_zh": "冯飞会见香港新华集团主席蔡冠深",
+  "body": "12月16日，海南省委书记冯飞在海口会见香港新华集团主席蔡冠深一行。冯飞代表省委、省政府欢迎蔡冠深一行。他表示，海南自由贸易港全岛封关运作即将满一年，整体运行平稳有序，开放红利持续释放，为各方深化合作提供了广阔空间。愿发挥自由贸易港开放政策优势，持续深化琼港合作，聚焦黄金珠宝加工、绿色新材料、“绿电+算力”等领域，与新华集团拓宽合作赛道、延伸产业链条、提升品牌价值，并充分依托全球华商资源，畅通对外经贸与人文交流渠道，携手实现互利共赢。（海南发布）",
+  "summary": "海南省委书记冯飞会见香港新华集团主席蔡冠深，讨论自由贸易港合作。",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqi1858195.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "海南自贸港合作深化，或影响相关行业投资机会。",
+  "cluster_id": "ed02687db286",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14668053812278111400,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "5196b22735f7491c",
+  "ts": "2026-12-16T19:04:20+08:00",
+  "title": "Caleres宣布，因安全事件对401(k)计划实施禁售期",
+  "title_zh": "",
+  "body": "Caleres宣布，因安全事件对401(k)计划实施禁售期。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeirqq1258889.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c4360d43fc98",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2640469792827487725,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "88a4eed57a7f5e4d",
   "ts": "2026-12-16T19:03:25+08:00",
   "title": "Meta联合多国执法机构打击缅甸诈骗园区 245000余个涉诈账号遭封禁",
@@ -62,16 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "49ecf5926b9c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9923022098472659110,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "template"
  },
  {
@@ -1188,6 +1239,31 @@
   "pushed": false,
   "sh": 4441280147889162724,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "23ab60c22342844d",
+  "ts": "2026-12-16T18:48:32+08:00",
+  "title": "Rio Tinto Teams Up With Hindalco for India Aluminum Smelter",
+  "title_zh": "力拓与印度铝业合作建铝厂",
+  "body": "Rio Tinto Group has signed a preliminary agreement with Hindalco Industries Ltd. to explore the construction of an aluminum smelter in India, in what could be the mining giant’s first major operation in the country.",
+  "summary": "力拓与印度铝业签署初步协议，探讨在印度建设铝厂。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/rio-tinto-teams-up-with-hindalco-for-india-aluminum-smelter",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "铝价或受影响",
+  "cluster_id": "e7379411f840",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1406394110717888576,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -502628,79 +502704,5 @@
   "pushed": false,
   "sh": 12781636330594599375,
   "reason": "tier=55 ent=2['英伟达', '白宫'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "7b16cf2056c68b32",
-  "ts": "2026-12-10T05:49:58+08:00",
-  "title": "泰国2026年水果推广活动带动贸易额逾110亿泰铢",
-  "title_zh": "泰国2026年水果推广活动带动贸易额逾110亿泰铢",
-  "body": "中新社曼谷12月9日电 (王茜 李映民)泰国商务部国际贸易促进厅9日公布，泰国2026年通过开展水果市场推广、商务配对及海外销售对接等活动，带动贸易额超过110亿泰铢。泰方计划2027年继续扩大水果出口推广力度，将中国市场作为重点拓展方向。",
-  "summary": "泰国2026年水果推广活动带动贸易额超110亿泰铢，2027年将重点拓展中国市场。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-10/10745865.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "泰国水果出口增长可能影响相关农产品出口企业业绩。",
-  "cluster_id": "0b54a4f8d0c8",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 7533890931866694314,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b0f79e005c96a934",
-  "ts": "2026-12-10T05:49:57+08:00",
-  "title": "英伟达(NVDA.O)：可能因交付问题面临重大罚款",
-  "title_zh": "",
-  "body": "英伟达(NVDA.O)：可能因交付问题面临重大罚款。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d47c05669e99",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8021576831061861596,
-  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "3e89e28ac8a53d6b",
-  "ts": "2026-12-10T05:49:40+08:00",
-  "title": "Toyota and Japan peers risk losing R&D ground to BYD, Tesla",
-  "title_zh": "丰田与日本同行面临比亚迪、特斯拉研发优势的挑战",
-  "body": "",
-  "summary": "丰田及其日本同行在研发领域可能落后于比亚迪和特斯拉。",
-  "url": "https://asia.nikkei.com/business/automobiles/toyota-and-japan-peers-risk-losing-r-d-ground-to-byd-tesla",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "新能源汽车产业链相关股票可能受关注。",
-  "cluster_id": "34e0b7c5843a",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 218248830794873625,
-  "reason": "tier=80 ent=2['byd', 'tesla'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
