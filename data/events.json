@@ -1,5 +1,54 @@
 [
  {
+  "id": "b9e12b9188cf309a",
+  "ts": "2026-12-16T19:21:14+08:00",
+  "title": "据日本共同社：日本预计内阁将于周五批准更新后的国家安全战略",
+  "title_zh": "",
+  "body": "据日本共同社：日本预计内阁将于周五批准更新后的国家安全战略。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 18.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f6c40069bd0c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8069645330387598976,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
+  "id": "ea357d83d4aa9827",
+  "ts": "2026-12-16T19:20:45+08:00",
+  "title": "Hong Kong, mainland China and Australia seize 100m illicit cigarettes in huge bust",
+  "title_zh": "香港、中国大陆和澳大利亚联合查获1亿非法香烟",
+  "body": "Authorities in Hong Kong, mainland China and Australia have joined forces and seized a combined 100 million illicit cigarettes and 10 tonnes of tobacco tied to more than HK$700 million (US$89.7 million) in evaded duties. The three-month crackdown, code-named “Trailblazer II”, brought together the Customs and Excise Department, the mainland’s Anti-Smuggling Bureau of the General Administration of Customs, and the Australian Border Force to dismantle a transnational trafficking syndicate over the...",
+  "summary": "香港、中国大陆和澳大利亚联合查获1亿非法香烟，涉及7000万港元逃税。",
+  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378342/hong-kong-mainland-china-and-australia-seize-100m-illicit-cigarettes-huge-bust",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 69.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "11039b5674e4",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9763055739295630285,
+  "reason": "tier=80 ent=1['ustr'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "85c70e115ce908c4",
   "ts": "2026-12-16T19:18:48+08:00",
   "title": "大众汽车工会主席卡瓦洛表示，执行董事会已提出一项积极的业务计划，以支持有关美国工厂的决定",
@@ -184,16 +233,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "指数基金和ETF产品丰富，可能影响相关市场流动性及投资选择。",
   "cluster_id": "4223f76950f1",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11828282913769874038,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -361,16 +411,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fea8095c44a9",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17510140379473739820,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "b7f276134c80cde1",
@@ -511,18 +562,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "算力服务器销售合同可能提升公司业绩预期，关注相关产业链公司表现。",
   "cluster_id": "6d3f4558712e",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4275472902140354667,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502664,55 +502716,5 @@
   "sh": 9576352807689975016,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "013aa86a15c544c4",
-  "ts": "2026-12-10T06:08:25+08:00",
-  "title": "Constellation Software adds audit veteran to board",
-  "title_zh": "Constellation Software增聘审计老将加入董事会",
-  "body": "",
-  "summary": "软件公司Constellation Software新任命一位审计经验丰富的董事。",
-  "url": "https://www.investing.com/news/company-news/constellation-software-adds-audit-veteran-to-board-93CH-5077644",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2a57a744e2ea",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12801193435330288575,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "557b61f39810141f",
-  "ts": "2026-12-10T06:08:14+08:00",
-  "title": "英伟达(NVDA.O)：因非上市证券投资亏损，计提18亿美元资产减值损失",
-  "title_zh": "",
-  "body": "英伟达(NVDA.O)：因非上市证券投资亏损，计提18亿美元资产减值损失。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3b100c7c8567",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5711133000779186202,
-  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
