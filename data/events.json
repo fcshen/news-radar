@@ -1,5 +1,54 @@
 [
  {
+  "id": "284473e396f71fe6",
+  "ts": "2026-12-16T23:54:28+08:00",
+  "title": "欧洲奢侈品股集体下跌",
+  "title_zh": "欧洲奢侈品股集体下跌",
+  "body": "在摩根大通将2026财年的业绩预测下调1%后，Brunello Cucinelli股价下跌7.5%。摩根大通表示，此举是“反映出第四季度整体经营环境普遍变得更加严峻”。其他同业公司股价也同步下跌：LVMH（路威酩轩）跌1.9%，Hermes（爱马仕）跌2.6%，Richemont（历峰集团）跌2.7%，Burberry（博柏利）跌4.2%。",
+  "summary": "摩根大通下调 Brunello Cucinelli 等奢侈品股业绩预测，股价下跌。",
+  "url": "https://wallstreetcn.com/livenews/3216353",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "奢侈品相关 A 股、ETF 或受影响。",
+  "cluster_id": "197abe2599e7",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10536497696498877312,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "677c7ae89d9064c8",
+  "ts": "2026-12-16T23:54:00+08:00",
+  "title": "Arm表示，Anthropic与HHMI Janelia研究园区正将科学研究拓展至机器人、工业自动化及其他物理AI应用领",
+  "title_zh": "",
+  "body": "域。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaec1796217.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ba5f30e46d99",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 946636565655782662,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "0249e37f15d649c1",
   "ts": "2026-12-16T23:52:30+08:00",
   "title": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议",
@@ -37,16 +86,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d92663b02de9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10458704834949719822,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "c3e57c60562dee8d",
+  "ts": "2026-12-16T23:51:57+08:00",
+  "title": "欧盟与印度正式签署贸易协定，降低对美依赖",
+  "title_zh": "欧盟与印度正式签署贸易协定，降低对美依赖",
+  "body": "金十数据12月16日讯，印度与欧盟周三正式签署贸易协定，结束近20年的谈判，旨在应对特朗普关税政策及全球贸易不确定性，推动贸易关系和供应链多元化。根据协议，双方将分阶段取消或降低欧盟对印度96.6%的出口商品及印度对欧盟99.5%的出口商品关税，印度还将允许最多25万辆欧洲制造的汽车以优惠税率进入其市场。印度与欧盟合计占全球经济总量的25%及全球贸易的三分之一，该协议仍需获得欧洲议会批准。双方还计划深化半导体、人工智能及量子计算等战略技术合作，并加强医药和清洁能源供应链。不过，印度与俄罗斯的长期关系及其采购俄罗斯石油的问题，仍是双方存在的重要分歧。",
+  "summary": "印度与欧盟签署贸易协定，取消大部分关税，深化技术合作。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "可能影响全球贸易格局，需关注相关行业及国家政策变化。",
+  "cluster_id": "7f1b54c951c1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11839941314762227763,
+  "reason": "tier=55 ent=2['印度', '欧盟'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "049d2888c3320fdf",
@@ -502339,80 +502414,6 @@
   "pushed": false,
   "sh": 16285800522261780497,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "95ca2123b148a122",
-  "ts": "2026-12-10T12:38:04+08:00",
-  "title": "China’s defence giant Norinco debuts AI-driven autonomous platoon at Zhuhai show",
-  "title_zh": "中国国防巨头北方工业集团在珠海航展展示AI驱动的自主步兵连",
-  "body": "An unmanned autonomous military platoon designed to clear remaining resistance after the main fighting is over has made its debut at this week’s Zhuhai air show in Guangdong province, southern China. According to state-owned defence conglomerate China North Industries Group Corporation (Norinco), the hi-tech platoon’s 17 people and 116 pieces of equipment are capable of delivering “company-level combat power”. A traditional platoon consists of around 30 people, while a typical company has 120...",
-  "summary": "北方工业集团在珠海航展展示AI驱动的自主步兵连，具备公司级作战能力。",
-  "url": "https://www.scmp.com/news/china/military/article/3377520/chinas-defence-giant-norinco-debuts-ai-driven-autonomous-platoon-zhuhai-show",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aca0ec2d27ec",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 2823625783480403970,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9124b9353509d8ad",
-  "ts": "2026-12-10T12:37:11+08:00",
-  "title": "哈萨克斯坦经济部：1-11月国内生产总值同比增长4.7%，1-10月为4.5%",
-  "title_zh": "",
-  "body": "哈萨克斯坦经济部：1-11月国内生产总值同比增长4.7%，1-10月为4.5%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrnaq6460540.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dadeb137e418",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11879211969699160725,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "7e4875d1fc10be17",
-  "ts": "2026-12-10T12:35:54+08:00",
-  "title": "SK Hynix, Samsung shares jump tracking Micron rally, Broadcom earnings",
-  "title_zh": "SK海力士、三星股价跟涨美光涨势，博通发布财报",
-  "body": "",
-  "summary": "SK海力士、三星电子股价上涨，受美光技术涨势影响，博通发布财报。",
-  "url": "https://www.investing.com/news/stock-market-news/sk-hynix-samsung-shares-jump-tracking-micron-rally-broadcom-earnings-5078128",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "半导体板块可能受提振",
-  "cluster_id": "62aa983169ac",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4769595952655155588,
-  "reason": "tier=55 ent=2['samsung', 'micron'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
