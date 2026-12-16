@@ -1,5 +1,56 @@
 [
  {
+  "id": "835ea665bc688958",
+  "ts": "2026-12-17T00:02:32+08:00",
+  "title": "谷歌：推出Gemini Titanium，这是一款面向网络防御、性能处于前沿水平的网络安全模型",
+  "title_zh": "",
+  "body": "通过新的Fairwind Beacon层级，经批准的合作伙伴可获得钛金属。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekaee6835573.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "41433599da32",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 8735978499912606399,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "b2a9bc2a36aa451a",
+  "ts": "2026-12-17T00:02:24+08:00",
+  "title": "谷歌(GOOG.O)：通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium",
+  "title_zh": "谷歌(GOOG.O)：通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium",
+  "body": "谷歌(GOOG.O)：通过新的Fairwind Beacon层级，已获批合作伙伴可使用Titanium。",
+  "summary": "谷歌推出Fairwind Beacon层级，合作伙伴可使用Titanium。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8981855f9793",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7571071267022630630,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0acb08584dd45b40",
   "ts": "2026-12-17T00:00:33+08:00",
   "title": "法国国家统计与经济研究所（INSEE）预计，2026年第四季度法国经济将增长0.3%",
@@ -61,17 +112,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 99.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "可能影响俄罗斯及新兴市场货币汇率，进而影响相关投资产品表现。",
   "cluster_id": "8a1a22648b67",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14776844456257294878,
-  "reason": "tier=55 ent=2['统计局', '俄罗斯'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['统计局', '俄罗斯'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=8 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "656537d212309ca8",
@@ -619,17 +672,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响半导体及芯片行业，需关注相关ETF及个股动态。",
   "cluster_id": "c9cb9dd67057",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4976306641700821444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502344,56 +502398,6 @@
   "pushed": false,
   "sh": 4757244763292739584,
   "reason": "tier=80 ent=1['ukraine'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9b622ed3f833792b",
-  "ts": "2026-12-10T13:00:12+08:00",
-  "title": "How the plan to topple Iran’s regime fell apart",
-  "title_zh": "伊朗政权推翻计划破裂：以色列和美国在库尔德斯坦的袭击真相",
-  "body": "What really happened in Kurdistan when Israel and the US launched their assault on the Islamic Republic?",
-  "summary": "以色列和美国在库尔德斯坦对伊朗伊斯兰共和国发动袭击，推翻政权计划失败。",
-  "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e238078120cc",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 541100492220344336,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d67e4635d7aa8f69",
-  "ts": "2026-12-10T13:00:12+08:00",
-  "title": "Jensen Huang was not too big to fail. Neither is the AI trade",
-  "title_zh": "黄仁勋非不可替代，AI交易亦然；英伟达股价下跌揭示不可或缺CEO形象易破",
-  "body": "Nvidia’s share price fall shows how easy it is to pierce the image of the indispensable CEO",
-  "summary": "英伟达股价下跌，显示关键CEO形象易破。",
-  "url": "https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "英伟达股价波动可能影响相关科技股表现。",
-  "cluster_id": "7cea23ad241d",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 14204742188872403067,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
