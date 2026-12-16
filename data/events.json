@@ -1,5 +1,54 @@
 [
  {
+  "id": "7ee154d1dc183efd",
+  "ts": "2026-12-16T22:35:06+08:00",
+  "title": "鲍曼表示，不应利用利率来影响特定行业",
+  "title_zh": "",
+  "body": "鲍曼表示，不应利用利率来影响特定行业。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dfdeb4f16fef",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 888033979591049464,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "dab2c16112c49000",
+  "ts": "2026-12-16T22:35:00+08:00",
+  "title": "美国12月标普全球制造业及服务业PMI初值将于十分钟后公布",
+  "title_zh": "",
+  "body": "美国12月标普全球制造业及服务业PMI初值将于十分钟后公布。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 41.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a707bd72cb9f",
+  "sources": [
+   "金十数据",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 15666506194267748682,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "eba3d06e2c77d625",
   "ts": "2026-12-16T22:33:39+08:00",
   "title": "俄罗斯称袭击了扎波罗热地区的第聂伯罗桥",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b7df86421133",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17690290419901209282,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "d4166aad4c64b872",
@@ -3993,16 +4043,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 73.0,
+  "score": 75.0,
   "level": "L2",
   "impact": "美科技股影响A股，美元走势影响期货市场。",
   "cluster_id": "7cb8d8ee64d0",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 14055477909363043934,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -502399,60 +502450,5 @@
   "sh": 16385094325964336188,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "b1d4e5e069f33c90",
-  "ts": "2026-12-10T11:01:57+08:00",
-  "title": "《聚合物基固态电池电化学性能测试方法》公开征求意见",
-  "title_zh": "《聚合物基固态电池电化学性能测试方法》公开征求意见",
-  "body": "从工信部锂离子电池及类似产品标准工作组获悉，此前，根据《工业和信息化部办公厅关于印发2026年第二批行业标准制修订和外文版项目计划的通知》，《聚合物基固态电池电化学性能测试方法》正式下达制定计划。目前，已完成了征求意见三稿的编制工作，向各相关单位征求意见。《聚合物基固态电池电化学性能测试方法》规定了聚合物基固态电池首次充放电效率、直流内阻、存储性能和循环寿命的测试方法。适用于聚合物基固态电池，包括聚环氧乙烷、聚偏氟乙烯和聚丙烯腈等聚合物基固态电池。",
-  "summary": "工信部发布《聚合物基固态电池电化学性能测试方法》征求意见稿。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrfum6065448.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "固态电池技术发展或影响相关产业链。",
-  "cluster_id": "baad847f61e7",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 734231457176013928,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "92e6bf65a38d8da0",
-  "ts": "2026-12-10T11:01:57+08:00",
-  "title": "欧盟气候监测机构表示，11月份是全球平均气温首次达到比工业化前水平高出2摄氏度的月份",
-  "title_zh": "",
-  "body": "欧盟气候监测机构表示，11月份是全球平均气温首次达到比工业化前水平高出2摄氏度的月份。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6c1c501d1a6d",
-  "sources": [
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24",
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 12975980782432497637,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=6 burst=5"
  }
 ]
