@@ -1,5 +1,30 @@
 [
  {
+  "id": "13166c075dce5d4a",
+  "ts": "2026-12-17T01:58:54+08:00",
+  "title": "Suzuki nears Ford in global sales, straining India supply chain",
+  "title_zh": "铃木销量逼近福特，印度供应链受压",
+  "body": "",
+  "summary": "铃木全球销量接近福特，印度供应链面临压力。",
+  "url": "https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "汽车行业供应链紧张可能影响相关零部件供应商。",
+  "cluster_id": "594ef70b93f8",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 10443992301660930597,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7a6a840461df9286",
   "ts": "2026-12-17T01:58:23+08:00",
   "title": "特朗普政府推出AI就业监测平台 称目前AI更多是在改变而非取代工作岗位",
@@ -110,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0c421b80161d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12943369569521794507,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "9cf794719b394820",
@@ -134,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b4f49e632494",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16540792325675588987,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c484206b4972475a",
@@ -158,18 +185,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "地缘政治紧张可能影响能源及军工板块表现。",
   "cluster_id": "203d5e0f0e4d",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1234664972523451867,
-  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -319,6 +347,31 @@
   "pushed": false,
   "sh": 5479198593775409775,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "313e9d9ccc66fdc5",
+  "ts": "2026-12-17T01:50:06+08:00",
+  "title": "CHARTS: What is left of the 2026 mining rally in 2027",
+  "title_zh": "BMI：2027年矿业反弹余波，12种金属和矿物平均价格将下降",
+  "body": "BMI sees 12 of 15 metals and minerals averaging lower in 2027 as a stronger dollar, a hawkish Fed and China's property slump outweigh AI and energy transition demand. Most forecasts still sit above today's beaten down prices.",
+  "summary": "BMI预计2027年12种金属和矿物平均价格将下降，美元走强、美联储鹰派政策及中国房地产低迷抵消AI和能源转型需求。",
+  "url": "https://www.mining.com/charts-what-is-left-of-the-2026-mining-rally-in-2027/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "可能影响相关金属和矿物期货价格，需关注美元走势及中国房地产政策变化。",
+  "cluster_id": "585df02085bf",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 10025153965153669056,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "6b758b19e7dd2ca8",
@@ -502291,58 +502344,6 @@
   "pushed": false,
   "sh": 18081850937059977856,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "14b0ab3c4312b6f2",
-  "ts": "2026-12-10T14:41:28+08:00",
-  "title": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
-  "title_zh": "世界首个350兆瓦压缩空气储能电站“能储一号”并网发电",
-  "body": "记者从中国能建获悉，世界首个350兆瓦级压缩空气储能电站——“能储一号”山东泰安项目首次并网成功，标志着350兆瓦压缩空气储能全套技术路线成功打通，为我国长时储能工程化、规模化应用提供了工程样本。（央视新闻）",
-  "summary": "中国能建宣布，世界首个350兆瓦压缩空气储能电站“能储一号”在山东泰安成功并网。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "储能技术发展可能影响相关设备制造商和能源板块表现。",
-  "cluster_id": "e75a33cd9ab2",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9692401751562871362,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5ebde1277cd6f362",
-  "ts": "2026-12-10T14:41:25+08:00",
-  "title": "野村：美国AI监管趋严或压制存储芯片需求",
-  "title_zh": "野村：美国AI监管趋严或压制存储芯片需求",
-  "body": "金十数据12月10日讯，野村证券分析师表示，美国可能收紧人工智能监管，短期内或对存储芯片需求构成压力，但数据中心投资保持强劲以及供应短缺，预计将缓冲这一影响。由CW Chung领导的分析师团队在一份报告中写道，随着美国政府考虑加强对先进AI芯片出口的管制，全球存储芯片需求在2027年和2028年可能分别下降最多3%和7.5%。不过，分析师表示，AI数据中心需求依然强劲，预计相关资本支出将在2027年增长60%，2028年增长超过30%。他们还预计，2027年存储芯片供应短缺将进一步加剧，供需平衡可能要到2030年才能实现。野村维持对全球两大存储芯片制造商三星电子和SK海力士的买入评级。",
-  "summary": "野村证券预计美国AI监管加强或影响存储芯片需求，但数据中心投资强劲。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "存储芯片制造商股价波动可能影响相关ETF表现。",
-  "cluster_id": "eb05dd7e388b",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4663732790110642504,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
