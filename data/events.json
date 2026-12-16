@@ -1,5 +1,30 @@
 [
  {
+  "id": "c1fe45d67dccb9dc",
+  "ts": "2026-12-17T06:44:10+08:00",
+  "title": "Resy Service Is Crippled as Company Fights ‘Suspicious Activity’",
+  "title_zh": "Resy 服务因疑似活动受阻",
+  "body": "Restaurants and diners with reservations were scrambling to deal with the unexpected outage on Wednesday.",
+  "summary": "Resy 预订服务周三意外中断，餐厅和顾客应对。",
+  "url": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0d5c2a221c7b",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 12389390301977706469,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "74d88f43fac6a00b",
   "ts": "2026-12-17T06:40:25+08:00",
   "title": "时至年末，头部险企积极布局2027年工作",
@@ -47,6 +72,31 @@
   "pushed": false,
   "sh": 13848172509318376215,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "dd8142f7b577e870",
+  "ts": "2026-12-17T06:38:57+08:00",
+  "title": "US to end temporary legal status for Sudan despite humanitarian disaster",
+  "title_zh": "美国将结束对苏丹的临时保护状态",
+  "body": "Homeland Security Secretary Markwayne Mullin defends ending TPS for Sudan, citing the programme s original intent.",
+  "summary": "美国国土安全部长马克·惠林恩捍卫结束苏丹临时保护状态，称该计划符合原意。",
+  "url": "https://www.aljazeera.com/news/2026/12/16/us-to-end-temporary-legal-status-for-sudan-despite-humanitarian-disaster?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "27ecb8af76d3",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 11464835146633981495,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502167,55 +502217,5 @@
   "pushed": false,
   "sh": 3924838719571792746,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "857093c9dded09d1",
-  "ts": "2026-12-10T16:33:47+08:00",
-  "title": "How Was Asia’s First Week Trading US Stocks Overnight: Live Q&A",
-  "title_zh": "彭博市场：亚洲首周美股交易夜盘问答直播",
-  "body": "Bloomberg journalists answer your questions on how Wall Street’s extended trading hours for US stocks are reshaping Asian investor behavior, liquidity, and competition with local exchanges on December 11, 2026 at 3 p.m. HKT / 12:30 p.m. IST.",
-  "summary": "彭博记者就美国股市延长交易时间对亚洲投资者行为、流动性和与本地交易所竞争的影响进行问答。",
-  "url": "https://www.bloomberg.com/sessions/2026-12-11/live-q-amp-a-how-was-asia-s-first-week-trading-us-stocks-overnight",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fe476a258e8d",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 1140419756215593246,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e85406452c388a56",
-  "ts": "2026-12-10T16:33:33+08:00",
-  "title": "瑞士央行：由于中东局势，能源价格可能高于预期",
-  "title_zh": "",
-  "body": "这将导致通胀进一步上升，并显著抑制经济增长。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "52364404f2a3",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5195492904693322042,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
