@@ -73,6 +73,31 @@
   "engine": "primary"
  },
  {
+  "id": "f8b213df5a93f028",
+  "ts": "2026-12-17T07:14:02+08:00",
+  "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+  "title_zh": "Jim Cramer：华尔街需要一些坏消息，但不要太多",
+  "body": "\"Going forward, bad news is good news and good news is bad news,\" the \"Mad Money\" host said.",
+  "summary": "Jim Cramer表示，未来坏消息是好消息，好消息是坏消息。",
+  "url": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "市场可能对负面消息反应敏感，需关注情绪波动。",
+  "cluster_id": "f30d3a3381b0",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 1513369457827250568,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "a1e7145ef5cb2440",
   "ts": "2026-12-17T07:12:33+08:00",
   "title": "科斯塔：下一次欧盟峰会将于1月21日在布鲁塞尔举行",
@@ -85,17 +110,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "af65cdb1aef2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2605318403989971436,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=4"
+ },
+ {
+  "id": "93f7d043faba5c3b",
+  "ts": "2026-12-17T07:12:22+08:00",
+  "title": "半数主动ETF跑出超额收益 主动管理效果初见分晓",
+  "title_zh": "半数主动ETF跑出超额收益 主动管理效果初见分晓",
+  "body": "【半数主动ETF跑出超额收益 主动管理效果初见分晓】上市以来，多只主动ETF通过扩围、分散和结构微调优化组合跑出超额收益，量化等特色产品也展现出策略迭代优势。整体看，首批主动ETF运行平稳，透明、可追踪的调仓路径，初步呈现出公募基金在场内选股、组合构建与动态再平衡上的主动管理能力。",
+  "summary": "首批主动ETF运行平稳，部分实现超额收益。",
+  "url": "https://finance.eastmoney.com/a/202612173957251846.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "主动ETF表现或影响投资者对主动管理策略的兴趣。",
+  "cluster_id": "a4ffe5634683",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8362641634371200006,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "2314cf7aa593a21a",
@@ -145,6 +197,32 @@
   "pushed": false,
   "sh": 4765487376200392800,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "06fc07f14e4137bf",
+  "ts": "2026-12-17T07:11:41+08:00",
+  "title": "苹果大幅收缩Vision Pro销售，硬件研发和营销投入同步放缓",
+  "title_zh": "苹果大幅收缩Vision Pro销售，硬件研发和营销投入同步放缓",
+  "body": "【苹果大幅收缩Vision Pro销售，硬件研发和营销投入同步放缓】12月17日，据报道，苹果正大幅收缩Vision Pro头显的销售和研发工作。该产品已无法在美国99%的苹果零售门店通过官网下单后到店取货，门店库存持续减少，部分门店数月未售出一台。苹果还缩减了相关硬件研发，取消部分软件项目，并将工程师调往智能眼镜和Siri等优先级更高的业务。",
+  "summary": "苹果缩减Vision Pro销售和研发，取消部分软件项目。",
+  "url": "https://finance.eastmoney.com/a/202612173957296469.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "苹果产品销售放缓或影响供应链相关公司业绩。",
+  "cluster_id": "210e5407df93",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17737638984817196098,
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502116,80 +502194,6 @@
   "pushed": false,
   "sh": 9599109615620408980,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b2f5b38f430e21a0",
-  "ts": "2026-12-10T16:49:04+08:00",
-  "title": "运-20机长谭红梅：运-20B开放货舱彰显中国空军自信姿态",
-  "title_zh": "",
-  "body": "中新网广东珠海12月10日电 题：运-20机长谭红梅：运-20B开放货舱彰显中国空军自信姿态",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746265.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0fb944010c53",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 986359273054547993,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d4f57e313e545067",
-  "ts": "2026-12-10T16:49:01+08:00",
-  "title": "Verisk Analytics stock rating upgraded by Morgan Stanley on AI upside, valuation",
-  "title_zh": "摩根士丹利上调Verisk Analytics评级：AI潜力与估值",
-  "body": "",
-  "summary": "摩根士丹利因AI潜力和估值上调Verisk Analytics股票评级。",
-  "url": "https://www.investing.com/news/analyst-ratings/verisk-analytics-stock-rating-upgraded-by-morgan-stanley-on-ai-upside-valuation-93CH-5078446",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "可能提升Verisk Analytics相关ETF和期货交易兴趣。",
-  "cluster_id": "e875d1405731",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5478137068666634776,
-  "reason": "tier=55 ent=1['morgan stanley'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "01e17dcd0cf05a6b",
-  "ts": "2026-12-10T16:48:27+08:00",
-  "title": "祥生医疗：拟调整限制性股票回购价并回购注销7.5万股",
-  "title_zh": "祥生医疗：拟调整限制性股票回购价并回购注销7.5万股",
-  "body": "祥生医疗公告称，因2025年三次权益分派实施完毕，公司拟将2025年限制性股票激励计划回购价格由16.50元/股调整为15.27元/股。因2025年度公司层面业绩考核未达标，第一个解除限售期对应75,000股第一类限制性股票不得解除限售，公司拟按调整后价格加银行同期定期存款利息回购注销该部分股份，占当前总股本的0.0669%，拟使用自有资金约115.88万元。该事项尚需提交公司2026年第三次临时股东会审议。",
-  "summary": "祥生医疗调整限制性股票回购价，回购注销7.5万股。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "公司回购注销可能影响股价。",
-  "cluster_id": "a3b4eda2d756",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9925576056333113094,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
