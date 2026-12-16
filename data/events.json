@@ -1,5 +1,30 @@
 [
  {
+  "id": "b6f07183244208c7",
+  "ts": "2026-12-17T05:18:51+08:00",
+  "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+  "title_zh": "Kalshi交易员：比特币在触及10万美元前跌至2.5万美元概率近50%",
+  "body": "After a federal agency's early December warning to upgrade security infrastructure, traders gave 60% odds bitcoin will fall to $25,000 before hitting $100,000.",
+  "summary": "Kalshi交易员预测比特币在触及10万美元前跌至2.5万美元的概率为近50%，此前联邦机构已发出安全警告。",
+  "url": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "比特币价格波动可能影响相关投资产品表现。",
+  "cluster_id": "c43d60c01be7",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 14179595699404735530,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "60099ab382866242",
   "ts": "2026-12-17T05:17:40+08:00",
   "title": "美国纽约州总检察长就英伟达及黄仁勋丑闻展开调查",
@@ -60,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "997c89ec335f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11823866574585024550,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "2b374b2fbbd9910d",
@@ -182,17 +208,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能影响芯片行业及相关产业链公司股价。",
   "cluster_id": "0d585d132a48",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 460705763035344911,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502202,30 +502229,5 @@
   "reason": "tier=80 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "1517af9b1e19e1ff",
-  "ts": "2026-12-10T16:06:29+08:00",
-  "title": "印尼推出白皮书及数据平台，力图避免MSCI下调市场评级",
-  "title_zh": "印尼发布白皮书及数据平台，避免MSCI下调评级",
-  "body": "金十数据12月10日讯，印尼将发布一份白皮书，阐述加强最终受益所有人信息披露和资本市场执法的计划，同时推出近期上线的双语透明度门户网站等措施，以避免明晟公司（MSCI）拟对印尼市场分类实施的两阶段下调。印尼金融服务管理局副专员埃迪·马宁多·哈拉哈普周四表示，该白皮书旨在总结监管机构已经采取的措施、澄清市场相关问题，并明确下一步行动计划。他表示，该白皮书在世界银行集团、亚洲开发银行及多位分析师的参与下编制，预计很快将在网上发布，并定期更新。",
-  "summary": "印尼发布白皮书，加强信息披露，推出透明度平台，应对MSCI评级下调。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "印尼市场评级变动可能影响相关投资产品表现。",
-  "cluster_id": "582ac3f400b1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 531613896527227962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
