@@ -275,6 +275,31 @@
   "engine": "primary"
  },
  {
+  "id": "68bfc1080a68600c",
+  "ts": "2026-12-17T01:52:13+08:00",
+  "title": "Palestinian conjoined twins die in Gaza amid shortage of medical supplies",
+  "title_zh": "巴勒斯坦连体双胞胎加沙地带死亡 医疗用品短缺",
+  "body": "Doctors at al-Shifa hospital had made a plea for the immediate transfer of the twins to a facility outside Gaza.",
+  "summary": "巴勒斯坦连体双胞胎在加沙地带因医疗用品短缺去世，医院呼吁紧急转移。",
+  "url": "https://www.aljazeera.com/news/2026/12/16/palestinian-conjoined-twins-die-in-gaza-amid-shortage-of-medical-supplies?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0be755100db2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 990113424450825700,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "030d75e66ac024a1",
   "ts": "2026-12-17T01:50:45+08:00",
   "title": "以色列总理艾森科特首次与法国总统马克龙通话",
@@ -1216,18 +1241,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10bf65d5f00d",
   "sources": [
    "金十数据",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15881766816814735994,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502319,31 +502345,5 @@
   "pushed": false,
   "sh": 5871224379358533573,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "a53995feac2fc626",
-  "ts": "2026-12-10T14:41:59+08:00",
-  "title": "SpaceX(SPCX.O)：美国亚利桑那州科奇斯县已批准我们在当地建设园区的特别用途许可",
-  "title_zh": "SpaceX(SPCX.O)：美国亚利桑那州科奇斯县批准建设园区许可",
-  "body": "SpaceX(SPCX.O)：美国亚利桑那州科奇斯县已批准我们在当地建设园区的特别用途许可。",
-  "summary": "SpaceX获亚利桑那州科奇斯县建设园区特别许可。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "58d9e00f89d6",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 18081850937059977856,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
