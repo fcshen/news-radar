@@ -12,17 +12,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "中国国际合作政策可能影响相关行业表现",
   "cluster_id": "25f181f3d2fc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17449316164381787099,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "d883fd6a52d5d6ca",
+  "ts": "2026-12-17T01:33:43+08:00",
+  "title": "据Punchbowl：美国众议院少数党领袖杰弗瑞斯提议不对数据中心提供税收优惠",
+  "title_zh": "",
+  "body": "据Punchbowl：美国众议院少数党领袖杰弗瑞斯提议不对数据中心提供税收优惠。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a328a74879df",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13578086311720828212,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "8379137730231f1f",
@@ -62,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "a52f2654c27e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16874694657698460538,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f9f407817fdc0563",
@@ -86,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b4ec2ed604dd",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16297159874127650128,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "b92cefcfba59778a",
@@ -199,6 +226,31 @@
   "engine": "primary"
  },
  {
+  "id": "4678e38fad589c06",
+  "ts": "2026-12-17T01:26:50+08:00",
+  "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+  "title_zh": "伊朗扩大对中东商船攻击，但油流保持强劲",
+  "body": "Iran launched a broad attack on merchant shipping in the Middle East, though oil flows from the region remain robust despite increased targeting of vital ship-to-ship transfers.",
+  "summary": "伊朗对中东商船发动广泛攻击，尽管区域油流保持强劲。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "中东地缘政治紧张，可能影响能源市场。",
+  "cluster_id": "236e19d6d240",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2827035460982335488,
+  "reason": "tier=80 ent=1['iran'] pred=3 conv=0 combo=36 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ccde766d503ecbf8",
   "ts": "2026-12-17T01:26:09+08:00",
   "title": "即将上任的参议院情报委员会主席沃纳表示，他计划调查与库什纳、威特科夫等非政府雇员相关的反情报威胁",
@@ -237,17 +289,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10bf65d5f00d",
   "sources": [
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15881766816814735994,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502296,56 +502349,6 @@
   "pushed": false,
   "sh": 17349967699122200625,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d9fe63fa57891e28",
-  "ts": "2026-12-10T14:28:00+08:00",
-  "title": "Bangladesh’s BNP is fighting the old regime with a self-inflicted handicap",
-  "title_zh": "孟加拉国BNP与旧政权对抗，自设障碍",
-  "body": "By resisting voter-approved reforms, the BNP is undermining the gains of the July revolution.",
-  "summary": "孟加拉国BNP拒绝选民支持的改革，损害七月革命成果。",
-  "url": "https://www.aljazeera.com/opinions/2026/12/10/bangladeshs-bnp-is-fighting-the-old-regime-with-a-self-inflicted-handicap?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1dfcfefe0567",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1479170663952979154,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0f91e4b9b479ed9e",
-  "ts": "2026-12-10T14:27:34+08:00",
-  "title": "Cerebras预告扩大与亚马逊云科技合作",
-  "title_zh": "Cerebras预告扩大与亚马逊云科技合作",
-  "body": "AI 芯片设计企业Cerebras全球合作业务执行副总裁艾伦・查布拉表示，公司将扩大和亚马逊云科技（AWS）的商业合作；亚马逊云面向云客户出租搭载 Cerebras 芯片的服务器。两家企业今年 3 月曾官宣，共同开发面向 AI 应用开发者的全新云服务，同时搭载 Cerebras 芯片与亚马逊自研 AI 芯片，该服务至今尚未上线。查布拉称：“依托 Cerebras 芯片的超高速推理服务，明年将向全部亚马逊云客户开放，包括各类企业、头部模型厂商以及其他机构。” 他没有透露扩容后的具体产品细节。Cerebras 发言人表示，双方计划在明年一季度对外公布这项扩容合作。",
-  "summary": "Cerebras将与亚马逊云科技扩大合作，提供搭载其芯片的服务器。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrskn6402350.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "AI芯片需求或增，关注相关产业链公司动态。",
-  "cluster_id": "2523c502bc1b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3789715020500222485,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
