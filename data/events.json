@@ -1,5 +1,30 @@
 [
  {
+  "id": "802b58cd8231ba89",
+  "ts": "2026-12-18T04:43:00+08:00",
+  "title": "How Friday’s record $9 trillion ‘triple witching’ could clear a path for a monster year-end rally",
+  "title_zh": "MarketWatch：周五9万亿美元“三重巫师”可能为年底大反弹铺路",
+  "body": "Options dealers are primed to help push stocks higher.",
+  "summary": "周五的9万亿美元“三重巫师”期权交易可能推动股市上涨。",
+  "url": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能引发市场短期波动，需关注期权交易动态。",
+  "cluster_id": "07b91d7815d1",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 6108504027265308837,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e5276b8fdb4c26d1",
   "ts": "2026-12-18T04:40:48+08:00",
   "title": "英国海事贸易行动办公室（UKMTO）：涉事船只仍在燃烧，4名船员下落不明",
@@ -291,10 +316,11 @@
   "sources": [
    "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 10958957981447353264,
   "reason": "tier=55 ent=2['央行', '英国央行'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "b729e96d69de5b6c",
@@ -660,16 +686,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "美联储政策预期可能受影响",
   "cluster_id": "1230421a3d74",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17449376536462377312,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502276,34 +502303,6 @@
   "pushed": false,
   "sh": 8659147706522528706,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d02fe91a185c4de4",
-  "ts": "2026-12-11T15:18:52+08:00",
-  "title": "欧洲多国政要相继来华，外交部：愿同欧方促进世界和平稳定与繁荣",
-  "title_zh": "欧洲多国政要相继来华，外交部：愿同欧方促进世界和平稳定与繁荣",
-  "body": "12月11日，外交部发言人毛宁主持例行记者会。澎湃新闻（www.thepaper.cn）记者提问，我们注意到，近段时间，瑞士、荷兰、卢森堡、波兰、德国、法国等欧洲多国政要相继来华，中欧高层交往热度明显上升。中方对此有何评论？如何评价当前中欧关系发展态势？毛宁表示，中国对欧政策保持稳定性，始终高度重视发展中欧关系，将欧洲视为伙伴。中欧关系的主流是合作，双方在经贸、科技、绿色等领域拥有共同利益，在维护多边主义，捍卫自由贸易等方面存在广泛共识。“中方愿同欧方加强沟通，增进互信、拓展合作、妥处分歧，保持中欧关系健康稳定发展，促进世界的和平稳定与繁荣。”毛宁说。",
-  "summary": "瑞士、荷兰等欧洲多国政要近期访华，外交部表示中欧关系主流为合作，愿加强沟通。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6271103.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "中欧经贸合作或受提振",
-  "cluster_id": "3bfd908308c5",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 4199792516895933948,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  }
 ]
