@@ -1,5 +1,80 @@
 [
  {
+  "id": "232efc3a65140f47",
+  "ts": "2026-12-18T05:30:35+08:00",
+  "title": "美国至12月11日当周外国央行持有美国国债 287.67亿美元，前值-56.47亿美元",
+  "title_zh": "",
+  "body": "美国至12月11日当周外国央行持有美国国债 287.67亿美元，前值-56.47亿美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "38ad1c04d11d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9674458664454514687,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "8b98e6e6f7efcb54",
+  "ts": "2026-12-18T05:30:27+08:00",
+  "title": "以媒：以色列与德国签署价值约50亿美元防务交易",
+  "title_zh": "以媒：以色列与德国签署价值约50亿美元防务交易",
+  "body": "据以色列媒体报道，以色列国防部17日发表声明说，以色列与德国签署了一项总价约50亿美元的防务交易，以方将向德国提供精确制导导弹。以方称，这是以色列“史上规模最大的国防出口交易之一”。报道说，此次防务交易包括两部分，分别是一项价值约9.55亿美元的政府间协议，和一项价值约40亿美元的商业合同。报道还说，根据双方签署的协议，以色列将向德国提供精确制导地对地导弹和训练弹，并在德国本土合作建立一条导弹生产线。（新华社）",
+  "summary": "以色列与德国签署约50亿美元防务交易，包括导弹供应和生产线合作。",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyw6181770.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "国际防务合作影响相关军工企业",
+  "cluster_id": "f2f1593752cc",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13997966822908109586,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d591ce04165abe22",
+  "ts": "2026-12-18T05:30:09+08:00",
+  "title": "Is Asia heading for an AI-induced financial crisis in 2027?",
+  "title_zh": "亚洲2027年面临AI引发金融危机风险？美银等机构警告",
+  "body": "As 2026 draws to a close, Wall Street banks are churning out their year-ahead outlooks for major economies and industries. It goes without saying that one of the biggest risks next year is an artificial intelligence-induced financial crash. Bank of America says the AI boom is a “double-edged sword … While it remains an important support for global growth, a confidence shock to the AI business plan that triggers a sizeable correction in the US stock market could easily drag the US and global...",
+  "summary": "美银等机构预测2027年AI可能引发金融危机，需关注AI行业信心冲击。",
+  "url": "https://www.scmp.com/opinion/asia-opinion/article/3378429/asia-heading-ai-induced-financial-crisis-2027",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "需关注AI行业动态，警惕相关股票和ETF波动。",
+  "cluster_id": "5185b231d9da",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 15543718427730511992,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e5c6c79732f6cf93",
   "ts": "2026-12-18T05:28:00+08:00",
   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
@@ -440,17 +515,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "",
   "cluster_id": "7ce865392e82",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6490366850271068672,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "bdc3160194d3af85",
@@ -552,6 +628,31 @@
   "pushed": false,
   "sh": 16646401139512472410,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
+ },
+ {
+  "id": "f049f94740a45c0c",
+  "ts": "2026-12-18T05:14:42+08:00",
+  "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+  "title_zh": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
+  "body": "Some states are still working to restore full service for unemployment benefits. Here's where payments may be affected.",
+  "summary": "部分州失业救济服务受网络攻击影响，恢复中。",
+  "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "de5573e7b260",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4995934920803339307,
+  "reason": "tier=80 ent=0[] pred=3 conv=0 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "68babbc9fc4d85d8",
@@ -502176,107 +502277,6 @@
   "pushed": false,
   "sh": 6303676491303367063,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d4ec0c5dfd084343",
-  "ts": "2026-12-11T15:37:51+08:00",
-  "title": "世纪恒通：目前暂未直接开展旅游或“票根经济”相关业务",
-  "title_zh": "",
-  "body": "有投资者在互动平台向世纪恒通提问，入冬以来，贵州依托温泉、观鸟、阳光康养等特色资源，持续放大“票根经济”效应，各地跨区域联动、消费补贴政策密集落地。一张小小的票根，正在串联起景区、温泉、住宿等多元消费场景，构建起层次丰富的冬游优惠矩阵。请问公司有哪些布局？世纪恒通回复称，公司目前暂未直接开展旅游或“票根经济”相关业务。关于公司业务的具体情况，请以官方披露信息为准。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3337812.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9d50ade1e9a3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 923161419976914187,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "c5a9db06572fadc1",
-  "ts": "2026-12-11T15:37:48+08:00",
-  "title": "上海：推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金",
-  "title_zh": "上海：推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金",
-  "body": "中共上海市委、上海市人民政府印发《上海国际金融中心建设“十五五”规划》。其中指出，持续推动货币、外汇等市场发展。丰富银行间本币市场交易品种。稳步增加外汇交易市场主体，优化交易机制，支持丰富挂牌币种，便利企业开展资金汇兑、管理汇率风险。推进保险资金投资黄金业务试点扩围，吸引资管资金等中长期资金投资黄金。推动完善票据市场制度规则，优化票据市场基础设施服务，规范供应链金融业务。",
-  "summary": "上海规划推动保险资金投资黄金业务试点扩围，吸引中长期资金投资。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3337788.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能增加黄金市场资金流入，影响相关ETF和期货价格。",
-  "cluster_id": "6f777135b962",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11850527606321996230,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c40ea35710ddb5cf",
-  "ts": "2026-12-11T15:37:28+08:00",
-  "title": "沪铝期货下跌2.5%，至每吨19,225元人民币，本周累计下跌8.3%，创2021年10月以来最大单周跌幅",
-  "title_zh": "沪铝期货下跌2.5%，至每吨19,225元人民币，本周累计下跌8.3%，创2021年10月以来最大单周跌幅",
-  "body": "沪铝期货下跌2.5%，至每吨19,225元人民币，本周累计下跌8.3%，创2021年10月以来最大单周跌幅。",
-  "summary": "沪铝期货本周累计下跌8.3%，创2021年10月来最大单周跌幅。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrk5905836.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "沪铝价格下跌可能影响相关产业链公司股价及期货合约表现。",
-  "cluster_id": "a9d3b92fcf67",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13856307962336518760,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4eb30d2f085b590b",
-  "ts": "2026-12-11T15:37:27+08:00",
-  "title": "上海：支持上海清算所发展大宗商品集中清算服务，拓展大宗商品“清算通”覆盖范围及功能",
-  "title_zh": "上海：支持上海清算所发展大宗商品集中清算服务，拓展大宗商品“清算通”覆盖范围及功能",
-  "body": "中共上海市委、上海市人民政府印发《上海国际金融中心建设“十五五”规划》。其中指出，稳步发展期货和衍生品市场。支持上海期货交易所加快建成世界一流交易所。推动银行间人民币衍生品市场发展，持续提升利率衍生品中央对手清算服务能级。促进期现货市场、场内场外协同发展。便利实体企业参与期货和衍生品市场套期保值交易，支持更多经营主体和金融机构运用期货和衍生品工具管理风险。支持上海清算所发展大宗商品集中清算服务，拓展大宗商品“清算通”覆盖范围及功能。",
-  "summary": "上海发布《上海国际金融中心建设“十五五”规划》，支持上海清算所拓展大宗商品清算服务。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3337367.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能促进大宗商品期货市场发展，影响相关期货品种交易。",
-  "cluster_id": "9cb1e15dc788",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4620142160339652934,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
