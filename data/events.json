@@ -1,5 +1,30 @@
 [
  {
+  "id": "ae78e67b27489aa0",
+  "ts": "2026-12-18T04:51:48+08:00",
+  "title": "特朗普力挺卢特尼克听证会表现：应对得当，无需总统赦免",
+  "title_zh": "特朗普力挺卢特尼克听证会表现：应对得当，无需总统赦免",
+  "body": "金十数据12月18日讯，据外媒报道，特朗普当地时间周四力挺商务部长卢特尼克在参议院委员会听证会上的强硬表现，称卢特尼克“为自己辩护得非常好”。特朗普出席美国商业论坛时表示，他听取了卢特尼克在参议院银行委员会作证的部分内容，并对其表现给予肯定。不过，特朗普随后迅速将话题转向美国芯片制造业的发展。他谈到芯片产业时表示：“我正在把芯片产业重新带回美国。”当被问及，面对预计明年将加强的民主党监督调查，特朗普是否会赦免卢特尼克时，特朗普没有直接回答，而是表示，他认为卢特尼克应该不需要总统赦免。特朗普说：“据我所知，他今天表现得非常好。而且，你知道，他对自己的业务很了解。我听说他表现得很得体，对相关问题也非常了解。他没有频繁地说‘我不记得了’之类的话……他恰当地回答了问题。”",
+  "summary": "特朗普称赞商务部长卢特尼克在听证会上表现良好，认为其无需总统赦免。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响美国商务政策，需关注相关行业动态。",
+  "cluster_id": "1a646ed9e5cb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8182889841083701340,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "717bb5c2c4612cef",
   "ts": "2026-12-18T04:48:43+08:00",
   "title": "美国参议员调查SpaceX在宽带项目中是否获得“优待”",
@@ -421,6 +446,32 @@
   "engine": "primary"
  },
  {
+  "id": "74705331503eca23",
+  "ts": "2026-12-18T04:31:30+08:00",
+  "title": "周四（12月17日）纽约尾盘，欧元兑美元涨0.57%，刷新日高至1.0731，整体持续上扬，欧洲央行宣布年内第三次加息、",
+  "title_zh": "周四（12月17日）纽约尾盘，欧元兑美元涨0.57%，刷新日高至1.0731，欧洲央行宣布年内第三次加息",
+  "body": "行长拉加德举行任期内最后一次新闻发布会之际曾一度回吐涨幅。 英镑兑美元涨0.33%，报1.2799，英国央行宣布按兵不动时从1.2780上方跳水、20:01刷新日低至1.2715。 美元兑瑞郎跌0.74%，报0.8668。 商品货币对中，澳元兑美元涨1%，纽元兑美元涨0.59%，美元兑加元跌0.3%。 瑞典克朗兑美元涨1.09%，挪威克朗兑美元涨1.38%，丹麦克朗兑美元张0.61%。 波兰兹罗提兑美元涨1%，美元兑匈牙利福林跌0.84%。 南非兰特兑美元涨0.36%，墨西哥比索兑美元涨0.35%，巴西雷亚尔兑美元涨1.68%，美元兑哥伦比亚比索跌0.1%。",
+  "summary": "欧元兑美元上涨，欧洲央行加息，英镑兑美元下跌，美元兑部分货币贬值。",
+  "url": "https://wallstreetcn.com/livenews/3217105",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "可能影响全球货币市场，需关注汇率变动对相关资产的影响。",
+  "cluster_id": "e931116f4fcb",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 5984094400384332696,
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "b7c8a0ca792bb517",
   "ts": "2026-12-18T04:31:02+08:00",
   "title": "沙特能源公司签署协议，开发Humain人工智能数据中心",
@@ -661,16 +712,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.0,
+  "score": 25.7,
   "level": "L0",
   "impact": "",
   "cluster_id": "ec201ad8a6fa",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7044137081154126871,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "c05aeee643b4dc28",
@@ -502239,57 +502291,6 @@
   "pushed": false,
   "sh": 433589194707733327,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "32af5c08f1332a18",
-  "ts": "2026-12-11T15:22:59+08:00",
-  "title": "选谁当总统？逾四成法国人打算问AI",
-  "title_zh": "选谁当总统？逾四成法国人打算问AI",
-  "body": "法国一项调查显示，在明年法国总统选举中，逾四成受访者打算借助人工智能（AI）决定把选票投给哪一名候选人。在年轻人中，这一比例更高。据法国商业调频电视台10日报道，法国新大陆智库发布的这份调查报告显示，在法国今年3月的全国市镇选举中，11%的选民借助AI获取选举相关信息，而目前有30%的选民正在或打算使用AI获取明年总统选举相关信息。（新华社）",
-  "summary": "法国调查：逾四成受访者计划使用AI决定总统选举投票。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2a52d3b1dfd4",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17559681837182420098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1632f319f14694b0",
-  "ts": "2026-12-11T15:21:09+08:00",
-  "title": "Piper Sandler cuts Birkenstock stock rating to Neutral on weak holiday start",
-  "title_zh": "Piper Sandler下调Birkenstock评级至中性，因假日开局疲软",
-  "body": "",
-  "summary": "Piper Sandler将Birkenstock评级从买入下调至中性，因假日销售开局不佳。",
-  "url": "https://www.investing.com/news/analyst-ratings/piper-sandler-cuts-birkenstock-stock-rating-to-neutral-on-weak-holiday-start-93CH-5081198",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关消费类ETF和个股表现",
-  "cluster_id": "7c72ea5937e9",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5298485115291569328,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
