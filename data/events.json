@@ -1,5 +1,54 @@
 [
  {
+  "id": "e95461767247c489",
+  "ts": "2026-12-17T23:20:02+08:00",
+  "title": "提醒：北京时间23:30，美国能源信息署（EIA）将发布天然气库存周报",
+  "title_zh": "",
+  "body": "提醒：北京时间23:30，美国能源信息署（EIA）将发布天然气库存周报。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3217000",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6efdc6717527",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1463415338130000560,
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "56d08de9b3642236",
+  "ts": "2026-12-17T23:19:12+08:00",
+  "title": "美国南方司令部表示，联合跨机构特遣部队支持美国海岸警卫队在东太平洋开展拦截行动，查获5650公斤可卡因",
+  "title_zh": "美国南方司令部：联合特遣部队支持海岸警卫队查获5650公斤可卡因",
+  "body": "美国南方司令部表示，联合跨机构特遣部队支持美国海岸警卫队在东太平洋开展拦截行动，查获5650公斤可卡因。",
+  "summary": "美国南方司令部表示，联合跨机构特遣部队支持美国海岸警卫队在东太平洋查获5650公斤可卡因。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfcw6891816.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9bb5283364f9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 745503636539564466,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "072a317f7e12145c",
   "ts": "2026-12-17T23:18:14+08:00",
   "title": "加拿大监管机构表示，鉴于当前形势，稳定缓冲机制仍然适用",
@@ -1620,16 +1669,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 47.8,
+  "score": 49.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "298dd27183d1",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4061235285730308451,
-  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "7cfa7b6d8b854a3a",
@@ -502398,56 +502448,6 @@
   "pushed": false,
   "sh": 3789147214896213940,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8a39fa1a1e84dc33",
-  "ts": "2026-12-11T11:01:11+08:00",
-  "title": "Thoma Bravo funds sell $636 million in SailPoint stock",
-  "title_zh": "Thoma Bravo 售出 6.36 亿美元 SailPoint 股票",
-  "body": "",
-  "summary": "Thoma Bravo 售出 6.36 亿美元 SailPoint 股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/thoma-bravo-funds-sell-636-million-in-sailpoint-stock-93CH-5080937",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f8acded1c923",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10848332069473216065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "795295da1379efca",
-  "ts": "2026-12-11T11:00:44+08:00",
-  "title": "Cingulate director Peter J. Werth sells $255,328 in common stock",
-  "title_zh": "Cingulate董事Peter J. Werth出售25.53万美元普通股",
-  "body": "",
-  "summary": "Cingulate董事Peter J. Werth出售25.53万美元普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/cingulate-director-peter-j-werth-sells-255328-in-common-stock-93CH-5080934",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f2d40c52c30d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13407700140349617206,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
