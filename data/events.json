@@ -1,5 +1,80 @@
 [
  {
+  "id": "ba33774485bc9dec",
+  "ts": "2026-12-18T03:30:09+08:00",
+  "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军对首都萨那以及塔伊兹、拉赫、马尔布、萨达、白银、霍代达、焦夫和伊姆兰等省份",
+  "title_zh": "也门胡塞武装：沙特空军24小时内对多省份进行144次空袭",
+  "body": "进行了144次空袭和导弹攻击。自从对我国家的升级冲突开始以来，沙特-美国联军的空袭和导弹攻击总数已达到8168次。",
+  "summary": "沙特空军在过去24小时内对也门多省份进行144次空袭和导弹攻击。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 63.2,
+  "level": "L1",
+  "impact": "中东地区局势紧张可能影响能源供应，需关注相关能源类ETF表现。",
+  "cluster_id": "19a5f319d4eb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1261885804964492235,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "022c721e8e905d5c",
+  "ts": "2026-12-18T03:28:10+08:00",
+  "title": "理查德·韦布五世（Richard Webb V）的家属正在起诉xAI，指控其聊天机器人Grok向他提供了赌博建议，导致其",
+  "title_zh": "理查德·韦布五世家属起诉xAI，指控Grok聊天机器人提供赌博建议",
+  "body": "遭遇财务崩溃并最终死亡。诉讼声称，xAI在设计Grok时，让其涉足危险且易上瘾的话题，却没有提供保护用户的基本安全机制。家属对xAI提出的指控包括过失、欺骗性贸易行为和产品质量责任，此案似乎是针对Grok的首起非正常死亡诉讼。",
+  "summary": "xAI聊天机器人Grok提供赌博建议，导致理查德·韦布五世死亡，家属起诉。",
+  "url": "https://wallstreetcn.com/livenews/3217086",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a81dcfec7385",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 16871478165523028043,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9544648b1f3a75dc",
+  "ts": "2026-12-18T03:25:30+08:00",
+  "title": "阿拉格齐：美伊双方有信息往来 但无严肃谈判",
+  "title_zh": "阿拉格齐：美伊双方有信息往来 但无严肃谈判",
+  "body": "金十数据12月18日讯，据伊朗媒体Fars News报道，伊朗外长阿拉格齐表示，美国在霍尔木兹海峡的战争中失去了优势，其威严已被打破。阿拉格齐重申，在七项条件实现之前，谈判领域不会有任何进展，封锁和制裁必须解除。美伊双方有信息往来，但目前与美国没有严肃的谈判进程。对美战争没有军事或经济解决方案。",
+  "summary": "伊朗外长阿拉格齐称美伊有信息往来，无严肃谈判，强调七项条件。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "地缘政治紧张，可能影响能源市场。",
+  "cluster_id": "ab423f0c8ae0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11584748372121754656,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5705714b81be190d",
   "ts": "2026-12-18T03:22:45+08:00",
   "title": "美国国务院发言人谈及网络系统：部门正主动加强安全防护",
@@ -388,17 +463,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 74.2,
+  "score": 76.2,
   "level": "L2",
   "impact": "可能影响新兴市场货币表现，需关注相关投资风险。",
   "cluster_id": "66bea8b19047",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5132745800391802629,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=8 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=8 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "e0f47822f2c3df4d",
@@ -6890,16 +6967,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 52.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "2e4f427fa347",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5691121837904220973,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "cacc9338de0eb947",
@@ -502230,83 +502309,6 @@
   "pushed": false,
   "sh": 5143362431922789996,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "803a5866b4777502",
-  "ts": "2026-12-11T14:44:50+08:00",
-  "title": "国家主席习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本，已由",
-  "title_zh": "",
-  "body": "人民出版社出版，即日起在全国新华书店发行。（央视新闻）",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "045c64b9d7b1",
-  "sources": [
-   "新浪财经7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 3065611162888030675,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "604f301a6d211213",
-  "ts": "2026-12-11T14:44:18+08:00",
-  "title": "利通电子回应董事长被美国DOJ起诉",
-  "title_zh": "利通电子回应董事长被美国DOJ起诉",
-  "body": "12月11日消息，针对市场流传的公司董事长邵树伟被美国DOJ司法起诉一事，利通电子在公司2026年第三季度业绩说明会上表示，有关邵树伟被国外政府机构（非公司经营业务所在国）指控的报导。要澄清的是公司与公司海外子公司始终坚持合法经营，严格遵守我国及子公司所在国法律、法规开展经营活动。目前公司经营正常，包括董事长在内的全体董事、高管都正常履职。后续公司与邵树伟会持续关注报导事项的进展，及时履行信披义务。邵树伟个人不排除通过法律手段坚决维护自身合法权益。",
-  "summary": "利通电子澄清董事长邵树伟被美国DOJ起诉报道，称公司合法经营，经营正常。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3409128.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能影响公司声誉及高管稳定性",
-  "cluster_id": "038e679cba94",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1865811352085450892,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1c4ca3314555b932",
-  "ts": "2026-12-11T14:44:05+08:00",
-  "title": "利通电子：公司与海外子公司始终坚持合法经营 包括董事长在内全体董事、高管正常履职",
-  "title_zh": "利通电子：公司与海外子公司始终坚持合法经营 包括董事长在内全体董事、高管正常履职",
-  "body": "【利通电子：公司与海外子公司始终坚持合法经营 包括董事长在内全体董事、高管正常履职】12月11日消息，针对市场流传的公司董事长邵树伟被美国DOJ司法起诉一事，利通电子在公司2026年第三季度业绩说明会上表示，有关邵树伟被国外政府机构（非公司经营业务所在国）指控的报道。要澄清的是公司与公司海外子公司始终坚持合法经营，严格遵守我国及子公司所在国法律、法规开展经营活动。目前公司经营正常，包括董事长在内的全体董事、高管都正常履职。",
-  "summary": "利通电子澄清董事长被起诉报道，称公司及海外子公司合法经营，经营正常。",
-  "url": "https://finance.eastmoney.com/a/202612113953394985.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响公司声誉及股价波动",
-  "cluster_id": "8a8dc6369d87",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9286914463189257484,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
