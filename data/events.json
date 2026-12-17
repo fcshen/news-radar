@@ -48,6 +48,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "70f2114b6aa2892d",
+  "ts": "2026-12-18T00:47:18+08:00",
+  "title": "美股三大股指涨幅扩大",
+  "title_zh": "美股三大股指涨幅扩大",
+  "body": "【美股三大股指涨幅扩大】美股盘中，三大股指涨幅扩大。 道指涨904.82点，涨幅1.89%，报48821.24点；纳指涨848.71点，涨幅3.62%，报24297.21点；标普500指数涨190.65点，涨幅2.73%，报7164.73点。",
+  "summary": "道指涨904.82点，纳指涨848.71点，标普500指数涨190.65点。",
+  "url": "https://stock.eastmoney.com/a/202612183958303443.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "外围股市上涨，或提振市场信心。",
+  "cluster_id": "60c88575e405",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4208088244390769624,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "623b03af2a835378",
   "ts": "2026-12-18T00:46:19+08:00",
   "title": "米其林：11月全球汽车原配轮胎市场下降5%",
@@ -243,6 +268,31 @@
   "pushed": false,
   "sh": 9845456050222012865,
   "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "06a4593d912bdbc2",
+  "ts": "2026-12-18T00:41:57+08:00",
+  "title": "欧洲主要股指集体收涨 德国DAX30指数涨1.53%",
+  "title_zh": "欧洲主要股指集体收涨 德国DAX30指数涨1.53% 东方财富7×24",
+  "body": "【欧洲主要股指集体收涨 德国DAX30指数涨1.53%】欧洲主要股指集体收涨，德国DAX30指数涨1.53%，英国富时100指数涨0.96%，法国CAC40指数涨0.77%，欧洲斯托克50指数涨1.71%。",
+  "summary": "欧洲主要股指集体上涨，德国DAX30指数涨幅最大。",
+  "url": "https://stock.eastmoney.com/a/202612183958303611.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "外围股市上涨可能提振市场情绪。",
+  "cluster_id": "871eac26128a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9821518539833094640,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -5941,17 +5991,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1466a22efc42",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12144465250185249339,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "328ec2272f79f2b0",
@@ -502334,58 +502385,5 @@
   "sh": 2893970292998022686,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "a34983483a7bdde8",
-  "ts": "2026-12-11T12:46:44+08:00",
-  "title": "知情人士透露，由于锂价持续低迷，锂生产商雅保公司（Albemarle Corp.）正考虑出售其在中国的锂精炼厂",
-  "title_zh": "知情人士透露，雅保公司考虑出售中国锂精炼厂",
-  "body": "知情人士透露，由于锂价持续低迷，锂生产商雅保公司（Albemarle Corp.）正考虑出售其在中国的锂精炼厂。",
-  "summary": "雅保公司因锂价低迷考虑出售中国锂精炼厂。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3329309.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "锂行业动态可能影响相关A股、ETF、期货表现。",
-  "cluster_id": "786c69099563",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9265996556248643598,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "eb84613a901d22be",
-  "ts": "2026-12-11T12:46:29+08:00",
-  "title": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
-  "title_zh": "内塔尼亚胡可能面临10月7日事件调查",
-  "body": "By Alexander CornwellTEL AVIV, Dec 11 (Reuters) - Newly ousted from power in Israel, Benjamin Netanyahu could face a reckoning over the security failures leading to the October 7, 2023 Hamas attack as his successor moves to establish a state commission of inquiry that the former prime minister had sought to avoid. Netanyahu, the country's longest-serving premier, was forced from office on Thursday after a coalition led by ex-military chief Gadi Eisenkot won a confidence vote in parliament to form a government.",
-  "summary": "以色列前总理内塔尼亚胡可能因10月7日哈马斯袭击的安全失误面临调查。",
-  "url": "https://www.al-monitor.com/originals/2026/12/netanyahu-may-face-october-7-reckoning-eisenkot-lines-state-probe",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 71.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "8bd3fadc3063",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": true,
-  "sh": 11405543790806620257,
-  "reason": "tier=80 ent=1['netanyahu'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
