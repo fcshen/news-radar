@@ -1,5 +1,54 @@
 [
  {
+  "id": "be779e2da3b4b5da",
+  "ts": "2026-12-18T05:25:35+08:00",
+  "title": "美光科技：短期内受到影响的是NAND闪存 而非DRAM",
+  "title_zh": "",
+  "body": "美光科技：短期内受到影响的是NAND闪存 而非DRAM。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c14c507be7ea",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9968186172190526260,
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a44fdb1d9b11e9b5",
+  "ts": "2026-12-18T05:24:34+08:00",
+  "title": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%",
+  "title_zh": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%",
+  "body": "，新兴市场ETF涨3.01%，罗素2000指数ETF涨2.47%，道指ETF、巴克莱美国可转债ETF涨2.25%，大豆基金涨1.85%，黄金ETF涨1.22%，美国房地产ETF、农产品基金至少涨1.05%，欧元做多、日元做多至多涨0.55%。 做多美元指数收跌0.52%，美国国债20+年ETF跌1.3%，恐慌指数做多跌9.35%。",
+  "summary": "多只美国ETF及基金上涨，美元指数收跌。",
+  "url": "https://wallstreetcn.com/livenews/3217121",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "美债及恐慌指数下跌可能影响避险情绪。",
+  "cluster_id": "652b06744aca",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17892615481707225627,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=4 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ef909d270da798b5",
   "ts": "2026-12-18T05:21:38+08:00",
   "title": "两名消息人士透露，美国移民和海关执法局（ICE）计划在1月民主党人就职前大幅加强在得克萨斯州的执法力度",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "086ba0b80fa3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7272529762867210813,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -87,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "中东地区地缘政治紧张，或影响能源市场。",
   "cluster_id": "16b4f97e0544",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2601058218880616684,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -288,16 +339,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "7ce865392e82",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6490366850271068672,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "c8d9e916a99ff628",
@@ -312,16 +364,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.6,
+  "score": 39.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "d635926eff2f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15798671551819543170,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=2 burst=1"
  },
  {
   "id": "c9098a890e79de2d",
@@ -638,17 +691,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 77.2,
+  "score": 79.2,
   "level": "L2",
   "impact": "美光科技业务受政策及市场影响，可能影响相关产业链。",
   "cluster_id": "26e3867c3e47",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 1022226460447012215,
-  "reason": "tier=55 ent=1['美光'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['美光'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -1792,16 +1846,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4b4a28e2313b",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17308879320631088205,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502228,54 +502283,5 @@
   "sh": 14417644905729695581,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "185a88a55a2e69a7",
-  "ts": "2026-12-11T15:36:41+08:00",
-  "title": "投行道明考恩将Strategy目标价从260美元下调至180美元",
-  "title_zh": "投行道明考恩将Strategy目标价从260美元下调至180美元",
-  "body": "【投行道明考恩将Strategy目标价从260美元下调至180美元】投行道明考恩(TD Cowen)将Strategy目标价从260美元下调至180美元。",
-  "summary": "道明考恩下调Strategy目标价至180美元。",
-  "url": "https://finance.eastmoney.com/a/202612113953442071.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响相关ETF和期货价格预期。",
-  "cluster_id": "b61caf6c432c",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4640967614175139476,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "945c0f705ab95a1b",
-  "ts": "2026-12-11T15:36:36+08:00",
-  "title": "湖南钢铁集团：四家重点控排企业全面完成全国碳市场履约",
-  "title_zh": "",
-  "body": "据湖南钢铁集团消息，近日，随着阳春新钢铁有限责任公司顺利完成碳排放配额清缴，湖南钢铁集团旗下的湘钢、涟钢、衡钢及阳春新钢铁四家全国碳市场重点控排企业，已全部取得全国碳排放权注册登记机构颁发的《履约完成证明》。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3336408.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3916353196a6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1272431306640229732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
