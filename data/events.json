@@ -1,5 +1,54 @@
 [
  {
+  "id": "1e039e172687639a",
+  "ts": "2026-12-17T23:37:37+08:00",
+  "title": "美国参议院银行委员会传唤美国商务部负责工业与安全事务的副部长凯斯勒和英伟达高管琼斯作证",
+  "title_zh": "",
+  "body": "美国参议院银行委员会传唤美国商务部负责工业与安全事务的副部长凯斯勒和英伟达高管琼斯作证。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "17889b8ce3e1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3213325709559863179,
+  "reason": "tier=55 ent=3['英伟达', '商务部'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "56a926dad4bfae88",
+  "ts": "2026-12-17T23:37:12+08:00",
+  "title": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
+  "title_zh": "德国明年发债规模拟创纪录 为扩大国防和基建支出筹资",
+  "body": "德国计划2027年发行5,960亿欧元（6,370亿美元）联邦政府债券，将发债规模推升至历史新高，为增加国防和基础设施支出筹措资金。这一规模较2026年的5,250亿欧元增加约13%。位于法兰克福的德国金融署周四发布声明称，计划通过常规债券拍卖筹集3,655亿欧元，并通过发行货币市场证券筹集2,050亿欧元。",
+  "summary": "德国计划2027年发债5940亿欧元，增发约13%，用于国防和基建。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmma6295705.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "欧洲债券市场可能受影响",
+  "cluster_id": "939f012b0161",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13753463360532280391,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "67290cb7942bcf0b",
   "ts": "2026-12-17T23:34:37+08:00",
   "title": "俄罗斯总统普京：俄罗斯对对话和恢复关系持开放态度",
@@ -784,17 +833,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "b40fd888523e",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12561899189180359557,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "bee17165e3535871",
@@ -502391,58 +502441,6 @@
   "pushed": false,
   "sh": 8728205129879948380,
   "reason": "tier=55 ent=1['ustr'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6eea6390eadd7751",
-  "ts": "2026-12-11T11:18:23+08:00",
-  "title": "Stocks dive on AI financing worries, lifting bonds and dollar",
-  "title_zh": "AI 融资担忧拖累股市，提振债券和美元",
-  "body": "",
-  "summary": "AI 融资担忧引发股市下跌，债券和美元走强。",
-  "url": "https://www.investing.com/news/economy-news/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain-5080850",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "市场可能对 AI 相关板块持谨慎态度。",
-  "cluster_id": "f25a899c61ba",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12205723114744987774,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9eb7d01493c09152",
-  "ts": "2026-12-11T11:18:19+08:00",
-  "title": "贵州：支持贵阳贵安打造数智产业集群，加快发展壮大电子信息制造业",
-  "title_zh": "贵州：支持贵阳贵安打造数智产业集群，加快发展壮大电子信息制造业",
-  "body": "近日，贵州省人民政府印发《贵州省进一步支持贵阳贵安高质量发展的若干政策措施》。其中指出，支持贵阳贵安打造数智产业集群、优势矿产资源精深加工产业集群、先进装备制造产业集群、新能源新材料产业集群，发展壮大特色轻工产业，培育壮大新兴产业和前瞻布局未来产业，省工业和信息化发展等专项资金按规定给予积极支持，做大产业规模。支持贵阳贵安加快发展壮大电子信息制造业。用好现有基金支持贵阳贵安新能源汽车及电池产业发展。围绕基金牵引、场景开放、人才供给，统筹各类资金、基金支持贵阳贵安加快园区配套基础设施建设，打造一批高质量特色园区。",
-  "summary": "贵州省政府发布政策，支持贵阳贵安发展数智产业和电子信息制造业。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq5973882.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能促进相关产业链公司股价表现",
-  "cluster_id": "06bb29dee575",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14285164112177658576,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
