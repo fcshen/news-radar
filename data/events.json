@@ -1,5 +1,55 @@
 [
  {
+  "id": "3c4a487b53de65fd",
+  "ts": "2026-12-17T15:51:40+08:00",
+  "title": "德勤：建议港交所优先增设夜间交易时段 明年新股集资预计回落至3300亿港元",
+  "title_zh": "德勤：建议港交所优先增设夜间交易时段 明年新股集资预计回落至3300亿港元",
+  "body": "港交所正就延长交易时段展开市场讨论。德勤中国华南区主管合伙人欧振兴认为，可优先考虑增设夜间交易时段，对接北美及欧洲投资者交易需求，提升港股吸引力。他同时指出，吸引海外发行人赴港上市，仍取决于企业所属板块成长潜力、是否覆盖亚洲等多元市场，这些因素将影响投资者对公司的关注及估值。",
+  "summary": "德勤建议港交所增设夜间交易时段，预计明年新股集资减少。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfm1601840.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "港股市场变动可能影响相关ETF表现。",
+  "cluster_id": "78c2297fe84e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8234109513258784038,
+  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c7916da73f1bba6e",
+  "ts": "2026-12-17T15:51:12+08:00",
+  "title": "飞鹿股份：向特定对象发行股票申请获深交所受理",
+  "title_zh": "飞鹿股份：向特定对象发行股票申请获深交所受理",
+  "body": "飞鹿股份公告，公司于2026年12月16日收到深交所出具的《关于受理株洲飞鹿高新材料技术股份有限公司向特定对象发行股票申请文件的通知》，深交所对公司报送的向特定对象发行股票的申请文件进行了核对，认为申请文件齐备，决定予以受理。本次向特定对象发行股票事项尚需通过深交所审核，并获得中国证监会同意注册的批复后方可实施，最终能否通过审核及获得批复的时间尚存在不确定性。",
+  "summary": "飞鹿股份向特定对象发行股票申请获深交所受理。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfs1002782.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "可能影响公司股价及投资者情绪。",
+  "cluster_id": "baa3fba8d233",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11622833890479082694,
+  "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "978b8262e40c0676",
   "ts": "2026-12-17T15:49:32+08:00",
   "title": "First vote goes against Sara Duterte as Philippine Senate decides impeachment fate",
@@ -167,16 +217,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "可能影响相关董事声誉，但对公司经营影响有限。",
   "cluster_id": "a04d010471d2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13116997231884308801,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -364,17 +415,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "19421a9a7d00",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14160309552377806168,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "a83922512d07342a",
@@ -465,16 +517,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "金融机构网络安全投入增加，或影响相关IT服务企业。",
   "cluster_id": "9db5f6223828",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8197508759230999448,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -791,16 +844,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "芯片股可能受压，关注相关ETF和期货表现。",
   "cluster_id": "601cdc1460fc",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4656937752069776456,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502414,55 +502468,6 @@
   "pushed": false,
   "sh": 436717669673902115,
   "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "17c3dffbbe6c8885",
-  "ts": "2026-12-10T21:52:31+08:00",
-  "title": "比利时首相德韦弗表示，已提出解决预算僵局的建议",
-  "title_zh": "",
-  "body": "比利时首相德韦弗表示，已提出解决预算僵局的建议。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsihi5341478.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "198499d41fa2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8743011774650484191,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "52c9fb917c97a28b",
-  "ts": "2026-12-10T21:52:29+08:00",
-  "title": "Lyell Immunopharma secures $175M credit facility with Oxford Finance",
-  "title_zh": "Lyell 免疫制药与牛津金融达成 1.75 亿美元信贷协议",
-  "body": "",
-  "summary": "Lyell 免疫制药与牛津金融签订 1.75 亿美元的信贷协议。",
-  "url": "https://www.investing.com/news/company-news/lyell-immunopharma-secures-175m-credit-facility-with-oxford-finance-93CH-5079554",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "91b5baf475c1",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2751359559465641136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
