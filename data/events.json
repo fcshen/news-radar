@@ -1,5 +1,30 @@
 [
  {
+  "id": "f532d46500316fee",
+  "ts": "2026-12-18T02:58:19+08:00",
+  "title": "众议院情报委员会主席：有关黄仁勋听证会的报道断章取义",
+  "title_zh": "",
+  "body": "众议院情报委员会主席：有关黄仁勋听证会的报道断章取义。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1397288.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ccd1c9cc844e",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1733169898393994737,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "82994003b92f824f",
   "ts": "2026-12-18T02:56:08+08:00",
   "title": "伊朗外长：加纳是伊朗在非洲最大的贸易伙伴",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bb34f4d20432",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8440540102625537816,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "9121b9130253aba5",
@@ -70,6 +96,31 @@
   "pushed": false,
   "sh": 11538015748710997883,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ce39b270d5809d08",
+  "ts": "2026-12-18T02:54:08+08:00",
+  "title": "S&P 500 climbs 3%, Nasdaq jumps 4% as U.S. stocks soar on resurgent AI trade",
+  "title_zh": "标普500涨3%，纳斯达克涨4%，美股因AI交易复苏而飙升",
+  "body": "",
+  "summary": "美股主要指数因AI交易复苏上涨，标普500涨3%，纳斯达克涨4%",
+  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "AI概念股可能受益，关注相关ETF表现",
+  "cluster_id": "6ad27286162f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7630154058553575450,
+  "reason": "tier=55 ent=1['nasdaq'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=4 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -134,16 +185,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d7df73783964",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 18016250226059244880,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -218,6 +270,31 @@
   "pushed": false,
   "sh": 11258597498169829638,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "1fad5dd96342d6ef",
+  "ts": "2026-12-18T02:51:12+08:00",
+  "title": "Nvidia mulls rev-sharing for non-US data centers to avoid chip diversions",
+  "title_zh": "英伟达考虑为非美数据中心实施收益共享以避免芯片分流",
+  "body": "",
+  "summary": "英伟达考虑对非美数据中心实施收益共享政策，以防止芯片被转移至其他用途。",
+  "url": "https://www.investing.com/news/stock-market-news/nvidia-mulls-revsharing-for-nonus-data-centers-to-avoid-chip-diversions-5093299",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "芯片供应链或受影响，关注相关产业链公司动态",
+  "cluster_id": "500d497308cf",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6773260120472792306,
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "164b9aadaba23742",
@@ -511,6 +588,31 @@
   "pushed": false,
   "sh": 11125419321155600577,
   "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d4512e9e9f3a4a65",
+  "ts": "2026-12-18T02:42:49+08:00",
+  "title": "Who said what at Senate questioning of Commerce Secretary Lutnick",
+  "title_zh": "美国商务部部长Lutnick参议院质询发言",
+  "body": "",
+  "summary": "美国商务部部长Lutnick在参议院质询中就经济政策发表言论。",
+  "url": "https://www.investing.com/news/stock-market-news/who-said-what-at-senate-hearing-with-commerce-secretary-lutnick-5093246",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9ef46975b1aa",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 830951243723655560,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502208,108 +502310,6 @@
   ],
   "pushed": false,
   "sh": 14260092534008475235,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0f5a84316d6ad04c",
-  "ts": "2026-12-11T14:30:21+08:00",
-  "title": "中消协向社会公开征集2027年消费维权年主题",
-  "title_zh": "中消协公开征集2027年消费维权年主题",
-  "body": "消费是经济增长的主引擎。强化消费者权益保护是释放消费潜力、提升消费品质的重要支撑，有利于优化消费环境，增强消费信心。中国消费者协会今起（11日）面向社会公开征集2027年消费维权年主题。（央视新闻）",
-  "summary": "中国消费者协会公开征集2027年消费维权年主题。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3397621.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能提升消费者信心，间接影响消费相关行业表现。",
-  "cluster_id": "66a6edcacdd4",
-  "sources": [
-   "新浪财经7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 10836382298506743346,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8d71dd457f95d312",
-  "ts": "2026-12-11T14:30:21+08:00",
-  "title": "Temasek, Universal Music Group launch $800 million venture to invest in Chinese music catalogues",
-  "title_zh": "淡马锡、环球音乐集团联手成立80亿美元投资中国音乐库",
-  "body": "",
-  "summary": "淡马锡与环球音乐集团共同设立80亿美元基金，投资中国音乐版权。",
-  "url": "https://www.investing.com/news/stock-market-news/temasek-universal-music-group-launch-800-million-venture-to-invest-in-chinese-music-catalogues-5081120",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响相关音乐版权类公司股价及行业动态。",
-  "cluster_id": "afcc5fbabb55",
-  "sources": [
-   "Investing.com",
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 1771922540394406992,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2de29fd13323d2fb",
-  "ts": "2026-12-11T14:30:08+08:00",
-  "title": "‘Historical necessity’: China joins ranks of WTO countries in 2001 – SCMP archive",
-  "title_zh": "中国2001年加入WTO - SCMP档案",
-  "body": "This article was first published on November 11, 2001. China would officially join as a WTO member state on December 11 the same year. China secures WTO membership Mainland delegation will present special signature by President Jiang to fast-track approval process, say sources By Mark O’Neill and Esther Lam China’s admission to the World Trade Organisation was approved last night in a sign of its growing power and acceptance by the world’s economic giants. Mainland sources told the Sunday...",
-  "summary": "2001年11月11日，中国正式成为世界贸易组织成员。",
-  "url": "https://www.scmp.com/news/china/politics/article/3377533/historical-necessity-china-joins-ranks-wto-countries-2001-scmp-archive",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "可能促进中国对外贸易，影响相关行业表现。",
-  "cluster_id": "3784086bf30e",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9419565229880183426,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "90b324aa002fea63",
-  "ts": "2026-12-11T14:29:47+08:00",
-  "title": "Treasuries Extend Gains as Tech Stock Losses Fuel Haven Bids",
-  "title_zh": "美债收益率上涨，科技股下跌推高避险需求",
-  "body": "Benchmark Treasuries headed for a third day of gains as losses in technology stocks fueled demand for the safety of US government debt.",
-  "summary": "美债收益率上涨，科技股下跌推高避险需求",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-11/treasuries-extend-gains-as-tech-stock-losses-fuel-haven-bids",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "避险情绪可能推高A股和ETF中避险资产需求",
-  "cluster_id": "3d6a96e64ecc",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15026551757889392994,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
