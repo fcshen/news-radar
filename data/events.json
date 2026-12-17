@@ -1,5 +1,29 @@
 [
  {
+  "id": "8a1e0d24f42bf036",
+  "ts": "2026-12-17T09:44:43+08:00",
+  "title": "大商所液化石油气（LPG）主力合约大涨5%",
+  "title_zh": "",
+  "body": "大商所液化石油气（LPG）主力合约大涨5%，报5881元/吨。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261217/c682974849.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cd510455e1c8",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 16297220640875558508,
+  "reason": "tier=55 ent=1['大商所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
   "id": "017226a3d3d00755",
   "ts": "2026-12-17T09:42:52+08:00",
   "title": "广东环保集团投资成立资源科技发展公司",
@@ -357,16 +381,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能吸引投资者关注科技板块杠杆产品，影响相关ETF及期货交易策略。",
   "cluster_id": "4472c488e74c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9806379920307317721,
-  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -493,6 +518,31 @@
   "pushed": false,
   "sh": 11209681627794835533,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e7abc673fcdbbce8",
+  "ts": "2026-12-17T09:34:16+08:00",
+  "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+  "title_zh": "美韩官员否认华盛顿欲分得三星股份",
+  "body": "U.S. and South Korean officials have denied a Financial Times report that Washington sought a 15% stake in Samsung Electronics before an August 2025 summit.",
+  "summary": "美韩官员否认《金融时报》关于华盛顿寻求在2025年8月峰会前获得三星电子15%股份的报道。",
+  "url": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3041dba8181a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 5355752078883225688,
+  "reason": "tier=80 ent=1['samsung'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4ec5f39f6f31d0f9",
@@ -659,16 +709,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "转债市场表现或影响相关ETF及期货合约交易情绪。",
   "cluster_id": "9f03cafb449c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10879122838452787565,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1120,6 +1171,31 @@
   "reason": "tier=55 ent=1['央行'] pred=3 conv=0 combo=36 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "26af2988e704d362",
+  "ts": "2026-12-17T09:22:57+08:00",
+  "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+  "title_zh": "微软和亚马逊加入特朗普自愿AI安全协议",
+  "body": "Amazon and Microsoft joined six other tech companies in a White House pact that calls for internal AI safety teams, independent audits and board oversight.",
+  "summary": "亚马逊、微软等七家公司加入白宫自愿AI安全协议，要求内部安全团队、独立审计和董事会监督。",
+  "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bf16b00eaf10",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 3122613215096052289,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "0c31c56fb322f255",
@@ -502181,79 +502257,5 @@
   "pushed": false,
   "sh": 18416978164266219812,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "50d100887cd0bdc1",
-  "ts": "2026-12-10T17:58:07+08:00",
-  "title": "泰福泵业(300992)：泰福泵业：浙江泰福泵业股份有限公司2022年向不特定对象发行可转换公司债券2026年度第四次临时受托管理事务报告",
-  "title_zh": "泰福泵业(300992)：浙江泰福泵业股份有限公司2022年向不特定对象发行可转换公司债券2026年度第四次临时受托管理事务报告",
-  "body": "泰福泵业(300992)：泰福泵业：浙江泰福泵业股份有限公司2022年向不特定对象发行可转换公司债券2026年度第四次临时受托管理事务报告",
-  "summary": "泰福泵业发布2022年可转换公司债券2026年度第四次临时受托管理事务报告。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-10/bc2366ef-bd0d-4643-bd67-35402d41b014.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响投资者对公司债券管理情况的关注。",
-  "cluster_id": "371bcfa09ea5",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 9589443423359057611,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "07065fae1f68e9fe",
-  "ts": "2026-12-10T17:57:20+08:00",
-  "title": "欧盟委员会计划通过现行关键药品清单",
-  "title_zh": "",
-  "body": "欧盟委员会计划通过现行关键药品清单。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsk6440795.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c458fa8b4ef4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5249881674387763528,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "7d8f16b96fb59a42",
-  "ts": "2026-12-10T17:57:13+08:00",
-  "title": "招商轮船：拟调整关联交易额度及预计2027年关联交易",
-  "title_zh": "招商轮船：拟调整关联交易额度及预计2027年关联交易",
-  "body": "招商轮船公告称，公司拟将2026年度日常关联交易额度增加134亿元至248.35亿元，涉及与中国石化集团、招商局集团相关关联方等的交易。预计2027年度日常关联交易额度不超过464.5亿元，涵盖与中国石化集团、招商局船舶工业集团等10类关联方的交易；预计2027年在招商银行最高存款余额不超过180亿元、最高信贷余额不超过150亿元。相关事项尚需股东会审议，关联股东需回避对应议案表决。",
-  "summary": "招商轮船拟增加2026年关联交易额度，预计2027年交易额达464.5亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsf3764974.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "关联交易调整可能影响公司财务状况及股价表现。",
-  "cluster_id": "4e3027351f4e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13124884254069972738,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
  }
 ]
