@@ -1,5 +1,29 @@
 [
  {
+  "id": "0ac08c083b841aca",
+  "ts": "2026-12-18T04:07:13+08:00",
+  "title": "市场消息：Anduril 预计在即将到来的融资轮中估值高于 1050 亿美元",
+  "title_zh": "",
+  "body": "市场消息：Anduril 预计在即将到来的融资轮中估值高于 1050 亿美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyv1300929.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "db742186e59b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6278734901821060692,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "f1fa9f972950fdb2",
   "ts": "2026-12-18T04:05:20+08:00",
   "title": "The yuan is chasing borrowers; the yen kept its investors",
@@ -61,17 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "3a7ea1f96174",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9997226633848103978,
-  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "ba0c1019534b978f",
@@ -111,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "263181bedc20",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 503416134979785779,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "71eb97814afc40ad",
@@ -502272,29 +502298,5 @@
   "sh": 16890220837768084296,
   "reason": "tier=55 ent=2['特斯拉', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "6cbe916771e4f29e",
-  "ts": "2026-12-11T15:06:01+08:00",
-  "title": "土耳其央行调查：预计12个月后政策利率为29.23%，此前预期为28.90%",
-  "title_zh": "",
-  "body": "预计24个月后政策利率为23.11%，此前预测为21.92%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 62,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ca69394a6abd",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2599572170397744604,
-  "reason": "tier=55 ent=2['央行', '土耳其'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=12 op=Y spread=0 burst=1"
  }
 ]
