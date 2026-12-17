@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bd7010ae0acb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15448556006865335678,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "9c168315200250d6",
@@ -370,6 +371,31 @@
   "engine": "primary"
  },
  {
+  "id": "b1ebbd32ccaf4a1d",
+  "ts": "2026-12-18T03:29:17+08:00",
+  "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+  "title_zh": "路特尼克拒绝为英伟达芯片走私负责，面临辞职要求",
+  "body": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
+  "summary": "路特尼克在委员会听证会上情绪激动，指责参议员引用“假新闻”。",
+  "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fc3d9763d1e6",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 6464498936975592551,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f375b86dd3613ff2",
   "ts": "2026-12-18T03:29:00+08:00",
   "title": "Greyfen Markets Announces Enhanced Arbitrage Features for Retail Traders",
@@ -442,6 +468,31 @@
   "pushed": false,
   "sh": 11584748372121754656,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9c75afa9f26d49ae",
+  "ts": "2026-12-18T03:25:02+08:00",
+  "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+  "title_zh": "《科学》杂志评AI数学研究为年度头号突破",
+  "body": "【AI对数学研究的影响被《科学》杂志评为年度头号突破】美国《科学》杂志17日公布其评选的2026年度十大科学突破，人工智能（AI）对数学研究的变革性影响获评年度头号突破。《科学》杂志认为，今年以来，AI在数学研究领域取得一系列重要进展，已进入数学研究前沿，并在短时间内接连推动长期研究难题取得重要成果。",
+  "summary": "《科学》杂志将AI对数学研究的影响评为2026年度十大科学突破之首。",
+  "url": "https://finance.eastmoney.com/a/202612183958321491.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "AI技术进步可能影响相关行业研发投入和效率。",
+  "cluster_id": "e0ea6b0177e0",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 659075163094755316,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -531,17 +582,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a4aa0441bb97",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14914873626905966850,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "bfa763e72e42e314",
@@ -502255,55 +502307,5 @@
   "sh": 10084669653451344643,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "427561cedc546ae9",
-  "ts": "2026-12-11T14:55:06+08:00",
-  "title": "1. 智驾收费是不是车企“割韭菜”？人民锐评：商业化可以，得让用户觉得值",
-  "title_zh": "1. 智驾收费是否车企“割韭菜”？人民锐评：商业化可，用户需觉得值",
-  "body": "2. 固态锂电池安全技术规范国标启动会召开，宁德时代、比亚迪等参会，测试标准成焦点。3. 中汽协会：11月新能源汽车销量达205万辆，新车销量占比升至66.4%。4. 崔东树：当前车市呈现“厂强零弱、以产定销”的特征。5. 美国众议院通过限制中国汽车进口法案，中方回应。6. 奔驰管理委员会缩编至7人，财务与产品业务同步换帅。7. 比亚迪与挪威运营商Kople签约，首个闪充站点已安装。8. 滴滴自动驾驶启用“沃芽”品牌，App入口和车辆标识将更新。9. 玛莎拉蒂公布电动化合作计划，江淮、引望与鸿蒙智行参与。10. 雷诺与吉利扩大分销合作，覆盖阿根廷、韩国和巴西。",
-  "summary": "智驾收费引发讨论，人民锐评商业化需让用户觉得值。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "汽车智能化产业链相关公司股价可能受关注。",
-  "cluster_id": "65f1a94a25ff",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2378270692975830666,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ec742872efe8fb43",
-  "ts": "2026-12-11T14:54:52+08:00",
-  "title": "印度10月CPI同比升至6.09%",
-  "title_zh": "",
-  "body": "【印度10月CPI同比升至6.09%】印度10月CPI同比升至6.09%，印度央行上调本财年通胀预期至5.3%。",
-  "summary": "",
-  "url": "https://forex.eastmoney.com/a/202612113953403141.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "c4ca7f308f2d",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 10556724723511771673,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=8 op=N spread=0 burst=5",
-  "tries": 1
  }
 ]
