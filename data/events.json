@@ -1,5 +1,30 @@
 [
  {
+  "id": "c425e9d96972dc74",
+  "ts": "2026-12-17T09:21:33+08:00",
+  "title": "央行公开市场今日净投放2,090.0亿元人民币",
+  "title_zh": "",
+  "body": "央行公开市场今日净投放2,090.0亿元人民币。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxiu6601336.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "c9dc0341671b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 15232220986310683751,
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "ee2ee0a10f4af1d6",
   "ts": "2026-12-17T09:21:28+08:00",
   "title": "恒指低开0.52%，恒生科技指数跌0.27%",
@@ -36,16 +61,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 95.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "",
   "cluster_id": "fcc2365b5c8b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 3254959655104889382,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=6 burst=5",
   "tries": 1
  },
  {
@@ -287,18 +315,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "数字货币应用可能影响相关金融科技公司及支付行业。",
   "cluster_id": "c6e5baf3368d",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1108766133448900097,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502233,31 +502262,6 @@
   "pushed": false,
   "sh": 1030666114402120775,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=Y spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ea07a137ded95141",
-  "ts": "2026-12-10T17:46:40+08:00",
-  "title": "纳指ETF嘉实：因二级市场价格溢价 12月11日临停后复牌",
-  "title_zh": "纳指ETF嘉实：因二级市场价格溢价 12月11日临停后复牌",
-  "body": "纳指ETF嘉实公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月10日，本基金二级市场收盘价为1.986元，收盘时基金份额参考净值为1.6853元。为保护投资者利益，本基金将于2026年12月11日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若当日溢价幅度未有效回落，本基金有权申请盘中临时停牌等措施警示风险。",
-  "summary": "嘉实纳指ETF因二级市场溢价，12月11日停牌后复牌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsp5447015.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "可能引发ETF市场关注，需关注相关ETF交易动态。",
-  "cluster_id": "c64c5e345feb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 157145776545005508,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
