@@ -1,5 +1,55 @@
 [
  {
+  "id": "1a524e0e60829f41",
+  "ts": "2026-12-17T08:18:47+08:00",
+  "title": "新加坡与加拿大达成经济协定，聚焦安全与投资",
+  "title_zh": "新加坡与加拿大达成经济协定，聚焦安全与投资",
+  "body": "根据新加坡外交部发布的声明，新加坡与加拿大已建立经济伙伴关系框架，以在新兴技术、能源与粮食安全、投资、供应链韧性以及公共服务等领域展开合作。该声明涵盖了12月16日新加坡总理黄循财与加拿大总理马克·卡尼举行的会晤。两国同意其外交部长将尝试每年举行一次会晤，以评估合作进展。此外，新加坡将于2027年在渥太华设立常驻高级专员公署。",
+  "summary": "新加坡与加拿大建立经济伙伴关系，合作领域包括新兴技术、能源、粮食安全等。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxiu6547955.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响区域投资环境，需关注相关行业动态。",
+  "cluster_id": "75d07896c0b7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6223680559684111264,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "e7967258ef076862",
+  "ts": "2026-12-17T08:18:45+08:00",
+  "title": "中信证券指出，MATCH随NDAA重启众院审议，尚未表决法案正文，MATCH仍在众院草案第10323节",
+  "title_zh": "中信证券：MATCH随NDAA众院审议，草案第10323节",
+  "body": "草案拟收紧关键设备采购，存量维保仍需许可，国产设备、核心零部件及耗材有望加快导入，但收入兑现仍取决于晶圆厂装机、设备交付及配套放量。沿相关工序优先关注已有交付基础的企业。",
+  "summary": "MATCH法案在众院审议，草案拟收紧关键设备采购。",
+  "url": "https://wallstreetcn.com/livenews/3216517",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "或影响半导体设备相关股票表现",
+  "cluster_id": "dfd3bbb94904",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 15115347919601536185,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "db262c2806cc0cdc",
   "ts": "2026-12-17T08:17:08+08:00",
   "title": "奥驰亚与日本烟草将收购帝国品牌的报价提高至285亿英镑",
@@ -62,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能引发对相关科技股的关注。",
   "cluster_id": "332522c301ff",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17091103308634752599,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -138,17 +189,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "煤机板块企业股价可能受需求回升预期影响，关注相关ETF表现。",
   "cluster_id": "c71594cba6a2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4940600657110895130,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502172,55 +502224,5 @@
   "pushed": false,
   "sh": 7027912809202711192,
   "reason": "tier=55 ent=1['普京'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "191edefb182d7a8a",
-  "ts": "2026-12-10T17:17:40+08:00",
-  "title": "焦点访谈｜政策“组合拳”精准发力 中国经济交出亮眼“成绩单”",
-  "title_zh": "焦点访谈｜政策“组合拳”精准发力 中国经济交出亮眼“成绩单”",
-  "body": "央视网消息(焦点访谈)：12月7日，中央政治局召开会议，分析研究2027年经济工作。会议认为，今年以来，以习近平同志为核心的党中央团结带领全党全国各族人民锐意进取、攻坚克难，统筹国内国际两个大局，统筹发展和安全，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明显。今年是“十五五”开局之年，一年将尽，今年的中国经济运行有哪些亮点？",
-  "summary": "中央政治局会议分析2027年经济工作，认为中国经济稳健前行，动能向新、结构向优。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746254.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "政策动向或影响市场预期",
-  "cluster_id": "0b49882d20b8",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 4705165448502282374,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "988b814994007fae",
-  "ts": "2026-12-10T17:17:38+08:00",
-  "title": "纳指科技ETF景顺：因交易价格溢价 12月11日起临时停牌",
-  "title_zh": "纳指科技ETF景顺：因交易价格溢价 12月11日起临时停牌",
-  "body": "纳指科技ETF景顺公告称，本基金二级市场交易价格明显高于基金份额参考净值，出现较大幅度溢价。2026年12月10日，本基金二级市场收盘价为2.684元，收盘时基金份额参考净值为1.9503元。为保护投资者利益，本基金将于2026年12月11日开市起停牌，自当日10:30起复牌，停牌期间赎回业务照常办理。若当日溢价幅度未有效回落，本基金有权申请盘中临时停牌、延长停牌时间及连续停牌等措施。",
-  "summary": "纳指科技ETF景顺因交易价格溢价，自12月11日起临时停牌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsp5425215.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "可能引发市场对相关ETF的关注和交易情绪波动。",
-  "cluster_id": "8f7faf3c32a0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1735230456922537090,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=8 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
