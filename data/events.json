@@ -1,5 +1,29 @@
 [
  {
+  "id": "8d6e62723289e532",
+  "ts": "2026-12-17T09:07:07+08:00",
+  "title": "WTI原油突破79美元/桶，日内涨0.38%",
+  "title_zh": "",
+  "body": "WTI原油突破79美元/桶，日内涨0.38%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "44a667b0c3d2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15379589888106258685,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "6931328266fad194",
   "ts": "2026-12-17T09:05:43+08:00",
   "title": "消费纠纷就近快处 京津冀三地联合设立服务冰雪经济联络站",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "66df1cfb724b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9555218153797491482,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -224,6 +249,31 @@
   "engine": "primary"
  },
  {
+  "id": "47b93df555a5a06f",
+  "ts": "2026-12-17T09:01:11+08:00",
+  "title": "Arista Networks COO sells $243,750 in company stock",
+  "title_zh": "Arista Networks COO 股票出售",
+  "body": "",
+  "summary": "Arista Networks 首席运营官出售价值243,750美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/arista-networks-coo-sells-243750-in-company-stock-93CH-5091392",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e89e1d8581d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10642545990528818931,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "de236d64b0be351a",
   "ts": "2026-12-17T09:01:05+08:00",
   "title": "品牌公司是隔离资产的工具 不是利润转移的通道",
@@ -387,17 +437,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d6df82ef7bbb",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9524234123535782424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "92ddf0353bb5e05e",
@@ -1522,16 +1573,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 80.0,
+  "score": 82.0,
   "level": "L2",
   "impact": "可能影响澳大利亚相关资产表现。",
   "cluster_id": "fe6ddcfaf93f",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": true,
   "sh": 2400494292189400589,
-  "reason": "tier=80 ent=1['ustr'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=80 ent=1['ustr'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "tries": 1
  },
@@ -1949,16 +2001,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b56958cc3f93",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11970816457405444316,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "6e5a9ea3042faa82",
@@ -502198,57 +502251,6 @@
   "pushed": false,
   "sh": 3471282558843060893,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dc59ff2653af88ea",
-  "ts": "2026-12-10T17:37:13+08:00",
-  "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
-  "title_zh": "香港通过加密税减免法案：针对私募基金和家族办公室",
-  "body": "The bill extends existing tax exemptions for eligible private funds and family offices to profits from qualifying crypto investments.",
-  "summary": "香港通过法案，为符合条件的私募基金和家族办公室的加密投资利润提供税收减免。",
-  "url": "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "加密资产吸引力提升，可能影响相关ETF表现。",
-  "cluster_id": "e134a9c43907",
-  "sources": [
-   "The Block"
-  ],
-  "pushed": false,
-  "sh": 871269739990839033,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "224471b5c643af14",
-  "ts": "2026-12-10T17:37:00+08:00",
-  "title": "新城控股：11月商业运营收入12.19亿元 同比增5.54%",
-  "title_zh": "新城控股：11月商业运营收入12.19亿元 同比增5.54%",
-  "body": "新城控股公告称，2026年11月实现商业运营总收入12.19亿元，同比增长5.54%；1-11月累计商业运营总收入133.49亿元，同比增长3.87%。11月实现合同销售金额6.55亿元，同比下降54.77%；销售面积14.03万平方米，同比下降30.16%。1-11月累计合同销售金额105.10亿元，同比下降41.34%；累计销售面积170.53万平方米，同比下降27.48%。公司为2026年度第二期中期票据提供反担保。",
-  "summary": "新城控股11月商业运营收入12.19亿元，同比增长5.54%，但合同销售金额同比下降54.77%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcrwsc6038514.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "关注公司业绩及销售情况，可能影响相关股票表现。",
-  "cluster_id": "cc3d0f66d67c",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 9422288960436568868,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
