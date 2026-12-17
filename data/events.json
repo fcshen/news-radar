@@ -1,5 +1,54 @@
 [
  {
+  "id": "28c65885d023cae9",
+  "ts": "2026-12-18T04:24:21+08:00",
+  "title": "市场消息：三星计划终止在墨西哥的烤箱生产业务",
+  "title_zh": "",
+  "body": "市场消息：三星计划终止在墨西哥的烤箱生产业务。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "05d0f83f24fc",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6763084101973203988,
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "a2390a5751d1eb6e",
+  "ts": "2026-12-18T04:23:39+08:00",
+  "title": "法国航运公司CMA CGM和洛杉矶港周四表示，双方将各投资5亿美元，以扩大Fenix Marine Services旗下",
+  "title_zh": "",
+  "body": "300号码头集装箱码头的处理能力。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3217100",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ec201ad8a6fa",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7044137081154126871,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "49b8cb9b5fb54d85",
   "ts": "2026-12-18T04:22:25+08:00",
   "title": "英国财政部的一项分析表明，为减轻计划中税收变动的影响，主权财富基金持有的850亿英镑英国房地产可能会经历一波重组潮",
@@ -12,17 +61,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 83.2,
+  "score": 85.2,
   "level": "L2",
   "impact": "可能影响英国房地产投资信托基金（REIT）表现。",
   "cluster_id": "08e89c010941",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11991922011361053047,
-  "reason": "tier=55 ent=1['财政部'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['财政部'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "43ff566af4452027",
@@ -502259,55 +502310,6 @@
   "pushed": false,
   "sh": 2136276197258133228,
   "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fca5946b64635578",
-  "ts": "2026-12-11T15:11:55+08:00",
-  "title": "A股收评：超2900只个股飘红，三大指数收跌",
-  "title_zh": "",
-  "body": "A股收评：超2900只个股飘红，三大指数收跌；餐饮旅游、农业、家电、零售上涨；半导体、电脑硬件、贵金属、软件下跌",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746868.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9f110862761e",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 2923123031016305261,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "808d412e988fec21",
-  "ts": "2026-12-11T15:11:32+08:00",
-  "title": "ISO26262 ASIL-B芯片产品认证当前进展如何？北斗星通回应",
-  "title_zh": "ISO26262 ASIL-B芯片产品认证进展，北斗星通回应",
-  "body": "12月11日，公司回答表示，该芯片目前处于MPW验证与功能安全设计阶段，预计2028年6月前完成产品认证与产业化。延期主要受行业法规完善节奏、认证复杂度及公司审慎投入策略影响。",
-  "summary": "北斗星通芯片认证处于MPW验证阶段，预计2028年6月完成，延期受法规、认证复杂度及策略影响。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrf3306010.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "芯片认证进展影响公司研发进度和产品竞争力。",
-  "cluster_id": "78c02f3a72dd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10391443566367409893,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
