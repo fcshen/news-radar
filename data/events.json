@@ -1,5 +1,103 @@
 [
  {
+  "id": "3ff75a0b8a7768ce",
+  "ts": "2026-12-18T00:32:47+08:00",
+  "title": "交易员增持英国央行利率押注；看好明年三次加息，每次25个基点",
+  "title_zh": "",
+  "body": "交易员增持英国央行利率押注；看好明年三次加息，每次25个基点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "952f187d002c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 16185163018173355152,
+  "reason": "tier=55 ent=2['央行', '英国央行'] pred=2 conv=0 combo=37 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "9e6168e230662612",
+  "ts": "2026-12-18T00:32:13+08:00",
+  "title": "美国财政部拍卖三个月期国债，得标利率4.135%，投标倍数2.94",
+  "title_zh": "",
+  "body": "拍卖六个月期国债，得标利率4.245%，投标倍数2.81。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenmmh0858852.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 87.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "4da4ccb4ad30",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7070026195118421889,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a45888565348c0ba",
+  "ts": "2026-12-18T00:32:02+08:00",
+  "title": "BYD loses out on Hong Kong next-gen smart mass transit project",
+  "title_zh": "比亚迪错失香港下一代智能公共交通项目",
+  "body": "",
+  "summary": "比亚迪未获得香港下一代智能公共交通项目合同。",
+  "url": "https://asia.nikkei.com/business/transportation/byd-loses-out-on-hong-kong-next-gen-smart-mass-transit-project",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c457cbfbcbf5",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 14748001399114416233,
+  "reason": "tier=80 ent=1['byd'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e39f48b70210dd70",
+  "ts": "2026-12-18T00:31:56+08:00",
+  "title": "美国至12月17日4周国债竞拍-投标倍数 2.94，前值2.92",
+  "title_zh": "",
+  "body": "美国至12月17日4周国债竞拍-投标倍数 2.94，前值2.92。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "255e4433f1df",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13852570439369648015,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "2fefc49d25bc0f80",
   "ts": "2026-12-18T00:31:18+08:00",
   "title": "日本政府今日修订安保三文件",
@@ -37,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "728b265f7a52",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14280604656421296895,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
   "id": "8a3064bc4d6d33f4",
@@ -12400,16 +12499,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "11764c332dd9",
   "sources": [
-   "The Block"
+   "The Block",
+   "Decrypt"
   ],
   "pushed": false,
   "sh": 5537932381977278936,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502295,108 +502395,5 @@
   "sh": 13121865036541170890,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "afd6636b50ff63f6",
-  "ts": "2026-12-11T12:28:59+08:00",
-  "title": "+50%, +48%, +46%: AI’s healthcare picks hold up as stocks slide after CPI",
-  "title_zh": "AI医疗股涨超50%，股市CPI后下跌",
-  "body": "",
-  "summary": "AI医疗股涨幅显著，股市在CPI公布后下滑。",
-  "url": "https://www.investing.com/news/stock-market-news/50-48-46-ais-healthcare-picks-hold-up-as-stocks-slide-after-cpi-5081012",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "AI医疗股表现可能影响相关ETF表现。",
-  "cluster_id": "3d4e4910b577",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14538393810938144784,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5a465df8c01d9071",
-  "ts": "2026-12-11T12:28:37+08:00",
-  "title": "斯凯奇因生产不合格产品被罚没4.5万",
-  "title_zh": "斯凯奇因生产不合格产品被罚没4.5万",
-  "body": "天眼查经营风险信息显示，近日，斯凯奇（太仓）商贸物流有限公司因生产、销售不符合保障人体健康和人身、财产安全的国家标准、行业标准的产品行为，被太仓市市场监督管理局罚款3.1万元，没收违法所得1.4万余元。该公司成立于2017年4月，法定代表人为陈昭明，注册资本2.2亿美元，经营范围包括普通货物仓储服务、国际货物运输代理、鞋帽零售等，由斯凯奇中国有限公司全资持股。",
-  "summary": "斯凯奇（太仓）商贸物流有限公司因生产、销售不合格产品被罚款3.1万元，没收违法所得1.4万余元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzq6032779.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d83830f280bd",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9243464959250153765,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "047e19a56ee52b3d",
-  "ts": "2026-12-11T12:27:19+08:00",
-  "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-  "title_zh": "美国众议院推进决议阻止伊朗战争 政府关门迫近",
-  "body": "The White House has opposed the resolution, claiming \"immediate, material risks to U.S. forces and missions.\"",
-  "summary": "美国众议院通过决议阻止伊朗战争，白宫反对，称存在对美军和任务的直接风险。",
-  "url": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 86.0,
-  "level": "L2",
-  "impact": "地缘政治紧张可能影响全球市场情绪。",
-  "cluster_id": "abe6fe6e6eee",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": true,
-  "sh": 7576152980062722622,
-  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "6e0a0afe2633fcb8",
-  "ts": "2026-12-11T12:27:10+08:00",
-  "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-  "title_zh": "美国和以色列政治变动，油价下跌，伊朗冲突有望降温",
-  "body": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-  "summary": "美国和以色列政治变动，油价下跌，市场对伊朗冲突降温抱有希望。",
-  "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 100.0,
-  "level": "L2",
-  "impact": "国际油价波动可能影响能源类ETF表现。",
-  "cluster_id": "c7aca9996fa2",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": true,
-  "sh": 5696301942710824008,
-  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
