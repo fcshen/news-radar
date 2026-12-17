@@ -24,6 +24,56 @@
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "c73cab2b562dcd07",
+  "ts": "2026-12-18T05:25:22+08:00",
+  "title": "Michigan Passes Bill Binding Politicians to Disclose Payments to Influencers",
+  "title_zh": "密歇根州通过法案要求政治人物披露对网红的支付",
+  "body": "The law would add to a growing list of states seeking to increase transparency into campaign finance practices on social media.",
+  "summary": "密歇根州通过法案，要求政治人物披露社交媒体上的竞选资金支付给网红。",
+  "url": "https://www.nytimes.com/2026/12/17/business/media/michigan-paid-influence-politics.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e7f88ab2e189",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 9237694645767678380,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e609e8366aa82b11",
+  "ts": "2026-12-18T05:25:12+08:00",
+  "title": "Why Howard Lutnick is testifying to US Congress about Nvidia – 5 key takeaways",
+  "title_zh": "霍华德·卢特尼克就英伟达向美国国会作证 - 五大关键要点",
+  "body": "US Commerce Secretary Howard Lutnick walked into a bipartisan buzz saw at the Senate Banking Committee on Thursday, facing furious Republicans and Democrats demanding to know how billions of dollars’ worth of restricted Nvidia AI chips ended up in China on his watch. Here are five main takeaways that explain what the blow-up is all about. 1. What export controls do and where they stand Since 2022, Washington has tried to choke off China’s access to top US semiconductors – chiefly those made by...",
+  "summary": "美国商务部长霍华德·卢特尼克在参议院银行委员会作证，面临关于英伟达AI芯片出口至中国的质询。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378534/why-howard-lutnick-testifying-us-congress-about-nvidia-5-key-takeaways",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.0,
+  "level": "L2",
+  "impact": "可能影响半导体行业和相关股票表现。",
+  "cluster_id": "49d1762a68f0",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 5060589864791836742,
+  "reason": "tier=80 ent=2['nvidia', 'congress'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a44fdb1d9b11e9b5",
   "ts": "2026-12-18T05:24:34+08:00",
   "title": "周四（12月17日），纳斯达克100 ETF收涨4.45%，标普500 ETF涨3.3%，美国布伦特油价基金涨3.05%",
@@ -87,16 +137,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "96c818cec0e8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7942717679438622469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -350,6 +401,31 @@
   "pushed": false,
   "sh": 6490366850271068672,
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+ },
+ {
+  "id": "bdc3160194d3af85",
+  "ts": "2026-12-18T05:15:30+08:00",
+  "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+  "title_zh": "霍华德·卢特尼克在参议院银行委员会作证：Nvidia丑闻调查",
+  "body": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
+  "summary": "美国商务部长霍华德·卢特尼克在参议院银行委员会就Nvidia丑闻作证。",
+  "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "328461252fdf",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 8442211792349567497,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "c8d9e916a99ff628",
@@ -2056,6 +2132,31 @@
   "pushed": false,
   "sh": 7009910469650040087,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "21a68c57021522e9",
+  "ts": "2026-12-18T04:34:29+08:00",
+  "title": "十三部门联合印发《核技术应用产业发展指导意见》 培育“核技术+”新兴产业集群 推动设立产业基金",
+  "title_zh": "十三部门联合印发《核技术应用产业发展指导意见》 培育“核技术+”新兴产业集群 推动设立产业基金",
+  "body": "【十三部门联合印发《核技术应用产业发展指导意见》 培育“核技术+”新兴产业集群 推动设立产业基金】12月17日，国家原子能机构、国家发展改革委等十三部门发布消息，已于近日联合印发《核技术应用产业发展指导意见》（下称《指导意见》）。",
+  "summary": "国家原子能机构等十三部门联合发布《核技术应用产业发展指导意见》，推动核技术应用产业基金设立。",
+  "url": "https://finance.eastmoney.com/a/202612183958329373.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能刺激核技术应用相关板块表现",
+  "cluster_id": "aeedcf27a483",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7862705237240384167,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502179,109 +502280,6 @@
   "pushed": false,
   "sh": 14372082599259061479,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fd1a2a245eecf449",
-  "ts": "2026-12-11T15:36:53+08:00",
-  "title": "上海：高质量建设债券市场“科技板”，加大对科技创新债券的支持力度",
-  "title_zh": "",
-  "body": "中共上海市委、上海市人民政府印发《上海国际金融中心建设“十五五”规划》。其中指出，强化债券市场功能。加快多层次债券市场发展，稳慎推动柜台债券业务发展，丰富银行间市场债券指数体系，推动银行间债券回购中央对手清算机制拓展和业务发展，进一步发挥交易所债券市场功能。高质量建设债券市场“科技板”，加大对科技创新债券的支持力度，用好科技创新与民营企业债券风险分担工具。支持推进银行间和交易所债券市场互联互通。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrk5905337.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0e76b664bb7f",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4118301888126722329,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c7f874d5648fdfc7",
-  "ts": "2026-12-11T15:36:46+08:00",
-  "title": "宁波建工：全资子公司中标宁波技师学院迁建工程一标段，中标价4.83亿元",
-  "title_zh": "宁波建工：全资子公司中标宁波技师学院迁建工程一标段，中标价4.83亿元",
-  "body": "宁波建工公告，公司全资子公司宁波建工工程集团有限公司近日收到《中标通知书》，确定为宁波技师学院迁建工程（一期）（施工）一标段中标单位，中标价4.83亿元，工期900日历天。该标段建筑面积约12.32万平方米，施工范围包括土建、安装及专项工程和室外附属工程等施工总承包及保修期服务。截至公告披露日，子公司尚未与相关方完成正式合同签订。",
-  "summary": "宁波建工全资子公司中标宁波技师学院迁建工程一标段，中标价4.83亿元，工期900天。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6292444.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "宁波建工业绩或受此中标影响",
-  "cluster_id": "6f0c4801d938",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 11599485680366475149,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0298589135946d33",
-  "ts": "2026-12-11T15:36:41+08:00",
-  "title": "南亚新材：签署28.80亿元高端覆铜板生产项目投资合同",
-  "title_zh": "",
-  "body": "南亚新材公告称，公司与江西省吉安市井冈山经济技术开发区招商管理有限公司签署《高端覆铜板生产项目投资合同书》。项目总投资28.80亿元，规划建设四个工厂，主要用于建设高端覆铜板及粘结片产品生产线，建成达产后预计可实现年产高端覆铜板4500万平方米产能。项目选址位于井冈山经开区东区，用地约459亩，为工业用地，使用期限50年，采取挂牌方式出让。首个工厂及配套需在土地摘牌后3个月内开工，开工后12个月投产，剩余工厂预计5年内完成建设投产。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrk5905169.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fac6a6eb2d1d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11636627107174685251,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "0585c0022525eb77",
-  "ts": "2026-12-11T15:36:41+08:00",
-  "title": "上海：研发上市科创50、深证100等股指期货及期权产品",
-  "title_zh": "上海：研发上市科创50、深证100等股指期货及期权产品",
-  "body": "中共上海市委、上海市人民政府印发《上海国际金融中心建设“十五五”规划》。规划指出，推动更多期货及衍生品上市。完善商品期货市场品种布局，推动液化天然气等期货和期权产品研发上市，研究构建航运衍生品体系。研发上市科创50、深证100等股指期货及期权产品。推出代表性宽基等交易型开放式指数基金（ETF）期权。推动拓展银行间利率衍生品序列，促进产品标准化。研究国债期权等产品，完善利率风险管理产品体系。",
-  "summary": "上海发布金融中心建设规划，推动更多期货及衍生品上市，包括科创50、深证100等股指期货及期权。",
-  "url": "https://news.10jqka.com.cn/20261211/c682790548.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能增加相关股指期货及期权产品的交易活跃度",
-  "cluster_id": "8c51384c1f62",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14417644905729695581,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
