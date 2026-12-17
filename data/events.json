@@ -1,5 +1,29 @@
 [
  {
+  "id": "69cfe7d7a5e1a3b6",
+  "ts": "2026-12-18T06:33:58+08:00",
+  "title": "Claude的数据认证查询与实时共享功能现已全面开放",
+  "title_zh": "",
+  "body": "Claude的数据认证查询与实时共享功能现已全面开放。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "22263b66cbfd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 978902239831592961,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "19ad2cd305d6c3c2",
   "ts": "2026-12-18T06:32:51+08:00",
   "title": "美光科技：其他公司已弥补了相关缺口",
@@ -46,6 +70,30 @@
   "pushed": false,
   "sh": 5626695857347929120,
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "4db3eea109617c3b",
+  "ts": "2026-12-18T06:31:13+08:00",
+  "title": "闪迪股价在美光发布财报后进一步下跌5%",
+  "title_zh": "",
+  "body": "闪迪股价在美光发布财报后进一步下跌5%。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612183958354733.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce108aa4f097",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14361023162631496084,
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=1"
  },
  {
   "id": "2dc6eeae75611f50",
@@ -282,16 +330,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "6b2bdde868e9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8795991138482057509,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "0fbc1f3edb2340d9",
@@ -306,16 +355,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a3e9a96cb241",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4201379526249979939,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "e7038bea69d46907",
@@ -502226,57 +502276,6 @@
   "pushed": false,
   "sh": 10300509396034780920,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "45bfaeda50d88f3c",
-  "ts": "2026-12-11T15:57:32+08:00",
-  "title": "Itochu-led Japan group to buy Singapore shipper, eyeing ammonia",
-  "title_zh": "伊藤忠领衔日本财团收购新加坡船运商，瞄准氨气市场",
-  "body": "",
-  "summary": "伊藤忠集团领导的日本财团计划收购新加坡船运公司，目标为氨气市场。",
-  "url": "https://asia.nikkei.com/business/business-deals/itochu-led-japan-group-to-buy-singapore-shipper-eyeing-ammonia",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dbb368f78ba5",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 1412115094250401314,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d33e5497a51443a9",
-  "ts": "2026-12-11T15:57:00+08:00",
-  "title": "比亚迪储能钠离子电池在青岛港口应用",
-  "title_zh": "比亚迪储能钠离子电池在青岛港口应用",
-  "body": "12月11日，比亚迪储能宣布，其自主研发的钠离子电池已于近日装载于青岛港全自动化码头AGV并投入实际作业运行。据介绍，这是全球首台搭载钠离子电池的港口AGV，实现了钠电在港口AGV领域的首次装车应用。",
-  "summary": "比亚迪钠离子电池应用于青岛港AGV，全球首次装车运行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctzrr6316279.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "比亚迪储能业务受关注，相关产业链或受益。",
-  "cluster_id": "342206c95232",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10044206367004314240,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
