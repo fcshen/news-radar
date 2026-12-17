@@ -1,5 +1,102 @@
 [
  {
+  "id": "3b6970c58c83b371",
+  "ts": "2026-12-17T22:42:43+08:00",
+  "title": "联发科投资Tylsemi，以支持下一代人工智能基础设施",
+  "title_zh": "",
+  "body": "联发科投资Tylsemi，以支持下一代人工智能基础设施。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1b8e29dc2fe4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12027643627023949163,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "1f20ffd2d8130c30",
+  "ts": "2026-12-17T22:41:59+08:00",
+  "title": "随着美国股市继续上涨，美国国债收益率延续攀升势头",
+  "title_zh": "",
+  "body": "随着美国股市继续上涨，美国国债收益率延续攀升势头。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b0f02b522e82",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15208202770130274218,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "59eccec16d1f338f",
+  "ts": "2026-12-17T22:41:38+08:00",
+  "title": "指标共振监测",
+  "title_zh": "指标共振监测",
+  "body": "甲醇主力合约在XXX元/吨附近触发指标共振提示。金十期货盯盘神器页面显示，该区域存在多周期技术指标集中分布，可查看触发周期及指标明细。（数据仅用于市场监测与参考，不构成投资建议）",
+  "summary": "甲醇主力合约触发指标共振提示，多周期技术指标集中分布。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "期货市场可能受技术指标影响，需关注相关期货品种动态。",
+  "cluster_id": "97ec6eebf467",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17458262596718858434,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d80e597f9f97fd5e",
+  "ts": "2026-12-17T22:41:04+08:00",
+  "title": "美国多州失业保险系统因网络攻击暂停服务，六个州的初请数据采用了估算值",
+  "title_zh": "",
+  "body": "目前尚难判断初请人数下降在多大程度上反映了企业裁员减少……点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237899",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6e3b3e61eddf",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1827024401079609400,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "c11e4ae37b2605dd",
   "ts": "2026-12-17T22:39:35+08:00",
   "title": "英国王室正与政府讨论上议院改革的“实际问题”",
@@ -12,16 +109,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "41098622692a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10278030443768184938,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "17cd207ba28403c8",
@@ -406,17 +504,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "15126b2e51b3",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16019940547847008183,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "28be69bee09c109d",
@@ -812,6 +911,31 @@
   ],
   "pushed": false,
   "sh": 9544924257053999154,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8b8a2080b1a1ccea",
+  "ts": "2026-12-17T22:30:00+08:00",
+  "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
+  "title_zh": "文登伯格大学获得市政债券市场援助",
+  "body": "Wittenberg University just got a lifeline, courtesy of the municipal-bond market.",
+  "summary": "文登伯格大学获得市政债券市场援助，附带条件。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "46c70e0b7e94",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9352796861928037105,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -4754,6 +4878,31 @@
   "pushed": false,
   "sh": 1979774849171533911,
   "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "19458762b505a933",
+  "ts": "2026-12-17T21:42:07+08:00",
+  "title": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+  "title_zh": "路特尼克称Megaspeed的Alice Huang将很快被起诉",
+  "body": "Official is testifying before Congress over how sophisticated AI chips fell into hands of Chinese companies",
+  "summary": "Megaspeed高管Alice Huang可能很快被起诉，涉及AI芯片技术外泄。",
+  "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "6fc218295926",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 256406171756660991,
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=5 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502329,157 +502478,5 @@
   "sh": 4630141460233179589,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "05683c87e83a35fe",
-  "ts": "2026-12-11T10:18:23+08:00",
-  "title": "大连热电：拓展周边供热市场，将综合考虑多因素审慎决策",
-  "title_zh": "大连热电：拓展周边供热市场，将综合考虑多因素审慎决策",
-  "body": "大连热电在2026年第三季度业绩说明会上表示，在拓展周边供热市场过程中，公司将结合实际情况综合评估，不排除依托自有热源，也不排除与能够稳定供热的当地企业合作并网。具体路径将按市场化原则确定，综合考虑供热可靠性、经济性、合规与审批要求、与现有热源的协同效应以及区域供热规划衔接等因素后审慎决策。（人民财讯）",
-  "summary": "大连热电在业绩说明会上表示，将审慎拓展周边供热市场，考虑自有热源或合作并网。",
-  "url": "https://news.10jqka.com.cn/20261211/c682778851.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响公司业绩及市场占有率",
-  "cluster_id": "53c501e98cf7",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 316437380452419720,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a3a9b9c6996374ec",
-  "ts": "2026-12-11T10:18:17+08:00",
-  "title": "Many smaller Japan firms expected to sustain wage hikes next year, BOJ says",
-  "title_zh": "日本多家小型企业明年预计持续涨薪，日本央行称",
-  "body": "",
-  "summary": "日本央行表示，许多小型企业预计明年将继续提高工资。",
-  "url": "https://www.investing.com/news/economy-news/many-smaller-japan-firms-expected-to-sustain-wage-hikes-next-year-boj-says-5080895",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.7,
-  "level": "L0",
-  "impact": "可能影响日本股市及出口相关ETF表现。",
-  "cluster_id": "3b6555321752",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9578814735889353301,
-  "reason": "tier=55 ent=1['boj'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7dff242364b3dd5e",
-  "ts": "2026-12-11T10:16:51+08:00",
-  "title": "三亚新增两条俄罗斯航线",
-  "title_zh": "三亚新增两条俄罗斯航线",
-  "body": "中新网三亚12月11日电 (王慧茹)据三亚凤凰国际机场消息，12月11日，俄罗斯伊尔航空执飞的“三亚—赤塔”“三亚—布拉戈维申斯克”两条国际航线在该机场首航，标志着三亚与俄罗斯远东地区的航空通达能力进一步提升，为海南自贸港对外空中通道建设再添新纽带。",
-  "summary": "三亚凤凰国际机场新增两条俄罗斯航线，分别飞往赤塔和布拉戈维申斯克。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746705.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能提升海南自贸港航空通达能力，间接影响相关航空股表现。",
-  "cluster_id": "abc0128d18d6",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 6170834386777462340,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "15d58ccde4978092",
-  "ts": "2026-12-11T10:16:37+08:00",
-  "title": "蔚来港股涨近6%",
-  "title_zh": "",
-  "body": "蔚来港股涨幅扩大至近6%，报20.02港元/股。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3454967.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7694bbb0698c",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1732761160402339369,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=2 burst=5"
- },
- {
-  "id": "b6719bc38d5ae142",
-  "ts": "2026-12-11T10:16:05+08:00",
-  "title": "Snowflake director Teresa Briggs sells $880,680 in company stock",
-  "title_zh": "Snowflake董事Teresa Briggs出售价值880,680美元的公司股票",
-  "body": "",
-  "summary": "Snowflake董事Teresa Briggs出售880,680美元公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/snowflake-director-teresa-briggs-sells-880680-in-company-stock-93CH-5080893",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f7d5eb6afa7b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1857884622967809572,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "84513ca19ff1a071",
-  "ts": "2026-12-11T10:15:37+08:00",
-  "title": "亨廷顿银行股价夜盘下跌5%，此前有报道称该行发生网络安全事件",
-  "title_zh": "",
-  "body": "亨廷顿银行股价夜盘下跌5%，此前有报道称该行发生网络安全事件。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctkts6052179.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "53e185749d13",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13681644568320862665,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
  }
 ]
