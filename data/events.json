@@ -1,5 +1,30 @@
 [
  {
+  "id": "b059297433f3a130",
+  "ts": "2026-12-17T18:57:31+08:00",
+  "title": "有研硅：重组相关主体买卖股票核查无内幕交易",
+  "title_zh": "有研硅：重组相关主体买卖股票核查无内幕交易",
+  "body": "有研硅公告称，公司就发行股份及支付现金购买资产并募集配套资金暨关联交易的内幕信息知情人买卖股票情况完成专项核查。自查期间为2026年2月28日至2026年12月2日，核查范围内，中信证券自营、资管等账户存在股票买卖，部分自然人存在股票买卖或期权行权行为，相关方均声明不存在内幕交易，律师核查未发现内幕交易情形。",
+  "summary": "有研硅完成内幕信息知情人股票买卖核查，未发现内幕交易。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvn0898819.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "可能影响有研硅股价及市场对重组预期。",
+  "cluster_id": "51669a39218b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16653713324583441859,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "da1ce6e7fc677c69",
   "ts": "2026-12-17T18:55:44+08:00",
   "title": "俄罗斯任命的官员称，乌克兰袭击卢甘斯克地区俄罗斯控制区域，造成一人死亡，三人受伤",
@@ -210,16 +235,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 77.2,
+  "score": 79.2,
   "level": "L2",
   "impact": "可能吸引更多资金流入香港基金市场，间接影响相关资产价格。",
   "cluster_id": "124ecba9ebdd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 12404911197817078832,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary",
   "tries": 1
  },
@@ -3852,18 +3878,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "f5d59a866568",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 17078142438164224152,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=6 burst=3",
   "tries": 1
  },
  {
@@ -502569,29 +502596,5 @@
   "sh": 2388319987940406152,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "3f1409421a7a750a",
-  "ts": "2026-12-11T03:01:58+08:00",
-  "title": "纽约期金失守3730美元/盎司，日内跌1.89%",
-  "title_zh": "",
-  "body": "纽约期金失守3730美元/盎司，日内跌1.89%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstvy6206622.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3c419a3cde87",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4668913399508689800,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
