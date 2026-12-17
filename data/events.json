@@ -1,5 +1,53 @@
 [
  {
+  "id": "67290cb7942bcf0b",
+  "ts": "2026-12-17T23:34:37+08:00",
+  "title": "俄罗斯总统普京：俄罗斯对对话和恢复关系持开放态度",
+  "title_zh": "",
+  "body": "俄罗斯总统普京：俄罗斯对对话和恢复关系持开放态度。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "36f8e5d64cec",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14831892881969514224,
+  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d85fd398682d25d7",
+  "ts": "2026-12-17T23:34:35+08:00",
+  "title": "泰特、凯斯勒及英伟达董事会受邀参加参议院小组委员会听证会",
+  "title_zh": "",
+  "body": "泰特、凯斯勒及英伟达董事会受邀参加参议院小组委员会听证会。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmkz1429719.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "73e906effd0d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8651422059065266377,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "5ca7c3e8317bcd6c",
   "ts": "2026-12-17T23:33:18+08:00",
   "title": "美国人口普查局：移民人数下降导致美国人口增长放缓",
@@ -12,16 +60,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "美国经济放缓可能影响全球市场。",
   "cluster_id": "73693782bee7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5088722564544553379,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -236,16 +285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4508fac8b69a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8542771343868881186,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "56f07b96ab6c3cf8",
@@ -335,17 +385,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.7,
+  "score": 44.4,
   "level": "L0",
   "impact": "",
   "cluster_id": "6d00840b52d0",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3215245464466856583,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=Y spread=4 burst=5"
  },
  {
   "id": "225217e5bc253a26",
@@ -13181,18 +13232,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "可能引发市场对金融安全担忧，影响相关板块表现。",
   "cluster_id": "40cff57d3a62",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3254274132205250128,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502391,57 +502443,6 @@
   "pushed": false,
   "sh": 14285164112177658576,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c379488034b8d49b",
-  "ts": "2026-12-11T11:17:59+08:00",
-  "title": "监督机构称，泰国反对派领导人遭Paragon间谍软件攻击",
-  "title_zh": "",
-  "body": "监督机构称，泰国反对派领导人遭Paragon间谍软件攻击。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6339998.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "969f54573b37",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3526046005580866582,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f938170abeb0fc02",
-  "ts": "2026-12-11T11:17:30+08:00",
-  "title": "中国科学院上海光机所在拉盖尔—高斯激光驱动软组织边界增强质子成像研究中取得重要进展",
-  "title_zh": "中国科学院上海光机所拉盖尔—高斯激光驱动软组织边界增强质子成像研究取得进展",
-  "body": "上海光机所消息，近日，中国科学院上海光学精密机械研究所超强激光科学与技术全国重点实验室联合上海交通大学医学院单位，在激光驱动软组织边界增强质子成像研究方面取得重要进展。研究团队利用相对论强度拉盖尔—高斯（Laguerre—Gaussian，LG）激光与纳米级碳氢（CH）薄膜靶相互作用，获得了具有环形空间分布的质子束，并实现了生物样品软组织边界的高对比度成像。研究验证了环形质子束在生物软组织边界增强成像中的独特优势，为激光驱动质子束的空间结构调控及高对比度质子成像提供了新的实验依据。同时，该研究为发展与传统X射线成像互补的新型辐射成像技术开辟了新的途径。相关成果在生物组织成像、医学影像诊断和质子治疗引导等领域具有潜在应用价值。",
-  "summary": "上海光机所利用拉盖尔—高斯激光实现软组织边界质子成像，验证环形质子束成像优势。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6339747.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "795135746706",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 664498336362137147,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
