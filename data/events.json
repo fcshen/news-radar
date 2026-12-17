@@ -1,5 +1,54 @@
 [
  {
+  "id": "e84cc2d2372fbc48",
+  "ts": "2026-12-18T02:31:45+08:00",
+  "title": "Anthropic在其他应用中新增Claude快速书写听写功能",
+  "title_zh": "",
+  "body": "Anthropic在其他应用中新增Claude快速书写听写功能。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenrsx1384742.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7a930dfcc931",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10458862645922403602,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "d316a43fe761311a",
+  "ts": "2026-12-18T02:30:23+08:00",
+  "title": "上海黄金交易所黄金T+D 12月17日（周四）晚盘收盘上涨1.21%报801.56元/克",
+  "title_zh": "上海黄金交易所黄金T+D 12月17日（周四）晚盘收盘上涨1.21%报801.56元/克",
+  "body": "上海黄金交易所白银T+D 12月17日（周四）晚盘收盘上涨2.62%报10450.0元/千克。",
+  "summary": "上海黄金交易所黄金T+D 12月17日收盘上涨1.21%，报801.56元/克；白银T+D上涨2.62%，报10450.0元/千克。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "黄金价格上涨可能影响相关黄金ETF和期货价格。",
+  "cluster_id": "6e940cd09def",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1226344727249126739,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "4daae3db683eb44e",
   "ts": "2026-12-18T02:30:03+08:00",
   "title": "上期所原油期货夜盘收涨3.59%，报582.80元人民币/桶",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "26b1f12b360e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 613101069109076023,
-  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
   "id": "ecfdda7021553de1",
@@ -9980,16 +10030,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "科技股表现或影响相关ETF表现。",
   "cluster_id": "044ccb957a03",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14720299289209745026,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -10700,17 +10751,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "期货市场涨跌可能影响相关板块股票表现。",
   "cluster_id": "8760956d5b86",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12841142522616940921,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502275,56 +502327,6 @@
   "pushed": false,
   "sh": 10805039405757082719,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c842d66b0e50f1c4",
-  "ts": "2026-12-11T14:15:14+08:00",
-  "title": "洋浦海关多措并举安商惠企 助力海南自贸港“样板间”建设",
-  "title_zh": "洋浦海关多措并举安商惠企 助力海南自贸港“样板间”建设",
-  "body": "中新网儋州12月11日电 (张月和)“畅营自贸港 惠企在一线”安商惠企之先进制造业专场新闻发布会10日在海南洋浦经济开发区举行。洋浦海关综合业务处副处长林光会上介绍，洋浦海关锚定儋州洋浦海南自贸港“样板间”定位，统筹政策落地、监管创新和助企服务，着力把政策制度优势转化为企业发展实效。",
-  "summary": "洋浦海关举办新闻发布会，介绍助力海南自贸港建设的措施。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10746819.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "海南自贸港政策或对相关行业带来正面影响。",
-  "cluster_id": "a57ee07517d3",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 2873270788677118994,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b7dbc37e19fc5b77",
-  "ts": "2026-12-11T14:15:00+08:00",
-  "title": "Oil Prices Slide as Markets Bet on a Middle East Supply Recovery",
-  "title_zh": "OilPrices：油价下跌，中东供应恢复预期升温",
-  "body": "Crude oil prices are on course for a deep drop this week, with Brent at below $90 per barrel and WTI slipping below $80 per barrel, amid reports about surging oil exports from the Middle East and despite other reports saying some shipowners were reluctant to take jobs on the Persian Gulf routes. At the time of writing, Brent crude was trading at $88.07 per barrel, and West Texas Intermediate was trading at $79.73 per barrel, with Brent shedding more than $2 per barrel and WTI losing over $3 per barrel since Monday. The price decline followed a…",
-  "summary": "油价本周大幅下跌，Brent和WTI均跌破90美元/桶和80美元/桶，尽管有消息称部分船东不愿在中东航线接单。",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slide-as-Markets-Bet-on-a-Middle-East-Supply-Recovery.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "能源类ETF及期货价格可能受影响，需关注中东地区供应恢复情况。",
-  "cluster_id": "9593e61a8e52",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 16765652957796019261,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
