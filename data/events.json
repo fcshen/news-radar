@@ -1,5 +1,30 @@
 [
  {
+  "id": "d6ebd74fdb87fd57",
+  "ts": "2026-12-17T16:17:29+08:00",
+  "title": "蒙古央行维持政策利率不变，通胀仍处于高位",
+  "title_zh": "蒙古央行维持政策利率不变，通胀仍处于高位",
+  "body": "蒙古央行周四表示，鉴于通胀居高不下、地缘紧张持续，基准利率维持在12.5%不变。蒙古央行称，燃料与进口商品成本推高该国11月通胀至14%。央行补充道：“尽管国际油价有所回落，但地缘冲突持续，不确定性仍处在高位。”在不发生供给冲击的前提下，通胀有望回落，但会在“较长一段时间”内高于央行5%的目标值。",
+  "summary": "蒙古央行维持基准利率12.5%不变，11月通胀达14%，地缘冲突持续影响油价。",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfn6531796.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "可能影响蒙古相关投资品价格。",
+  "cluster_id": "a5ba28603c07",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2457031393914990653,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ad6a754fc2c3962f",
   "ts": "2026-12-17T16:16:47+08:00",
   "title": "浙江新能：张利辞去董事会秘书职务 仍任副总经理",
@@ -37,16 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响瓦楞原纸相关期货交易价格。",
   "cluster_id": "00dbc759e76a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9702589310456095534,
-  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1372,16 +1399,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "欧盟政策变动可能影响中资企业在欧投资，进而影响相关A股和ETF表现。",
   "cluster_id": "b8a334c9b5fa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 1786463449260239617,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502427,30 +502455,5 @@
   "reason": "tier=55 ent=2['美联储', '白宫'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "5e8f5537761f151e",
-  "ts": "2026-12-10T22:21:37+08:00",
-  "title": "特朗普：我们都在努力避免停摆",
-  "title_zh": "",
-  "body": "特朗普：我们都在努力避免停摆。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsihm6641551.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b023e418d75a",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3119878393646899564,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
