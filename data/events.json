@@ -1,5 +1,29 @@
 [
  {
+  "id": "c280a4f02a864a0a",
+  "ts": "2026-12-17T21:27:46+08:00",
+  "title": "沃伦谈卢特尼克听证会：美国人民有权得到答案",
+  "title_zh": "",
+  "body": "沃伦谈卢特尼克听证会：美国人民有权得到答案。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3216916",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "231dad9a5fe4",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13603535651175805687,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "db3c2c662f13b5f5",
   "ts": "2026-12-17T21:27:13+08:00",
   "title": "孟买证券交易所发布交易费用修订通知",
@@ -71,6 +95,31 @@
   "pushed": false,
   "sh": 2370675799051865137,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "64bace3e92325195",
+  "ts": "2026-12-17T21:24:09+08:00",
+  "title": "消息人士：印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作",
+  "title_zh": "消息人士：印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作",
+  "body": "【消息人士：印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作】消息人士称，印度阿达尼集团正探索与靛蓝航空联合创始人拉凯什·甘瓦尔合作，推进其计划中的航空业进军。",
+  "summary": "印度阿达尼集团探索与靛蓝航空联合创始人合作，推进航空业计划。",
+  "url": "https://finance.eastmoney.com/a/202612173958160623.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "阿达尼集团合作进展可能影响相关航空股表现。",
+  "cluster_id": "6a4a62256d53",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 18025550927179072982,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "376cb8796127b2e1",
@@ -410,16 +459,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响市场对美政治局势的预期",
   "cluster_id": "b7ba6aeffb65",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 9831896498297386872,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -634,16 +684,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "可能影响欧元区经济预期，间接影响相关资产估值。",
   "cluster_id": "88979de65dd3",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12143748783554909340,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1008,16 +1059,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.4,
+  "score": 52.1,
   "level": "L1",
   "impact": "",
   "cluster_id": "dfa1add8f73b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5095657369099568804,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "1338a67893249d57",
@@ -502493,55 +502545,5 @@
   "pushed": false,
   "sh": 5807759650792102852,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
- },
- {
-  "id": "757416ad44b513e7",
-  "ts": "2026-12-11T08:46:06+08:00",
-  "title": "Coliseum Capital buys $32.5 million of Universal Technical Institute",
-  "title_zh": "Coliseum Capital收购Universal Technical Institute 3250万美元股份",
-  "body": "",
-  "summary": "Coliseum Capital以3250万美元收购Universal Technical Institute股份。",
-  "url": "https://www.investing.com/news/insider-trading-news/coliseum-capital-buys-325-million-of-universal-technical-institute-93CH-5080804",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "465e188f9555",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 3087235413871637009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "20061e5a9a9dd7fe",
-  "ts": "2026-12-11T08:43:59+08:00",
-  "title": "伊朗民众：以色列政府更迭难改对伊敌对立场",
-  "title_zh": "伊朗民众：以色列政府更迭难改对伊敌对立场",
-  "body": "【伊朗民众：以色列政府更迭难改对伊敌对立场】当地时间10日，以色列议会通过了正直党领导人埃森科特提出的新政府组建方案，内塔尼亚胡政府的任期随即结束，以色列第38届政府正式成立，埃森科特任总理。以色列新政府组建引发多方关注，不少伊朗民众对以色列是否调整对伊朗政策持怀疑态度。他们认为，以方长期对伊朗采取敌对立场，政权更迭很难改变这一基调。",
-  "summary": "以色列新政府成立，伊朗民众对以伊关系调整持怀疑态度。",
-  "url": "https://finance.eastmoney.com/a/202612113953038279.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "386dd635c078",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14751772301662373906,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
