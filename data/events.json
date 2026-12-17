@@ -1,5 +1,29 @@
 [
  {
+  "id": "8e53b16d42172916",
+  "ts": "2026-12-17T19:12:15+08:00",
+  "title": "巴西中央银行表示，正规就业岗位的增长速度普遍放缓",
+  "title_zh": "",
+  "body": "巴西中央银行表示，正规就业岗位的增长速度普遍放缓。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvn0908186.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 18.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "479f7d64ebf9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1454211402881062032,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
   "id": "fa6de3f1b8a3993c",
   "ts": "2026-12-17T19:11:39+08:00",
   "title": "据Axios：AI语音克隆巨头Speechify在受到美国国会调查后加强安全措施，并从其旗舰消费者应用中移除了语音克隆功",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 62.2,
+  "score": 64.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "4c65e45b2af9",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6414296355539166262,
-  "reason": "tier=55 ent=1['美国国会'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['美国国会'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "15ca84716d4773ad",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "ce21f0c22380",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12872257214764005708,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "b088474147b2756b",
@@ -546,6 +572,30 @@
   "sh": 4795019088233821087,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=8 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "b81f64899ff0cd02",
+  "ts": "2026-12-17T19:03:00+08:00",
+  "title": "巴西中央银行预测2026年经常账户余额为-650亿美元（此前预测为-600亿美元）",
+  "title_zh": "",
+  "body": "巴西中央银行预测2026年经常账户余额为-650亿美元（此前预测为-600亿美元）。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1500802.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ccc7631fd292",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18117461652671873786,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  },
  {
   "id": "f45a571b445a9123",
@@ -3088,16 +3138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "ST海王退市可能影响相关投资者及市场情绪。",
   "cluster_id": "fa9a8eae1d50",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14148768202657865994,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502523,55 +502574,5 @@
   "pushed": false,
   "sh": 4936527812794262289,
   "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "8147abe8a89da923",
-  "ts": "2026-12-11T03:36:00+08:00",
-  "title": "巴西参议院通过政府支持法案的主体内容，该法案提议对银行和大型科技公司征收更高税率",
-  "title_zh": "",
-  "body": "巴西参议院通过政府支持法案的主体内容，该法案提议对银行和大型科技公司征收更高税率。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcstwf6536275.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d087407ea1f6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3125615951908635099,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "b17e54754a5fe0c1",
-  "ts": "2026-12-11T03:35:25+08:00",
-  "title": "Trump says US will extend China trade truce ahead of Xi meeting",
-  "title_zh": "特朗普称美将延后与中国贸易休战前 Xi 会谈",
-  "body": "",
-  "summary": "特朗普表示美国将推迟与中国贸易休战前的会谈。",
-  "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/trump-says-us-will-extend-china-trade-truce-ahead-of-xi-meeting",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.9,
-  "level": "L0",
-  "impact": "中美贸易关系不确定性影响市场情绪。",
-  "cluster_id": "9a6ee1246e4d",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 9845317501649635347,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
  }
 ]
