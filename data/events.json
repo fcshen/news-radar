@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "4cb325cfc8f1c17a",
+  "ts": "2026-12-18T03:22:09+08:00",
+  "title": "Israeli settlers attempt to burn down mosque in occupied West Bank",
+  "title_zh": "以色列定居者试图焚烧西岸库尔村清真寺",
+  "body": "Israeli settlers attack a mosque in the village of Kour in Tulkarem governorate and set fire to a nearby truck.",
+  "summary": "以色列定居者在约旦河西岸图尔卡雷姆地区的库尔村攻击清真寺，并点燃附近一辆卡车。",
+  "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "52a0e4e58cf0",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1870860241751780853,
+  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "59dd41be587713b1",
   "ts": "2026-12-18T03:20:56+08:00",
   "title": "伊朗外长阿拉格齐：目前与美国之间不存在严肃的谈判进程",
@@ -6714,18 +6739,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "可能影响中国汽车制造商在美业务及供应链。",
   "cluster_id": "d75015813e88",
   "sources": [
    "CNA Business",
    "Investing.com",
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 774378542477528180,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502281,31 +502307,6 @@
   "pushed": false,
   "sh": 9286914463189257484,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "10b498241fe56d1f",
-  "ts": "2026-12-11T14:43:46+08:00",
-  "title": "Asian FX pressured as dollar holds near 21-month high; yen faces intervention risk",
-  "title_zh": "亚洲外汇受压，美元维持近21个月高点；日元面临干预风险",
-  "body": "",
-  "summary": "美元汇率接近21个月高点，亚洲货币承压，日元干预风险上升。",
-  "url": "https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "美元走强可能影响人民币汇率，影响A股及ETF表现；日元干预可能影响期货市场。",
-  "cluster_id": "0577eec4dffc",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13056042008287138628,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
