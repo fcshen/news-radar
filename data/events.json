@@ -1,5 +1,55 @@
 [
  {
+  "id": "0b597fa38e438b70",
+  "ts": "2026-12-17T13:51:26+08:00",
+  "title": "机构：日本央行议息在即，高市早苗提名委员投票成焦点",
+  "title_zh": "机构：日本央行议息在即，高市早苗提名委员投票成焦点",
+  "body": "金十数据12月17日讯，三井住友DS资产管理公司策略师Masahiro Ichikawa表示，市场普遍预计日本央行将于周五把利率上调至1.50%，一大关注焦点是政策委员会委员浅田统 一郎和佐藤绫野是否会投票支持加息。如果两人投赞成票，市场参与者可能将此解读为首相高市早苗领导的政府愿意接受大约每三个月加息一次的节奏。浅田统一郎和佐藤绫野均由高市早苗提名，被视为鸽派委员，两人曾在9月投票反对日本央行将利率上调至1.25%。",
+  "summary": "日本央行议息在即，关注提名委员投票结果。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "关注日元走势及日本经济政策影响。",
+  "cluster_id": "b13aeb46e4d4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 363480404752167952,
+  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "498b94dd50b5aa9b",
+  "ts": "2026-12-17T13:50:47+08:00",
+  "title": "大商所苯乙烯主力合约大涨6%",
+  "title_zh": "",
+  "body": "大商所苯乙烯主力合约大涨6%，报9058元/吨。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261217/c682985963.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f1005ec2b88a",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 16589369446637251565,
+  "reason": "tier=55 ent=1['大商所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
   "id": "a076c9bfe78cd5b9",
   "ts": "2026-12-17T13:50:07+08:00",
   "title": "上海：加快养老机器人、陪伴机器人、人工智能生活助手等智能服务应用",
@@ -50,6 +100,31 @@
   "engine": "primary"
  },
  {
+  "id": "4926eb8fc01c3667",
+  "ts": "2026-12-17T13:49:09+08:00",
+  "title": "AI“鬼故事”：大多收入来自循环融资 芯片、大模型和云厂商无一例外！",
+  "title_zh": "AI“鬼故事”：大多收入来自循环融资 芯片、大模型和云厂商无一例外！",
+  "body": "【AI“鬼故事”：大多收入来自循环融资 芯片、大模型和云厂商无一例外！】过去几个月，市场对人工智能（AI）领域“循环融资”的担忧持续升温。如今，一位分析师把这层关系算得更清楚了。Panmure Liberum的投资策略师 Joachim Klement 周三重新计算了国际清算银行（BIS）此前公布的一组数据。这些数据显示，截至今年4月，人工智能行业的大部分收入来自循环融资。",
+  "summary": "分析师计算数据显示，AI行业大部分收入依赖循环融资。",
+  "url": "https://finance.eastmoney.com/a/202612173957829812.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "AI行业融资模式可能影响相关产业链公司估值。",
+  "cluster_id": "e420572b7872",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7544801286743032899,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e7e233131d156c71",
   "ts": "2026-12-17T13:49:08+08:00",
   "title": "苹果Vision Pro，中国区难觅现货",
@@ -87,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "智能终端行业可能受益，关注相关产业链公司动态。",
   "cluster_id": "1eb903bebe87",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14084168391125751559,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -112,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "人工智能相关企业及产业链可能受益",
   "cluster_id": "5d739d2bdda7",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16619596402552476995,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -350,6 +427,31 @@
   "engine": "primary"
  },
  {
+  "id": "8c60a01ac6951cae",
+  "ts": "2026-12-17T13:44:13+08:00",
+  "title": "日本民众广岛集会抗议 要求政府坚持“无核三原则”",
+  "title_zh": "日本民众广岛集会抗议 要求政府坚持“无核三原则”",
+  "body": "中新网12月17日电 综合外媒报道，当地时间16日，核爆受害者团体、和平团体等民间组织在日本广岛市核爆圆顶屋前举行集会。抗议者对日本政府相关动向“深感担忧”，呼吁政府坚持“无核三原则”。",
+  "summary": "日本广岛核爆受害者团体和平团体集会，呼吁政府坚持无核三原则。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750248.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1924af26cd62",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 8722366810475690384,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f173faa6d5bd151e",
   "ts": "2026-12-17T13:43:40+08:00",
   "title": "日本航空将于1月至2月上调国际航线燃油附加费",
@@ -397,6 +499,30 @@
   "sh": 2601604219062986296,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "e88ff71c7c5f493a",
+  "ts": "2026-12-17T13:42:51+08:00",
+  "title": "壹视界·心相知 | 榫卯相扣跨山海",
+  "title_zh": "",
+  "body": "2025年10月，美国青少年教育交流团跨洋而来，度过了一段愉快又充满收获的旅程，并与中国伙伴们在交流活动中共同搭建起一座“鲁班桥”。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750186.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2a10261b602d",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 4632230582185706893,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "44467685fbf19534",
@@ -497,6 +623,56 @@
   "pushed": false,
   "sh": 12324369781155635615,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "04ab6d53e23ba5e4",
+  "ts": "2026-12-17T13:40:54+08:00",
+  "title": "Why are the Houthis targeting Yemen’s coastguard?",
+  "title_zh": "胡塞武装为何攻击也门海岸警卫队？",
+  "body": "Over a decade of embargoes, blockades and naval raids have not been enough to cut the armed group s weapons supplies.",
+  "summary": "胡塞武装持续多年遭封锁和海军袭击，武器供应未受影响。",
+  "url": "https://www.aljazeera.com/news/2026/12/17/why-are-the-houthis-targeting-yemens-coastguard?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9340503a9c86",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4692373184253874707,
+  "reason": "tier=55 ent=1['houthi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d7b70b257d76a48f",
+  "ts": "2026-12-17T13:40:39+08:00",
+  "title": "近镜头｜“中美关系历史性、标志性一年”",
+  "title_zh": "近镜头｜“中美关系历史性、标志性一年”",
+  "body": "从北京到华盛顿，从深圳到迈阿密，国家主席习近平与美国总统特朗普年内四次会晤，每一次“跨越太平洋的握手”都持续刷屏，引发全球关注。两国元首密集互动，不断为中美关系巨轮稳健前行校准航向、注入动力。",
+  "summary": "国家主席习近平与美国总统特朗普年内四次会晤，两国元首密集互动。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750179.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "中美关系动态影响市场情绪及投资预期。",
+  "cluster_id": "48d55199a9a0",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 14749202748943435288,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -2185,16 +2361,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cbe926afda70",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 7531514001939940105,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502191,180 +502368,5 @@
   "sh": 10594467274640728817,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "cb5aef4edf7b0322",
-  "ts": "2026-12-10T20:10:56+08:00",
-  "title": "Xiaomi 18标准版手机正式发布",
-  "title_zh": "Xiaomi 18标准版手机正式发布",
-  "body": "金十数据12月10日讯，小米今晚举办新品发布会，Xiaomi 18标准版手机正式发布，该机搭载第六代骁龙8至尊版处理器（骁龙8Elite Gen6，采用2nmGAA工艺）、徕卡“双2亿”影像系统，定价5499元起。",
-  "summary": "小米发布Xiaomi 18标准版，搭载骁龙8Elite Gen6处理器，徕卡影像系统，定价5499元起。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响手机产业链相关股票表现",
-  "cluster_id": "5c31d4867834",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1100328238852736051,
-  "reason": "tier=55 ent=1['xiaomi'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "669b0f31734f921f",
-  "ts": "2026-12-10T20:10:49+08:00",
-  "title": "加息已经落地，国际金却还在反复；今晚这份CPI，或许才是它能不能缓过来的关键",
-  "title_zh": "",
-  "body": "今晚顺姐在直播间，一起看数据怎么落地 >>>",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 70.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "4c76174fe8bb",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 11793413949549034604,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=0 burst=1",
-  "tries": 1
- },
- {
-  "id": "ed74b789219c007f",
-  "ts": "2026-12-10T20:10:37+08:00",
-  "title": "OPPO将推出独立相机",
-  "title_zh": "OPPO将推出独立相机",
-  "body": "OPPO首席产品官刘作虎今日透露，OPPO新相机已在路上，证实了此前关于OPPO将推出独立相机的消息。同时，刘作虎披露了新相机的部分配置，包括双摄、1英寸大底、超大光圈和17档动态范围。（科创板日报）",
-  "summary": "OPPO确认将推出独立相机，配置包括双摄、1英寸大底等。",
-  "url": "https://news.10jqka.com.cn/20261210/c682761799.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "数码相机行业可能受影响，相关产业链公司股价波动可能加剧。",
-  "cluster_id": "44dc438c42af",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17008029165860782859,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "15ad14855e11b975",
-  "ts": "2026-12-10T20:10:24+08:00",
-  "title": "卢伟冰：过去一年内存成本暴涨近四倍",
-  "title_zh": "卢伟冰：过去一年内存成本暴涨近四倍",
-  "body": "【卢伟冰：过去一年内存成本暴涨近四倍】12月10日，小米集团总裁卢伟冰在小米新品发布会上表示，过去一年，内存成本暴涨了近四倍，整个行业都面临着前所未有的挑战。“这也是我个人从业20多年来压力最大的一年。”",
-  "summary": "小米集团总裁卢伟冰表示，过去一年内存成本上涨近四倍。",
-  "url": "https://finance.eastmoney.com/a/202612103952547591.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "内存价格上涨可能影响相关产业链公司成本和盈利。",
-  "cluster_id": "650747ad5922",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18270890505343905216,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7974b64a054bd4d6",
-  "ts": "2026-12-10T20:09:57+08:00",
-  "title": "陕南三市联合赴沪推介 29个绿色循环经济合作项目集中签约",
-  "title_zh": "陕南三市联合赴沪推介 29个绿色循环经济合作项目集中签约",
-  "body": "中新网陕西汉中12月10日电 (记者 李一璠)记者10日从汉中市委宣传部获悉，由陕西省商务厅、汉中市政府、安康市政府、商洛市政府共同主办，汉中市政府牵头承办的第十三届陕南绿色循环经济项目合作推介会当日在上海举行，吸引了来自长三角区域的180余家企业、商协会代表等参加。",
-  "summary": "陕南三市在上海推介29个绿色循环经济合作项目，吸引180余家企业参加。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746424.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "绿色经济项目合作可能影响相关产业链企业表现。",
-  "cluster_id": "9e2a0ebbfdd1",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 13039264644585934788,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d4531237415c9db0",
-  "ts": "2026-12-10T20:09:23+08:00",
-  "title": "印度证券交易委员会（SEBI）提议，新ESG服务商的净资产标准为500万卢比",
-  "title_zh": "",
-  "body": "印度证券交易委员会（SEBI）提议，新ESG服务商的净资产标准为500万卢比。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "319e2f762cbd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6882696156601960534,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "00e9ba8409e7e134",
-  "ts": "2026-12-10T20:09:19+08:00",
-  "title": "美国众议员拉斯金要求联邦调查局局长帕特尔在年底前作证",
-  "title_zh": "",
-  "body": "美国众议员拉斯金要求联邦调查局局长帕特尔在年底前作证。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-10/detail-inkcsaxz6019307.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e715c53f8885",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1742338797200572736,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1"
  }
 ]
