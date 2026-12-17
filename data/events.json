@@ -1,5 +1,81 @@
 [
  {
+  "id": "072a317f7e12145c",
+  "ts": "2026-12-17T23:18:14+08:00",
+  "title": "加拿大监管机构表示，鉴于当前形势，稳定缓冲机制仍然适用",
+  "title_zh": "",
+  "body": "加拿大监管机构表示，鉴于当前形势，稳定缓冲机制仍然适用。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfcc1554959.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "53247f4ce0e7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4963584623824054577,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "789a65d554c74302",
+  "ts": "2026-12-17T23:17:39+08:00",
+  "title": "KuCoin Global to challenge EU transaction ban over Russia sanctions, urges affected users to withdraw funds",
+  "title_zh": "KuCoin Global 挑战欧盟交易禁令，敦促受影响用户提现",
+  "body": "KuCoin Global plans to challenge an EU transaction ban and has advised affected users to withdraw funds before Jan. 7.",
+  "summary": "KuCoin Global 计划挑战欧盟对俄制裁下的交易禁令，建议受影响用户在1月7日前提现。",
+  "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.2,
+  "level": "L2",
+  "impact": "可能影响加密货币市场情绪，需关注相关法规变动。",
+  "cluster_id": "2c70a08a4b63",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": true,
+  "sh": 15428528866593325,
+  "reason": "tier=55 ent=1['russia'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "1f4d64273cfdcb66",
+  "ts": "2026-12-17T23:16:12+08:00",
+  "title": "Lutnick rejects allegations of weak China chip controls in fiery US Senate hearing",
+  "title_zh": "卢特尼克在激烈的美参议院听证会上否认中国芯片控制薄弱指控",
+  "body": "In a highly charged, combative hearing, US Commerce Secretary Howard Lutnick on Thursday defended American export controls as senators pressed him on how Nvidia technology had reached the Asian giant. Testifying before the Senate Banking Committee in the latest round of congressional scrutiny over the diversion of advanced chips to China, Lutnick said national security was his top priority. He acknowledged that people were “trying to smuggle chips into China all the time”, saying the Commerce...",
+  "summary": "美国商务部长卢特尼克在参议院听证会上为美国出口控制辩护，称国家安全为首要任务。",
+  "url": "https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 73.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "b70a088ab9a4",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 859092281663827064,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "da42ccc4f3751b80",
   "ts": "2026-12-17T23:15:38+08:00",
   "title": "Qt Group在全球范围内裁减181个岗位",
@@ -22,6 +98,30 @@
   "pushed": false,
   "sh": 16007120846753064648,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fcb1c02cd21ddbc1",
+  "ts": "2026-12-17T23:15:25+08:00",
+  "title": "两位业内人士称，俄罗斯12月原油加工量仍处于苏联解体以来的低位，仅为名义炼油产能的一半",
+  "title_zh": "",
+  "body": "两位业内人士称，俄罗斯12月原油加工量仍处于苏联解体以来的低位，仅为名义炼油产能的一半。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a6cd468bef65",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4688041051899496301,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "9dbd5cea20169a85",
@@ -351,17 +451,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "19ae9c9d7043",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4247105849102177682,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "ee2c4be6423491a1",
@@ -502347,107 +502449,5 @@
   "sh": 13407700140349617206,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e8f0e917c76a6a22",
-  "ts": "2026-12-11T11:00:30+08:00",
-  "title": "我国新承担三个国际标准组织技术机构秘书处",
-  "title_zh": "我国新承担三个国际标准组织技术机构秘书处",
-  "body": "记者今天从国家标准委了解到，我国在国际标准化组织（ISO）和国际电工委员会（IEC）智慧和可持续城市和社区联合技术委员会框架下，近期成功推动设立信息通信技术与数字化、智慧和可持续城市和社区系统、社区方面3个分技术委员会，并由我国承担秘书处工作；2名中国专家当选分技术委员会主席。这是我国为国际标准组织贡献中国力量、推动全球智慧城市标准体系建设的重要成果，也意味着中国将在全球智慧城市规则制定中发挥更大作用。（央视新闻）",
-  "summary": "我国在国际标准化组织下设立3个分技术委员会，承担秘书处工作，中国专家当选主席。",
-  "url": "https://news.10jqka.com.cn/20261211/c682780906.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a3028c1b8510",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 18112448821954075557,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "644e1a7da0b4d29c",
-  "ts": "2026-12-11T11:00:22+08:00",
-  "title": "韩国央行表示，11月份外国投资者对韩国本地股票的净投资额为-148.9亿美元，而10月份为-193.1亿美元",
-  "title_zh": "韩国央行：11月外国投资者净投韩股-148.9亿",
-  "body": "韩国央行表示，11月份外国投资者对韩国本地股票的净投资额为-148.9亿美元，而10月份为-193.1亿美元。",
-  "summary": "韩国央行公布11月外国投资者净投韩股-148.9亿美元，较10月减少。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzm3368191.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.3,
-  "level": "L0",
-  "impact": "韩股资金流向或影响区域市场情绪。",
-  "cluster_id": "6bcee93f319e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16669165001640574679,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "253e2042e2c41fa9",
-  "ts": "2026-12-11T11:00:21+08:00",
-  "title": "PTA连续主力合约日内跌2%，现报5992.00元",
-  "title_zh": "",
-  "body": "PTA连续主力合约日内跌2%，现报5992.00元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzv6324009.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0589648572d8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13572452928839289699,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a517622065068da1",
-  "ts": "2026-12-11T11:00:14+08:00",
-  "title": "泰国SET指数开盘下跌1.1%，报1439.17点",
-  "title_zh": "",
-  "body": "泰国SET指数开盘下跌1.1%，报1439.17点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctqzt4974974.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1bd028409231",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14000497415623354882,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
