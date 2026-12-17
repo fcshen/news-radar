@@ -1950,16 +1950,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 55.0,
+  "score": 57.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "1bb4d63a444a",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "NYT Business"
   ],
   "pushed": false,
   "sh": 4270980441332257912,
-  "reason": "tier=80 ent=2['nvidia', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['nvidia', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
