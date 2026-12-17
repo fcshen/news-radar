@@ -1,5 +1,29 @@
 [
  {
+  "id": "ba8fed5bfe2ab187",
+  "ts": "2026-12-18T03:46:45+08:00",
+  "title": "美元指数DXY日内跌幅达0.50%，现报106.06",
+  "title_zh": "",
+  "body": "美元指数DXY日内跌幅达0.50%，现报106.06。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2b176a70053c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14610750073979882950,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "6774ddbf60002d67",
   "ts": "2026-12-18T03:44:56+08:00",
   "title": "美国总统特朗普谈及爱泼斯坦案：相关指控受害者原本有机会在国会宣誓作证",
@@ -459,16 +483,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.2,
+  "score": 35.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "dec444fb49bd",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 1230156988316395558,
-  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502279,32 +502304,6 @@
   "pushed": false,
   "sh": 12112846836856310406,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2f7b295bb11318bd",
-  "ts": "2026-12-11T14:58:10+08:00",
-  "title": "数据港：已建成并运营36座数据中心",
-  "title_zh": "数据港：已建成并运营36座数据中心",
-  "body": "数据港在12月11日举行的2026年第三季度业绩说明会上表示，公司算力业务处于业务启动与初步布局的转型初期。公司已建成并运营36座数据中心，在运营总电力容量达401MW，折合5kW标准机柜80200个，实现了京津冀、长三角、粤港澳大湾区东部枢纽及西部相应核心区域的布局。",
-  "summary": "数据港已建成并运营36座数据中心，总电力容量401MW。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvii3421737.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "数据中心业务扩张或影响相关产业链公司股价。",
-  "cluster_id": "57c6613173da",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1847475894271878945,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
