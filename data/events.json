@@ -1,5 +1,29 @@
 [
  {
+  "id": "19e9d44f04ae3f5c",
+  "ts": "2026-12-18T01:02:34+08:00",
+  "title": "Box公司股价在与Anthropic达成协议后迅速转涨",
+  "title_zh": "",
+  "body": "Box公司股价在与Anthropic达成协议后迅速转涨。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenmmh0875323.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "dc9a36a784bb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4945147141053744090,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "13400dab6e8604b1",
   "ts": "2026-12-18T01:01:38+08:00",
   "title": "Anthropic推出AI生成的生物学线索开放目录",
@@ -206,16 +230,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "ed4a37596bc1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8502455825738919486,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "bd8e435dd7d0d943",
@@ -241,6 +266,31 @@
   "pushed": false,
   "sh": 3403945732485027706,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "4a794a4eb45baa22",
+  "ts": "2026-12-18T01:00:01+08:00",
+  "title": "Nike is set to report earnings after the bell. Here's what to expect",
+  "title_zh": "耐克将在收盘后发布财报",
+  "body": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
+  "summary": "耐克预计周四发布第二季度财报，试图向投资者证明其正在调整业务规模。",
+  "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "耐克财报可能影响相关股票及ETF表现。",
+  "cluster_id": "f4a9b3e32ee5",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 118826480858908693,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "8889fa5514ce8e76",
@@ -1082,6 +1132,31 @@
   "pushed": false,
   "sh": 12582194573984465016,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a77471d64c4452cc",
+  "ts": "2026-12-18T00:40:58+08:00",
+  "title": "Looming $7.6 Trillion Options ‘Witching’ Is Largest in History",
+  "title_zh": "史上最大7.6万亿美元期权到期",
+  "body": "The largest-ever options expiration is set to take place on Friday, adding another bit of drama to a stock market dealing with a late-year burst of volatility.",
+  "summary": "周五将迎来史上最大期权到期，市场波动加剧。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "期权到期可能引发市场波动，需关注相关标的波动。",
+  "cluster_id": "cb65450098fe",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1356081632171265274,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502292,79 +502367,5 @@
   "pushed": false,
   "sh": 3028970293409103888,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "4d6d808e48d7bf50",
-  "ts": "2026-12-11T13:03:37+08:00",
-  "title": "离岸人民币同业拆息利率延续稳定，两周期拆息下探逾一周低点",
-  "title_zh": "离岸人民币同业拆息利率延续稳定，两周期拆息下探逾一周低点",
-  "body": "金十数据12月11日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周五显示：主要期限利率延续稳定；其中两周期HIBOR微跌至1.43515%，下探至12月2日以来新低。隔夜HIBOR微升至1.35727%，创12月3日以来新高；一周期的HIBOR小升至1.42758%；一年期HIBOR小跌至1.82515%。点击链接查看历史数据>>",
-  "summary": "离岸人民币香港银行同业拆息(CNH HIBOR)主要期限利率稳定，两周期拆息微跌至逾一周低点。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能反映市场流动性状况。",
-  "cluster_id": "cb0b10203191",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4722155124063606123,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "76e62195e582af12",
-  "ts": "2026-12-11T13:03:32+08:00",
-  "title": "India’s Data Center Boom Faces Backlash",
-  "title_zh": "印度数据中心繁荣遭遇抵制",
-  "body": "India’s AI ambitions are colliding with new grassroots resistance. From Visakhapatnam on India’s east coast to Thane outside Mumbai, residents are challenging massive data center projects over water, power and their impact on local communities. Aryan Gupta reports. (Source: Bloomberg)",
-  "summary": "印度多地居民反对大型数据中心项目，因水资源、电力及对社区影响。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-data-center-boom-faces-backlash-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "12f10630e883",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 9598599144271105600,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1feec69d7cbde90f",
-  "ts": "2026-12-11T13:03:22+08:00",
-  "title": "MINIMAX股价午后一度飙升近21%",
-  "title_zh": "",
-  "body": "MINIMAX股价午后一度飙升近21%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctvir4939793.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "25c74822d89a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8052871053240838,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
  }
 ]
