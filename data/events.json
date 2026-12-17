@@ -111,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "04654c3e2638",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7210932624956465185,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ffa3148e5e4d800f",
@@ -447,6 +448,31 @@
   "sh": 12140541826283161162,
   "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "tries": 1
+ },
+ {
+  "id": "156a4f5a9e9149d1",
+  "ts": "2026-12-18T02:17:15+08:00",
+  "title": "Qatar grant aims to ease Gaza’s fuel crisis",
+  "title_zh": "卡塔尔资助加沙燃料危机",
+  "body": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
+  "summary": "卡塔尔将资助加沙2.7百万升燃料，缓解能源短缺。",
+  "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "63b5883ace17",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1503890604337455663,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b98a00431aced950",
@@ -3421,16 +3447,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8c835b1b0bd3",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 267584095881539092,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -4216,16 +4243,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "外围股市上涨，或提振市场信心。",
   "cluster_id": "60c88575e405",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4208088244390769624,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502301,32 +502329,6 @@
   "pushed": false,
   "sh": 10223247433110717937,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2d5d6ec95b26decf",
-  "ts": "2026-12-11T14:15:18+08:00",
-  "title": "优刻得：乌兰察布智算中心E栋处于待建设状态",
-  "title_zh": "优刻得：乌兰察布智算中心E栋待建",
-  "body": "优刻得在2026年第三季度业绩说明会上表示，乌兰察布智算中心为公司自建项目，E栋现阶段处于待建设状态，后续启动建设资金主要来源于公司自有及自筹资金。公司拟在银行间债券市场注册发行中期票据，首期募集资金拟用于乌兰察布智算中心及智算集群建设运营项目，相关注册工作正有序推进。公司将根据项目进度与经营现金流情况，统筹自有资金、银行授信及债券融资等工具，在保障业务发展资金需求的同时，优化资本结构，提升公司价值和股东回报。(人民财讯)",
-  "summary": "优刻得乌兰察布智算中心E栋待建，资金来源自有及自筹，拟发行中期票据。",
-  "url": "https://news.10jqka.com.cn/20261211/c682788066.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "数据中心建设影响业绩预期，中期票据发行可能影响资本结构。",
-  "cluster_id": "171afec7e6c8",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10805039405757082719,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
