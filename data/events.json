@@ -1,5 +1,55 @@
 [
  {
+  "id": "ca71889076a5e050",
+  "ts": "2026-12-17T21:34:20+08:00",
+  "title": "SK海力士ADR在美国盘前交易中涨幅收窄",
+  "title_zh": "",
+  "body": "SK海力士ADR在美国盘前交易中涨幅收窄。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d3eb963480a6",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6263809490340291586,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "e1eaf91fe9a09560",
+  "ts": "2026-12-17T21:34:03+08:00",
+  "title": "克里姆林宫消息称，俄罗斯与乌克兰之间的临时停火将延伸至黑海，前提是基辅不在该地区实施打击",
+  "title_zh": "",
+  "body": "克里姆林宫消息称，俄罗斯与乌克兰之间的临时停火将延伸至黑海，前提是基辅不在该地区实施打击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfcc1475756.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 69.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "d6d6a1e43a90",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2262211742974342776,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "417bd1a7da0ae86c",
   "ts": "2026-12-17T21:33:46+08:00",
   "title": "美光科技股价盘前涨幅收窄至不足1%",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b635bfc55be7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6223416591815582488,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "3782e3d76d2931eb",
@@ -61,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "可能影响全球气候及商品价格，需关注相关行业及期货市场动态。",
   "cluster_id": "f6c238fb931f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5648844601801992581,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -243,6 +295,30 @@
   "sh": 10011167200608974171,
   "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "ad3ddc884c20eadf",
+  "ts": "2026-12-17T21:30:20+08:00",
+  "title": "美国上周首次申领失业救济人数为18.1万人 低于预期",
+  "title_zh": "",
+  "body": "美国上周首次申领失业救济人数为18.1万人，预估为19.5万人。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612173958164446.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "577551938084",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7262530150266962512,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "f0646e561d3ba5e1",
@@ -1417,11 +1493,12 @@
   "impact": "",
   "cluster_id": "08f617472b4d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 5737554748859446077,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "tries": 1
  },
  {
@@ -1928,6 +2005,31 @@
   "pushed": false,
   "sh": 12453957437204477718,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "15b298d1bbfee174",
+  "ts": "2026-12-17T21:15:12+08:00",
+  "title": "ECB raises interest rates a quarter point to 2.75%",
+  "title_zh": "欧洲央行上调利率至2.75%，能源价格下降",
+  "body": "Bank’s third increase in borrowing costs this year comes despite a fall in energy prices",
+  "summary": "欧洲央行加息25个基点至2.75%，尽管能源价格下降。",
+  "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.0,
+  "level": "L1",
+  "impact": "可能影响欧元区货币市场，间接影响全球金融市场。",
+  "cluster_id": "f4409c3a2494",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 7533525506979801256,
+  "reason": "tier=80 ent=1['ecb'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "ea4426c4bdded677",
@@ -502441,106 +502543,6 @@
   "pushed": false,
   "sh": 109534793040603049,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "7dc1a3792e152b26",
-  "ts": "2026-12-11T09:00:00+08:00",
-  "title": "Foreign hackers targeted Cyber Command: sources",
-  "title_zh": "外国黑客针对网络司令部：消息来源",
-  "body": "Some intrusion attempts appear to have used a modified version of Artex, an AI hacking tool linked to a Chinese engineer.",
-  "summary": "外国黑客疑似使用修改版Artex工具攻击网络司令部。",
-  "url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
-  "source": "国防一号DefenseOne",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3d5ef8394e39",
-  "sources": [
-   "国防一号DefenseOne"
-  ],
-  "pushed": false,
-  "sh": 6649614190659813658,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6a5b32ad032ff889",
-  "ts": "2026-12-11T08:59:49+08:00",
-  "title": "丽珠医药泽普拉生根除幽门螺杆菌上市申请获受理",
-  "title_zh": "丽珠医药泽普拉生根除幽门螺杆菌上市申请获受理",
-  "body": "12月11日，丽珠医药（000513.SZ；01513.HK）宣布，公司枸橼酸泽普拉生片与适当的抗生素联用以根除幽门螺杆菌（Hp）适应症上市申请已获国家药品监督管理局受理。",
-  "summary": "丽珠医药幽门螺杆菌根除药上市申请获国家药监局受理。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktp3373438.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "丽珠医药股价可能受此消息影响。",
-  "cluster_id": "aac90fa94f69",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 900376734110689234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "c64b8274ff17bf34",
-  "ts": "2026-12-11T08:59:24+08:00",
-  "title": "高盛表示，尽管遭遇油轮袭击，海湾石油出口仍将增长",
-  "title_zh": "",
-  "body": "高盛表示，尽管遭遇油轮袭击，海湾石油出口仍将增长。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkctktx6328938.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "141aa54c98b6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10099737673706777735,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=4"
- },
- {
-  "id": "f4788adc76faf38e",
-  "ts": "2026-12-11T08:58:57+08:00",
-  "title": "Gulf Oil Exports to Rise Despite Tanker Attacks, Goldman Says",
-  "title_zh": "高盛：尽管油轮袭击加剧，海湾石油出口预计仍将增加",
-  "body": "Energy exports from the Persian Gulf are expected to rise this month despite escalating attacks on tankers, as shipowners adapt to persistent threats, according to Goldman Sachs Group Inc.",
-  "summary": "高盛表示，尽管油轮袭击加剧，海湾地区石油出口预计本月将增加。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-11/gulf-oil-exports-to-rise-despite-tanker-attacks-goldman-says",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响能源类ETF及期货价格。",
-  "cluster_id": "e9a442d9d24f",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 63754451594415249,
-  "reason": "tier=80 ent=1['goldman'] pred=3 conv=0 combo=36 rel=17 sev=0 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
  }
 ]
