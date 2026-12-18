@@ -1,5 +1,30 @@
 [
  {
+  "id": "dee94ab7dd95bcc8",
+  "ts": "2026-12-18T13:54:08+08:00",
+  "title": "Kioxia to buy Toshiba's Philippine SSD assembly plant amid AI boom",
+  "title_zh": "Kioxia收购东芝菲律宾SSD工厂",
+  "body": "",
+  "summary": "Kioxia计划收购东芝在菲律宾的SSD组装工厂。",
+  "url": "https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "存储芯片需求可能增加。",
+  "cluster_id": "bf5fe524f665",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 905718451947309061,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c4672580e2c8b474",
   "ts": "2026-12-18T13:52:55+08:00",
   "title": "摩根大通：维持台积电台股“增持”评级，CoWoS产能扩张至2028年仍强劲",
@@ -163,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "电池业务相关公司股价可能受关注。",
   "cluster_id": "76defca69461",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5219578770558339528,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1370,6 +1396,31 @@
   "pushed": false,
   "sh": 7576266288776201488,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "845fed3fa8e02cfa",
+  "ts": "2026-12-18T13:27:09+08:00",
+  "title": "Alibaba’s HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+  "title_zh": "阿里巴巴：HappyWan模型助力AI收入超预期",
+  "body": "Alibaba Group Holding’s annualised recurring revenue (ARR) from artificial intelligence models and application services has surpassed 30 billion yuan (US$4.47 billion), hitting its financial year target three months ahead of schedule on the back of its latest video generation model. The momentum was driven by the launch earlier this month of HappyWan, which was billed as the world’s first AI video model capable of generating 45-second clips in one continuous run. Daily revenue from Alibaba’s...",
+  "summary": "阿里巴巴AI模型及服务年收入超300亿人民币，HappyWan视频生成模型助力提前达成目标。",
+  "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "AI概念股可能受益",
+  "cluster_id": "628c8e3f50bb",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4892527881820690643,
+  "reason": "tier=80 ent=1['alibaba'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -14786,17 +14837,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1e747014a0e5",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14196619277260581190,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "aba4b2b31753ab91",
@@ -502211,56 +502263,6 @@
   "pushed": false,
   "sh": 1728998707793944881,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "eb62c0bfb2088e2d",
-  "ts": "2026-12-11T19:45:56+08:00",
-  "title": "What to Know About the U.S. Blockade of Cuba",
-  "title_zh": "美国封锁古巴：特朗普政府切断石油进口近一年",
-  "body": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
-  "summary": "特朗普政府近一年切断古巴石油进口，加剧人道主义危机。",
-  "url": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "10d2d1c740bd",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 839006871342925830,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=5 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "fe6a4fbb5c8dd07e",
-  "ts": "2026-12-11T19:45:49+08:00",
-  "title": "印度IPO规模连续第三年刷新年度新高",
-  "title_zh": "印度IPO规模连续第三年刷新年度新高",
-  "body": "印度今年IPO募资额达创纪录的1.97万亿卢比（折合213亿美元），连续第三年刷新年度新高，企业借股市强劲反弹、投资者需求旺盛的窗口上市融资。数据显示，在InCred Holdings与Veritas Finance完成发行后，募资总额超越去年1.95万亿卢比（折合211亿美元）的纪录。目前还有多宗上市安排待推进，包括嘉士伯印度，总规模有望继续走高。这波募资热潮料延续至2027年：约116家企业已拿到IPO监管批文，另有90家企业等待审批。高盛认为，外资需求回暖或将进一步提振一级市场。高盛印度融资业务负责人Sunil Khaitan表示：“依托充足的储备项目，叠加外资对基本面扎实的中型企业兴趣持续提升，印度IPO市场2027年有望再创纪录。”",
-  "summary": "印度今年IPO募资额达213亿美元，创纪录新高，116家企业已获IPO批文。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcunez3292981.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "外资需求回暖可能提振一级市场，对相关投资机会有正面影响。",
-  "cluster_id": "924c14b0620c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1760374297126173506,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
