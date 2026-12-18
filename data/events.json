@@ -1,5 +1,104 @@
 [
  {
+  "id": "fde847a650d19600",
+  "ts": "2026-12-19T01:18:46+08:00",
+  "title": "How Burnham Should Handle Donald Trump (Video)",
+  "title_zh": "如何处理唐纳德·特朗普（视频）",
+  "body": "",
+  "summary": "Burnham讨论应对特朗普的策略。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-18/how-burnham-should-handle-donald-trump-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "47baaab08e72",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4688546955579018153,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "371a3667958a2a8e",
+  "ts": "2026-12-19T01:18:35+08:00",
+  "title": "微软因涉嫌侵犯与其人工智能（AI）系统所用计算机处理器相关的专利，已在美国得克萨斯州西区联邦法院被起诉",
+  "title_zh": "微软涉嫌侵犯AI处理器专利被起诉",
+  "body": "专利持有人Neural AI在诉状中称，微软侵犯了其三项专利，这些专利涉及使用图形处理单元（GPU）来处理高负载的AI任务。Neurala曾在2017年至2024年间与微软讨论潜在合作关系，但这家科技巨头最终“选择继续侵权，而不是收购这些专利或支付许可费”。 Neural AI的专利涵盖GPU加速计算技术，该技术最初归AI软件公司Neurala所有。 Neural AI曾于2024年对英伟达提起类似诉讼，该案目前仍在审理中。",
+  "summary": "微软被Neural AI起诉侵犯三项AI处理器相关专利。",
+  "url": "https://wallstreetcn.com/livenews/3217778",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "科技股可能受影响",
+  "cluster_id": "58462a72c80f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3784587776359923784,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "41e5866507070a48",
+  "ts": "2026-12-19T01:18:07+08:00",
+  "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
+  "title_zh": "软银、索尼支持企业开发日本主权物理AI模型",
+  "body": "",
+  "summary": "软银和索尼支持的企业开发日本主权物理AI模型。",
+  "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3c1c73210e63",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 14719470766485604542,
+  "reason": "tier=80 ent=1['softbank'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b70c147a11ae2200",
+  "ts": "2026-12-19T01:17:18+08:00",
+  "title": "联合国安理会通过法国起草的决议，决定逐步撤出联合国驻黎巴嫩临时部队维和力量",
+  "title_zh": "",
+  "body": "联合国安理会通过法国起草的决议，决定逐步撤出联合国驻黎巴嫩临时部队维和力量。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f0be1fef022b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17679036044010539485,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "9387bb4aa38ff81f",
   "ts": "2026-12-19T01:17:11+08:00",
   "title": "惠誉评级：中东局势缓和将支撑2027年经济增长",
@@ -12,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "76231398ea78",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4543979621624903352,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "0306b5c4f69fdc6c",
@@ -185,18 +285,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "72a375967328",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2514029959976796697,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "cf7319c5078cdba5",
@@ -222,6 +323,30 @@
   "sh": 9455313801493187450,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "250597c9e230fbde",
+  "ts": "2026-12-19T01:12:00+08:00",
+  "title": "美股科技七巨头全线上涨",
+  "title_zh": "",
+  "body": "【行情】美股盘中，科技七巨头全线上涨，特斯拉涨超4%，苹果、亚马逊、微软涨超2%，Meta涨超1%，英伟达、谷歌母公司Alphabet双双转涨。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612193959462922.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e112858edfba",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1835513227170832401,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "49f249dfb174092c",
@@ -7523,7 +7648,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "半导体板块可能受影响",
   "cluster_id": "e6be3c8e493d",
@@ -7531,11 +7656,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9234125425197597760,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -502220,130 +502346,5 @@
   "pushed": false,
   "sh": 14448059869383668369,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "37e45b80df201204",
-  "ts": "2026-12-13T04:09:34+08:00",
-  "title": "A Federal Ban on Hemp Sales Is in Effect: Here’s What to Know.",
-  "title_zh": "联邦禁售大麻制品生效：相关事实",
-  "body": "New restrictions on the sale of hemp-derived products began on Friday, effectively outlawing a multibillion-dollar industry of beverages, gummies, cookies and vapes.",
-  "summary": "美国联邦政府开始禁止销售大麻制品，涉及数十亿美元产业。",
-  "url": "https://www.nytimes.com/2026/12/12/business/hemp-ban-edibles-beverages.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cffb8ae4925b",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 540785621761952100,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "207833509dbde81a",
-  "ts": "2026-12-13T04:08:25+08:00",
-  "title": "Why is Trump ramping up pressure on Cuba – and where does Turkiye fit in?",
-  "title_zh": "特朗普加强古巴压力，土耳其或成调解者",
-  "body": "Trump’s push for regime change in Cuba revives a longstanding confrontation, with Turkiye as a potential mediator.",
-  "summary": "特朗普推动古巴政权变革，引发长期对抗，土耳其可能担任调解角色。",
-  "url": "https://www.aljazeera.com/news/2026/12/12/why-is-trump-ramping-up-pressure-on-cuba-and-where-does-turkiye-fit?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "949eea83791b",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 6527340441661736361,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a5123dbfb8dbceef",
-  "ts": "2026-12-13T04:07:06+08:00",
-  "title": "Barcelona move 11 points clear of Real Madrid with 6-0 win over Malaga",
-  "title_zh": "巴塞罗那11分领跑，6-0大胜马拉加",
-  "body": "La Liga leaders Barca put six goals past winless Malaga as Fermin Lopez and Gabriel Jesus both score twice.",
-  "summary": "巴塞罗那在联赛中6-0大胜马拉加，领跑积分榜，Fermin Lopez和Gabriel Jesus各进两球。",
-  "url": "https://www.aljazeera.com/sports/2026/12/12/barcelona-put-six-goals-past-winless-malaga-to-extend-la-liga-lead?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eaf701c92941",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 837715215591156882,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5b7c5993d0f5ac46",
-  "ts": "2026-12-13T04:05:30+08:00",
-  "title": "Well-behaved chatbots may support children, but cannot replace humans",
-  "title_zh": "聊天机器人辅助儿童，但无法替代人类",
-  "body": "",
-  "summary": "研究表明，表现良好的聊天机器人可辅助儿童，但不能完全替代人类。",
-  "url": "https://asia.nikkei.com/opinion/well-behaved-chatbots-may-support-children-but-cannot-replace-humans",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a4b44010e53b",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 10615032741595459010,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b1ada393d5db544c",
-  "ts": "2026-12-13T04:04:39+08:00",
-  "title": "Legend Biotech’s CARVYKTI shows durable results in myeloma at ASH",
-  "title_zh": "Legend Biotech的CARVYKTI在ASH会议上展示持久性骨髓瘤结果",
-  "body": "",
-  "summary": "Legend Biotech在ASH会议上宣布其CARVYKTI在骨髓瘤治疗中表现出持久疗效。",
-  "url": "https://www.investing.com/news/company-news/legend-biotechs-carvykti-shows-durable-results-in-myeloma-at-ash-93CH-5083658",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "CARVYKTI潜在市场表现或影响相关生物制药股",
-  "cluster_id": "0aa6b4d7323d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1393747050757643395,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
