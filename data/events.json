@@ -1,5 +1,30 @@
 [
  {
+  "id": "f1995014bdd94731",
+  "ts": "2026-12-19T03:53:15+08:00",
+  "title": "伊朗要求八国外长联合声明正视地区冲突根源",
+  "title_zh": "伊朗要求八国外长联合声明正视地区冲突根源",
+  "body": "金十数据12月19日讯，伊朗外交部发言人巴加埃回应德国、法国、意大利、英国、埃及、巴基斯坦、沙特和土耳其八国外长关于西亚及海湾地区局势的联合声明，批评有关方面无视地区问题的根源，重复单方面论调。他表示，海湾及霍尔木兹海峡当前的不安全局势源于美国和以色列对伊朗发动军事袭击，并指责欧洲及其他国家参与其中，强调解决问题必须首先明确谴责军事行动。此外，巴加埃批评联合声明忽视巴勒斯坦问题，称在以色列持续对加沙采取军事行动的情况下，仅呼吁其尊重巴勒斯坦人权利无法解决问题。他强调，恢复霍尔木兹海峡安全需要美国停止干涉行动和经济恐怖主义，中东地区的稳定则应通过区域国家合作实现，避免外部军事干预。",
+  "summary": "伊朗外交部发言人回应八国外长联合声明，批评其无视地区冲突根源，强调谴责军事行动和解决巴勒斯坦问题。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "中东地区局势影响能源供应，可能影响相关期货价格。",
+  "cluster_id": "9bcea4d81089",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10481739518820306492,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fcb39a90099dd0d3",
   "ts": "2026-12-19T03:52:15+08:00",
   "title": "机构：2026 年手机系统芯片涨价，旗舰机型高价或将常态化",
@@ -23,6 +48,30 @@
   "sh": 11354243688013448006,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "faa670434ff89a08",
+  "ts": "2026-12-19T03:51:52+08:00",
+  "title": "韩国总统李在明：独立性并非搬迁例外的依据",
+  "title_zh": "",
+  "body": "韩国总统李在明：独立性并非搬迁例外的依据。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "84915c063f95",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 981344927412879443,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "69713e00ba9dd1cb",
@@ -209,18 +258,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.4,
+  "score": 46.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "cb395b7aa44a",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9143098253260466361,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=4 burst=1"
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "a2c4d9907ec59053",
@@ -536,17 +586,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "24c5b3fbf2a8",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13027456711948713089,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "a79ff683f84c8185",
@@ -502266,56 +502317,6 @@
   "pushed": false,
   "sh": 14471694682513559621,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "57907e11a0c5cfb1",
-  "ts": "2026-12-13T10:08:29+08:00",
-  "title": "Britain’s Burnham to push for global AI safety agreement at G20 summit",
-  "title_zh": "英国 Burnham 将在 G20 峰会上推动全球 AI 安全协议",
-  "body": "",
-  "summary": "英国大臣 Burnham 将在 G20 峰会上推动全球人工智能安全协议。",
-  "url": "https://www.investing.com/news/economy-news/britains-burnham-to-push-for-global-ai-safety-agreement-at-g20-summit-5083778",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "64612434c914",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5298451438966278247,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4d8f1398eb9dd680",
-  "ts": "2026-12-13T10:08:04+08:00",
-  "title": "日媒：日本首相拟借G20峰会向欧盟施压，争取日本电动汽车获得优惠待遇",
-  "title_zh": "日媒：日本首相拟借G20峰会向欧盟施压，争取日本电动汽车获得优惠待遇",
-  "body": "金十数据12月13日讯，据日本媒体报道，日本首相高市早苗计划借当地时间本月14日至15日在美国佛罗里达州迈阿密举行的二十国集团（G20）领导人峰会之机，要求欧盟重新考虑将日本电动汽车排除在优惠政策适用范围之外。欧盟近期正在讨论《工业加速法案》（IAA）草案。该法案拟要求电动汽车等重点产业使用的零部件中，至少70%来自欧盟内部，并要求相关产品在欧盟境内组装。如果法案获得通过，在欧盟以外地区生产的电动汽车将无法享受政府补贴和税收优惠。这一动向令日本汽车行业高度警惕。日本车企出口至欧洲市场的大部分电动汽车都在日本等欧盟以外地区的工厂生产。为此，日本政府和企业界正要求欧盟将日本产电动汽车也纳入优惠政策适用范围。",
-  "summary": "日本首相计划在G20峰会期间要求欧盟重新考虑电动汽车优惠政策。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "日本汽车出口受影响，或影响相关产业链公司业绩。",
-  "cluster_id": "9e5c69719e1f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15586818018282156360,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
