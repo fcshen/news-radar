@@ -1,5 +1,78 @@
 [
  {
+  "id": "f078d39a01142e5e",
+  "ts": "2026-12-19T05:37:20+08:00",
+  "title": "Honda's young new CEO says bosses own mistakes. Now he's the boss",
+  "title_zh": "本田新任年轻CEO承认管理层错误",
+  "body": "",
+  "summary": "本田新任CEO承认前任管理层犯有错误，并承担起领导责任。",
+  "url": "https://asia.nikkei.com/business/automobiles/honda-s-young-new-ceo-says-bosses-own-mistakes.-now-he-s-the-boss",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d6c24894c642",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 9698048851963112642,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "95ed90c0456d2e64",
+  "ts": "2026-12-19T05:36:56+08:00",
+  "title": "美国总统特朗普：我通过代表们与英伟达CEO黄仁勋对话",
+  "title_zh": "",
+  "body": "美国总统特朗普：我通过代表们与英伟达CEO黄仁勋对话。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3217856",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1be8e0e5f493",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1707554715596754216,
+  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "0c05c718bdd046b5",
+  "ts": "2026-12-19T05:36:44+08:00",
+  "title": "美国总统特朗普：美联储理事库克不应担任该职位",
+  "title_zh": "",
+  "body": "美国总统特朗普：美联储理事库克不应担任该职位。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerfft0933172.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "534de7509ada",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12285347782826730654,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "658232674e409f84",
   "ts": "2026-12-19T05:33:50+08:00",
   "title": "穆迪评级确认斯洛伐克的A3评级",
@@ -71,6 +144,31 @@
   "pushed": false,
   "sh": 6361353857522071553,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "85e92fecb66dbe3e",
+  "ts": "2026-12-19T05:32:47+08:00",
+  "title": "LB Pharmaceuticals director Ran Nussbaum to step down at year-end",
+  "title_zh": "LB Pharmaceuticals 董事 Ran Nussbaum 年底离职",
+  "body": "",
+  "summary": "LB Pharmaceuticals 董事 Ran Nussbaum 将于年底离职。",
+  "url": "https://www.investing.com/news/sec-filings/lb-pharmaceuticals-director-ran-nussbaum-to-step-down-at-yearend-93CH-5095685",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3130bfd78451",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3838362126908529431,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -210,16 +308,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "865f9c488c13",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4137772447541523810,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "f74541d7198459b7",
@@ -295,6 +395,31 @@
   "engine": "primary"
  },
  {
+  "id": "9de0c398b899871e",
+  "ts": "2026-12-19T05:30:09+08:00",
+  "title": "Canadian stocks close higher amid hopes for year-end rally",
+  "title_zh": "加拿大股市收盘上涨，年底反弹预期升温",
+  "body": "",
+  "summary": "加拿大股市收盘上涨，投资者对年底反弹抱有希望。",
+  "url": "https://www.investing.com/news/economy-news/canadian-stocks-extend-gains-amid-hopes-for-yearend-rally-5094907",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能提振投资者风险偏好，对相关资产价格产生正面影响。",
+  "cluster_id": "611a37447d42",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6220124298539044771,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "45cee14d133ff907",
   "ts": "2026-12-19T05:30:00+08:00",
   "title": "Houthis Claim Attacks on Two Saudi Oil Refineries",
@@ -367,6 +492,31 @@
   "pushed": false,
   "sh": 16999920513543231531,
   "reason": "tier=80 ent=1['goldman'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ada2390bc830df87",
+  "ts": "2026-12-19T05:29:35+08:00",
+  "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
+  "title_zh": "Luigi Mangione因杀害联合健康保险CEO被判35年",
+  "body": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
+  "summary": "意大利男子Luigi Mangione因杀害美国联合健康保险CEO Brian Thompson被判35年监禁。",
+  "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7e2bb08e860a",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 720216257442490490,
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -467,6 +617,31 @@
   "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
  },
  {
+  "id": "7886b28f5fa1a30f",
+  "ts": "2026-12-19T05:28:46+08:00",
+  "title": "Hackett Group modifies executive equity awards as part of compensation changes",
+  "title_zh": "Hackett Group调整高管股权奖励作为薪酬变动的一部分",
+  "body": "",
+  "summary": "Hackett Group调整高管股权奖励计划。",
+  "url": "https://www.investing.com/news/sec-filings/hackett-group-modifies-executive-equity-awards-as-part-of-compensation-changes-93CH-5095663",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a7fceee6ffe7",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15590421049484659250,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8829432e38cd12e5",
   "ts": "2026-12-19T05:28:38+08:00",
   "title": "Kroger将聘请沃尔玛前高管Andrea Albright",
@@ -489,6 +664,31 @@
   "pushed": false,
   "sh": 13610151038439532388,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "52a0e3abc0d143b7",
+  "ts": "2026-12-19T05:28:26+08:00",
+  "title": "Token Cat gets Nasdaq minimum bid price deficiency notice",
+  "title_zh": "Token Cat 收到纳斯达克最低出价不足通知",
+  "body": "",
+  "summary": "Token Cat 收到纳斯达克最低出价不足通知。",
+  "url": "https://www.investing.com/news/company-news/token-cat-gets-nasdaq-minimum-bid-price-deficiency-notice-93CH-5095662",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "可能影响相关加密货币市场情绪。",
+  "cluster_id": "f8b7bbf28887",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6387137128819104380,
+  "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "3d28d9c9b0a6c6a8",
@@ -502055,206 +502255,6 @@
   "pushed": false,
   "sh": 14714847891448413510,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=39 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e6f2b2ebf9278f88",
-  "ts": "2026-12-13T14:15:27+08:00",
-  "title": "（申城风景线）林下“长”出AI一人公司 中外创业者“归巢”上海乡村",
-  "title_zh": "",
-  "body": "中新社上海12月13日电 题：林下“长”出AI一人公司 中外创业者“归巢”上海乡村",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747786.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c628819c1674",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 9240474864456700545,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "129d0c12cee6bc42",
-  "ts": "2026-12-13T14:13:30+08:00",
-  "title": "国内首个抗台型海上风光同场光伏项目并网",
-  "title_zh": "国内首个抗台型海上风光同场光伏项目并网",
-  "body": "据中国电建消息，近日，中国电建设计的国内首个抗台型海上风光同场光伏项目临高海上风光同场固定式光伏科技示范项目成功并网，为南海台风海域海上新能源规模化开发，提供了可复制的实践样本。项目按抵御15级台风标准设计及建设，主体结构使用寿命不低于25年。",
-  "summary": "中国电建设计的抗台型海上风光同场光伏项目成功并网，按15级台风标准设计。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipk4667886.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "新能源板块可能受益",
-  "cluster_id": "f5a1c8f3c23d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2338503049776104405,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e90a5908bb367596",
-  "ts": "2026-12-13T14:11:27+08:00",
-  "title": "下周1只新股可申购，系AI硅光集成芯片龙头之一",
-  "title_zh": "下周1只新股可申购，系AI硅光集成芯片龙头之一",
-  "body": "根据目前发行安排，下周有1只新股可申购，即上交所科创板新股羲禾科技，具体申购时间为12月16日。羲禾科技的申购代码是787815，发行价与发行市盈率均尚未披露，参考行业市盈率为62.32倍。羲禾科技此次发行股份总数为3255万股，网上发行股份数量为781万股。投资者参与网上申购羲禾科技，申购股份数量上限为0.75万股，顶格申购需配沪市市值7.50万元。羲禾科技专注于硅光集成技术的研发及商业化，主要产品为高性能硅光集成芯片，下游用户涵盖全球头部光模块厂商及云服务厂商。目前，羲禾科技的主要产品在AI集群及超大型数据中心实现大规模供应，并已拓展跨数据中心互连及硅光传感领域。羲禾科技已成为全球头部硅光集成芯片厂商，亦是全球最主要的独立第三方硅光集成芯片设计公司之一。根据弗若斯特沙利文数据，2025年，羲禾科技在全球硅光集成芯片市场的占有率约为13%。(中国基金报)",
-  "summary": "羲禾科技下周申购，发行股份3255万股，专注硅光集成芯片。",
-  "url": "https://news.10jqka.com.cn/20261213/c682823038.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能吸引资金关注相关板块，需关注行业动态。",
-  "cluster_id": "15d61d3b0120",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4719986141580470658,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9484db31aed559f2",
-  "ts": "2026-12-13T14:08:50+08:00",
-  "title": "测测任永亮谈为什么做机器人：提高和用户交互的频率，应对老龄化和少子化趋势",
-  "title_zh": "测测任永亮谈为什么做机器人：提高和用户交互的频率，应对老龄化和少子化趋势",
-  "body": "2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。心言集团（测测App、心言机器人）创始人兼CEO任永亮出席并演讲。 在回应“为什么做机器人”的提问时，任永亮表示，原来他们提供情感服务是在软件领域，而软件领域的频率并没有那么高，它需要用户主动发问，才能得到问题。 他介绍，情感服务行业是一个新消费、也是个新行业，这给他们创造了一个机会。他们所做的产品不是替代人，更多的是希望让 AI 能够帮助社会更好地应对老龄化和少子化的趋势。（睿见）",
-  "summary": "测测App创始人任永亮在企业家年会上谈做机器人的原因，旨在提高交互频率应对老龄化。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5219885.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "人工智能行业发展或受关注",
-  "cluster_id": "7744dbdd5235",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1322459352032506540,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f234375d7df582ba",
-  "ts": "2026-12-13T14:08:10+08:00",
-  "title": "李光斗：AI时代是做品牌最好的时候",
-  "title_zh": "李光斗：AI时代是做品牌最好的时候",
-  "body": "2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。著名品牌战略专家、央视品牌顾问中国十大经济年度人物评委李光斗表示，面对 AI 时代，很多消费者和企业家很迷茫：还要不要做品牌？他的观点是，中国企业家现在到了做品牌最好的时候。 他提到，AI 时代是品牌平权，品牌之间的差距没有那么大了。年轻人只要掌握了品牌的方法，利用中国的供应链，都可以很快做出一个属于自己的品牌。（睿见）",
-  "summary": "品牌战略专家李光斗在《中国企业家》年会表示，AI时代品牌平权，年轻人可快速打造个人品牌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyipr5219622.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "品牌相关企业或受益，或需调整策略。",
-  "cluster_id": "8628d6cf51e8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 125195344046196296,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4283f8e8a63fd25e",
-  "ts": "2026-12-13T14:06:10+08:00",
-  "title": "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
-  "title_zh": "Huckabee：巴勒斯坦在西岸暴力行为多于以色列",
-  "body": "US Ambassador to Israel, Mike Huckabee claimed Palestinians commit more violence than Israelis in the occupied West Bank",
-  "summary": "美国驻以色列大使Huckabee称，在西岸巴勒斯坦暴力行为多于以色列。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/huckabee-says-palestinians-cause-more-violence-than-israelis-in-the-occupie?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "1c3a345e5f6c",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 18431865991149009184,
-  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "91169dedba467c2a",
-  "ts": "2026-12-13T14:02:45+08:00",
-  "title": "周末要闻回顾：商务部党组传达学习中央经济工作会议精神；央行表示支持中央汇金公司发挥“类平准基金”功能",
-  "title_zh": "周末要闻回顾：商务部党组传达学习中央经济工作会议精神；央行表示支持中央汇金公司发挥“类平准基金”功能",
-  "body": "商务部党组传达学习中央经济工作会议精神；央行：实施好适度宽松的货币政策；央行：支持中央汇金公司发挥“类平准基金”功能；财政部等三部门发布平潭综合实验区货物进出口税收政策的通知；工信部：加快推进“十五五”规划重大工程项目及新一代通信网、算力网建设。",
-  "summary": "商务部传达中央经济工作会议精神，央行支持中央汇金公司发挥平准基金功能，财政部等发布平潭综合实验区税收政策，工信部推进重大工程项目。",
-  "url": "https://news.10jqka.com.cn/20261213/c682823003.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 61.4,
-  "level": "L1",
-  "impact": "政策支持可能提振市场信心，关注相关板块表现",
-  "cluster_id": "1038d0fc6af4",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 2986774778780844663,
-  "reason": "tier=55 ent=2['央行', '商务部'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b41d45a6c413ffdd",
-  "ts": "2026-12-13T14:02:15+08:00",
-  "title": "US court nixes Trump’s plan to turn Washington park into elite golf course",
-  "title_zh": "美国法院否决特朗普将华盛顿公园改为高尔夫球场计划",
-  "body": "A federal judge on Saturday indefinitely blocked US President Donald Trump’s plan to close a recreation area near the White House so he can turn it into a championship-style golf course, the latest setback for his campaign to redevelop the nation’s capital. In a 67-page ruling, US District Judge Ana Reyes ordered Trump’s administration to keep East Potomac Park, which includes a public golf course and a popular recreation loop, open ‌to the public while litigation over Trump’s proposed...",
-  "summary": "美国联邦法官无限期阻止特朗普关闭白宫附近的休闲区，以将其改造成锦标赛级高尔夫球场。",
-  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377875/us-court-nixes-trumps-plan-turn-washington-park-elite-golf-course",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "24b67ed8d7e0",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 812864610344673597,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
