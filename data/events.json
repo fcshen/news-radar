@@ -1,5 +1,30 @@
 [
  {
+  "id": "eeec7e3f886a143e",
+  "ts": "2026-12-18T08:30:08+08:00",
+  "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
+  "title_zh": "宜家顾客遭假冒客服诈骗，专家提醒核实身份",
+  "body": "Scammers are already using freshly stolen personal data to craft more convincing, targeted swindles, experts have warned after a spate of cyberattacks, urging Hong Kong residents to pause and verify callers’ identities before responding. Their warnings follow a fresh wave of online complaints from Ikea shoppers targeted by fake customer service callers who knew their exact purchase details. One YouTuber said that buying a chair had cost him his life savings. Ikea customers are only the latest to...",
+  "summary": "香港居民收到假冒宜家客服电话，诈骗者掌握购买详情。",
+  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6777f1d85fd2",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 11223681678015253565,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "b1eb734790409f84",
   "ts": "2026-12-18T08:28:48+08:00",
   "title": "日经指数早盘上涨1.4%，跟随华尔街隔夜涨势",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 15611805436187607042,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "7fe3b095025015b5",
+  "ts": "2026-12-18T08:28:19+08:00",
+  "title": "豆包日均Tokens调用量同比增长6倍 算力租赁行业景气持续得到验证",
+  "title_zh": "豆包日均Tokens调用量同比增长6倍 算力租赁行业景气持续得到验证",
+  "body": "【豆包日均Tokens调用量同比增长6倍 算力租赁行业景气持续得到验证】近日在2026火山引擎原动力大会，字节跳动火山引擎总裁谭待透露，2026年12月，豆包大模型的日均Tokens调用量已经上升到400万亿，同比去年增加了6倍。",
+  "summary": "豆包大模型日均Tokens调用量同比增6倍。",
+  "url": "https://finance.eastmoney.com/a/202612183958595054.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "算力租赁行业景气度提升或影响相关公司业绩。",
+  "cluster_id": "43c45ce43c02",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11446810116991660932,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "4a61006a24cbc363",
@@ -236,16 +286,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 53.8,
+  "score": 55.5,
   "level": "L1",
   "impact": "美元指数波动可能影响汇率及资产定价，需关注其对A股、ETF及期货市场的影响。",
   "cluster_id": "3f083adb29cf",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9414374423141140000,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -261,17 +312,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "环保行业或受政策支持影响",
   "cluster_id": "e016692be970",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16577712799720870778,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502233,54 +502285,5 @@
   "sh": 7861217872783671955,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "3cb7c392e916cff1",
-  "ts": "2026-12-11T16:47:18+08:00",
-  "title": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
-  "title_zh": "以色列新总理就职：美英德法等多国密集表态，哈马斯发声",
-  "body": "中新网12月11日电 当地时间12月10日，以色列议会通过对正直党领导人艾森科特组建新一届政府的信任投票。以色列第38届政府正式成立，艾森科特宣誓就任以色列总理，终结了内塔尼亚胡累计近20年的长期执政。国际社会迅速作出反应。美国、英国、德国、法国等多国领导人纷纷向其表示祝贺，表达了对以色列新政府的期待。与此同时，巴勒斯坦方面及巴勒斯坦伊斯兰抵抗运动(哈马斯)也就以色列政府更迭作出回应。",
-  "summary": "以色列新总理艾森科特宣誓就职，国际社会多国祝贺，哈马斯回应。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-11/10746961.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "中东地区政治变动可能影响相关能源及地缘政治风险。",
-  "cluster_id": "9d38f2c35bb5",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 6476376498479457383,
-  "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5f511886d93de482",
-  "ts": "2026-12-11T16:47:14+08:00",
-  "title": "冰川网络(300533)：冰川网络：关于使用闲置自有资金购买理财产品赎回的公告",
-  "title_zh": "",
-  "body": "冰川网络(300533)：冰川网络：关于使用闲置自有资金购买理财产品赎回的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-11/89e67f37-25b8-4c9d-a497-4863d3872982.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e3457c7fb07f",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 7635612626501138553,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
