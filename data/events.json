@@ -1,5 +1,55 @@
 [
  {
+  "id": "f8516847eb0c7d33",
+  "ts": "2026-12-18T23:39:53+08:00",
+  "title": "GKN Aerospace的母公司梅尔罗斯（Melrose）表示，德国发动机制造商MTU航空发动机（MTU Aero E",
+  "title_zh": "GKN Aerospace母公司梅尔罗斯：德国MTU航空发动机对收购要约感兴趣",
+  "body": "ngines）已对发起收购要约表现出初步兴趣，这可能使其与私募股权机构安宏资本（Advent）和贝恩资本（Bain Capital）此前87.9亿英镑（114亿美元）的报价形成竞争。梅尔罗斯表示，MTU目前仍处于权衡是否可能发起收购的早期阶段，公司尚未收到任何具体方案。根据英国收购规则，这家德国公司最迟须在1月15日之前提出正式要约，否则须放弃。 受MTU接触的消息影响，梅尔罗斯股价上涨4.4%，升至715便士的历史新高，延续了这家富时100指数成分股的涨势。梅尔罗斯为空客和波音的客机以及军用战斗机提供机翼和机身结构件。",
+  "summary": "梅尔罗斯称德国MTU航空发动机对收购要约感兴趣，可能竞争87.9亿英镑报价。",
+  "url": "https://wallstreetcn.com/livenews/3217742",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "航空制造业并购可能影响相关产业链公司股价。",
+  "cluster_id": "22605d3a182b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 8435759656180028251,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bf91da940d74b002",
+  "ts": "2026-12-18T23:39:04+08:00",
+  "title": "市场消息：特朗普与艾森科特将讨论以色列与沙特阿拉伯的关系",
+  "title_zh": "",
+  "body": "市场消息：特朗普与艾森科特将讨论以色列与沙特阿拉伯的关系。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqqkh0579818.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3fbace9691ed",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13089900990181754992,
+  "reason": "tier=55 ent=3['以色列', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "038182340032b653",
   "ts": "2026-12-18T23:35:32+08:00",
   "title": "农业法案已获得美国参议院足够票数通过，投票仍在继续",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b6ef8a0806cb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9498308925111968255,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ea473b8c4cc6c7b1",
@@ -61,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 50.4,
+  "score": 52.1,
   "level": "L1",
   "impact": "美联储政策可能影响通胀预期，进而影响资产价格。",
   "cluster_id": "2a35f6ee2eb4",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11503388186409062699,
-  "reason": "tier=55 ent=2['高盛', '美联储'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=2['高盛', '美联储'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -286,16 +338,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cd2e1715b963",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14132131994972989265,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1831,18 +1884,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fb918c71ec29",
   "sources": [
    "金十数据",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 795245619026869864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "bcc8ce6c90424608",
@@ -502253,57 +502307,5 @@
   "sh": 16890367885436060226,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "59c9352724bbbae2",
-  "ts": "2026-12-12T22:46:47+08:00",
-  "title": "据安徽省气象部门预报，12月12日夜间至13日，安徽省沿淮淮河以北有雨夹雪或中到大雪，部分地区暴雪",
-  "title_zh": "据安徽省气象部门预报，12月12日夜间至13日，安徽省沿淮淮河以北有雨夹雪或中到大雪，部分地区暴雪",
-  "body": "根据《安徽省低温雨雪冰冻灾害应急预案》规定，经会商研判，安徽省防灾减灾救灾委员会于12月12日20时对淮北、亳州、宿州、阜阳市启动低温雨雪冰冻灾害四级应急响应。",
-  "summary": "安徽省12月12日至13日将出现雨夹雪或大雪，部分地区暴雪。",
-  "url": "https://wallstreetcn.com/livenews/3214418",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响交通运输和农业生产，需关注相关行业动态。",
-  "cluster_id": "14f60608c99a",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 16790199019912994780,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e5a2d074059a9f1e",
-  "ts": "2026-12-12T22:46:30+08:00",
-  "title": "Gazan infant delivered by C-section after Israeli strike kills mother, medics say",
-  "title_zh": "加沙婴儿在以色列空袭中母亲遇难后紧急剖腹产出生",
-  "body": "By Ramadan AbedKHAN YOUNIS, Gaza Strip, Dec 12 (Reuters) - An infant was delivered by emergency caesarean at a Gaza hospital overnight after the child's parents were killed in an Israeli air strike, according to a doctor at the hospital.Nabil Abu Gharra, a neonatologist at Nasser Hospital in southern Gaza where the infant was born, said on Saturday that the mother had been in her ninth month of pregnancy when she was killed.",
-  "summary": "加沙医院紧急剖腹产出生婴儿，其母在以色列空袭中遇难。",
-  "url": "https://www.al-monitor.com/originals/2026/12/gazan-infant-delivered-c-section-after-israeli-strike-kills-mother-medics-say",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 83.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "7ec713747b5b",
-  "sources": [
-   "中东观察AlMonitor",
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 9166836441119415831,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
