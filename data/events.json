@@ -1,5 +1,54 @@
 [
  {
+  "id": "bada8eae309468d3",
+  "ts": "2026-12-18T19:51:18+08:00",
+  "title": "KKR：截至2026年12月31日的季度，扣除薪酬后的总投资收益预计将超过27.5亿美元",
+  "title_zh": "",
+  "body": "KKR：截至2026年12月31日的季度，扣除薪酬后的总投资收益预计将超过27.5亿美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuh6015395.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 18.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "528534362b8f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13979954874327266096,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
+  "id": "9be69a0c93125fa0",
+  "ts": "2026-12-18T19:51:17+08:00",
+  "title": "万科企业12月18日在港交所公告，于2026年12月18日（联交所的交易时段结束后），广州万科与投资方、广州万溪经友好协",
+  "title_zh": "万科企业12月18日在港交所公告，于2026年12月18日（联交所的交易时段结束后），广州万科与投资方、广州万溪经友好协商，进一步订立补充协议。",
+  "body": "商，进一步订立补充协议。根据广州万溪合作协议，广州万科以人民币70.4亿元（含人民币30.4亿元之预付溢价款）之合作代价向投资方转让广州万溪50%股权。",
+  "summary": "万科广州万溪50%股权以70.4亿元转让。",
+  "url": "https://wallstreetcn.com/livenews/3217622",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "万科股权变动可能影响公司战略及股价。",
+  "cluster_id": "de4d0660faa6",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 17226117081731856150,
+  "reason": "tier=55 ent=2['万科', '港交所'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "0b885dee9a638c1d",
   "ts": "2026-12-18T19:49:17+08:00",
   "title": "吉利控股：沃尔沃汽车成都工厂将引入吉利汽车集团旗下车型，同时继续生产沃尔沃汽车车型",
@@ -86,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6ff6ed8d4fab",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5540869307750698715,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "template"
  },
  {
@@ -121,6 +171,31 @@
   "pushed": false,
   "sh": 988414041733068151,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "815cfef3c1c15498",
+  "ts": "2026-12-18T19:47:12+08:00",
+  "title": "中国首个港口集装箱智慧场站在山东青岛投产",
+  "title_zh": "中国首个港口集装箱智慧场站在山东青岛投产",
+  "body": "中新网青岛12月18日电 (张孝鹏 胡耀杰)山东省港口集团有限公司(简称“山东港口”)18日发布消息称，山东港口智慧场站当日在位于中国(山东)自贸试验区青岛片区的山东港口青岛港前湾港区正式投产运营，这是中国首个港口集装箱智慧场站。",
+  "summary": "山东港口青岛港前湾港区投产中国首个港口集装箱智慧场站。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751248.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "港口智能化或提升效率，影响相关物流股表现。",
+  "cluster_id": "b7c0b44d1be3",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 5619445581829405249,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "030ff506cf554d14",
@@ -792,18 +867,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "子公司业务拓展，关注公司业绩及液冷业务发展。",
   "cluster_id": "b6d239537f2d",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16212240346617566246,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502378,79 +502454,5 @@
   "sh": 359025734264615460,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
- },
- {
-  "id": "a88d11b04298b445",
-  "ts": "2026-12-12T08:56:05+08:00",
-  "title": "加拿大外长：欢迎印度总理莫迪访问加拿大，两国人民之间有着深厚的联系，我们将努力将这些联系转化为在贸易、能源和创新技术领域",
-  "title_zh": "",
-  "body": "的更紧密合作。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "caf56f6b5bc8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7100995597665011795,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "c24e05091e150e6b",
-  "ts": "2026-12-12T08:52:28+08:00",
-  "title": "CMS Energy completes tender offer for $189M of 2027 senior notes",
-  "title_zh": "CMS能源完成1.89亿美元2027年高级债券要约收购",
-  "body": "",
-  "summary": "CMS能源完成对2027年到期1.89亿美元高级债券的要约收购。",
-  "url": "https://www.investing.com/news/company-news/cms-energy-completes-tender-offer-for-189m-of-2027-senior-notes-93CH-5083027",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ffc0e1d57cfb",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14357925864438564945,
-  "reason": "tier=55 ent=1['nio'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "2bcc1411d80ea341",
-  "ts": "2026-12-12T08:51:43+08:00",
-  "title": "国际货币基金组织批准了巴基斯坦修改相关标准的请求",
-  "title_zh": "",
-  "body": "国际货币基金组织批准了巴基斯坦修改相关标准的请求。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-12/detail-inkcvpsx6030023.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c0dc0e5527a8",
-  "sources": [
-   "新浪财经7×24",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 15135236628443774648,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
