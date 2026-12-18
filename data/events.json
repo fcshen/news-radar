@@ -113,16 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "5f0d1a7c1341",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11576455443532240482,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "346f5dbbed7f5d2e",
