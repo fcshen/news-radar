@@ -1,5 +1,29 @@
 [
  {
+  "id": "0542002d3f26eb8f",
+  "ts": "2026-12-18T13:29:02+08:00",
+  "title": "印度海军与美国海军签署潜艇救援协议",
+  "title_zh": "",
+  "body": "印度海军与美国海军签署潜艇救援协议。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "88c9531e7f8f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1308774005672306377,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "68611bc293ab2ee4",
   "ts": "2026-12-18T13:27:14+08:00",
   "title": "美军在加勒比海打击“贩毒船”致3人死亡",
@@ -23,6 +47,30 @@
   "sh": 7576266288776201488,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "3eaade89fe8912c7",
+  "ts": "2026-12-18T13:26:15+08:00",
+  "title": "创业板指午后跌超1%，开盘一度涨超1.3%，沪指跌0.12%，深成指跌0.81%，房地产、家电、贵金属、光伏设备等方向跌",
+  "title_zh": "",
+  "body": "幅居前，沪深京三市下跌个股超4000只。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3217298",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4e31cbd227b9",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 16359959165400532882,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "ede7c69c27c6e80e",
@@ -719,16 +767,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响科技股及国防相关ETF表现",
   "cluster_id": "d01c6d83cae0",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3669544079759623002,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1096,17 +1145,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bf09b39b1829",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5863691597161580276,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "d48a6ac08fdb91f1",
@@ -502210,58 +502260,6 @@
   "pushed": false,
   "sh": 7963973942117654666,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "9266e633a248d765",
-  "ts": "2026-12-11T19:32:09+08:00",
-  "title": "央行：实施好适度宽松的货币政策，加强对实体经济的金融支持",
-  "title_zh": "央行：实施好适度宽松的货币政策，加强对实体经济的金融支持",
-  "body": "中国人民银行党委召开会议传达学习贯彻中央经济工作会议精神，会议指出，综合运用降准降息等多种货币政策工具，保持流动性充裕，使社会融资规模、货币供应量增长同经济增长、价格总水平预期目标相匹配。继续做好利率政策执行和监管，保持社会综合融资成本低位运行。坚持市场在汇率形成中发挥决定性作用，防范汇率短期超调风险，保持人民币汇率在合理均衡水平上的基本稳定。持续评估完善货币政策框架。",
-  "summary": "央行强调实施适度宽松货币政策，支持实体经济，降准降息，保持流动性充裕。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxm4975135.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 70.2,
-  "level": "L2",
-  "impact": "或降低融资成本，或提振市场信心",
-  "cluster_id": "b5449ccd2047",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": true,
-  "sh": 3092972580545879992,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "565b6491f1a2a571",
-  "ts": "2026-12-11T19:31:58+08:00",
-  "title": "全国首个海上丝路集运掉期（中东）产品正式上线",
-  "title_zh": "全国首个海上丝路集运掉期（中东）产品正式上线",
-  "body": "12月11日，浙琼协同国际航运衍生品市场建设暨航运指数掉期产品上线研讨会在海南三亚举行，全国首个海上丝路集运掉期（中东）产品正式上线。该产品以宁波航运交易所编制的宁波舟山出口集装箱出运运价指数为结算基准。该指数是国内首个通过国际证监会组织《金融市场基准原则》独立鉴证的航运指数。上线仪式后，宁波申洋物流有限公司与宁波鹏信国际货运代理有限公司完成“海上丝路集运掉期（中东）2701”首单合约交易，通过该衍生品工具对冲2027年1月中东航线运价波动风险，实现运输成本前置锁定。",
-  "summary": "全国首个海上丝路集运掉期（中东）产品上线，以宁波航运交易所编制的宁波舟山出口集装箱出运运价指数为结算基准。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxp6368611.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "航运衍生品市场发展，可能影响相关航运股及期货价格。",
-  "cluster_id": "2e9ac2d19ded",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11287898360020378456,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
