@@ -1,5 +1,53 @@
 [
  {
+  "id": "41b2468da7d6527f",
+  "ts": "2026-12-19T01:53:33+08:00",
+  "title": "据报道，白俄罗斯和阿塞拜疆外长通电话",
+  "title_zh": "",
+  "body": "据报道，白俄罗斯和阿塞拜疆外长通电话。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "56b05eee2c81",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 691625636668344409,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fb0913cfdc6bf666",
+  "ts": "2026-12-19T01:53:14+08:00",
+  "title": "俄罗斯常驻联合国安理会代表呼吁立即停止黎巴嫩与以色列边境的敌对行动",
+  "title_zh": "",
+  "body": "俄罗斯常驻联合国安理会代表呼吁立即停止黎巴嫩与以色列边境的敌对行动。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d6dea480ccb9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7807716837073512886,
+  "reason": "tier=55 ent=2['俄罗斯', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f22c640999a2b0f5",
   "ts": "2026-12-19T01:51:53+08:00",
   "title": "以色列常驻联合国代表表示，预计联合国驻黎巴嫩临时部队从下月起将专注于一件事：迅速有序地撤出",
@@ -47,6 +95,31 @@
   "pushed": false,
   "sh": 4829028548998185319,
   "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "506d233ae6bb5ee8",
+  "ts": "2026-12-19T01:51:00+08:00",
+  "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+  "title_zh": "MarketWatch：为何经典的60/40投资组合在市场混乱时仍有效",
+  "body": "Bonds have shined since the stock market has tumbled from its early October high",
+  "summary": "自10月初股市高点回落以来，债券表现突出。",
+  "url": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "投资者可能重新评估资产配置，关注债券在组合中的作用。",
+  "cluster_id": "5ee0bb064a80",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 15547926087594243066,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "3e78d7d01ac75318",
@@ -210,16 +283,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响航天、卫星相关板块表现",
   "cluster_id": "b7efb0560fc0",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15231008666967867856,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502272,83 +502346,5 @@
   "pushed": false,
   "sh": 10714979235038333986,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "e33e72e6ef64af8f",
-  "ts": "2026-12-13T05:43:56+08:00",
-  "title": "以色列总理任命新任驻美大使",
-  "title_zh": "以色列总理任命新任驻美大使",
-  "body": "当地时间12月12日，据美国方面消息，以色列总理埃森科特当天任命现任以色列驻德国大使罗恩·普罗索尔为新任驻美国大使。以色列官员表示，这项任命由埃森科特和新任外交部长拉皮德共同决定。据悉，普罗索尔现年68岁，是一名资深职业外交官，曾担任以色列外交部总司长、以色列常驻联合国代表及驻英国大使。（央视新闻）",
-  "summary": "以色列总理任命罗恩·普罗索尔为新任驻美大使。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrp2390480.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ec92022eaaec",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1865285742612711698,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "131d9f72a12c8824",
-  "ts": "2026-12-13T05:41:21+08:00",
-  "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
-  "title_zh": "密尔沃基穆斯林领袖发声：信仰面临危险",
-  "body": "Local Muslim leaders say anti-Muslim rhetoric helped fuel the attack and call for elected officials to act.",
-  "summary": "密尔沃基穆斯林领袖称反穆斯林言论助长袭击，呼吁官员行动。",
-  "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9bc5f381dee4",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 4870552760736372869,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "227926710e50c7db",
-  "ts": "2026-12-13T05:39:41+08:00",
-  "title": "Europe’s 2027 elections: Political uncertainty, but limited market risks, UBS says",
-  "title_zh": "欧洲2027年选举：政治不确定性，但市场风险有限，瑞银表示",
-  "body": "",
-  "summary": "瑞银认为，2027年欧洲选举将带来政治不确定性，但市场风险有限。",
-  "url": "https://www.investing.com/news/economy-news/europes-2027-elections-political-uncertainty-but-limited-market-risks-ubs-says-5083702",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 30.0,
-  "level": "L0",
-  "impact": "可能影响欧洲政治风险偏好，间接影响相关资产表现。",
-  "cluster_id": "fa88ad0a1b8e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10907129492465074369,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
  }
 ]
