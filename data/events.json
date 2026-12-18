@@ -1,5 +1,53 @@
 [
  {
+  "id": "a333bcd7548867d4",
+  "ts": "2026-12-19T06:04:17+08:00",
+  "title": "Leafwell表示，9月10日，公司发现一名未经授权的行为者利用了Leafwell所使用的第三方应用Metabase中",
+  "title_zh": "",
+  "body": "的一个漏洞。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0349533.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5373b1f5411a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17355719759217594140,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "c28a28fb1a280f16",
+  "ts": "2026-12-19T06:04:09+08:00",
+  "title": "惠誉确认莫桑比克评级为“CC”",
+  "title_zh": "",
+  "body": "惠誉确认莫桑比克评级为“CC”。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ccb4dd1dd09b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12194286971579495121,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "34304e9afd5a5e27",
   "ts": "2026-12-19T06:02:29+08:00",
   "title": "国际货币基金组织：董事会完成了对刚果民主共和国的扩展信贷安排（ECF）和中期信贷安排（RSF）的审查，并批准增加融资额度",
@@ -46,6 +94,31 @@
   "pushed": false,
   "sh": 9395235554420851539,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "86afd75cd4a77f30",
+  "ts": "2026-12-19T06:02:13+08:00",
+  "title": "卢特尼克此前听证会上多次指责贝森特 特朗普称两人已谈妥",
+  "title_zh": "卢特尼克此前听证会上多次指责贝森特 特朗普称两人已谈妥",
+  "body": "金十数据12月19日讯，美国总统特朗普周五表示，商务部长卢特尼克和财政部长贝森特刚刚举行会面，双方之间的问题已基本得到解决。他称两人性格截然不同，但相处融洽。此前，卢特尼克在国会听证会上多次将责任归咎于贝森特。",
+  "summary": "美国总统特朗普表示，商务部长卢特尼克和财政部长贝森特会面，问题基本解决。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "可能影响美政府决策，间接影响金融市场。",
+  "cluster_id": "cfe0c863bafd",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4435431643309547333,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -209,17 +282,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4dc303eec63b",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9551801875096175467,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "abdf654d97a1b0db",
@@ -502179,81 +502253,6 @@
   "pushed": false,
   "sh": 7420216615583280303,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "27d0c18c5b2a7bba",
-  "ts": "2026-12-13T15:27:31+08:00",
-  "title": "Samsung weighs $226 million investment in AI chipmaker Rebellions - Yonhap",
-  "title_zh": "三星考虑投资226亿美元于AI芯片制造商Rebellions - Yonhap",
-  "body": "",
-  "summary": "三星考虑对AI芯片制造商Rebellions投资226亿美元。",
-  "url": "https://www.investing.com/news/company-news/samsung-weighs-226-million-investment-in-ai-chipmaker-rebellions--yonhap-5083856",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "AI芯片行业投资动态可能影响相关ETF表现。",
-  "cluster_id": "4b1d8d0bd0f6",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 33127085089620864,
-  "reason": "tier=55 ent=1['samsung'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "911eab2e6a8434d0",
-  "ts": "2026-12-13T15:26:47+08:00",
-  "title": "田野上新，乡村正兴——2026良好开局的农业新答卷",
-  "title_zh": "田野上新，乡村正兴——2026良好开局的农业新答卷",
-  "body": "2026年全国粮食产量14446.9亿斤，连续三年稳定在1.4万亿斤以上，农业科技进步贡献率超64%，农业科技创新整体水平跻身世界第一方阵。数据背后，是农业生产方式、经营模式与乡村产业形态的深刻变革。",
-  "summary": "2026年全国粮食产量14446.9亿斤，连续三年稳定在1.4万亿斤以上，农业科技进步贡献率超64%，农业科技创新整体水平跻身世界第一方阵。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747824.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "农业科技创新或影响相关农业股表现",
-  "cluster_id": "cf8c19b7c6bf",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 6459428962437229347,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "14bccc7fae1e49a4",
-  "ts": "2026-12-13T15:24:27+08:00",
-  "title": "关于1937，两份独家“祭”忆",
-  "title_zh": "关于1937，两份独家“祭”忆",
-  "body": "历史会走远，但真相不能被涂抹，亲历者的声音不能被湮没。本期推出两篇独家报道：江苏学者张煜比对侵华日军阵中日记手写稿与出版本，发现数百处内容被删改，揭开施暴者粉饰历史的面目；江苏籍学者陆束屏多方查证，还原南京大屠杀期间金女大唯一留校任教的中国籍教师邬静怡的经历，让这位险些被湮没的亲历者重回人们视野。",
-  "summary": "江苏学者发现侵华日军日记被删改，还原南京大屠杀亲历者邬静怡经历。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747821.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a45e9b832e6b",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 9532031426562233900,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
