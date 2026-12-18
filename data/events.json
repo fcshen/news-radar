@@ -1,5 +1,54 @@
 [
  {
+  "id": "762e24c3bfad86f4",
+  "ts": "2026-12-19T06:25:32+08:00",
+  "title": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪",
+  "title_zh": "美国士兵Polymarket平台押注马杜罗下台被判有罪",
+  "body": "美国一名士兵因在 Polymarket 平台押注委内瑞拉马杜罗下台，在内幕交易审判中被判有罪。",
+  "summary": "美国士兵在Polymarket平台押注委内瑞拉总统马杜罗下台，被判内幕交易罪成立。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffy0360247.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7e679bdddcbc",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6602719049787284555,
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=1 conv=1 combo=34 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5acd03254c1fb0cb",
+  "ts": "2026-12-19T06:24:51+08:00",
+  "title": "高盛私募信贷公司提交给美国证券交易委员会的文件显示，截至2026年11月30日，该公司I类、S类和D类每股净资产价值均为",
+  "title_zh": "",
+  "body": "24.43美元，净资产约为96亿美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerffu5624935.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "545540ae4e5a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1591422150126095251,
+  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "45c62dfe2032a82d",
   "ts": "2026-12-19T06:22:20+08:00",
   "title": "Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year",
@@ -48,6 +97,31 @@
   "pushed": false,
   "sh": 4744806852414408248,
   "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "25767a7335048395",
+  "ts": "2026-12-19T06:21:51+08:00",
+  "title": "How UNESCO’s intangible heritage list became a political flashpoint",
+  "title_zh": "联合国教科文组织非物质文化遗产名录引发争议",
+  "body": "UNESCO set out to help communities pass down their traditions, but heritage listings routinely cause disputes.",
+  "summary": "联合国教科文组织旨在传承社区传统，但遗产名录常引发争议。",
+  "url": "https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f298f5cd14bb",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5444150056313723569,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -5607,17 +5681,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "可能影响相关行业成本和供应链。",
   "cluster_id": "73f35f305208",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 50035893934753844,
-  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "bcf483c3d77517bc",
@@ -502154,80 +502230,6 @@
   "pushed": false,
   "sh": 5537371912870459332,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f787c321fc84f26c",
-  "ts": "2026-12-13T15:42:18+08:00",
-  "title": "从老面发酵到速冻锁鲜 浙江嵊州小笼包香飘海外",
-  "title_zh": "",
-  "body": "中新社浙江绍兴12月13日电 题：从老面发酵到速冻锁鲜 浙江嵊州小笼包香飘海外",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747818.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f98bd2f8e961",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 14849425915321312296,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "6ce4b180c4c2eeae",
-  "ts": "2026-12-13T15:39:42+08:00",
-  "title": "克里姆林宫发言人称普京将以线上方式参加G20峰会",
-  "title_zh": "",
-  "body": "克里姆林宫发言人称普京将以线上方式参加G20峰会。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvm3595936.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a69af39bec91",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13422149474987727411,
-  "reason": "tier=55 ent=1['普京'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "2347a2f5de9c1d97",
-  "ts": "2026-12-13T15:38:40+08:00",
-  "title": "内蒙古策克口岸年度通关过货量突破3500万吨",
-  "title_zh": "内蒙古策克口岸年度通关过货量突破3500万吨",
-  "body": "记者从内蒙古策克口岸经济开发区口岸事务局获悉，截至12月12日，策克口岸年度通关过货量突破3500万吨，达3502.56万吨，完成进出口贸易额156.88亿元，分别同比增长15.32%、35.58%，刷新通关运营以来历史最高纪录。策克口岸位于内蒙古阿拉善盟额济纳旗境内，于2005年6月成为中蒙双边性常年开放陆路边境口岸，是中蒙两国重要贸易通道之一。据介绍，今年以来，策克口岸持续优化通关流程，规范查验标准，细化调度安排，常态化开展车流货流动态研判，精准做好错峰通关、快速验放服务，释放口岸通关效能，为货运量攀升提供最直接的通道保障。策克口岸依托独特区位优势与资源禀赋，稳步推进实施AGV无人驾驶跨境运输、智能重卡试运行、新能源跨境车辆推广、数字化监管平台应用等智慧化项目，以现代科技查验替代传统人工查验，实现通关监管精准化、货运调度智能化、查验流程闭环化。（新华社）",
-  "summary": "内蒙古策克口岸年度通关过货量达3502.56万吨，同比增长15.32%，刷新历史最高纪录。",
-  "url": "https://news.10jqka.com.cn/20261213/c682823271.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能影响相关物流、贸易类上市公司业绩。",
-  "cluster_id": "2bf1b92bf069",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4774185250404759424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
