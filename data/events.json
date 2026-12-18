@@ -1,5 +1,29 @@
 [
  {
+  "id": "3c1c375cae59a22c",
+  "ts": "2026-12-19T05:52:28+08:00",
+  "title": "特朗普：必须纠正与韩国的贸易逆差",
+  "title_zh": "",
+  "body": "美国总统特朗普表示，必须纠正与韩国的贸易逆差。如果谈不成，将不得不离开韩国。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261219/c683059094.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4e756e64ba7c",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 8231735766440419435,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "f5d32d0ea06de52f",
   "ts": "2026-12-19T05:48:38+08:00",
   "title": "美国总统特朗普与李在佛罗里达州向记者发表讲话结束",
@@ -619,6 +643,31 @@
   "engine": "primary"
  },
  {
+  "id": "6835ff2c9a80d2f7",
+  "ts": "2026-12-19T05:34:12+08:00",
+  "title": "UN approves UNIFIL withdrawal from Lebanon after nearly 50 years",
+  "title_zh": "联合国批准联合国维持和平部队从黎巴嫩撤军",
+  "body": "The UN Security Council has approved a resolution setting out the withdrawal of UNIFIL peacekeepers from Lebanon.",
+  "summary": "联合国安理会通过决议，批准联合国维持和平部队从黎巴嫩撤军。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3340aedbc106",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4954001565284631018,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "658232674e409f84",
   "ts": "2026-12-19T05:33:50+08:00",
   "title": "穆迪评级确认斯洛伐克的A3评级",
@@ -1057,17 +1106,43 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 51.0,
+  "score": 53.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "7e2bb08e860a",
   "sources": [
    "Financial Times",
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 720216257442490490,
-  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "754cad7d68e9ad04",
+  "ts": "2026-12-19T05:29:35+08:00",
+  "title": "‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang",
+  "title_zh": "“我们是一家人”：数百人在纽约悼念中国移民李强",
+  "body": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+  "summary": "数百人在纽约悼念因地铁袭击去世的中国移民李强。",
+  "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "58645ef477d1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 15221600547951349879,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502177,83 +502252,6 @@
   "pushed": false,
   "sh": 2721055326916313269,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "cd64fcc9d5f93906",
-  "ts": "2026-12-13T15:02:12+08:00",
-  "title": "俄国防部称打击乌军工能源设施和黑海船只",
-  "title_zh": "俄国防部称打击乌军工能源设施和黑海船只",
-  "body": "12月13日，俄罗斯国防部通报，俄军当日凌晨继续使用攻击型无人机，对乌克兰工业企业、能源基础设施以及服务于乌军的海上船只实施打击。通报称，日托米尔州一座330千伏变电站和切尔尼戈夫州一座150千伏变电站被击中，两座变电站负责为乌克兰军工企业供电。切尔尼戈夫州一家生产石油加工和化工产品的工业企业也被击中。此外，三艘装载武器和军用物资的干货船被击中：一艘位于敖德萨港，另外两艘位于敖德萨东北方向23公里的黑海水域。（央视新闻）",
-  "summary": "俄军袭击乌军工、能源设施及黑海船只，包括变电站和干货船。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcypvm3575236.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "地缘政治紧张，可能影响能源及军工相关板块。",
-  "cluster_id": "a0804e8d0c22",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 8169816131708013824,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b8670b64efb4e6b6",
-  "ts": "2026-12-13T15:00:07+08:00",
-  "title": "Central Asian, African firms look to Hong Kong for modular building know-how",
-  "title_zh": "中亚、非洲企业寻求香港模块化建筑技术",
-  "body": "Overseas businesses, including from Central Asia and Africa, have visited Hong Kong to learn about a prefabricated building technique and explore investment opportunities, a trend that may help local builders tap into foreign markets, a government official has said. Joseph Lo Kwok-kuen, head of the Project Strategy and Governance Office under the Development Bureau, said the city’s strengths in the technique, known as Modular Integrated Construction (MiC), would also broaden international...",
-  "summary": "中亚和非洲企业访问香港学习模块化建筑技术，探索投资机会。",
-  "url": "https://www.scmp.com/news/hong-kong/society/article/3377873/central-asian-african-firms-look-hong-kong-modular-building-know-how",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0983ff389f9b",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9599115088194840757,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ed048c34727457ba",
-  "ts": "2026-12-13T14:59:45+08:00",
-  "title": "Escaped tiger captured in India after eight-day search",
-  "title_zh": "印度逃逸老虎被捕获，历时八日搜寻",
-  "body": "Rescuers tranquilised the tiger with a dart gun after using drones, elephants and live bait to track it down.",
-  "summary": "印度逃逸老虎被捕获，历时八日搜寻，使用无人机、大象和活饵追踪。",
-  "url": "https://www.aljazeera.com/news/2026/12/13/escaped-tiger-captured-in-india-after-eight-day-search?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4f2a84fec199",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 2574692726809266268,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
