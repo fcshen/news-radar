@@ -1,5 +1,103 @@
 [
  {
+  "id": "c1962e1034bc6002",
+  "ts": "2026-12-18T10:13:06+08:00",
+  "title": "川发引导基金等成立文化和科技融合发展基金",
+  "title_zh": "川发引导基金等成立文化和科技融合发展基金",
+  "body": "企查查APP显示，近日，四川省文化和科技融合发展投资基金合伙企业（有限合伙）成立，经营范围包含：创业投资（限投资未上市企业）。企查查股权穿透显示，该企业由四川省产业投资引导基金有限公司旗下四川省文旅商贸股权投资引导基金合伙企业（有限合伙）等共同出资。",
+  "summary": "四川省成立文化和科技融合发展基金，投资未上市企业。",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkephqw0721154.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能促进文化科技板块投资",
+  "cluster_id": "3b40dce41fc0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17732448570189379612,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "aa3e678b27c12322",
+  "ts": "2026-12-18T10:12:55+08:00",
+  "title": "青海首个绿色Token工厂建成投用",
+  "title_zh": "青海首个绿色Token工厂建成投用",
+  "body": "据青海日报，近日，青海首个绿色Token工厂已正式建成并投入运行，为我国东部科技发达地区构筑了AI产业高质量发展新基座。据海东工业园区管委会副主任马晓东介绍，全省首个绿色Token工厂项目租用中国移动高原大数据中心机房，截至目前，项目部署机房3个、机柜152个，安装H100服务器117台、4090服务器50台，已形成2122P算力，消纳绿电近100万度，稳定支撑了东部高科技公司的业务运转，获得客户一致好评，“东数西算”“西电东用”初显成效。",
+  "summary": "青海建成首个绿色Token工厂，部署3个机房，形成2122P算力。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "科技股或受益于算力提升。",
+  "cluster_id": "da96ced0b5d2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3620911149513739720,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b49a962aaa5afbe8",
+  "ts": "2026-12-18T10:12:42+08:00",
+  "title": "COMEX白银期货跌超1%",
+  "title_zh": "",
+  "body": "COMEX白银期货跌超1%，现报43.28美元/盎司。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261218/c683023070.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c3a597ac5b1e",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 5028636152949122944,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "dd3d786b2f81575a",
+  "ts": "2026-12-18T10:11:30+08:00",
+  "title": "AI驱动的网攻持续升级，美联储核心支付系统Fedwire面临新考验",
+  "title_zh": "",
+  "body": "这套日处理超5万亿美元资金的网络若瘫痪，或引发银行间支付连锁中断，甚至冲击整个美国金融体系。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237922",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "8116e9b3ce13",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 153548007876733155,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "cc1a94e4a945691d",
   "ts": "2026-12-18T10:10:57+08:00",
   "title": "港股大模型双雄放量拉升 智谱涨6%重上500港元",
@@ -164,7 +262,8 @@
   "impact": "可能影响交通运输及部分行业生产。",
   "cluster_id": "a2f2d7ab190e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16366193588790903618,
@@ -194,6 +293,30 @@
   "pushed": false,
   "sh": 14382033545470581087,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "b9bfb0ef31f25218",
+  "ts": "2026-12-18T10:07:24+08:00",
+  "title": "习言道｜G20峰会期间唯一一场双边晚宴意味深远",
+  "title_zh": "",
+  "body": "中新网12月18日电 题：G20峰会期间唯一一场双边晚宴意味深远",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750803.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8eb743e58a70",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 12071724567191537708,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "654395cc0eedf457",
@@ -501,16 +624,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ac8dd4191abb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14186652741287612418,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502157,131 +502281,5 @@
   "reason": "tier=80 ent=2['IEA', 'iea'] pred=3 conv=0 combo=42 rel=34 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "1e948a2436dfce75",
-  "ts": "2026-12-11T17:32:27+08:00",
-  "title": "英国央行：2026年累计平均薪资协议涨幅维持在3.6%",
-  "title_zh": "",
-  "body": "英国央行：2026年累计平均薪资协议涨幅维持在3.6%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "b54115696f89",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2885462924759163486,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=4 op=N spread=0 burst=3"
- },
- {
-  "id": "234ba0fd16b2564c",
-  "ts": "2026-12-11T17:32:19+08:00",
-  "title": "突破“无核三原则” 日本将付出代价！",
-  "title_zh": "",
-  "body": "闪评｜突破“无核三原则” 日本将付出代价！",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747009.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b5773b733586",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 1675280465046761941,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "a54f7f2dc8aea49d",
-  "ts": "2026-12-11T17:32:18+08:00",
-  "title": "远东股份：终止向特定对象发行股票并撤回申请文件",
-  "title_zh": "远东股份：终止向特定对象发行股票并撤回申请文件",
-  "body": "远东股份公告，公司2026年4月21日董事会审议通过2026年度向特定对象发行A股股票方案，5月12日股东会审议通过，7月24日获上交所受理，8月7日收到审核问询函，9月30日披露回复报告，10月27日补充更新回复报告。鉴于资本市场行情、市场融资环境、战略投资者期望等因素，且募投项目已取得6年期9.3亿元项目贷款已基本解决建设所需资金，首批产线安装调试即将投产，公司于2026年12月11日召开董事会审议通过终止本次向特定对象发行股票事项并撤回申请文件，该事项无需提交股东会审议。",
-  "summary": "远东股份终止向特定对象发行股票，撤回申请文件。",
-  "url": "https://news.10jqka.com.cn/20261211/c682804017.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "可能影响远东股份股价及投资者情绪。",
-  "cluster_id": "a25f96c54f2d",
-  "sources": [
-   "同花顺7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12253942044916206061,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "de03c7af3e828c21",
-  "ts": "2026-12-11T17:32:12+08:00",
-  "title": "何立峰在全国金融系统工作会议上强调，健全用好资本市场稳市机制，促进资本市场平稳运行",
-  "title_zh": "",
-  "body": "坚持金融监管严的基调不放松，持续加强从准入到退出的全过程监管，加大金融风险追责问责力度。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6aa7b388fa10",
-  "sources": [
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10232382555174552145,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
- },
- {
-  "id": "383a134c83ab59f7",
-  "ts": "2026-12-11T17:32:11+08:00",
-  "title": "山海赴约，护航有声——中国人寿书写开放与温度的“双向答卷”",
-  "title_zh": "山海赴约，护航有声——中国人寿书写开放与温度的“双向答卷”",
-  "body": "南海之滨，潮起鹏城。日前，APEC第三十三次领导人非正式会议在深圳圆满落幕，21个经济体的政商代表齐聚这座以开放为基因的城市。会场之内，亚太经贸的合作与联通成为共同语言；会场之外，从东南亚的工业园区到非洲的项目现场，中国企业布局亚太、嵌入全球产业链的脚步从未停歇。",
-  "summary": "APEC第三十三次领导人非正式会议在深圳举行，中国人寿参与。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747008.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c8c7f93390e0",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 12803047158370743963,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
