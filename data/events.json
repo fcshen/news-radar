@@ -1,5 +1,30 @@
 [
  {
+  "id": "1adb1263d6690cac",
+  "ts": "2026-12-19T01:55:12+08:00",
+  "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+  "title_zh": "美国商务部将Megaspeed印尼列入黑名单，及更多实体",
+  "body": "",
+  "summary": "美国商务部在听证会后，将Megaspeed印尼等数十家实体列入黑名单。",
+  "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "可能影响相关企业出口和供应链。",
+  "cluster_id": "aba51688d1d2",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 5740480213391656307,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "41b2468da7d6527f",
   "ts": "2026-12-19T01:53:33+08:00",
   "title": "据报道，白俄罗斯和阿塞拜疆外长通电话",
@@ -48,6 +73,56 @@
   "reason": "tier=55 ent=2['俄罗斯', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "6df3ee0a6e66bad7",
+  "ts": "2026-12-19T01:52:23+08:00",
+  "title": "Giant Insurer UnitedHealthcare Remains a Target of Consumer Outrage",
+  "title_zh": "联合健康保险集团仍是消费者愤怒的目标",
+  "body": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
+  "summary": "联合健康保险集团因医疗费用上涨和医疗服务覆盖延迟而备受消费者指责。",
+  "url": "https://www.nytimes.com/2026/12/18/nyregion/giant-insurer-unitedhealthcare-remains-a-target-of-consumer-outrage.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "医疗保险公司股价波动可能影响相关ETF表现。",
+  "cluster_id": "133794cd0cc4",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 1209763351355276858,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5530ab6ab1044377",
+  "ts": "2026-12-19T01:52:03+08:00",
+  "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+  "title_zh": "Coinbase 遭遇客户数据泄露，停止与身份验证服务商共享信息",
+  "body": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
+  "summary": "Coinbase 客户数据泄露，停止与身份验证服务商合作。",
+  "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "加密货币交易所安全事件可能影响投资者信心。",
+  "cluster_id": "aea0afc51e75",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 12927915995097054671,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f22c640999a2b0f5",
   "ts": "2026-12-19T01:51:53+08:00",
   "title": "以色列常驻联合国代表表示，预计联合国驻黎巴嫩临时部队从下月起将专注于一件事：迅速有序地撤出",
@@ -85,16 +160,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "2c2a8bdc68cb",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 4829028548998185319,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "506d233ae6bb5ee8",
@@ -196,6 +273,56 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "82385047edfc48e9",
+  "ts": "2026-12-19T01:48:58+08:00",
+  "title": "Guggenheim to Cut New York Staff as Museum Expands in Abu Dhabi",
+  "title_zh": "古根海姆博物馆纽约裁员，阿布扎比分馆扩张",
+  "body": "New York’s Solomon R. Guggenheim Museum is cutting 36 people, or almost 14% of its staff, the latest round of layoffs to hit the institution as it tries to steady its finances.",
+  "summary": "古根海姆博物馆纽约裁员36人，约14%，以稳定财务。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-18/guggenheim-to-cut-new-york-staff-as-museum-expands-in-abu-dhabi",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "50c22aaad75e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 3663291493255266877,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "669953003c624029",
+  "ts": "2026-12-19T01:48:46+08:00",
+  "title": "Luigi Mangione deserves life in prison, Brian Thompson’s wife tells court",
+  "title_zh": "Luigi Mangione案，Brian Thompson妻子向法庭陈述",
+  "body": "",
+  "summary": "Brian Thompson妻子在法庭上要求对Luigi Mangione判处无期徒刑。",
+  "url": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e75824dbb978",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3014248082966357090,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "31c0fc1811c386e5",
   "ts": "2026-12-19T01:48:38+08:00",
   "title": "美国参议员沃伦：民主党人正在讨论如何应对债务上限问题",
@@ -220,6 +347,31 @@
   "pushed": false,
   "sh": 7242528619832178873,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "46a3d1794c99dffe",
+  "ts": "2026-12-19T01:48:26+08:00",
+  "title": "US labor board overturns ban on mandatory anti-union meetings in UPS case",
+  "title_zh": "美国劳工局推翻对联合包裹必胜客公司强制反工会会议的禁令",
+  "body": "",
+  "summary": "美国劳工局撤销了对联合包裹必胜客公司强制反工会会议的禁令。",
+  "url": "https://www.investing.com/news/stock-market-news/us-labor-board-overturns-ban-on-mandatory-antiunion-meetings-in-ups-case-5095440",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "bbb8fdae55fa",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5406561917414991909,
+  "reason": "tier=55 ent=1['nio'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4426e50bd20bd2ba",
@@ -502198,153 +502350,5 @@
   "sh": 16582369441782402534,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "9bee4172623b7d4b",
-  "ts": "2026-12-13T06:09:44+08:00",
-  "title": "加拿大与印度完成《全面经济伙伴关系协定》（CEPA）贸易谈判，双方目标是到2030年双边贸易规模达到700亿加元",
-  "title_zh": "加拿大与印度完成CEPA贸易谈判",
-  "body": "加拿大与印度完成《全面经济伙伴关系协定》（CEPA）贸易谈判，双方目标是到2030年双边贸易规模达到700亿加元。",
-  "summary": "加拿大与印度达成CEPA，目标2030年双边贸易700亿加元",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrx5354670.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响中印贸易相关行业和公司",
-  "cluster_id": "28034857369d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17773112237568618912,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "279e728aab3e72c0",
-  "ts": "2026-12-13T06:00:09+08:00",
-  "title": "Why G20 meeting with Xi could give weakened Trump a chance to cement his China legacy",
-  "title_zh": "G20会议：特朗普与习近平关系可能主导峰会",
-  "body": "Framed by palm trees, ocean views and manicured fairways, Miami is preparing to host a gathering of the world’s most powerful economies at a golf resort bearing US President Donald Trump’s name in a state he now calls home. But beyond the Florida sunshine and the spectacle of the setting, one relationship could dominate the Group of 20 (G20) summit on December 14 and 15 – that between Trump and Chinese President Xi Jinping. A fragile trade truce is set to expire next month, while Trump’s...",
-  "summary": "G20峰会将在特朗普名下高尔夫度假村举行，特朗普与习近平关系可能成为焦点。",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3377842/why-g20-meeting-xi-could-give-weakened-trump-chance-cement-his-china-legacy",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.0,
-  "level": "L0",
-  "impact": "中美关系影响市场情绪",
-  "cluster_id": "027a433d9c1b",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 4649194361889411369,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b646dfa415c57d92",
-  "ts": "2026-12-13T05:59:05+08:00",
-  "title": "美国副总统万斯：（开玩笑说）除非你们签署一份血誓承诺，保证将其称为超级智能而非人工智能，否则谁都不许离开",
-  "title_zh": "",
-  "body": "达里奥知道我在说什么。他就在后面。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrx5350966.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5d2f3d479e08",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1616381686036341288,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "6dcf44f56499e6b8",
-  "ts": "2026-12-13T05:58:15+08:00",
-  "title": "OpenAI CEO奥特曼：6.3版Astra能够构建复杂软件系统、发现新的数学成果、自动化大量枯燥工作、控制机器人，甚",
-  "title_zh": "",
-  "body": "至能为你点一份龙虾沙拉。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrp2394877.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "74fe34c8136e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17738342304857505318,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "fd1f4cbcf79382c9",
-  "ts": "2026-12-13T05:58:08+08:00",
-  "title": "全球有记录在世最长寿老人卡特哈姆离世 享年117岁",
-  "title_zh": "全球最长寿老人卡特哈姆去世 享年117岁",
-  "body": "中新社伦敦12月12日电 (记者 欧阳开宇)世界长寿纪录研究机构朗维奎斯特12日发布消息称，此前被认定为全球有记录在世最长寿者的英国女性埃塞尔·卡特哈姆，已于当地时间10日去世，享年117岁零111天。",
-  "summary": "英国女性卡特哈姆去世，享年117岁，为全球最长寿者。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747648.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "92b5fb7f08a9",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 16506801670035071436,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "683c156b20d14072",
-  "ts": "2026-12-13T05:53:40+08:00",
-  "title": "英国首相伯纳姆将授权部分主体对空置商铺加税",
-  "title_zh": "",
-  "body": "英国首相伯纳姆将授权部分主体对空置商铺加税。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxsrx5349376.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b91411ea8d13",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10714979235038333986,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
