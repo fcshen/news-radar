@@ -1,5 +1,78 @@
 [
  {
+  "id": "e8555710ae51d56c",
+  "ts": "2026-12-18T13:33:20+08:00",
+  "title": "俄罗斯运营方：克里米亚大桥铁路线路列车停运",
+  "title_zh": "",
+  "body": "俄罗斯运营方：克里米亚大桥铁路线路列车停运。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptes0639139.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a928367425bb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 421620751666179813,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "7c9a7a2176402a1f",
+  "ts": "2026-12-18T13:32:41+08:00",
+  "title": "金田股份增资至17.88亿元",
+  "title_zh": "金田股份增资至17.88亿元",
+  "body": "天眼查App显示，12月16日，宁波金田铜业（集团）股份有限公司（金田股份，601609）发生工商变更，注册资本由约17.29亿元人民币增至约17.88亿元人民币，增幅约3.43%。",
+  "summary": "宁波金田铜业注册资本增至17.88亿元，增幅约3.43%。",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptfi9451354.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "公司增资可能影响股价及投资者预期。",
+  "cluster_id": "7eac90c9d48c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11684722590498686795,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d925845435b591e7",
+  "ts": "2026-12-18T13:30:34+08:00",
+  "title": "A股三大股指午后走低，创业板指跌超1%，深证成指现跌0.9%",
+  "title_zh": "",
+  "body": "A股三大股指午后走低，创业板指跌超1%，深证成指现跌0.9%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b09374e27b47",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 811994349148908451,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "2a530d5074fbfe5c",
   "ts": "2026-12-18T13:30:10+08:00",
   "title": "创业板指跌逾1%，全市场超4000只个股下跌",
@@ -12,17 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "974fff0e4f13",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9381926544228557313,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "a150b93ee8ebf25b",
@@ -61,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 77.2,
+  "score": 79.2,
   "level": "L2",
   "impact": "可能影响相关债券交易和格力电器股价波动。",
   "cluster_id": "2bd2cca822dd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 1505551269111305374,
-  "reason": "tier=55 ent=1['深交所'] pred=2 conv=0 combo=31 rel=14 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['深交所'] pred=2 conv=0 combo=31 rel=14 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -815,18 +890,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "欧洲AI发展放缓可能影响相关科技股表现。",
   "cluster_id": "2b2031c83499",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1168346009110059206,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502185,81 +502261,5 @@
   "pushed": false,
   "sh": 4202635817847673452,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=3"
- },
- {
-  "id": "fec95ccdf2211d92",
-  "ts": "2026-12-11T19:34:29+08:00",
-  "title": "*ST美丽：部分董事、高管及核心业务骨干拟增持公司股份，金额合计不低于1609万元",
-  "title_zh": "*ST美丽：部分董事、高管及核心业务骨干拟增持公司股份，金额合计不低于1609万元",
-  "body": "*ST美丽公告，公司部分董事、高管及核心业务骨干基于对公司未来发展的信心以及对公司价值的认可，计划自本公告披露之日起6个月内，通过深圳证券交易所系统允许的方式（包括但不限于集中竞价、大宗交易等）增持公司股份，本次增持金额合计不低于人民币1609万元。本次增持计划不设股票价格区间，增持主体将根据公司股票价格情况，依法依规择机实施增持计划。",
-  "summary": "*ST美丽董事、高管及核心骨干计划增持股份，金额至少1609万元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能提振公司股价，关注增持进展。",
-  "cluster_id": "788d77a850be",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9288926601825110447,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "72ca90e1157514c8",
-  "ts": "2026-12-11T19:34:10+08:00",
-  "title": "我国风电产业加快向深远海挺进",
-  "title_zh": "我国风电产业加快向深远海挺进",
-  "body": "今年以来，我国海上风电装机容量持续快速增长，围绕着深远海，从核心设备到安装能力，一系列技术都在加速突破，推动能源加快绿色低碳转型。在深圳东南200公里外的海面上，我国自主设计建造的全球首座16兆瓦张力腿浮式风电平台矗立在海天之间。项目投运以来，这座近110层楼高的“大风车”每天最大发电量超过19万度。（央视新闻）",
-  "summary": "我国海上风电装机容量快速增长，深远海技术突破，首座16兆瓦浮式风电平台投运。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxp6370600.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "新能源设备股或受益",
-  "cluster_id": "cadea5fba748",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7187546870364763894,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "aeaff82fc8d59adf",
-  "ts": "2026-12-11T19:33:53+08:00",
-  "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
-  "title_zh": "OECD：早期AI应用提升生产力，贫困国家落后",
-  "body": "",
-  "summary": "经合组织报告称，早期采用人工智能的国家生产力提升，而贫困国家落后。",
-  "url": "https://www.channelnewsasia.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-6710486",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2b9b893bcc68",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 246149877095147603,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
  }
 ]
