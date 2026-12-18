@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
+  "id": "50f6bea659e9634e",
+  "ts": "2026-12-19T07:46:54+08:00",
+  "title": "乌总统称与美方讨论延长停火的可能性",
+  "title_zh": "乌总统称与美方讨论延长停火的可能性",
+  "body": "金十数据12月19日讯，当地时间18日，乌克兰总统泽连斯基与记者交流时表示，乌方已与美国总统特朗普以及美方谈判代表讨论了在三次停火安排之后继续延长停火的可能性。俄罗斯和乌克兰近期就今年年底和明年年初的停火安排达成一致。俄罗斯国防部14日宣布，从12月24日至2027年1月8日，将在特别军事行动的整条交火线上停火3次，每次持续2天。",
+  "summary": "乌克兰总统泽连斯基表示与美方讨论延长停火可能性，俄乌达成年底及明年年初停火安排。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "地缘政治紧张局势可能影响相关板块表现。",
+  "cluster_id": "9abef0d7aeaa",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6828068563072683113,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "e9ecc485ecaac4c5",
   "ts": "2026-12-19T07:46:37+08:00",
   "title": "全球最大白银ETF--iShares Silver Trust持仓较上日增加12.62吨，当前持仓量为15447.48吨",
@@ -1767,16 +1792,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "汽车芯片价格上涨可能影响相关产业链公司股价。",
   "cluster_id": "026e2669fdef",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7127758852802928715,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502196,33 +502222,6 @@
   "pushed": false,
   "sh": 1870205539637209,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "02434b2b53719beb",
-  "ts": "2026-12-13T18:08:10+08:00",
-  "title": "11省区国省干线的54个路段因降雪封闭管控",
-  "title_zh": "11省区国省干线的54个路段因降雪封闭管控",
-  "body": "据交通运输部路网中心，截至13日17时，因降雪及路面结冰，山西、青海、湖北、甘肃、西藏、新疆、安徽、河南、陕西、山东、四川等11省（区）国省干线共有54个路段采取主动封闭管控措施。（央视新闻）",
-  "summary": "山西等11省区54个路段因降雪封闭管控。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcyuaz2139400.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响物流、运输行业相关股票表现。",
-  "cluster_id": "edbf629ac3b2",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2054389388035360778,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  }
 ]
