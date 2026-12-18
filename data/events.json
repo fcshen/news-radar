@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4ed61d47eab",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9722576466879854526,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "03a101f081e064b3",
@@ -110,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.7,
-  "level": "L0",
+  "score": 50.4,
+  "level": "L1",
   "impact": "",
   "cluster_id": "74d73ba42afa",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4505960615618053636,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=4 op=Y spread=4 burst=5"
  },
  {
   "id": "f30dc5f8194fd983",
@@ -1709,6 +1711,31 @@
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "5993b4928ef03c65",
+  "ts": "2026-12-19T00:00:00+08:00",
+  "title": "Iran’s Escalation Threatens to Send Oil Prices Even Higher",
+  "title_zh": "伊朗升级威胁油价进一步上涨",
+  "body": "Brent rebounds to $90 as escalating Middle East supply risks threaten to outweigh weak Asian oil demand. ICE Brent is back at $90 per barrel, same level as it was last week, however recouping a $7-per-barrel mid-week drop. Iranian attacks on navigation in the Hormuz Strait have been relentless; however, a potential geographic extension to Iraqi waters adds further geopolitical risks to oil prices. A worsening outlook in the Middle East was partially mitigated by news of temporary Russia-Ukraine ceasefires and generally weak Asian demand; however,…",
+  "summary": "布伦特原油价格回升至90美元/桶，伊朗对霍尔木兹海峡的攻击加剧中东供应风险。",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Escalation-Threatens-to-Send-Oil-Prices-Even-Higher.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 90.2,
+  "level": "L2",
+  "impact": "中东地缘政治风险可能影响能源类ETF和期货价格。",
+  "cluster_id": "5508a33fcc11",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 9621465940745816586,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d9c7b7b28517c208",
   "ts": "2026-12-18T23:59:07+08:00",
   "title": "欧洲航空与国防工业敦促欧盟领导人批准欧盟委员会为下一长期欧盟预算提出的战略技术与研究资金",
@@ -2418,16 +2445,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "美联储政策或影响通胀预期，进而影响市场情绪。",
   "cluster_id": "b42128de60bc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 217729901500109362,
-  "reason": "tier=55 ent=2['高盛', '美联储'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['高盛', '美联储'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502292,31 +502320,6 @@
   "pushed": false,
   "sh": 8764460144972773201,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d8b8d87e214ddff0",
-  "ts": "2026-12-13T01:14:11+08:00",
-  "title": "据Axios：以色列总理埃森科特决定任命以色列驻德国大使Ron Prosor为新任驻美国大使",
-  "title_zh": "据Axios：以色列总理埃森科特任命Ron Prosor为新任驻美大使",
-  "body": "据Axios：以色列总理埃森科特决定任命以色列驻德国大使Ron Prosor为新任驻美国大使。",
-  "summary": "以色列总理任命驻德国大使Ron Prosor为新任驻美大使。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c011eee8289f",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14873357195198073682,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
