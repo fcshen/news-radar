@@ -1,5 +1,54 @@
 [
  {
+  "id": "4cc9ab7e16e6ca7d",
+  "ts": "2026-12-19T04:59:44+08:00",
+  "title": "美国财政部：截至12月17日，美国政府距离41.1万亿美元的借款上限还差4487亿美元",
+  "title_zh": "",
+  "body": "美国财政部：截至12月17日，美国政府距离41.1万亿美元的借款上限还差4487亿美元。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4e31b127c27e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16584109132662019865,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "bb9caabb61674530",
+  "ts": "2026-12-19T04:58:14+08:00",
+  "title": "美股Anthropic盘中涨超10% 市值突破2万亿美元",
+  "title_zh": "美股Anthropic盘中涨超10% 市值突破2万亿美元",
+  "body": "美股Anthropic盘中涨超12.2%，现报154.28美元，总市值为2.06万亿美元。Anthropic将于2026年12月21日（周一）美股开盘前正式纳入纳斯达克100指数，机构测算有望带来120亿至187亿美元的被动配置资金需求。",
+  "summary": "Anthropic股价上涨，市值超2万亿，将纳入纳斯达克100指数。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeqyxv1042024.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "科技股表现或受影响，被动配置资金流入相关ETF。",
+  "cluster_id": "52f80bb2c872",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15055499892774698592,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c72813cc93d2bf0b",
   "ts": "2026-12-19T04:57:13+08:00",
   "title": "ANTHROPIC 股价迅速延续涨势，上涨 13%",
@@ -85,16 +134,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "f273116950cf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16335856338022363959,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "67ed202a744066e5",
@@ -663,6 +713,31 @@
   "pushed": false,
   "sh": 1010080118053442371,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "fad5a6f03ff8113a",
+  "ts": "2026-12-19T04:44:52+08:00",
+  "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+  "title_zh": "凯文·沃什抗通胀策略：华尔街面临‘严爱’",
+  "body": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+  "summary": "美联储主席凯文·沃什表示即使引发华尔街和特朗普不满，也决心抗击通胀。",
+  "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 69.0,
+  "level": "L1",
+  "impact": "美联储抗通胀政策可能影响市场情绪和资产价格。",
+  "cluster_id": "204ccd9b72d1",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 3878725747736627384,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "a5105cc59e3d6c27",
@@ -502224,78 +502299,5 @@
   "sh": 11245713185203072196,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "ab4e1ade2651f6a8",
-  "ts": "2026-12-13T12:21:17+08:00",
-  "title": "象帝先张珩：未来的五到十年，中国半导体行业会赶超国际领先",
-  "title_zh": "象帝先张珩：未来的五到十年，中国半导体行业会赶超国际领先",
-  "body": "2026（第二十四届）《中国企业家》影响力企业家年会于12月11日-13日在北京举行，主题为：向新·向优·向好。象帝先计算技术总经理张珩出席并演讲。 他表示，虽然半导体行业真的很火，但从实事求是的角度看，我们与国际领先、特别是美国在这方面的差距还是真实存在的。 张珩说，从全球化分工看，半导体这个大市场涉及到的方方面面太多。我们国家目前来看在全力追赶的过程中，确实需要更多的投入和更多的时间。 此外，张珩指出，芯片是一个维度，但从另一个维度看，我们在软件生态上的差距依然是一个非常艰巨和非常大的挑战，因为一个芯片想用得好，整个软件生态要跟得上。 不过他并不悲观，他认为，未来的五到十年，中国终究会赶上，甚至会超越。（睿见）",
-  "summary": "象帝先总经理张珩在企业家年会上表示，中国半导体行业未来五到十年将赶超国际领先。",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycft5300633.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "半导体行业前景看好，可能影响相关A股、ETF及期货表现。",
-  "cluster_id": "4d23d34619b2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3599465437068642474,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0c38a29e3c6e24f5",
-  "ts": "2026-12-13T12:19:45+08:00",
-  "title": "美学者：大国良性互动将为世界注入稳定性和确定性",
-  "title_zh": "",
-  "body": "二十国集团领导人第二十一次峰会将在美国迈阿密举行。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747699.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6277dcb2d5a5",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 5423236078713024948,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "346e5444ecc0ae87",
-  "ts": "2026-12-13T12:19:29+08:00",
-  "title": "南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
-  "title_zh": "",
-  "body": "铁鉴丨南京大屠杀最新实证！多国史料紧密咬合 历史真相不容置疑",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747705.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "144c19020086",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 12107990036392733245,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
