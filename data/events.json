@@ -1,5 +1,54 @@
 [
  {
+  "id": "d173eb81bed38e7c",
+  "ts": "2026-12-18T10:22:17+08:00",
+  "title": "四通股份新设子公司，含特种陶瓷制品业务",
+  "title_zh": "四通股份新设子公司，含特种陶瓷制品业务",
+  "body": "企查查APP显示，近日，潮州市安盈陶瓷有限公司成立，经营范围包含：卫生陶瓷制品制造；特种陶瓷制品制造；颜料制造；纸制品制造；卫生陶瓷制品销售；特种陶瓷制品销售等。企查查股权穿透显示，该公司由四通股份全资持股。",
+  "summary": "四通股份设立子公司潮州市安盈陶瓷有限公司，涉特种陶瓷制品制造及销售。",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkephqw0730593.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "子公司业务可能影响四通股份业绩及行业布局。",
+  "cluster_id": "4c1fccd9dd9a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7123948604266732447,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a6cb52aa803c7765",
+  "ts": "2026-12-18T10:21:47+08:00",
+  "title": "美元/日元扩大跌幅，最新下跌0.25%，报161.110",
+  "title_zh": "",
+  "body": "美元/日元扩大跌幅，最新下跌0.25%，报161.110。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkephqr1328582.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6400a5f8b911",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5407127719383233834,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "fd4c127ec1c1918a",
   "ts": "2026-12-18T10:19:55+08:00",
   "title": "日本自卫队员被要求暂不队外训练",
@@ -47,6 +96,31 @@
   "pushed": false,
   "sh": 16032585079788658868,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4db7a59cf4021d9c",
+  "ts": "2026-12-18T10:19:10+08:00",
+  "title": "“星际之门”迎关键进展 甲骨文给OpenAI建的千亿美元级数据中心配套天然气管道获批",
+  "title_zh": "“星际之门”迎关键进展 甲骨云为OpenAI建数据中心配套天然气管道获批",
+  "body": "【“星际之门”迎关键进展 甲骨文给OpenAI建的千亿美元级数据中心配套天然气管道获批】12 月 18 日消息，据彭博社报道，当地时间 17 日，美国政府批准建设一条天然气管道，为甲骨文计划在新墨西哥州给 OpenAI 建设的超大型数据中心供应发电用天然气。",
+  "summary": "美国政府批准建设天然气管道，为甲骨云在美建设数据中心供能。",
+  "url": "https://finance.eastmoney.com/a/202612183958849020.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "数据中心建设进展可能影响相关设备供应商。",
+  "cluster_id": "a2b006420f8c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3350299371937591927,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -187,16 +261,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "黄金饰品价格上涨，或影响相关黄金概念股表现。",
   "cluster_id": "92dc7b4723eb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2437145188486524832,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502206,82 +502281,6 @@
   "pushed": false,
   "sh": 14907332638026273098,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "cf2d31ca01c791eb",
-  "ts": "2026-12-11T17:38:39+08:00",
-  "title": "《世界和中国能源展望2060（2027年版）》在京发布",
-  "title_zh": "《世界和中国能源展望2060（2027年版）》在京发布",
-  "body": "12月10日，由中国石化集团经济技术研究院有限公司主办的“能源展望2060系列报告发布会暨2027能源化工产业发展论坛”在北京举行。论坛以“安全筑基变革赋能”为主题，发布《世界和中国能源展望2060(2027年版)》《2027中国能源化工产业发展报告》等系列研究成果。这是中国石化连续第9年举办能源化工产业发展论坛暨系列报告发布会，已成为促进合作与学术交流、凝聚行业共识的重要平台，为行业把握发展方向、培育新质生产力提供了重要指引。中国石化副总经理、股份公司总裁万涛致欢迎辞，中国石油和化学工业联合会副会长李彬出席并致辞。",
-  "summary": "中国石化发布《世界和中国能源展望2060（2027年版）》等系列报告。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747012.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "能源行业发展趋势或受关注",
-  "cluster_id": "eec54ca67ffd",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 13894950656151702188,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "af1a25796fd73002",
-  "ts": "2026-12-11T17:38:34+08:00",
-  "title": "财政部国库司发布关于2026年中央国库现金管理商业银行定期存款第25期和第26期操作指令的通知",
-  "title_zh": "财政部国库司发布关于2026年中央国库现金管理商业银行定期存款第25期和第26期操作指令的通知",
-  "body": "财政部国库司发布关于2026年中央国库现金管理商业银行定期存款第25期和第26期操作指令的通知：第25期存款期限21天，计划存款量500亿元，存款起息日为2026年12月16日，到期日为2027年1月6日。第26期存款期限1个月，计划存款量1000亿元，存款起息日为2026年12月16日，到期日为2027年1月13日。第25期存款定于12月16日上午9点至9点30分，第26期存款定于12月16日上午9点50分至10点20分，通过中央国库现金管理商业银行定期存款业务招投标系统，面向中央国库现金管理商业银行定期存款业务参与银行，按照《中央国库现金管理商业银行定期存款招投标规则》（财库〔2025〕25号）进行招投标。",
-  "summary": "财政部发布2026年中央国库现金管理商业银行定期存款第25期和第26期操作指令，存款期限分别为21天和1个月，计划存款量分别为500亿元和1000亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxh5875923.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "可能影响银行间资金面，间接影响市场流动性",
-  "cluster_id": "b2036345913a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17253732113171441672,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ca25d943575e8fe4",
-  "ts": "2026-12-11T17:38:08+08:00",
-  "title": "美的集团：1.48亿股回购股份已完成注销",
-  "title_zh": "美的集团：1.48亿股回购股份已完成注销",
-  "body": "美的集团公告称，公司累计回购A股股份148,497,601股，占注销前总股本的1.95%，回购均价81.52元/股，支付总金额121.06亿元（不含交易费用）。本次回购股份用途为注销减少注册资本，相关注销手续已于2026年12月10日办理完成。注销完成后，公司总股本由7,630,616,411股变更为7,482,118,810股，控股股东美的控股及一致行动人何享健持股比例被动升至29.42%。",
-  "summary": "美的集团完成1.48亿股回购，注销减少注册资本，总股本变更为7.48亿股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-11/detail-inkcufxp6277368.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "公司回购注销可能影响股价及股东结构。",
-  "cluster_id": "71f5938defaf",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4623509404752282371,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
