@@ -1,5 +1,30 @@
 [
  {
+  "id": "fdaf817408649d12",
+  "ts": "2026-12-19T00:42:26+08:00",
+  "title": "OpenAI发布新一代语音模型 拓展实时视听交互能力",
+  "title_zh": "OpenAI发布新一代语音模型 拓展实时视听交互能力",
+  "body": "金十数据12月19日讯，OpenAI推出新一代语音模型GPT-Live-1.2，支持实时视频交互，可同时听取语音、识别摄像头画面并作出回应，用于实时翻译、环境识别、故障排查及操作指导，同时支持手机屏幕共享。该模型已成为ChatGPT付费用户的默认语音模型，Free和Go用户则使用轻量版本GPT-Live-1.2Quip。",
+  "summary": "OpenAI发布GPT-Live-1.2语音模型，支持实时视频交互，用于翻译、环境识别等。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5620222d0fa0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 64357129481643115,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "615acc46c43d1d63",
   "ts": "2026-12-19T00:39:42+08:00",
   "title": "北达科他州监管机构表示，由于有机氯化物污染，该州约2%至5%的石油产量（每日2万至5万桶）仍处于停产状态",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.6,
+  "score": 39.3,
   "level": "L0",
   "impact": "原油供应受影响，或影响相关期货价格。",
   "cluster_id": "b35e06df4609",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9285349358090201920,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -174,6 +200,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "0491ab0f264d3611",
+  "ts": "2026-12-19T00:35:11+08:00",
+  "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
+  "title_zh": "以色列归还西岸巴勒斯坦青少年遗体",
+  "body": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
+  "summary": "以色列归还西岸两名巴勒斯坦青少年遗体。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "728ab8c4a58e",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4591565058343011344,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "992b50c99b100a53",
   "ts": "2026-12-19T00:34:31+08:00",
   "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
@@ -196,6 +247,31 @@
   "pushed": false,
   "sh": 1065124875315970232,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "322deee569d8938f",
+  "ts": "2026-12-19T00:34:30+08:00",
+  "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
+  "title_zh": "英国清真寺警告保持警惕：炸弹威胁事件",
+  "body": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm .",
+  "summary": "英国清真寺收到炸弹威胁邮件，警方称邮件旨在制造恐慌。",
+  "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "83ca58801949",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4843208551826540829,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -622,6 +698,31 @@
   ],
   "pushed": false,
   "sh": 903928367099943169,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f7373c4746bd9cb7",
+  "ts": "2026-12-19T00:19:30+08:00",
+  "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+  "title_zh": "巴西数据中心因税收激励延迟损失150亿美元投资",
+  "body": "",
+  "summary": "巴西数据中心因税收激励政策延迟，预计损失150亿美元投资。",
+  "url": "https://www.channelnewsasia.com/business/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays-6726071",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响相关科技股及基础设施投资板块。",
+  "cluster_id": "3ae130007239",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 2296587853596596599,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -502232,103 +502333,5 @@
   "pushed": false,
   "sh": 189439230936358336,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "09a766ce1fc36d1c",
-  "ts": "2026-12-13T01:53:00+08:00",
-  "title": "Coinbase首席执行官：多年来一直在为后量子时代做准备",
-  "title_zh": "",
-  "body": "Coinbase首席执行官：多年来一直在为后量子时代做准备。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b4cf6a7055bb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8163632615686672644,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "61a48b3b1d38a414",
-  "ts": "2026-12-13T01:52:38+08:00",
-  "title": "白宫：拨款法案已签署成为法律",
-  "title_zh": "",
-  "body": "白宫：拨款法案已签署成为法律。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxfzz4045616.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "69f559bb4658",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13853134034503828434,
-  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d90e4822ca126929",
-  "ts": "2026-12-13T01:47:39+08:00",
-  "title": "特朗普：尚未与卢特尼克谈及他即将进行的证词",
-  "title_zh": "",
-  "body": "特朗普：尚未与卢特尼克谈及他即将进行的证词。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcxhac5535457.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "25f080c105b1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3023273846560420072,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "252e019ab79d409a",
-  "ts": "2026-12-13T01:44:19+08:00",
-  "title": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
-  "title_zh": "“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快",
-  "body": "【“丑鞋”风靡全球，高端系列卖到1500欧元，勃肯净利润却下降，CEO坦言扩张过快】宽大的鞋头、绒面皮革、软木鞋底，搭配白袜、牛仔裤，从超模肯达尔·詹娜、凯雅·杰柏到好莱坞演员达科塔·约翰逊，一双曾被调侃为“丑鞋”的勃肯（Birkenstock）鞋频频出现在明星街拍中，成为时尚圈松弛感穿搭的代表单品。最新财报显示，截至9月30日的财年内，勃肯净利润同比下降6%。北京时间12月10日晚间，勃肯CEO（首席执行官）Oliver Reichert在2026财年业绩电话会上坦言，公司在美国市场过度依赖单一爆款，销售规模扩张过快。接下来，公司将严格控制供货量，相关经营调整预计持续至2027财年末。",
-  "summary": "勃肯净利润同比下降6%，CEO承认扩张过快。",
-  "url": "https://finance.eastmoney.com/a/202612133954259245.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "可能影响相关消费类ETF和A股相关概念股。",
-  "cluster_id": "b56474407d20",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2068917503233096603,
-  "reason": "与市场无关",
-  "engine": "primary"
  }
 ]
