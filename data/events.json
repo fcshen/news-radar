@@ -1,5 +1,77 @@
 [
  {
+  "id": "b60fe01f54501d99",
+  "ts": "2026-12-19T04:32:53+08:00",
+  "title": "据沙特官方媒体：能源部消息人士称，火灾是也门胡塞武装发动袭击所致，火势已得到控制",
+  "title_zh": "",
+  "body": "据沙特官方媒体：能源部消息人士称，火灾是也门胡塞武装发动袭击所致，火势已得到控制。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7a1eb02038c2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6152336407385051284,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "945c69883508b7c5",
+  "ts": "2026-12-19T04:32:24+08:00",
+  "title": "惠誉评级：国家级网络攻击扰乱运营；信贷影响有限",
+  "title_zh": "",
+  "body": "惠誉评级：国家级网络攻击扰乱运营；信贷影响有限。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ce7d111e6da2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4141909799392116944,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "c5e9fa5ef5fa3ada",
+  "ts": "2026-12-19T04:31:59+08:00",
+  "title": "截至12月16日当周，CFTC外汇类商业持仓报告在金十数据中心更新啦",
+  "title_zh": "",
+  "body": "欢迎点击查看>>",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b6b1e7524204",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10393204455664019067,
+  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "3c9127a749ef5803",
   "ts": "2026-12-19T04:31:23+08:00",
   "title": "沙特官方媒体援引能源部消息人士的话报道，吉赞一处配电站发生火灾，未报告人员伤亡",
@@ -12,16 +84,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "41aa846f6af7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10551461494873213057,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "a37b4bddf47c0b9a",
@@ -112,17 +185,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响可可期货价格波动。",
   "cluster_id": "930a69ccd742",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9530976500106827619,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -138,16 +212,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "法国预算案通过，可能影响欧元区经济预期。",
   "cluster_id": "16d652e5e416",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10466509708556211405,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502240,78 +502315,5 @@
   "sh": 7534865224532440181,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
- },
- {
-  "id": "61acdb44b9dafa6b",
-  "ts": "2026-12-13T11:16:59+08:00",
-  "title": "Footloose in Chennai: A tour of my hometown",
-  "title_zh": "Chennai之旅：我的家乡见闻",
-  "body": "",
-  "summary": "作者在Nikkei Asia上分享了对家乡Chennai的旅行体验。",
-  "url": "https://asia.nikkei.com/life-arts/life/destinations/footloose-in-chennai-a-tour-of-my-hometown",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6f9059e874d7",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 64195303329345056,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "aaea3131954734e0",
-  "ts": "2026-12-13T11:15:45+08:00",
-  "title": "2027年金融工作定调！三个信号关系你我钱袋子",
-  "title_zh": "",
-  "body": "财经老王丨2027年金融工作定调！三个信号关系你我钱袋子",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747723.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d4f1ee3a88c3",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 9854326115664687637,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "ebd8c7f8e9377c54",
-  "ts": "2026-12-13T11:11:09+08:00",
-  "title": "韩国总统李在明：首尔主要地区明年的综合不动产税将减少，预计后年的综合不动产税将进一步大幅减少",
-  "title_zh": "",
-  "body": "政府将不惜一切力量，务必使不正常的投机房价恢复正常。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-13/detail-inkcycft5259351.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d7c078026118",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11075494509877980424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  }
 ]
