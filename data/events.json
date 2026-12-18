@@ -1,5 +1,55 @@
 [
  {
+  "id": "615acc46c43d1d63",
+  "ts": "2026-12-19T00:39:42+08:00",
+  "title": "北达科他州监管机构表示，由于有机氯化物污染，该州约2%至5%的石油产量（每日2万至5万桶）仍处于停产状态",
+  "title_zh": "北达科他州监管机构：有机氯化物污染致2%-5%石油停产",
+  "body": "北达科他州监管机构表示，由于有机氯化物污染，该州约2%至5%的石油产量（每日2万至5万桶）仍处于停产状态。",
+  "summary": "北达科他州约2%-5%石油产量因有机氯化物污染停产。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkequse0478038.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "原油供应受影响，或影响相关期货价格。",
+  "cluster_id": "b35e06df4609",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9285349358090201920,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "113f9879216bc023",
+  "ts": "2026-12-19T00:38:00+08:00",
+  "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+  "title_zh": "这款应用让陌生人有权否决你的冲动消费。已有超过100万用户注册。",
+  "body": "A new breed of apps in China is helping consumers resist the temptation to spend money, whether on a pair of pants or a takeout coffee. Now they’re working out how to make money doing it.",
+  "summary": "中国新应用帮助消费者抵制冲动消费，已有超百万用户。",
+  "url": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aaa6e02f3e7a",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 10863813185445179930,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "39b1d4f31ca40800",
   "ts": "2026-12-19T00:37:55+08:00",
   "title": "明晟公司MSCI北欧国家指数涨1.2%，创11月26日（收涨1.9%）以来最佳单日表现，报400.11点",
@@ -91,11 +141,13 @@
   "impact": "",
   "cluster_id": "14fc49a3b670",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2790123163024533211,
-  "reason": "tier=55 ent=3['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=3['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "a568a9d824d93bcd",
@@ -6895,16 +6947,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 39.3,
+  "score": 41.0,
   "level": "L0",
   "impact": "美联储政策动向可能影响市场预期。",
   "cluster_id": "1f6cd2701a6c",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "NYT Business"
   ],
   "pushed": false,
   "sh": 14812196258376566833,
-  "reason": "tier=55 ent=2['white house', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=2['white house', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502277,56 +502330,5 @@
   "sh": 2068917503233096603,
   "reason": "与市场无关",
   "engine": "primary"
- },
- {
-  "id": "093c63ea0c8cd303",
-  "ts": "2026-12-13T01:42:25+08:00",
-  "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen",
-  "title_zh": "胡塞新闻机构：沙特空袭也门造成55人死亡",
-  "body": "",
-  "summary": "胡塞新闻机构报道，沙特空袭也门造成55人死亡。",
-  "url": "https://www.investing.com/news/commodities-news/houthirun-news-agency-reports-55-killed-in-saudi-strikes-on-yemen-5083620",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "1ef9b347fe4a",
-  "sources": [
-   "Investing.com",
-   "中东观察AlMonitor"
-  ],
-  "pushed": true,
-  "sh": 2678901090809678180,
-  "reason": "tier=55 ent=2['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "5a10ab516a941b0d",
-  "ts": "2026-12-13T01:41:40+08:00",
-  "title": "美国总统特朗普：中期选举显然对股市产生了非常负面的影响",
-  "title_zh": "",
-  "body": "美国总统特朗普：中期选举显然对股市产生了非常负面的影响。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "241261f27b9c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12312056393285979326,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
