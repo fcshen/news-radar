@@ -1,5 +1,54 @@
 [
  {
+  "id": "11cc16252fe9f16e",
+  "ts": "2026-12-18T21:45:42+08:00",
+  "title": "北达科他州监管机构称，10 月份石油产量较 9 月份增加 4,000 桶/日，达到 1,184,000 桶/日",
+  "title_zh": "北达科他州监管机构：10月石油产量增4,000桶/日",
+  "body": "北达科他州监管机构称，10 月份石油产量较 9 月份增加 4,000 桶/日，达到 1,184,000 桶/日。",
+  "summary": "北达科他州10月石油产量环比增4,000桶/日，达1,184,000桶/日。",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0640728.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "美国石油产量增加，或影响国际油价及能源类ETF表现。",
+  "cluster_id": "9038e0d42ae4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13884757942253499929,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "dcde164c626a0cc2",
+  "ts": "2026-12-18T21:45:14+08:00",
+  "title": "洲际交易所完成对MarketAxess的收购",
+  "title_zh": "",
+  "body": "洲际交易所完成对MarketAxess的收购。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkac1238830.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4a67bf33f67",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12005260289981564328,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "790b4aa98aece625",
   "ts": "2026-12-18T21:44:11+08:00",
   "title": "美联储威廉姆斯表示，他在2018年获任命时，其理解是任期将为10年",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.6,
+  "score": 45.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "eaea83a3afbb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11375814362489029105,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "051ea4aad4665d1f",
@@ -61,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "日本核能政策变动可能影响相关产业链。",
   "cluster_id": "6532aaa18990",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11078489925608687669,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -249,6 +300,31 @@
   "engine": "primary"
  },
  {
+  "id": "1c0b86b17e146b2e",
+  "ts": "2026-12-18T21:40:29+08:00",
+  "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore’s Guha Says",
+  "title_zh": "Evercore ISI：日本央行不太可能连续加息",
+  "body": "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be “very challenging” for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades. He speaks on “Bloomberg Surveillance.” (Source: Bloomberg)",
+  "summary": "Evercore ISI高级副总裁Guha表示，日本央行加息后日元反弹将面临挑战。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-18/boj-unlikely-to-deliver-back-to-back-hikes-evercore-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.9,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "994d4041ddd5",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 411701160815368211,
+  "reason": "tier=80 ent=1['boj'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "93516e861a5652fd",
   "ts": "2026-12-18T21:39:46+08:00",
   "title": "威廉姆斯：人工智能将提高生产率和中性利率",
@@ -360,17 +436,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 45.3,
+  "score": 47.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "86b90c8042d1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12967856463561252946,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "1a9eac251eff39cf",
@@ -396,6 +473,31 @@
   "pushed": false,
   "sh": 1833739418158600218,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a926ae6ef296ce75",
+  "ts": "2026-12-18T21:38:16+08:00",
+  "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
+  "title_zh": "伊朗要求五阿拉伯国家赔偿伊朗战争损失",
+  "body": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
+  "summary": "伊朗要求五阿拉伯国家赔偿战争损失，警告将反制支持美国封锁其港口的国家。",
+  "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "3468d2125256",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5452862023778051074,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -912,16 +1014,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响当地旅游和投资活动。",
   "cluster_id": "8509dee4d6e2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 515088967510272708,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502238,106 +502341,6 @@
   "pushed": false,
   "sh": 6036601010780997544,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "2171439bf481a028",
-  "ts": "2026-12-12T18:01:52+08:00",
-  "title": "The Electrical Grid That Couldn’t Stay Current",
-  "title_zh": "PJM互联电网：电力需求与价格飙升",
-  "body": "Once on the cutting edge, PJM Interconnection, the country’s largest power network, is now stressed by the demands of data centers and failing to add new power sources. The result? Surging prices.",
-  "summary": "PJM互联电网面临数据中心需求压力，新电源增加不足，导致电价上涨。",
-  "url": "https://www.nytimes.com/2026/12/12/business/the-electrical-grid-that-couldnt-stay-current.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "能源相关ETF和期货价格波动可能加剧。",
-  "cluster_id": "b9f998dde6c2",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 9894417471498190850,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "747c409dffb45cfb",
-  "ts": "2026-12-12T18:01:37+08:00",
-  "title": "U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening",
-  "title_zh": "美国对亚洲贸易和技术压力可能为墨西哥带来机遇",
-  "body": "New U.S. chip restrictions and tariffs are squeezing Southeast Asia over concerns about China. Mexico hopes to gain.",
-  "summary": "美国对芯片限制和关税影响东南亚，墨西哥寻求机遇。",
-  "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "墨西哥股市可能受益，关注相关产业链投资机会。",
-  "cluster_id": "ffb83b59d62c",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 14546426328297757033,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e31684c3f985b643",
-  "ts": "2026-12-12T18:01:04+08:00",
-  "title": "Iran War Could Usher in a New Energy World Order",
-  "title_zh": "伊朗战争可能引发能源新秩序",
-  "body": "The war with Iran has spurred investments in electric vehicles, solar panels and other technologies that insulate people from high oil and gas prices. But will that continue if fuel prices fall?",
-  "summary": "伊朗战争推动电动车、太阳能等投资，但油价下跌后投资是否持续未知。",
-  "url": "https://www.nytimes.com/2026/12/12/business/energy-environment/iran-war-oil-gas-renewable-energy-electric-vehicles.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 69.0,
-  "level": "L1",
-  "impact": "能源相关板块可能受影响，需关注政策及市场动态。",
-  "cluster_id": "68d943f9155b",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 333672488428904708,
-  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ea5ffd9158cff451",
-  "ts": "2026-12-12T18:00:13+08:00",
-  "title": "China converts unused kindergartens into nursing homes as enrolment drops, elder care demand rises",
-  "title_zh": "中国将闲置幼儿园改造成养老院",
-  "body": "Amid falling birth rates and a growing elderly population, some Chinese cities are converting unused kindergartens into nursing homes. Many nurseries across the country have struggled to attract enough pupils in recent years. China had 21,400 fewer kindergartens in 2025 than the year before, according to the China Statistical Yearbook 2026. Rather than closing the facilities, cities have repurposed them to meet rising demand for elderly care, Red Star News reported. One example is Runnian Home...",
-  "summary": "中国因出生率下降和老龄化加剧，将部分闲置幼儿园改造成养老院。",
-  "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377817/china-converts-unused-kindergartens-nursing-homes-enrolment-drops-elder-care-demand-rises",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 49.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ba4a33563824",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9246350189672277176,
-  "reason": "tier=80 ent=1['lme'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
