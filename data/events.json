@@ -1,5 +1,29 @@
 [
  {
+  "id": "ae46f4aaf7a278fe",
+  "ts": "2026-12-19T20:48:09+08:00",
+  "title": "俄罗斯一家军队医院发生火灾，造成7名俄罗斯士兵死亡",
+  "title_zh": "",
+  "body": "俄罗斯一家军队医院发生火灾，造成7名俄罗斯士兵死亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesnzk0196067.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b628b1b2d6e6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 414039994175967995,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "f7061ad65182106c",
   "ts": "2026-12-19T20:47:11+08:00",
   "title": "印度煤矿救援人员正在寻找另外八名失踪人员",
@@ -60,17 +84,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "7f8efc3a4050",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2694834127632161061,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "8d51e99e774a4d4e",
@@ -337,7 +362,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e779b7518553",
@@ -346,11 +371,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6252128806217188432,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=1"
  },
  {
   "id": "9032ad4a4a6b9b99",
@@ -502335,30 +502361,5 @@
   "pushed": false,
   "sh": 9458689824541254426,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "87d97d466a30bb4c",
-  "ts": "2026-12-14T09:07:57+08:00",
-  "title": "12月11日股票型ETF份额变动前三",
-  "title_zh": "12月11日股票型ETF份额变动前三",
-  "body": "【12月11日股票型ETF份额变动前三】2026年12月11日，股票型ETF份额增加前三：易方达创业板ETF+23.47亿份、广发中证1000ETF+21.60亿份、易方达上证科创板50ETF+19.14亿份。",
-  "summary": "易方达创业板ETF、广发中证1000ETF、易方达上证科创板50ETF份额分别增加23.47亿份、21.60亿份、19.14亿份。",
-  "url": "https://stock.eastmoney.com/a/202612143954465587.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "可能反映市场对相关板块的看好。",
-  "cluster_id": "dbf83e7bfd89",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 293778391551402437,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
