@@ -1,5 +1,30 @@
 [
  {
+  "id": "4debfc9ede6b9e99",
+  "ts": "2026-12-20T03:04:39+08:00",
+  "title": "美军南方司令部：12月18日，在美军南方司令部的指挥下，西半球联合特遣部队对一艘在东太平洋既定贩毒航线上航行的船只实施了",
+  "title_zh": "美军南方司令部：12月18日，在美军南方司令部的指挥下，西半球联合特遣部队对一艘在东太平洋既定贩毒航线上航行的船只实施了打击行动。",
+  "body": "打击行动。经证实的情报显示，该船只正积极参与毒品走私活动。三名贩毒恐怖分子在打击中幸存。行动结束后，美军南方司令部立即通知美国海岸警卫队，启动针对幸存者的搜救机制。",
+  "summary": "美军在东太平洋打击贩毒船只，三名贩毒分子幸存。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3696bcfffa00",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4794255630504716424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "68e691d1288b187c",
   "ts": "2026-12-20T03:02:12+08:00",
   "title": "美媒：美国方面据悉认定俄军事情报机构制造塞尔维亚炸药厂爆炸事件",
@@ -502299,31 +502324,6 @@
   "pushed": false,
   "sh": 11082497090394014747,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "58c183668b226f0b",
-  "ts": "2026-12-14T10:28:25+08:00",
-  "title": "微软云服务全球多地故障超八小时，疑与软件变更有关",
-  "title_zh": "微软云服务全球多地故障超八小时，疑与软件变更有关",
-  "body": "当地时间12月13日，微软的Azure状态页面显示，从17:30 UTC（协调世界时，北京时间14日1时30分）左右起，至少12项Azure服务在当晚22:00仍处于不可用状态，包括Azure Backup、Cosmos DB、SQL Database、Virtual Machines和Web Apps。 截至发稿时，此次微软Azure全球多区域服务故障已持续超过8小时，服务尚未完全恢复。外媒分析指出，这次事件的核心问题在于：故障源头是微软自己的一次软件或配置变更，而不是外部攻击，也不是不可抗力导致的硬件失效。由于存储在云架构中处于最底层，单点失效会沿着依赖链快速放大，备份、数据库、应用托管和消息服务几乎没有缓冲空间。（澎湃）",
-  "summary": "微软Azure全球多区域服务故障，疑因软件变更导致，持续超8小时。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahen4094889.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "云服务企业受影响，可能影响相关股票表现。",
-  "cluster_id": "e073d687b820",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7968986024081029930,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
