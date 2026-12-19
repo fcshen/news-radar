@@ -1,5 +1,30 @@
 [
  {
+  "id": "ca2acc337a805642",
+  "ts": "2026-12-19T18:02:35+08:00",
+  "title": "中央气象台解除暴雪黄色预警",
+  "title_zh": "中央气象台解除暴雪黄色预警",
+  "body": "中央气象台12月19日18时解除暴雪黄色预警：由于降雪范围减小，强度减弱，故解除暴雪黄色预警。但预计19日20时至20日20时，安徽东南部、浙江中北部等地部分地区有大雪，局地暴雪（10～13毫米）。",
+  "summary": "中央气象台解除暴雪黄色预警，但部分区域仍有大雪。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0224214.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能影响交通和农业，需关注相关板块表现。",
+  "cluster_id": "06ff63a1e849",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2024944981523581287,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "5eca85de9f6cae27",
   "ts": "2026-12-19T17:59:11+08:00",
   "title": "近日，国际学术期刊《自然》同期发表了我国吉林大学两个科研团队的研究成果",
@@ -37,18 +62,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "军工企业火灾可能影响相关供应链及股价。",
   "cluster_id": "27989bd4aef6",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12890095208487584,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -115,16 +141,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响区域市场情绪。",
   "cluster_id": "d26cd101aa5c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4980228465285705876,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502367,30 +502394,5 @@
   "pushed": false,
   "sh": 14538655632621449700,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
- },
- {
-  "id": "1a97d01c5e59be88",
-  "ts": "2026-12-14T08:00:15+08:00",
-  "title": "日经225指数上午开盘报58118.90点，涨幅0.96%",
-  "title_zh": "",
-  "body": "日经225指数上午开盘报58118.90点，涨幅0.96%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2bb8fe1e04c6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12304327607226308685,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
