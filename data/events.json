@@ -200,6 +200,31 @@
   "engine": "primary"
  },
  {
+  "id": "825a5edaba6e13e0",
+  "ts": "2026-12-19T14:20:39+08:00",
+  "title": "China Summons Harbin Leadership Over Sick-Pig Meat Scandal",
+  "title_zh": "中国哈尔滨领导因病猪肉丑闻被传唤",
+  "body": "Chinese authorities summoned the top leadership of northeastern Harbin’s municipal government over the alleged illegal slaughter and sale of sick and dying pigs, according to a regulator’s statement.",
+  "summary": "哈尔滨市政府领导因涉嫌非法屠宰和销售病猪肉被监管部门传唤。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/china-summons-harbin-leadership-over-sick-pig-meat-scandal",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2bf10fc45e07",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10049024957326799430,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "11226c0611d89aad",
   "ts": "2026-12-19T14:19:27+08:00",
   "title": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
@@ -5531,17 +5556,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 57.0,
+  "score": 59.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "bf53a92f8840",
   "sources": [
    "中东观察AlMonitor",
-   "Investing.com"
+   "Investing.com",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 113953904268806188,
-  "reason": "tier=80 ent=2['israel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=2['israel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502342,29 +502368,5 @@
   "sh": 16588128193776933304,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "4a4167732b3aafd6",
-  "ts": "2026-12-14T06:11:20+08:00",
-  "title": "墨西哥总统辛鲍姆：尚未与美国达成贸易协议，但谈判仍在继续",
-  "title_zh": "",
-  "body": "墨西哥总统辛鲍姆：尚未与美国达成贸易协议，但谈判仍在继续。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczvqp1823482.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c8d02b743c84",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10339647294736229671,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
