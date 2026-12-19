@@ -12,17 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "汽车行业或受影响",
   "cluster_id": "5a1ddbc30846",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17606546819529920388,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -98,6 +99,31 @@
   "pushed": false,
   "sh": 8273039370136491809,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "9c156f39e4cdc8f6",
+  "ts": "2026-12-19T09:13:02+08:00",
+  "title": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+  "title_zh": "越南越捷航空两周内接收14架新飞机",
+  "body": "",
+  "summary": "越南越捷航空将在两周内接收14架新购的空客和波音飞机。",
+  "url": "https://www.channelnewsasia.com/business/vietnams-vietjet-take-delivery-14-new-airbus-boeing-aircraft-over-2-weeks-6726556",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8c875b01bbca",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 3037645004938674196,
+  "reason": "tier=55 ent=2['boeing', 'airbus'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "655e02eee1fc0f34",
@@ -213,17 +239,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "汽车行业安全事件可能影响相关企业股价及行业ETF表现。",
   "cluster_id": "17261ec662c3",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 66644701686581048,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -248,6 +275,31 @@
   ],
   "pushed": false,
   "sh": 16575091727701445739,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "32dc8e2fb0e2f271",
+  "ts": "2026-12-19T09:08:07+08:00",
+  "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+  "title_zh": "秘鲁安第斯山泥石流死亡人数升至21人",
+  "body": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+  "summary": "秘鲁安第斯山发生泥石流，已致21人死亡，11人失踪。",
+  "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c28e4ef0b54a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 116051542194524220,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
@@ -502194,55 +502246,5 @@
   "pushed": false,
   "sh": 3010665451334557303,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2ac3d82eb9b0ead4",
-  "ts": "2026-12-13T21:06:23+08:00",
-  "title": "此行间·关于G20，习近平主席曾提到“桥”和“潮”",
-  "title_zh": "此行间·关于G20，习近平主席曾提到“桥”和“潮”",
-  "body": "今年是二十国集团领导人杭州峰会举办十周年。关于G20，习近平主席曾提到“桥”和“潮”。习近平主席赴美国出席二十国集团领导人峰会之际，一起重温这段讲话。",
-  "summary": "习近平主席在G20杭州峰会十周年之际，提及“桥”和“潮”概念。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747968.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "85ba5e6be468",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 399949843773749285,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "582906b9af437572",
-  "ts": "2026-12-13T21:04:15+08:00",
-  "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-  "title_zh": "黎巴嫩爆炸案引发抗议与危机 哈马斯担忧案件移交",
-  "body": "Hezbollah is worried the referral of the case is existential , analysts say.",
-  "summary": "黎巴嫩抗议哈马斯爆炸案案件移交，分析师称对哈马斯存存亡之虑。",
-  "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9d1ab2ff0186",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1374818514982430716,
-  "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
