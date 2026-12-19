@@ -85,16 +85,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d1ba188bb34f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11328350767343098145,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "7cf3727a89e800ce",
+  "ts": "2026-12-19T20:10:09+08:00",
+  "title": "Displaced Iraqis return home as Kataib Hezbollah withdraws",
+  "title_zh": "伊朗支持的卡塔伊卜真主党撤出伊拉克朱尔法尔萨卡尔",
+  "body": "Fighters from Iran-backed Kataib Hezbollah have withdrawn from their stronghold of Jurf al-Sakhar in central Iraq.",
+  "summary": "伊朗支持的卡塔伊卜真主党撤出伊拉克中部据点朱尔法尔萨卡尔。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "09792395ead8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2332942055065835129,
+  "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "417a41e0de0471ac",
@@ -502339,30 +502365,5 @@
   "pushed": false,
   "sh": 11785160006018039658,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=4"
- },
- {
-  "id": "953fac088c91dd60",
-  "ts": "2026-12-14T09:00:16+08:00",
-  "title": "China Evergrande’s long unravelling continues as EV unit kicked off Hong Kong exchange",
-  "title_zh": "中国恒大新能源汽车退市，母公司退出资本市场",
-  "body": "The delisting of Evergrande Auto from the Hong Kong stock exchange on Monday marks another step in its parent company’s retreat from the capital markets, but the scars of its collapse remain as liquidation proceedings and debt-recovery efforts continue. The company, officially known as China Evergrande New Energy Vehicle Group, is the electric vehicle arm of embattled developer China Evergrande Group. It pledged billions of yuan in bank deposits as collateral for loans, leaving it struggling to...",
-  "summary": "恒大新能源汽车集团从香港交易所退市，母公司中国恒大集团退出资本市场。",
-  "url": "https://www.scmp.com/business/companies/article/3377883/china-evergrandes-long-unravelling-continues-ev-unit-kicked-hong-kong-exchange",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.0,
-  "level": "L0",
-  "impact": "恒大集团债务问题可能影响相关产业链公司及金融产品。",
-  "cluster_id": "c8cfef57c5a5",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 896925110483572281,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
