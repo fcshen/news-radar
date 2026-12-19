@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5d9b8c92f97f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14850938004301540232,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -71,6 +72,31 @@
   ],
   "pushed": false,
   "sh": 9977164472705459092,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1801251ad813d95e",
+  "ts": "2026-12-19T13:10:00+08:00",
+  "title": "联讯仪器子公司拟引入5000万元增资 存储测试设备项目将拓展至合肥",
+  "title_zh": "联讯仪器子公司拟引入5000万元增资 存储测试设备项目将拓展至合肥",
+  "body": "【联讯仪器子公司拟引入5000万元增资 存储测试设备项目将拓展至合肥】12月18日晚间，上海证券交易所科创板上市公司苏州联讯仪器股份有限公司披露系列公告，公司全资子公司武汉联讯仪器有限公司拟通过增资扩股引入长鑫芯越产业投资（安徽）有限公司，后者拟向武汉联讯增资5000万元。与此同时，公司拟以960万元向员工持股平台转让武汉联讯部分股权。",
+  "summary": "联讯仪器子公司武汉联讯拟引入5000万元增资，拓展合肥存储测试设备项目。",
+  "url": "https://finance.eastmoney.com/a/202612193959722664.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "子公司增资可能影响公司业绩预期。",
+  "cluster_id": "190170aff23f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7160096154795136352,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -502331,30 +502357,5 @@
   "pushed": false,
   "sh": 2305488792556253363,
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "858515c57bcd5224",
-  "ts": "2026-12-14T03:43:19+08:00",
-  "title": "美中央司令部：伊朗称五艘商船触碰水雷说法不实",
-  "title_zh": "",
-  "body": "美国中央司令部表示，伊朗革命卫队称五艘商船今日在霍尔木兹海峡国际航道航行时触碰到水雷，该说法不实。事实上，没有船只在霍尔木兹海峡公认国际通航航道触过水雷。美军今年早些时候已清除海峡所有主要通航路线上的水雷，目前航道依旧安全无雷。",
-  "summary": "美国中央司令部表示，伊朗革命卫队称五艘商船今日在霍尔木兹海峡国际航道航行时触碰到水雷，该说法不实。事实上，没有船只在霍尔木兹海峡公认国际通航航道触过水雷。美军今年早些时候已清除海峡…",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczrhr1900826.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4446e8c66e2b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11649621476747201738,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
  }
 ]
