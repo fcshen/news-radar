@@ -1,5 +1,30 @@
 [
  {
+  "id": "41b12966f9270f00",
+  "ts": "2026-12-20T02:55:27+08:00",
+  "title": "法国总理勒科尔尼：谢今天全天坚守岗位、执行任务的警察和宪兵，他们一直在努力保护我们的民众",
+  "title_zh": "法国总理勒科尔尼：谢今天全天坚守岗位、执行任务的警察和宪兵，他们一直在努力保护我们的民众",
+  "body": "我们向执法部门下达的指令十分明确，防止暴力行为发生，逮捕肇事者，并将其移送司法机关处理。商家必须能够正常营业，顾客也必须能够安心购物，尤其是在圣诞节前的最后几天，任何人都不应该因为安全问题而感到担忧。",
+  "summary": "法国总理感谢警察和宪兵执行任务，防止暴力行为。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eaebe78ffbb3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17312659114588954259,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5dfb841c8d9fed41",
   "ts": "2026-12-20T02:51:35+08:00",
   "title": "也门胡塞武装表示，为回应拉斯伊萨港遭袭，所有沙特红海港口都可能成为打击目标",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.4,
+  "score": 62,
   "level": "L1",
   "impact": "",
   "cluster_id": "089261eb70c1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2936588234538701636,
-  "reason": "tier=55 ent=3['沙特', '胡塞'] pred=1 conv=0 combo=32 rel=20 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=3['沙特', '胡塞'] pred=1 conv=0 combo=32 rel=20 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "65fe6f88f4f6f324",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "be26329078f2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14215809101300278289,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "f929dd64834a87cc",
@@ -119,6 +146,31 @@
   "pushed": false,
   "sh": 16822558182239238371,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c3874ae275533bab",
+  "ts": "2026-12-20T02:44:46+08:00",
+  "title": "U.S. intel links Russia’s GRU to deadly Serbia factory blasts - report",
+  "title_zh": "美国情报机构：俄罗斯GRU与塞尔维亚工厂爆炸案有关联 - 报道",
+  "body": "",
+  "summary": "美国情报机构报告称俄罗斯GRU可能与塞尔维亚工厂爆炸案有关。",
+  "url": "https://www.investing.com/news/economy-news/us-intel-links-russias-gru-to-deadly-serbia-factory-blasts--report-5096552",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b70415e421b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 128322526311958821,
+  "reason": "tier=55 ent=2['intel', 'russia'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502271,55 +502323,5 @@
   "pushed": false,
   "sh": 8799017126961418341,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
- },
- {
-  "id": "1801c90c9b94e35d",
-  "ts": "2026-12-14T10:27:14+08:00",
-  "title": "Anthropic CEO：会就内部决策向Claude征询意见",
-  "title_zh": "Anthropic CEO：会就内部决策向Claude征询意见",
-  "body": "阿莫迪称，他并没有专属私人版本的Claude，但他确实会就Anthropic内部的决策向Claude征询意见。“我会问它，‘我这么做对吗？’”阿莫迪说，“我并不指望Claude直接回答‘对，这样做没问题’。Claude几乎总是列出利弊清单，帮我看清自身存在的偏见，发现我因为主观局限而忽略的问题。”那么，Claude未来会不会聪明到反过来指挥阿莫迪？“我认为我们不该朝着这个方向训练Claude，”他说，“不应该训练Claude去剥夺人的自主决定权，或是指挥别人该怎么做。”",
-  "summary": "Anthropic CEO阿莫迪表示，会向AI系统Claude征询内部决策意见。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1759262.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "11e3b3e5b195",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6576105451585307959,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8460471c54db4681",
-  "ts": "2026-12-14T10:26:48+08:00",
-  "title": "吉林省发布霾黄色预警",
-  "title_zh": "吉林省发布霾黄色预警",
-  "body": "吉林省气象台2026年12月14日09时48分发布霾黄色预警:预计未来24小时，松原、长春、四平、辽源、吉林、通化中北部、白山西部、延边大部有霾，空气质量差，能见度较低，省应急管理厅、省生态环境厅、省气象局联合提醒注意做好预防工作。",
-  "summary": "吉林省发布霾黄色预警，预计未来24小时部分城市空气质量差，能见度低。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响能源、环保板块交易情绪。",
-  "cluster_id": "22e54ead4bef",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9661241532401178939,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
