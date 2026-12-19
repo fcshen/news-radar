@@ -1,5 +1,30 @@
 [
  {
+  "id": "dabc64ba76fc36f1",
+  "ts": "2026-12-20T00:53:04+08:00",
+  "title": "胡塞武装：沙特24小时内发动130次空袭，涉及萨那等7个地区",
+  "title_zh": "胡塞武装：沙特24小时内发动130次空袭，涉及萨那等7个地区",
+  "body": "金十数据12月20日讯，胡塞武装军事发言人发表声明称，过去24小时内，沙特战机发动了130次空袭，袭击了首都萨那以及焦夫、塔伊兹、萨达、拉赫季、哈杰和荷台达地区的民用目标。声明称，此次空袭由F-15战斗机和“台风”战斗机实施，相关战机从海米斯穆谢特空军基地和塔伊夫空军基地起飞。声明还称，空袭造成数十人死伤，其中大多数为妇女和儿童。声明表示，自沙特对也门发动军事升级行动以来，沙特及美国方面发动的空袭和导弹袭击总数已达到8430次。",
+  "summary": "沙特战机24小时内对也门7地发动130次空袭，造成数十人死伤。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "中东地区局势紧张，可能影响能源市场及相关投资。",
+  "cluster_id": "94eb1a862eab",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14961235061738623333,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "dff5579e61b69b06",
   "ts": "2026-12-20T00:50:41+08:00",
   "title": "胡塞武装称，过去24小时内，沙特空军使用从哈米斯穆谢特和塔伊夫空军基地起飞的F-15和台风战机，对首都萨那以及焦夫省、塔",
@@ -47,6 +72,31 @@
   "pushed": false,
   "sh": 1777931633666324567,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5456b09276ce6f79",
+  "ts": "2026-12-20T00:46:55+08:00",
+  "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+  "title_zh": "巴勒斯坦囚犯在伦敦以色列大使馆外抗议死刑法",
+  "body": "Protesters gathered at Israel’s London embassy to protest Israel s amended death penalty law.",
+  "summary": "巴勒斯坦囚犯在伦敦以色列大使馆外抗议以色列修改后的死刑法。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "0ca87cada89d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 758125080978972672,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502281,55 +502331,5 @@
   "sh": 14512451735261118229,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "919b25945ed1d006",
-  "ts": "2026-12-14T10:10:26+08:00",
-  "title": "Le Pen’s curious far-right campaign in France’s far-flung Mayotte",
-  "title_zh": "勒庞在法国马约特岛对无证移民发表言论",
-  "body": "France’s far-right leader Marine Le Pen lashed out at undocumented migrants during a visit to the island of Mayotte.",
-  "summary": "法国极右翼领导人勒庞在访问马约特岛期间对无证移民发表批评。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/le-pens-curious-far-right-campaign-in-frances-far-flung-mayotte?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ac8bad487ac",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 272966631432773479,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fb9bb7933aa9543e",
-  "ts": "2026-12-14T10:10:05+08:00",
-  "title": "Anthropic在美股夜间交易之初一度下跌3.5%",
-  "title_zh": "",
-  "body": "Anthropic在美股夜间交易之初一度下跌3.5%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3214585",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1adbecfe6ce0",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7232152281348486048,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
  }
 ]
