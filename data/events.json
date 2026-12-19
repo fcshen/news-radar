@@ -1,5 +1,29 @@
 [
  {
+  "id": "1349e74889753825",
+  "ts": "2026-12-19T15:09:38+08:00",
+  "title": "中国11月全社会用电量 8720亿千瓦时，前值8709亿千瓦时",
+  "title_zh": "",
+  "body": "中国11月全社会用电量 8720亿千瓦时，前值8709亿千瓦时。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3770f44e7ed4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7873174510337029192,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "e397922511629323",
   "ts": "2026-12-19T15:05:22+08:00",
   "title": "2026年11月份全社会用电量同比增长4.3%",
@@ -12,18 +36,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "工业生产活跃度提升，或影响能源板块及相关产业链。",
   "cluster_id": "b9b81dc831cd",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12117572940481466076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502348,29 +502373,5 @@
   "sh": 12013330994850521190,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
- },
- {
-  "id": "c6115055131122f8",
-  "ts": "2026-12-14T06:51:55+08:00",
-  "title": "塞军工厂爆炸事故遇难人数升至14人 古特雷斯发声",
-  "title_zh": "",
-  "body": "中新网12月14日电 当地时间12月13日，联合国秘书长古特雷斯通过发言人就塞尔维亚军工厂爆炸事件发表声明。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748058.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "68e42b6870b3",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 4589276966414008811,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
