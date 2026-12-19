@@ -1,5 +1,80 @@
 [
  {
+  "id": "f68a0e6105c0e870",
+  "ts": "2026-12-19T16:35:14+08:00",
+  "title": "杭州发布主城区暴雪蓝色预警",
+  "title_zh": "杭州发布主城区暴雪蓝色预警",
+  "body": "杭州市气象台2026年12月19日16时10分发布主城区暴雪蓝色预警信号：受冷空气影响，预计今天傍晚到夜里西湖区、拱墅区、滨江区、上城区全部街道有雨夹雪或雪，西湖景区、西湖区山区最大积雪深度3-5厘米，其他地区1厘米左右，最低气温0到-2℃，雪后有冰冻，请各有关方面做好防雪防冻准备工作。",
+  "summary": "杭州市气象台发布暴雪蓝色预警，预计主城区将有雨夹雪或雪，最低气温0到-2℃。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0162464.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响交通和物流，进而影响部分行业生产。",
+  "cluster_id": "26ac54b96407",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11516136348444592887,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "b42209fee28403ff",
+  "ts": "2026-12-19T16:33:55+08:00",
+  "title": "日本建议改称65至74岁人群为“成熟一代”",
+  "title_zh": "日本建议改称65至74岁人群为“成熟一代”",
+  "body": "针对此前被划为“前期高龄者”的65至74岁人群，日本厚生劳动大臣的咨询机构社会保障审议会医疗保险工作小组于17日提出建议，可将这一群体改称“持续活跃一代”或“成熟一代”等。此举旨在让人们“以更积极的态度看待高龄期”。 该建议指出，过去20年间，“高龄者”的形象已发生巨大变化。因此，不应仅凭年龄一概而论地将其划定为“步入老年的起点”，而应重新审视其定位。 该建议强调：“不应仅关注年龄，而应着眼于每个人的具体特征与状况，重新审视相关制度。”（参考消息）",
+  "summary": "日本建议将65至74岁人群改称“成熟一代”，强调不应仅凭年龄划分。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeshtn0161523.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4f3b67f00555",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12412167434885425412,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a8cfcb64235a55c9",
+  "ts": "2026-12-19T16:31:49+08:00",
+  "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
+  "title_zh": "以色列军队封锁西岸道路，加强限制",
+  "body": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified security threats .",
+  "summary": "以色列军队在西岸实施广泛限制，称存在未指明的安全威胁。",
+  "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "63ca7eed7f97",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 13933857361254169600,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7b063d1050993048",
   "ts": "2026-12-19T16:30:05+08:00",
   "title": "Is China’s meme culture doomed to be lost in translation?",
@@ -418,16 +493,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7056c06ec435",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6589513405116149961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1828,7 +1904,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "工业生产活跃度提升，或影响能源板块及相关产业链。",
   "cluster_id": "b9b81dc831cd",
@@ -1836,11 +1912,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 12117572940481466076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -502304,79 +502381,5 @@
   "sh": 14159564542610180782,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "f7446a41fccda1aa",
-  "ts": "2026-12-14T07:34:23+08:00",
-  "title": "特朗普：不邀请南非参加G20峰会，我并不后悔",
-  "title_zh": "",
-  "body": "特朗普：不邀请南非参加G20峰会，我并不后悔。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "30f1325c687f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8799401379473315940,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "83eaa20a25f578e6",
-  "ts": "2026-12-14T07:34:11+08:00",
-  "title": "Should India's bank customers be worried about their money?",
-  "title_zh": "印度银行客户应担心他们的钱吗？",
-  "body": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-  "summary": "全球攻击引发客户担忧，尽管银行加强安全措施。",
-  "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 65.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "cc97a85b2f3c",
-  "sources": [
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 82068736144148737,
-  "reason": "tier=80 ent=1['india'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "016f7dc4ddadd9f4",
-  "ts": "2026-12-14T07:34:02+08:00",
-  "title": "特朗普：将在G20峰会上重点讨论和平问题",
-  "title_zh": "",
-  "body": "特朗普：将在G20峰会上重点讨论和平问题。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwv4691722.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8f170914d938",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2197928326450349131,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
