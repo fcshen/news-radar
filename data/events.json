@@ -1,5 +1,55 @@
 [
  {
+  "id": "fab801e2107e4d93",
+  "ts": "2026-12-19T16:18:41+08:00",
+  "title": "日本代表团明起访华",
+  "title_zh": "日本代表团明起访华",
+  "body": "据新加坡《联合早报》网站12月19日援引日本共同社报道，日本关西经济界代表团明起访问北京。据报道，日本关西经济联合会（关经联）、大阪商工会议所（大商）等关西经济界将派遣代表团，于12月20日至22日访问北京。报道称，在中日关系冷却的背景下，日本经济界正试图在政治之外寻找展开对话的突破口。报道说，访华团规模约80人，由关经联会长松本正义（住友电工董事长）和大商主席鸟井信吾（三得利控股副董事长）共同担任团长。关西经济同友会以及京都、神户的商工会议所高层也计划参加。（参考消息）",
+  "summary": "日本关西经济界代表团将于12月20日至22日访问北京，规模约80人。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "中日经济关系动态可能影响相关投资情绪。",
+  "cluster_id": "190760e541aa",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 403848091498841601,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b0d68e680bf5d5b6",
+  "ts": "2026-12-19T16:18:10+08:00",
+  "title": "金融监管总局党委书记、局长丁向群带队赴山东调研",
+  "title_zh": "金融监管总局党委书记、局长丁向群带队赴山东调研",
+  "body": "12月17日至18日，金融监管总局党委书记、局长丁向群带队赴山东，调研指导防范和打击非法金融活动总体战工作，了解相关进展，明确下一步要求。期间，主持召开部分派出机构主要负责同志座谈会，围绕贯彻落实中央经济工作会议以及全国金融系统工作会议精神，谋划明年防风险、强监管、促高质量发展重点工作，听取意见建议。",
+  "summary": "金融监管总局党委书记丁向群赴山东调研防范非法金融活动，主持座谈会。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "可能加强金融监管力度。",
+  "cluster_id": "8659eeb8e3f7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17131157439837518784,
+  "reason": "tier=55 ent=1['金融监管总局'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "836ecc8fc6b86855",
   "ts": "2026-12-19T16:15:04+08:00",
   "title": "胖东来再次发布“卡蓓诺洗发水”相关说明",
@@ -135,18 +185,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "关税调整可能影响相关行业出口，需关注相关出口企业及产业链影响。",
   "cluster_id": "4c4562347c6e",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1549762626297014953,
-  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=15 sev=8 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=15 sev=8 pct=0 op=N spread=4 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "6bf70d907d67ef5b",
@@ -502317,59 +502369,6 @@
   "pushed": false,
   "sh": 931336773353179950,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "26ef07736c863ec8",
-  "ts": "2026-12-14T07:31:22+08:00",
-  "title": "中信建投：国模迭代持续，国芯与网安响应需求扩容",
-  "title_zh": "中信建投：国模迭代持续，国芯与网安响应需求扩容",
-  "body": "中信建投研报指出，OpenAI与Anthropic预训练损失下降提速，叠加强化学习投入扩大及模型辅助研发能力提升，前沿模型迭代仍具较大空间。MiniMax M4专业任务表现接近初代GPT-6 Astra，单次测试费用低约89%，国产模型在OpenRouter平台的编程支出份额持续提升。DeepSeek、MiniMax及Kimi加速适配国产芯片，推动国产算力向大规模推理及训练环节拓展。网安方面，Kimi K3.1 Pro部分安全评测表现接近Claude Mythos 5，微软11月潜在漏洞报告量同比增长超16倍，叠加国内智能体产品认证启动，自动化安全运营及AI自身防护需求有望加速释放。",
-  "summary": "中信建投研报称，OpenAI与Anthropic预训练模型迭代加速，国产模型在OpenRouter平台份额提升，网安需求有望加速释放。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1734060.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "AI与网络安全板块或受关注",
-  "cluster_id": "d675e55f59a9",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14845165705269665009,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "273f32939661bd6d",
-  "ts": "2026-12-14T07:31:22+08:00",
-  "title": "A股限售股解禁一览：37.73亿元市值限售股今日解禁",
-  "title_zh": "A股限售股解禁一览：37.73亿元市值限售股今日解禁",
-  "body": "【A股限售股解禁一览：37.73亿元市值限售股今日解禁】Wind数据显示，周一（12月14日），共有11家公司限售股解禁，合计解禁量为1.23亿股，按最新收盘价计算，合计解禁市值为37.73亿元。从解禁市值来看，3家公司解禁市值超亿元。丰茂股份、华丰科技、依米康解禁市值居前，解禁市值分别为21.29亿元、9.66亿元、1.9亿元。",
-  "summary": "11家公司限售股解禁，合计市值37.73亿元，丰茂股份等三公司解禁市值超亿元。",
-  "url": "https://finance.eastmoney.com/a/202612143954427933.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "部分限售股解禁可能影响相关股票价格波动。",
-  "cluster_id": "fa5e4fdb9e16",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6660770505253009895,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
