@@ -1,5 +1,31 @@
 [
  {
+  "id": "f7151a67bd47cfdc",
+  "ts": "2026-12-19T22:12:44+08:00",
+  "title": "美国财政部解除对六家公司及九艘油轮的制裁",
+  "title_zh": "美国财政部解除对六家公司及九艘油轮的制裁",
+  "body": "美国财政部已解除对六家公司和九艘油轮的制裁。这些实体此前被指与一个走私网络有关，该网络涉嫌将伊朗石油伪装成伊拉克原油进行走私。根据当地时间周五宣布的决定，总部位于迪拜的“巴比伦航运公司”（Babylon Navigation DMCC）以及五家在马绍尔群岛注册的公司，已被从美国财政部海外资产控制办公室（OFAC）的制裁名单中移除。美国财政部并未就将这些实体和船只移出制裁名单的具体原因作出解释。这些制裁最初于2025年9月实施。此次最新决定将与巴比伦航运公司相关的全部九艘船只从美国制裁名单中移除，标志着华盛顿针对该网络所采取的限制措施发生了变化。",
+  "summary": "美国财政部解除对巴比伦航运公司等六家公司及九艘油轮的制裁。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestih0131115.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "可能影响中东地区原油市场供需。",
+  "cluster_id": "d0a8834c1f19",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 16867129882997499571,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "9a27e027ae229c92",
   "ts": "2026-12-19T22:04:26+08:00",
   "title": "乌克兰总统泽连斯基的竞争对手瓦列里·扎卢日内据悉考虑竞选总统",
@@ -196,6 +222,31 @@
   "pushed": false,
   "sh": 17924840510118738559,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cff7c462bcc6e7dd",
+  "ts": "2026-12-19T22:00:00+08:00",
+  "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+  "title_zh": "AI交易暂歇？华尔街2026年或见证人工智能交易破裂",
+  "body": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+  "summary": "2026年，华尔街可能暂时见证人工智能交易破裂。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "市场对AI应用的关注可能短期波动。",
+  "cluster_id": "f06ccef94404",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9257646552920494748,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3655,17 +3706,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "可能影响中东地区安全局势，间接影响相关军工企业股价。",
   "cluster_id": "a4bf84d66e26",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5091486105581006482,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502285,56 +502337,6 @@
   "pushed": false,
   "sh": 14121533337281614414,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0365bfac22e1ffd6",
-  "ts": "2026-12-14T09:36:49+08:00",
-  "title": "长城汽车股价上涨14%至5.99港元",
-  "title_zh": "",
-  "body": "长城汽车股价上涨14%至5.99港元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahen4044116.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ca407d46438c",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 13708384667481727580,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
- },
- {
-  "id": "865ef954a1283396",
-  "ts": "2026-12-14T09:36:41+08:00",
-  "title": "港股内房股走强 融信中国涨超13%",
-  "title_zh": "港股内房股走强 融信中国涨超13% / Hong Kong property stocks surge, Ruixing China up over 13%",
-  "body": "融信中国(03301.HK)涨13.64%，融创中国(01918.HK)涨4.55%，碧桂园(02007.HK)涨3.70%，龙湖集团(00960.HK)涨3.01%，绿城中国(03900.HK)涨2.92%。",
-  "summary": "融信中国等港股内房股上涨，融信中国涨超13%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaher3059026.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "港股内房股涨势可能影响A股相关板块表现。",
-  "cluster_id": "00ade78aa34b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6808545679493065996,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
