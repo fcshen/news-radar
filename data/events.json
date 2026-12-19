@@ -99,6 +99,31 @@
   "engine": "primary"
  },
  {
+  "id": "b7be7baaa17ae052",
+  "ts": "2026-12-19T16:41:21+08:00",
+  "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
+  "title_zh": "以色列在占领的西岸展开大规模军事行动",
+  "body": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
+  "summary": "以色列军队在占领的西岸展开大规模突袭，影响超过两百万民众生活。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "46436e046fa9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4145097691304635652,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2fbd1d503be19643",
   "ts": "2026-12-19T16:41:08+08:00",
   "title": "据伊朗海关数据，尽管面临美国海上封锁，伊朗在过去六个月内仍进口了65公吨黄金，价值58亿美元",
@@ -502359,30 +502384,5 @@
   "sh": 16703829004446454526,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
- },
- {
-  "id": "7627defb45206668",
-  "ts": "2026-12-14T07:39:16+08:00",
-  "title": "特朗普：将会见法国和意大利领导人",
-  "title_zh": "",
-  "body": "特朗普：将会见法国和意大利领导人。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1739448.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1412b0dc2005",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5921390275860972546,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
