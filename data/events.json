@@ -62,18 +62,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2aeaa5b830a4",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8469413029852153880,
-  "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9e280ed2c26f76cc",
+  "ts": "2026-12-19T14:32:13+08:00",
+  "title": "Hull City under investigation by regulator over stadium security disclosure",
+  "title_zh": "赫尔城因球场安全问题被监管机构调查",
+  "body": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+  "summary": "赫尔城俱乐部因球场安全问题被监管机构调查。",
+  "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "95d92352e063",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2091009744739263564,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1320,16 +1346,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "乌克兰入盟前景影响区域经济合作，可能对相关行业投资产生影响。",
   "cluster_id": "ab3a74530b82",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13841543508422923112,
-  "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502345,29 +502372,5 @@
   "pushed": false,
   "sh": 9532299081526935858,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "aed6625178baf607",
-  "ts": "2026-12-14T06:25:47+08:00",
-  "title": "当地时间13日，以色列国防部长办公室发布消息称，以色列国防部长利伯曼当晚与以色列国防军总参谋长扎米尔以及前空军司令什凯迪",
-  "title_zh": "",
-  "body": "举行会晤，推进面向极端正统派群体的新征兵立法起草工作。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3214491",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ef53533d25c5",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 8622189970268235927,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
