@@ -1,5 +1,30 @@
 [
  {
+  "id": "ebf5d08ce8e55fed",
+  "ts": "2026-12-19T17:30:23+08:00",
+  "title": "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
+  "title_zh": "伊朗称霍尔木兹海峡船只遭袭，非水雷所致",
+  "body": "Repeated Iranian claims that ships are hitting naval mines in the Strait of Hormuz appear to have little basis in fact, according to industry sources, experts and AFP analysis, which point instead to drone and missile strikes. Since the Middle East war began on February 28, Iran has sought to control the vital conduit for Gulf energy shipments by launching attacks on vessels that bypass Tehran's approved route, but in recent months it has frequently claimed naval mines are behind the damage.",
+  "summary": "伊朗声称船只遭袭事件非水雷所致，专家分析指为无人机和导弹袭击。",
+  "url": "https://www.al-monitor.com/originals/2026/12/ships-hormuz-hit-strikes-not-mines-sources-afp-analysis",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "中东地区地缘政治紧张可能影响能源运输，需关注相关能源股表现。",
+  "cluster_id": "fece69f3e212",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 15219701365826529959,
+  "reason": "tier=80 ent=1['hormuz'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "f5d391f6fb4afa91",
   "ts": "2026-12-19T17:28:07+08:00",
   "title": "沙特纳吉兰地区发布警报",
@@ -189,16 +214,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "中东地区局势紧张可能影响相关能源价格及地缘政治风险。",
   "cluster_id": "a0e033b7b1bb",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12315326051863275582,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502361,30 +502387,5 @@
   "pushed": false,
   "sh": 8438406924940927060,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "cb02921060009000",
-  "ts": "2026-12-14T07:50:04+08:00",
-  "title": "日本第四季度短观小型非制造业景气判断指数 17，预期14，前值15",
-  "title_zh": "",
-  "body": "日本第四季度短观小型非制造业景气判断指数 17，预期14，前值15。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "16e65283e3fa",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4369498714311004182,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  }
 ]
