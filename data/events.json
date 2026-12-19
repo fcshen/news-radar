@@ -1,5 +1,82 @@
 [
  {
+  "id": "4761aefea354170f",
+  "ts": "2026-12-19T22:57:50+08:00",
+  "title": "也门军方表示，过去几小时内，也门武装部队在民众抵抗力量支持下，击退了胡塞民兵在塔伊兹市西北部防空前线发动的袭击",
+  "title_zh": "也门军方击退胡塞民兵袭击",
+  "body": "经过激烈交火，胡塞民兵遭受人员伤亡和物资损失。与此同时，战机在过去几小时内实施了20次空袭，集中在塔伊兹市北部和西北部前线、萨比尔地区以及该市东西两侧前线。",
+  "summary": "也门武装部队在民众支持下击退胡塞民兵在塔伊兹市西北部防空前线的袭击，胡塞民兵遭受损失。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f0df1aaf24aa",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6989686834409748439,
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ee957e644869dba0",
+  "ts": "2026-12-19T22:57:15+08:00",
+  "title": "市场资讯：在伊拉克与欧佩克关系趋冷之际，伊拉克正以丰厚的石油资源吸引埃克森美孚和雪佛龙等公司",
+  "title_zh": "市场资讯：伊拉克吸引埃克森美孚等石油公司",
+  "body": "市场资讯：在伊拉克与欧佩克关系趋冷之际，伊拉克正以丰厚的石油资源吸引埃克森美孚和雪佛龙等公司。",
+  "summary": "伊拉克与欧佩克关系紧张，积极吸引埃克森美孚、雪佛龙等石油公司投资。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkm8711221.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "国际石油市场动态可能影响相关石油股及能源ETF表现。",
+  "cluster_id": "b5f674fa5390",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14133946312364060560,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "deb9d1c7704bb819",
+  "ts": "2026-12-19T22:56:20+08:00",
+  "title": "欧盟外交与安全政策高级代表卡拉斯：俄罗斯最近在罗马尼亚水域袭击商船，进一步证明莫斯科无意结束战争",
+  "title_zh": "欧盟外交与安全政策高级代表卡拉斯：俄罗斯最近在罗马尼亚水域袭击商船，进一步证明莫斯科无意结束战争",
+  "body": "欧盟继续呼吁黑海停火，以保障粮食出口安全通行。俄罗斯袭击了对全球粮食安全至关重要的航运路线。",
+  "summary": "俄罗斯在罗马尼亚水域袭击商船，欧盟呼吁黑海停火。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkq9523569.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 89.2,
+  "level": "L2",
+  "impact": "国际局势紧张，可能影响相关行业及市场情绪。",
+  "cluster_id": "2096ae253c21",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 7833164211263630114,
+  "reason": "tier=55 ent=2['俄罗斯', '欧盟'] pred=0 conv=0 combo=8 rel=40 sev=15 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "c896e02fd54b1b91",
   "ts": "2026-12-19T22:50:52+08:00",
   "title": "美学者：厄尔尼诺不仅仅是气候问题",
@@ -644,16 +721,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "15b06fc7e828",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9660832066826361223,
-  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "075eded116172887",
@@ -502264,81 +502342,6 @@
   "pushed": false,
   "sh": 1199628602457852420,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2a67aca9e39b1263",
-  "ts": "2026-12-14T09:50:29+08:00",
-  "title": "金十图示：2026年12月14日（周一）中国工商银行账户贵金属行情",
-  "title_zh": "",
-  "body": "金十图示：2026年12月14日（周一）中国工商银行账户贵金属行情",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a609976f2a63",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4831049072360559386,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "462b002ebb00c9af",
-  "ts": "2026-12-14T09:50:10+08:00",
-  "title": "AI漫剧产业化提速催化游戏板块，游戏ETF华泰柏瑞涨超2.74%",
-  "title_zh": "AI漫剧产业化提速催化游戏板块，游戏ETF华泰柏瑞涨超2.74%",
-  "body": "【AI漫剧产业化提速催化游戏板块，游戏ETF华泰柏瑞涨超2.74%】AI漫剧产业化推进明显，2026年AI剧漫剧产业规模有望达400亿元，同比增长约138%；同时TGA2026颁奖典礼上，网易《燕云十六声》斩获最佳移动游戏，板块关注度显著提升。截至今日09:45，游戏ETF华泰柏瑞（516770）上涨2.74%，跟踪的动漫游戏指数同步走强。行业权重分布为传媒95.87%，传媒占比近96%。",
-  "summary": "AI漫剧产业化推进，预计2026年产业规模达400亿元，游戏ETF华泰柏瑞涨超2.74%，跟踪指数走强。",
-  "url": "https://finance.eastmoney.com/a/202612143954498430.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "游戏ETF可能受益于行业增长预期",
-  "cluster_id": "fc4dc2f732f9",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2883784982198881312,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d3e985287a9bbfac",
-  "ts": "2026-12-14T09:49:24+08:00",
-  "title": "翼菲科技成立物流机器人及半导体设备公司",
-  "title_zh": "翼菲科技成立物流机器人及半导体设备公司",
-  "body": "企查查APP显示，近日，苏州翼菲物流机器人有限公司、苏州翼菲半导体设备有限公司成立，注册资本均为1000万元，经营范围均包含：工业机器人制造；工业机器人销售；智能机器人的研发；智能机器人销售等。企查查股权穿透显示，二者皆由翼菲科技全资持股。",
-  "summary": "翼菲科技成立两家子公司，分别从事物流机器人和半导体设备业务。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响相关产业链公司股价。",
-  "cluster_id": "804fd0710488",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5065231285747109529,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
