@@ -1,5 +1,30 @@
 [
  {
+  "id": "0cf40df7a1a19ec1",
+  "ts": "2026-12-19T17:21:36+08:00",
+  "title": "法国大东部大区省政府办公室称，位于莫尔塞姆（Molsheim）的防务公司赛峰集团工厂发生火灾",
+  "title_zh": "法国大东部大区省政府办公室称，位于莫尔塞姆（Molsheim）的防务公司赛峰集团工厂发生火灾",
+  "body": "法国大东部大区省政府办公室称，位于莫尔塞姆（Molsheim）的防务公司赛峰集团工厂发生火灾。",
+  "summary": "赛峰集团莫尔塞姆工厂发生火灾。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能影响赛峰集团股价及供应链相关企业。",
+  "cluster_id": "f40af201979c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13065936379572230229,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "046a339d3f5daf73",
   "ts": "2026-12-19T17:14:17+08:00",
   "title": "广西：加快推动向海经济高质量发展",
@@ -502361,33 +502386,6 @@
   "pushed": false,
   "sh": 15093888022983278175,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e814a378d0be56b7",
-  "ts": "2026-12-14T07:49:17+08:00",
-  "title": "国金证券：预计2027年全年LNG市场略微宽松",
-  "title_zh": "国金证券：预计2027年全年LNG市场略微宽松",
-  "body": "国金证券研报指出，冲突结束后，随着中东出口回归与新产能按计划投放，预计2027年全年LNG市场略微宽松，近端（2026年冬—2027年春）仍偏紧，宽松拐点在2027年下半年。预计TTF淡季底部12—15美元/MMBtu，JKM对欧溢价收窄至1—2美元。地缘冲击改变的是宽松的时间表，不改宽松的方向。",
-  "summary": "国金证券预计2027年LNG市场略微宽松，近端偏紧，宽松拐点在下半年。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.7,
-  "level": "L0",
-  "impact": "LNG价格波动可能影响相关能源股及期货合约。",
-  "cluster_id": "ed4c05cd6d5e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1588117451874323986,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=4 burst=4",
   "engine": "primary"
  }
 ]
