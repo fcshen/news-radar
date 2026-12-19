@@ -1,5 +1,54 @@
 [
  {
+  "id": "9d28e1885921f116",
+  "ts": "2026-12-20T02:22:17+08:00",
+  "title": "市场消息：法国外长抵达以色列",
+  "title_zh": "",
+  "body": "市场消息：法国外长抵达以色列。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ac97c0d31f1d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3907030491242694674,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d03479f9f19a8d78",
+  "ts": "2026-12-20T02:19:58+08:00",
+  "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+  "title_zh": "从市场暴跌到反弹：我们如何应对股市的疯狂一周（CNBC Top）",
+  "body": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+  "summary": "上周市场波动凸显了保持充足现金和纪律性在他人卖出时部署的重要性。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "投资者可能更注重资金管理和市场时机选择。",
+  "cluster_id": "037187fb068c",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 6598483828287094876,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3eebc7888d2470a7",
   "ts": "2026-12-20T02:16:35+08:00",
   "title": "沙特主导联军的发言人表示，任何试图违反“联合国核查与视察机制”，或在未经授权的情况下蓄意进入也门港口的船只，都将受到处置",
@@ -72,6 +121,31 @@
   "pushed": false,
   "sh": 4034252918140161066,
   "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "cb0c0b3eb10197f5",
+  "ts": "2026-12-20T02:10:10+08:00",
+  "title": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场",
+  "title_zh": "蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场",
+  "body": "【蓝箭航天旗下蓝塔光传增资至2.42亿元 IDG、红杉等18家机构进场】投资机构的押注，正从火箭端向卫星载荷端延伸。工商登记信息显示，北京蓝塔光传智能科技有限公司（下称“蓝塔光传”）于12月14日完成工商变更，注册资本由1.61亿元增至约2.42亿元，新增注册资本约8082.29万元，新增股东18家。",
+  "summary": "蓝箭航天旗下蓝塔光传完成增资至2.42亿元，新增股东18家。",
+  "url": "https://finance.eastmoney.com/a/202612203959792259.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "相关航天产业链公司可能受关注。",
+  "cluster_id": "b198a542682c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17172334222728233802,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4ed45346b7ae3c9e",
@@ -502248,80 +502322,5 @@
   "sh": 6428982416101692699,
   "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "b6febbbcde54fbb8",
-  "ts": "2026-12-14T10:24:00+08:00",
-  "title": "一瓶黄酒卖2000块 绍兴大佬搅动百亿资本",
-  "title_zh": "一瓶黄酒卖2000块 绍兴大佬搅动百亿资本",
-  "body": "【一瓶黄酒卖2000块 绍兴大佬搅动百亿资本】12月11日，总部位于绍兴的会稽山，收于27.7元/股，一周上涨38%，市值超过130亿元，热度居高不下，多个交易日单天成交超20亿。“经营正常，不存在未披露的重大信息。”会稽山投关工作人员回应称，针对兰亭，今年做了比较多的推广工作。“炒的不是当期业绩，是‘黄酒高端化+白酒大商渠道破圈’的期权。”眺远咨询董事长兼CEO高承远分析称。",
-  "summary": "会稽山股价一周上涨38%，市值超130亿元，单日成交超20亿。",
-  "url": "https://finance.eastmoney.com/a/202612143954518747.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "会稽山股价波动可能影响相关ETF和期货产品表现。",
-  "cluster_id": "6bbb1d2cc2a8",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6740808200507608371,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0272eeaa002c4b89",
-  "ts": "2026-12-14T10:23:27+08:00",
-  "title": "给“四川造”无人机装上“四川心” AEJ8现场签1000份意向订单与首批100份正式合同",
-  "title_zh": "给“四川造”无人机装上“四川心” AEJ8现场签1000份意向订单与首批100份正式合同",
-  "body": "在第十六届中国国际航空航天博览会期间，中国航发旗下轻型航空动力专业化企业——四川天府轻型动力科技有限公司（以下简称天府轻动）与中国航空工业集团公司成都飞机设计研究所、四川成飞集成科技股份有限公司（以下简称成飞集成）共同签署合作框架协议。三方将整合技术、产业、资源优势，携手打通创新链与产业链。 本次签约紧扣通航产业核心属性，深化中国航发在中小型航空动力领域的产业布局与规划部署。现场，天府轻动还与成飞集成签订AEJ8涡喷发动机1000台（份）意向订单与首批100台（份）正式合同。AEJ8是一型80公斤推力级涡喷发动机，专为轻量化无人飞行器打造，具有低成本、高可靠、快速响应等优势，可满足多型无人装备的动力需求。此前，双方在2026航空航天产业生态大会上联合发布“大规模、极致成本智能无人飞行平台及AEJ8涡喷发动机”，突出“四川飞机”配装“四川心”的飞发协同目标。下一步，各方将深化在技术研发、场景示范等方面的协同，携手构建安全、高效、绿色的低空产业生态，共同打造通航产业的标杆性合作范式。（四川日报）",
-  "summary": "四川天府轻型动力科技有限公司与成飞集成签署AEJ8涡喷发动机意向订单和正式合同。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "无人机产业链相关公司可能受益。",
-  "cluster_id": "3b8022be37ad",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5374999512743877712,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "650a88e4322e324b",
-  "ts": "2026-12-14T10:23:27+08:00",
-  "title": "韩国综合股价指数涨幅收窄；最新上涨1.6%，报5143.84点",
-  "title_zh": "",
-  "body": "韩国综合股价指数涨幅收窄；最新上涨1.6%，报5143.84点。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5c2c70b8a728",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9437653667636391426,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
