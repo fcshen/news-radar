@@ -191,7 +191,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "食品安全问题可能影响相关食品企业股价。",
   "cluster_id": "b8141dbf185d",
@@ -200,11 +200,12 @@
    "华尔街见闻",
    "金十数据",
    "东方财富7×24",
-   "中新网时政"
+   "中新网时政",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14650284901525422656,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary"
  },
  {
@@ -470,16 +471,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 33.0,
+  "score": 35.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "be216dba1a24",
   "sources": [
-   "NYT Business"
+   "NYT Business",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 312275155169620004,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
