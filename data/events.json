@@ -1,5 +1,81 @@
 [
  {
+  "id": "0f0f32eb4582fd0d",
+  "ts": "2026-12-19T11:41:11+08:00",
+  "title": "Trump hints at possible meeting with North Korea's Kim next year",
+  "title_zh": "特朗普暗示明年可能与金正恩会面",
+  "body": "",
+  "summary": "特朗普表示明年可能与朝鲜领导人金正恩会面。",
+  "url": "https://asia.nikkei.com/politics/international-relations/trump-hints-at-possible-meeting-with-north-korea-s-kim-next-year",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "f5e53c4247f1",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 4739338414883134209,
+  "reason": "tier=80 ent=2['north korea', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6f41328e4639b165",
+  "ts": "2026-12-19T11:39:17+08:00",
+  "title": "Epic游戏商城：《幻兽帕鲁》很快会重新上架",
+  "title_zh": "Epic游戏商城：《幻兽帕鲁》很快会重新上架",
+  "body": "12月18日，Epic游戏商城在社交平台发文表示，“我们这边出了问题，无法按承诺向玩家发放‘Depresso’套装。对于在《幻兽帕鲁》上架期间购买过该游戏的玩家，Epic将为其退款，并将这款游戏免费赠送给大家。《幻兽帕鲁》很快就会重新上架Epic游戏商城。”",
+  "summary": "Epic游戏商城因问题退款并赠送《幻兽帕鲁》，游戏将重新上架。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrvq5556842.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8afc5401e2db",
+  "sources": [
+   "新浪财经7×24",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 12282179472062514210,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "aedce039de23c0ea",
+  "ts": "2026-12-19T11:37:34+08:00",
+  "title": "美国商务部将三家日本企业，即Ubitus、Visual Technology以及NHP Solution列入美国政府黑名",
+  "title_zh": "",
+  "body": "单，禁止它们采购英伟达的人工智能芯片。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrvu0324877.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "13bd3d12eda1",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 296313541305431322,
+  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "e0df1f6a43366b45",
   "ts": "2026-12-19T11:36:59+08:00",
   "title": "思源电气：储能业务增长很快，但整体毛利率较低",
@@ -12,16 +88,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "储能板块或受关注，思源电气股价波动可能加大。",
   "cluster_id": "ec82c89435f1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5096744623560718669,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -37,18 +114,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "食品安全问题可能影响相关食品企业股价。",
   "cluster_id": "b8141dbf185d",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 14650284901525422656,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -64,16 +143,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "AI算力相关产业链可能受益",
   "cluster_id": "6fc75ef892d0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3499519291286224896,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -113,17 +193,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响航空股及相关科技股表现。",
   "cluster_id": "aab0e46588bb",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5153737240053963197,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1701,18 +1782,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能推动相关AI及软件开发板块表现",
   "cluster_id": "abc22655e2ed",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11818916865533911455,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502222,79 +502304,5 @@
   "pushed": false,
   "sh": 18330995089681467236,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "620accca9544ff34",
-  "ts": "2026-12-14T00:24:38+08:00",
-  "title": "Rain can’t dampen spirits as local horses dominate Hong Kong International Races",
-  "title_zh": "香港国际马匹赛事：本地马匹称霸，香港赛马会主席宣布加大投资",
-  "body": "Hong Kong Jockey Club boss Winfried Engelbrecht-Bresges was beaming after torrential rain on Sunday morning gave way to sunshine, record-breaking winners and the sort of action that had him declaring an intention to “invest more” in the sport and the city. Ka Ying Rising made history with an unprecedented third straight Hong Kong Sprint triumph, with local horses winning all four of the big prizes for the first time since 2018 as the Longines Hong Kong International Races week came to a...",
-  "summary": "香港国际马匹赛事中，本地马匹赢得所有四大奖项，香港赛马会主席宣布增加对赛马运动和城市的投资。",
-  "url": "https://www.scmp.com/sport/hong-kong/article/3377910/rain-cant-dampen-spirits-local-horses-dominate-hong-kong-international-races",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6ef1ca863105",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 3563947596642238076,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7467ed8928cb6932",
-  "ts": "2026-12-14T00:21:42+08:00",
-  "title": "美国贸易代表办公室：美国10月农产品贸易录得近三年来首次月度顺差，顺差规模达2.723亿美元",
-  "title_zh": "美国贸易代表办公室：美国10月农产品贸易录得近三年来首次月度顺差，顺差规模达2.723亿美元",
-  "body": "美国贸易代表办公室：美国10月农产品贸易录得近三年来首次月度顺差，顺差规模达2.723亿美元。",
-  "summary": "美国10月农产品贸易实现顺差，规模2.723亿美元。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响农产品相关ETF和期货价格。",
-  "cluster_id": "9c5d9bd5f649",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10553011326621742949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "97f068bbe39fa85d",
-  "ts": "2026-12-14T00:21:35+08:00",
-  "title": "美联储卡什卡利：网络风险是美联储当前最关注的问题",
-  "title_zh": "",
-  "body": "美联储卡什卡利：网络风险是美联储当前最关注的问题。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyz3327662.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "1c695dba1608",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11249158837117364798,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
