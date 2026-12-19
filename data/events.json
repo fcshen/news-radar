@@ -1,5 +1,79 @@
 [
  {
+  "id": "d373b85b346d8ae4",
+  "ts": "2026-12-20T06:00:34+08:00",
+  "title": "中央气象台12月20日06时继续发布低温黄色预警",
+  "title_zh": "",
+  "body": "中央气象台12月20日06时继续发布低温黄色预警。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inketkhk3881304.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4dba251a442",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10007795481060574042,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "6164b261382640c4",
+  "ts": "2026-12-20T06:00:09+08:00",
+  "title": "China’s mine-to-port supply chain in Peru opens direct channel for major minerals",
+  "title_zh": "中国与秘鲁矿业至港口供应链开通",
+  "body": "When President Xi Jinping and his then-Peruvian counterpart Dina Boluarte gave an order in November 2024 to “open the port” via video link, cranes began moving cargo at Chancay terminal, while a Cosco shipping vessel sounded its horn and sailed out into the Pacific Ocean. As the world’s second-largest producer of silver and zinc, Peru has the resource base to partially finance China’s US$1.3 billion Chancay port under Beijing’s Belt and Road Initiative, with the Latin American country accounting...",
+  "summary": "中国与秘鲁开通矿业至港口供应链，秘鲁资源支持中国投资。",
+  "url": "https://www.scmp.com/economy/global-economy/article/3378635/chinas-mine-port-supply-chain-peru-opens-direct-channel-major-minerals",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "可能影响相关资源类股票表现",
+  "cluster_id": "d37d0004cf52",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 10504454452065045793,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7d1a4484f61bbcc1",
+  "ts": "2026-12-20T06:00:00+08:00",
+  "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
+  "title_zh": "AI热潮推动拉美铜矿新热潮",
+  "body": "Latin America’s copper reserves have attracted significant international investment in recent years as mining companies have raced to supply more copper to support the global green transition. Now, as the demand from data centre developers continues to grow, copper mining is expected to become even more competitive. The International Energy Agency (IEA) projects that, based on the current project pipeline, global copper supply could fall 25 per cent short of demand by 2035, with a key driver being the long lead time required to bring…",
+  "summary": "拉美铜矿吸引国际投资，数据中心需求增长，铜矿供应可能不足。",
+  "url": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "铜价可能上涨，相关铜矿股和铜ETF可能受益。",
+  "cluster_id": "257c6c762d2f",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 4730197608860001254,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "75bdeb9b364fabcd",
   "ts": "2026-12-20T05:56:04+08:00",
   "title": "据以色列第13频道：以色列特拉维夫阿亚隆街道的示威活动中造成10名警察受伤",
@@ -2077,16 +2151,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "欧洲政治动荡可能影响市场情绪",
   "cluster_id": "72a24e9533c3",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 16232596430797958942,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502235,77 +502310,5 @@
   "sh": 11240720313840218743,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "217e42339f373b42",
-  "ts": "2026-12-14T10:47:30+08:00",
-  "title": "微软就Azure存储问题表示，认为这些故障可能与近期的一次软件或配置变更有关",
-  "title_zh": "",
-  "body": "微软就Azure存储问题表示，认为这些故障可能与近期的一次软件或配置变更有关。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahet4736742.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c06525b598df",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8830965168043490268,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "1f06c15a1d41c915",
-  "ts": "2026-12-14T10:47:23+08:00",
-  "title": "微软就Azure服务短缺表示：尚未确认具体变化或根本原因，调查仍在继续",
-  "title_zh": "",
-  "body": "微软就Azure服务短缺表示：尚未确认具体变化或根本原因，调查仍在继续。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1780727.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ffeb0820e09d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5892653125667382447,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "70973bd000485ec8",
-  "ts": "2026-12-14T10:46:36+08:00",
-  "title": "微软表示，调查发现，负责管理支持Azure存储的底层服务器的软件组件存在故障",
-  "title_zh": "",
-  "body": "微软表示，调查发现，负责管理支持Azure存储的底层服务器的软件组件存在故障。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahet4735794.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "132f22164f25",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7644040123655476246,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=Y spread=0 burst=5"
  }
 ]
