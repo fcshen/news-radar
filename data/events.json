@@ -1,5 +1,55 @@
 [
  {
+  "id": "dff5579e61b69b06",
+  "ts": "2026-12-20T00:50:41+08:00",
+  "title": "胡塞武装称，过去24小时内，沙特空军使用从哈米斯穆谢特和塔伊夫空军基地起飞的F-15和台风战机，对首都萨那以及焦夫省、塔",
+  "title_zh": "胡塞武装称沙特空军空袭也门多省",
+  "body": "伊兹省、萨达省、拉赫季省、哈杰省和荷台达省的民用目标实施了130次空袭，造成数十人死亡和受伤，其中大多数是妇女和儿童。胡塞武装称，自针对也门的军事行动升级以来，沙特和美国发动的空袭和导弹袭击总数已达8430次。",
+  "summary": "胡塞武装称沙特空军过去24小时对也门多省实施130次空袭，造成数十人死亡。",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkesxsn9459339.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "中东地区地缘政治紧张可能影响能源市场。",
+  "cluster_id": "31101e215168",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14529021851981125569,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "acdd93b9ed41fe8e",
+  "ts": "2026-12-20T00:48:20+08:00",
+  "title": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+  "title_zh": "日本多地民众集会反对政府借新版“安保三文件”扩军",
+  "body": "【日本多地民众集会反对政府借新版“安保三文件”扩军】据日本媒体19日报道，日本政府通过新版“安保三文件”的次日，日本多地民众举行集会，反对大幅增加防卫费，呼吁政府优先保障民生。",
+  "summary": "日本多地民众集会，反对新版“安保三文件”扩军，呼吁保障民生。",
+  "url": "https://finance.eastmoney.com/a/202612203959792019.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响地区安全局势，需关注相关军工和出口企业动态。",
+  "cluster_id": "1a6757d426c2",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1777931633666324567,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "39510b3b681b5ae6",
   "ts": "2026-12-20T00:45:38+08:00",
   "title": "美国商务部将数十家外国公司列入黑名单",
@@ -22,6 +72,31 @@
   "pushed": false,
   "sh": 6060775103093924763,
   "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "56f06cf96bbf389f",
+  "ts": "2026-12-20T00:42:18+08:00",
+  "title": "US mulls AI role in air traffic control: New York Times",
+  "title_zh": "美联邦航空局否认用AI替代空中交通管制员",
+  "body": "US Federal Aviation Administration officials told AFP that \"any suggestion\" that it is planning to replace air traffic controllers with artificial intelligence was \"categorically false.\"",
+  "summary": "美国联邦航空局否认计划用人工智能取代空中交通管制员。",
+  "url": "https://www.channelnewsasia.com/world/us-faa-denies-ai-air-traffic-control-6727306",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0633516ed1e8",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 4050931731301965916,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a2b2db98ac2f3c5d",
@@ -287,16 +362,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "全球铜供应担忧加剧，可能影响铜价及相关产业链。",
   "cluster_id": "e1408af6d288",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10867182053646148568,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502255,80 +502331,5 @@
   "pushed": false,
   "sh": 7232152281348486048,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=5"
- },
- {
-  "id": "ed75d0fc7f107a11",
-  "ts": "2026-12-14T10:10:02+08:00",
-  "title": "莫迪：与德国总理探讨了未来十年两国战略伙伴关系的宏伟路线图",
-  "title_zh": "莫迪：与德国总理探讨了未来十年两国战略伙伴关系的宏伟路线图",
-  "body": "印度总理莫迪表示：在迈阿密 G20 峰会间隙，我与德国总理弗里德里希・默茨举行了富有成效的会谈。我们探讨了未来十年两国战略伙伴关系的宏伟路线图。印度与欧盟自由贸易协定将为贸易和投资开辟新路径。我们看好先进制造、半导体、关键矿产以及工业人工智能领域的巨大潜力。双方还同意加强防务联合研发与联合生产合作。",
-  "summary": "莫迪与德国总理会谈，探讨未来十年战略伙伴关系，涉及自由贸易协定、先进制造等领域。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响中印贸易和投资，需关注相关行业动态。",
-  "cluster_id": "12207163dd9a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16316138508102771340,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5f410a4362989436",
-  "ts": "2026-12-14T10:09:33+08:00",
-  "title": "“N圣晖转”盘中临时停牌",
-  "title_zh": "“N圣晖转”盘中临时停牌",
-  "body": "据上交所12月14日消息，N圣晖转 （113712）今日上午交易出现异常波动。根据《上海证券交易所可转换公司债券交易实施细则》的有关规定，上交所决定，自2026年12月14日9时25分开始暂停N圣晖转 （113712）交易，自2026年12月14日14时57分起恢复交易。",
-  "summary": "N圣晖转今日上午交易异常波动，上交所暂停交易后恢复。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahen4077535.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "可能引发投资者关注，需关注后续公告。",
-  "cluster_id": "8eab8d332ade",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6480554915062375565,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=8 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ecfb037d69aab2b7",
-  "ts": "2026-12-14T10:08:53+08:00",
-  "title": "惠誉评级：亚太地区炼油与营销企业将受益于零售利润率上升及原油价格下跌",
-  "title_zh": "",
-  "body": "惠誉评级：亚太地区炼油与营销企业将受益于零售利润率上升及原油价格下跌。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahet4694615.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "93baaba3ee75",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5703951040706109686,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
