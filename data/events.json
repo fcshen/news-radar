@@ -1,5 +1,56 @@
 [
  {
+  "id": "d5dc395a646e4ccf",
+  "ts": "2026-12-19T16:07:36+08:00",
+  "title": "美法官裁决要求联邦政府向更多进口商退还关税",
+  "title_zh": "美法官裁决要求联邦政府向更多进口商退还关税",
+  "body": "金十数据12月19日讯，美国国际贸易法院一名法官18日就一项涉及关税退款的集体诉讼案作出裁决，要求美国国土安全部下属海关与边境保护局在限定时间内向该案涉及的进口商退还今年初被裁定非法的进口关税。该诉讼涉及的退款金额可能超过300亿美元。根据裁决，在裁决发布60天内，联邦政府应更新电子退款系统，并在此后30天内通过法院发布接收退款申请的公告。裁决指出，该集体诉讼包括所有未单独提起退款诉讼但已支付《国际紧急经济权力法》关税的进口商。不过，本裁决不涉及小额包裹免税待遇问题。",
+  "summary": "美国国际贸易法院法官要求退还非法进口关税，涉及金额可能超300亿美元。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 69.2,
+  "level": "L1",
+  "impact": "关税调整可能影响相关行业出口，需关注相关出口企业及产业链影响。",
+  "cluster_id": "4c4562347c6e",
+  "sources": [
+   "金十数据",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 1549762626297014953,
+  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=15 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6bf70d907d67ef5b",
+  "ts": "2026-12-19T16:06:49+08:00",
+  "title": "本田在美国召回1634辆摩托车",
+  "title_zh": "本田在美国召回1634辆摩托车",
+  "body": "美国国家公路交通安全管理局（NHTSA）：本田正在美国召回 1634 辆摩托车。此次召回涉及部分 2024-2026 款 NC750X 摩托车，交流发电机（ACG）定子中的线束连接器因压接不当，可能导致过热并引发电气短路。短路可能引发火灾，从而增加人员受伤或发生碰撞事故的风险。",
+  "summary": "本田召回部分2024-2026款NC750X摩托车，因交流发电机线束连接器问题。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesamq0273680.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "摩托车行业可能受影响",
+  "cluster_id": "ca21971ae764",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4599128424892764035,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1f0c3fa71e37f2f0",
   "ts": "2026-12-19T16:03:32+08:00",
   "title": "日本首相据悉将于1月7日与伊拉克总理会晤",
@@ -327,6 +378,31 @@
   "pushed": false,
   "sh": 7830896662818913640,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "61aebc3a00f73806",
+  "ts": "2026-12-19T15:49:18+08:00",
+  "title": "What is the revenue and earnings potential for Tesla from FSD EU adoption",
+  "title_zh": "特斯拉FSD EU采用带来的收入和盈利潜力",
+  "body": "",
+  "summary": "特斯拉FSD EU版在欧洲的采用情况将影响其收入和盈利。",
+  "url": "https://www.investing.com/news/stock-market-news/what-is-the-revenue-and-earnings-potential-for-tesla-from-fsd-eu-adoption-5096313",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "特斯拉股价波动可能影响相关ETF和期货产品。",
+  "cluster_id": "a54ae7b02af4",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10242361193738659327,
+  "reason": "tier=55 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502296,83 +502372,6 @@
   "pushed": false,
   "sh": 3244055768631652610,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "8e5439db26176a69",
-  "ts": "2026-12-14T07:30:24+08:00",
-  "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
-  "title_zh": "澳大利亚总理呼吁在网络安全攻击中控制人工智能",
-  "body": "",
-  "summary": "澳大利亚总理呼吁加强对人工智能的控制，以应对网络攻击浪潮。",
-  "url": "https://www.investing.com/news/stock-market-news/australian-prime-minister-urges-human-control-of-ai-amid-wave-of-cyberattacks-5084136",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "cc64feff1602",
-  "sources": [
-   "Investing.com",
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 11011723724170791193,
-  "reason": "tier=55 ent=1['ustr'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ccfc94ec71ef5a08",
-  "ts": "2026-12-14T07:30:11+08:00",
-  "title": "澳大利亚总理：网络攻击潮中须由人类掌控人工智能",
-  "title_zh": "澳大利亚总理：网络攻击潮中须由人类掌控人工智能",
-  "body": "澳大利亚总理安东尼·阿尔巴尼斯周日表示，在与人工智能领域高管会谈时，他强调了必须确保人类对人工智能保持控制权，此前一波网络攻击针对澳大利亚多家大型企业展开。阿尔巴尼斯表示，在佛罗里达州举行的二十国集团（G20）峰会期间，他与OpenAI首席执行官萨姆·阿尔特曼、Anthropic首席执行官达里奥·阿莫代伊以及Alphabet首席执行官桑达尔·皮查伊举行会晤，期间提议人工智能公司与澳大利亚情报及网络安全机构加强合作。“人类必须继续掌控这项新技术。当前世界正面临巨大的不确定性和挑战，而这正是其中之一，”阿尔巴尼斯对记者表示。",
-  "summary": "澳大利亚总理阿尔巴尼斯强调人类对人工智能控制权，提议AI公司与澳大利亚情报机构加强合作。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "网络安全事件可能影响相关IT企业股价。",
-  "cluster_id": "511e844a8f6b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9179886934320802376,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "0860ba5c43468a64",
-  "ts": "2026-12-14T07:29:45+08:00",
-  "title": "中信建投：脑机接口临床进展和技术突破加速，看好行业投资机会",
-  "title_zh": "中信建投：脑机接口临床进展和技术突破加速，看好行业投资机会",
-  "body": "中信建投研报指出，脑机接口政策层面催化不断，国家层面政策逐渐完善，地方层面政策多点开花。多款头部公司的产品已启动注册性临床，国内整体临床试验进度快于海外。目前运动重建和视觉重建领域已有产品开始商业化，产业发展也逐渐转向注册证推进和商业化放量。脑机接口产业早期融资较为活跃，部分头部公司已开启IPO。2027年预计多款重磅产品有望获批上市、部分头部公司有望成功IPO，建议重视板块投资机会。",
-  "summary": "脑机接口政策催化，临床试验加速，产品商业化，头部公司IPO。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1732974.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "脑机接口板块或受关注",
-  "cluster_id": "313442d4f70b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12202668819772291762,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  }
 ]
