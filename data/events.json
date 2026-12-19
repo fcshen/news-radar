@@ -350,6 +350,31 @@
   "engine": "primary"
  },
  {
+  "id": "29cdd4229bb6c794",
+  "ts": "2026-12-19T20:34:55+08:00",
+  "title": "2027 outlook: Why economic resilience could once again surprise investors",
+  "title_zh": "Investing.com：2027展望：经济韧性可能再次令投资者惊讶",
+  "body": "",
+  "summary": "Investing.com预测2027年经济韧性可能超出投资者预期。",
+  "url": "https://www.investing.com/news/economy-news/2027-outlook-why-economic-resilience-could-once-again-surprise-investors-5096467",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "经济韧性增强可能影响市场风险偏好。",
+  "cluster_id": "c0a291afc3d6",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 15226239496006766852,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6923edc6b9161d20",
   "ts": "2026-12-19T20:34:43+08:00",
   "title": "2026中国国际名酒博览会宜宾开幕 白酒产业向C端出发",
@@ -502335,33 +502360,6 @@
   "pushed": false,
   "sh": 2075754132460065539,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "30ddcc977bace413",
-  "ts": "2026-12-14T09:10:49+08:00",
-  "title": "微软Azure存储服务故障持续恢复，约一半受影响虚拟机已恢复",
-  "title_zh": "微软Azure存储服务故障持续恢复，约一半受影响虚拟机已恢复",
-  "body": "12月14日，微软表示，Azure存储基础设施故障出现明显恢复迹象，过去45分钟内，约50%的受影响虚拟机已恢复。SQL数据库、MySQL等数据平台也在持续改善，微软已启动新一轮存储集群恢复程序，以加快服务恢复。此次故障始于12月13日约17时30分（UTC），影响多个区域的部分Azure存储基础设施，导致部分存储资源无法访问，并波及依赖相关基础设施的其他Azure服务。微软调查发现，负责管理Azure存储底层服务器的Host Agent（RDAgent）组件异常退出或无法启动，导致服务器状态异常。初步分析未发现网络安全事件迹象，但发现该组件存在内存损坏迹象。微软表示，故障可能与近期软件或配置变更有关，但具体变更及根本原因尚未确认。部分存储集群仍需进一步调查和人工恢复，相关工作正在并行推进。（界面）",
-  "summary": "微软Azure存储服务故障，约50%受影响虚拟机恢复，调查中。",
-  "url": "https://news.10jqka.com.cn/20261214/c682830255.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "云服务波动可能影响相关企业业绩预期。",
-  "cluster_id": "eaca6b85293a",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9445467905732014361,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  }
 ]
