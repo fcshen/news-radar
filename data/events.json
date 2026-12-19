@@ -1,5 +1,53 @@
 [
  {
+  "id": "5da85dd6b16dac85",
+  "ts": "2026-12-19T21:33:27+08:00",
+  "title": "航行警告：南海海域实弹射击",
+  "title_zh": "",
+  "body": "据中国海事局网站消息，珠海海事局发布航行警告，12月23日10时至14时，南海部分海域进行实弹射击，禁止驶入。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkq9465450.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5f8f8116a667",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15173215034285532461,
+  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "6c8cd75779c9a6c0",
+  "ts": "2026-12-19T21:32:45+08:00",
+  "title": "哥伦比亚国会通过税改法案，较政府原提案大幅缩水",
+  "title_zh": "",
+  "body": "哥伦比亚国会通过税改法案，较政府原提案大幅缩水。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkestkm8659197.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9bc6d7f3fc11",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11682513851515119662,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "0600ee5593149c14",
   "ts": "2026-12-19T21:31:03+08:00",
   "title": "US soldier convicted of wire fraud involving bets on Maduro’s ousting",
@@ -22,6 +70,31 @@
   "pushed": false,
   "sh": 9872177117152282631,
   "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f6e9c5730b42fd94",
+  "ts": "2026-12-19T21:31:00+08:00",
+  "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+  "title_zh": "MarketWatch：为何债券市场指标暗示股市抛售还将继续",
+  "body": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S P 500",
+  "summary": "信用利差尚未收紧至必要水平，对SP 500不利。",
+  "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "市场情绪可能受影响，需关注相关债券和股票表现。",
+  "cluster_id": "2ac0cadf61c7",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 127196691548082347,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -123,6 +196,31 @@
   "pushed": false,
   "sh": 11004402172007608665,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "0d325c241942b59c",
+  "ts": "2026-12-19T21:28:53+08:00",
+  "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+  "title_zh": "路吉·曼吉奥尼被判35年监禁",
+  "body": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family and the upcoming state murder trial. Speaking with hosts David Gura and Christina Ruffini, Miller also examines New York City’s efforts to combat subway crime and the debate over police staffing and juvenile justice. (Source: Bloomberg)",
+  "summary": "路吉·曼吉奥尼因联邦罪行被判35年监禁。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7f2a7d4a871b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1852853848995013026,
+  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "73e4cc69028d1068",
@@ -502240,108 +502338,5 @@
   "pushed": false,
   "sh": 1338873964348332096,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=5"
- },
- {
-  "id": "e0d90dc8502dcf48",
-  "ts": "2026-12-14T09:25:45+08:00",
-  "title": "印度一煤矿发生爆炸，约40名工人被困井下",
-  "title_zh": "印度一煤矿发生爆炸，约40名工人被困井下",
-  "body": "金十数据12月14日讯，印度一座煤矿发生爆炸，导致约40名工人被困井下，目前救援工作正在进行中。印度煤炭部发布新闻稿称，爆炸发生于周日傍晚，地点位于西孟加拉邦阿桑索尔（Asansol）附近的奇纳库里（Chinakuri）3号煤矿。该矿由印度煤炭公司（Coal India Ltd.）旗下的“东部煤田公司”（Eastern Coalfields）负责运营。",
-  "summary": "印度奇纳库里煤矿发生爆炸，约40名工人被困。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "能源安全担忧或影响相关期货价格。",
-  "cluster_id": "1c21996870fe",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10546117981160077698,
-  "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2cb255943e635fc7",
-  "ts": "2026-12-14T09:25:05+08:00",
-  "title": "上证指数开盘报3630.06点，涨0.03%",
-  "title_zh": "上证指数开盘报3630.06点，涨0.03%",
-  "body": "深证成指开盘报10753.41点，涨0.65%。 创业板指开盘报2333.09点，涨0.70%。 沪深300开盘报3993.10点，涨0.08%。 科创50开盘报1354.92点，涨0.52%。 中证500开盘报6522.17点，涨0.54%。 中证1000开盘报6185.61点，涨0.81%。",
-  "summary": "上证、深证、创业板等主要股指开盘小幅上涨。",
-  "url": "https://wallstreetcn.com/livenews/3214550",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "市场情绪可能受到开盘情况影响。",
-  "cluster_id": "2b080905583f",
-  "sources": [
-   "华尔街见闻",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11739970005956105224,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "12539c3be5ec9543",
-  "ts": "2026-12-14T09:25:03+08:00",
-  "title": "港股物理AI股走强 图达通涨超14%",
-  "title_zh": "",
-  "body": "图达通(02665.HK)涨14.61%，博泰车联(02889.HK)涨7.37%，欢创科技(06802.HK)涨5.14%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f5a2ccf0f2e0",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6532174300692892698,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
- },
- {
-  "id": "d6fbba7d83facdce",
-  "ts": "2026-12-14T09:24:21+08:00",
-  "title": "什么信号？“抛售美国”叙事退潮 华尔街大行集体看好美元强势延续！",
-  "title_zh": "什么信号？“抛售美国”叙事退潮 华尔街大行集体看好美元强势延续！",
-  "body": "【什么信号？“抛售美国”叙事退潮 华尔街大行集体看好美元强势延续！】一年以前，“抛售美国”交易席卷全球市场，并引发美元霸权即将终结的严峻警告。而一年以后，美元正以强劲的势头迈进新的一年。美元刚走完近两年来力度最大的一轮上涨行情，上周的交易价格更是升至2025年4月以来的最高水平。华尔街多家大型机构预测，本轮涨势将延续至2027年，摩根大通更是认为美元的强势行情可能会持续多年。",
-  "summary": "华尔街大行看好美元强势延续，美元近期上涨至2025年4月最高水平。",
-  "url": "https://forex.eastmoney.com/a/202612143954466133.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "美元走强可能影响人民币汇率，进而影响A股和期货市场。",
-  "cluster_id": "613db56a990c",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9416080554981426817,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
