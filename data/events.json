@@ -1,5 +1,30 @@
 [
  {
+  "id": "6c7c3d77bbd87152",
+  "ts": "2026-12-19T19:23:19+08:00",
+  "title": "当地时间12月18日，美国民主党籍参议员沙欣发布声明称，当天，美国政府批准向以色列出售价值约60亿美元的武器装备",
+  "title_zh": "美国批准向以色列出售60亿美元武器",
+  "body": "声明中批评称，美国政府在国会议员即将开启假期之际提交军售清单，是意图绕过国会，强行推进对以军售。美国国务院18日晚间发布声明说，本次一共向国会通报了面向4个国家的13笔军售项目，总金额77.5亿美元，但没有就具体的军售对象国作出说明。美国方面有消息称，本次对以军售清单中包括了2000磅级炸弹、钻地弹头以及价值10亿美元的拦截弹等。（央视新闻）",
+  "summary": "美国政府批准向以色列出售约60亿美元的武器装备，包括炸弹和拦截弹。",
+  "url": "https://wallstreetcn.com/livenews/3217973",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "可能影响中东地区安全局势，间接影响相关军工企业股价。",
+  "cluster_id": "a4bf84d66e26",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5091486105581006482,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "37ac3cdd3861c130",
   "ts": "2026-12-19T19:21:14+08:00",
   "title": "Could China’s GJ-12 stealth drone variants form an ‘eyes and fist’ team?",
@@ -23,6 +48,57 @@
   "sh": 9460960162643792169,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "d5d4bbec708c9b3d",
+  "ts": "2026-12-19T19:21:02+08:00",
+  "title": "我国北方地区首次船对船LNG加注作业在津完成",
+  "title_zh": "我国北方地区首次船对船LNG加注作业在津完成",
+  "body": "【我国北方地区首次船对船LNG加注作业在津完成】12月18日，LNG运输加注船“海洋石油302”轮顺利为双燃料汽车滚装船“桂江口”轮完成船对船LNG加注。这标志着我国北方地区首次船对船LNG加注作业、北方首单国际船舶保税LNG加注业务在天津成功落地。",
+  "summary": "12月18日，天津完成北方首例船对船LNG加注。",
+  "url": "https://finance.eastmoney.com/a/202612193959769478.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "LNG加注业务发展或影响相关产业链。",
+  "cluster_id": "9bc0ada693f9",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17177821208266861252,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "fbe45207af825e39",
+  "ts": "2026-12-19T19:20:48+08:00",
+  "title": "美国参议员：将严厉调查特朗普如何将美国拖入对伊朗的战争",
+  "title_zh": "美国参议员：将严厉调查特朗普如何将美国拖入对伊朗的战争",
+  "body": "金十数据12月19日讯，美国参议员克里斯·孔斯表示，作为美国参议院外交关系委员会的新任主席，他计划采取的首批行动之一，就是对美国总统特朗普如何将美国卷入对伊朗的战争进行深入、严厉的审查。这位来自特拉华州的参议员表示，他所接触的每一个家庭都提到了汽油和食品价格上涨的问题，并将此归咎于这场战争以及特朗普政府实施的关税政策。“我认为，这是一场以外交政策为核心议题的选举，”孔斯说道。在谈到委员会的初期工作计划时，孔斯表示，他预计将针对这场战争的起因举行听证会。他将这场冲突视为特朗普政府未能与长期盟友开展合作的一个典型例证。",
+  "summary": "美国参议员孔斯计划调查特朗普对伊朗政策，关注家庭对汽油和食品价格上涨的担忧。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "地缘政治紧张可能影响能源及商品市场。",
+  "cluster_id": "6b2a93748966",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 15921556924192765267,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=15 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "74d4a1095e7990f0",
@@ -502298,79 +502374,5 @@
   "sh": 4617632973161832474,
   "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "a2fd69d1c6930256",
-  "ts": "2026-12-14T08:36:20+08:00",
-  "title": "国产康复机器人企业订单排到明年3月 养老科技市场有望爆发",
-  "title_zh": "国产康复机器人企业订单排到明年3月 养老科技市场有望爆发",
-  "body": "【国产康复机器人企业订单排到明年3月 养老科技市场有望爆发】近期，国家发展改革委、民政部、国家卫生健康委、教育部四部门联合印发《“一老一小”服务体系建设实施方案》，明确提出鼓励发展适合养老场景的服务机器人、智能穿戴设备等新产品。养老科技产品受到越来越多老人欢迎，相关企业的订单也显著增长。",
-  "summary": "国产康复机器人企业订单量激增，预计至明年3月，养老科技产品受老人欢迎。",
-  "url": "https://finance.eastmoney.com/a/202612143954441870.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 19.8,
-  "level": "L0",
-  "impact": "养老科技板块可能受益，关注相关企业动态。",
-  "cluster_id": "cd14f029f8a1",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4900699259744040534,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "dd2d8154d2cf5ee5",
-  "ts": "2026-12-14T08:35:58+08:00",
-  "title": "特朗普：我们会多次讨论俄罗斯和乌克兰问题，也许会是讨论最多的问题",
-  "title_zh": "",
-  "body": "特朗普：我们会多次讨论俄罗斯和乌克兰问题，也许会是讨论最多的问题。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwv4731826.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cb3352a11e6d",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 15608332809577084894,
-  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "9cbf419509cb462f",
-  "ts": "2026-12-14T08:35:28+08:00",
-  "title": "特朗普：伊朗和古巴类似，但更强大",
-  "title_zh": "",
-  "body": "特朗普：伊朗和古巴类似，但更强大。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwm1775542.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0de2d99ede27",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9067049726714401879,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
