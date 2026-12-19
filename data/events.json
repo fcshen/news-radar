@@ -1,5 +1,29 @@
 [
  {
+  "id": "b7a0edb3d44585f5",
+  "ts": "2026-12-19T14:59:35+08:00",
+  "title": "包钢股份中标“烟热入青”重点供热工程",
+  "title_zh": "",
+  "body": "据包钢集团消息，日前，包钢股份成功中标“烟热入青”重点供热工程，并实现4900吨管线钢供货。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkesami0821080.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "61715f6d541d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 925675154843962453,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "c9e737864240ce8e",
   "ts": "2026-12-19T14:58:31+08:00",
   "title": "特朗普说自己与金正恩关系很好",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "地缘政治关系变动，可能影响相关投资情绪。",
   "cluster_id": "87556a35a2e9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8412380756809879335,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502342,30 +502367,5 @@
   "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "1f3cef4436804a65",
-  "ts": "2026-12-14T06:43:37+08:00",
-  "title": "过去一周，A股市场整体呈现震荡整固态势",
-  "title_zh": "过去一周，A股市场整体呈现震荡整固态势",
-  "body": "本月召开的中央政治局会议与中央经济工作会议释放积极政策信号，券商策略展望研报普遍认为，A股政策底持续夯实，叠加美联储12月加息落地，市场风险偏好有望稳步修复。当前A股估值处于历史偏低区间，岁末年初的反弹窗口具备演绎基础。具体配置上，机构判断，具备红利属性的消费股有望成为跨年行情中凝聚资金共识的核心方向之一。（上证报）",
-  "summary": "中央政治局会议与中央经济工作会议释放积极政策信号，券商策略展望研报普遍认为A股政策底持续夯实，市场风险偏好有望修复。",
-  "url": "https://wallstreetcn.com/livenews/3214495",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "可能提振市场信心，关注消费股表现",
-  "cluster_id": "faa7175351d9",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 912282933658083530,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
