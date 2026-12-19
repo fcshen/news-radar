@@ -1,5 +1,30 @@
 [
  {
+  "id": "27a01466a843b5d7",
+  "ts": "2026-12-19T15:34:47+08:00",
+  "title": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
+  "title_zh": "从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？",
+  "body": "【从气囊、踏板到辅助驾驶 中国汽车这十年究竟召回了什么？】2004年，中国首次推出汽车召回制度，2012年该制度从部门规章变成了行政法规。2017年，中国汽车召回数量首次也是唯一一次达到了2000万辆之多，规模如此之大，便与当时的安全气囊供应商高田有关。实际上，从历史来看，召回，这个看起来令厂商蒙羞、让消费者增加不安的说法，对中国汽车产业而言，恰恰是必要的制度。",
+  "summary": "中国汽车召回制度自2004年推出，2017年召回数量达2000万辆，主要与安全气囊供应商高田有关。",
+  "url": "https://finance.eastmoney.com/a/202612193959746991.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "汽车召回可能影响相关零部件供应商及整车制造商股价。",
+  "cluster_id": "bccc3dcaebae",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11545924786137542025,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "f39ffdc24ce9d65e",
   "ts": "2026-12-19T15:34:07+08:00",
   "title": "HK$3.3 billion return partly why SHKP-led team won transit system deal: official",
@@ -62,17 +87,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "橡胶制品相关股票或期货价格可能受影响",
   "cluster_id": "0e9759e2e4fb",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网财经"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 3047484319685191451,
-  "reason": "tier=55 ent=2['商务部', '欧盟'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['商务部', '欧盟'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "ddd5df6b8018d74d",
@@ -502350,33 +502377,6 @@
   "pushed": false,
   "sh": 200289825680125977,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "5eef591cdee6579f",
-  "ts": "2026-12-14T07:09:37+08:00",
-  "title": "金刚石散热片“放量”尚需时日",
-  "title_zh": "金刚石散热片“放量”尚需时日",
-  "body": "“我被问得最多的问题就是：金刚石散热片到底什么时候能放量？”近期，国内一家头部金刚石生产加工企业负责人告诉记者，测试订单在增加，客户也有反馈，但距离规模化量产还得闯几道关。相比之下，培育钻石毛坯端的情况要确定一些。今年以来，培育钻石行业供需关系改善，毛坯价格上涨，其中宝石级培育钻石价格上涨约50%。业内预计，到2030年全球培育钻石市场规模有望达到2910亿元。“不管是珠宝消费需求扩容，还是金刚石材料在AI芯片热管理等高端功能领域加速应用，培育钻石产业机遇十分突出。”一位业内资深人士提醒，当前金刚石散热片仍处于导入期，真正商业化落地还需要产品良率和批量交付能力作支撑。（上海证券报）",
-  "summary": "金刚石散热片测试订单增加，但规模化量产尚需时日，培育钻石毛坯价格上涨。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczzwq4071547.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "培育钻石行业前景看好，关注相关产业链公司表现。",
-  "cluster_id": "7d66eecbb7ab",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8196388737141009843,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  }
 ]
