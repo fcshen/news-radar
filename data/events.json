@@ -62,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b21a1e5f0e52",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16776539364688658371,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "cecacce516497c78",
@@ -96,6 +97,31 @@
   "pushed": false,
   "sh": 7937304780315905628,
   "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "18e74df172b1e936",
+  "ts": "2026-12-19T23:50:51+08:00",
+  "title": "2027年超长期特别国债：第四年续接“两重”“两新”",
+  "title_zh": "2027年超长期特别国债：第四年续接“两重”“两新”",
+  "body": "【2027年超长期特别国债：第四年续接“两重”“两新”】2026年12月召开的中央经济工作会议在部署2027年经济工作时提出，加快推进“十五五”规划109项重大工程项目和“六张网”规划建设，优化用好新型政策性金融工具。",
+  "summary": "2027年将续接2027年超长期特别国债，推进重大工程项目和“六张网”建设。",
+  "url": "https://bond.eastmoney.com/a/202612193959777311.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响政策性金融工具使用，需关注相关板块动态。",
+  "cluster_id": "f5736f8d8694",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3617265054150039329,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "f45864047d721647",
@@ -502301,32 +502327,6 @@
   "pushed": false,
   "sh": 6638871975603556739,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d34547444fd88660",
-  "ts": "2026-12-14T10:03:14+08:00",
-  "title": "通用航空航天公司正在为其提供给波音777X项目的GE9X发动机转向采用一种替代的中间密封设计",
-  "title_zh": "通用航空航天转向GE9X发动机密封设计",
-  "body": "通用航空航天公司正在为其提供给波音777X项目的GE9X发动机转向采用一种替代的中间密封设计。",
-  "summary": "通用航空航天为波音777X项目GE9X发动机采用替代密封设计。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1731467.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "航空发动机技术更新可能影响相关产业链公司业绩。",
-  "cluster_id": "8a6429b9f45c",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6001261073120983426,
-  "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
