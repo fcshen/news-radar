@@ -1,5 +1,30 @@
 [
  {
+  "id": "2d549ef8e347edad",
+  "ts": "2026-12-19T20:02:47+08:00",
+  "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
+  "title_zh": "意大利移民船难死亡人数升至17人，均为妇女和儿童",
+  "body": "Italian firefighters recovered two more bodies on Saturday after a rubber dinghy hit rocks and sank the previous day off Italy’s Lampedusa island, raising the death toll to 17 migrants, all women and children. Nine women and eight children died, while 32 people were rescued. Authorities had initially recovered ‌the bodies of 15 African migrants, including seven children and eight women, off Italy’s southernmost island, which lies between Tunisia, Malta and Sicily. Forty-nine migrants left Libya...",
+  "summary": "意大利Lampedusa岛附近橡皮艇撞岩沉没，17名移民死亡，均为妇女和儿童。",
+  "url": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c9d01372cc3b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 2573169639225590069,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ac604028b38eb152",
   "ts": "2026-12-19T20:01:35+08:00",
   "title": "共和党中期选举惨败，万斯或向年轻保守派人士阐述未来竞选理念",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "609a5dad6cd0",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11967700981957417768,
-  "reason": "tier=55 ent=2['委内瑞拉', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=2['委内瑞拉', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "7c542be2ea2cadd0",
@@ -1322,16 +1348,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2e7402ecd28a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6333899117175268338,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "611775bd0955d341",
@@ -502341,31 +502368,6 @@
   "pushed": false,
   "sh": 17837262806548480201,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "a9828c4598a45e2b",
-  "ts": "2026-12-14T08:59:00+08:00",
-  "title": "主动ETF减持京沪高铁、温氏股份、赛轮轮胎",
-  "title_zh": "主动ETF减持京沪高铁、温氏股份、赛轮轮胎",
-  "body": "【主动ETF减持京沪高铁、温氏股份、赛轮轮胎】今日共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月11日，本期遭主动ETF减持的个股共653只，包括京沪高铁、温氏股份、赛轮轮胎、牧原股份、百亚股份、安徽建工、赤峰黄金、光大银行、国泰海通、浙商银行等。减仓力度居首的是京沪高铁。",
-  "summary": "主动ETF减持京沪高铁、温氏股份、赛轮轮胎等653股。",
-  "url": "https://finance.eastmoney.com/a/202612143954464113.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "相关个股可能面临短期抛压。",
-  "cluster_id": "4441f0f4684c",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3772512630748744000,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
