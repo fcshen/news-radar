@@ -1,5 +1,30 @@
 [
  {
+  "id": "155b424dcf745999",
+  "ts": "2026-12-19T17:35:39+08:00",
+  "title": "美国财政部周五解除了对六家公司及九艘油轮的制裁",
+  "title_zh": "",
+  "body": "这些实体此前被指与一个走私网络有关，该网络涉嫌将伊朗石油伪装成伊拉克石油进行走私。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "73203f3d127f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 7643950260673324723,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "ca84c3a69fcc06ad",
   "ts": "2026-12-19T17:33:49+08:00",
   "title": "王兴持续减持理想汽车：12个交易日套现1.54亿美元",
@@ -23,6 +48,31 @@
   "pushed": false,
   "sh": 10901183796907963738,
   "reason": "tier=55 ent=1['理想汽车'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "e68d02b363b4ed4f",
+  "ts": "2026-12-19T17:31:54+08:00",
+  "title": "两台大直径盾构机长沙下线 助力广新五六线隧道群建设",
+  "title_zh": "两台大直径盾构机长沙下线 助力广新五六线隧道群建设",
+  "body": "中新网长沙12月19日电(向一鹏 郑玉茹)两台大直径泥水平衡盾构机19日在湖南长沙下线，将应用于广州铁路枢纽广州东站至新塘站五六线工程(以下简称“广新五六线工程”)隧道群建设。",
+  "summary": "两台大直径盾构机在长沙下线，将用于广新五六线隧道群建设。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751638.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "隧道建设相关设备需求增加。",
+  "cluster_id": "87d37e0ad580",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 14210049912376206651,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -162,17 +212,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能促进相关制造业和港口物流板块表现。",
   "cluster_id": "7b854e9ca176",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2333308512450642593,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502340,54 +502391,5 @@
   "pushed": false,
   "sh": 792591668768919722,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4"
- },
- {
-  "id": "5f3eb0a7d27b631d",
-  "ts": "2026-12-14T07:51:01+08:00",
-  "title": "特稿｜从APEC到G20，中国方案汇聚发展合力",
-  "title_zh": "",
-  "body": "新华社北京12月13日电#8195;特稿｜从APEC到G20，中国方案汇聚发展合力",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748066.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 32.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "06812940752a",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 13744314037434872917,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "4edbfa3ad5e2f099",
-  "ts": "2026-12-14T07:51:00+08:00",
-  "title": "“追雪”出游点燃冬日文旅市场",
-  "title_zh": "“追雪”出游点燃冬日文旅市场",
-  "body": "【“追雪”出游点燃冬日文旅市场】进入12月份，国内冰雪旅游市场迎来爆发式增长。尤其是12月6日第二十八届哈尔滨冰雪大世界开启门票预售后预订热度飙升，叠加多地陆续开启义务教育阶段“雪假”和部分航线低至1折的机票优惠，“追雪”出游与亲子家庭出游需求集中释放，冰雪消费成为拉动冬季文旅市场的重要动力。",
-  "summary": "12月，哈尔滨冰雪大世界门票预售，冰雪旅游市场增长，义务教育阶段“雪假”及机票优惠推动出游需求。",
-  "url": "https://finance.eastmoney.com/a/202612143954401920.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "冰雪旅游相关板块可能受益",
-  "cluster_id": "511e8dfe84bf",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4973271904314546664,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
