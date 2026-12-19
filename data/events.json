@@ -1,5 +1,30 @@
 [
  {
+  "id": "23984ef0318316f4",
+  "ts": "2026-12-19T13:24:00+08:00",
+  "title": "美国一AI染上“大厂病” 一天请示61435次 还招了11个智能体当“文员”走流程",
+  "title_zh": "美国Anthropic AI染上“大厂病” 一天请示61435次",
+  "body": "【美国一AI染上“大厂病” 一天请示61435次 还招了11个智能体当“文员”走流程】美国企业家马斯克近日在社交平台X上转发了一则有关美国人工智能公司Anthropic的帖子。这则帖子讲述了一个颇具黑色幽默的故事：Anthropic一组内部AI智能体在协作过程中，竟然形成了一套繁琐的工作规程，出现了类似人类官僚主义体系的工作模式。",
+  "summary": "美国AI公司Anthropic内部AI智能体形成繁琐工作规程，一天请示61435次，并招聘11个智能体走流程。",
+  "url": "https://finance.eastmoney.com/a/202612193959734064.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "df591e367451",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15015437404197274731,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f29d4962fad3ba91",
   "ts": "2026-12-19T13:22:57+08:00",
   "title": "据伊朗Press TV：内塔尼亚胡下台了，但一切真的有所改变吗",
@@ -36,16 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "绿色金融产品可能影响相关企业融资成本和保险需求。",
   "cluster_id": "cc6bac8e1a8b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10395331927967050338,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -289,16 +316,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 27.4,
+  "score": 29.1,
   "level": "L0",
   "impact": "新能源汽车产业链相关股票可能受益",
   "cluster_id": "7478d8aed75c",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14435985187991759526,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502342,30 +502370,5 @@
   "pushed": false,
   "sh": 4116732793660993744,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "7097cbcb50f231c6",
-  "ts": "2026-12-14T04:07:24+08:00",
-  "title": "Hitachi 'digital twin' service to help manufacturers fortify cyberdefenses",
-  "title_zh": "日立推出数字孪生服务，助力制造商加强网络安全",
-  "body": "",
-  "summary": "日立推出数字孪生服务，旨在增强制造商网络安全防御能力。",
-  "url": "https://asia.nikkei.com/spotlight/cybersecurity/hitachi-digital-twin-service-to-help-manufacturers-fortify-cyberdefenses",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a9eba5279e25",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 4968528168807017255,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
