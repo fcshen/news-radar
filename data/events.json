@@ -1,5 +1,30 @@
 [
  {
+  "id": "371b3350c9220516",
+  "ts": "2026-12-19T10:25:25+08:00",
+  "title": "12月18日，在华尔街见闻和中欧国际工商学院联合主办的「Alpha峰会」上，国际问题评论员、国务院特殊津贴专家杨希雨对华",
+  "title_zh": "12月18日，华尔街见闻·Alpha峰会，杨希雨谈美高科技限制策略",
+  "body": "尔街见闻表示，美国国内在对外高科技限制的大方向上比较一致，但在具体怎么做上存在两种不同思路。一种是逢先进必堵，即凡是美国有、别人没有，而且比别人先进的东西，一律不卖。另一种是最先进的不卖，次先进的可以卖：按代际来分，第一代最先进，第二代、第三代、第四代可以卖。杨希雨称，后一种思路在政界以特朗普为代表，在商界以黄仁勋为代表。其逻辑是，如果什么都不卖，到头来可能倒逼出一个强大的竞争对手。",
+  "summary": "杨希雨在Alpha峰会提出美国高科技限制存在两种思路：逢先进必堵与按代际区分。",
+  "url": "https://wallstreetcn.com/livenews/3217907",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 33.4,
+  "level": "L0",
+  "impact": "美高科技限制可能影响相关产业链投资。",
+  "cluster_id": "a25eb3807d87",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9226015991076244745,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "aabdfc2f682eb69e",
   "ts": "2026-12-19T10:16:41+08:00",
   "title": "我国建成全球规模最大石油储备体系",
@@ -38,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "be23783cf427",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3030171225366649955,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502224,30 +502250,5 @@
   "pushed": false,
   "sh": 8109367439523712020,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "76c6d4df7cd46022",
-  "ts": "2026-12-13T23:01:03+08:00",
-  "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-  "title_zh": "哈希签名：加密货币的量子攻击防御基础",
-  "body": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them.",
-  "summary": "哈希签名依赖哈希函数抵抗量子攻击，Zcash、以太坊和比特币开发者均有意采用。",
-  "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-  "source": "Decrypt",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "加密货币技术发展可能影响相关ETF表现。",
-  "cluster_id": "f00b59a2f2cd",
-  "sources": [
-   "Decrypt"
-  ],
-  "pushed": false,
-  "sh": 145769140576354564,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
