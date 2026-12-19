@@ -17,7 +17,8 @@
   "impact": "可能影响交通和物流，进而影响部分行业生产。",
   "cluster_id": "26ac54b96407",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11516136348444592887,
@@ -48,6 +49,30 @@
   "sh": 12412167434885425412,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "143925dbcf74240c",
+  "ts": "2026-12-19T16:32:54+08:00",
+  "title": "第三代“雪豹”6×6轮式载具在南极投入应用验证",
+  "title_zh": "",
+  "body": "日前，我国自主研制的第三代“雪豹”6×6轮式载具首次在南极大陆投入应用验证。总台记者随车进行了试运行。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751619.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9b282150ef0b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 10351395686369372577,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "a8cfcb64235a55c9",
@@ -493,17 +518,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7056c06ec435",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6589513405116149961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502356,30 +502382,5 @@
   "pushed": false,
   "sh": 3515221304356652360,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "d5631659deeb771a",
-  "ts": "2026-12-14T07:34:43+08:00",
-  "title": "当网络安全遭遇AI冲击",
-  "title_zh": "当网络安全遭遇AI冲击",
-  "body": "【当网络安全遭遇AI冲击】从社会关注度看，随着AI自主调用工具、获取权限并执行任务，越权操作、规避监控等问题逐渐显现，加上密码破解、数据泄露，不断刷新社会对于网络安全边界的认知。近日，美国多家科技巨头呼吁全球尽快向后量子密码迁移。海外头部大模型公司也主动推迟下一代大模型训练、增设安全等待期，多国同步加快AI安全规则搭建，从企业自律到国家标准，全力应对AI对既有安全体系的冲击。",
-  "summary": "AI引发网络安全问题，美国科技巨头呼吁后量子密码迁移，多国加速AI安全规则搭建。",
-  "url": "https://finance.eastmoney.com/a/202612143954406345.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "可能影响网络安全相关企业股价及行业政策。",
-  "cluster_id": "efed01f9abca",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14159564542610180782,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
