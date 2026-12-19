@@ -1,5 +1,29 @@
 [
  {
+  "id": "a7ef4934a2a13669",
+  "ts": "2026-12-19T22:48:02+08:00",
+  "title": "据俄罗斯方面报道，俄军打击了乌克兰扎波罗热的“悬索桥”和“拱桥”，以及第聂伯水电站的跨河高架桥",
+  "title_zh": "",
+  "body": "此外，第聂伯罗彼得罗夫斯克州和沃伦州的两座变电站也遭到了打击。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "20fc71376d63",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1042703626099366521,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "51d5be0d9506c298",
   "ts": "2026-12-19T22:46:24+08:00",
   "title": "乌克兰前武装部队总司令辞去驻英大使职务 或有意竞选总统",
@@ -502314,31 +502338,6 @@
   "pushed": false,
   "sh": 16154309513322251712,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "93034b5b53f77065",
-  "ts": "2026-12-14T09:49:09+08:00",
-  "title": "Islamic conservatism shakes Malaysia's politics",
-  "title_zh": "伊斯兰保守派动摇马来西亚政治",
-  "body": "",
-  "summary": "马来西亚政治受伊斯兰保守派影响。",
-  "url": "https://asia.nikkei.com/spotlight/comment/islamic-conservatism-shakes-malaysia-s-politics",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "175a0e9c7822",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 9363767028593561264,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
