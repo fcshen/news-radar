@@ -1,5 +1,30 @@
 [
  {
+  "id": "495097f605dda023",
+  "ts": "2026-12-19T11:44:46+08:00",
+  "title": "海南自贸港封关一年来 物流网加速扩容 国际枢纽功能初显",
+  "title_zh": "海南自贸港封关一周年 物流网加速扩容",
+  "body": "金十数据12月19日讯，海南自由贸易港封关运作一周年，航运业迎来新变化。昨天（18日）上午，“中国洋浦港”船籍港又有两艘新船完成登记，登记船舶总数达到116艘，总运力超过983万载重吨，船舶数量和运力规模继续稳居全国自贸区（港）首位。",
+  "summary": "海南自贸港封关一周年，洋浦港船舶数量和运力规模全国领先。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "物流行业相关股票可能受益",
+  "cluster_id": "dc98cf28f1d0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6357878985315450035,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "91f63707599d4706",
   "ts": "2026-12-19T11:43:19+08:00",
   "title": "惠康科技：销售部门对2027年计划整体持乐观积极态度",
@@ -37,16 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 10.9,
+  "score": 12.7,
   "level": "L0",
   "impact": "",
   "cluster_id": "18673b93070d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11576000117448754121,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -229,6 +256,56 @@
   "pushed": false,
   "sh": 10351395686369372577,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f6dfa2da13c6fde3",
+  "ts": "2026-12-19T11:30:44+08:00",
+  "title": "Sunrun director Edward Harris Fenster sells $89,727 in common stock",
+  "title_zh": "Sunrun董事Edward Harris Fenster出售89,727股普通股",
+  "body": "",
+  "summary": "Sunrun董事Edward Harris Fenster出售了价值89,727美元的普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/sunrun-director-edward-harris-fenster-sells-89727-in-common-stock-93CH-5096148",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ef0ab0858408",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 12952097615672492690,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "31b77590d71f8835",
+  "ts": "2026-12-19T11:30:44+08:00",
+  "title": "Farmers & Merchants Bancorp director buys $25,007 in stock",
+  "title_zh": "Farmers & Merchants Bancorp董事买入25,007股股票",
+  "body": "",
+  "summary": "Farmers & Merchants Bancorp董事购买公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/farmers--merchants-bancorp-director-buys-25007-in-stock-93CH-5096147",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aafa09304d02",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11000246794689609297,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "33e090f03a29fcf1",
@@ -1222,16 +1299,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 55.0,
+  "score": 57.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "bf53a92f8840",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 113953904268806188,
-  "reason": "tier=80 ent=2['israel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['israel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2610,16 +2688,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "66fb228a1a71",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 77649891998049553,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502228,82 +502307,6 @@
   "pushed": false,
   "sh": 4228743715429773586,
   "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "904f143c2823160f",
-  "ts": "2026-12-14T00:31:45+08:00",
-  "title": "约旦外交部长对以色列外长表示，要实现积极的改变，就必须解决以色列前政府政策所带来的“影响”",
-  "title_zh": "约旦外交部长对以色列外长表示，要实现积极的改变，就必须解决以色列前政府政策所带来的“影响”",
-  "body": "约旦外交部长对以色列外长表示，要实现积极的改变，就必须解决以色列前政府政策所带来的“影响”。",
-  "summary": "约旦外交部长要求以色列解决前政府政策影响以实现积极改变。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkczkyw4317542.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6c6fe96c4618",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3207244465151027542,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6354917fe2ac0aeb",
-  "ts": "2026-12-14T00:30:32+08:00",
-  "title": "Lee Majors, star of The Six Million Dollar Man and The Fall Guy, dies at 87",
-  "title_zh": "李·马约尔斯，《六百万美元的人》和《冒牌大侠》主演，享年87岁",
-  "body": "Lee Majors, who as The Six Million Dollar Man and The Fall Guy was among the biggest stars in television and American pop culture in the 1970s and 1980s, has died. He was 87. Majors died on Saturday, his wife, Faith, said in a statement released on Sunday morning. “Lee and I shared nearly 32 years and I will always be grateful for our time together and all that we shared. I will cherish those years forever,” she said in the statement. Majors became a major star as the title character in The Six...",
-  "summary": "李·马约尔斯，70-80年代电视和美国家喻户晓的明星，于周六去世，享年87岁。",
-  "url": "https://www.scmp.com/news/world/united-states-canada/article/3377912/lee-majors-star-six-million-dollar-man-and-fall-guy-dies-87",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "278a7a690627",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 11522500661770011353,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b3672f1c0d478264",
-  "ts": "2026-12-14T00:28:20+08:00",
-  "title": "据约旦国家通讯社：约旦外交大臣向以色列外长表示，约旦反对强制迁移人口，并将继续致力于“两国方案”",
-  "title_zh": "约旦外交大臣反对强制迁移人口，支持“两国方案”",
-  "body": "据约旦国家通讯社：约旦外交大臣向以色列外长表示，约旦反对强制迁移人口，并将继续致力于“两国方案”。",
-  "summary": "约旦外交大臣向以色列外长表示反对强制迁移人口，支持“两国方案”",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.5,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ce50baed2c5c",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7978970652380121362,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  }
 ]
