@@ -247,6 +247,32 @@
   "engine": "primary"
  },
  {
+  "id": "2f79b5a776be8264",
+  "ts": "2026-12-19T22:56:56+08:00",
+  "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+  "title_zh": "伊拉克向埃克森美孚、雪佛龙提供丰厚石油合同",
+  "body": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensions with OPEC.",
+  "summary": "伊拉克向美油企提供新合同，旨在增加收入并资助绕过霍尔木兹海峡的管道建设。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 80.0,
+  "level": "L2",
+  "impact": "可能影响中东地区石油供应和价格。",
+  "cluster_id": "52bcd0a7944b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 14097543234432465681,
+  "reason": "tier=80 ent=2['OPEC', 'opec'] pred=0 conv=0 combo=8 rel=39 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "deb9d1c7704bb819",
   "ts": "2026-12-19T22:56:20+08:00",
   "title": "欧盟外交与安全政策高级代表卡拉斯：俄罗斯最近在罗马尼亚水域袭击商船，进一步证明莫斯科无意结束战争",
@@ -502309,30 +502335,5 @@
   "sh": 9966624928159812619,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "dca69e7ed93d1931",
-  "ts": "2026-12-14T09:55:50+08:00",
-  "title": "富安娜：电商业务保持较好增长",
-  "title_zh": "",
-  "body": "富安娜在互动平台表示，公司高度重视渠道创新，加大内容营销探索，优化直播及流量运营方式，电商业务保持较好增长。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1722804.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0ec5e650bb86",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14627701559003802671,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
