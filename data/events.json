@@ -1,5 +1,31 @@
 [
  {
+  "id": "a2f1d0a9e192417d",
+  "ts": "2026-12-19T10:49:16+08:00",
+  "title": "加拿大立法推动国防投资局转型为国有公司",
+  "title_zh": "加拿大立法推动国防投资局转型为国有公司",
+  "body": "加拿大总理马克·卡尼18日对《加强加拿大国防部门法案》正式生效表示欢迎。该法案为加拿大国防投资局从政府机构转型为国有公司奠定了法律基础。 转型后的国防投资局将隶属国防部，在保留运营灵活性的同时，由独立董事会管理，负责采购的国防部副部长作为专门联系人对接国会。 根据新法案，加拿大还将通过简化采购流程，动用贷款、担保和投资等金融工具支持本国国防企业，扩大相关企业关键物资采购与储备权限，并深化与伙伴的联合生产与采购合作。（新华社）",
+  "summary": "加拿大通过法案，国防投资局将转型为国有公司，负责国防采购。",
+  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkerrvu0294299.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "可能影响加拿大国防相关企业及供应链。",
+  "cluster_id": "4e32f9e76770",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1043610667821435432,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a5d7121e2aa88dfc",
   "ts": "2026-12-19T10:47:00+08:00",
   "title": "中央气象台发布暴雪黄色预警：局地新增积雪深度可达12厘米以上",
@@ -12,16 +38,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响交通运输，影响部分区域经济活动。",
   "cluster_id": "155e89939772",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17544789118308411961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -186,16 +214,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "iPhone相关产业链公司可能受影响",
   "cluster_id": "d8fd7d5a9dff",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5178945934499955603,
-  "reason": "tier=55 ent=1['苹果'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['苹果'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1370,16 +1399,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "铁路运输增长或影响相关物流股表现。",
   "cluster_id": "6ee8c46cc2a1",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 433222467975161424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502237,29 +502267,5 @@
   "pushed": false,
   "sh": 11158098004514501720,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "6a2b49fb9e18319d",
-  "ts": "2026-12-14T00:00:00+08:00",
-  "title": "冰山冷热(000530)：冰山冷热：股票交易异常波动公告",
-  "title_zh": "",
-  "body": "冰山冷热(000530)：冰山冷热：股票交易异常波动公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-14/ac3afe76-e5ed-4738-8ce8-d937a161ef5d.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5c59f7fbbb86",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 3023596654943692068,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
