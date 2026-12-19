@@ -1,5 +1,54 @@
 [
  {
+  "id": "7ce6da5dbf7862f8",
+  "ts": "2026-12-19T14:18:02+08:00",
+  "title": "漳州核电2号机组发电量突破100亿度",
+  "title_zh": "漳州核电2号机组发电量突破100亿度",
+  "body": "据中国核电消息，中国核电旗下漳州核电2号机组自2026年1月1日投入商业运行以来，保持安全稳定运行，截至12月19日，累计发电量突破100亿度。",
+  "summary": "漳州核电2号机组自2026年1月1日投入商业运行，截至12月19日累计发电量突破100亿度。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响电力行业相关股票表现。",
+  "cluster_id": "99b8fb24aba1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17773652764410233519,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "772004f11a13eedb",
+  "ts": "2026-12-19T14:15:15+08:00",
+  "title": "沙特民防部门就吉赞省潜在危险发布警报",
+  "title_zh": "",
+  "body": "沙特民防部门就吉赞省潜在危险发布警报。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0de838ccb41a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6207396108312864832,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "545e779bc819c4c3",
   "ts": "2026-12-19T14:11:54+08:00",
   "title": "全国多家电影院通知：《沙丘3》点映场次取消",
@@ -62,16 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "f7a6af2c6aa8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11854691324527589648,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "dce03e59e105888d",
@@ -502313,56 +502364,6 @@
   ],
   "pushed": false,
   "sh": 868390447280634244,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2b3641fc162ee35e",
-  "ts": "2026-12-14T05:59:00+08:00",
-  "title": "Commentary: The horribly high cost of jerks at work",
-  "title_zh": "评论：工作中的讨厌鬼的高昂代价",
-  "body": "There is growing evidence that brilliant people who are awful to work with cause measurable financial harm, says the Financial Times’ Pilita Clark.",
-  "summary": "研究表明，难以共事的优秀员工造成可衡量的财务损失。",
-  "url": "https://www.channelnewsasia.com/commentary/bad-boss-colleague-bully-toxic-workplace-cost-6712871",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a954ad66e1a7",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 14975636721321468698,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e19d8707ab047c3c",
-  "ts": "2026-12-14T05:55:19+08:00",
-  "title": "Milwaukee mourns David Alston, mosque volunteer killed in shooting",
-  "title_zh": "密尔沃基哀悼清真寺志愿者David Alston被枪杀",
-  "body": "David Alston, is being remembered as a hero after being shot dead in an attack on a Milwaukee mosque.",
-  "summary": "密尔沃基清真寺志愿者David Alston在袭击中遇害。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/milwaukee-mourns-david-alston-mosque-volunteer-killed-in-shooting?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "85ccb9f50dbe",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 4276097385123024880,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
