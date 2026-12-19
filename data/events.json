@@ -49,6 +49,56 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "fc4572569381016e",
+  "ts": "2026-12-20T01:22:24+08:00",
+  "title": "Gas station explosion injures several and destroys cars in Nigeria",
+  "title_zh": "尼日利亚拉各斯NIPCO加油站爆炸伤人毁车",
+  "body": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+  "summary": "尼日利亚拉各斯NIPCO加油站发生爆炸和火灾，造成三人受伤，车辆损坏。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "653b4c74b7b6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 16930190203814617523,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "63612cd72d6cedca",
+  "ts": "2026-12-20T01:20:20+08:00",
+  "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+  "title_zh": "加沙家庭哀悼在以色列空袭中遇难的母女",
+  "body": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+  "summary": "加沙一家庭在以色列空袭中，母女二人遇难。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "877a8fa579c4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4196525868237285184,
+  "reason": "tier=55 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "70fe56f83fafcb05",
   "ts": "2026-12-20T01:19:37+08:00",
   "title": "巴基斯坦外长：巴方承诺将继续发挥建设性作用，支持外交努力",
@@ -71,6 +121,31 @@
   "pushed": false,
   "sh": 7524964220020859241,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "62d432e9992ab9d9",
+  "ts": "2026-12-20T01:19:35+08:00",
+  "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+  "title_zh": "沙特联军空袭也门萨那，胡塞武装瞄准沙特电站",
+  "body": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+  "summary": "沙特联军空袭也门首都萨那，包括天然气设施。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "0b41d1551a3c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6979786118818352765,
+  "reason": "tier=55 ent=2['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "dd54cb9e511dde8e",
@@ -502254,81 +502329,5 @@
   "pushed": false,
   "sh": 12098006746143250158,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "138a30144ef936fe",
-  "ts": "2026-12-14T10:14:30+08:00",
-  "title": "英国海上贸易行动办公室14日称，一艘正驶出霍尔木兹海峡的油轮被一枚不明发射物击中，导致船上起火",
-  "title_zh": "",
-  "body": "目前暂无人员伤亡报告。事件发生在阿曼利迈角东北方向11海里处。（新华社）",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2ee133b35093",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15475213201495623774,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "15c530649c5fa200",
-  "ts": "2026-12-14T10:13:43+08:00",
-  "title": "多平台已禁止直播《GTA6》",
-  "title_zh": "多平台已禁止直播《GTA6》",
-  "body": "近期，有多名国内游戏主播陆续透露，自己已收到平台通知，被要求立即停止直播《侠盗猎车手VI》（GTA6），否则直播间将被封禁。另据南都N视频记者从平台相关人士处获悉，目前不少平台已执行禁播。而这距离该游戏发布并在各大平台直播爆火，不到一个月。 有B站主播称收到关于《GTA6》直播的相关警告，处罚时间显示在12月11日凌晨2时30分前后。 公开信息显示，《GTA6》是美国R星工作室（Rockstar Games ）制作的美式犯罪题材都市开放世界游戏，其11月19日发售首日零售销售额就达到37.9亿美元（约合人民币270亿元），创下全球娱乐产业首发销售纪录。日前，该游戏又接连斩获包括“年度游戏”在内，共计8个游戏大奖（TGA，The Game Awards）。 然而观察者网12月13日查询多个直播平台发现，抖音和虎牙均没有《GTA6》相关内容的搜索结果，其中B站虽然显示有1个直播间，但直播内容实际与《GTA6》无关。 需要注意的是，GTA系列就从未取得中国内地进口网络游戏版号，《GTA6》也同样未获准在大陆销售审批。 （观察者网）",
-  "summary": "国内游戏主播收到平台通知，要求停止直播《GTA6》，多平台已执行禁播。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaher3096726.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "游戏行业监管加强，可能影响相关游戏公司股价。",
-  "cluster_id": "6044bce63d83",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18093636732859764867,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "361832183623da71",
-  "ts": "2026-12-14T10:13:15+08:00",
-  "title": "日本内阁官房长官木原：不会对本周日本央行的决定预作判断",
-  "title_zh": "",
-  "body": "日本内阁官房长官木原：不会对本周日本央行的决定预作判断。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1744129.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "8857e5669c16",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 7290150651470098562,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
