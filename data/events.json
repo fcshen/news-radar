@@ -1,5 +1,29 @@
 [
  {
+  "id": "f5d391f6fb4afa91",
+  "ts": "2026-12-19T17:28:07+08:00",
+  "title": "沙特纳吉兰地区发布警报",
+  "title_zh": "",
+  "body": "沙特纳吉兰地区发布警报。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "522051e58c49",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3125552448883341312,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "0cf40df7a1a19ec1",
   "ts": "2026-12-19T17:21:36+08:00",
   "title": "法国大东部大区省政府办公室称，位于莫尔塞姆（Molsheim）的防务公司赛峰集团工厂发生火灾",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 13065936379572230229,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "2e13c25eb7b8017f",
+  "ts": "2026-12-19T17:18:22+08:00",
+  "title": "US Treasury lifts sanctions on six companies and nine tankers",
+  "title_zh": "美国财政部解除对六家公司和九艘油轮的制裁",
+  "body": "",
+  "summary": "美国财政部解除对六家公司和九艘油轮的制裁措施。",
+  "url": "https://www.investing.com/news/economy-news/us-treasury-lifts-sanctions-on-six-companies-and-nine-tankers-5096374",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "可能影响相关公司及行业前景，需关注后续动态。",
+  "cluster_id": "2f4f1ca05cdc",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6064483123323226305,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -250,6 +299,31 @@
   "pushed": false,
   "sh": 15109048371328437038,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e835652fddd0d678",
+  "ts": "2026-12-19T16:57:14+08:00",
+  "title": "FAA weighs letting AI direct aircraft with limited human intervention - NYT",
+  "title_zh": "FAA考虑让AI在有限人工干预下操控飞机 - 纽约时报",
+  "body": "",
+  "summary": "美国联邦航空管理局（FAA）正在考虑允许人工智能在有限人工干预下操控飞机。",
+  "url": "https://www.investing.com/news/economy-news/faa-weighs-letting-ai-direct-aircraft-with-limited-human-intervention--nyt-5096354",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e604f8fa7fab",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 18424772234262683986,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502312,80 +502386,5 @@
   "pushed": false,
   "sh": 4369498714311004182,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "ec781ec36f65b366",
-  "ts": "2026-12-14T07:50:00+08:00",
-  "title": "Tankan (Dec.): Summary and Outline",
-  "title_zh": "日本央行（Official）- Tankan（12月）：摘要与概览",
-  "body": "",
-  "summary": "日本央行发布12月Tankan调查报告，涵盖企业信心等数据。",
-  "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
-  "source": "日本央行",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.0,
-  "level": "L0",
-  "impact": "可能影响市场对日本经济前景的预期。",
-  "cluster_id": "b51790924057",
-  "sources": [
-   "日本央行"
-  ],
-  "pushed": false,
-  "sh": 11123223938563142009,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "ec770cfeb058a0b4",
-  "ts": "2026-12-14T07:50:00+08:00",
-  "title": "以场景应用牵引产品升级 传感器产业加快拥抱AI",
-  "title_zh": "以场景应用牵引产品升级 传感器产业加快拥抱AI",
-  "body": "【以场景应用牵引产品升级 传感器产业加快拥抱AI】12月12日，2026传感器大会在河南郑州举行。自2018年首次举办以来，传感器大会如今已成为国内领先、具有国际影响力的行业高端交流平台。大会开幕式上，赛迪顾问股份有限公司副总裁李珂发布《2026中国传感器高质量发展报告》。报告预计，我国传感器市场规模已超5000亿元；到2030年，国内传感器市场规模有望达到1万亿元左右。",
-  "summary": "2026传感器大会发布报告，预测中国传感器市场规模将超5000亿元，2030年有望达1万亿元。",
-  "url": "https://finance.eastmoney.com/a/202612143954401639.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "传感器相关企业股价可能受市场预期影响。",
-  "cluster_id": "f06c9c4ac1b0",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4653702747605894806,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "dbe4700096f504c2",
-  "ts": "2026-12-14T07:49:58+08:00",
-  "title": "中信建投指出，OpenAI与Anthropic预训练损失下降提速，叠加强化学习投入扩大及模型辅助研发能力提升，前沿模型迭",
-  "title_zh": "中信建投：OpenAI与Anthropic预训练损失下降提速",
-  "body": "代仍具较大空间。MiniMax M4专业任务表现接近初代GPT-6 Astra，单次测试费用低约89%，国产模型在OpenRouter平台的编程支出份额持续提升。DeepSeek、MiniMax及Kimi加速适配国产芯片，推动国产算力向大规模推理及训练环节拓展。网安方面，Kimi K3.1 Pro部分安全评测表现接近Claude Mythos 5，微软11月潜在漏洞报告量同比增长超16倍，叠加国内智能体产品认证启动，自动化安全运营及AI自身防护需求有望加速释放。",
-  "summary": "OpenAI与Anthropic预训练损失下降，强化学习投入扩大，国产模型表现提升。",
-  "url": "https://wallstreetcn.com/livenews/3214515",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 43.6,
-  "level": "L0",
-  "impact": "AI技术进步可能影响相关产业链公司表现。",
-  "cluster_id": "dfbc1cbfb7f8",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 15093888022983278175,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
  }
 ]
