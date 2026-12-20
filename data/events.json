@@ -73,6 +73,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "a33450d22ac91e96",
+  "ts": "2026-12-20T23:16:10+08:00",
+  "title": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+  "title_zh": "特朗普伊朗困境：‘无战无和’策略有效吗？",
+  "body": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be politically costly at home.",
+  "summary": "分析师纳斯尔认为，特朗普无法与伊朗签署协议，因为这在国内政治上代价高昂。",
+  "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e40bca6a4908",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 7179849510087078984,
+  "reason": "tier=55 ent=2['iran', 'trump'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c100337caf0f5acf",
   "ts": "2026-12-20T23:12:59+08:00",
   "title": "候任白宫新闻秘书沃尔茨：将追究媒体责任，若存在偏见将予以指出",
@@ -502413,30 +502438,5 @@
   "sh": 5229176776835413668,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "de366df26dfc2011",
-  "ts": "2026-12-14T15:53:05+08:00",
-  "title": "日本财务大臣片山皋月：年度债券发行规模预计将控制在能够确保市场信心的水平",
-  "title_zh": "",
-  "body": "日本财务大臣片山皋月：年度债券发行规模预计将控制在能够确保市场信心的水平。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7715c2b776c9",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15107357362959381837,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  }
 ]
