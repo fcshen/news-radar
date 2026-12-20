@@ -1,5 +1,30 @@
 [
  {
+  "id": "6c653c9e7914d8f1",
+  "ts": "2026-12-20T13:00:07+08:00",
+  "title": "What a rare parade invite reveals about India-Sri Lanka ties",
+  "title_zh": "斯里兰卡总统将出席印度共和国日阅兵",
+  "body": "Sri Lanka’s president is set to appear as guest of honour at India’s Republic Day parade next month, a rare invitation that analysts say reflects Colombo’s growing tilt towards New Delhi and away from Beijing. Anura Kumara Dissanayake is expected to attend the celebrations on January 26 that mark the day India’s constitution took effect in 1950. Delhi has not formally announced the visit, but Sri Lanka’s Foreign Minister Vijitha Herath confirmed to Indian media that Dissanayake had accepted...",
+  "summary": "斯里兰卡总统将作为嘉宾出席印度共和国日阅兵，反映科伦坡向新德里倾斜。",
+  "url": "https://www.scmp.com/week-asia/politics/article/3378687/what-rare-parade-invite-reveals-about-india-sri-lanka-ties",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 61.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "9d5848d6d0cd",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4945255571693079357,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f094806ce9fed20a",
   "ts": "2026-12-20T12:58:36+08:00",
   "title": "国家药监局召开医疗器械领域监管科学创新研究基地暨监管科学研究推进工作专题会议",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响医疗器械行业监管政策及创新，需关注行业政策动态。",
   "cluster_id": "64912135c675",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 601184428283869028,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502340,30 +502366,5 @@
   "sh": 187713328105007112,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "bdbb0d0e3df2ca43",
-  "ts": "2026-12-14T12:53:36+08:00",
-  "title": "印度尼西亚财政部副部长：提高补贴燃料价格的选项始终存在，但将取决于通胀等数据",
-  "title_zh": "",
-  "body": "印度尼西亚财政部副部长：提高补贴燃料价格的选项始终存在，但将取决于通胀等数据。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4713676.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "b4d1fa785410",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12556048842417386183,
-  "reason": "tier=55 ent=2['财政部', '印度'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
