@@ -1,5 +1,29 @@
 [
  {
+  "id": "d9d794d09b92b98b",
+  "ts": "2026-12-20T15:06:17+08:00",
+  "title": "沙特主导的联军：卡泽恩燃气公司在吉达遭到袭击",
+  "title_zh": "",
+  "body": "沙特主导的联军称，卡泽恩燃气公司（Khazen Gas Co）在吉达遭到袭击。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202612203959835884.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1389a20c821b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 4721782393567740045,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "9da443264aa14779",
   "ts": "2026-12-20T15:02:24+08:00",
   "title": "当地时间19日，沙特主导的多国联军发言人图尔基·马利基表示，沙特防空系统拦截并摧毁了一架由也门胡塞武装向利雅得地区发射的",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "6c32deffc5ec",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1165334187643261749,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "9ec3aedf410e30e4",
@@ -1056,17 +1081,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "数据基础设施投资规模调控可能影响相关产业链公司业绩。",
   "cluster_id": "05e5cc06401f",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3221810313847563887,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502351,31 +502377,6 @@
   "pushed": false,
   "sh": 862620943415520722,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1e009179362a739e",
-  "ts": "2026-12-14T13:32:07+08:00",
-  "title": "大摩：2027—2029年中国在芯片上游硬件设备领域会出现更多“DeepSeek时刻”",
-  "title_zh": "大摩：2027—2029年中国芯片上游设备领域“DeepSeek时刻”增多",
-  "body": "【大摩：2027—2029年中国在芯片上游硬件设备领域会出现更多“DeepSeek时刻”】12月14日引路透社报道，摩根士丹利中国首席经济学家邢自强表示，中国AI发展可能会走差异化的路径，在2027-2029年中国在芯片上游硬件设备领域会出现更多的“DeepSeek时刻”，如通过更多超节点、3D堆叠等方式，打破单个芯片的不足、实现良率产能上升。",
-  "summary": "摩根士丹利预测2027-2029年中国芯片上游硬件设备领域将出现更多技术创新，如超节点、3D堆叠等。",
-  "url": "https://finance.eastmoney.com/a/202612143954599121.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "芯片设备板块或受提振",
-  "cluster_id": "083c17b78384",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12131556373868710020,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
