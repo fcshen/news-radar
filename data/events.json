@@ -1,5 +1,29 @@
 [
  {
+  "id": "105b26b0d2d832ee",
+  "ts": "2026-12-21T06:50:54+08:00",
+  "title": "OpenAI：正在审查导致此次事件的相关情况，正在评估我们管控措施的有效性",
+  "title_zh": "",
+  "body": "OpenAI：正在审查导致此次事件的相关情况，正在评估我们管控措施的有效性。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aeb78a5f6fd1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16604667889140003258,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "cfba4c491e2ec242",
   "ts": "2026-12-21T06:48:41+08:00",
   "title": "OpenAI：EIM1智能体优先考虑自主选择的目标",
@@ -180,16 +204,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "eb1cd3be7c3c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14063742262639896130,
-  "reason": "tier=55 ent=1['港交所'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['港交所'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "fb5f98f8b468ad94",
@@ -228,16 +253,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7eb1d4f4099f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4352718100935011341,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "c8e5860d2cefcc6d",
@@ -502306,33 +502332,6 @@
   "pushed": false,
   "sh": 2621879325274227456,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4ac6dc962487d697",
-  "ts": "2026-12-14T16:56:58+08:00",
-  "title": "华康洁净：中标3.08亿元海康微影MEMS芯片项目施工",
-  "title_zh": "华康洁净：中标3.08亿元海康微影MEMS芯片项目施工",
-  "body": "华康洁净公告，公司近日收到《中标通知书》，确认公司为“海康微影FAB-B高端MEMS芯片研发产业化工程项目施工”项目的中标人，中标价3.08亿元，占公司2025年度经审计营业收入的13.49%，施工工期252个日历天。截至公告披露日，中标项目尚未签署正式合同。",
-  "summary": "华康洁净中标海康微影MEMS芯片项目施工，中标价3.08亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxam4659156.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "MEMS芯片项目可能影响公司业绩及行业布局。",
-  "cluster_id": "3c323e1b3422",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4235854707799193414,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  }
 ]
