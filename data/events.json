@@ -126,6 +126,32 @@
   "engine": "primary"
  },
  {
+  "id": "93d0d49d069b3b88",
+  "ts": "2026-12-20T23:29:28+08:00",
+  "title": "Cuba warns against US invasion: Will Trump topple its communist government?",
+  "title_zh": "古巴警告美国不要入侵：特朗普会推翻其共产主义政府吗？",
+  "body": "Cuban President Diaz-Canel says invaders will face ‘hell on earth’ as reports of potential US military action circulate.",
+  "summary": "随着有关美国可能采取军事行动的报道传开，古巴总统迪亚斯-卡内尔表示，入侵者将面临“人间地狱”。",
+  "url": "https://www.aljazeera.com/news/2026/12/20/cuba-warns-against-us-invasion-will-trump-topple-its-communist-government?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 87.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "9bb8c0ac7848",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 4188778650851694607,
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "template",
+  "tries": 1
+ },
+ {
   "id": "315047b210fd729e",
   "ts": "2026-12-20T23:27:28+08:00",
   "title": "美国参议员斯科特：不确定商务部长卢特尼克在英伟达一事上是否说了实话",
@@ -806,17 +832,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "地缘政治紧张，可能影响能源及军工板块。",
   "cluster_id": "be24536afc94",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2077866497717209093,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502413,31 +502440,6 @@
   "pushed": false,
   "sh": 3051088448052790385,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
- },
- {
-  "id": "402ad014e556f4f6",
-  "ts": "2026-12-14T15:55:48+08:00",
-  "title": "星源材质：公司现持有南通鼎源精密科技有限公司45%的股权",
-  "title_zh": "",
-  "body": "12月14日，公司回答表示，公司现持有南通鼎源精密科技有限公司45%的股权。因公司与鼎源精密各股东均签署了《一致行动人协议》，所以鼎源精密仍纳入公司合并报表范围。公司致力于聚焦主业，在持续巩固锂电池隔膜行业领先优势的同时积极培育第二增长曲线。相关经营数据请以公司在指定信息披露媒体披露的公告为准。",
-  "summary": "12月14日，公司回答表示，公司现持有南通鼎源精密科技有限公司45%的股权。因公司与鼎源精密各股东均签署了《一致行动人协议》，所以鼎源精密仍纳入公司合并报表范围。公司致力于聚焦主业…",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxam4603442.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7d2897e6e3a6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7296810041470942407,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=1",
   "engine": "template"
  }
 ]
