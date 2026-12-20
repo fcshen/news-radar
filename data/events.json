@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响能源、农业相关板块表现。",
   "cluster_id": "ccd83cc897d0",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9962550577041245018,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -62,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响相关行业标准和产品质量要求。",
   "cluster_id": "369cb00cd696",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18239082341004823712,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -387,18 +389,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "港股相关ETF和个股可能因消费复苏预期而表现较好。",
   "cluster_id": "5740d93a4a11",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4926956791623114400,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=6 burst=3",
   "engine": "primary"
  },
  {
