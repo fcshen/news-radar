@@ -1,5 +1,55 @@
 [
  {
+  "id": "3615b62326d14d36",
+  "ts": "2026-12-20T16:46:48+08:00",
+  "title": "美国参议院否决推动国防政策法案的最后努力",
+  "title_zh": "美国参议院否决国防政策法案",
+  "body": "当地时间周日早间，美国参议院投票否决了推进年度国防政策法案的动议，这是该法案因伊朗冲突分歧受阻后遭遇的最新挫折。参议员们以56票对42票反对推进该法案；该法案需要60票才能通过程序性障碍。民主党人反对这项庞大的法案，原因在于其1.15万亿美元的总规模，以及法案未包含限制美国在伊朗发动进攻性行动的条款。",
+  "summary": "美国参议院否决推进1.15万亿美元国防政策法案，因未包含限制伊朗行动条款。",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeumsm9699096.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "美伊紧张关系或影响全球市场情绪。",
+  "cluster_id": "169339ada351",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6251718278380507635,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b2c752e895f41cbe",
+  "ts": "2026-12-20T16:46:36+08:00",
+  "title": "印度外交部：巴基斯坦高级专员公署高级外交官被印度外交部召见",
+  "title_zh": "",
+  "body": "印度外交部：巴基斯坦高级专员公署高级外交官被印度外交部召见。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeumtw3581062.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cd6628ae452a",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16946261944822447897,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "288f553e1b879708",
   "ts": "2026-12-20T16:45:25+08:00",
   "title": "中信建投： 市场只完成了第一波修复，还没有形成主线",
@@ -62,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "食品安全事件可能影响相关产业链企业股价。",
   "cluster_id": "98152560bbf8",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11241439085830160824,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -121,6 +172,31 @@
   "pushed": false,
   "sh": 16223054665036108744,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "678d0af39e0a2124",
+  "ts": "2026-12-20T16:41:53+08:00",
+  "title": "（经济观察）上海高端商圈悄然生变 中国品牌崭露头角",
+  "title_zh": "（经济观察）上海高端商圈悄然生变 中国品牌崭露头角",
+  "body": "中新社上海12月20日电 (记者 李姝徵)在素有“东方香榭丽舍大道”之称的上海淮海中路上，一处颇为显眼的临街铺面换了主人。曾经悬挂法国珠宝品牌卡地亚招牌的上海K11一楼转角处，如今迎来香港珠宝品牌周大福在中国内地的首间全球旗舰店。",
+  "summary": "上海淮海中路K11一楼转角周大福旗舰店开业，取代原卡地亚店铺。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751998.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "高端珠宝品牌更迭，或影响相关股票表现。",
+  "cluster_id": "d0d62dfa73d9",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 10032012891229500999,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -210,17 +286,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b30b6500dbf1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6908525780437304499,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "7c37738db693329d",
@@ -502332,82 +502409,6 @@
   "pushed": false,
   "sh": 451710691747960512,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4787480314767bfd",
-  "ts": "2026-12-14T14:10:26+08:00",
-  "title": "云南农村商业银行股份公司登记成立，注册资本412亿元",
-  "title_zh": "云南农村商业银行股份公司登记成立，注册资本412亿元",
-  "body": "企查查APP显示，近日，云南农村商业银行股份有限公司成立，注册资本约412亿元，经营范围包含：银行业务。企查查股权穿透显示，该公司由云南省农村信用社联合社直属机关工会委员会、云南省财政厅等共同持股。",
-  "summary": "云南农村商业银行股份有限公司成立，注册资本约412亿元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d442d000d685",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7487862404855449160,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fafdc21486b99c38",
-  "ts": "2026-12-14T14:09:52+08:00",
-  "title": "暖天气持续，日本现货电价保持平稳",
-  "title_zh": "暖天气持续，日本现货电价保持平稳",
-  "body": "受偏暖天气抑制用电需求影响，日本全国日前现货电价维持稳定。日本电力交易所数据显示，周一现货电价为每千瓦时25.37日元（折合0.16美元），较一周前基本持平。电力消费第一大区东京的电价环比下跌3.6%，报每千瓦时28.15日元。欧洲中期天气预报中心数据显示，本周末前，东京、关西、中部等主要用电区域气温将高于历史均值。日本气象厅12月10日发布的月度预报称，自12月初以来，各大用电区域气温持续高于正常水平，该趋势预计还将维持一个月。",
-  "summary": "日本全国现货电价稳定，东京电价环比下跌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasum3000688.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "可能影响日本电力相关ETF表现。",
-  "cluster_id": "c87f921ecd63",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7456102947817199943,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "187a3dc820af19d1",
-  "ts": "2026-12-14T14:09:36+08:00",
-  "title": "力拓拟以17亿美元估值出售硼酸盐业务60%股权",
-  "title_zh": "力拓拟以17亿美元出售硼酸盐业务60%股权",
-  "body": "【力拓拟以17亿美元估值出售硼酸盐业务60%股权】12月14日，力拓宣布，已与Freedom Borates US LLC签署一份不具约束力的出售意向协议，拟出售旗下硼酸盐业务60%股权，交易指示性企业价值为17亿美元。双方计划于2027年第一季度敲定并签署正式协议，交易预计于第三季度完成，尚需满足常规监管审批及其他交割条件。",
-  "summary": "力拓与Freedom Borates US LLC签署不具约束力出售意向，拟出售硼酸盐业务60%股权，估值17亿美元。",
-  "url": "https://finance.eastmoney.com/a/202612143954620345.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响相关原材料行业公司股价及期货价格。",
-  "cluster_id": "05eb47458e29",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7479184283440084735,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
