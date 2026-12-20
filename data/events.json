@@ -25,6 +25,31 @@
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
+  "id": "bb3a10bb76f99dd7",
+  "ts": "2026-12-21T05:16:55+08:00",
+  "title": "What will the end of the UN mission in Lebanon mean?",
+  "title_zh": "联合国驻黎巴嫩维和部队将分阶段撤出",
+  "body": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
+  "summary": "联合国维和部队将分阶段撤离黎巴嫩，叙利亚维和任务延长。",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eb2c5d911a70",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1109061341522259421,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9c52866a47236b6d",
   "ts": "2026-12-21T05:15:18+08:00",
   "title": "沙特领导的联军表示，已拦截并摧毁胡塞武装向利雅得地区发射的一架无人机",
@@ -137,16 +162,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "中东地缘政治紧张可能影响能源市场。",
   "cluster_id": "ad43ad6b8d3f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16436382355841583196,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -310,17 +336,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5fab7132f679",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14101501762632849825,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "e1aa57522868bbcb",
@@ -502320,32 +502347,5 @@
   "pushed": false,
   "sh": 13669109512301764339,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "c6f69f5fd59fef09",
-  "ts": "2026-12-14T16:42:41+08:00",
-  "title": "港交所拟于2027年3月推出港元/离岸人民币期货",
-  "title_zh": "",
-  "body": "港交所拟于2027年3月推出港元/离岸人民币期货。",
-  "summary": "",
-  "url": "https://finance.eastmoney.com/a/202612143954723732.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7ee3ad5822be",
-  "sources": [
-   "东方财富7×24",
-   "华尔街见闻",
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14862253247602148957,
-  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=6 burst=1"
  }
 ]
