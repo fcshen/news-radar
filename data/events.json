@@ -1,5 +1,54 @@
 [
  {
+  "id": "cd733fa2386b86e9",
+  "ts": "2026-12-20T19:07:28+08:00",
+  "title": "市场消息：塞尔维亚一家被毁的工厂是俄罗斯的潜在目标之一",
+  "title_zh": "",
+  "body": "市场消息：塞尔维亚一家被毁的工厂是俄罗斯的潜在目标之一。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeurzu3532120.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe1fca47e82b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2784613858167618128,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "a815fbf444e4a4c2",
+  "ts": "2026-12-20T19:04:56+08:00",
+  "title": "报道：OpenAI面临更严苛的融资条件，贷款期限由5年缩短至3年",
+  "title_zh": "报道：OpenAI面临更严苛的融资条件，贷款期限由5年缩短至3年",
+  "body": "据知情人士透露，由于OpenAI亏损和资本支出不断扩大，债权人正收紧对其芯片抵押融资的要求，部分贷款期限由通常的5年缩短至3年，私募资本机构还要求其在租赁期结束前全额偿还债务。OpenAI计划到2030年在芯片、算力及基础设施领域投入6000亿美元，截至今年9月底持有约1300亿美元现金及现金等价物，预计今年亏损约450亿美元。此外，OpenAI仍在努力完成最新一轮200亿美元股权融资，此前因投资者认购意愿不足，已将融资目标从300亿美元下调。",
+  "summary": "OpenAI融资条件收紧，贷款期限缩短，计划2030年投入6000亿美元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeurzp8138752.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "可能影响相关科技股及芯片行业表现。",
+  "cluster_id": "2517a7ae332b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7492859977569546269,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "f9812d963f62ce98",
   "ts": "2026-12-20T19:03:07+08:00",
   "title": "市场消息：随着外界对OpenAI未来前景的疑虑加剧，贷款方向其提出了更严苛的要求",
@@ -36,17 +85,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能推动相关科技板块投资关注。",
   "cluster_id": "9fd618a213e4",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 427771828410581745,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -149,6 +199,30 @@
   "sh": 17399307608820600337,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "31d06d1c331d4e82",
+  "ts": "2026-12-20T18:50:12+08:00",
+  "title": "（年终特稿）5次出访、接待50多国领导人：2026年中国元首外交的往来与定格",
+  "title_zh": "",
+  "body": "中新社北京12月20日电 题：5次出访、接待50多国领导人：2026年中国元首外交的往来与定格",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-20/10752038.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c53ba1c10149",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 15082119021286205582,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  },
  {
   "id": "5790b820d02f32b6",
@@ -4294,16 +4368,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响华为智能汽车产业链相关股票表现。",
   "cluster_id": "639c38d4973a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16874327910746158144,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502358,81 +502433,6 @@
   "pushed": false,
   "sh": 949743299176160512,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b9bf76642a4c084c",
-  "ts": "2026-12-14T14:47:32+08:00",
-  "title": "Strategy连续第七周囤币 资金重心偏向优先股回购",
-  "title_zh": "Strategy连续第七周囤币 资金重心偏向优先股回购",
-  "body": "迈克尔·塞勒当地时间周日在X平台一如往常发帖暗示，Strategy公司将连续第七周购入比特币。但这家全球最大的比特币企业持仓方已经连续十周，在回购优先股上的投入远远高于买比特币的资金。 Strategy联合创始人、执行董事长塞勒在X上发文：“点位不动，不必恐慌”，配图用橙色圆点标记公司比特币买入记录。塞勒通常会在Strategy披露购币前一天发布这张图，但配图并不一定代表后续一定会官宣买入。 塞勒最广为人知的标签就是持续囤比特币，不过近期公司资金主要流向回购。据梳理该公司提交给美国证券交易委员会的周度文件：10月1日至12月6日，Strategy斥资20.2亿美元回购约2050万股STRC浮动利率永续优先股；同期用于买入比特币的资金仅3.783亿美元。",
-  "summary": "Strategy连续第七周购入比特币，同时大幅增加优先股回购。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1703827.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "可能影响加密货币市场情绪。",
-  "cluster_id": "527f24637eea",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10670059752790469378,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "32014f95f353b531",
-  "ts": "2026-12-14T14:47:26+08:00",
-  "title": "靛蓝航空表示，将研究相关措施，以降低未来发生类似中断的风险",
-  "title_zh": "",
-  "body": "靛蓝航空表示，将研究相关措施，以降低未来发生类似中断的风险。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4659582.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "450bef50f0e0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 958666605039920519,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "f0b381bf4cefda0d",
-  "ts": "2026-12-14T14:47:09+08:00",
-  "title": "欧盟的欧盟外交与安全政策高级代表卡拉斯表示，她预计各国部长将对第22轮对俄制裁方案给予政治认可",
-  "title_zh": "欧盟外交与安全政策高级代表卡拉斯：预计第22轮对俄制裁方案获政治认可",
-  "body": "欧盟的欧盟外交与安全政策高级代表卡拉斯表示，她预计各国部长将对第22轮对俄制裁方案给予政治认可。",
-  "summary": "卡拉斯预计各国部长将对第22轮对俄制裁方案给予政治认可。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasum3024385.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响地缘政治风险，需关注相关板块波动。",
-  "cluster_id": "8993d0d84844",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7976529807689030425,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  }
 ]
