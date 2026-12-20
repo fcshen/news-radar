@@ -1,5 +1,79 @@
 [
  {
+  "id": "315047b210fd729e",
+  "ts": "2026-12-20T23:27:28+08:00",
+  "title": "美国参议员斯科特：不确定商务部长卢特尼克在英伟达一事上是否说了实话",
+  "title_zh": "",
+  "body": "美国参议员斯科特：不确定商务部长卢特尼克在英伟达一事上是否说了实话。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevars1534589.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3edc68882aba",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12500325180514726032,
+  "reason": "tier=55 ent=2['英伟达', '商务部'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "176af5f56159da7b",
+  "ts": "2026-12-20T23:26:53+08:00",
+  "title": "大手笔分红 即将到账！",
+  "title_zh": "大手笔分红 即将到账！",
+  "body": "【大手笔分红 即将到账！】本周（12月21日至25日），20多家A股公司将迎来现金分红实施窗口。其中，艾罗能源2026年前三季度利润分配方案为每10股派发现金红利31.25元（含税），合计派发现金红利5亿元（含税），股权登记日为12月23日，除权（息）日和现金红利发放日为12月24日。",
+  "summary": "20多家A股公司本周实施现金分红，艾罗能源每10股派发现金红利31.25元。",
+  "url": "https://finance.eastmoney.com/a/202612203959909648.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能引发相关股票短期波动。",
+  "cluster_id": "1dccc58ce63f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9229385036472890344,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6f1b6340f8b704ba",
+  "ts": "2026-12-20T23:25:54+08:00",
+  "title": "马斯克：就Grok而言，“用你的数据做训练”其实只是指，当Bot出错时，能够找出需要修复的地方",
+  "title_zh": "马斯克：Grok“用数据训练”指修复错误",
+  "body": "这就像特斯拉的FSD，我们不需要再多上百万个AI/超级智能全都做对的简单例子。要改进Grok Bot，我们需要的是它做错或未能完成任务的案例，这样我们才能修复这个缺陷。",
+  "summary": "马斯克表示，Grok的“用数据做训练”是指通过错误案例修复缺陷。",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkevars1534082.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "人工智能领域动态可能影响相关科技股表现。",
+  "cluster_id": "dc83f60cd6ab",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14211749603251468919,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "815246b79d8d745e",
   "ts": "2026-12-20T23:17:34+08:00",
   "title": "美国参议员科顿：参议院已通过《芯片安全法案》",
@@ -606,16 +680,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "地缘政治紧张，可能影响能源及军工板块。",
   "cluster_id": "be24536afc94",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2077866497717209093,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502362,81 +502437,5 @@
   "sh": 9181531674541251292,
   "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "template"
- },
- {
-  "id": "feeefcfd15c71b07",
-  "ts": "2026-12-14T15:54:53+08:00",
-  "title": "Factbox-India’s trade push: major deals sealed under Modi",
-  "title_zh": "印度贸易推动：莫迪政府签署重大交易",
-  "body": "",
-  "summary": "印度莫迪政府签署多项重大贸易协议。",
-  "url": "https://www.investing.com/news/economy-news/factboxindias-trade-push-major-deals-sealed-under-modi-5084544",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "可能影响相关出口企业及中印贸易关系。",
-  "cluster_id": "037a4a7a22d2",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 117588166568771589,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "bd21e0624e675de4",
-  "ts": "2026-12-14T15:54:36+08:00",
-  "title": "公司量子测控产品在百比特级以上规模化组网中的工程验证进展如何？电科思仪回应",
-  "title_zh": "",
-  "body": "12月14日，公司回答表示，公司是一家专业从事电子测量仪器研发、制造和销售的高科技企业，目前百比特规模的量子测控产品仍在用户验证阶段，相比海外高端测控产品，在相噪、集成度、价格等方面具有相对优势。新兴赛道相关业务领域市场竞争激烈，未来发展受技术迭代、市场环境变化、客户订单获取、行业政策等多重因素影响，公司能否持续获取订单、实现技术突破及大规模商业化落地，均存在较大不确定性。敬请投资者注意投资风险，理性投资。",
-  "summary": "12月14日，公司回答表示，公司是一家专业从事电子测量仪器研发、制造和销售的高科技企业，目前百比特规模的量子测控产品仍在用户验证阶段，相比海外高端测控产品，在相噪、集成度、价格等方…",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxam4601999.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a011228132fb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9336422307011188495,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
- },
- {
-  "id": "2c21b9f780b14e53",
-  "ts": "2026-12-14T15:53:22+08:00",
-  "title": "宝丽迪：COFs业务整体尚未形成工业化批量销售",
-  "title_zh": "宝丽迪：COFs业务整体尚未形成工业化批量销售",
-  "body": "宝丽迪12月14日在互动平台表示，公司COFs产品会结合下游需求与验证反馈，评估其商业化推进的可行性。公司COFs业务整体尚未形成工业化批量销售。新产品从验证到规模化商用存在较大不确定性。",
-  "summary": "宝丽迪COFs业务未形成工业化批量销售，新产品商业化推进存在不确定性。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "COFs业务进展影响公司业绩预期",
-  "cluster_id": "727f0b505a2b",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5229176776835413668,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
