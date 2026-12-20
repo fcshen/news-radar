@@ -1,5 +1,55 @@
 [
  {
+  "id": "383dfde8029bbec3",
+  "ts": "2026-12-20T11:15:53+08:00",
+  "title": "印尼塞梅鲁火山喷发 火山灰柱高达1200米",
+  "title_zh": "印尼塞梅鲁火山喷发 火山灰柱高达1200米",
+  "body": "金十数据12月20日讯，据印尼塞梅鲁火山观测站消息，当地时间12月20日7时57分，印尼东爪哇省塞梅鲁火山发生喷发，火山灰柱高达1200米，喷发时间约131秒。火山监测部门提醒公众，不要在塞梅鲁火山口半径5公里范围内开展任何活动。",
+  "summary": "印尼东爪哇省塞梅鲁火山喷发，火山灰柱达1200米。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "火山喷发可能影响航空业，进而影响相关股票和期货。",
+  "cluster_id": "6c799b2007c8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9560351644112827220,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f5391588dfc26388",
+  "ts": "2026-12-20T11:14:20+08:00",
+  "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+  "title_zh": "巴西最高法院减刑：博尔索纳罗支持者",
+  "body": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+  "summary": "巴西最高法院法官降低与2023年1月巴西利亚冲击事件相关的100起案件的刑罚。",
+  "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "648b14a58b83",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9423397188451631283,
+  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "ab64d6e6b0cec63d",
   "ts": "2026-12-20T11:13:56+08:00",
   "title": "韩文秀：关注就业结构性矛盾 加强对人工智能就业影响监测应对",
@@ -12,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "就业政策调整可能影响相关行业就业需求。",
   "cluster_id": "8c33c58296ec",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2768977931677255188,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -386,17 +437,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "蔚来换电业务扩张可能影响相关产业链公司。",
   "cluster_id": "78af558c6f9d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8134184977976841229,
-  "reason": "tier=55 ent=2['宁德时代', '蔚来'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['宁德时代', '蔚来'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502294,55 +502346,5 @@
   "pushed": false,
   "sh": 9076360063350502323,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "6e6b416da573486a",
-  "ts": "2026-12-14T12:17:42+08:00",
-  "title": "Asia FX muted as dollar holds near 21-mth high ahead of c.bank-packed week",
-  "title_zh": "亚洲外汇市场平静 美元持稳于21个月高点",
-  "body": "",
-  "summary": "美元接近21个月高点，亚洲外汇市场波动有限。",
-  "url": "https://www.investing.com/news/forex-news/asia-fx-muted-as-dollar-holds-near-21mth-high-ahead-of-cbankpacked-week-5084273",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "美元走强可能影响人民币汇率，进而影响A股和期货市场。",
-  "cluster_id": "b6948fc9a1d6",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10230139190097552692,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d21a1e815c804d39",
-  "ts": "2026-12-14T12:17:30+08:00",
-  "title": "领益智造成立智算科技公司，注册资本3000万元",
-  "title_zh": "",
-  "body": "企查查APP显示，近日，上海领益智算科技有限公司成立，法定代表人为熊鑫，注册资本为3000万元，经营范围包含：软件开发；信息系统集成服务；数据处理和存储支持服务；人工智能硬件销售；计算机软硬件及辅助设备零售等。企查查股权穿透显示，该公司由领益智造间接全资持股。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1730613.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "285e9702155e",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2594251216513942531,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
