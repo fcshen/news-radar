@@ -1,5 +1,30 @@
 [
  {
+  "id": "6d8279e03294c011",
+  "ts": "2026-12-20T13:57:19+08:00",
+  "title": "Malaysia calms cyberattack fears, says no bank savings stolen",
+  "title_zh": "马来西亚澄清网络攻击担忧，称银行存款未被窃取",
+  "body": "Malaysians’ bank accounts are safe and no cyber intrusion has led to savings being stolen, according to Communications Minister Fahmi Fadzil amid social media talk of attacks on banks. Fahmi said the National Cyber Security Agency (Nacsa) provided him with almost daily briefings on cyberattacks, with none so far resulting in savings being stolen from banks. “We also have a system where our savings in the bank are guaranteed. So, God willing, our money in the bank is safe,” he told reporters...",
+  "summary": "马来西亚通讯部长表示，国家网络安全局报告称，至今未发生银行存款被盗事件。",
+  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378742/malaysia-calms-cyberattack-fears-says-no-bank-savings-stolen",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.6,
+  "level": "L0",
+  "impact": "可能缓解市场对金融系统安全的担忧。",
+  "cluster_id": "a212f9ed6144",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 6677635606648794188,
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "67ae1388d6d58460",
   "ts": "2026-12-20T13:55:05+08:00",
   "title": "印度一家具仓库发生火灾 已致9人死亡",
@@ -160,18 +185,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "可能提升相关地区物流效率，影响相关运输类公司业绩。",
   "cluster_id": "72fb00de4322",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 516232613131258154,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502358,30 +502384,5 @@
   "reason": "tier=100 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "ada87cf65b4f63f8",
-  "ts": "2026-12-14T13:00:00+08:00",
-  "title": "Forged Steel Fittings From India and South Korea; Determinations",
-  "title_zh": "印度和韩国伪造钢制配件；制裁决定",
-  "body": "",
-  "summary": "美国OFAC对印度和韩国的伪造钢制配件实施制裁。",
-  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25398/forged-steel-fittings-from-india-and-south-korea-determinations",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 58.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "e34e7daf8aec",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 18157290753123790924,
-  "reason": "tier=100 ent=1['india'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
