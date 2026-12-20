@@ -113,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4a62bb4ce1e0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 264751330964330317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c95756890f711866",
@@ -322,6 +323,31 @@
   "pushed": false,
   "sh": 9585840276584404856,
   "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4e0620ee0193bddb",
+  "ts": "2026-12-20T10:47:23+08:00",
+  "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+  "title_zh": "美国拟向利比亚出售6亿美元军机，能否团结对手？",
+  "body": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+  "summary": "美国提议向利比亚出售6亿美元军机，面临政治分歧和外国利益竞争。",
+  "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3edb18f01b49",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3179936590963459076,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502313,29 +502339,5 @@
   "sh": 13939043146799544527,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e3e6ccb3e608bc79",
-  "ts": "2026-12-14T12:12:28+08:00",
-  "title": "GE航空航天密封件修复方案未通过测试，波音777X项目时间表蒙上阴影",
-  "title_zh": "",
-  "body": "波音公司表示，GE航空航天为解决GE9X发动机密封件耐久性问题而设计的修复方案未能通过验证测试，这给本已延期的777X项目带来了潜在打击。波音公司在一份声明中表示，正致力于更深入地了解测试结果及其影响。GE航空航天在另一份声明中称，目前正推进其一直在同步开发的另一种中间密封件解决方案。此次测试失败令波音旗舰机型面临的挑战雪上加霜。该机型计划于2027年投入运营，比原计划晚了约七年。作为波音777宽体客机升级版的全球最大买家，阿联酋航空上个月表示，预计明年年底最多只能收到几架该型飞机。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4681829.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f12f7045f8d2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1955375741652960288,
-  "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
