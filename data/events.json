@@ -1,5 +1,29 @@
 [
  {
+  "id": "9b8e25953cae26c1",
+  "ts": "2026-12-20T20:21:17+08:00",
+  "title": "克里米亚政府首脑戈察纽克表示，因事故，克里米亚电力供应临时受限",
+  "title_zh": "",
+  "body": "赫尔松州和扎波罗热州供电也出现中断。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwis3441448.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4223889b2999",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 804395570043691181,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "25b12c6d7d2db75b",
   "ts": "2026-12-20T20:20:02+08:00",
   "title": "本周两融余额增幅最大：鸣志电器两融余额：4.28亿元，余额增幅：67.94%，融资买入额：1.83亿元，融券卖出量：0.",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 11853156391823499639,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "f552549c7f89a5f1",
+  "ts": "2026-12-20T20:18:34+08:00",
+  "title": "Cyberattack disrupts Libyan state websites",
+  "title_zh": "利比亚政府网站遭网络攻击",
+  "body": "",
+  "summary": "利比亚政府网站遭遇网络攻击，部分服务中断。",
+  "url": "https://www.channelnewsasia.com/business/cyberattack-disrupts-libyan-state-websites-6727971",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "117c9f5f1df5",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 4342505981144287854,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -123,6 +172,31 @@
   "pushed": false,
   "sh": 17305298082265093176,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "86b1f3f17c6ab34f",
+  "ts": "2026-12-20T20:08:06+08:00",
+  "title": "How severe is Iran’s energy crisis as winter sets in?",
+  "title_zh": "伊朗能源危机：冬季来临，总统呼吁节约能源",
+  "body": "Iran s president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+  "summary": "伊朗部分地区周末出现零下温度，总统呼吁节约能源。",
+  "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "能源危机可能影响伊朗相关能源企业运营。",
+  "cluster_id": "d18f1fd4617c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10630150050641898665,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -492,18 +566,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "动力电池产业链相关企业或受益，高能量密度电池需求或受影响。",
   "cluster_id": "60c3a54d27b6",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1748041128223194311,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary"
  },
  {
@@ -502370,80 +502445,5 @@
   "pushed": false,
   "sh": 10048646693669384715,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "9e141d1f7908f0b7",
-  "ts": "2026-12-14T15:04:22+08:00",
-  "title": "习近平主席特使谌贻琴将出席泰国诗丽吉王太后葬礼",
-  "title_zh": "",
-  "body": "外交部发言人宣布：国家主席习近平特使、国务委员谌贻琴将于12月15日至17日赴泰国曼谷出席诗丽吉王太后葬礼。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4674981.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e4fd4070ad07",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 448363537644872591,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "325627ca288cad55",
-  "ts": "2026-12-14T15:04:04+08:00",
-  "title": "国元证券：予北方稀土“增持”评级，稀土业务盈利能力持续提升",
-  "title_zh": "国元证券：予北方稀土“增持”评级，稀土业务盈利能力持续提升",
-  "body": "国元证券日前研报指出，北方稀土稀土业务盈利能力持续提升，毛利率与现金流同步改善。2026年前三季度利润增长，毛利率与经营现金流改善。前三季度，公司销售回款增加，经营活动产生的现金流量净额为44.55亿元，同比增长63.46%。公司第四季度稀土精矿交易基准价为38,769元/吨（不含税、干量，REO=50%），较第三季度上涨0.53%。公司向包钢股份采购白云鄂博稀土精矿，并在总量控制指标范围内组织生产。2026年前三季度，公司主要稀土产品产量增长，稀土金属、磁性材料和抛光材料销量同比增加。截至三季度末，绿色冶炼升级改造项目一期已投产，二期主工艺厂房基本建成，正在安装设备。给予“增持”评级。",
-  "summary": "北方稀土前三季度利润增长，毛利率与现金流改善，给予“增持”评级。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh4023130.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "北方稀土股价可能受评级影响，稀土板块可能波动。",
-  "cluster_id": "09d31d3a5e48",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 450837359404155279,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3fa068212e5901a1",
-  "ts": "2026-12-14T15:04:01+08:00",
-  "title": "金十图示：2026年12月14日（周一）富时中国A50指数成分股今日收盘行情一览：银行、半导体及煤炭板块表现不佳，通信设",
-  "title_zh": "",
-  "body": "备、消费电子、工业金属板块多数收高。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4e1b4e3b44a4",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11684400416962795582,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
