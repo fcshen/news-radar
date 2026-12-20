@@ -1,5 +1,55 @@
 [
  {
+  "id": "4852650f8517d326",
+  "ts": "2026-12-20T13:41:36+08:00",
+  "title": "伊朗革命卫队：在霍尔木兹海峡，没有任何国旗可以作为违法的保护伞，任何军事护航都不会被视为非法通行的许可",
+  "title_zh": "伊朗革命卫队：霍尔木兹海峡无国旗可保护违法，军事护航不视为非法通行许可",
+  "body": "伊朗革命卫队：在霍尔木兹海峡，没有任何国旗可以作为违法的保护伞，任何军事护航都不会被视为非法通行的许可。",
+  "summary": "伊朗革命卫队声明，霍尔木兹海峡无国旗可保护违法，军事护航不视为非法通行许可。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "中东地缘政治紧张可能影响能源市场。",
+  "cluster_id": "c3f445be79e8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10113363561000396891,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "0fafe7e82bc0ec43",
+  "ts": "2026-12-20T13:41:02+08:00",
+  "title": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网",
+  "title_zh": "搭载全链条自主研发空地互联系统 中国大型客机C919实现空中上网",
+  "body": "通过搭载全链条自主研发的空地互联系统，中国东方航空12月19日执飞上海—澳门航线的国产大型客机C919首次实现并提供空中上网服务。这架C919搭载的空地互联系统是由中国东航、中国商飞、中国电科、中国卫通等多家企业共同研发，被誉为实现了“中国航司+中国飞机+中国网络+中国机载系统”的智慧民航数字化转型新范式。（中新网）",
+  "summary": "中国东方航空C919客机首次实现空中上网服务，搭载自主研发空地互联系统。",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeufkp9703904.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "航空设备供应商及互联网服务提供商可能受益",
+  "cluster_id": "52b5161b617a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10964747558016747585,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0336ee910b6c9fd0",
   "ts": "2026-12-20T13:35:57+08:00",
   "title": "伊朗革命卫队：鲁比奥声称霍尔木兹海峡的船舶通行状况已恢复至正常水平的80%，这一说法毫无根据",
@@ -63,17 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "短期市场震荡，关注成长和红利资产配置。",
   "cluster_id": "3698e46d02d0",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11677563293917038613,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502330,56 +502381,6 @@
   ],
   "pushed": false,
   "sh": 9491490458023567384,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3534b5017b1afce6",
-  "ts": "2026-12-14T13:00:00+08:00",
-  "title": "Sunshine Act Meeting Notice",
-  "title_zh": "美国联邦贸易委员会（FTC）阳光法案会议通知",
-  "body": "Please take notice that the Federal Trade Commission ( Commission ) has scheduled a meeting, which will be closed to the public, for the consideration of law enforcement matters.",
-  "summary": "美国联邦贸易委员会（FTC）将举行闭门会议，讨论执法事项。",
-  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25402/sunshine-act-meeting-notice",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e614a0648e5c",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 378456396969152929,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2d37670a59f15540",
-  "ts": "2026-12-14T13:00:00+08:00",
-  "title": "Notice of Suspension and Initiation of Debarment Proceeding",
-  "title_zh": "美国OFAC制裁：Krandon Wenger被暂停E-Rate项目支持及启动除名程序",
-  "body": "The Enforcement Bureau (the Bureau ) gives notice of the suspension of Krandon Wenger from the schools and libraries universal service support mechanism (or E-Rate Program ) and all universal service support mechanisms. Additionally, the Bureau gives notice that debarment proceedings are commencing against Mr. Wenger.",
-  "summary": "美国执法局暂停Krandon Wenger参与E-Rate项目及其他通用服务支持机制，并启动除名程序。",
-  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25399/notice-of-suspension-and-initiation-of-debarment-proceeding",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "058b04ec6821",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 14623352104138379313,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
