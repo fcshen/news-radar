@@ -1955,17 +1955,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 58.0,
+  "score": 60.0,
   "level": "L1",
   "impact": "芯片行业相关公司股价可能波动。",
   "cluster_id": "b4012c123e95",
   "sources": [
    "SCMP",
-   "CNBC Top"
+   "CNBC Top",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 1668855689627118973,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
