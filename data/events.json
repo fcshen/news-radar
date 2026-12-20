@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "85fe80bd7581",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13235407013377400507,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "07c7d0c99dd01b46",
@@ -61,16 +62,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "经济增长预期提升，可能提振市场信心。",
   "cluster_id": "55026792affd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17585688644483209921,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "06bc3c6bc06dc552",
+  "ts": "2026-12-20T10:27:40+08:00",
+  "title": "多件艺术品遭破坏，罗马一庄园预估损失超1100万欧元",
+  "title_zh": "多件艺术品遭破坏，罗马一庄园预估损失超1100万欧元",
+  "body": "中新网12月20日电 据意大利安莎社等外媒当地时间19日报道，意大利首都罗马的阿尔巴尼-托尔洛尼亚庄园发生艺术品遭人为破坏事件，多件雕塑及其他艺术品受损。",
+  "summary": "罗马阿尔巴尼-托尔洛尼亚庄园发生艺术品破坏事件，损失超1100万欧元。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751858.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "025b6763b6c8",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 4932796252872479193,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502292,29 +502319,5 @@
   "pushed": false,
   "sh": 6156373857352799876,
   "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f773f6f986bc1afe",
-  "ts": "2026-12-14T11:50:37+08:00",
-  "title": "甘肃会宁发生5.8级地震 震区江河水情平稳",
-  "title_zh": "",
-  "body": "12月14日5时13分，甘肃省白银市会宁县（北纬35.79度，东经105.38度）发生5.8级地震，震源深度10千米。经水利部初步排查，截至14日10时，震区江河水情平稳，水利工程运行基本正常。据预报，震区未来三天有小到中雪。水利部将持续密切关注震区水利工程震损排查和群众饮水安全保障工作，严防发生次生灾害。（央视新闻）",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261214/c682839421.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6992cdd3b764",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 8934668456446273607,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
