@@ -1,5 +1,30 @@
 [
  {
+  "id": "c95139a478deef85",
+  "ts": "2026-12-20T17:24:33+08:00",
+  "title": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+  "title_zh": "沙特联军称胡塞武装无人机袭击吉达天然气设施",
+  "body": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+  "summary": "胡塞武装警告后将目标转向沙特红海港口，Khazeen天然气公司遭袭击。",
+  "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "ca6a3976a526",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 903548605016213936,
+  "reason": "tier=55 ent=2['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=39 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "7c7099ac5288b831",
   "ts": "2026-12-20T17:22:44+08:00",
   "title": "力合科技12月18日接受机构调研时表示，黑灯实验室属于《生态环境监测“十五五”规划》鼓励发展方向，业务可拓展至水利水务、",
@@ -46,6 +71,31 @@
   ],
   "pushed": false,
   "sh": 17227622936719284321,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "8d3ba62f0ff4d107",
+  "ts": "2026-12-20T17:20:18+08:00",
+  "title": "Belgian students protest police brutality and tuition fees",
+  "title_zh": "比利时学生抗议警察暴力和学费",
+  "body": "Belgian students protest police brutality and tuition fees",
+  "summary": "比利时学生举行抗议，反对警察暴力和学费上涨。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1ac587b278af",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3556446368391027999,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
@@ -97,6 +147,31 @@
   "pushed": false,
   "sh": 16265566670975211144,
   "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "a5db7af26374cce5",
+  "ts": "2026-12-20T17:18:24+08:00",
+  "title": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
+  "title_zh": "瓦林卡与费德勒双打告别赛筹款",
+  "body": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
+  "summary": "瑞士网球双星瓦林卡和费德勒进行慈善双打比赛。",
+  "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b8bacd8b7a1c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 253753725639108660,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -335,16 +410,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "暂停期间可能影响部分投资者交易决策。",
   "cluster_id": "d8ca4e58c5e0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11071832022128451587,
-  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502341,80 +502417,5 @@
   "pushed": false,
   "sh": 11869490649614575231,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "49e773fd31255ee2",
-  "ts": "2026-12-14T14:23:40+08:00",
-  "title": "加强调度 保障甘肃会宁地震灾区油品供应",
-  "title_zh": "加强调度 保障甘肃会宁地震灾区油品供应",
-  "body": "今天（12月14日），甘肃省白银市会宁县发生5.8级地震。中国石油、中国石化第一时间启动应急响应，全力做好安全排查、油品保供和抢险救援。目前，中国石油距震中较近的会宁县城5座加油站设备运行正常、油品库存充足，保持正常供应；通往震中沿线各加油站已开辟绿色通道，优先保障救援车辆用油。中国石油同时紧急调度3辆流动加油车、150吨油品驰援灾区，为抢险救援一线提供流动供油保障。（央视新闻）",
-  "summary": "甘肃会宁发生地震，中石油、中石化启动应急响应，保障油品供应。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1685593.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响相关能源股股价波动",
-  "cluster_id": "3e299dc9491a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3466671711152154667,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "01caf7675f7a0715",
-  "ts": "2026-12-14T14:22:58+08:00",
-  "title": "Trump and Xi to meet in Florida on Tuesday as trade tensions persist",
-  "title_zh": "特朗普与习近平将于周二在佛罗里达州会面，贸易紧张持续",
-  "body": "",
-  "summary": "美国总统特朗普与中国国家主席习近平将在佛罗里达州会面，双方就贸易问题进行讨论。",
-  "url": "https://www.investing.com/news/economy-news/trump-and-xi-to-meet-in-florida-on-tuesday-as-trade-tensions-persist-5084383",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "中美贸易关系影响市场情绪",
-  "cluster_id": "d45db6c45d12",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1830109562765496821,
-  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cd814e86807775f8",
-  "ts": "2026-12-14T14:22:48+08:00",
-  "title": "法国预算预期向好，国债风险溢价有望收窄",
-  "title_zh": "法国预算预期向好，国债风险溢价有望收窄",
-  "body": "随着政府预算方案的不确定性逐步缓解，法国国债的风险溢价料将下行。法国总理塞巴斯蒂安·勒科尔尼大概率可以顶住更多不信任投票，于周一推动通过2027年预算。国民联盟（勒庞领导的极右翼政党）不再扬言推翻政府。这意味着即便后续还有投票环节，法国仍有望通过财政法案。投资者已经开始增持法国10年期国债，其相对欧洲同类国债的平均利差从一个月前约73个基点收窄至当前55个基点。尽管如此，法国OAT国债收益率目前为4.41%，明显高于葡萄牙、西班牙约3.55%–3.67%的收益率，标普给予这两国的主权信用评级和法国相近。对于美元投资者而言，10年期法国OAT国债收益率折算后约6%，相当于获得对冲汇率风险的补偿。因此，即便春季即将迎来总统大选，法国债券依然具备吸引力。",
-  "summary": "法国预算方案不确定性缓解，国债风险溢价下行，投资者增持法国10年期国债。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "法国国债收益率高于西班牙、葡萄牙，美元投资者寻求风险补偿。",
-  "cluster_id": "10ff4a9f0e08",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10633675863922472615,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
  }
 ]
