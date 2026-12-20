@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "地缘政治风险增加",
   "cluster_id": "fc12320c4463",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9694454419723595123,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -75,6 +76,31 @@
   "engine": "primary"
  },
  {
+  "id": "8e0b13fba90ef109",
+  "ts": "2026-12-20T18:30:58+08:00",
+  "title": "QuickLogic director Gary H. Tauss sells $14,120 in company stock",
+  "title_zh": "QuickLogic董事Gary H. Tauss出售14,120美元公司股票",
+  "body": "",
+  "summary": "QuickLogic董事Gary H. Tauss出售了价值14,120美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/quicklogic-director-gary-h-tauss-sells-14120-in-company-stock-93CH-5096967",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "771f029a87ed",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10635111951702478544,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "ada062f8e080299c",
   "ts": "2026-12-20T18:30:22+08:00",
   "title": "Hezbollah gathers for show of force in major Beirut rally",
@@ -123,6 +149,56 @@
   "pushed": false,
   "sh": 13678412115417028478,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "c0ceb2f9434c66b0",
+  "ts": "2026-12-20T18:29:44+08:00",
+  "title": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+  "title_zh": "从折叠屏到AI服务器 湖南新材料融入全球产业链",
+  "body": "中新社长沙12月20日电 (冯军)折叠屏手机、高端面板、AI服务器……这些海内外消费者平日接触的产品里常常包含来自湖南的材料。近年来，被称为“有色金属之乡”的湖南不断将地下矿产深加工成全球高端制造离不开的新材料。",
+  "summary": "湖南新材料应用于折叠屏、高端面板、AI服务器等，深加工矿产融入全球高端制造。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-20/10752039.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "新材料行业相关公司可能受益",
+  "cluster_id": "12dc3abe6471",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 4729207063653720670,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "15486fe22ed7aae6",
+  "ts": "2026-12-20T18:25:23+08:00",
+  "title": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal",
+  "title_zh": "美国参议院阻挠1.15万亿美元国防法案，批准监控法案续期",
+  "body": "",
+  "summary": "美国参议院未能通过1.15万亿美元国防法案，同时批准了监控法案续期。",
+  "url": "https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "af64d3a19bd1",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5284767994920077539,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -502355,80 +502431,5 @@
   "pushed": false,
   "sh": 15276704941800729578,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "2808159050fbf041",
-  "ts": "2026-12-14T14:43:15+08:00",
-  "title": "新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管理局约谈公司负责人",
-  "title_zh": "新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管理局约谈公司负责人",
-  "body": "国家铁路局官网12月14日消息，12月3日，上海铁路监督管理局根据《铁路安全生产约谈实施办法（试行）》，针对新余钢铁股份有限公司专用铁路安全事故多发，存在线路设备维护不到位、迟报事故信息、机车车辆防溜安全隐患突出等问题，约谈了新余钢铁股份有限公司负责人。上海铁路监督管理局要求被约谈企业深刻汲取事故教训，全面压实安全生产主体责任，坚持依法治企和底线思维，把好安全关键，加大安全投入，强化现场管控，扭转被动局面，确保专用铁路运输安全稳定。",
-  "summary": "新余钢铁专用铁路发生多起安全事故，上海铁路监督管理局约谈公司负责人。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh4006669.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响公司安全生产和运营成本。",
-  "cluster_id": "e22b20112faa",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6936956899279800713,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2e6a6664e5da5a6b",
-  "ts": "2026-12-14T14:42:05+08:00",
-  "title": "黄金看涨期权整体仍以增仓为主，近端多个执行价出现连续加仓",
-  "title_zh": "",
-  "body": "白银在这一区间出现一定增仓，但上方执行价伴随明显离场，整体上行布局的连贯性仍有待验证。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237549",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3116ae4e3b38",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14850074906735192,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c9a8000ddbef0a74",
-  "ts": "2026-12-14T14:41:55+08:00",
-  "title": "从单兵作战到抱团共赢：浙商全球化如何跑稳下一程？",
-  "title_zh": "从单兵作战到抱团共赢：浙商全球化如何跑稳下一程？",
-  "body": "中新网杭州12月14日电(奚金燕 张恒)全球化布局是一场没有终点的马拉松。面对海外市场复杂多变的形势，浙商如何从“单兵作战”转向“抱团出海”，从“敢出去”升级为“会出去”？",
-  "summary": "浙商探讨如何从单兵作战转向抱团出海，应对海外市场变化。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748283.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响浙商企业海外投资，间接影响相关行业和板块表现。",
-  "cluster_id": "d73a9e600591",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 15150520726301430281,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
