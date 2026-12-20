@@ -1,5 +1,29 @@
 [
  {
+  "id": "f71316d64cc03c4b",
+  "ts": "2026-12-21T06:21:24+08:00",
+  "title": "汇市盘初，美元指数DXY微跌0.04%，现报106.39",
+  "title_zh": "",
+  "body": "汇市盘初，美元指数DXY微跌0.04%，现报106.39。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c80e264395f1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10580152366882949371,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "54c720b593afa3bb",
   "ts": "2026-12-21T06:19:14+08:00",
   "title": "一艘油轮在伊拉克领海遭不明无人机袭击",
@@ -25,6 +49,31 @@
   "engine": "primary"
  },
  {
+  "id": "b2db54d2d47f9784",
+  "ts": "2026-12-21T06:17:14+08:00",
+  "title": "岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会",
+  "title_zh": "岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会",
+  "body": "【岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会】过去一周，A股整体维持缩量震荡格局，市场观望情绪有所升温。对此，部分券商策略展望报告认为，当前A股政策方向已经明确，稳市机制与中长期资金入市安排持续推进，指数下行空间相对有限。展望后市，岁末年初资金入市意愿有望增强，险资和ETF资金入市确定性较高，这些增量资金有望推动跨年行情进一步演绎。配置上，红利行情正从银行向电力、家电、食品饮料、中药及更广泛的低估值品种“扩圈”。",
+  "summary": "A股缩量震荡，券商策略报告看好稳市机制，岁末年初资金入市意愿增强，红利资产扩散。",
+  "url": "https://finance.eastmoney.com/a/202612213959936094.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.0,
+  "level": "L0",
+  "impact": "关注红利资产及相关行业，可能影响相关ETF和期货交易。",
+  "cluster_id": "acfb32b26fea",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 15084951991248875206,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "971bdb3331e0e3b4",
   "ts": "2026-12-21T06:16:39+08:00",
   "title": "据CME“美联储观察”：美联储明年1月加息25个基点的概率为83.8%",
@@ -43,11 +92,12 @@
   "cluster_id": "5d1184b0c2a0",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9996100138284810929,
-  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=4 burst=1",
   "tries": 1
  },
  {
@@ -1488,17 +1538,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "金饰销量增加可能影响相关黄金珠宝股表现。",
   "cluster_id": "103a422bbf03",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 4616834148436874882,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502294,56 +502345,5 @@
   "sh": 7259501987527363701,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "template"
- },
- {
-  "id": "3ab0144163578710",
-  "ts": "2026-12-14T16:49:46+08:00",
-  "title": "蔚来： 蔚来公司联合蔚来用户公益基金会紧急响应灾情，驰援受灾区域，调集救援物资专项用于灾区群众应急安置、生活保障、伤员救",
-  "title_zh": "",
-  "body": "助及灾后相关工作，助力灾区同胞渡过难关。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "845f69eb4f51",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18123889828556764667,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0b87acf2beb4c62d",
-  "ts": "2026-12-14T16:49:32+08:00",
-  "title": "同和药业：原料药罗沙司他通过药品GMP符合性检查",
-  "title_zh": "同和药业：原料药罗沙司他通过药品GMP符合性检查",
-  "body": "同和药业公告，公司近日收到江西省药品监督管理局“药品GMP符合性检查告知书（赣药品GMP(2026)A0064号）”，经现场检查和综合评定，公司原料药罗沙司他符合药品GMP。检查范围为原料药（罗沙司他），检查日期为2026年9月22日至2026年9月24日，检查结论为符合要求。罗沙司他主要用于治疗慢性肾脏病（CKD）引起的贫血（包括透析及非透析患者）。公司原料药罗沙司他通过药品GMP符合性检查，有利于公司拓展产品在国内市场的销售。",
-  "summary": "同和药业原料药罗沙司他通过药品GMP检查。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxae3982755.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "原料药通过GMP检查可能提升公司产品市场竞争力。",
-  "cluster_id": "68b21683aff2",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 93000675480535414,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
  }
 ]
