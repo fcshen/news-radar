@@ -1,5 +1,30 @@
 [
  {
+  "id": "5bedc8b38144f69a",
+  "ts": "2026-12-21T01:40:58+08:00",
+  "title": "SpaceX：星舰第16次飞行定于今日晚些时候发射，发射窗口为75分钟，将于美国中部时间下午3点开启",
+  "title_zh": "SpaceX：星舰第16次飞行定于今日晚些时候发射，发射窗口为75分钟，将于美国中部时间下午3点开启",
+  "body": "任务直播将在发射前约40分钟开始。团队正在监测天气状况，目前天气条件对发射的有利概率为45%。",
+  "summary": "SpaceX星舰第16次飞行今日晚些时发射，窗口75分钟，美中下午3点开启。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxq1462365.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响航天相关股票及ETF表现",
+  "cluster_id": "5e653c22eb28",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15486656896545594002,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "3d7908cec4a04b45",
   "ts": "2026-12-21T01:38:18+08:00",
   "title": "俄罗斯别尔哥罗德州州长称，在乌克兰武装部队的大规模袭击中，别尔哥罗德州瓦卢伊基的一栋商业建筑部分损毁",
@@ -37,16 +62,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.0,
+  "score": 58.0,
   "level": "L1",
   "impact": "芯片行业相关公司股价可能波动。",
   "cluster_id": "b4012c123e95",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 1668855689627118973,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502363,29 +502389,5 @@
   "pushed": false,
   "sh": 2614835482071462145,
   "reason": "tier=55 ent=1['印度'] pred=1 conv=1 combo=34 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "cc3c595c6b3c945b",
-  "ts": "2026-12-14T16:17:28+08:00",
-  "title": "市场开始计入增长焦虑，与供应转松形成共振推动油价大跌，CTA已重新转为空头",
-  "title_zh": "",
-  "body": "美联储转向前或需看到风险向实体经济蔓延，否则更可能淡化美股近期的调整。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237569",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "79ec632667b1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14790925704990284849,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
