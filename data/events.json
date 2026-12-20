@@ -1,5 +1,29 @@
 [
  {
+  "id": "2c343e38ef6c850e",
+  "ts": "2026-12-20T21:13:07+08:00",
+  "title": "参议院通过两党医疗改革方案",
+  "title_zh": "",
+  "body": "参议院通过两党医疗改革方案。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-20/detail-inkeuwiq8969780.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f372d073ca17",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2592068563400990946,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "66567fc476e46ff9",
   "ts": "2026-12-20T21:11:15+08:00",
   "title": "伊朗媒体：伊拉克巴士港传来爆炸声",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 7456527369138282766,
   "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "6413496beb1c3af4",
+  "ts": "2026-12-20T21:10:00+08:00",
+  "title": "Miami’s Luxury Condo Boom Squeezes the Middle Class",
+  "title_zh": "迈阿密豪华公寓热潮挤压中产阶级",
+  "body": "Related Group Founder and Executive Chairman Jorge Pérez joins Bloomberg This Weekend to discuss Miami’s resilient luxury condo market and how rising construction costs, higher interest rates and declining affordability are squeezing middle-income households. Speaking with host Christina Ruffini, Pérez calls for greater government assistance and zoning reforms to expand affordable housing, warning that rising costs threaten Miami’s economic and cultural diversity. (Source: Bloomberg)",
+  "summary": "迈阿密豪华公寓市场坚挺，相关集团创始人呼吁政府援助和 zoning 改革以扩大经济适用房。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-20/miami-s-luxury-condo-boom-squeezes-the-middle-class-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 63.0,
+  "level": "L1",
+  "impact": "迈阿密经济多元化受影响，可能影响相关行业投资。",
+  "cluster_id": "6d547633f0ac",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 12016918052924891171,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "28f65b877bd9ad63",
@@ -542,16 +591,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "市场融资环境可能收紧，影响相关投资策略。",
   "cluster_id": "57041a2907f8",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12573622164539900872,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502380,58 +502430,6 @@
   "pushed": false,
   "sh": 3047166963558260315,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2c78e5151244fc62",
-  "ts": "2026-12-14T15:23:04+08:00",
-  "title": "India Court Rejects Volkswagen’s Plea in $1.2 Billion Tax Case",
-  "title_zh": "印度法院驳回大众汽车120亿美元税收案上诉",
-  "body": "Volkswagen AG suffered a setback in India after a court rejected its local unit’s challenge to a nearly 110-billion-rupee ($1.2 billion) tax demand, complicating the automaker’s efforts to revive its business in the world’s third-largest car market.",
-  "summary": "大众汽车印度子公司上诉被驳回，面临近1100亿卢比（12亿美元）税收要求。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-14/india-court-rejects-volkswagen-s-plea-in-1-2-billion-tax-case",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f109d0c112b2",
-  "sources": [
-   "Bloomberg Markets",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1268961886959575367,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a5e4c4f78feb141f",
-  "ts": "2026-12-14T15:22:59+08:00",
-  "title": "外交部：中方一贯反对针对古巴的武力威胁和制裁封锁",
-  "title_zh": "外交部：中方一贯反对针对古巴的武力威胁和制裁封锁",
-  "body": "12月14日，外交部发言人郭嘉昆主持例行记者会。俄通社记者提问，古巴国家主席迪亚斯-卡内尔表示，美国对古巴采取的行动是集体惩罚。他还警告说，美国对古巴发动攻击的威胁真实存在且日益加剧，并强调古巴人民绝不会屈服。中方对此有何评论？郭嘉昆表示，中方一贯反对针对古巴的武力威胁和制裁封锁，将继续坚定支持古巴维护国家主权，反对外来干涉。(北京日报)",
-  "summary": "外交部发言人表示，中国反对针对古巴的武力威胁和制裁封锁，支持古巴维护主权。",
-  "url": "https://news.10jqka.com.cn/20261214/c682846743.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "628e06001a1c",
-  "sources": [
-   "同花顺7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 11025096969004920429,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=15 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
