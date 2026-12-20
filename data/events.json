@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "短期市场震荡，关注成长和红利资产配置。",
   "cluster_id": "3698e46d02d0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11677563293917038613,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -203,6 +204,31 @@
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "6e807cd5ea7e4b36",
+  "ts": "2026-12-20T13:18:00+08:00",
+  "title": "苹果为Siri智能体招人 基本工资超百万元",
+  "title_zh": "苹果为Siri智能体招人 基本工资超百万元",
+  "body": "【苹果为Siri智能体招人 基本工资超百万元】苹果为Siri智能体“招兵买马”，基本工资范围在15.04万美元（约合人民币100.83万元）至22.53万美元（约合人民币151.04万元）。",
+  "summary": "苹果招聘Siri智能体人才，基本工资约100-151万元人民币。",
+  "url": "https://finance.eastmoney.com/a/202612203959827346.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c0b0091340ee",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13232187756001646026,
+  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e0939cb89a646521",
   "ts": "2026-12-20T13:17:46+08:00",
   "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
@@ -275,6 +301,31 @@
   "pushed": false,
   "sh": 9278986345800438427,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e20c26320f01ca45",
+  "ts": "2026-12-20T13:14:03+08:00",
+  "title": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
+  "title_zh": "英伟达董事会：恢复黄仁勋职务是因为“别无选择”",
+  "body": "【英伟达董事会：恢复黄仁勋职务是因为“别无选择”】英伟达董事会称，恢复黄仁勋职务是因为“别无选择”，符合公司和股东最大利益。英伟达近日致信美国新泽西州民主党参议员布克，说明恢复黄仁勋首席执行官职务是基于现实考量，公司没有明确接替人选，董事会担忧缺少黄仁勋将损害企业发展前景。",
+  "summary": "英伟达董事会恢复黄仁勋CEO职务，称无明确接替人选。",
+  "url": "https://finance.eastmoney.com/a/202612203959826935.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "英伟达股价波动可能受影响。",
+  "cluster_id": "28a2daa8cc44",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6294189581595362798,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502328,56 +502379,6 @@
   ],
   "pushed": false,
   "sh": 14738968770363964135,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6192edb2f2426671",
-  "ts": "2026-12-14T13:00:00+08:00",
-  "title": "Proposed Data Collection Submitted for Public Comment and Recommendations",
-  "title_zh": "美国CDC提议数据收集项目公开征求意见",
-  "body": "The Centers for Disease Control and Prevention (CDC), as part of its continuing effort to reduce public burden and maximize the utility of government information, invites the general public and other federal agencies the opportunity to comment on a continuing information collection, as required by the Paperwork Reduction Act of 1995. This notice invites comment on a proposed information collection project titled OD2A--LOCAL Linkage to and Retention in Care Surveillance. This data collection uses data submitteded by local health departments to help CDC monitor the substance use disorder (SUD) cascade of care, identify gaps and disparities in linkage and retention, provide technical assistance, and support jurisdictions in improving overdose prevention and linkage-to-care activities.",
-  "summary": "美国CDC提议数据收集项目，用于监测药物滥用治疗情况。",
-  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25389/proposed-data-collection-submitted-for-public-comment-and-recommendations",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f74df4360181",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 5572581335311668476,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ba0c046c1d0ed025",
-  "ts": "2026-12-14T13:00:00+08:00",
-  "title": "Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X",
-  "title_zh": "美国CFPB修改Regulation X简化贷款服务流程",
-  "body": "The Consumer Financial Protection Bureau (Bureau or CFPB) is amending Regulation X to streamline the loss mitigation review process. This final rule amends Regulation X in five ways. First, it expands the circumstances under which servicers may evaluate incomplete loss mitigation applications. Second, it widens the coverage of procedural safeguards applicable to loss mitigation options offered to borrowers based on evaluations of incomplete loss mitigation applications. Third, it creates alternative early intervention notice requirements that apply during forbearance. Fourth, it clarifies that servicers must retain records evidencing compliance with Regulation X. Finally, it removes certain COVID-19-related language from Regulation X.",
-  "summary": "美国CFPB修改Regulation X，简化贷款损失减免审查流程，扩大对不完整申请的评估范围。",
-  "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25387/streamlining-mortgage-servicing-for-borrowers-experiencing-payment-difficulties-regulation-x",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4e65cef50226",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 12759894580532908058,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
