@@ -1,5 +1,30 @@
 [
  {
+  "id": "188e8f04e732a67b",
+  "ts": "2026-12-20T18:39:47+08:00",
+  "title": "美国国务卿鲁比奥：我们在当地做了大量工作，旨在实现以色列与黎巴嫩之间的持久和平，今年也确实取得了实质性进展",
+  "title_zh": "美国国务卿鲁比奥：我们在当地做了大量工作，旨在实现以色列与黎巴嫩之间的持久和平，今年也确实取得了实质性进展",
+  "body": "叙利亚方面也有实现和平的潜力。此外，在加沙停火问题上也开展了重要的工作。这些事项都很重要。我并不是说下周会晤时所有问题都能迎刃而解，但这些议题本身意义重大，因为我们面临着多项待处理的任务。",
+  "summary": "美国国务卿鲁比奥表示，今年在以色列与黎巴嫩和平方面取得进展，叙利亚和加沙停火问题也取得重要进展。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5693c8ae4eeb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11965456772422106259,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "7a5198f75c91aaf0",
   "ts": "2026-12-20T18:39:27+08:00",
   "title": "美国国务卿鲁比奥：天然气的情况要复杂一些，但即便如此，天然气也还是能够运出的",
@@ -86,17 +111,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "地缘政治风险增加",
   "cluster_id": "fc12320c4463",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9694454419723595123,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502401,32 +502427,5 @@
   "sh": 12253889681434922622,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e9bdd09b583b7783",
-  "ts": "2026-12-14T14:44:55+08:00",
-  "title": "TD Cowen首次覆盖Anthropic并给予买入评级，目标价175美元",
-  "title_zh": "",
-  "body": "TD Cowen首次覆盖Anthropic并给予买入评级，目标价175美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasup4657618.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6af9812b3c07",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2311092508830177014,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  }
 ]
