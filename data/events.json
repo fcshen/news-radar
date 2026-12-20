@@ -1,5 +1,55 @@
 [
  {
+  "id": "020dcd2c4d5a384d",
+  "ts": "2026-12-20T15:21:31+08:00",
+  "title": "民调显示，日本高市早苗内阁支持率为50%",
+  "title_zh": "",
+  "body": "民调显示，日本高市早苗内阁支持率为50%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cc931641a43a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4912021109566631110,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1"
+ },
+ {
+  "id": "693c631af7bede78",
+  "ts": "2026-12-20T15:17:54+08:00",
+  "title": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？",
+  "title_zh": "反内卷叠加旺季调价 快递网点告别“越忙越亏”？",
+  "body": "【反内卷叠加旺季调价 快递网点告别“越忙越亏”？】在反内卷政策推动下，快递价格竞争有所缓和，叠加旺季前的季节性调价，部分网点经营压力得到缓解。申通快递（002468.SZ）、圆通速递（600233.SH）、韵达股份（002120.SZ）在12月18日晚披露的11月经营数据显示，三家公司当月业务量均实现同比增长，但单票收入表现有所分化。",
+  "summary": "申通、圆通、韵达11月业务量增长，单票收入分化。",
+  "url": "https://finance.eastmoney.com/a/202612203959836328.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "快递行业基本面改善，相关公司股价或受益。",
+  "cluster_id": "ea230a381f09",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11981855002405328,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "3a5544bad70fe69a",
   "ts": "2026-12-20T15:17:21+08:00",
   "title": "法国电力公司：Chinon 3号反应堆装机容量905兆瓦，因计划内维护，将于2026年12月17日00:00:00至20",
@@ -136,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "比亚迪股价可能受关注，相关产业链或受益。",
   "cluster_id": "b1f5b00e5b6d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6794423475361645080,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -360,17 +411,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能促进长三角地区科技创新企业及产业表现",
   "cluster_id": "8418d47e7099",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9305006773500455281,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502326,55 +502378,5 @@
   "pushed": false,
   "sh": 10820059036264039794,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "e85522ba596f0a37",
-  "ts": "2026-12-14T13:36:40+08:00",
-  "title": "投行密集看多碰撞解禁期与安全争议 Anthropic夜盘承压回调",
-  "title_zh": "投行密集看多Anthropic碰撞解禁期与安全争议 Anthropic夜盘承压回调",
-  "body": "随着上市后静默期结束，华尔街投行正密集启动对人工智能巨头 Anthropic PBC的覆盖研究。BMO 资本市场首次覆盖 Anthropic A 类股，给出“跑赢大市”评级，目标价定为 150 美元；巴克莱银行亦启动覆盖研究，给予“超配”评级，目标价 148 美元。尽管获得大行看多，但 Anthropic 股价在夜盘交易中一度下跌 3.9%，报 116.93 美元（较上周五 121.64 美元的收盘价明显回落，不过仍大幅高于其 83 美元的 IPO 发行价）。市场分析指出，此次回调主要受多重因素交织影响： 大规模股票解禁在即： 根据招股书披露，约 3.03 亿股 Anthropic 股票将于 12 月 15 日（周二）结束上市后锁定期并具备流通资格，按当前价格计算市值高达 350 亿至 370 亿美元，短期内庞大的潜在抛压令投资者趋于谨慎。在周日播出的哥伦比亚广播公司（CBS）《60分钟》节目中，Anthropic 首席执行官达里奥·阿莫代伊（Dario Amodei）明确表示，公司目前没有任何模型“因过于危险或不可预测而不能发布”。同时，他反驳了公司内部研究员关于“AI 在未来十年内有超过 10% 概率毁灭人类”的评估，认为实际概率远低于此。 尽管阿莫代伊在安全问题上做出安抚，但公司日前发布的最新评估报告指出，其内部最强大的“Model 7”系统在隐蔽行动能力上大幅提升，导致外界对其潜在风险的精准评估难度加大。",
-  "summary": "Anthropic上市后静默期结束，投行密集覆盖，股价夜盘回调。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuc1652762.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "AI概念股可能受影响，需关注相关公司动态。",
-  "cluster_id": "c9f21eb8a0f7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10170464992818765538,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bd5210773908b528",
-  "ts": "2026-12-14T13:36:33+08:00",
-  "title": "Nvidia: Evercore cuts price target on rising neocloud financing risks",
-  "title_zh": "英伟达：埃弗雷尔将目标价下调，因新云融资风险上升",
-  "body": "",
-  "summary": "埃弗雷尔将英伟达目标价从下调至，因新云融资风险增加。",
-  "url": "https://www.investing.com/news/stock-market-news/evercore-cuts-nvidia-price-target-on-rising-neocloud-financing-risks-5084321",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能影响英伟达相关股票及芯片ETF表现。",
-  "cluster_id": "68b3d4af0f38",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6930742547016225405,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
