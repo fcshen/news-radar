@@ -1,5 +1,30 @@
 [
  {
+  "id": "742ccc3e0018159c",
+  "ts": "2026-12-20T10:40:02+08:00",
+  "title": "OpenAI论文声称证明BSD猜想核心命题 覆盖所有秩情形",
+  "title_zh": "OpenAI论文声称证明BSD猜想核心命题 覆盖所有秩情形",
+  "body": "金十数据12月20日讯，当地时间12月19日，OpenAI将一篇关于伯奇–斯温纳顿-戴尔猜想（BSD猜想）的修订版论文合并至其主代码库，论文篇幅由893页增至896页。该猜想是克莱数学研究所设立的七大千禧年大奖难题之一，奖金为每题100万美元。论文声称证明了该猜想的核心秩等式，即有理数域上椭圆曲线的有理点群秩等于其L函数在1处的零点阶数，并将这一结论推广至所有秩。目前，该证明仍需数学界独立审查和验证。",
+  "summary": "OpenAI发布论文，声称证明BSD猜想核心秩等式。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b0fbfc7e0cbc",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11058970726312306092,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "31a2396376f9cf25",
   "ts": "2026-12-20T10:36:04+08:00",
   "title": "（国际观察）中国游客激增八成 巴西抢抓文旅红利",
@@ -238,18 +263,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "蔚来盈利预期可能影响相关产业链和新能源汽车板块表现。",
   "cluster_id": "4f726634aea2",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12722718704072856637,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502296,30 +502322,5 @@
   "sh": 785263421331395947,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "template"
- },
- {
-  "id": "6f5db01ff579f0d2",
-  "ts": "2026-12-14T11:57:20+08:00",
-  "title": "南兴股份：正稳步推进飞瑞光联项目孵化及产品研发工作",
-  "title_zh": "",
-  "body": "南兴股份12月14日在互动平台表示，公司正稳步推进飞瑞光联项目孵化及产品研发工作，目前各项工作按计划开展，该项目预计短期内不会对公司经营业绩产生重大影响。（人民财讯）",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261214/c682839747.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2dfde93e41ca",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16142189470319708883,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
