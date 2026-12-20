@@ -1,5 +1,80 @@
 [
  {
+  "id": "ab532b40a2d81e11",
+  "ts": "2026-12-20T08:00:06+08:00",
+  "title": "South Korea’s children are turning to AI for life advice. Can it be trusted?",
+  "title_zh": "韩国儿童寻求AI生活建议，可信吗？",
+  "body": "The text message to South Korea’s 112 emergency line reported suspected child abuse. The alleged offence? A mother who wanted her son to eat his kimchi. Police officers visited the family’s Seoul home on the strength of the schoolboy’s message – but after questioning, they found no evidence of abuse and closed the case, the Dong-A Ilbo newspaper reported on Tuesday. The boy’s mother, who did not know he had contacted the authorities, was reportedly deeply shocked. South Korean police did not...",
+  "summary": "韩国一名儿童因母亲要求其吃泡菜而报警，警方调查后未发现虐待。",
+  "url": "https://www.scmp.com/week-asia/lifestyle-culture/article/3378633/south-koreas-children-are-turning-ai-life-advice-can-it-be-trusted",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "08165c934008",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4689875362387966327,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f1c73a41bd3ac703",
+  "ts": "2026-12-20T08:00:00+08:00",
+  "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+  "title_zh": "德国或需50座新电厂保障电力供应",
+  "body": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…",
+  "summary": "德国能源转型计划导致电力短缺，需建50座新电厂。",
+  "url": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "能源转型影响电力需求，可能影响相关能源股表现。",
+  "cluster_id": "f3eecba0da06",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 2940679347880183949,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "b44bf242ab706b12",
+  "ts": "2026-12-20T07:55:14+08:00",
+  "title": "澳大利亚内政部遭遇网络安全事件 部分线上服务暂停",
+  "title_zh": "澳大利亚内政部遭遇网络安全事件 部分线上服务暂停",
+  "body": "【澳大利亚内政部遭遇网络安全事件 部分线上服务暂停】12月20日消息，澳大利亚内政部表示，该部门正处理一起影响部分非核心线上服务的网络安全事件。作为预防措施，部门已暂时关闭部分在线表格和门户网站，以便开展调查，并在可行情况下提供替代渠道，确保公众继续使用受影响的服务。内政部未披露事件的具体性质及影响范围。",
+  "summary": "澳大利亚内政部部分线上服务因网络安全事件暂停。",
+  "url": "https://finance.eastmoney.com/a/202612203959800846.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响澳大利亚政府相关业务，间接影响相关行业。",
+  "cluster_id": "946542bda8f6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14483757381427183672,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "1482b820bdcf735c",
   "ts": "2026-12-20T07:54:51+08:00",
   "title": "以军袭击加沙一难民营 15岁女孩凌晨被炸死",
@@ -37,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "国际关系紧张可能影响全球金融市场稳定。",
   "cluster_id": "0fee3d0a085a",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13595318352310970497,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -502233,77 +502309,5 @@
   "sh": 16287639473831807845,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "a37328f56813c09d",
-  "ts": "2026-12-14T11:08:22+08:00",
-  "title": "印尼11月底国家财政收入同比增长24.1%",
-  "title_zh": "",
-  "body": "印尼11月底国家财政收入同比增长24.1%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1800940.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "11b9dfd04225",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10243584047066967136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "ed2acbbca232e96e",
-  "ts": "2026-12-14T11:07:56+08:00",
-  "title": "上期所燃油主力合约大跌5%",
-  "title_zh": "",
-  "body": "上期所燃油主力合约大跌5%，报3667元/吨。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261214/c682837271.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a9331c294abd",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 17445760849167755308,
-  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=5"
- },
- {
-  "id": "aa2267a8bd769e25",
-  "ts": "2026-12-14T11:07:51+08:00",
-  "title": "印尼11月底国家预算赤字为464.7万亿印尼盾",
-  "title_zh": "",
-  "body": "印尼11月底国家预算赤字为464.7万亿印尼盾。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeahei1800577.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b660b75881be",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12012620999811565144,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
