@@ -1,5 +1,29 @@
 [
  {
+  "id": "753f9cce22f5f27e",
+  "ts": "2026-12-20T09:07:55+08:00",
+  "title": "航行警告：南海海域实弹射击",
+  "title_zh": "",
+  "body": "金十数据12月20日讯，据中国海事局网站消息，珠海海事局发布航行警告，12月22日和24日每天8时至17时，南海部分海域进行实弹射击，禁止驶入。​​​",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3ce1a948cf37",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15173215034285532461,
+  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "5a382272910a8c35",
   "ts": "2026-12-20T09:07:23+08:00",
   "title": "机构：中国AI核心产业规模将达2.1万亿元",
@@ -125,6 +149,31 @@
   "engine": "primary"
  },
  {
+  "id": "3006e0f7840eb727",
+  "ts": "2026-12-20T09:00:05+08:00",
+  "title": "Iraqi militias protest government disarmament order",
+  "title_zh": "伊拉克政府发布解除武装令，卡塔伊卜真主党支持者抗议",
+  "body": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+  "summary": "伊拉克政府发布解除武装令，卡塔伊卜真主党支持者在巴士拉集会抗议。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cdaab7cd1c3b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 8076095609026584852,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "5d60849d9cdfd1c1",
   "ts": "2026-12-20T08:59:17+08:00",
   "title": "战火持续物价飙涨 苏丹民众生计艰难",
@@ -236,17 +285,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f1f70c6896fa",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5338602769743877092,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "4dbc4632e223fc11",
@@ -502253,56 +502303,6 @@
   "pushed": false,
   "sh": 15248432510557555065,
   "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8289ad086ee46b20",
-  "ts": "2026-12-14T11:24:58+08:00",
-  "title": "清华金融博士用千问APP搭建工具实测",
-  "title_zh": "清华金融博士用千问APP搭建工具实测",
-  "body": "【清华金融博士用千问APP搭建工具实测】清华金融博士马博涵用千问APP搭建工具实测，据马博涵介绍，团队已配置了因子库以及对应的公式说明，再借助千问Go理解语义、匹配指标；没有合适因子时，千问则会根据自身理解构建新的因子，经核对后再检验。为方便普通投资者使用，马博涵还把此前使用微软开源Qlib框架积累的回测经验、操作顺序以及图表可视化需求逐项告诉千问。",
-  "summary": "清华金融博士马博涵用千问APP搭建工具进行实测，分享回测经验。",
-  "url": "https://finance.eastmoney.com/a/202612143954554848.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能提升投资者使用金融工具的效率。",
-  "cluster_id": "baca70098be2",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7691481343046251362,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ac4bdbf03396e9f9",
-  "ts": "2026-12-14T11:24:44+08:00",
-  "title": "国产滑雪手套火到欧洲了 有企业滑雪手套卖爆了订单排到明年",
-  "title_zh": "国产滑雪手套火到欧洲了 有企业滑雪手套卖爆了订单排到明年",
-  "body": "随着新雪季到来，冰雪运动热度持续走高。滑雪手套是雪场上必不可少的防护装备。山东嘉祥是国内主要手套生产基地之一，年产各类手套约8000万双，其中滑雪手套占国内市场份额六成以上，出口量接近全国八成，目前当地正迎来生产旺季。 在山东嘉祥手套产业园一处生产车间，生产线满负荷运转，工人们正在加紧赶制一批发往欧洲的滑雪手套订单。企业负责人介绍，随着冰雪运动的普及，滑雪手套的需求量不断提升，内销外贸两旺。企业目前的订单已经排到了2027年3月底。 2025年，嘉祥手套产业完成产值25亿元，今年前三季度，滑雪手套、滑雪服外贸出口额合计同比增长约6.7%。（央视财经）",
-  "summary": "山东嘉祥手套产业园滑雪手套订单激增，部分订单排至2027年3月。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannf1685999.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "手套产业出口增长可能影响相关A股业绩",
-  "cluster_id": "5a63af1e8c38",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 59472585156046403,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
