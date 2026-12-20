@@ -1,5 +1,30 @@
 [
  {
+  "id": "d8ff89e87072827d",
+  "ts": "2026-12-20T16:08:22+08:00",
+  "title": "Taiwan's diplomatic scene bustles despite international exclusion",
+  "title_zh": "尽管在国际上被排斥，台湾的外交舞台依然热闹非凡",
+  "body": "",
+  "summary": "",
+  "url": "https://asia.nikkei.com/politics/international-relations/taiwan-s-diplomatic-scene-bustles-despite-international-exclusion",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "064ff2adf02e",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1177480338184812568,
+  "reason": "tier=80 ent=1['taiwan'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "template"
+ },
+ {
   "id": "5b5f6f61d5c70f9c",
   "ts": "2026-12-20T16:07:27+08:00",
   "title": "广电运通：控股子公司中金支付《支付业务许可证》处于中止续展审查阶段",
@@ -62,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "玩具出口企业盈利能力或受影响。",
   "cluster_id": "58fcabce14ef",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3462078973497632676,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502378,29 +502404,5 @@
   "pushed": false,
   "sh": 15720675425684567081,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d152084873bd1747",
-  "ts": "2026-12-14T13:55:39+08:00",
-  "title": "兰州大学为受灾学生开通临时补助",
-  "title_zh": "",
-  "body": "（兰州大学公众号）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeasuh3977152.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5b31e2b32332",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2631478802534075648,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
