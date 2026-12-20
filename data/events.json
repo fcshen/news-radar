@@ -1,5 +1,31 @@
 [
  {
+  "id": "6a38ac6f44f4e552",
+  "ts": "2026-12-20T09:18:05+08:00",
+  "title": "智利勒令英美资源集团旗下铜矿停产10天",
+  "title_zh": "智利勒令英美资源集团旗下铜矿停产10天",
+  "body": "英美资源集团旗下位于智利的Los Bronces铜矿在接连发生泄漏事故、导致首都圣地亚哥饮用水受到污染后，被勒令停产10天。智利环境监管机构SMA周六表示，位于圣地亚哥附近山区的Los Bronces铜矿最新发生的泄漏事故导致含有大量金属的酸性浸出液流入马波乔河的一条支流。英美资源将这些事故归咎于厄尔尼诺天气现象期间安第斯山脉积雪异常迅速地融化，给其防泄漏系统带来了压力。",
+  "summary": "智利Los Bronces铜矿因泄漏事故停产10天，污染首都饮用水。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "铜价可能受影响",
+  "cluster_id": "6a43a25af491",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13248801325767277533,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0d2185ae97c83f27",
   "ts": "2026-12-20T09:12:15+08:00",
   "title": "胖东来许昌生活广场店延迟至2027年2月22日关闭",
@@ -12,15 +38,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "507ae82b0726",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12263432381553182728,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "4684e6cd99cf2766",
+  "ts": "2026-12-20T09:11:21+08:00",
+  "title": "奕境注册资本增至55亿元 战略加码落地",
+  "title_zh": "奕境注册资本增至55亿元 战略加码落地",
+  "body": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
+  "summary": "东风乘用车科技注册资本从1亿元增至55亿元，为奕境品牌西南产业布局。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "东风集团战略调整可能影响相关产业链公司股价。",
+  "cluster_id": "f8987721d5bc",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 7280976950365625422,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
@@ -162,16 +214,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "891b681814ec",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11590583691778344753,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "c7fb560bac15913c",
@@ -502256,54 +502309,5 @@
   "sh": 13097183473790748680,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "1c06ed43db204f80",
-  "ts": "2026-12-14T11:27:12+08:00",
-  "title": "Aluminum Falls for Fourth Day as Supply Outlook Tempers Squeeze",
-  "title_zh": "铝价连续第四日下跌，供应预期缓解紧张局面",
-  "body": "Aluminum fell for a fourth session as traders bet on increasing availability of the light metal to ease a squeeze in near-term supply.",
-  "summary": "铝价连续四日下跌，交易员预期供应增加缓解短期供应紧张。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-14/aluminum-falls-for-fourth-day-as-supply-outlook-tempers-squeeze",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.3,
-  "level": "L0",
-  "impact": "铝价下跌可能影响相关铝业股票和期货价格。",
-  "cluster_id": "05504a4ad93e",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 13839771740039383329,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "94c67f82c6cab618",
-  "ts": "2026-12-14T11:27:05+08:00",
-  "title": "印尼财政部长：12 月份将向印尼国家石油公司（Pertamina）和印尼国家电力公司（PLN）额外支付至少 100 万亿",
-  "title_zh": "",
-  "body": "印尼盾，用于补贴燃料和电力。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeannr4644101.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "aa83745c86d2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11867380050278834370,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
