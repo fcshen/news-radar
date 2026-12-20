@@ -1,5 +1,30 @@
 [
  {
+  "id": "5dc8844f6f29f854",
+  "ts": "2026-12-21T00:20:41+08:00",
+  "title": "法国外长让-诺埃尔·巴罗在耶路撒冷会见以色列外长拉皮德，谴责约旦河西岸的定居点扩张和定居者暴力行为",
+  "title_zh": "法国外长巴罗会见以色列外长拉皮德，谴责定居点扩张",
+  "body": "法国外长让-诺埃尔·巴罗在耶路撒冷会见以色列外长拉皮德，谴责约旦河西岸的定居点扩张和定居者暴力行为。",
+  "summary": "法国外长巴罗在耶路撒冷会见以色列外长拉皮德，谴责约旦河西岸定居点扩张和暴力行为。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevhxk8803070.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "aa971ed2bebb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18157294111640782896,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "475b6839deb339ab",
   "ts": "2026-12-21T00:19:33+08:00",
   "title": "俄罗斯交通部表示，出于安全考虑，克里米亚大桥的列车通行将暂停，直至检查完成",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.8,
+  "score": 32.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "d4bd5e8a0104",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3139545169921720615,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "56b0fb0846098b6d",
@@ -109,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "中东地区紧张局势可能影响相关能源及军工股。",
   "cluster_id": "f90b241c4cee",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 300459787330222642,
-  "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502372,30 +502399,5 @@
   "sh": 12139873940271770763,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
   "engine": "template"
- },
- {
-  "id": "641a48e50aed65b3",
-  "ts": "2026-12-14T16:10:07+08:00",
-  "title": "三安光电：控股股东所持全部股份被轮候冻结",
-  "title_zh": "三安光电：控股股东所持全部股份被轮候冻结",
-  "body": "三安光电公告称，公司控股股东三安电子、间接控股股东三安集团所持公司全部股份被厦门市思明区人民法院轮候冻结，合计13.12亿股，占公司总股本26.30%。本次轮候冻结源于二者与重庆国际信托的公证债权文书执行案。截至2026年12月11日，二者累计被司法冻结股份占公司总股本26.30%，累计被轮候冻结股份占公司总股本193.11%。目前公司生产经营正常，该事项暂未对公司控制权产生重大影响，若未妥善解决存在控制权稳定风险。",
-  "summary": "三安光电控股股东及间接控股股东股份被冻结，合计13.12亿股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeaxam4617959.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响公司股价及投资者信心。",
-  "cluster_id": "4a2c9483af03",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6966648671672871269,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
