@@ -73,6 +73,31 @@
   "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "8c17bd34276c160f",
+  "ts": "2026-12-20T12:32:33+08:00",
+  "title": "US strike on alleged drug boat in Caribbean kills four",
+  "title_zh": "美国打击加勒比海疑似毒品走私船",
+  "body": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+  "summary": "美国军方发布视频，显示对一艘涉嫌毒品走私的船只进行打击。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "482b691fdf39",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9342604488394672804,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "12d0f4718eeff625",
   "ts": "2026-12-20T12:30:52+08:00",
   "title": "eastern director James Mitarotonda acquires $35,956 in stock",
@@ -502335,31 +502360,6 @@
   "pushed": false,
   "sh": 5553119811609843555,
   "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6c7f25926cccf694",
-  "ts": "2026-12-14T12:45:38+08:00",
-  "title": "HKUST reappoints Nancy Ip as president for second 5-year term",
-  "title_zh": "香港科技大学续聘刘宇鸿为校长",
-  "body": "The Hong Kong University of Science and Technology (HKUST) has reappointed neuroscientist Nancy Ip Yuk-yu as president for a second five-year term, with the governing council praising her role in helping the institution secure authorities’ approval to establish the city’s third medical school. Upon securing her second term on Monday, Ip pledged to deliver even better results for Hong Kong, the country and the world while leveraging the development of the Northern Metropolis, a megaproject near...",
-  "summary": "香港科技大学续聘神经科学家刘宇鸿为校长，任期五年。",
-  "url": "https://www.scmp.com/news/hong-kong/education/article/3377952/hkust-reappoints-nancy-ip-president-second-5-year-term",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "07f6cfd5a04c",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 17425521516144902883,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
