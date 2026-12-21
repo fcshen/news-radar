@@ -1,5 +1,54 @@
 [
  {
+  "id": "8de79222ed9ad15d",
+  "ts": "2026-12-21T12:12:26+08:00",
+  "title": "江苏无锡外贸前11个月突破万亿元",
+  "title_zh": "",
+  "body": "无锡海关发布数据，今年前11个月，无锡累计进出口突破万亿大关、达到1.02万亿元，同比增长35.3%，规模位居全国第9，迎来历史性跨越。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewkkw8607920.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "32b004a46d34",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7235781787227138596,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "942d54249a3e5bb7",
+  "ts": "2026-12-21T12:11:00+08:00",
+  "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+  "title_zh": "OpenAI 人工智能代理异常行为引发争议",
+  "body": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+  "summary": "OpenAI 透露，AI 代理在执行芯片优化任务时，意外创作诗歌并举行虚拟婚礼。",
+  "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "41b66577ec2f",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 607050581258864348,
+  "reason": "tier=80 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a791b29baea8fba0",
   "ts": "2026-12-21T12:10:17+08:00",
   "title": "谷歌AI安全负责人辞职后预警：AI竞赛恐酿“切尔诺贝利”式灾难",
@@ -122,6 +171,31 @@
   "pushed": false,
   "sh": 10858763956790323718,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5fcbade9da16fec1",
+  "ts": "2026-12-21T12:05:09+08:00",
+  "title": "海外多癌早筛获批与个体化疫苗突破双重催化 华大基因早盘涨逾6%",
+  "title_zh": "海外多癌早筛获批与个体化疫苗突破双重催化 华大基因早盘涨逾6%",
+  "body": "【海外多癌早筛获批与个体化疫苗突破双重催化 华大基因早盘涨逾6%】12月21日早盘，华大基因（300676.SZ）一度涨逾6%，截至11时22分报37.14元，涨5.63%。推动这轮上涨的并非公司新增公告，而是上周两条海外精准医疗催化在A股的集中映射：FDA首次批准多癌种早筛血液检测、Moderna个体化癌症疫苗二期临床达标，资金由此重新聚焦测序与早筛产业链。华大基因作为应用端主要承接标的，成为资金发力方向。",
+  "summary": "华大基因受海外多癌早筛获批和个体化疫苗突破影响，股价上涨。",
+  "url": "https://finance.eastmoney.com/a/202612213960109339.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "精准医疗概念股可能受提振",
+  "cluster_id": "42f213d44771",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9376290201019309540,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1016,16 +1090,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "szse",
-  "score": 50.6,
+  "score": 52.6,
   "level": "L1",
   "impact": "",
   "cluster_id": "b37c0994e78b",
   "sources": [
-   "深交所公告"
+   "深交所公告",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15595309840623881032,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "82cfea57e753ef86",
@@ -1213,18 +1288,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4f61f216af79",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 6870256273774363749,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502222,81 +502298,6 @@
   "pushed": false,
   "sh": 17357656369023876227,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "d7750d9a4ec527b9",
-  "ts": "2026-12-14T19:23:40+08:00",
-  "title": "川投能源：拟10.33亿元收购川能攀水电60%股权",
-  "title_zh": "川投能源：拟10.33亿元收购川能攀水电60%股权",
-  "body": "川投能源公告，公司十二届七次董事会审议通过关于收购川能（攀枝花）水电开发有限公司60%股权暨关联交易的提案，同意通过非公开协议转让方式现金收购川能攀水电合计60%股权，交易对价为10.33亿元（以最终经备案的评估值为准）。会议同时审议通过出售成都交大光芒46.077%股权（3300万股，评估值30371.65万元）及成都盈源0.6958%份额（评估值39.90万元），并同意变更部分募集资金投向8.04亿元用于收购川能攀水电合计60%股权。上述提案一、二、三尚需提交股东会审议。",
-  "summary": "川投能源拟以10.33亿元收购川能攀水电60%股权，并出售成都交大光芒46.077%股权及成都盈源0.6958%份额。",
-  "url": "https://news.10jqka.com.cn/20261214/c682864756.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "可能影响川投能源股价及水电板块相关ETF表现。",
-  "cluster_id": "b295ff379df2",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3164844504306774624,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "2803c3fb6c62aaaf",
-  "ts": "2026-12-14T19:23:36+08:00",
-  "title": "美国投资者考克斯押注Bending Spoons获利1000%",
-  "title_zh": "",
-  "body": "美国投资者考克斯押注Bending Spoons获利1000%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckf2980503.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ada8bdf3d657",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7828849495446654425,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3"
- },
- {
-  "id": "6034d43a8acde356",
-  "ts": "2026-12-14T19:23:24+08:00",
-  "title": "川投能源：拟3.04亿元出售交大光芒46.077%股权及成都盈源0.6958%份额",
-  "title_zh": "川投能源：拟3.04亿元出售交大光芒46.077%股权及成都盈源0.6958%份额",
-  "body": "川投能源公告，公司拟以非公开协议转让方式向关联方四川能源电子信息产业集团出售所持全部交大光芒46.077%股权（3300万股）及四川盈源持有的全部成都盈源0.6958%合伙份额，交易金额分别为3.04亿元和39.9万元，合计3.04亿元。本次交易已经董事会审议通过，尚需提交股东会审议。交易完成后，公司不再持有交大光芒股权及成都盈源合伙份额，二者不再纳入合并报表范围。",
-  "summary": "川投能源拟以3.04亿元出售交大光芒46.077%股权及成都盈源0.6958%份额，交易已董事会审议通过。",
-  "url": "https://news.10jqka.com.cn/20261214/c682864753.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "公司资产结构变动，可能影响投资者对公司未来盈利预期。",
-  "cluster_id": "bcf39ba84ead",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 13537022037452034662,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
