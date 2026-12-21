@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "9f211f52d83d6643",
+  "ts": "2026-12-22T05:33:56+08:00",
+  "title": "Musk, SpaceX begin distributing shares to millions of children in US",
+  "title_zh": "马斯克、SpaceX开始向数百万美国儿童分发股票",
+  "body": "",
+  "summary": "SpaceX开始向美国儿童分发股票，涉及数百万份。",
+  "url": "https://www.channelnewsasia.com/business/musk-spacex-begin-distributing-shares-millions-children-in-us-6730706",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "565b775200bc",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 10065690282565988308,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5bda4642676f48ef",
   "ts": "2026-12-22T05:32:22+08:00",
   "title": "美国白宫：对Anthracite煤炭进口加征100%关税",
@@ -5101,10 +5126,11 @@
   "sources": [
    "CNBC Top"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1523837252069654593,
   "reason": "tier=80 ent=1['nvidia'] pred=1 conv=0 combo=26 rel=32 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "e680cb4a3ebf9c18",
@@ -502404,31 +502430,5 @@
   "sh": 16505485351574623241,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d4c11656ce02ca7f",
-  "ts": "2026-12-15T13:48:20+08:00",
-  "title": "新华图讯丨习近平出席二十国集团领导人峰会欢迎晚宴",
-  "title_zh": "",
-  "body": "当地时间12月14日晚，国家主席习近平出席美国总统特朗普夫妇在海湖庄园为二十国集团领导人第二十一次峰会各代表团团长举行的欢迎晚宴。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748913.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 37.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "98c28e0876c2",
-  "sources": [
-   "中新网时政",
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 227723158129869582,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
