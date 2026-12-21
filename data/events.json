@@ -1,5 +1,30 @@
 [
  {
+  "id": "448475006cbd1a87",
+  "ts": "2026-12-22T06:56:20+08:00",
+  "title": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot talks",
+  "title_zh": "特朗普和平委员会：加沙去军事化谈判后有机会成功",
+  "body": "US President Donald Trump’s Board of Peace said on Monday that efforts to demilitarise Gaza through diplomatic means would have a “genuine, time-bound opportunity to succeed” after a meeting with Israeli Prime Minister Gadi Eisenkot. The disarmament of Hamas remains a major sticking point in efforts to implement Trump’s peace plan for Gaza, which also calls for parallel Israeli withdrawals. The board, which Trump launched ‌in January to oversee Gaza’s post-war administration, security and...",
+  "summary": "特朗普和平委员会表示，在会晤以色列总理后，通过外交手段去军事化加沙的努力有机会成功。",
+  "url": "https://www.scmp.com/news/world/middle-east/article/3378910/board-peace-says-gaza-demilitarisation-has-chance-succeed-after-eisenkot-talks",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8ac5f8ae3b33",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 3746577105109811281,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "822744e05be6046a",
   "ts": "2026-12-22T06:52:17+08:00",
   "title": "Solstice Advanced Materials：采取法律行动，阻止涉嫌侵犯专利的制冷剂进口至美国",
@@ -6412,16 +6437,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "792ff1357fd8",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3250891718173787193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0a5eb68fad0ce240",
@@ -502409,30 +502435,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=4 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "668524495559898b",
-  "ts": "2026-12-15T14:28:44+08:00",
-  "title": "机构：美债长期收益率下行显示市场正着眼于近期紧缩周期之后",
-  "title_zh": "机构：美债长期收益率下行显示市场正着眼于近期紧缩周期之后",
-  "body": "金十数据12月15日讯，Northwestern Mutual Wealth Management Company首席投资官Brent Schutte在报告中表示，美国国债长期收益率下行，表明债券市场正在将目光投向近期货币紧缩周期之后。“我们认为，这反映出市场对通胀最终将回落的信心正在增强，不过，对货币政策收紧过度的担忧无疑也是其中一个因素。”他指出，目前美联储似乎认为，美国整体经济足够强劲，能够承受进一步收紧货币政策的影响。与此同时，部分信用评级较低的企业以及数据中心行业的部分领域，正面临融资难度上升的问题。",
-  "summary": "Northwestern Mutual首席投资官Brent Schutte指出，美债长期收益率下行，市场预期通胀将回落。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "美债收益率下行可能影响全球资金流向，需关注其对A股、ETF、期货市场的影响。",
-  "cluster_id": "d57a9e884e6a",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 295252000847504398,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
