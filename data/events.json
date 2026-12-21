@@ -1,5 +1,30 @@
 [
  {
+  "id": "a4e837cd73bf359e",
+  "ts": "2026-12-22T04:19:36+08:00",
+  "title": "Ford Sued Over Two Deaths Linked to Carbon Monoxide Leak",
+  "title_zh": "福特因一氧化碳泄漏被起诉",
+  "body": "The families of Luke Reimer and Mary Mich filed lawsuits stating the automaker was aware that some of its vehicles could leak toxic exhaust gas.",
+  "summary": "福特汽车因部分车型可能泄漏有毒尾气，被Luke Reimer和Mary Mich家属起诉。",
+  "url": "https://www.nytimes.com/2026/12/21/business/ford-lawsuit-two-deaths-carbon-monoxide.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 56.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "45b6cbb120b1",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 9343881348248127252,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9b93505a6cb81d47",
   "ts": "2026-12-22T04:19:27+08:00",
   "title": "国际油价21日微涨",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "能源相关板块可能受提振",
   "cluster_id": "7a06b81b7fcb",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1755803997186513582,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502418,31 +502444,6 @@
   "pushed": false,
   "sh": 4808797945343463031,
   "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6b20fab781b0ef94",
-  "ts": "2026-12-15T12:57:10+08:00",
-  "title": "Anthropic refuses UK parliament’s demand for AI safety report- City AM",
-  "title_zh": "Anthropic拒绝英国议会要求提交AI安全报告-City AM",
-  "body": "",
-  "summary": "Anthropic拒绝向英国议会提交人工智能安全报告。",
-  "url": "https://www.investing.com/news/stock-market-news/anthropic-refuses-uk-parliaments-demand-for-ai-safety-report-city-am-5086385",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "87f373199fcd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4703377044583226472,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
