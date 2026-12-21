@@ -12,17 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "可能影响半导体行业相关股票及ETF表现。",
   "cluster_id": "4bd23fa9d3d1",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 18400941320113691932,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -295,6 +296,31 @@
   "pushed": false,
   "sh": 14277485387826875414,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "eca5353a346cefe2",
+  "ts": "2026-12-21T13:36:48+08:00",
+  "title": "Microsoft's Nadella warns AI is making cyberattacks easier, urges cheaper defences",
+  "title_zh": "微软纳德拉警告：AI让网络攻击更易，呼吁更便宜的安全防御",
+  "body": "",
+  "summary": "微软CEO纳德拉指出AI技术简化了网络攻击，并呼吁降低安全防御成本。",
+  "url": "https://www.channelnewsasia.com/business/microsofts-nadella-warns-ai-making-cyberattacks-easier-urges-cheaper-defences-6729046",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "ac4b8bc32352",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 117622198880634976,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1313,16 +1339,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "全球市场波动可能影响相关资产价格。",
   "cluster_id": "ee50c89cc747",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 11129856352968050725,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -7715,16 +7742,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.4,
+  "score": 46.1,
   "level": "L0",
   "impact": "三星电子业绩影响相关A股、ETF，关注半导体行业动态。",
   "cluster_id": "cf4e77739abc",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10868390555431985352,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502276,31 +502304,6 @@
   "pushed": false,
   "sh": 7297755063950313708,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a12967398205b80d",
-  "ts": "2026-12-14T20:11:24+08:00",
-  "title": "外汇局：有序扩大外汇领域高水平自主开放 积极服务对外开放新格局",
-  "title_zh": "外汇局：有序扩大外汇领域高水平自主开放 积极服务对外开放新格局",
-  "body": "【外汇局：有序扩大外汇领域高水平自主开放 积极服务对外开放新格局】国家外汇管理局党组传达学习贯彻中央经济工作会议精神，会议强调，要有序扩大外汇领域高水平自主开放，积极服务对外开放新格局。",
-  "summary": "外汇局强调有序扩大外汇领域高水平自主开放，服务对外开放新格局。",
-  "url": "https://forex.eastmoney.com/a/202612143954890728.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响外汇市场及跨境资金流动。",
-  "cluster_id": "3b171903aedc",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7351570502749644806,
-  "reason": "tier=55 ent=1['外汇局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
