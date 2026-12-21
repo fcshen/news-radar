@@ -1,5 +1,105 @@
 [
  {
+  "id": "2710003c1875a0d5",
+  "ts": "2026-12-21T09:47:34+08:00",
+  "title": "北证50日内涨幅达1.16%，成分股中，艾融软件涨7.03%，国子软件涨5.92%，富士达涨5.03%，锦华新材涨3.8",
+  "title_zh": "",
+  "body": "2%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5b4f3117684b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13897163276913518546,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d8bebba1432b051c",
+  "ts": "2026-12-21T09:47:32+08:00",
+  "title": "创业板指日内涨幅达1%，深证成指涨0.78%，沪指涨0.32%",
+  "title_zh": "",
+  "body": "创业板指日内涨幅达1%，深证成指涨0.78%，沪指涨0.32%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ea343e9a3b05",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8063451688767661753,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d07179b213869852",
+  "ts": "2026-12-21T09:47:05+08:00",
+  "title": "创业板指涨1.02%，现报2362.183点",
+  "title_zh": "",
+  "body": "上证指数涨0.29%，现报3630.169点；深证成指涨0.79%，现报10807.419点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "44b9ae80d3a0",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻",
+   "同花顺7×24",
+   "行情异动"
+  ],
+  "pushed": false,
+  "sh": 10303893304118936210,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=6 burst=5"
+ },
+ {
+  "id": "05bcdc3693865b5d",
+  "ts": "2026-12-21T09:47:01+08:00",
+  "title": "中证1000 +1.23% 报 6205.29",
+  "title_zh": "",
+  "body": "中证1000（sh000852）当前 6205.29，涨跌幅 +1.23%，触及 ±1.2% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0008",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 12658257598500987894,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
   "id": "e61930727c206e72",
   "ts": "2026-12-21T09:45:55+08:00",
   "title": "订单流异动监测",
@@ -112,16 +212,41 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bfe2aadd9d86",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11673543696659984428,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "233508ed3e0e458c",
+  "ts": "2026-12-21T09:45:00+08:00",
+  "title": "时政微周刊丨总书记的一周（12月14日—12月20日）",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752203.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "19a7a5784fcf",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 9838948885624100186,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "8a3dc1933d875927",
@@ -146,6 +271,31 @@
   "pushed": false,
   "sh": 1897937242873799113,
   "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "b2fa7bfa3f2fd6cb",
+  "ts": "2026-12-21T09:44:42+08:00",
+  "title": "大国元首外交，跨山越海再谱新篇",
+  "title_zh": "二十国集团领导人第二十一次峰会迈阿密举行",
+  "body": "时值岁末，二十国集团领导人第二十一次峰会在美国海滨城市迈阿密举行。世界经济复苏乏力、国际形势动荡变革之际，人们期盼负责任大国为世界发展繁荣注入稳定而持久的力量。",
+  "summary": "二十国集团领导人第二十一次峰会在美国迈阿密举行，讨论世界经济复苏和国际形势。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752196.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "国际形势影响全球金融市场，需关注政策动态。",
+  "cluster_id": "46d5203e1014",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 8807127005394058478,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "70c8c778bff56b54",
@@ -334,16 +484,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "可能影响物流、港口相关板块业绩预期",
   "cluster_id": "8d23e57cc31d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17038523457891340877,
-  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -967,18 +1118,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "557c659146c5",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10134718279022402295,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "ad098e2888168bdc",
@@ -502154,160 +502306,5 @@
   "pushed": false,
   "sh": 10124856033415017279,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "35c193f0768b9f18",
-  "ts": "2026-12-14T18:08:32+08:00",
-  "title": "Five things to watch in markets in the week ahead",
-  "title_zh": "下周市场五大关注点 Investing.com",
-  "body": "",
-  "summary": "Investing.com列出下周市场五大关注点，包括美联储政策、中美关系等。",
-  "url": "https://www.investing.com/news/economy-news/five-things-to-watch-in-markets-in-the-week-ahead-5084738",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响投资者情绪，需关注相关政策和经济数据。",
-  "cluster_id": "e0a73ecbfec1",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 190609275518855414,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "3e6ac0869dc5042f",
-  "ts": "2026-12-14T18:08:09+08:00",
-  "title": "天微电子：拟3570万元收购及增资取得鲸耀科技51%股权",
-  "title_zh": "天微电子：拟3570万元收购鲸耀科技51%股权",
-  "body": "天微电子公告，公司拟通过股权转让及增资相结合的方式合计获取北京鲸耀科技有限公司51.0000%股权，其中以2856万元受让原股东合计持有的191.25万元认缴出资，以0元受让未实缴认缴出资40.32万元并承接实缴义务，同时以714万元增资认购新增认缴出资47.81万元。本次交易对价合计3570万元，分三期支付，业绩承诺方承诺标的公司2027年度、2028年度、2029年度考核净利润分别不低于700万元、805万元、925万元。交易完成后鲸耀科技将成为公司控股子公司并纳入合并报表范围。",
-  "summary": "天微电子拟以3570万元收购鲸耀科技51%股权，分三期支付，业绩承诺方承诺未来三年净利润。",
-  "url": "https://news.10jqka.com.cn/20261214/c682862173.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "可能影响天微电子股价及鲸耀科技相关概念股表现。",
-  "cluster_id": "d56600a77cc0",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2645483380781443276,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "50b383289343b56d",
-  "ts": "2026-12-14T18:07:54+08:00",
-  "title": "三孚股份：拟投建硅烷偶联剂系列产品建设项目及高纯石英砂项目",
-  "title_zh": "三孚股份：拟投建硅烷偶联剂系列产品建设项目及高纯石英砂项目",
-  "body": "金十数据12月14日讯，三孚股份公告，公司拟通过控股子公司唐山三孚新材料有限公司投资年产16.276万吨硅烷偶联剂系列产品建设项目，项目投资金额8401.75万元；拟通过全资子公司唐山三孚电子材料有限公司之全资子公司唐山三孚特种陶瓷有限公司投资建设年产1500吨（一期年产500吨）高纯石英砂项目，项目总投资1.15亿元。",
-  "summary": "三孚股份拟投资建设硅烷偶联剂系列产品和高纯石英砂项目。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "公司投资计划可能影响相关产品市场供应及股价。",
-  "cluster_id": "8d85b650fdb7",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2778554172250096562,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "0ba6e1469d2e54a2",
-  "ts": "2026-12-14T18:07:52+08:00",
-  "title": "渤海化学：拟申请不超过2.63亿元并购贷款支付收购格瑞新材80%股份对价",
-  "title_zh": "渤海化学：拟申请不超过2.63亿元并购贷款支付收购格瑞新材80%股份对价",
-  "body": "渤海化学公告，公司通过支付现金方式收购广东格瑞新材料股份有限公司80%的股份，交易作价3.76亿元。根据公司经济状况和资金使用安排，公司拟向金融机构申请不超过人民币2.63亿元（含本数）的并购贷款，用于支付本次并购项目的部分交易对价，贷款银行、贷款总额、期限和利率等具体事项最终以公司与金融机构签订的合同为准。同时向银行提供格瑞新材80%股权质押作为贷款担保。该事项已于2026年12月14日经公司第十届董事会第三十二次会议审议通过，在董事会审批决策权限范围内，无需提交股东会审议。",
-  "summary": "渤海化学拟申请并购贷款收购格瑞新材80%股份，交易作价3.76亿元。",
-  "url": "https://news.10jqka.com.cn/20261214/c682862160.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "渤海化学股价或受并购消息影响。",
-  "cluster_id": "870bb460bde7",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 11855633212749711745,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dbac1e80ca561a32",
-  "ts": "2026-12-14T18:07:28+08:00",
-  "title": "商务部关于印发国家服务业扩大开放综合试点示范建设第四批最佳实践案例的函",
-  "title_zh": "商务部关于印发国家服务业扩大开放综合试点示范建设第四批最佳实践案例的函",
-  "body": "国家服务业扩大开放综合试点示范（以下简称试点示范）是党中央、国务院部署的重要开放举措，自2015年5月国务院批准在北京率先实施以来，已形成“1（北京示范区）+4（天津等4省市）+6（沈阳等6城市）+9（大连等9城市）”的开放格局。在有关部门支持下，试点示范地区贯彻落实试点任务，开展差异化探索，取得积极成效，形成好经验好做法持续向全国复制推广。近期，商务部商有关部门，选取经营主体评价好、示范带动作用强、风险可控的创新试点举措，提炼形成第四批9项最佳实践案例，现予印发。各地可结合实际情况借鉴实施，提升服务业开放发展水平。（商务部）",
-  "summary": "商务部发布第四批国家服务业扩大开放试点示范最佳实践案例。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeawzz1766805.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "可能促进服务业开放，影响相关行业政策预期。",
-  "cluster_id": "4b81c3796ed5",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 15329096735647379562,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bf59a561576398ef",
-  "ts": "2026-12-14T18:07:17+08:00",
-  "title": "11月M2同比增长7.1％！红利低波ETF华泰柏瑞(512890)近5个交易日吸金超4亿 机构建议”杠铃策略”跨年",
-  "title_zh": "11月M2同比增长7.1％！红利低波ETF华泰柏瑞(512890)近5个交易日吸金超4亿 机构建议”杠铃策略”跨年",
-  "body": "12月14日，市场午后探底回升，沪指涨0.10％，创指涨0.25％。在此背景下，红利低波ETF华泰柏瑞（512890）涨0.48％，报1.251元，换手率 2.86％，日成交额8.26亿元，居同类标的ETF首位。资金面上，红利低波ETF华泰柏瑞（512890）近5个交易日资金净流入4.26亿元，近10个交易日资金净流入2.77亿元，截止2026年12月11日，该ETF流通规模287.19亿元。消息面上，人民银行发布11月金融统计数据报告显示，截至11月末，广义货币（M2）同比增长7.1％，与上月持平；社会融资规模存量同比增长7.0％。两项指标同经济增长、价格总水平预期目标相匹配，反映金融总量稳定增长，对实体经济支持充分有力。中信证券认为，年底阶段建议等待海外压力测试落地，以质量与类红利为底仓跨年。银河证券指出，配置方面，短期以均衡配置思维应对轮动与波动，随着外部扰动逐步消化、国内政策效力显现，市场有望在底部支撑中聚焦结构性机会。操作上，建议投资者采取“杠铃”策略。一端聚焦成长板块，重点布局国产算力、半导体设备材料、AI应用等自主可控链条，外部技术与数据风险下安全概念重要性抬升，关注网络安全配套机会；另一端重视红利资产配置价值，布局银行、煤炭、食品饮料、公用事业、交通运输等板块。投资者可将红利低波ETF华泰柏瑞（512890）作为底仓配置，无股票账户的投资者也可通过其场外联接基金进行配置（A类：007466；C类：007467；I类：022678；Y类：022951）。",
-  "summary": "华泰柏瑞红利低波ETF近5交易日吸金超4亿，机构建议杠铃策略。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "机构建议杠铃策略，关注成长板块和红利资产配置。",
-  "cluster_id": "cf2b3a14648c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12056376418657560068,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
