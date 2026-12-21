@@ -387,17 +387,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "AI技术企业股价波动可能加剧。",
   "cluster_id": "8af82663edab",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 7234121180157169215,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -824,6 +825,31 @@
   "pushed": false,
   "sh": 2611345865392744831,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c1341c29103f7d2d",
+  "ts": "2026-12-21T21:40:58+08:00",
+  "title": "Killing of Pakistani man by India border forces deepens diplomatic tensions",
+  "title_zh": "印巴边境印度部队杀巴男子 深化外交紧张",
+  "body": "Rift between the nuclear-armed neighbours widens, with hostility also spilling into cricket grounds and OTT platforms.",
+  "summary": "印度边境部队杀死巴基斯坦男子，加剧两国外交紧张关系。",
+  "url": "https://www.aljazeera.com/news/2026/12/21/killing-of-pakistani-man-by-india-border-forces-deepens-diplomatic-tensions?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "64755e5ad163",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 985460506060263046,
+  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502564,31 +502590,6 @@
   "pushed": false,
   "sh": 10523700955267233999,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "d53404464a287318",
-  "ts": "2026-12-15T08:25:29+08:00",
-  "title": "中信证券：2027年储能行业由总量普涨迈向结构性分化，建议围绕两条主线布局",
-  "title_zh": "中信证券：2027年储能行业由总量普涨迈向结构性分化，建议围绕两条主线布局",
-  "body": "中信证券研报表示，展望2027年，全球新型储能步入“总量高增、结构切换、盈利分化”新阶段。预计2027年全球新增装机达572.1 GWh（+39.5%）。国内市场随容量电价落地与系统运行费分时优化迎来经济性修复，海外欧洲大储集中交付领跑全球，美国政策底线趋于明朗，AIDC配储与算电协同打开中长期新增量。在碳酸锂跌价释放降本红利、对冲国内消费税上调与出口退税取消的背景下，全产业链盈利收缩有底，但重资产电芯与轻资产集成、高稼动率头部与低稼动尾部之间的分化将进一步拉大，头部集成商与一体化龙头占优势。建议围绕两条主线布局：1）具备高壁垒海外渠道、长期运维（LTSA）粘性与构网/AIDC技术溢价的头部系统集成商与PCS龙头，以及受益于欧澳及新兴市场表后需求、具备深厚本地渠道与产品粘性的户储龙头；2）具备高稼动率、全链内部对冲与海外本土化制造基地的一体化龙头及头部电芯厂。",
-  "summary": "中信证券预测2027年全球储能装机量增长，行业进入结构性分化阶段，建议关注头部系统集成商和一体化龙头。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeemct4367004.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "储能板块相关个股或受关注，需关注行业分化影响。",
-  "cluster_id": "79c612a83bce",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8043035792980986001,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
