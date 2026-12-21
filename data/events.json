@@ -12,17 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "能源类ETF和期货价格可能受影响",
   "cluster_id": "642bd971e019",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15449712802750513891,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -177,6 +178,31 @@
   "engine": "primary"
  },
  {
+  "id": "c942270d21778497",
+  "ts": "2026-12-22T03:25:26+08:00",
+  "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+  "title_zh": "BlackRock、VanEck Solana代币风险评估得分最高",
+  "body": "All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.",
+  "summary": "BlackRock和VanEck旗下12只代币化基金在风险评估框架中获得BBB+及以上评级。",
+  "url": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "可能提升相关代币化产品吸引力",
+  "cluster_id": "4306873d7da7",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 6094783313642949321,
+  "reason": "tier=55 ent=1['blackrock'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "731309b73df54755",
   "ts": "2026-12-22T03:25:25+08:00",
   "title": "格陵兰岛官员：曾担心被美国绑架而制定应急预案",
@@ -189,17 +215,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "10eed32728b2",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 630670541064667681,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -215,16 +242,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 41.0,
+  "score": 42.7,
   "level": "L0",
   "impact": "或引发投资者对相关板块的关注。",
   "cluster_id": "6409d58c3b65",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8322550180793353753,
-  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=14 sev=8 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=14 sev=8 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502432,30 +502460,6 @@
   ],
   "pushed": false,
   "sh": 9306425037119083022,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "39bca2e7652946db",
-  "ts": "2026-12-15T12:23:38+08:00",
-  "title": "金十图示：2026年12月15日（周二）黄金ETF持仓报告",
-  "title_zh": "",
-  "body": "金十图示：2026年12月15日（周二）黄金ETF持仓报告",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b6d38f705cc7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1237254903475751231,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
