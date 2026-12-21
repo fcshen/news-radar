@@ -1,5 +1,30 @@
 [
  {
+  "id": "ae43adbe80efee0f",
+  "ts": "2026-12-21T13:50:27+08:00",
+  "title": "阿里云发布智能媒体服务人声克隆基础版变更通知",
+  "title_zh": "阿里云发布智能媒体服务人声克隆基础版变更通知",
+  "body": "阿里云智能媒体服务人声克隆基础版将升级为 CosyVoice 版本，原基础版声音复刻服务停止提供。已复刻成功的声音不受影响，声音ID不变，可继续使用。",
+  "summary": "阿里云智能媒体服务人声克隆基础版升级为CosyVoice，原基础版服务停止。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewkkw8678920.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c5438ba2c624",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8634971676854541426,
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "4efec0b81d870ac1",
   "ts": "2026-12-21T13:49:10+08:00",
   "title": "Chinese chip players seek Japan expansion despite risks on both sides",
@@ -62,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a3d387e8262d",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3344510331426201700,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -138,17 +164,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4eee29b0a4e9",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4941174315809268586,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "0d2464fa81d906e3",
@@ -502278,31 +502305,6 @@
   "pushed": false,
   "sh": 16293298624559048794,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e64b7a77ae4be7bb",
-  "ts": "2026-12-14T20:15:23+08:00",
-  "title": "外汇局：扩大跨境融资便利主体范围 符合条件的企业原则上可在不超过等值2000万美元额度内申请借用外债",
-  "title_zh": "外汇局：扩大跨境融资便利主体范围 符合条件的企业原则上可在不超过等值2000万美元额度内申请借用外债",
-  "body": "【外汇局：扩大跨境融资便利主体范围 符合条件的企业原则上可在不超过等值2000万美元额度内申请借用外债】国家外汇管理局关于进一步优化跨境投融资便利化政策有关事宜的通知，将扩大跨境融资便利主体范围。创新型中小企业、制造业单项冠军企业、科改示范企业，（国家）企业技术中心、智能工厂梯度培育体系（先进级及以上）以及农业农村部重点实验室名单内企业等科技企业，原则上可在不超过等值1000万美元额度内借用外债。",
-  "summary": "外汇局扩大跨境融资便利主体范围，符合条件企业可申请等值2000万美元外债。",
-  "url": "https://forex.eastmoney.com/a/202612143954891181.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "企业融资渠道拓宽，可能影响资金流向。",
-  "cluster_id": "da68b3be35af",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6310077446104405511,
-  "reason": "tier=55 ent=1['外汇局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
