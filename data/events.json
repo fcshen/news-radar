@@ -1,5 +1,80 @@
 [
  {
+  "id": "9ab62d4ac45517a1",
+  "ts": "2026-12-21T21:20:29+08:00",
+  "title": "报道：特朗普内阁成员因英伟达相关事项爆发争执",
+  "title_zh": "报道：特朗普内阁成员因英伟达相关事项爆发争执",
+  "body": "特朗普内阁成员因英伟达相关事项爆发争执。周五，特朗普在棕榈滩庄园临时召集高层会议，参会官员包括商务部长霍华德·卢特尼克、财政部长斯科特·贝森特、美国贸易代表杰米森·格里尔以及国务卿马可·鲁比奥。 知情人士称，会议气氛激烈。贝森特及其他在场官员质疑卢特尼克前一天在国会证词的真实性；卢特尼克当时试图将未能落实芯片出口管制的责任推给财长等官员。 特朗普试图缓和矛盾，之后在记者面前营造出班子团结一致的姿态。他表示：“这件事基本已经理顺了。”但在台面之下，特朗普正被叠加而来的政治难题缠身：英伟达相关争议持续发酵、共和党内部不满暗流涌动、高级顾问之间分歧加剧，白宫还接连出现人员离职。特朗普已经在为民主党掌控国会、随之而来的各类调查做好准备。知情人士透露，特朗普不断催促幕僚搜集材料用于反击，翻出积压多年的旧怨，还要求起诉政敌。",
+  "summary": "特朗普内阁因英伟达事项发生争执，商务部长卢特尼克与财长贝森特等官员意见不合。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqq2920037.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "美科技股可能受影响",
+  "cluster_id": "fc49cc0852d6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 3042288350572351809,
+  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "8b66ed0426db4f8d",
+  "ts": "2026-12-21T21:20:15+08:00",
+  "title": "据塞尔维亚广播电视台21日报道，塞首都贝尔格莱德附近巴里奇地区军工厂爆炸事故中的一名重症伤者于20日在医院不治身亡，事故",
+  "title_zh": "",
+  "body": "遇难人数升至17人。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3218535",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7abec9921446",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4517482276806825468,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8c9f29e730326dad",
+  "ts": "2026-12-21T21:19:23+08:00",
+  "title": "Syntec Optics（纳斯达克代码：OPTX）获得新订单，进一步扩大其在美国国防现代化中的前沿作用",
+  "title_zh": "Syntec Optics（纳斯达克代码：OPTX）获得新订单，进一步扩大其在美国国防现代化中的前沿作用",
+  "body": "Syntec Optics（纳斯达克代码：OPTX）获得新订单，进一步扩大其在美国国防现代化中的前沿作用。",
+  "summary": "Syntec Optics获得新订单，扩大美国国防业务。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqs1159210.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可能提升公司业绩预期，影响相关产业链股票表现。",
+  "cluster_id": "59c631f91876",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2280182994267412151,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3ab0c32d38ebfbf8",
   "ts": "2026-12-21T21:18:00+08:00",
   "title": "白云山：公司目前没有针对新冠干咳适应症的创新药或特效药",
@@ -333,17 +408,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响相关云服务及设备供应商股价",
   "cluster_id": "2292eb00debe",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13176187446066544650,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502518,80 +502594,5 @@
   "pushed": false,
   "sh": 410116328909598845,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "14338d4e5299c4ba",
-  "ts": "2026-12-15T07:46:28+08:00",
-  "title": "Saudi Arabia expected to host G20 summit in 2030, sources say",
-  "title_zh": "沙特阿拉伯有望成为2030年G20峰会主办国",
-  "body": "DORAL, Floria, Dec 14 (Reuters) - Saudi Arabia is expected to be named as host of the Group of 20 summit in 2030, three people familiar with the plans said on Monday, with an announcement to be included in a closing statement due on Tuesday.US President Donald Trump is hosting a two-day summit of leaders from the G20 major economies at his golf resort near Miami as the United States wraps up its year as the group's rotating president before handing off to Britain for next year.",
-  "summary": "消息人士称，沙特阿拉伯预计将成为2030年G20峰会主办国，相关宣布预计于周二发布。",
-  "url": "https://www.al-monitor.com/originals/2026/12/saudi-arabia-expected-host-g20-summit-2030-sources-say",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1980cb772755",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 5595687226944428388,
-  "reason": "tier=80 ent=1['saudi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "2841f03e09fe6a24",
-  "ts": "2026-12-15T07:46:20+08:00",
-  "title": "俄罗斯新设超额利润税补财源",
-  "title_zh": "俄罗斯新设超额利润税补财源",
-  "body": "【俄罗斯新设超额利润税补财源】日前，俄罗斯总统普京签署了一项法律，规定自2027年1月1日起对矿业冶金企业的超额收入征税，对2026年至2028年开采的矿产资源课税，税款分别在2027年至2029年缴纳，最迟不超过每年4月28日，相关税收计入俄罗斯联邦财政预算，市场普遍称其为“超额利润税法”。",
-  "summary": "俄罗斯总统普京签署法律，自2027年起对矿业冶金企业超额收入征税。",
-  "url": "https://finance.eastmoney.com/a/202612153955075147.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "可能影响相关行业公司盈利预期。",
-  "cluster_id": "7e774de283c7",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2316874988698731739,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "eb640cd7b9a17970",
-  "ts": "2026-12-15T07:46:17+08:00",
-  "title": "全球时尚产业市场规模超1.7万亿美元 行业绿色发展导向鲜明",
-  "title_zh": "全球时尚产业市场规模超1.7万亿美元 行业绿色发展导向鲜明",
-  "body": "12月3日，《全球可持续时尚发展指数报告(2026)》在2026企业家博鳌论坛期间发布。报告显示，基期(2021年)以来，全球可持续时尚发展水平稳步提升，产业可持续转型持续深化。2025年全球可持续时尚发展指数达151.92点，基期以来年均复合增长11.02%。",
-  "summary": "《全球可持续时尚发展指数报告(2026)》发布，全球时尚产业市场规模超1.7万亿美元，可持续时尚发展水平稳步提升。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748715.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "时尚相关板块或受绿色发展趋势影响",
-  "cluster_id": "aaedb03a4845",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17331792208837955139,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
