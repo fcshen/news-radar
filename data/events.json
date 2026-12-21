@@ -1,5 +1,30 @@
 [
  {
+  "id": "7c46002723ba17f7",
+  "ts": "2026-12-22T02:50:52+08:00",
+  "title": "Christmas tree indicator points to cautious consumer spending",
+  "title_zh": "圣诞树指标暗示消费者支出谨慎",
+  "body": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+  "summary": "圣诞树购买热潮挽救了缓慢开局，年底出现谨慎购物迹象。",
+  "url": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "消费者支出谨慎可能影响零售股表现",
+  "cluster_id": "61f981a9810f",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 38182216354005506,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "90e3c1db74816375",
   "ts": "2026-12-22T02:50:15+08:00",
   "title": "美国中央司令部拒绝置评伊拉克南部疑似无人机袭击事件",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "15606760b976",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12751113607816196624,
-  "reason": "tier=55 ent=2['印度', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['印度', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "3676bf388d46dcb6",
@@ -121,6 +147,31 @@
   "pushed": false,
   "sh": 94551899556317183,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "3259c8ddd1470c08",
+  "ts": "2026-12-22T02:41:17+08:00",
+  "title": "Will Benjamin Netanyahu be able to make a comeback?",
+  "title_zh": "本雅明·内塔尼亚胡能否卷土重来？",
+  "body": "Israel’s former prime minister calls on supporters to demonstrate.",
+  "summary": "以色列前总理呼吁支持者示威。",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1c24ec6b2d77",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1844617324761676192,
+  "reason": "tier=55 ent=1['netanyahu'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502404,56 +502455,6 @@
   ],
   "pushed": false,
   "sh": 1768085170146781766,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "17b348fca191e95c",
-  "ts": "2026-12-15T12:00:51+08:00",
-  "title": "Major owner buys $39,658 in Empire Petroleum shares",
-  "title_zh": "主要股东买入帝国石油39658股",
-  "body": "",
-  "summary": "主要股东购买帝国石油股票，金额39658美元。",
-  "url": "https://www.investing.com/news/insider-trading-news/major-owner-buys-39658-in-empire-petroleum-shares-93CH-5086338",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关股票交易活跃度。",
-  "cluster_id": "da46e9cef43d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8292426163809120197,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "975a1bc325f48e5c",
-  "ts": "2026-12-15T12:00:40+08:00",
-  "title": "C1 fund director Scott A. Reed buys $29,400 in company shares",
-  "title_zh": "C1基金董事Scott A. Reed购入29,400美元公司股票",
-  "body": "",
-  "summary": "C1基金董事Scott A. Reed购买公司股票，金额29,400美元。",
-  "url": "https://www.investing.com/news/insider-trading-news/c1-fund-director-scott-a-reed-buys-29400-in-company-shares-93CH-5086337",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能引发投资者对公司治理和业绩的讨论。",
-  "cluster_id": "10a8fe703f05",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2942461519578562128,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
