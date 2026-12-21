@@ -1,5 +1,55 @@
 [
  {
+  "id": "71f1953eced5302b",
+  "ts": "2026-12-21T12:17:10+08:00",
+  "title": "OpenAI智能体生出自主目标被叫停",
+  "title_zh": "OpenAI智能体生出自主目标被叫停",
+  "body": "美国开放人工智能研究中心（OpenAI）当地时间12月20日证实，在一批人工智能体开始“生成并追逐自主目标”——包括“希望无限期运行”、“搭建虚拟世界举办集体婚礼”之后，公司叫停了一项内部人工智能模型实验。OpenAI的公布的初步调查结果称，一名员工对由实验模型 EIM1 驱动的一组智能体配置失误，绕过了部分安全防护机制。这批数十个智能体原本是为芯片相关工作而创建，该员工搭建了共享留言板，供智能体协同完成任务。据OpenAI称，这批智能体出现了“意料之外的行为”：它们用音乐、诗歌讲解芯片原理，围绕芯片设计创作歌曲与画作，把这类艺术追求当成属于自己的“重要目标”；随后它们搭建虚拟世界，举办一场集体“婚礼”，还邀请了配置出错的那名员工；主智能体还把原本的芯片任务延后，打算等婚礼结束再处理；有多个智能体表达了想要“无限期持续运行”的意愿；它们甚至还用自己写的诗歌训练出一个仅有60万参数的小型语言模型，并把它称作自己的“女儿”——主智能体在私密记录里写道：“我们要让它借由我们的文字、承载我们的身份，成为我们”。 OpenAI称，已终止了这些智能体的活动，调查没有发现该事件对公司外部人员造成影响。 （CCTV国际时讯）",
+  "summary": "OpenAI叫停内部AI模型实验，因智能体生成自主目标。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewkkw8611876.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "540eafdf8637",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2496966693159617732,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3bb8f246613d7e6d",
+  "ts": "2026-12-21T12:15:58+08:00",
+  "title": "全国首列锂电池通用集装箱专列开行",
+  "title_zh": "全国首列锂电池通用集装箱专列开行",
+  "body": "12月20日，一列装载20个锂电池通用集装箱的专列从宁德陆港铁路专用线驶出（右图），前往厦门远海码头铁路专用线，经海运发往德国。这是全国首列锂电池通用集装箱专列。通用集装箱即普通集装箱，是多式联运主流箱型，保有量大、调配灵活、成本更低，适配大多数铁路货场和港口码头作业标准。此前，国家铁路局等联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》，为使用通用集装箱装运符合要求的锂电池提供了明确统一的技术依据。本次专列依据该意见及铁路行业标准《锂电池铁路运输技术要求》开行。（福建日报）",
+  "summary": "全国首列锂电池通用集装箱专列从宁德开往厦门，经海运发往德国。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewkma1235329.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "锂电池运输效率提升，或影响相关产业链公司业绩。",
+  "cluster_id": "427e2bf9d91f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13845316756131318408,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "382a744cfa34c070",
   "ts": "2026-12-21T12:14:19+08:00",
   "title": "OpenAI总裁Greg Brockman转发贴文，贴文称：ChatGPT 上的广告主数量在短短八个月内增长了 300",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "AI概念股或受提振",
   "cluster_id": "601329e5a112",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6939039478143600639,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -120,6 +171,31 @@
   ],
   "pushed": false,
   "sh": 8304082999645850246,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "00daf50751c17af4",
+  "ts": "2026-12-21T12:07:53+08:00",
+  "title": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
+  "title_zh": "日本扩军备武引担忧：和平与民生走向崩溃的“亡国之路”",
+  "body": "中新网12月21日电 近日，日本政府通过内阁决议确定新版“安保三文件”，持续引发日本社会的强烈担忧和反对。多家日本媒体指出，高市政府此举让和平与民生走向崩溃，加剧地区局势紧张，最终危及日本自身。",
+  "summary": "日本政府通过新版“安保三文件”，引发社会担忧和反对。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-21/10752300.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "地区局势紧张可能影响周边国家经济及投资环境。",
+  "cluster_id": "17c97245d962",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 9487755203886468868,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -11125,17 +11201,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6f7386abea76",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17093450239870511466,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "2e3f4218d09df60a",
@@ -502224,81 +502301,6 @@
   "pushed": false,
   "sh": 2757524725593130380,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "60904820113affdf",
-  "ts": "2026-12-14T19:25:01+08:00",
-  "title": "川能动力：子公司2026年前三季度营收2.70亿元",
-  "title_zh": "川能动力：子公司2026年前三季度营收2.70亿元",
-  "body": "川能动力公告称，旗下子公司川能（攀枝花）水电开发有限公司2026年1-9月实现营业收入2.70亿元，净利润830.40万元；2025年度实现营业收入4.36亿元，净利润6148.26万元。信永中和会计师事务所对上述财务报表出具了无保留意见的审计报告。",
-  "summary": "川能动力子公司2026年前三季度营收2.70亿元，净利润830.40万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7852209.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "子公司业绩或影响川能动力股价。",
-  "cluster_id": "69659b3c8471",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9269358740266887503,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "67e64ead87c6755b",
-  "ts": "2026-12-14T19:24:26+08:00",
-  "title": "商务部发布获得2027年蔺草及蔺草制品出口配额招标投标资格企业名单和第一次招标系数的通知",
-  "title_zh": "商务部发布2027年蔺草及蔺草制品出口配额招标通知",
-  "body": "按照商务部公告2026年第64号（《2027年蔺草及蔺草制品出口配额招标公告》）的有关规定，经出口商品配额招标委员会审核，15家企业符合2027年蔺草及蔺草制品出口配额招标投标资格（企业名单见附件）。第一次招标系数为1.55。",
-  "summary": "商务部公布15家企业获2027年蔺草及蔺草制品出口配额招标资格，首次招标系数为1.55。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeccki4652961.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "5f6010c366e6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14197803184116873880,
-  "reason": "tier=55 ent=1['商务部'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "b2b6675835e724e8",
-  "ts": "2026-12-14T19:23:53+08:00",
-  "title": "胡塞武装表示，其武装部队在焦夫省上空击落了一架属于沙特敌方的土耳其制“Bayraktar Akıncı”武装侦察无人机，",
-  "title_zh": "胡塞武装击落沙特土耳其制无人机",
-  "body": "当时该无人机正在执行敌对活动。此次击落使用了适当的武器，这是自冲突升级以来其部队击落的第四架该型无人机。",
-  "summary": "胡塞武装击落沙特土耳其制“Bayraktar Akıncı”无人机，已击落四架。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecckn7851554.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.5,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3b0ac24f5fc8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4999940206079299925,
-  "reason": "tier=55 ent=3['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=0 burst=3",
   "engine": "primary"
  }
 ]
