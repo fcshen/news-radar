@@ -1,5 +1,53 @@
 [
  {
+  "id": "4a07a8e7f159b7ed",
+  "ts": "2026-12-21T18:07:44+08:00",
+  "title": "罗马尼亚政府计划本周快速批准2027年预算",
+  "title_zh": "",
+  "body": "罗马尼亚政府计划本周快速批准2027年预算。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyw1273273.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1baf096c9a20",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6084472362277116970,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "2c38779caf08306f",
+  "ts": "2026-12-21T18:05:08+08:00",
+  "title": "Vistra：新的小型模块化反应堆设施预计将创造1000个建筑岗位和100个永久职位",
+  "title_zh": "",
+  "body": "Vistra：新的小型模块化反应堆设施预计将创造1000个建筑岗位和100个永久职位。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 18.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "38e780f803b7",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11162851267907210754,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
   "id": "d704a385504be3da",
   "ts": "2026-12-21T18:04:47+08:00",
   "title": "摩根士丹利料七国集团明年发债规模创纪录 但美国将推动净发行量下降",
@@ -62,16 +110,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "可能提升金融行业网络安全水平，间接影响相关交易安全。",
   "cluster_id": "84358d10196d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12513444721076319989,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "0431739fcb8ca7c3",
+  "ts": "2026-12-21T18:03:00+08:00",
+  "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+  "title_zh": "尼古拉斯·凯奇马尔比乌海滩住宅被围板，仍受巨坑威胁",
+  "body": "Actor Nicolas Cage’s Malibu home has suffered yet another setback, with several parts of the property now being boarded up due to storms—months after it was reported that a massive sinkhole had appeared at the home.",
+  "summary": "尼古拉斯·凯奇位于马尔比乌的海滩住宅因风暴受损，多处被围板，此前已出现巨型塌陷坑。",
+  "url": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "33e69e17299a",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 15548423332272932369,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -113,7 +187,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "e3deb4ad4b8c",
@@ -122,11 +196,12 @@
    "金十数据",
    "华尔街见闻",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 8302889820326108324,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=8 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=10 burst=3",
   "engine": "primary"
  },
  {
@@ -415,16 +490,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f2f93c3ce51f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8494706896624189590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "49e1645231e7e4dc",
@@ -575,6 +651,31 @@
   "pushed": false,
   "sh": 4005391290826170634,
   "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "a2fa8a78bd1eb19a",
+  "ts": "2026-12-21T17:57:11+08:00",
+  "title": "Netflix stock rises after Barron’s highlights buying opportunity",
+  "title_zh": "巴伦周刊称Netflix为买入机会，股价上涨",
+  "body": "",
+  "summary": "巴伦周刊指出Netflix为买入机会，股价上涨。",
+  "url": "https://www.investing.com/news/stock-market-news/netflix-stock-rises-after-barrons-highlights-buying-opportunity-93CH-5097700",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能引发投资者关注Netflix，影响相关ETF表现。",
+  "cluster_id": "7e9b43dc1801",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9479707950227979285,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -954,6 +1055,31 @@
   "engine": "primary"
  },
  {
+  "id": "f8babb3599cc48e5",
+  "ts": "2026-12-21T17:51:56+08:00",
+  "title": "NFL week 15 results point to sportsbook hold rate gains Citi says",
+  "title_zh": "NFL第15周结果显示体育博彩持有率上升 摩根大通称",
+  "body": "",
+  "summary": "NFL第15周比赛结果显示，体育博彩持有率有所上升。",
+  "url": "https://www.investing.com/news/stock-market-news/nfl-week-15-results-point-to-sportsbook-hold-rate-gains-citi-says-93CH-5097694",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5e4f7084fd04",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 553382170819962887,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "890a180e7d6d568b",
   "ts": "2026-12-21T17:51:35+08:00",
   "title": "钱大妈在东北新增多个源头基地，“辽农优品”“黑土优品”直连全国社区生鲜",
@@ -1031,6 +1157,31 @@
   "engine": "primary"
  },
  {
+  "id": "44f410100a313f3e",
+  "ts": "2026-12-21T17:50:48+08:00",
+  "title": "Saab shares rise after new Gripen C/D development order",
+  "title_zh": "萨博股价上涨：Gripen C/D新型订单",
+  "body": "",
+  "summary": "萨博获得Gripen C/D新型战斗机订单，股价上涨。",
+  "url": "https://www.investing.com/news/stock-market-news/saab-shares-rise-after-new-gripen-cd-development-order-5097692",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "航空股可能受益，军工ETF或受提振。",
+  "cluster_id": "1835ccf3e6c3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7076110344461202709,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "c512f7ef11790117",
   "ts": "2026-12-21T17:50:17+08:00",
   "title": "*ST瑞茂：新增诉讼仲裁涉案金额约7.22亿元，部分案件一审、二审判决已出",
@@ -1093,16 +1244,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 47.0,
+  "score": 48.7,
   "level": "L0",
   "impact": "",
   "cluster_id": "540b0a4e2449",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 2008431609764711029,
-  "reason": "tier=55 ent=1['bank of japan'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=55 ent=1['bank of japan'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -1118,16 +1270,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8c582d69c084",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8079686483174791380,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502392,159 +502545,6 @@
   "pushed": false,
   "sh": 5521750843842123514,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1c93c0f85cb649ce",
-  "ts": "2026-12-15T01:40:02+08:00",
-  "title": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始",
-  "title_zh": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始",
-  "body": "波音(BA.N)：预计831人裁员将于2027年2月12日开始；预计4人裁员将于2027年1月22日开始。",
-  "summary": "波音计划于2027年1月和2月分两批裁员，共835人。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.5,
-  "level": "L0",
-  "impact": "波音裁员或影响其供应链及业绩预期。",
-  "cluster_id": "8a5124f335ba",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12306000162492900329,
-  "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "93afad48be04832a",
-  "ts": "2026-12-15T01:39:50+08:00",
-  "title": "UK’s Metropolitan Police arrest senior officers amid corruption probe",
-  "title_zh": "英国伦敦警方高级官员涉嫌腐败被捕",
-  "body": "UK media report that those arrested include a senior officer in the force s anti-corruption unit.",
-  "summary": "英国伦敦警方高级官员在腐败调查中被捕。",
-  "url": "https://www.aljazeera.com/news/2026/12/14/uks-metropolitan-police-arrest-senior-officers-amid-corruption-probe?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7c645092bbef",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9404011610196166977,
-  "reason": "tier=55 ent=1['nio'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d29369dfaee808ee",
-  "ts": "2026-12-15T01:39:10+08:00",
-  "title": "波音公司在12月10日发布的WARN通知中表示，将在华盛顿州的各个地点裁减约835名员工",
-  "title_zh": "",
-  "body": "波音公司在12月10日发布的WARN通知中表示，将在华盛顿州的各个地点裁减约835名员工。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2221771.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "761e354c381b",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1101548624653732701,
-  "reason": "tier=55 ent=1['波音'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=5"
- },
- {
-  "id": "48c2ae95c8f521b1",
-  "ts": "2026-12-15T01:39:03+08:00",
-  "title": "Mexico Probes Suspected Deceptive Recruitment for Ukraine War",
-  "title_zh": "墨西哥调查涉嫌误导招募乌克兰战争志愿者",
-  "body": "Mexico is stepping up efforts to locate its citizens recruited to fight in Ukraine and determine whether they were misled into joining the war, after families appealed to President Claudia Sheinbaum for help.",
-  "summary": "墨西哥调查疑似误导招募其公民参战于乌克兰。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-14/mexico-probes-suspected-deceptive-recruitment-for-ukraine-war",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 96.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "52452e26b029",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 4976215630976548980,
-  "reason": "tier=80 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fa31384e76129053",
-  "ts": "2026-12-15T01:38:47+08:00",
-  "title": "Huawei's HarmonyOS surpasses 100mn devices by fighting app gap",
-  "title_zh": "华为鸿蒙系统设备突破1亿台",
-  "body": "",
-  "summary": "华为鸿蒙操作系统设备安装量超过1亿台，解决应用生态问题。",
-  "url": "https://asia.nikkei.com/spotlight/huawei-crackdown/huawei-s-harmonyos-surpasses-100mn-devices-by-fighting-app-gap",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a21d3f10509a",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 14016060539454757904,
-  "reason": "tier=80 ent=1['huawei'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f4d56e77fb8b51e3",
-  "ts": "2026-12-15T01:38:43+08:00",
-  "title": "马斯克（特斯拉与SpaceX的CEO）、Altman（OpenAI的CEO）、库克（苹果公司高管Tim Cook）出现在",
-  "title_zh": "马斯克、Altman、库克等出席G20餐会",
-  "body": "二十国集团（G20）餐会的客人名单上。 Amodei（Anthropic的CEO）、Pichai（谷歌母公司Alphabet的CEO）。 但黄仁勋（英伟达CEO）和英伟达的代表们并不在名单上。（福克斯新闻）",
-  "summary": "马斯克、Altman、库克等科技界高管出席G20餐会，黄仁勋未在名单上。",
-  "url": "https://wallstreetcn.com/livenews/3215079",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "科技股可能受关注，英伟达未来动态受关注。",
-  "cluster_id": "9386ed7bd83c",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6946035265846986603,
-  "reason": "tier=55 ent=4['苹果', '特斯拉'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
