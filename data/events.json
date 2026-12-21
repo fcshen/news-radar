@@ -1,5 +1,55 @@
 [
  {
+  "id": "fc2a5a5b3e354999",
+  "ts": "2026-12-21T21:34:32+08:00",
+  "title": "GE HealthCare的CareStation 850获得美国FDA 510(k)许可",
+  "title_zh": "GE HealthCare的CareStation 850获得美国FDA 510(k)许可",
+  "body": "GE HealthCare的CareStation 850获得美国FDA 510(k)许可。",
+  "summary": "GE HealthCare的CareStation 850产品获美国FDA 510(k)许可。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqn8545617.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6185a3cf14d6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 788932142923161524,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9ace2c764229278e",
+  "ts": "2026-12-21T21:33:42+08:00",
+  "title": "鲁比奥坦言美伊冲突尚无结束突破口，尽管霍尔木兹海峡能源运输已恢复约八成且伊朗被封锁至国内停班限电，但海峡及外围转运区袭击",
+  "title_zh": "",
+  "body": "不断……点击查看…",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238131",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 98.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "2bd3c1aca512",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 3474812212114962557,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=27 sev=15 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "21e066985f407acc",
   "ts": "2026-12-21T21:32:58+08:00",
   "title": "亚马逊与Instinct在美国通过iMessage和RCS推出AI购物体验",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "91a83dcc8a96",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8602896544530080399,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "97fb122776f6d7f8",
@@ -158,16 +209,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "8f3e6473f67d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7738854944113283455,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "a97b0b730f03ea9e",
@@ -502536,56 +502588,5 @@
   "pushed": false,
   "sh": 7092049113256712846,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "d24fb9dbffc86e86",
-  "ts": "2026-12-15T08:03:13+08:00",
-  "title": "Will the Nvidia scandal help rival chip makers?",
-  "title_zh": "英伟达丑闻，芯片制造商能否分食市场份额？",
-  "body": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
-  "summary": "英伟达CEO涉丑闻，竞争对手或可抢占市场份额。",
-  "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
-  "source": "BBC Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 50.0,
-  "level": "L1",
-  "impact": "芯片行业股价波动可能影响相关ETF表现。",
-  "cluster_id": "beb13955d79b",
-  "sources": [
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 3252939689334474435,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "bfa08ce981d1e03c",
-  "ts": "2026-12-15T08:03:03+08:00",
-  "title": "华泰证券：AI短剧商业化打开美妆增量新空间",
-  "title_zh": "华泰证券：AI短剧商业化打开美妆增量新空间",
-  "body": "华泰证券研报称，AI短剧供给快速扩容、电商链路逐步完善，或为品牌商提供增量曝光及转化场景。红果或是当前商业化变现路径相对清晰的头部平台之一，淘宝短剧/腾讯绿泡泡等亦有布局。部分头部商家已通过AI定制短剧/产品植入等初步尝试，但整体偏早期，投放效果、增量空间、合规边界仍需持续观察。建议关注积极前瞻布局的玩家。",
-  "summary": "华泰证券研报称，AI短剧商业化在美妆领域提供增量曝光及转化场景。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeemcv2053803.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "AI短剧商业化可能影响相关科技公司及电商平台股价。",
-  "cluster_id": "1887e0722e25",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14051314203796440677,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
  }
 ]
