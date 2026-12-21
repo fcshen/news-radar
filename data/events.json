@@ -1,5 +1,29 @@
 [
  {
+  "id": "ab1bafa627215485",
+  "ts": "2026-12-22T05:34:20+08:00",
+  "title": "美国白宫：美国总统特朗普的公告自2027年1月11日美国东部时间凌晨12时01分起生效",
+  "title_zh": "",
+  "body": "美国白宫：美国总统特朗普的公告自2027年1月11日美国东部时间凌晨12时01分起生效。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8412741.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a422152bd328",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 784918019363145611,
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "5bda4642676f48ef",
   "ts": "2026-12-22T05:32:22+08:00",
   "title": "美国白宫：对Anthracite煤炭进口加征100%关税",
@@ -12,16 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 92.2,
+  "score": 94.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "2940c4a422f2",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1766702482436883845,
-  "reason": "tier=55 ent=1['白宫'] pred=2 conv=0 combo=31 rel=21 sev=8 pct=12 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['白宫'] pred=2 conv=0 combo=31 rel=21 sev=8 pct=12 op=N spread=2 burst=1",
+  "tries": 1
  },
  {
   "id": "7bd3cb9d51b999bf",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "96489ae771f2",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1333142180916669828,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "c2af3dbc9b19e50d",
@@ -60,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 87.2,
+  "score": 89.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "54b0012900b2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 4232841583007974820,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=12 op=N spread=2 burst=1",
   "tries": 1
  },
  {
@@ -120,6 +148,31 @@
   "pushed": false,
   "sh": 6278058206622146380,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "b5f668e1c27aabf2",
+  "ts": "2026-12-22T05:26:00+08:00",
+  "title": "Ero Copper faces extended Brazil mine shutdown",
+  "title_zh": "Ero Copper 面临巴西矿山长期关闭",
+  "body": "The shutdown, now approaching four weeks, threatens to derail production growth at one of Ero’s key assets.",
+  "summary": "Ero Copper 巴西矿山关闭近四周，威胁到其生产增长。",
+  "url": "https://www.mining.com/ero-copper-faces-extended-brazil-mine-shutdown/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "可能影响相关铜矿股表现",
+  "cluster_id": "efabed62ce0a",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 15270547021089336099,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "ad3564a7b606f018",
@@ -1389,6 +1442,31 @@
   "pushed": false,
   "sh": 13836050330223835790,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c2ceae91e80012c9",
+  "ts": "2026-12-22T05:00:00+08:00",
+  "title": "Pentagon lifts Yukon tungsten backing to $29.5 million",
+  "title_zh": "五角大楼提升育空钨支持至2950万美元",
+  "body": "The new funding will support groundwater monitoring, geotechnical investigations and engineering design.",
+  "summary": "五角大楼为育空钨项目提供2950万美元资金，用于地下水监测、地质调查和工程设计。",
+  "url": "https://www.mining.com/pentagon-lifts-yukon-tungsten-backing-to-29-5-million/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b52e1d3e5279",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 16500637335031818373,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -5041,16 +5119,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "94fe50700792",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15072089675870261672,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502351,80 +502430,5 @@
   "pushed": false,
   "sh": 227723158129869582,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "2a05f8454aaa8bc6",
-  "ts": "2026-12-15T13:47:45+08:00",
-  "title": "India’s Rush to Avert Edible Oil Shortage Leaves Ships Stranded",
-  "title_zh": "印度抢购食用油应对厄尔尼诺，船只滞留港口",
-  "body": "India’s rush to stockpile edible oils ahead of potential El Niño-related shortages has created a glut for the world’s biggest importer that’s overwhelming storage tanks and leaving dozens of vessels stranded at ports.",
-  "summary": "印度为应对厄尔尼诺可能导致的食用油短缺而抢购，导致全球最大进口国库存过剩，港口船只滞留。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-15/india-edible-oil-shortage-el-nino-ships-stranded-storage-tanks",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "食用油价格波动可能影响相关期货和A股公司业绩",
-  "cluster_id": "df58835635d8",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 4879404737343130113,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a117e8c288d88946",
-  "ts": "2026-12-15T13:47:19+08:00",
-  "title": "伊拉克为维持石油出口，向买家提供大幅折扣，却意外为国际贸易巨头创造丰厚利润",
-  "title_zh": "",
-  "body": "维多等巨头凭借船队和资金优势抢占市场，部分交易单船利润高达3000万美元。点击查看",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237638",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4c2ecb2046a7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10966864211039052182,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "00c3298bda56ffa8",
-  "ts": "2026-12-15T13:47:13+08:00",
-  "title": "腾讯WorkBuddy：近50家国内AI创作工具平台首选接入",
-  "title_zh": "腾讯WorkBuddy：近50家国内AI创作工具平台首选接入",
-  "body": "【腾讯WorkBuddy：近50家国内AI创作工具平台首选接入】腾讯WorkBuddy方面向记者透露，Flova、开拍、LibTV、美图设计室、Nova AI、OiiOii、TapNow、WorkRally、阅文短视频助手等近50家国内头部AI创作工具平台，首选WorkBuddy并上线\"Buddy应用\"，覆盖漫剧、短视频、有声播客、音乐等近20个内容品类。",
-  "summary": "腾讯WorkBuddy接入近50家国内AI创作工具平台，覆盖多个内容品类。",
-  "url": "https://finance.eastmoney.com/a/202612153955652980.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "AI创作工具普及可能影响相关行业公司业绩。",
-  "cluster_id": "17eb26d29666",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9967803480576886861,
-  "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
