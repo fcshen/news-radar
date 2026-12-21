@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "892668f3a01bec69",
+  "ts": "2026-12-22T01:20:08+08:00",
+  "title": "Read ‘The Wages of Destruction’ During Your Holiday Break",
+  "title_zh": "在假期阅读《毁灭的代价》",
+  "body": "If we’re lucky enough to get a break.",
+  "summary": "Bloomberg Markets建议在假期阅读《毁灭的代价》。",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-21/read-the-wages-of-destruction-during-your-holiday-break",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6ec99e25c793",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 12454712762354845072,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b3594665c1e945ef",
   "ts": "2026-12-22T01:18:03+08:00",
   "title": "墨西哥总统辛鲍姆：古巴医生给了我们极大帮助",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d76411925a38",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15494049837855854211,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -111,18 +137,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "756cde6be4c2",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7605307974320910622,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "6684f33896c61217",
@@ -174,6 +201,31 @@
   "pushed": false,
   "sh": 2210434042719067852,
   "reason": "tier=55 ent=2['土耳其', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "a8b6e09d9123767c",
+  "ts": "2026-12-22T01:08:05+08:00",
+  "title": "Russia accused of involvement in deadly Serbia factory blasts",
+  "title_zh": "俄罗斯涉嫌参与塞尔维亚工厂爆炸事件",
+  "body": "US intelligence reportedly links Russia’s military intelligence agency to deadly blasts in Serbia.",
+  "summary": "美国情报机构称俄罗斯军事情报机构与塞尔维亚致命爆炸有关。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5dfe435e69e8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 11066678315915414564,
+  "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "baea0c7934ba7b15",
@@ -576,6 +628,31 @@
   "engine": "primary"
  },
  {
+  "id": "15b97a276b60d237",
+  "ts": "2026-12-22T01:00:00+08:00",
+  "title": "Rory Stewart: The United States may no longer be on our side",
+  "title_zh": "Rory Stewart：美国可能不再站在我们这边",
+  "body": "UK political pundit Rory Stewart says middle powers must understand that the US could no longer be on their side.",
+  "summary": "英国政治评论员Rory Stewart表示，中间力量必须认识到美国可能不再支持他们。",
+  "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/21/rory-stewart-the-united-states-may-no-longer-be-on-our-side?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9c9c8d3b89d9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4324358357517463704,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "31c9935d8163ed00",
   "ts": "2026-12-22T00:59:57+08:00",
   "title": "声明称，国际货币基金组织目前预计利比亚经济在2026年将出现收缩，而10月份的预估为增长3.3%",
@@ -823,6 +900,31 @@
   "pushed": false,
   "sh": 5323541821073454273,
   "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d5d891ef486bd428",
+  "ts": "2026-12-22T00:51:09+08:00",
+  "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+  "title_zh": "耶路撒冷日报：以色列青少年在药店外高喊‘阿拉伯人去死’",
+  "body": "Pro-Netanyahu protests target Palestinian citizens of Israel, while Israeli forces continue raids in the West Bank.",
+  "summary": "以色列青少年在药店外抗议，高喊反阿拉伯口号，同时以色列军队在约旦河西岸继续进行突袭。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fa927da26609",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10062698541558546432,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "84577b635039919d",
@@ -502381,106 +502483,6 @@
   "pushed": false,
   "sh": 9272496370159307893,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8084f0495d5fcb61",
-  "ts": "2026-12-15T11:13:14+08:00",
-  "title": "Read the email threatening to end the Lakers' TV deal",
-  "title_zh": "Charter Communications威胁终止湖人队电视转播协议",
-  "body": "Charter Communications informed the Lakers on Monday that it plans to stop paying the team its annual TV rights fees as soon as Dec. 31.",
-  "summary": "Charter Communications通知湖人队，计划从12月31日起停止支付其年度电视转播权费用。",
-  "url": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9f37f64e1e31",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 972905081588026504,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4fab68d2539c34cd",
-  "ts": "2026-12-15T11:12:56+08:00",
-  "title": "AI时代攻防赛跑加速：网络威胁被放大 美国多家金融机构又中招了！",
-  "title_zh": "AI时代攻防赛跑加速：网络威胁被放大 美国多家金融机构又中招了！",
-  "body": "【AI时代攻防赛跑加速：网络威胁被放大 美国多家金融机构又中招了！】人工智能（AI）技术的快速发展，迫使美国金融机构加快升级网络安全防护体系，这引发了人们对该行业在控制成本的同时保护客户能力的新疑问。然而，各大银行及金融机构接连出现系统宕机、网络安全事件，这场安全军备竞赛的紧迫性进一步加剧。",
-  "summary": "美国金融机构遭遇连续网络安全事件，系统宕机。",
-  "url": "https://insurance.eastmoney.com/a/202612153955567797.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "金融机构网络安全事件可能影响市场信心。",
-  "cluster_id": "7319cec08b15",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16879721770285704207,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "85d24ff7e60f5bc8",
-  "ts": "2026-12-15T11:12:41+08:00",
-  "title": "Capstone extends $11.5M credit facility with Beacon Bank to 2029",
-  "title_zh": "Capstone延长与Beacon Bank的1.15亿美元信贷额度至2029年",
-  "body": "",
-  "summary": "Capstone与Beacon Bank延长1.15亿美元信贷额度至2029年。",
-  "url": "https://www.investing.com/news/company-news/capstone-extends-115m-credit-facility-with-beacon-bank-to-2029-93CH-5086256",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "067489051d40",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7726702864780403764,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7bdbf7f5d9b835f7",
-  "ts": "2026-12-15T11:12:41+08:00",
-  "title": "SuperCom wins monitoring contract in Georgia and South Carolina",
-  "title_zh": "SuperCom获乔治亚州和南卡罗来纳州监控合同",
-  "body": "",
-  "summary": "SuperCom在乔治亚州和南卡罗来纳州赢得监控合同。",
-  "url": "https://www.investing.com/news/company-news/supercom-wins-monitoring-contract-in-georgia-and-south-carolina-93CH-5086254",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "377c7e9c9291",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10591723579575352309,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
