@@ -1,5 +1,30 @@
 [
  {
+  "id": "2ad1a63a6789e068",
+  "ts": "2026-12-21T13:36:10+08:00",
+  "title": "Hong Kong police on the hunt for 4 men suspected of attacking couple with knives",
+  "title_zh": "香港警方搜捕4名涉嫌用刀攻击夫妇的男子",
+  "body": "Hong Kong police are searching for four men suspected of attacking a couple with knives in Yuen Long in the early hours of Monday. Police said the couple were waiting for a friend in their car outside a convenience store in Hung Shui Kiu when another vehicle pulled up alongside them. Four men armed with knives attacked the pair before getting back into their vehicle and fleeing the scene. The man was cut on the forearm, while the woman sustained cuts to her fingers and arm. By the time officers...",
+  "summary": "香港警方正在搜捕4名涉嫌在元朗用刀攻击一对夫妇的男子。",
+  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378816/hong-kong-police-hunt-4-men-suspected-attacking-couple-knives",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7130964d5adb",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9591996476020220569,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "288d4b380643849d",
   "ts": "2026-12-21T13:33:56+08:00",
   "title": "台湾加权指数收涨2.82%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "31c47daebf6c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10401154492024166409,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ac119dc844be37db",
@@ -575,6 +601,31 @@
   "engine": "primary"
  },
  {
+  "id": "96b3c6d07da0f94f",
+  "ts": "2026-12-21T13:23:38+08:00",
+  "title": "国产大飞机C919实现港澳航点全覆盖，国防ETF鹏华涨超3%",
+  "title_zh": "国产大飞机C919实现港澳航点全覆盖，国防ETF鹏华涨超3%",
+  "body": "【国产大飞机C919实现港澳航点全覆盖，国防ETF鹏华涨超3%】军工板块强势拉升，消息面上，中国东航新开国产大飞机C919“上海浦东—澳门”定期航线。首航航班MU2007由全球首架空地互联版C919客机执飞，这也标志着C919飞向澳门的第一条定期客运航线正式开通，国产大飞机C919实现港澳航点全覆盖。",
+  "summary": "中国东航新开C919上海浦东至澳门航线，C919实现港澳航点全覆盖。",
+  "url": "https://finance.eastmoney.com/a/202612213960132624.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "军工板块可能受提振",
+  "cluster_id": "b52e77818222",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8941413588242827950,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "89cbd9d2b2fd15d2",
   "ts": "2026-12-21T13:23:36+08:00",
   "title": "香港交易所表示，一家券商在疑似遭受网络攻击后暂停交易",
@@ -1014,16 +1065,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "万泰生物股价可能受此投资消息影响。",
   "cluster_id": "09eca8735eeb",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 3174083582664800012,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502243,58 +502295,6 @@
   "pushed": false,
   "sh": 16450851078538766353,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7e031a722b146298",
-  "ts": "2026-12-14T20:08:27+08:00",
-  "title": "国家外汇局：统筹人民币国际化与资本项目开放，加大跨境融资便利化的政策供给",
-  "title_zh": "国家外汇局：统筹人民币国际化与资本项目开放，加大跨境融资便利化的政策供给",
-  "body": "金十数据12月14日讯，近日，国家外汇管理局党组书记、局长朱鹤新主持召开党组（扩大）会议。会议强调，深化贸易便利化改革，支持跨境电商等贸易新业态发展，优化服务贸易跨境资金结算。统筹人民币国际化与资本项目开放，加大跨境融资便利化的政策供给，深化外商直接投资外汇管理改革。加强预期管理，讲好中国外汇故事。积极支持高质量共建“一带一路”。积极支持区域开放发展，支持上海、香港国际金融中心建设，支持自贸试验区高质量发展。",
-  "summary": "国家外汇局强调深化贸易便利化，支持跨境电商，优化服务贸易跨境资金结算，加大跨境融资便利化政策供给。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "人民币国际化及资本项目开放政策可能影响跨境资金流动和金融市场。",
-  "cluster_id": "7708b34b17bf",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17211559502419358991,
-  "reason": "tier=55 ent=1['外汇局'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "819a25fb86b04855",
-  "ts": "2026-12-14T20:08:25+08:00",
-  "title": "API定价为每百万Token输入1元、输出4元，缓存命中的输入价格为0.1元",
-  "title_zh": "API定价为每百万Token输入1元、输出4元，缓存命中的输入价格为0.1元",
-  "body": "目前，摩尔线程MTT S5000、寒武纪MLU590、沐曦C500等国产芯片已完成专项适配与性能调优。商汤大装置上的国产芯片已承接日均万亿级Token的在线推理负载。",
-  "summary": "摩尔线程、寒武纪、沐曦等国产芯片完成适配，商汤大装置日均处理万亿级Token。",
-  "url": "https://wallstreetcn.com/livenews/3214939",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "国产芯片性能提升，或影响相关产业链公司股价。",
-  "cluster_id": "c5da4a35e21d",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14186005818888086985,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
