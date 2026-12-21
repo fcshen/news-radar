@@ -1,5 +1,55 @@
 [
  {
+  "id": "79bfbbf90e021fad",
+  "ts": "2026-12-21T19:52:04+08:00",
+  "title": "光迅科技公告，黄宣泽先生按有关干部管理规定，达到退出干部岗位的年龄，申请辞去公司董事、董事长、董事会战略与可持续发展委员",
+  "title_zh": "光迅科技：黄宣泽辞去董事、董事长等职务",
+  "body": "会主任委员职务，辞职自公司收到辞职报告之日起生效，辞任后继续在公司工作。2026年12月18日，公司第八届董事会第十四次会议选举董事胡强高先生为第八届董事会董事长，同时担任董事会战略与可持续发展委员会主任委员，任期至第八届董事会任期届满。胡强高先生现任公司董事、总经理。公司将尽快办理法定代表人工商变更登记手续。",
+  "summary": "黄宣泽因年龄原因辞去光迅科技董事、董事长等职务，胡强高接任。",
+  "url": "https://wallstreetcn.com/livenews/3218485",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "公司管理层变动可能影响短期股价波动",
+  "cluster_id": "dd55b6106c63",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9603560962893675977,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "b96444d158e48a8d",
+  "ts": "2026-12-21T19:50:26+08:00",
+  "title": "2027年1月美联储加息概率稳步攀升，美元回调难以单骑救主",
+  "title_zh": "",
+  "body": "点击观看伽玛直播分析>",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 92.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "936bedf12f06",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 9662263206555490872,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "566b06474485c341",
   "ts": "2026-12-21T19:50:18+08:00",
   "title": "高盛：全球油市是否处于供应过剩状态仍存不确定性",
@@ -123,6 +173,31 @@
   "pushed": false,
   "sh": 6256417882600220933,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
+ },
+ {
+  "id": "6772d92db2d48a02",
+  "ts": "2026-12-21T19:48:30+08:00",
+  "title": "沿黄九城聚首银川建科创协作机制 共促区域协同创新",
+  "title_zh": "沿黄九城聚首银川建科创协作机制 共促区域协同创新",
+  "body": "中新网银川12月21日电 (记者 李佩珊)12月21日，沿黄流域省会城市科技合作联席会在宁夏银川举办。本次会议以“聚力沿黄协同创新 共筑流域科创未来”为主题，由宁夏科技厅主办，银川、乌鲁木齐、西宁、兰州、呼和浩特、西安、太原、郑州、济南九座沿黄省会城市科技局及宁夏生产力促进中心联合承办，搭建跨区域科创协同发展平台。",
+  "summary": "沿黄九城科技合作联席会在银川举办，旨在搭建跨区域科创协同发展平台。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752492.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "区域科技创新合作可能影响相关科技企业及产业链发展。",
+  "cluster_id": "3eb14df1bc12",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 4741873160758259012,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "dd279ffad65f7680",
@@ -6436,17 +6511,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "6ac781d732f8",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8415628671280619959,
-  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "056a869f26b78bbc",
@@ -502549,81 +502625,6 @@
   "pushed": false,
   "sh": 845221351290573146,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6c59ae430d13b8d3",
-  "ts": "2026-12-15T05:41:04+08:00",
-  "title": "Test Your ETF Knowledge In Our IQ Test",
-  "title_zh": "Bloomberg ETF IQ 测试 ETF 知识",
-  "body": "Bloomberg’s Scarlet Fu puts Joel Weber, Eric Balchunas, and Valerie Grimba, director and global ETF strategy at RBC Capital Markets to the test on “Bloomberg ETF IQ” in this week’s edition of “IQ Test.” (Source: Bloomberg)",
-  "summary": "Bloomberg Markets 发布 ETF 知识测试，RBC Capital Markets ETF 策略团队参与。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-14/test-your-etf-knowledge-in-our-iq-test-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "900aff1a3809",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 73794741998738147,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8faaf74710b16c54",
-  "ts": "2026-12-15T05:40:37+08:00",
-  "title": "以色列军方表示，在识别到这些地点有真主党“活动”后，实施了打击",
-  "title_zh": "",
-  "body": "以色列军方表示，在识别到这些地点有真主党“活动”后，实施了打击。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeeevv4371914.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aa743a45cb9d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8046240464083224667,
-  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "efdd889c12cddd9e",
-  "ts": "2026-12-15T05:40:22+08:00",
-  "title": "PACOM, state of Hawaii using AI to detect potential biothreats",
-  "title_zh": "PACOM、夏威夷州利用AI检测潜在生物威胁",
-  "body": "“The intelligence record is really quite clear” on China’s pursuit of bioweapons, Adm. Paparo said.",
-  "summary": "PACOM和夏威夷州正利用AI技术检测潜在生物威胁。",
-  "url": "https://www.defenseone.com/threats/2026/12/pacom-state-hawaii-using-ai-detect-potential-biothreats/417779/",
-  "source": "国防一号DefenseOne",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aea07080c517",
-  "sources": [
-   "国防一号DefenseOne"
-  ],
-  "pushed": false,
-  "sh": 696239652414638185,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
