@@ -1,5 +1,31 @@
 [
  {
+  "id": "e14551134ee24ad9",
+  "ts": "2026-12-22T01:52:15+08:00",
+  "title": "英政府人士匿名批评国王 伯纳姆表示将彻查",
+  "title_zh": "英政府人士匿名批评国王 伯纳姆表示将彻查",
+  "body": "据英国媒体21日报道，英国首相伯纳姆表示，正在调查政府内部针对英国国王查尔斯三世的匿名批评，并将对相关责任人采取行动。伯纳姆17日就名为“英国希望”的十年发展计划发表讲话时说，本届政府将推动立法，以一个由各地区民选代表组成的参议院取代现有的主要由终身及世袭贵族组成的议会上院，根据下一次英国大选的投票结果产生参议院成员。同日，英国白金汉宫发言人对媒体表示，正在与政府就进一步的细节展开讨论。英国广播公司报道指出，白金汉宫罕见发声，体现国王对改革上议院计划的顾虑。英国保守党党首巴德诺赫指责政府“挑衅白金汉宫”。据英国《泰晤士报》19日报道，有政府人士批评白金汉宫的介入是“未经选举的君主”为“未经选举的贵族”辩护，称公众不会认可。伯纳姆表示，他已向王室保证，这些政府人士的话不代表他本人观点，目前相关调查正在进行中，将对相关责任人“采取行动”。英国议会由君主、上院和下院组成。下院议员经大选投票确定。上院议员主要由首相提名、经君主任命的终身及世袭贵族组成，还包括部分英国国教会高级主教。(新华社)",
+  "summary": "英国首相伯纳姆调查匿名批评国王事件，政府推动上议院改革。",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexsen1062154.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 35.1,
+  "level": "L0",
+  "impact": "英国政治改革可能影响其经济政策。",
+  "cluster_id": "96e6341232a4",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1546372852898222487,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "21b0b9cadd12f623",
   "ts": "2026-12-22T01:51:09+08:00",
   "title": "LME期铜收涨46美元，报12002美元/吨",
@@ -12,16 +38,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "323967740004",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 15135511898199810154,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
+  "tries": 1
  },
  {
   "id": "0a7c0cad83e305a8",
@@ -2555,16 +2583,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 67.2,
+  "score": 69.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1061c0af47f7",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17005225757253418347,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "00be9be2e502ffb9",
@@ -502437,32 +502466,6 @@
   "pushed": false,
   "sh": 3083818683611051088,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b8cb38fff77c2e0b",
-  "ts": "2026-12-15T11:29:24+08:00",
-  "title": "Hong Kong stocks near 3-week low on AI investment angst and slow China economy",
-  "title_zh": "香港股市因AI投资担忧及中国经济放缓逼近三周低点",
-  "body": "Hong Kong stocks retreated on Tuesday, with the benchmark gauge hovering around a three-week low, as concerns about the durability of artificial-intelligence infrastructure lingered and the latest data showed China’s economy remained sluggish. The Hang Seng Index fell 1.2 per cent to 22,064.08 as of 11.26am local time, approaching a level not seen since November 25. The Hang Seng Tech Index dropped 1.4 per cent. On the Chinese mainland, the CSI 300 Index slipped 0.3 per cent, while the...",
-  "summary": "香港股市下跌，恒生指数逼近三周低点，人工智能基础设施可持续性担忧及中国经济数据疲软。",
-  "url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "AI相关股票可能承压，中国经济数据影响市场情绪。",
-  "cluster_id": "e20947875d30",
-  "sources": [
-   "SCMP",
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 957540169966035466,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
