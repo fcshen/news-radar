@@ -1,5 +1,30 @@
 [
  {
+  "id": "1494cece54459e82",
+  "ts": "2026-12-22T04:54:16+08:00",
+  "title": "扎波罗热传出爆炸声",
+  "title_zh": "",
+  "body": "扎波罗热传出爆炸声。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwnh2743976.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b660d3fe1a69",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10942168203088955746,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "a894ddb6e7d6060b",
   "ts": "2026-12-22T04:51:51+08:00",
   "title": "新西兰联储主席Breman：逐步收紧政策仍然合适",
@@ -94,6 +119,31 @@
   "pushed": false,
   "sh": 9801903546914553626,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "6989a807564eb175",
+  "ts": "2026-12-22T04:50:07+08:00",
+  "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
+  "title_zh": "新西兰央行行长：弱势纽元加剧通胀斗争",
+  "body": "New Zealand’s battered currency, which hit a 17-year low last week, is complicating the Reserve Bank’s fight against inflation, Governor Anna Breman said.",
+  "summary": "新西兰央行行长表示，新西兰货币贬值加剧了其对抗通胀的难度。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-21/rbnz-s-breman-says-weak-kiwi-dollar-problematic-in-inflation-fight",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.6,
+  "level": "L0",
+  "impact": "新西兰货币贬值可能影响出口企业盈利，进而影响相关股票和商品期货表现。",
+  "cluster_id": "869bf699e7b2",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2001649832786032864,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "85af2b36e2c8c9a7",
@@ -502385,54 +502435,5 @@
   "sh": 7372725084827535208,
   "reason": "tier=55 ent=1['软银'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "154a84aa2033518c",
-  "ts": "2026-12-15T13:17:49+08:00",
-  "title": "Australian lithium miners feel chill as China battery glut looms",
-  "title_zh": "澳大利亚锂矿商面临中国电池市场过剩压力",
-  "body": "",
-  "summary": "澳大利亚锂矿商因中国电池市场过剩担忧情绪降温。",
-  "url": "https://asia.nikkei.com/spotlight/supply-chain/australian-lithium-miners-feel-chill-as-china-battery-glut-looms",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 56.0,
-  "level": "L1",
-  "impact": "锂矿股可能承压",
-  "cluster_id": "7617eb04dc2b",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 9827913364010588685,
-  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6c84408745332150",
-  "ts": "2026-12-15T13:17:27+08:00",
-  "title": "据俄罗斯《生意人报》报道，大众汽车在俄罗斯的债权人——Kameya股份公司（JSC Kameya）已正式撤回撤销卡卢加（",
-  "title_zh": "",
-  "body": "Kaluga）汽车工厂出售交易的法律申请。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtp4397532.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "99ca68944332",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8063116611104350555,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
