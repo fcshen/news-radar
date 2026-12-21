@@ -1,5 +1,54 @@
 [
  {
+  "id": "6b41d9f19d0d03b5",
+  "ts": "2026-12-21T18:21:55+08:00",
+  "title": "全球基金在交易日前净买入价值1043亿卢比的印度股票",
+  "title_zh": "",
+  "body": "全球基金在交易日前净买入价值1043亿卢比的印度股票。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuyu3065590.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "590883a24fb8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10383333597338854505,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "d4d8628213f5c3e0",
+  "ts": "2026-12-21T18:21:15+08:00",
+  "title": "中巴经济走廊能源工作组第十一次会议召开",
+  "title_zh": "中巴经济走廊能源工作组第十一次会议召开",
+  "body": "12月16日，中巴经济走廊能源工作组第十一次会议由中国国家能源局总工程师刘德顺与巴基斯坦能源（电力）部辅秘胡马云·汗以视频方式共同召开。会议回顾和展望中巴经济走廊能源合作情况，并就相关合作议题交流意见。",
+  "summary": "中巴经济走廊能源工作组召开第十一次会议，讨论能源合作。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8662244.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "能源合作进展可能影响相关企业业绩",
+  "cluster_id": "83cddea40957",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11738846856524876401,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "8c9c86c393dc2539",
   "ts": "2026-12-21T18:21:06+08:00",
   "title": "国家医保局：建立新药首发价格形成机制，新规明年1月1日起实施",
@@ -12,16 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "新药定价机制可能影响医药股估值和研发投入。",
   "cluster_id": "12ddfaaead5b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4948560480758392872,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -350,6 +401,31 @@
   "engine": "primary"
  },
  {
+  "id": "b6a1bf36161ff2ae",
+  "ts": "2026-12-21T18:16:19+08:00",
+  "title": "英集芯：拟向全资子公司珠海英集芯增资2亿元",
+  "title_zh": "英集芯：拟向全资子公司珠海英集芯增资2亿元",
+  "body": "【英集芯：拟向全资子公司珠海英集芯增资2亿元】英集芯(688209.SH)公告称，公司拟以自有资金向全资子公司珠海英集芯增资2亿元，增资后其注册资本由4.1亿元增至6.1亿元。",
+  "summary": "英集芯拟向全资子公司珠海英集芯增资2亿元，注册资本将增至6.1亿元。",
+  "url": "https://finance.eastmoney.com/a/202612213960314565.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "英集芯增资可能影响公司财务状况及未来发展预期。",
+  "cluster_id": "418684598d23",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16797704742915290943,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "f26811cd875cae3b",
   "ts": "2026-12-21T18:16:11+08:00",
   "title": "欣旺达(300207)：欣旺达：关于回购股份事项前十名股东及前十名无限售条件股东持股情况的公告",
@@ -443,11 +519,12 @@
   "cluster_id": "ee3bc7bb2a01",
   "sources": [
    "深交所公告",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8670802595404642776,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "bbbc996bd4fee703",
@@ -462,17 +539,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "人工智能概念股可能受关注。",
   "cluster_id": "dac24b9e8fed",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15114499999152870060,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -623,6 +701,31 @@
   "pushed": false,
   "sh": 4285627015849194266,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
+  "id": "62ffa5cd3b6f81d4",
+  "ts": "2026-12-21T18:14:05+08:00",
+  "title": "Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi",
+  "title_zh": "伊朗13岁女孩球场入侵，获女性权益活动家赞扬",
+  "body": "Arefeh Azimi, 13, was not wearing the mandatory headscarf when she ran onto the pitch during a football match.",
+  "summary": "13岁女孩在足球比赛中未戴头巾闯入球场。",
+  "url": "https://www.aljazeera.com/sports/2026/12/21/iran-pitch-invader-13-hailed-by-womens-rights-activist-narges-mohammadi?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fa3450e7bee1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9448904759107748617,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "b8caffc07599e211",
@@ -798,6 +901,31 @@
   "pushed": false,
   "sh": 14893948026159156160,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "ff39b83ce81126d7",
+  "ts": "2026-12-21T18:11:01+08:00",
+  "title": "Road crash in UAE’s Sharjah kills 12",
+  "title_zh": "阿联酋沙迦车祸致12死31伤",
+  "body": "At least 31 people injured in highway accident, 11 of them seriously, Sharjah police said.",
+  "summary": "阿联酋沙迦发生车祸，造成12人死亡，31人受伤，其中11人伤势严重。",
+  "url": "https://www.aljazeera.com/news/2026/12/21/road-crash-in-uaes-sharjah-kills-12?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a983e4b9d561",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1198665467774663428,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -1361,6 +1489,31 @@
   "pushed": false,
   "sh": 688044560166934039,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
+ },
+ {
+  "id": "8e18c201114c3071",
+  "ts": "2026-12-21T18:01:39+08:00",
+  "title": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
+  "title_zh": "十四届全国人大财政经济委员会原副主任委员易炼红被“双开”",
+  "body": "中新网12月21日电 据中央纪委国家监委网站消息，经中共中央批准，中央纪委国家监委对第二十届中央委员、十四届全国人大财政经济委员会原副主任委员易炼红严重违纪违法问题进行了立案审查调查。",
+  "summary": "易炼红被查，涉嫌严重违纪违法。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752448.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 39.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bf544d0a7da7",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3642518874630263930,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "df6cbf75a00dd416",
@@ -2355,16 +2508,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 31.0,
+  "score": 33.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "3601dd21b163",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 6018077423197784064,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -5193,17 +5347,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司战略调整可能影响股价及投资者预期。",
   "cluster_id": "b2c16890e7c4",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18428810530387201229,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502409,152 +502564,6 @@
   "pushed": false,
   "sh": 9997853601381451530,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4fb2e344e13df056",
-  "ts": "2026-12-15T02:03:58+08:00",
-  "title": "里奇·汉德勒收购了Bond Hospitality的少数股权",
-  "title_zh": "",
-  "body": "里奇·汉德勒收购了Bond Hospitality的少数股权。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2232791.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8b8b7b05e603",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2452222755589407112,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f46d7d314ee74ea7",
-  "ts": "2026-12-15T02:02:32+08:00",
-  "title": "哥伦比亚考卡省武装袭击死亡人数升至15人",
-  "title_zh": "",
-  "body": "哥伦比亚考卡省武装袭击死亡人数升至15人。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2232139.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4abf5c1c7a6b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13659726690364346464,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "fa267fba166fdf3a",
-  "ts": "2026-12-15T02:01:25+08:00",
-  "title": "巴西基准股票指数圣保罗证交所指数 下跌逾 1%",
-  "title_zh": "",
-  "body": "巴西基准股票指数圣保罗证交所指数 下跌逾 1%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2231625.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "74e1f591e022",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10531458987890258910,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "548770eb81076bbf",
-  "ts": "2026-12-15T02:01:15+08:00",
-  "title": "巴西12月13日当周贸易顺差为14.59亿美元",
-  "title_zh": "",
-  "body": "巴西12月13日当周贸易顺差为14.59亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecufx2810459.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0582324de937",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13990139118074782589,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "633913b28239aa9e",
-  "ts": "2026-12-15T02:00:55+08:00",
-  "title": "卡尼告诉二十国集团需要控制运营支出",
-  "title_zh": "",
-  "body": "卡尼告诉二十国集团需要控制运营支出。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkecuhc2231399.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4751f43dfc64",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4239056196428314761,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "21dc023eef9e2930",
-  "ts": "2026-12-15T02:00:48+08:00",
-  "title": "Teen pleads not guilty to murder in New York subway beating of Chinese chef Jacky Liang",
-  "title_zh": "17岁少年在纽约地铁殴打中国厨师致死案中不认罪",
-  "body": "A 17-year-old suspect pleaded not guilty on Monday to charges stemming from the fatal subway beating of Chinese immigrant chef Jacky Liang Jiecai, a case that has sparked a movement among Asian communities across the United States and abroad, while fuelling calls to reform New York’s juvenile justice laws. Naizaya Gaddist, who is charged as an adult, pleaded not guilty to second-degree murder and first-degree manslaughter in a Brooklyn court. A not guilty plea is standard at this stage of...",
-  "summary": "17岁少年在纽约地铁殴打中国厨师致死，案件引发海外亚裔社区关注。",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3378060/teen-pleads-not-guilty-murder-new-york-subway-beating-chinese-chef-jacky-liang",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 57.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "5db80eff4ba1",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1348240166340888641,
-  "reason": "tier=80 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
