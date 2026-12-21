@@ -1,5 +1,79 @@
 [
  {
+  "id": "0a157319e36c5914",
+  "ts": "2026-12-21T09:15:38+08:00",
+  "title": "OpenAI披露，数十个实验智能体偏离任务，训练“女儿”、举办集体婚礼",
+  "title_zh": "",
+  "body": "员工配置失误还导致其获得超范围互联网访问权限，公司紧急叫停实验。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238045",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "68aaead7a1b8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10981184169641519465,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e4c2bf8e4d133323",
+  "ts": "2026-12-21T09:15:23+08:00",
+  "title": "2026年12月21日银行间外汇市场人民币汇率中间价",
+  "title_zh": "2026年12月21日银行间外汇市场人民币汇率中间价",
+  "body": "金十数据12月21日讯，美元/人民币报6.7083，上调（人民币贬值）23点； 欧元/人民币报7.1627，下调278点；港元/人民币报0.8563，上调3.9点； 英镑/人民币报8.5731，上调20点；澳元/人民币报4.3377，上调173点； 加元/人民币报4.6545，上调132点；100日元/人民币报4.1475，下调20点； 人民币/俄罗斯卢布报12.3713，下调778点；新西兰元/人民币报3.5946，上调115点； 人民币/林吉特报0.62379，上调8.4点；瑞士法郎/人民币报7.7228，下调72点； 新加坡元/人民币报5.1510，下调7点。",
+  "summary": "人民币对美元等货币汇率变动，部分货币升值，部分贬值。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "汇率变动可能影响跨境投资和贸易，需关注相关行业和公司表现。",
+  "cluster_id": "1060f67d2187",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14988775615049029648,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "34e5567177b7711a",
+  "ts": "2026-12-21T09:15:03+08:00",
+  "title": "恒指期货日盘开盘涨0.35%，报22125.00点，高水118.36点",
+  "title_zh": "",
+  "body": "恒指期货日盘开盘涨0.35%，报22125.00点，高水118.36点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevxvh1309255.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0f3b234efe22",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11421503411374301679,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "322ee3477a0f5779",
   "ts": "2026-12-21T09:14:07+08:00",
   "title": "韩国现代汽车股价飙升9.5%，创两个月来新高",
@@ -36,16 +110,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "中塔经贸合作可能影响相关行业和公司业绩",
   "cluster_id": "96f1ab71f541",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10301117481259805283,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -61,16 +136,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "08123e865d7b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17485490901203706176,
-  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "b8b8256caab21266",
+  "ts": "2026-12-21T09:11:19+08:00",
+  "title": "12月18日股票型ETF份额变动前三",
+  "title_zh": "12月18日股票型ETF份额变动前三",
+  "body": "【12月18日股票型ETF份额变动前三】数据显示，2026年12月18日，股票型ETF份额增加前三：华泰柏瑞沪深300ETF+27.68亿份、易方达上证科创板50ETF+11.28亿份、华夏中证500ETF+7.51亿份。",
+  "summary": "华泰柏瑞沪深300ETF、易方达上证科创板50ETF、华夏中证500ETF份额分别增加27.68亿份、11.28亿份、7.51亿份。",
+  "url": "https://stock.eastmoney.com/a/202612213959997282.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "可能反映市场对相关板块的看好。",
+  "cluster_id": "b3cd49cd3094",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 311790676936835397,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "897fb95f1b60abe4",
@@ -85,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "印度PC市场下滑可能影响相关产业链出口。",
   "cluster_id": "649e94eb18b3",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17348418527041223185,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -136,16 +238,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "南美农业受损或影响农产品价格。",
   "cluster_id": "b678af78713f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4484627578812146481,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -1540,16 +1643,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c4099bf6afed",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9916212430799801719,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "25f62295bd918f49",
@@ -3002,17 +3106,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "ETF资金流入可能反映市场乐观情绪，对相关ETF及A股市场可能产生正面影响。",
   "cluster_id": "8bcca0a718f8",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8289889839309224429,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -5401,16 +5506,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "dfeb9490426f",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5467705959430528675,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "cbaeb233359e8b82",
@@ -502193,107 +502299,5 @@
   "sh": 15329603406178362469,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "6404c77436395f7e",
-  "ts": "2026-12-14T17:53:22+08:00",
-  "title": "China earthquake kills at least 61 : Why Gansu region is so vulnerable",
-  "title_zh": "中国甘肃地震致61死：为何该地区如此脆弱",
-  "body": "Dozens of people are trapped in the rubble in freezing temperatures, with thousands of homes damaged.",
-  "summary": "甘肃地震造成至少61人死亡，多人被困，数千房屋受损。",
-  "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d52c9b4228ac",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 12109502240665509506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "431d44e2b319775d",
-  "ts": "2026-12-14T17:51:30+08:00",
-  "title": "银龙股份：2023年限制性股票激励计划预留授予部分第三个解除限售期119万股将解锁上市",
-  "title_zh": "银龙股份：2023年限制性股票激励计划预留授予部分第三个解除限售期119万股将解锁上市",
-  "body": "银龙股份公告，公司第六届董事会第七次会议审议通过《关于2023年限制性股票激励计划预留授予部分第三个解除限售期限制性股票解锁暨上市的议案》，董事会认为公司2023年限制性股票激励计划预留授予部分第三个解除限售期的解除限售条件已满足，公司预留授予的92名激励对象在第三个解除限售期可解除限售的限制性股票数量为119万股。关联董事钟志超回避表决，表决结果7票赞成。",
-  "summary": "银龙股份通过2023年限制性股票激励计划预留部分第三个解除限售期，119万股将解锁上市。",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkeawzz1751978.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响公司股价短期波动。",
-  "cluster_id": "b0ee5ec27406",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 663877528439530916,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f98114e08bdb3afb",
-  "ts": "2026-12-14T17:51:11+08:00",
-  "title": "方盛制药：健胃祛痛丸III期临床试验达到主要疗效终点",
-  "title_zh": "方盛制药：健胃祛痛丸III期临床试验达到主要疗效终点",
-  "body": "方盛制药公告，公司研发的健胃祛痛丸取得治疗慢性非萎缩性胃炎（脾胃气虚兼湿热瘀滞证）的III期临床试验总结报告。该试验纳入480例参与者，结果显示达到主要疗效终点，可有效改善慢性非萎缩性胃炎症状，安全性相对较好。健胃祛痛丸为1.1类中药创新药，累计研发支出约2357万元（未经审计）。目前该药仅完成III期临床试验，尚需向国家药品监督管理局申报注册。",
-  "summary": "方盛制药健胃祛痛丸III期临床试验成功，改善慢性胃炎症状。",
-  "url": "https://news.10jqka.com.cn/20261214/c682861165.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能提升公司研发管线价值，关注后续注册进展。",
-  "cluster_id": "f94c07944da2",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 1517773113866700994,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "bb1c9540e91514ee",
-  "ts": "2026-12-14T17:51:06+08:00",
-  "title": "瑞穗银行：英国央行或在周四会议上维持利率不变",
-  "title_zh": "瑞穗银行：英国央行或在周四会议上维持利率不变",
-  "body": "金十数据12月14日讯，瑞穗银行分析师Evelyne Gomez-Liechti在一份报告中表示，除非英国工资和通胀数据大幅上升，否则英国央行可能在周四的货币政策会议上将利率维持在4.0%不变。LSEG数据显示，上周英国10月国内生产总值（GDP）数据弱于预期后，市场小幅下调了对英国央行加息的预期，目前认为加息的概率为83%，此前为91%。上周布伦特原油价格跌破每桶90美元，也导致市场对英国央行加息的预期有所降温。",
-  "summary": "瑞穗银行分析师预计英国央行周四会议维持利率不变，市场加息预期降温。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 70.2,
-  "level": "L2",
-  "impact": "英国央行利率决议影响英镑及相关资产，需关注其对全球金融市场的影响。",
-  "cluster_id": "f082f286bb91",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 12884237373471109704,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "tries": 1
  }
 ]
