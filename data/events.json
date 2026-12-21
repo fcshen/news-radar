@@ -1,5 +1,29 @@
 [
  {
+  "id": "67f2a4065580b585",
+  "ts": "2026-12-21T11:14:30+08:00",
+  "title": "韩国KOSPI指数涨幅扩大至2%",
+  "title_zh": "",
+  "body": "韩国KOSPI指数涨幅扩大至2%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6b2ac3d8a409",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9386628146407170168,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "6af1882227edbc10",
   "ts": "2026-12-21T11:14:24+08:00",
   "title": "Pimco等巨头展望2027年新兴市场交易策略 将更加注重筛选投资标的",
@@ -87,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "人工智能概念股可能受关注。",
   "cluster_id": "dabe76bd3148",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2605165976573198345,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -5522,16 +5547,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "或影响利率债市场情绪",
   "cluster_id": "782ca466053b",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12829083610459239405,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502272,31 +502298,6 @@
   "pushed": false,
   "sh": 2118459918776463505,
   "reason": "tier=80 ent=1['goldman'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "8c567136a3e9a0e6",
-  "ts": "2026-12-14T18:54:39+08:00",
-  "title": "《中国城市人工智能创新发展指数》首次在沪发布：北京、上海、杭州位居前三",
-  "title_zh": "《中国城市人工智能创新发展指数》首次在沪发布：北京、上海、杭州位居前三",
-  "body": "中新网上海12月14日电 (记者 许婧)《中国城市人工智能创新发展指数》14日在上海首次发布。报告对全国297个地级及以上城市的人工智能创新发展水平进行综合评价，结果显示，综合指数前十名分别是北京、上海、杭州、深圳、广州、南京、武汉、成都、合肥和天津。北京以100.00分位居第一，上海以82.44分位居第二，杭州以64.97分位居第三。",
-  "summary": "《中国城市人工智能创新发展指数》发布，北京、上海、杭州位列前三。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748488.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "人工智能产业发展或影响相关概念股表现。",
-  "cluster_id": "6c0e909d06ac",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 7019931800417358916,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
