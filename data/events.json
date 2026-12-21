@@ -1,5 +1,30 @@
 [
  {
+  "id": "110fc511485cad15",
+  "ts": "2026-12-22T01:55:52+08:00",
+  "title": "花旗集团建议客户为未来几个月美国通胀高于预期的情况进行头寸布局，主要原因是租金价格持续上涨",
+  "title_zh": "花旗集团建议客户为未来几个月美国通胀高于预期的情况进行头寸布局，主要原因是租金价格持续上涨",
+  "body": "“我们正在改变对近期通胀预期的看法，”策略师Raghav Datla和Jason Williams在给客户的一份报告中写道。他们指出，亚特兰大和休斯顿等阳光地带（Sunbelt）城市的租金通胀下降速度正在放缓；与此同时，纽约和洛杉矶等其他主要城市的租金通胀依然强劲。",
+  "summary": "花旗策略师指出，美国租金通胀持续上涨，建议客户调整头寸。",
+  "url": "https://wallstreetcn.com/livenews/3218635",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "美元走强，美债收益率可能上升，影响全球资产配置。",
+  "cluster_id": "e0d7b6eaf37d",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1430809417447612811,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "5f2817780b35a560",
   "ts": "2026-12-22T01:54:18+08:00",
   "title": "内塔尼亚胡表示，他已于12月9日下令做好打击伊朗的准备",
@@ -63,17 +88,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "323967740004",
   "sources": [
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 15135511898199810154,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=36 sev=0 pct=0 op=N spread=4 burst=5",
   "tries": 1
  },
  {
@@ -457,17 +483,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "中东地区紧张局势可能影响能源市场。",
   "cluster_id": "72666f41ab41",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16474910957641734364,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502443,30 +502470,5 @@
   "sh": 940147813489300584,
   "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
   "tries": 1
- },
- {
-  "id": "6616924da254d94e",
-  "ts": "2026-12-15T11:30:40+08:00",
-  "title": "离岸人民币同业拆息利率多数下跌，一周期拆息创逾三周新低",
-  "title_zh": "离岸人民币同业拆息利率多数下跌，一周期拆息创逾三周新低",
-  "body": "金十数据12月15日讯，离岸人民币香港银行同业拆息(CNH HIBOR)周二显示：主要期限利率多数下跌；其中一周期的HIBOR小跌至1.42091%，创11月23日以来低位。隔夜HIBOR回落1个基点至1.40273%，两周期HIBOR跌至1.48273%，一年期HIBOR小跌至1.82818%。点击链接查看历史数据>>",
-  "summary": "离岸人民币同业拆息多数下跌，一周期拆息创11月23日以来新低。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能反映市场流动性状况，需关注对相关金融产品的影响。",
-  "cluster_id": "33f65ad74599",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6960782826566851819,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
