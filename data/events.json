@@ -1,5 +1,55 @@
 [
  {
+  "id": "6b6b69eb8975f36b",
+  "ts": "2026-12-21T15:24:01+08:00",
+  "title": "央行拟将代理发行库协议期限由1年延长至3年",
+  "title_zh": "央行拟将代理发行库协议期限由1年延长至3年",
+  "body": "中国人民银行就《银行业金融机构承办人民币发行库和办理交取现金业务管理办法（征求意见稿）》起草说明指出，拟将代理发行库协议期限由1年调整为3年，并提高代理发行库及发行基金托管业务准入标准，新增相关机构当前央行金融机构评级须为1—5级的要求；拟放宽发行基金托管业务限制，取消托管发行基金仅限于100元完整券的要求，明确可托管原封新券和回笼完整券；确有必要的，经央行分支机构委托，也可托管回笼残损人民币。",
+  "summary": "央行拟延长代理发行库协议期限至3年，提高准入标准，放宽托管业务限制。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewqsy1255508.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 75.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "2911032235f5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17010808511813921324,
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "13586d8e160d1ed6",
+  "ts": "2026-12-21T15:23:32+08:00",
+  "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
+  "title_zh": "投资者起诉澳大利亚数据中心开发商NextDC，股价暴跌42%",
+  "body": "",
+  "summary": "投资者因NextDC股价暴跌起诉公司。",
+  "url": "https://www.channelnewsasia.com/business/investors-sue-australian-data-centre-developer-nextdc-over-42-share-price-crash-6729231",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 80.2,
+  "level": "L2",
+  "impact": "可能影响相关数据中心概念股表现。",
+  "cluster_id": "f08c51fc6d78",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 2226149858692677445,
+  "reason": "tier=55 ent=1['ustr'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8a815a03064de485",
   "ts": "2026-12-21T15:21:35+08:00",
   "title": "港股泡泡玛特涨超5%",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "21796a502ca2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9262348867072279041,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1"
  },
  {
   "id": "3ea7a003bf355d07",
@@ -108,16 +159,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "83a988df58ac",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4039166963776540733,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "c5cbe45dfe55de7e",
@@ -306,18 +358,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "可能影响电力行业相关企业运营及市场预期。",
   "cluster_id": "5d6cc5f7a4ea",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3222128859798538862,
-  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -585,16 +638,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e2e4e7e2f545",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "Bloomberg Markets",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 4870528115855170836,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -883,17 +938,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "超声电子业务进展影响相关产业链预期。",
   "cluster_id": "e72e63b7fe7a",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14097342715762282347,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -6811,16 +6867,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e3799fc03200",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13036410768456708850,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -11689,17 +11746,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7755bdf9c2b6",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2368682764164249962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "3e29b9e948d36a0b",
@@ -502303,55 +502361,5 @@
   "sh": 9290708375298550609,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "2fe53d47f586b02b",
-  "ts": "2026-12-14T21:22:45+08:00",
-  "title": "Erasca appoints John Lo to board of directors as Class III director",
-  "title_zh": "Erasca任命John Lo为董事会成员",
-  "body": "",
-  "summary": "Erasca公司任命John Lo为董事会三级董事。",
-  "url": "https://www.investing.com/news/sec-filings/erasca-appoints-john-lo-to-board-of-directors-as-class-iii-director-93CH-5085328",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "054959635471",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1185784830427408434,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f3e013327c329163",
-  "ts": "2026-12-14T21:22:44+08:00",
-  "title": "穆萨莱姆表示，美联储仍需进一步收紧宽松政策",
-  "title_zh": "",
-  "body": "穆萨莱姆表示，美联储仍需进一步收紧宽松政策。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-14/detail-inkecisi2315281.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.3,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b490334dcf05",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12202320091542394646,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=5"
  }
 ]
