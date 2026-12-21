@@ -1,5 +1,54 @@
 [
  {
+  "id": "27cdf35133620a16",
+  "ts": "2026-12-21T23:09:19+08:00",
+  "title": "Anthropic跌幅扩大至10%，据媒体报道，在该公司想方设法地确保融资之际，诸多提供贷款的机构对Anthropic实",
+  "title_zh": "",
+  "body": "施更加严苛的标准。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3218588",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6b912554be56",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3781011799423118857,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e4a5e75280bc0b1e",
+  "ts": "2026-12-21T23:09:13+08:00",
+  "title": "A.I. Is Slowing the Hiring of Young Workers",
+  "title_zh": "人工智能减缓年轻工人招聘",
+  "body": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
+  "summary": "经济学家开始相信人工智能是导致应届毕业生就业市场困难的原因。",
+  "url": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cd299ba4433c",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 9429741727036581034,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0eb9c6f16d7d0947",
   "ts": "2026-12-21T23:08:49+08:00",
   "title": "俄罗斯禁止进口主要农作物的种子，以推动国内生产",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 6941656806430202729,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d00636fed9a42f01",
+  "ts": "2026-12-21T23:07:17+08:00",
+  "title": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
+  "title_zh": "Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策",
+  "body": "【Anthropic股价跌超10% 行业大佬接连批评其AI研究限制政策】Anthropic（ANT）美股股价跌超10%，报139.56美元。此前，该股已连续六个交易日上涨。消息面上，Anthropic于今日正式纳入纳斯达克100指数。近期，Anthropic因宣布限制外部用户使用未来版本Claude开展大语言模型预训练研究而陷入争议。英伟达官方账号公开质疑限制研究的做法，埃隆·马斯克对此表示认同，前Meta首席AI科学家Yann LeCun也呼吁用户停止使用Claude。Hugging Face CEO Clément Delangue等业内人士则批评该政策可能加剧AI技术和能力向少数公司集中。社交媒体上还出现了抵制Claude的“Declaude”行动。",
+  "summary": "Anthropic股价大跌，因限制AI研究政策遭行业批评。",
+  "url": "https://finance.eastmoney.com/a/202612213960563228.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "AI行业政策变动可能影响相关公司股价。",
+  "cluster_id": "0be989177f58",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 565642925603464016,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "edc2122d2d6b8991",
@@ -783,16 +857,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "45f3ce35a18c",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12299178219162523466,
-  "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502463,85 +502538,6 @@
   "pushed": false,
   "sh": 14732875978649506008,
   "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ed5549a1008d9e9",
-  "ts": "2026-12-15T10:00:40+08:00",
-  "title": "中国1至11月全国房地产开发投资 -22.1%，前值 -21.6%",
-  "title_zh": "",
-  "body": "中国1至11月全国房地产开发投资 -22.1%，前值 -21.6%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d9909c7f39b5",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16644686300595094413,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=6 burst=5"
- },
- {
-  "id": "591e8afb25a75008",
-  "ts": "2026-12-15T10:00:27+08:00",
-  "title": "国家统计局：1—11月份，社会消费品零售总额460560亿元，同比增长1.0%",
-  "title_zh": "",
-  "body": "国家统计局：1—11月份，社会消费品零售总额460560亿元，同比增长1.0%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3215276",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1118f40fa245",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14180111641882402978,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "4d7f2a57f950f4da",
-  "ts": "2026-12-15T10:00:27+08:00",
-  "title": "其中，除汽车以外的消费品零售额424553亿元，增长2.8%",
-  "title_zh": "其中，除汽车以外的消费品零售额424553亿元，增长2.8%",
-  "body": "11月份，社会消费品零售总额44096亿元，同比增长0.5%。其中，除汽车以外的消费品零售额40625亿元，增长2.8%。",
-  "summary": "11月社会消费品零售总额同比增长0.5%，除汽车外消费品零售额增长2.8%",
-  "url": "https://wallstreetcn.com/livenews/3215276",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "消费相关行业表现或受影响",
-  "cluster_id": "499260e08e25",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9690753114382609635,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
