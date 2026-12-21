@@ -1,5 +1,79 @@
 [
  {
+  "id": "e680cb4a3ebf9c18",
+  "ts": "2026-12-22T03:12:16+08:00",
+  "title": "Hugging Face首席执行官：推动审查与英伟达的交易是错误之举",
+  "title_zh": "Hugging Face首席执行官：推动审查与英伟达的交易是错误之举",
+  "body": "Hugging Face首席执行官Clement Delangue发帖称，他愿意与美国联邦参议员伊丽莎白·沃伦会面，讨论她呼吁美国司法部审查Hugging Face与英伟达交易一事。沃伦此前发帖呼吁司法部“仔细审查”这笔交易，Delangue在回复中表示：“推动这项审查是个错误。”他补充称：“遗憾的是，监管工作每多持续一周，Hugging Face和开源AI面临的处境就会艰难得多，而我们的竞争对手仍在不断推进。”",
+  "summary": "Hugging Face CEO Delangue称推动审查与英伟达交易是错误，认为监管延长将加剧开源AI困境。",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexsen1101896.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "94fe50700792",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15072089675870261672,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b4b450a2d7e5bc4f",
+  "ts": "2026-12-22T03:10:39+08:00",
+  "title": "乌克兰总统泽连斯基：与乌克兰武装部队总司令进行了交谈，将加强扎波罗热及周边地区防空和前线防御，重点防范“沙赫德”无人机袭",
+  "title_zh": "",
+  "body": "击，同时增派维修队伍修复遭俄军袭击受损的建筑。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6185c00af20e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9665942785176916452,
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "77f9ce3755c3cd83",
+  "ts": "2026-12-22T03:08:00+08:00",
+  "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
+  "title_zh": "Medicare Advantage 减少药店免费物品，从绷带到维生素——接下来是什么？",
+  "body": "Coverage for first aid and safety supplies dropped the most, followed by eyewear",
+  "summary": "Medicare Advantage 将减少药店免费提供的产品，包括急救和防护用品，以及眼镜。",
+  "url": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "27fefd5a3c10",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4936765432668803125,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "401788578a449596",
   "ts": "2026-12-22T03:06:10+08:00",
   "title": "Russia’s Putin praises giant Arctic gas field once intended for exports to China",
@@ -1008,16 +1082,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "20ee633d9a94",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10992900368051343480,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "30343f7350cfcb64",
@@ -502379,82 +502454,5 @@
   "sh": 17905119759421454336,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "455d26bd397af4ef",
-  "ts": "2026-12-15T12:11:44+08:00",
-  "title": "7742.5米，“海牛Ⅲ号”实现超深水钻探突破",
-  "title_zh": "7742.5米，“海牛Ⅲ号”实现超深水钻探突破",
-  "body": "记者15日从湖南科技大学获悉，12月11日凌晨3时，湖南科技大学万步炎教授团队领衔研发的“海牛Ⅲ号”全海深海底取芯钻机系统圆满完成海上试验任务，实现了超深水钻探重大突破。 本次海试中，“海牛Ⅲ号”在水深7681至7742.5米太平洋底完成了4个试验孔的地质钻探作业，将世界深海地质钻探作业水深推进至7742.5米，并且在水深7733米大洋底钻获洋壳硬岩样品。“海牛Ⅲ号”也成为可在超7000米水深开展重载工程施工的海底遥控作业工程机械装备，可为全海深海底深渊地质钻探与相关深渊科学研究提供必要的技术手段和关键装备支撑。",
-  "summary": "湖南科技大学团队研发的“海牛Ⅲ号”完成超深水钻探，最深达7742.5米。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermt2186743.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "深海钻探技术突破可能影响相关设备制造和深海资源开发行业。",
-  "cluster_id": "73853dd83daf",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 8390873147116921440,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e70447b22e28616d",
-  "ts": "2026-12-15T12:11:19+08:00",
-  "title": "高盛前合伙人旗下对冲基金再失主要资金支持方",
-  "title_zh": "高盛前合伙人杰米·古德曼旗下对冲基金再失主要资金支持方",
-  "body": "金十数据12月15日讯，据知情人士透露，高盛前合伙人杰米·古德曼旗下对冲基金公司第二次失去主要资金支持方。随着市场对人工智能的担忧加剧，金融市场持续震荡，资产管理人面临的压力也随之上升。知情人士称，Schonfeld Strategic Advisors已终止与古德曼旗下Pamalican Asset Management的合作关系。古德曼已于11月底告知投资者，公司计划返还资金并逐步结束运营。Pamalican专注于股权资本市场交易，包括IPO和大宗交易。今年，Anthropic创纪录规模的上市等大型交易推动全球股票发行规模超过1万亿美元，带动相关业务蓬勃发展。但市场对人工智能的担忧不断加剧，令股票承受沉重压力，近期多笔交易涉及的股票目前已跌破发行价。知情人士表示，Schonfeld决定撤回资金与基金表现有关。Pamalican过去三周一直在逐步平仓，并计划于年底关闭。",
-  "summary": "高盛前合伙人杰米·古德曼旗下对冲基金Pamalican失去主要资金支持方，计划返还资金并结束运营。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "对冲基金资金流失可能影响相关市场情绪。",
-  "cluster_id": "f51fdc99a19e",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 7129413038141418203,
-  "reason": "tier=55 ent=1['高盛'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2453213ec7e248b6",
-  "ts": "2026-12-15T12:11:00+08:00",
-  "title": "新加坡元兑美元跌至1.3006，创2025年11月底以来最弱水平",
-  "title_zh": "",
-  "body": "新加坡元兑美元跌至1.3006，创2025年11月底以来最弱水平。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermr4478630.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c21a685778a8",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4999652800552879724,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
