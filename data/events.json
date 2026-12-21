@@ -1,5 +1,29 @@
 [
  {
+  "id": "1c2510133ea39aea",
+  "ts": "2026-12-22T05:23:17+08:00",
+  "title": "SpaceX成功捕获星舰火箭助推器",
+  "title_zh": "",
+  "body": "SpaceX成功捕获星舰火箭助推器。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "89172d6dd4c2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13476153833215117816,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "24d7dd6685f44b61",
   "ts": "2026-12-22T05:21:47+08:00",
   "title": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
@@ -186,17 +210,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5508a65234ad",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1868664990948476710,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "cad093ea8eec6adf",
@@ -1312,6 +1337,31 @@
   "pushed": false,
   "sh": 2559453809117899456,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5b0c17a956c75531",
+  "ts": "2026-12-22T04:48:59+08:00",
+  "title": "因2008年做空美国抵押贷款市场而成名的投资者Michael Burry在Substack上发帖称，他已卖出所持英伟达看",
+  "title_zh": "因2008年做空美国抵押贷款市场而成名的投资者Michael Burry在Substack上发帖称，他已卖出所持英伟达看涨期权，目前对该股已无头寸。",
+  "body": "涨期权，目前对该股已无头寸。 Burry在帖子中表示，他增加了投资组合中的多项头寸，包括加大对Palo Alto Networks、CrowdStrike、Waste Connections、阿波罗和摩根士丹利的做空押注。 他重新建立了Palantir股票的空头头寸。 Burry还增加了Build-A-Bear、Birkenstock、Mercado Libre、Lululemon、房利美和房地美的多头头寸。",
+  "summary": "Burry卖出英伟达看涨期权，增加对Palo Alto Networks等股票的多空头寸。",
+  "url": "https://wallstreetcn.com/livenews/3218685",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "投资者关注科技股动态，可能影响相关ETF表现。",
+  "cluster_id": "fd6b7c20013c",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3434106813466918545,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2860,7 +2910,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f746313698dd",
@@ -2868,11 +2918,12 @@
    "新浪财经7×24",
    "金十数据",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16617592184513190452,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -502373,54 +502424,5 @@
   "pushed": false,
   "sh": 8187246072943695951,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c0636c1bbc371883",
-  "ts": "2026-12-15T13:40:20+08:00",
-  "title": "道富集团考虑与瑞银美国银行子公司或资管部门成立合资企业",
-  "title_zh": "道富集团考虑与瑞银美国银行子公司或资管部门成立合资企业",
-  "body": "金十数据12月15日讯，据英国《金融时报》报道，道富集团正在考虑与瑞银集团旗下美国银行子公司或资产管理部门成立合资企业。知情人士称，道富集团目前仍处于初步讨论阶段，尚未正式接洽瑞银集团。瑞士议会下院已将原定于近期就瑞银新增资本要求作出的决定推迟至明年3月，使瑞银集团面临的政策不确定性至少再延续三个月。根据相关计划，瑞银将被要求在瑞士境内以一级普通股资本（CET1）为其海外子公司90%的资产价值提供支持。如果瑞银旗下美国银行子公司与道富集团达成交易，瑞银可能得以继续为其美国核心财富管理客户提供银行服务，同时减轻自身的资本压力。",
-  "summary": "道富集团考虑与瑞银美国银行子公司或资管部门成立合资企业，目前处于初步讨论阶段。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "合资可能影响双方业务布局，需关注相关公司股价及业务动态。",
-  "cluster_id": "fd547256934e",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7076024875487674842,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "db62e894b3bb8360",
-  "ts": "2026-12-15T13:40:02+08:00",
-  "title": "美元指数突破106关口，日内涨0.08%",
-  "title_zh": "",
-  "body": "美元指数突破106关口，日内涨0.08%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtp4411692.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cad2a9096c18",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9421179156017920741,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
