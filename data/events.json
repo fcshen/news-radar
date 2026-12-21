@@ -1,5 +1,31 @@
 [
  {
+  "id": "9f41d5f5ffda1eb3",
+  "ts": "2026-12-22T05:51:39+08:00",
+  "title": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式",
+  "title_zh": "",
+  "body": "欧盟委员会：欧盟重申，在出口管制方面开展多边合作是应对相关风险最适当、最有效的方式。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexwne8425393.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 77.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "cd0d52f6b55b",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 7465645246243945049,
+  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=2 burst=1",
+  "tries": 1
+ },
+ {
   "id": "45870927c596cace",
   "ts": "2026-12-22T05:50:28+08:00",
   "title": "欧盟委员会：欧盟对美国国会通过《MATCH法案》表示遗憾",
@@ -12,16 +38,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 37.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "397072836b68",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 11489969701253947673,
-  "reason": "tier=55 ent=2['美国国会', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=2['美国国会', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "f09379edfbc86f87",
@@ -211,16 +239,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "可能影响半导体行业及相关产业链。",
   "cluster_id": "fb97ba9b8396",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "BBC Business"
   ],
   "pushed": false,
   "sh": 4277131559469286969,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -271,6 +300,31 @@
   "pushed": false,
   "sh": 16904774389558971829,
   "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2477596062dc2d3e",
+  "ts": "2026-12-22T05:42:00+08:00",
+  "title": "Barrick’s Fourmile needs drilling to unlock $4.2 billion value",
+  "title_zh": "巴里克四英里项目需钻探以释放42亿美元价值",
+  "body": "The drilling program will be a crucial test for one of the projects underpinning Barrick’s planned North American listing.",
+  "summary": "巴里克四英里项目钻探计划，为北美上市计划关键测试。",
+  "url": "https://www.mining.com/barricks-fourmile-needs-drilling-to-unlock-4-2-billion-value/",
+  "source": "矿业与金属Mining",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8f2f771f2cb8",
+  "sources": [
+   "矿业与金属Mining"
+  ],
+  "pushed": false,
+  "sh": 143763799499788221,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -345,6 +399,31 @@
   "pushed": false,
   "sh": 249038292383129372,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a31f413da41dd42f",
+  "ts": "2026-12-22T05:40:20+08:00",
+  "title": "US lawmakers vote for sweeping controls on AI chip exports to China",
+  "title_zh": "美国议员投票通过对中国AI芯片出口的全面控制",
+  "body": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+  "summary": "美国议员通过法案，对中国AI芯片出口实施全面控制，反对特朗普政府对英伟达事件的处理。",
+  "url": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b12e41f05f97",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 659021031810959479,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502355,80 +502434,6 @@
   "pushed": false,
   "sh": 4714481218980219474,
   "reason": "tier=55 ent=1['taiwan'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "937639092ea50af2",
-  "ts": "2026-12-15T13:59:14+08:00",
-  "title": "半导体设备等科技股短线上扬，托伦斯涨近10%",
-  "title_zh": "",
-  "body": "半导体设备等科技股短线上扬，托伦斯涨近10%，北方华创涨近7%，富创精密、金海通、中微公司跟涨。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261215/c682891497.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "40f9b2dab57d",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 15422308660345062013,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "53cc147973b8bb40",
-  "ts": "2026-12-15T13:59:04+08:00",
-  "title": "12月14日22点，豆包手机助手团队下线努比亚M153和努比亚NaviX Ultra的系统级智能体服务",
-  "title_zh": "12月14日22点，豆包手机助手团队下线努比亚M153和努比亚NaviX Ultra的系统级智能体服务",
-  "body": "从一位接近中兴终端人士处获悉，双方费用没谈拢或是原因之一：中兴终端调用豆包助手的核心AI能力，需要向字节支付相应费用。该人士还补充表示，当初是中兴主动去找字节合作，字节向中兴提供了技术支持。费用分歧与系统级智能体的成本结构有关。",
-  "summary": "豆包手机助手团队下线努比亚两款手机的系统级智能体服务，原因或与费用未谈拢有关。",
-  "url": "https://wallstreetcn.com/livenews/3215356",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关手机制造商的业绩和市场份额。",
-  "cluster_id": "642c66141b3c",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 13152516006243007234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8f2b1be7cf94325f",
-  "ts": "2026-12-15T13:58:59+08:00",
-  "title": "Indra Group stock rating cut by UBS on Minsait AI market risks",
-  "title_zh": "Indra集团股票评级遭UBS下调，因Minsait AI市场风险",
-  "body": "",
-  "summary": "UBS下调Indra集团股票评级，关注Minsait AI市场风险。",
-  "url": "https://www.investing.com/news/analyst-ratings/indra-group-stock-rating-cut-by-ubs-on-minsait-ai-market-risks-93CH-5086437",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关AI概念股表现。",
-  "cluster_id": "877a22794519",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14487310573857292290,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
