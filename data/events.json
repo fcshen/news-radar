@@ -1,5 +1,54 @@
 [
  {
+  "id": "ad3564a7b606f018",
+  "ts": "2026-12-22T05:25:13+08:00",
+  "title": "沙特民防部门就东部省潜在危险发布警报",
+  "title_zh": "",
+  "body": "沙特民防部门就东部省潜在危险发布警报。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3b8f31f1c41",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13125655199339323856,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "be983d2501ad1980",
+  "ts": "2026-12-22T05:24:38+08:00",
+  "title": "US Senate fails to pass defence policy budget, set to break 65-year streak",
+  "title_zh": "美国参议院未能通过国防政策预算，65年连续通过纪录中断",
+  "body": "The failure of the massive US$1.15 trillion National Defence Authorisation Act (NDAA) in the Senate on Sunday marks the bill’s near-certain death in the US Congress for the first time in 65 years, with implications for US military personnel pay cheques and China-related provisions. Senators voted 56-42 against a motion advancing the NDAA, which has faced setbacks from fierce partisan deadlock over funding the Iran war since it was unveiled earlier this month – including three rejections in the...",
+  "summary": "美国参议院未能通过1.15万亿美元国防授权法案，该法案可能影响美军人员薪资和中国相关条款。",
+  "url": "https://www.scmp.com/news/china/diplomacy/article/3378905/us-senate-fails-pass-defence-policy-budget-set-break-65-year-streak",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7aab4cbbae70",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 301638921766456324,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1c2510133ea39aea",
   "ts": "2026-12-22T05:23:17+08:00",
   "title": "SpaceX成功捕获星舰火箭助推器",
@@ -236,17 +285,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响航天产业链相关公司股价。",
   "cluster_id": "bf3e3aea0bbe",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18034814803084909436,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -321,6 +371,31 @@
   "pushed": false,
   "sh": 17153745966181494245,
   "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "8208675c071ebdca",
+  "ts": "2026-12-22T05:13:10+08:00",
+  "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+  "title_zh": "美国国会通过法案禁止预测市场涉及恐怖主义、死亡、战争及军事行动的合约",
+  "body": "The bill passed the House by voice vote on Monday after requests from the American Gaming Association to vote against it.",
+  "summary": "美国国会通过法案，禁止预测市场涉及恐怖主义、死亡、战争及军事行动的合约。",
+  "url": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "debc60abe67a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 4690891925455538285,
+  "reason": "tier=80 ent=1['congress'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -4793,17 +4868,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4f31c5714789",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2632992252647067920,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "cc64de3b10818dc4",
@@ -502352,77 +502428,5 @@
   "sh": 8644512896593739127,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "b345dfcae61f9ba7",
-  "ts": "2026-12-15T13:41:48+08:00",
-  "title": "Woolworths预计今天将有超过2600批货物运往澳大利亚各地门店",
-  "title_zh": "",
-  "body": "Woolworths预计今天将有超过2600批货物运往澳大利亚各地门店。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtp4413211.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "39f6233e8f9b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4813102017693708288,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "f7a6debfe28c1ff1",
-  "ts": "2026-12-15T13:41:34+08:00",
-  "title": "泰国内政部副部长：政府批准提高屋顶太阳能补贴",
-  "title_zh": "",
-  "body": "泰国内政部副部长：政府批准提高屋顶太阳能补贴。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e44de31cefa7",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13187722603245187088,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "7f4f7437e61cc45c",
-  "ts": "2026-12-15T13:40:31+08:00",
-  "title": "本田拒绝了日本政府提出的提供喷气式飞机用于国防的要求",
-  "title_zh": "",
-  "body": "本田拒绝了日本政府提出的提供喷气式飞机用于国防的要求。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevts7459361.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e03ec9c7c1fb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8187246072943695951,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
