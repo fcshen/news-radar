@@ -135,7 +135,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "38fe738a4f3a",
@@ -143,11 +143,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16900758912761820978,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "259665721845f323",
@@ -162,18 +163,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 68.2,
   "level": "L1",
   "impact": "韩国市场政策变动可能影响相关ETF流动性。",
   "cluster_id": "9b9f296ca583",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1802592594083113912,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=8 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=8 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -487,16 +490,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "93303f9d4b4c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2902652117276952953,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "1e68c5f9ddae0ca5",
@@ -563,16 +567,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "AI算力需求增长，相关企业或受益。",
   "cluster_id": "affa400b800b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14758986340657417715,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -9931,16 +9936,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "港股科技板块走强可能影响A股相关板块表现。",
   "cluster_id": "0c7a6a024dc8",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12873067760597625039,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
