@@ -1,5 +1,54 @@
 [
  {
+  "id": "70c3b1bfc3eb173d",
+  "ts": "2026-12-22T02:12:46+08:00",
+  "title": "Anthropic：发布新版Claude“宪章”，Claude应向人类报告违法行为，希望Claude能够提供帮助且保持诚",
+  "title_zh": "",
+  "body": "实，希望Claude以谦逊态度对待权力和自主性。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexsek2813204.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "da75c8401b2d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10044693148236147986,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8a872909425d1884",
+  "ts": "2026-12-22T02:11:55+08:00",
+  "title": "美国加州州长纽森：仅今年一年，加州电网就新增了超过8000兆瓦的公用事业规模清洁能源——这是该州历史上最大的单年增幅",
+  "title_zh": "美国加州州长纽森：加州电网新增8000兆瓦清洁能源",
+  "body": "美国加州州长纽森：仅今年一年，加州电网就新增了超过8000兆瓦的公用事业规模清洁能源——这是该州历史上最大的单年增幅。",
+  "summary": "加州电网今年新增8000兆瓦公用事业规模清洁能源，创历史最大单年增幅。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "清洁能源政策可能影响相关产业链投资。",
+  "cluster_id": "513b72ffde2c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16593383735520920164,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7d3389aa309a94c7",
   "ts": "2026-12-22T02:08:19+08:00",
   "title": "据华尔街日报：美国民主党人准备提前推动恢复奥巴马医改补贴",
@@ -36,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "9c52a7a46dfc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7018576967142557471,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "69e49cf552244ba3",
@@ -3950,16 +4000,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 54.4,
+  "score": 56.1,
   "level": "L1",
   "impact": "",
   "cluster_id": "255c8ddaa819",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Financial Times"
   ],
   "pushed": false,
   "sh": 9454660807862406757,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502414,55 +502465,5 @@
   "pushed": false,
   "sh": 13892721101282822636,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "5187f95405733827",
-  "ts": "2026-12-15T11:36:37+08:00",
-  "title": "A股午评：超3900只个股下跌，三大指数集体收跌",
-  "title_zh": "",
-  "body": "15日，A股三大指数低开后震荡。截至午间收盘，沪指跌0.17%，深证成指跌0.41%，创业板指跌0.57%。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748869.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "e9d0590c55e6",
-  "sources": [
-   "中新网财经",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 15574943022442182857,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "33179a25fe985a45",
-  "ts": "2026-12-15T11:36:21+08:00",
-  "title": "Toyota Motor North America names new supply chain chief",
-  "title_zh": "丰田北美任命新供应链主管",
-  "body": "",
-  "summary": "丰田北美宣布任命新供应链主管。",
-  "url": "https://www.investing.com/news/company-news/toyota-motor-north-america-names-new-supply-chain-chief-93CH-5086315",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bf4eabc3ff50",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9933240106766547581,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
