@@ -36,17 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能影响网络安全板块，需关注相关公司动态。",
   "cluster_id": "b107367729e6",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4395195519285787144,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -72,6 +73,31 @@
   "pushed": false,
   "sh": 8621059191982510472,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "01cc05b3adbb0d94",
+  "ts": "2026-12-22T04:38:35+08:00",
+  "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+  "title_zh": "摩根大通扩展区块链存款服务至日本贷款机构",
+  "body": "The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.",
+  "summary": "摩根大通将区块链存款服务扩展至日本贷款机构，此前已向企业客户提供基于区块链的支付服务。",
+  "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4c0f6ce2ec5f",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 1235404948485046454,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -447,6 +473,31 @@
   "pushed": false,
   "sh": 5561220308467974156,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "8ecb292fab3eb000",
+  "ts": "2026-12-22T04:27:31+08:00",
+  "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+  "title_zh": "西班牙交通管理局遭网络攻击，服务中断",
+  "body": "Authority says citizens information was protected, just days after a cyberattack on Spain s rail operator.",
+  "summary": "西班牙交通管理局遭遇网络攻击，服务中断。",
+  "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fe57ffff17ad",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1515211260094580771,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502394,56 +502445,6 @@
   "pushed": false,
   "sh": 491878020501508938,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8463df2e3c6b0e6e",
-  "ts": "2026-12-15T13:11:00+08:00",
-  "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
-  "title_zh": "Jack Mallers反对冻结中本聪比特币，沉睡比特币鲸鱼移动1.86亿美元等",
-  "body": "In today's newsletter, Jack Mallers opposes freezing Satoshi's $47 billion bitcoin stash; dormant bitcoin whale moves $186 million after six years; and more.",
-  "summary": "Jack Mallers反对冻结中本聪持有的470亿美元比特币；沉睡比特币鲸鱼六年后移动1.86亿美元。",
-  "url": "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响加密货币市场情绪。",
-  "cluster_id": "3c0eeb9ceef8",
-  "sources": [
-   "The Block"
-  ],
-  "pushed": false,
-  "sh": 927689495191438681,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3d5a95ce641322d9",
-  "ts": "2026-12-15T13:10:10+08:00",
-  "title": "英杰电气：光伏项目验收进度受客户端多种因素影响，存在不确定性",
-  "title_zh": "英杰电气：光伏项目验收进度受客户端多种因素影响，存在不确定性",
-  "body": "英杰电气在互动平台表示，公司不对全年收入、营收增降幅等业绩情景进行测算与预判。光伏项目验收进度受客户端多种因素影响，存在不确定性，国内部分项目验收延期情况仍在持续，发出商品能否满足收入确认条件，均取决于后续验收结果及会计准则要求。各业务板块的收入确认节奏存在差异，不同业务的收入变化无法简单对冲测算。公司经营相关数据请以后续披露的定期报告、公告为准。",
-  "summary": "英杰电气光伏项目验收进度受客户端因素影响，存在不确定性。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevtr2100426.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "光伏业务不确定性可能影响公司业绩预期。",
-  "cluster_id": "8a14682e2f2f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9918992345767276277,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
