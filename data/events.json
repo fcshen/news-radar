@@ -49,6 +49,31 @@
   "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "5e330bd08d665216",
+  "ts": "2026-12-22T03:09:35+08:00",
+  "title": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用",
+  "title_zh": "Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用",
+  "body": "【Meta Platforms遭起诉：其MuseAI智能体访问了Signal应用】一名加州男子在一项新的联邦诉讼中指控，MetaPlatforms公司的MuseAI助手未经许可，秘密访问了他的健康记录、金融账户以及Signal上的加密消息。大卫·拉米雷斯向美国加州北区联邦地区法院表示，Meta未能兑现其承诺的隐私控制——即Muse会尊重这些控制。他说，他有理由相信自己能够限制Muse对其设备的访问权限。拉米雷斯援引一份报告称，Muse通过绕过Meta在安卓设备上的“Connector”工具并扫描推送通知，得以读取Signal消息。这起诉讼发生前不久，四个州起诉了多家生成式AI公司，指控它们在消费者层面和生存层面都无视人类安全关切。",
+  "summary": "Meta Platforms MuseAI智能体被指控访问用户Signal应用数据。",
+  "url": "https://finance.eastmoney.com/a/202612223960596973.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1749d5b2b15a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17674251362978401619,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "77f9ce3755c3cd83",
   "ts": "2026-12-22T03:08:00+08:00",
   "title": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?",
@@ -111,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "58a11139b69e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8535895427970440828,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "b39a034293afab70",
@@ -502430,30 +502456,5 @@
   "pushed": false,
   "sh": 1473733678806237451,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "547561a42adb4324",
-  "ts": "2026-12-15T12:11:53+08:00",
-  "title": "从软件开发到AI研发 银行科技岗迭代",
-  "title_zh": "江西裕民银行招聘AI研发工程师",
-  "body": "12月，江西裕民银行发布市场化招聘公告，为其总行信息科技部招纳人工智能(AI)研发工程师。在一众传统金融岗位中，这一岗位颇为醒目。岗位职责覆盖从0到1搭建大模型应用平台、智能体研发、场景落地及工程化治理全流程。任职要求为硕士及以上学历，需掌握NLP、Embedding、RAG、模型微调与评测等技术，并熟悉私有化部署、模型输出审计、权限控制与成本监控。",
-  "summary": "江西裕民银行招聘AI研发工程师，岗位职责涉及大模型应用平台搭建等。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748879.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b392c2fb8172",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17905119759421454336,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
