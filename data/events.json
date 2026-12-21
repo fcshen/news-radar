@@ -484,17 +484,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "8745f8cc8b2c",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2197988628606193031,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "bd269f712be0e3eb",
@@ -788,6 +790,31 @@
   "pushed": false,
   "sh": 6422452017419523260,
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "46eb59aba8f7b8c5",
+  "ts": "2026-12-22T01:40:42+08:00",
+  "title": "US strike in southern Iraq reportedly kills Iran-backed militia figures",
+  "title_zh": "美国空袭伊拉克南部致伊朗支持民兵死亡",
+  "body": "The reported deaths of Iran-backed militia personnel could complicate Prime Minister Ali al-Zaidi’s efforts to persuade groups such as Kata’ib Hezbollah to disarm.",
+  "summary": "美国空袭伊拉克南部，造成伊朗支持民兵人员死亡，可能影响伊拉克政治稳定。",
+  "url": "https://www.al-monitor.com/originals/2026/12/us-strike-southern-iraq-reportedly-kills-iran-backed-militia-figures",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "伊拉克政治动荡或影响区域石油供应。",
+  "cluster_id": "b26c3ff4078d",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 6607026868638870052,
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "0ed0234b115b5180",
@@ -502435,31 +502462,6 @@
   ],
   "pushed": false,
   "sh": 9933240106766547581,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4f7fdd02fe9fa34c",
-  "ts": "2026-12-15T11:35:51+08:00",
-  "title": "LV发力高端户外赛道",
-  "title_zh": "LV发力高端户外赛道",
-  "body": "【LV发力高端户外赛道】当地时间12月14日，路易威登（LOUIS VUITTON）男装创意总监法瑞尔威廉姆斯（Pharrell Williams）推出全新男装支线LV LVTITUDE（谐音“latitude”）。该系列将于明年1月1日正式登陆全球门店，并计划保持每年两次的固定更新频率。",
-  "summary": "路易威登推出男装支线LV LVTITUDE，明年1月全球门店上市。",
-  "url": "https://finance.eastmoney.com/a/202612153955610517.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "高端时尚品牌动态可能影响相关行业股票表现。",
-  "cluster_id": "2d96287a032f",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 612674321777104328,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
