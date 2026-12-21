@@ -1,5 +1,54 @@
 [
  {
+  "id": "d96df298f9a6c6cd",
+  "ts": "2026-12-22T00:11:21+08:00",
+  "title": "以色列新总理访美寻求恢复沟通",
+  "title_zh": "以色列新总理访美寻求恢复沟通",
+  "body": "以色列新任总理埃森科特将于当地时间12月22日访问美国，与美国总统特朗普举行会晤。从目前披露的议程来看，调整美以关系、恢复两国常态沟通，以及磋商伊朗和加沙问题将是他此行的重点。（CCTV国际时讯）",
+  "summary": "以色列新总理埃森科特将于22日访美，与美国总统特朗普会晤，讨论美以关系、伊朗和加沙问题。",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexmwk8519380.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "中东局势影响能源价格，可能影响相关板块表现。",
+  "cluster_id": "e77c1dd178e3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16639951312901376401,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "eb838d6bd93b8484",
+  "ts": "2026-12-22T00:10:47+08:00",
+  "title": "丰田获得欧盟批准，将共同控制燃料电池合资企业Cellcentric",
+  "title_zh": "",
+  "body": "丰田获得欧盟批准，将共同控制燃料电池合资企业Cellcentric。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkexmwk8518987.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "27b21c2d1d24",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14300449962065952392,
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "ace29f07d1ba679b",
   "ts": "2026-12-22T00:09:16+08:00",
   "title": "惠誉评级表示，比利时提前大选将推迟财政整顿",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "c1df9f1ebd61",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12303138129152887747,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "870f28dea51e1700",
@@ -46,6 +96,31 @@
   "pushed": false,
   "sh": 16738051476361976552,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "81d7c19a9c8fe043",
+  "ts": "2026-12-22T00:08:43+08:00",
+  "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+  "title_zh": "Jim Cramer 观察到 Micron 股价下跌的买入机会",
+  "body": "Micron fell more than 2% on Monday, extending Friday's 6% decline despite the company delivering strong quarterly results and guidance Thursday evening.",
+  "summary": "尽管 Micron 周四晚间发布强劲季度业绩和展望，但股价周一下跌超2%，延续周五6%的跌幅。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "可能引发投资者对半导体行业股价波动的关注。",
+  "cluster_id": "f41d7ff5fa8a",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 14844694227180024837,
+  "reason": "tier=80 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "7235743ea9c3f0fc",
@@ -134,17 +209,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0a2d5ef0b7ea",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6288159510489409337,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "8f87d3a8efaed530",
@@ -502421,82 +502497,6 @@
   "pushed": false,
   "sh": 14728318641433359464,
   "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4f7338d2dac01ef3",
-  "ts": "2026-12-15T10:42:30+08:00",
-  "title": "智程半导体、铂联科技等公司IPO辅导验收",
-  "title_zh": "智程半导体、铂联科技等公司IPO辅导验收",
-  "body": "【智程半导体、铂联科技等公司IPO辅导验收】近日，证监会官网显示，苏州智程半导体科技股份有限公司、厦门市铂联科技股份有限公司、希西维（江苏）精工股份有限公司、广东东岛新能源股份有限公司等公司IPO已辅导验收。",
-  "summary": "智程半导体、铂联科技等公司IPO辅导验收通过。",
-  "url": "https://finance.eastmoney.com/a/202612153955586252.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "相关公司股价可能受关注。",
-  "cluster_id": "4ac0a9dbc016",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 893403234022195240,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "251887f47673f43c",
-  "ts": "2026-12-15T10:42:18+08:00",
-  "title": "Xi Arrives for G20 Banquet Dinner at Mar-a-Lago",
-  "title_zh": "习近平抵达马拉拉戈G20晚宴",
-  "body": "President Trump and First Lady Melania Trump welcome President Xi Jinping to the G20 banquet dinner at Mar-a-Lago. Expectations are low for breakthroughs between Beijing and Washington, as this year's meeting grapples with a range of issues including trade as well as the wars in Iran and Ukraine. (Source: Bloomberg)",
-  "summary": "习近平出席马拉拉戈G20晚宴，中美双方预期无重大突破。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-15/xi-arrives-for-g20-banquet-dinner-at-mar-a-lago-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 60.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "894fb3ea1f33",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 15855320007282022083,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e8e1089be9bf436b",
-  "ts": "2026-12-15T10:42:02+08:00",
-  "title": "总投资超5亿元，昆明获国家专项资金支持",
-  "title_zh": "总投资超5亿元，昆明获国家专项资金支持",
-  "body": "12月15日，昆明发布官微消息，近期，国家发展改革委下达云南省城市更新专项2026年第二批中央预算内投资计划（主要支持省会城市），支持昆明市7个城镇老旧小区和城中村配套基础设施改造项目，项目总投资5.29亿元。",
-  "summary": "昆明7个城镇老旧小区和城中村改造项目获国家5.29亿元资金支持。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermp2597841.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "昆明相关基础设施建设或受益，相关企业可能受关注。",
-  "cluster_id": "78117e51cad4",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7075587328178186451,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
