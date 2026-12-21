@@ -1,5 +1,29 @@
 [
  {
+  "id": "5fc323856fc2458a",
+  "ts": "2026-12-22T04:57:57+08:00",
+  "title": "“大空头”迈克尔·伯里：已卖出所持英伟达(NVDA.O)看涨期权，目前不持有任何头寸",
+  "title_zh": "",
+  "body": "“大空头”迈克尔·伯里：已卖出所持英伟达(NVDA.O)看涨期权，目前不持有任何头寸。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "06b4171419b2",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 865602143425715441,
+  "reason": "tier=55 ent=2['英伟达', 'nvda'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "1494cece54459e82",
   "ts": "2026-12-22T04:54:16+08:00",
   "title": "扎波罗热传出爆炸声",
@@ -37,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "4572a9e240ed",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14465078647440113578,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "b06f03e1dcf16938",
@@ -61,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a963784db78e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14557677990351372752,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "ca68c177054a4f2a",
@@ -381,16 +407,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1f1acbc3cdaa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1710479035888018738,
-  "reason": "tier=55 ent=4['白宫', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=4['白宫', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "7f7e9ea020d615a1",
@@ -502409,31 +502436,6 @@
   "pushed": false,
   "sh": 10237682144947038609,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a04608ef6bb6ed13",
-  "ts": "2026-12-15T13:18:19+08:00",
-  "title": "软银支持的Oyo母公司PRISM的3.6亿美元IPO在投标最后一天获得全额认购",
-  "title_zh": "软银支持的Oyo母公司PRISM 3.6亿美元IPO全额认购",
-  "body": "软银支持的印度酒店平台 Oyo 母公司 PRISM（原名 Oravel Stays）规模约 3.6 亿美元（335 亿卢比）的首次公开募股（IPO）已于 2026 年 12 月 15 日认购最后一天获得足额认购。 在自 2021 年以来两度推迟上市后，该公司预计将于 2026 年 12 月 18 日正式在印度国家证券交易所（NSE）及孟买证券交易所（BSE）挂牌交易。",
-  "summary": "Oyo母公司PRISM3.6亿美元IPO最后一天全额认购，预计12月18日上市。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeevts7447098.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aaf2e9feb1bc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7372725084827535208,
-  "reason": "tier=55 ent=1['软银'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
