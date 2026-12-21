@@ -1,5 +1,31 @@
 [
  {
+  "id": "62f6e801e2d7c015",
+  "ts": "2026-12-22T00:39:33+08:00",
+  "title": "载有伊朗人的汽车在伊拉克疑遭袭",
+  "title_zh": "载有伊朗人的汽车在伊拉克疑遭袭",
+  "body": "据伊拉克南部济加尔省议会安全委员会主席12月21日称，巴格达省通往南部巴士拉省高速公路上一辆汽车当天起火，造成至少2人死亡、1人受伤。车上载有1名伊拉克民兵组织领导人及2名伊朗人。起火原因尚不明确，暂未确认是否由空袭引发。（CCTV国际时讯）",
+  "summary": "伊拉克一辆汽车起火，造成2死1伤，车上载有伊拉克民兵及2名伊朗人，起火原因不明。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "中东地区局势影响能源价格，可能影响相关板块表现。",
+  "cluster_id": "e9cae7ee2120",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 4595010701705920779,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "17317f2b11a3d360",
   "ts": "2026-12-22T00:37:15+08:00",
   "title": "明晟公司MSCI北欧国家指数涨0.6%，报402.74点，创12月10日以来收盘新高",
@@ -185,17 +211,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "欧洲与土耳其关系紧张可能影响区域经济合作及贸易流。",
   "cluster_id": "ed22f6f28904",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4455544932378860890,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502456,31 +502483,6 @@
   "pushed": false,
   "sh": 15718180988717140212,
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9dd93f8d00b605e9",
-  "ts": "2026-12-15T10:57:52+08:00",
-  "title": "Hasina's proposed return to Bangladesh adds to instability, hits India ties",
-  "title_zh": "Hasina计划重返孟加拉国，加剧不稳定，影响印孟关系",
-  "body": "",
-  "summary": "孟加拉国总理Hasina计划重返政坛，引发国内不稳定，与印度关系紧张。",
-  "url": "https://asia.nikkei.com/politics/hasina-s-proposed-return-to-bangladesh-adds-to-instability-hits-india-ties",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "b81a8b8c0ac4",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 110831902772201529,
-  "reason": "tier=80 ent=1['india'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
