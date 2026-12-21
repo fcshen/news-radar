@@ -1,5 +1,55 @@
 [
  {
+  "id": "4d96b78eea22d377",
+  "ts": "2026-12-21T21:11:50+08:00",
+  "title": "摩根大通：英美资源集团智利铜矿暂停运营，2027年产量指引面临下调风险",
+  "title_zh": "摩根大通：英美资源集团智利铜矿暂停运营，2027年产量指引面临下调风险",
+  "body": "金十数据12月21日讯，摩根大通分析师表示，英美资源集团旗下智利洛斯布隆塞斯铜矿暂停运营10天，预计不会对公司2026年产量造成影响，但可能给其2027年产量目标带来风险。分析师指出，目前矿区融水水位仍然较高，阴极铜工厂排放物的来源及原因仍在调查之中。他们表示，这增加了英美资源集团2027年铜产量指引面临的风险。公司此前预计，2027年铜产量将达到75万至81万吨。分析师称，洛斯布隆塞斯铜矿以及英美资源集团持有部分股权的智利科亚瓦西铜矿若均受到生产中断影响，可能导致公司2027年产量指引下调约5万吨。",
+  "summary": "英美资源集团智利铜矿暂停运营，或影响2027年产量指引。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "铜价波动风险增加",
+  "cluster_id": "d5ccf73aedce",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15555894669418443165,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f3692d75e45403f4",
+  "ts": "2026-12-21T21:11:28+08:00",
+  "title": "公司电容炭方面是否开始贡献利润？美锦能源回应",
+  "title_zh": "公司电容炭方面是否开始贡献利润？美锦能源回应",
+  "body": "有投资者向美锦能源（000723.SZ）提问，电容炭开始贡献利润了么？氢能源开始贡献利润了么？12月21日，公司回答表示，电容炭方面，公司一期500吨/年淀粉基电容炭/多孔炭生产线已建成投产，经过较长时间坚持不懈的努力推广，已取得众多客户的多批次检测、认证并确认，销售订单逐步增加。",
+  "summary": "美锦能源电容炭生产线建成投产，销售订单增加。",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexfqn8528783.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "美锦能源股价可能受电容炭业务进展影响。",
+  "cluster_id": "4dcbbc2c4ecd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15236446815512547847,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8d7012e596e1c375",
   "ts": "2026-12-21T21:10:41+08:00",
   "title": "Voya Financial在提交给美国证券交易委员会的文件中披露，公司发现一起涉及未经授权访问的网络安全事件，发生时间",
@@ -22,6 +72,30 @@
   "pushed": false,
   "sh": 8974679837276113577,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e0367197b42594c6",
+  "ts": "2026-12-21T21:10:32+08:00",
+  "title": "欧洲央行监管委员会委员Anneli Tuominen表示，银行业必须做好应对空前规模网络攻击的准备",
+  "title_zh": "",
+  "body": "银行需要修复安全漏洞，加大网络安全投入，并尽快调整加密标准。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 50.4,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "5ca0dbc533ee",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3484318299051162768,
+  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
   "id": "bcac0ae02508c1e9",
@@ -308,16 +382,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "ST易购股价波动可能影响相关ETF和期货产品表现。",
   "cluster_id": "f7f1b4701ffb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14220545988076085634,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -484,16 +559,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "中东地区地缘政治紧张可能影响能源市场。",
   "cluster_id": "29ac9cb992aa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4465971763117246353,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502518,80 +502594,5 @@
   "pushed": false,
   "sh": 9690634698098756111,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "b082e23cfa90000f",
-  "ts": "2026-12-15T07:41:51+08:00",
-  "title": "特朗普开玩笑称要和莫迪竞选：等总统任期结束 我要去竞选印度总理",
-  "title_zh": "特朗普开玩笑称要和莫迪竞选：等总统任期结束 我要去竞选印度总理",
-  "body": "【特朗普开玩笑称要和莫迪竞选：等总统任期结束 我要去竞选印度总理】12月14日，在美国迈阿密，美国总统特朗普在特朗普多拉尔高尔夫俱乐部会见印度总理莫迪时表示：“我猜我在印度很受欢迎。事实上我在想，当我结束美国总统任期的时候，我要和他竞选。我想和他比赛。”",
-  "summary": "特朗普在会见莫迪时开玩笑表示，总统任期结束后将竞选印度总理。",
-  "url": "https://finance.eastmoney.com/a/202612153955129641.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "905d8be95575",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7323453319377419531,
-  "reason": "tier=55 ent=2['印度', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "e2347227eec1d726",
-  "ts": "2026-12-15T07:41:35+08:00",
-  "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-  "title_zh": "CNBC的《中国连线》通讯：特朗普和习近平尚未解决稀土问题",
-  "body": "China's exports continue to surge as U.S.-China trade talks leave businesses uncertain about their rare earth supplies.",
-  "summary": "随着中美贸易谈判使企业对其稀土供应感到不确定，中国的出口继续激增。",
-  "url": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 55.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2c1cc4597b69",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 9963525600117342923,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=17 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "template"
- },
- {
-  "id": "fc75fc14c72b493b",
-  "ts": "2026-12-15T07:41:07+08:00",
-  "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
-  "title_zh": "吉姆·克莱默：华尔街在挑选股票时采取金发姑娘策略",
-  "body": "Jim Cramer used the fairy tale of Goldilocks and the Three Bears to explain why investors are becoming particular about the stocks they're willing to own.",
-  "summary": "吉姆·克莱默用金发姑娘和三只熊的故事解释投资者对持股的挑剔态度。",
-  "url": "https://www.cnbc.com/2026/12/14/cramer-wall-street-is-taking-a-goldilocks-approach-to-picking-stocks.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.4,
-  "level": "L0",
-  "impact": "投资者可能更倾向于选择平衡风险与收益的股票。",
-  "cluster_id": "4c1e763ddf9f",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 334098167499988450,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
  }
 ]
