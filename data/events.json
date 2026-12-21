@@ -1,5 +1,29 @@
 [
  {
+  "id": "a6aa78b074c609fe",
+  "ts": "2026-12-21T17:54:20+08:00",
+  "title": "法国欧洲事务部长哈达德表示，对乌克兰所获支持水平有信心",
+  "title_zh": "",
+  "body": "法国欧洲事务部长哈达德表示，对乌克兰所获支持水平有信心。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewuys8635327.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 29.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ed077001ef85",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11434087047202773071,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=3"
+ },
+ {
   "id": "d992723af42a40e5",
   "ts": "2026-12-21T17:53:32+08:00",
   "title": "12月18日，中国政府采购网公开了中国疾病预防控制中心2027年国家免疫规划疫苗集中采购项目",
@@ -23,6 +47,31 @@
   "sh": 15365324457711623897,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
+ },
+ {
+  "id": "846cb49cd7e28879",
+  "ts": "2026-12-21T17:53:05+08:00",
+  "title": "美联储主席沃什把抗通胀放在首位，释放明年可能继续加息的信号，华尔街对美联储托市的信心动摇",
+  "title_zh": "",
+  "body": "花旗警告政策已过度收紧，摩根大通担忧冲击将演变为经济放缓。点击查看…",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238118",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 92.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "733a77c37c60",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 14671986726547822264,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=3",
+  "tries": 1
  },
  {
   "id": "0ea51c2694893aa9",
@@ -1635,17 +1684,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能影响汤臣倍健投资布局及市场预期",
   "cluster_id": "9961ffacb693",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12144456798655857098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -502491,56 +502541,5 @@
   "pushed": false,
   "sh": 32788545044514586,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "cf2cfd36c0f16157",
-  "ts": "2026-12-15T01:15:23+08:00",
-  "title": "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
-  "title_zh": "加拿大银行可能上调中性利率预估，CIBC称",
-  "body": "Economists at one of the country’s largest lenders said the Bank of Canada will likely raise its estimate of the neutral rate of interest — the level that neither stimulates nor restricts economic growth.",
-  "summary": "加拿大银行可能上调中性利率预估。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-14/boc-likely-to-raise-neutral-rate-estimate-in-april-cibc-says",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 28.1,
-  "level": "L0",
-  "impact": "可能影响加拿大货币政策和利率预期。",
-  "cluster_id": "078281a8042a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 407118414074882534,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "25bc34ca3da97eb4",
-  "ts": "2026-12-15T01:15:12+08:00",
-  "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-  "title_zh": "特朗普在G20峰会称解决八场战争，欲‘完成伊朗问题’",
-  "body": "US President Donald Trump told leaders at the G20 summit that he s settled eight wars.",
-  "summary": "特朗普在G20峰会称解决八场战争，欲解决伊朗问题。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "c867573d418a",
-  "sources": [
-   "Al Jazeera",
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 17268458295103361567,
-  "reason": "tier=55 ent=2['iran', 'trump'] pred=0 conv=0 combo=8 rel=29 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
