@@ -1,5 +1,54 @@
 [
  {
+  "id": "531fbca25057a059",
+  "ts": "2026-12-21T23:55:09+08:00",
+  "title": "美国财长贝森特：伊朗卡车司机罢工第30天",
+  "title_zh": "",
+  "body": "伊朗人民理应让自己的声音被听见。世界绝不能对该政权的镇压视而不见，也不能忽视这个政权日益加剧的不稳定，其威胁远远超出伊朗边界。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "56223ff8782e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3893544538658415887,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "544add53c5c95da5",
+  "ts": "2026-12-21T23:54:54+08:00",
+  "title": "俄罗斯称其在黑海击中两艘货船",
+  "title_zh": "",
+  "body": "俄罗斯称其在黑海击中两艘货船。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkexmwq1134995.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "530df904f392",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 964040770022664950,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "4a4095397e5fed40",
   "ts": "2026-12-21T23:54:00+08:00",
   "title": "绿地内部称将全力挽回股价",
@@ -159,16 +208,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "AI技术发展可能影响相关行业，需关注AI应用相关公司动态。",
   "cluster_id": "53bca270f0bf",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16153815678661484662,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -208,16 +258,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b0bd0fdcf2ae",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 604136858472987015,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502455,56 +502506,6 @@
   "pushed": false,
   "sh": 51670038756835345,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5ad90fa6af67458f",
-  "ts": "2026-12-15T10:28:12+08:00",
-  "title": "Anthropic股价在夜盘交易中上涨2.1%",
-  "title_zh": "",
-  "body": "Anthropic股价在夜盘交易中上涨2.1%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeermt2080113.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "27dcc4039041",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14991621933144712962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "3a8aa8342513fc2f",
-  "ts": "2026-12-15T10:27:42+08:00",
-  "title": "韩国政府支持的AI智能体周二正式上线 全民免费使用",
-  "title_zh": "韩国政府支持AI智能体上线 全民免费",
-  "body": "金十数据12月15日讯，韩国政府周二正式推出三款人工智能智能体，旨在通过政府主导的计划，让所有人都能免费使用人工智能。这三项服务基于韩国本土AI模型开发，属于由韩国科学技术信息通信部牵头的公私合作项目“AI for all”。参与该项目的三家企业联合体分别由SK电讯、KT公司和Kakao公司牵头。SK电讯开发的AI智能体名为A.ll，KT推出的服务名为eeumcube，Kakao的模型则名为Dr.TalkTalk。这些AI智能体不仅能够像聊天机器人一样回答问题，还可以代表用户处理各类事务，尤其是与公共服务相关的任务。上述企业在前一天举行的发布会上表示，根据内部评估，这些服务的性能约相当于全球免费AI服务的90%。韩国政府计划明年投入2500亿韩元为公众提供不受使用次数限制的通用型聊天机器人，以及连接政府系统的相关服务，并计划至少持续至2030年。",
-  "summary": "韩国政府推出三款AI智能体，全民免费使用，性能约全球免费AI服务90%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "AI行业发展或受关注。",
-  "cluster_id": "035c7ccdf9c8",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12422486074099401035,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
