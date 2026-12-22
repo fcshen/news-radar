@@ -1,5 +1,30 @@
 [
  {
+  "id": "b77ed826f3cbf652",
+  "ts": "2026-12-22T23:42:26+08:00",
+  "title": "Brian Roberts is Selling His Stake in Owner of CNBC and MS NOW",
+  "title_zh": "Brian Roberts 出售CNBC和MS NOW母公司股份",
+  "body": "The Comcast chairman is selling his shares in the cable-TV company Versant to a company controlled by Len Blavatnik, a billionaire investor who is a rising force in sports media.",
+  "summary": "康卡斯特董事长Roberts出售Versant股份给Blavatnik控制的公司。",
+  "url": "https://www.nytimes.com/2026/12/22/business/media/brian-roberts-versant-stake-len-blavatnik.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d000c766ce5f",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 12940334777762809834,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "699b78720ba8d788",
   "ts": "2026-12-22T23:40:43+08:00",
   "title": "国际刑事法院促成员国建欧元融资体系应对美制裁",
@@ -47,6 +72,31 @@
   "pushed": false,
   "sh": 802702599151535665,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6d1ab28db85e8fbb",
+  "ts": "2026-12-22T23:39:15+08:00",
+  "title": "巴菲特逝世后首宗大额加仓！伯克希尔连续三日增持达美航空 持股比例突破10%“举牌线”",
+  "title_zh": "巴菲特逝世后首宗大额加仓！伯克希尔连续三日增持达美航空 持股比例突破10%“举牌线”",
+  "body": "【巴菲特逝世后首宗大额加仓！伯克希尔连续三日增持达美航空 持股比例突破10%“举牌线”】在公司创始人、“股神”沃伦·巴菲特（Warren Buffett）清仓美国四大航空公司六年后，伯克希尔·哈撒韦再次将达美航空持股比例提高至10%以上。这是巴菲特12月1日逝世后，伯克希尔在公开市场完成的首宗大额股票增持。",
+  "summary": "伯克希尔·哈撒韦连续三日增持达美航空，持股比例超10%。",
+  "url": "https://finance.eastmoney.com/a/202612223961606958.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 73.2,
+  "level": "L2",
+  "impact": "航空股可能受关注。",
+  "cluster_id": "27dd87283ec1",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16524013935082705043,
+  "reason": "tier=55 ent=1['伯克希尔'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -120,6 +170,31 @@
   "pushed": false,
   "sh": 315193309620346210,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "31d61ca2c7f8b1ee",
+  "ts": "2026-12-22T23:36:33+08:00",
+  "title": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
+  "title_zh": "我国快递年业务量首次突破2000亿件 “小包裹”澎湃经济“大活力”",
+  "body": "央视网消息：记者12月22日从国家邮政局了解到，截至21日，今年我国快递业务量已突破2000亿件，超过2025年全年的业务量1989.5亿件，创历史新高。",
+  "summary": "我国快递业务量突破2000亿件，创历史新高。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753214.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "电商、物流板块可能受益",
+  "cluster_id": "951a71b26a44",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 9857749502709061056,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "fe1c96fa907839d9",
@@ -1059,17 +1134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 18.6,
+  "score": 19.5,
   "level": "L0",
   "impact": "美消费者信心下降，或影响全球股市情绪。",
   "cluster_id": "7057a7538c3b",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11722893213281445424,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -8115,17 +8191,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "旭辉控股信用风险上升，可能影响相关债券及衍生品价格。",
   "cluster_id": "8a5b4d6457ba",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10469685081584371501,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502690,79 +502767,5 @@
   "sh": 5340570490293997312,
   "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "0b835297132a7df0",
-  "ts": "2026-12-16T04:00:52+08:00",
-  "title": "美联储威廉姆斯：促使美联储上周加息的数据“非常明确”",
-  "title_zh": "",
-  "body": "美联储威廉姆斯：促使美联储上周加息的数据“非常明确”。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehcpa7197710.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 92.2,
-  "level": "L3",
-  "impact": "",
-  "cluster_id": "4e5a13c2d073",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 9636861205003051190,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=2 burst=1",
-  "tries": 1
- },
- {
-  "id": "389e3ee83dcbc73e",
-  "ts": "2026-12-16T04:00:23+08:00",
-  "title": "英伟达跌超3% 创年内新低",
-  "title_zh": "",
-  "body": "英伟达跌超3%，创年内新低。",
-  "summary": "",
-  "url": "https://finance.eastmoney.com/a/202612163956181618.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ca2e214c6a83",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3211748800632193774,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=1"
- },
- {
-  "id": "02d73e86f466361d",
-  "ts": "2026-12-16T04:00:13+08:00",
-  "title": "据俄新社：文件显示，在G20峰会后发表的《多拉宣言》中并未提及乌克兰",
-  "title_zh": "",
-  "body": "据俄新社：文件显示，在G20峰会后发表的《多拉宣言》中并未提及乌克兰。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9dc1bc7dcba0",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16304684191794760306,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
