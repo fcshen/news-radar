@@ -1,5 +1,30 @@
 [
  {
+  "id": "3d7789b916701385",
+  "ts": "2026-12-23T01:15:58+08:00",
+  "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
+  "title_zh": "英伟达信用评级遭标普下调",
+  "body": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S P said in the report.",
+  "summary": "标普因潜在出口管制违规和执行监管问题下调英伟达信用评级。",
+  "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "英伟达股价可能受影响，相关芯片股可能波动。",
+  "cluster_id": "2f42585ce918",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10831654630522687513,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "bf52bbdf4c97ad7b",
   "ts": "2026-12-23T01:15:33+08:00",
   "title": "周三（8月6日）欧市尾盘，英国10年期国债收益率涨0.7个基点，报5.034%",
@@ -12,16 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 47.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "英国国债收益率上升，可能影响全球债市情绪。",
   "cluster_id": "0bff93e8e28a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9437369836835046203,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -3741,16 +3768,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "可能影响半导体行业及相关ETF表现",
   "cluster_id": "d0ec527367a3",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 290452767942659255,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502751,31 +502779,6 @@
   ],
   "pushed": false,
   "sh": 934733695076532929,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c9f8a3192c0b2fc7",
-  "ts": "2026-12-16T05:36:28+08:00",
-  "title": "MVB Financial saves 87,000 hours annually using Claude AI workers",
-  "title_zh": "MVB金融每年节省87,000小时使用Claude AI",
-  "body": "",
-  "summary": "MVB金融通过使用Claude AI每年节省87,000小时。",
-  "url": "https://www.investing.com/news/company-news/mvb-financial-saves-87000-hours-annually-using-claude-ai-workers-93CH-5088371",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eb9508e6bf67",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14114828473038015643,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
