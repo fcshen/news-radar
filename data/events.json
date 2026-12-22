@@ -1,5 +1,29 @@
 [
  {
+  "id": "7d487abfde3c9ffb",
+  "ts": "2026-12-23T01:57:58+08:00",
+  "title": "钯金期货日内跌2%，现报895.50美元/盎司",
+  "title_zh": "",
+  "body": "钯金期货日内跌2%，现报895.50美元/盎司。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezvcn1774125.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "eae3c400baad",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4670068932956962757,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f211a71c48420ca2",
   "ts": "2026-12-23T01:51:30+08:00",
   "title": "LME期铜收跌14美元，报11943美元/吨",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "8899f7a9945a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1380115522463842410,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "cb6f81cb9b40f865",
@@ -502757,30 +502782,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=6 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "8929fa64eaaf49b6",
-  "ts": "2026-12-16T06:03:10+08:00",
-  "title": "Iradimed CFO sells $584,724 in company stock",
-  "title_zh": "Iradimed CFO出售58.47万美元公司股票",
-  "body": "",
-  "summary": "Iradimed首席财务官出售价值58.47万美元的公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/iradimed-cfo-sells-584724-in-company-stock-93CH-5088438",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7f406dc10457",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1337904307254725152,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
