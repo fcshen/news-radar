@@ -1,5 +1,30 @@
 [
  {
+  "id": "3d32d9a4de426b84",
+  "ts": "2026-12-22T12:16:05+08:00",
+  "title": "Nuveen：全球经济增长有望在2027年保持稳健",
+  "title_zh": "Nuveen：全球经济增长有望在2027年保持稳健",
+  "body": "金十数据12月22日讯，全球资产管理公司Nuveen表示，在消费支出、企业投资和财政扩张的支撑下，全球经济增长有望在2027年保持稳健。不过，融资成本居高不下，正日益成为经济前景的拖累。Nuveen指出，美国经济仍将领跑发达市场，但人工智能基础设施建设对经济增长的贡献明年可能有所减弱。欧洲有望受益于国防和基础设施支出增加，但结构性阻力与政治不确定性可能限制增长。亚洲方面，日本将面临人口下降的挑战。",
+  "summary": "Nuveen预计2027年全球经济增长稳健，但融资成本高。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "全球经济前景影响资产配置，需关注相关行业和地区表现。",
+  "cluster_id": "aec435fc01b5",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18333727067039953867,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "95f956bf3980ede7",
   "ts": "2026-12-22T12:13:05+08:00",
   "title": "智利与刚果供应受阻加剧担忧，铜价维持每吨1.2万美元上方",
@@ -22,6 +47,31 @@
   "pushed": false,
   "sh": 310701668679639354,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "344b1911b2e4174a",
+  "ts": "2026-12-22T12:10:34+08:00",
+  "title": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
+  "title_zh": "国家医保局优化创新药价格形成机制 好药更快惠及患者",
+  "body": "国家医保局21日发布《关于建立创新药等新上市药品首发价格形成机制 分类优化平台挂网服务的通知》，将实行新上市药品企业自评制度，高价值创新药将享受价格稳定期。",
+  "summary": "国家医保局发布新规，优化创新药价格形成机制，高价值创新药将享受价格稳定期。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752830.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "创新药企业股价或受影响",
+  "cluster_id": "072093ad1170",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3077319502212610161,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -162,17 +212,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2fe8f57a0702",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 423179287721005769,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "b92e1242aa40c0ca",
@@ -187,17 +238,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能引发化工新材料板块关注。",
   "cluster_id": "894f92f794fd",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11935406694192222298,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -9364,17 +9416,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9b15ce82f84a",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14284838150516835280,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "586e730e0b494a7a",
@@ -502402,57 +502455,5 @@
   "pushed": false,
   "sh": 8524141491582208522,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "01c5e8907947f25f",
-  "ts": "2026-12-15T16:58:35+08:00",
-  "title": "铜冠铜箔：通过高新技术企业重新认定",
-  "title_zh": "铜冠铜箔：通过高新技术企业重新认定",
-  "body": "铜冠铜箔公告称，公司通过高新技术企业重新认定，证书编号为GR202634002016，发证时间为2026年11月10日，有效期三年。2026年度、2027年度、2028年度公司可继续按15%的税率缴纳企业所得税。本次认定不会对公司业绩造成重大影响。",
-  "summary": "铜冠铜箔获高新技术企业重新认定，有效期三年，税率15%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhii4349580.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能提升公司形象，对股价短期影响有限。",
-  "cluster_id": "44e1cbbd99e1",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 805537029492549472,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "122a57ca8e1fe6f0",
-  "ts": "2026-12-15T16:58:24+08:00",
-  "title": "明月镜片：拟斥7500万-1.5亿元回购股份",
-  "title_zh": "明月镜片：拟斥7500万-1.5亿元回购股份",
-  "body": "明月镜片公告称，公司拟以集中竞价交易方式回购部分A股股份，回购资金总额不低于7500万元且不超过1.5亿元，回购价格不超过54元/股，预计可回购股份数量约138.89万股至277.78万股，占公司总股本的0.69%至1.38%。回购股份部分用于注销并减少注册资本，部分用于员工持股计划或股权激励，回购期限为自2026年第二次临时股东会审议通过之日起12个月内。截至报告书披露日，公司未收到董监高、控股股东及持股5%以上股东未来六个月内的减持计划。本次回购存在股价超上限、资金筹措不足等导致方案无法实施或部分实施的风险。",
-  "summary": "明月镜片拟以7500万-1.5亿元回购A股股份，回购价格不超54元/股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhii4349447.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "公司回购可能影响股价，需关注回购进展。",
-  "cluster_id": "f43247e8ae1e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14339145922614667810,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
