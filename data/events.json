@@ -1,5 +1,81 @@
 [
  {
+  "id": "e1152222c6e888b1",
+  "ts": "2026-12-22T12:30:10+08:00",
+  "title": "美国国会两院通过芯片出口管控法案，将提交特朗普签署",
+  "title_zh": "美国国会通过芯片出口管控法案，将提交特朗普签署",
+  "body": "月之暗面发布首个Flash模型Kimi K3.2 Flash。 美“星舰”V3版新型助推器首次被发射塔捕获回收。 国务院国资委党委召开扩大会议：围绕关键核心技术、重大技术装备、基础材料、基础软件等集中攻坚。 事关肿瘤治疗，CAR-T医疗服务费用纳入医保支付。 创业板指半日跌1.88%，网络安全、量子科技概念集体调整。 恒指半日涨0.22%，恒生科技指数跌1.57%；天数智芯跌超9%，芯碁微装跌近9%，长飞光纤光缆跌超8%。",
+  "summary": "美国国会通过芯片出口管控法案，将提交特朗普签署。",
+  "url": "https://wallstreetcn.com/livenews/3218817",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "芯片行业受影响，相关A股、ETF或期货价格波动。",
+  "cluster_id": "3aedd71157d4",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 17775674491115612159,
+  "reason": "tier=55 ent=2['美国国会', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "a987edff88e77747",
+  "ts": "2026-12-22T12:29:32+08:00",
+  "title": "TrendForce集邦咨询公布12月面板价格：2026年12月，电视、显示器、笔电面板价格未发生变动",
+  "title_zh": "TrendForce集邦咨询公布12月面板价格：2026年12月，电视、显示器、笔电面板价格未发生变动",
+  "body": "进入年末，电视面板需求依然呈现疲弱状态，一方面品牌客户年底开始严格控管库存，另一方面，部分零部件供货持续吃紧，也让品牌客户在面板采购上态度较为被动，预估第四季主要品牌的面板采购量将季减7%，且第一季采购需求仍可能持平。中小尺寸电视面板持续受到存储器价格高涨影响，获利性较差，整体需求较疲弱；而大尺寸如75英寸以上则成为客户相对愿意备货的规格，更有机会率先酝酿涨价。",
+  "summary": "12月电视、显示器、笔电面板价格持平，品牌客户库存控管严格，第四季面板采购量预计季减7%",
+  "url": "https://wallstreetcn.com/livenews/3218816",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "面板价格稳定可能影响相关产业链公司业绩预期",
+  "cluster_id": "7985bb1c4e3f",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14271582589141988190,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "130d0101e06fe730",
+  "ts": "2026-12-22T12:29:03+08:00",
+  "title": "汉王科技：磁容双模芯片目前处于商业推介及样品送测阶段",
+  "title_zh": "汉王科技：磁容双模芯片目前处于商业推介及样品送测阶段",
+  "body": "金十数据12月22日讯，汉王科技在互动平台表示，公司磁容双模芯片是一款笔触控芯片，目前处于向主要显示面板厂商、终端品牌厂商进行商业推介及样品送测的阶段，另外该芯片技术的低功耗及小型化研发工作正在推进，以进一步提升芯片性能，HW0888磁容芯片产品还在持续完善中。",
+  "summary": "汉王科技磁容双模芯片进行商业推介及样品送测，技术持续完善。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "芯片技术进展可能影响相关产业链公司股价。",
+  "cluster_id": "7108fa91ef73",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4451812643863012661,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "63cc4ae769c616e1",
   "ts": "2026-12-22T12:26:08+08:00",
   "title": "我国建立新药首发价格形成机制 创新药按新规合理定价",
@@ -37,17 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.5,
+  "score": 34.2,
   "level": "L0",
   "impact": "面板相关股票可能受影响",
   "cluster_id": "64403aab8224",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14707587075538363144,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502381,84 +502458,5 @@
   "pushed": false,
   "sh": 9286492826237667549,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=3"
- },
- {
-  "id": "9fe2544a31ccf72a",
-  "ts": "2026-12-15T17:01:13+08:00",
-  "title": "格力旗下一公司被冻结2亿股权",
-  "title_zh": "格力旗下一公司被冻结2亿股权",
-  "body": "天眼查显示，格力钛新能源股份有限公司新增三条股权冻结信息，被冻结股权数额分别为1.05亿元、6241.79万元、4243.22万元，合计约2亿元，冻结起止日期均为自2026年12月9日至2029年12月8日。风险信息显示，该公司关联多条股权冻结信息。天眼查显示，格力钛新能源成立于2009年12月30日，法定代表人为方祥建，注册资本约11亿元，经营范围包括储能技术服务；电池制造；电池销售；电池零配件生产等，现由珠海市银隆投资控股集团有限责任公司、董明珠、阳光人寿保险股份有限公司等共同持股。",
-  "summary": "格力钛新能源新增三条股权冻结信息，冻结股权总额约2亿元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "格力钛新能源股权冻结可能影响公司股价及投资者信心。",
-  "cluster_id": "f37842ec9f92",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14559225939291390829,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "c46d0e887d73f996",
-  "ts": "2026-12-15T17:01:10+08:00",
-  "title": "美股大型科技股盘前多数上涨，美光科技涨超2%",
-  "title_zh": "美股大型科技股盘前多数上涨，美光科技涨超2%，特斯拉涨超1%，亚马逊、谷歌A涨0.7%，微软涨0.6%，Meta、英伟达涨0.5%；苹果持平；SK海力士跌0.7%，SpaceX跌0.1%",
-  "body": "美股大型科技股盘前多数上涨，美光科技涨超2%，特斯拉涨超1%，亚马逊、谷歌A涨0.7%，微软涨0.6%，Meta、英伟达涨0.5%；苹果持平；SK海力士跌0.7%，SpaceX跌0.1%。",
-  "summary": "美股科技股盘前多数上涨，美光科技领涨，苹果持平，SK海力士和SpaceX下跌。",
-  "url": "https://news.10jqka.com.cn/20261215/c682904466.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "科技股涨势可能提振相关ETF表现。",
-  "cluster_id": "42c5a6698d46",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1520641929927983453,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "4e3093ad9c6123dc",
-  "ts": "2026-12-15T17:01:08+08:00",
-  "title": "李强签署国务院令 公布《生产安全事故隐患排查治理条例》",
-  "title_zh": "李强签署《生产安全事故隐患排查治理条例》",
-  "body": "国务院总理李强日前签署国务院令，公布《生产安全事故隐患排查治理条例》（以下简称《条例》），自2027年1月1日起施行。《条例》旨在深入排查治理生产安全事故隐患，提升排查治理质量和效果，推动安全生产治理模式向事前预防转型，防止和减少生产安全事故，保障人民群众生命和财产安全。(新华社)",
-  "summary": "国务院公布《生产安全事故隐患排查治理条例》，自2027年1月1日起施行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhim2059018.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "可能影响安全生产相关行业公司治理和风险控制。",
-  "cluster_id": "8139b0b1f2d1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 13145044781022902317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
  }
 ]
