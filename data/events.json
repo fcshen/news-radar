@@ -1,5 +1,29 @@
 [
  {
+  "id": "955b61b0c10bc306",
+  "ts": "2026-12-22T21:56:02+08:00",
+  "title": "伊拉克“正义联盟”秘书长：此次侵略表明美方无视与伊拉克政府签署的协议",
+  "title_zh": "",
+  "body": "美方任何辩解都不可接受，我们呼吁伊拉克总理采取与这一危险侵犯行为及其可能后果相称的步骤和措施。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "079457929673",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11733688209876855646,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "c6b0caf8cf99b376",
   "ts": "2026-12-22T21:55:04+08:00",
   "title": "美国至12月19日当周红皮书商业零售销售年率 11.6%，前值9.8%",
@@ -2129,16 +2153,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "美国零售增长或提振全球消费信心",
   "cluster_id": "78d984a75297",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15859643050774670442,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502768,30 +502793,5 @@
   "pushed": false,
   "sh": 608789390327064490,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "14ffb54c3237a8b0",
-  "ts": "2026-12-16T01:24:13+08:00",
-  "title": "European shares continue decline after hot U.S. core PPI ahead of ECB",
-  "title_zh": "欧洲股市续跌 美国核心PPI数据公布前",
-  "body": "",
-  "summary": "欧洲股市在美联储核心PPI数据公布前继续下跌。",
-  "url": "https://www.investing.com/news/stock-market-news/european-shares-fall-on-fresh-ai-headwinds-from-oracle-earnings-5086587",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "或引发市场对通胀担忧，影响风险偏好。",
-  "cluster_id": "95c26888e741",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 3127414568509327428,
-  "reason": "tier=55 ent=1['ecb'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
