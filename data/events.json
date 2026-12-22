@@ -1,5 +1,54 @@
 [
  {
+  "id": "d811afbae5f5a225",
+  "ts": "2026-12-22T15:12:05+08:00",
+  "title": "股市资金流向图：今日沪深两市主力资金净流出622.88亿元，占比4.34%",
+  "title_zh": "",
+  "body": "大单资金净流出286.56亿元，占比2%；小单资金净流入448.76亿元，占比3.13%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6e33451bafa4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12349898913134737645,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=1"
+ },
+ {
+  "id": "6e978977f5a24166",
+  "ts": "2026-12-22T15:11:58+08:00",
+  "title": "日本贸易大臣赤泽亮正表示，美国加强芯片出口限制，可能削弱其他国家自主决定出口管制政策的主权",
+  "title_zh": "日本贸易大臣赤泽亮正表示，美国加强芯片出口限制，可能削弱其他国家自主决定出口管制政策的主权",
+  "body": "日本贸易大臣赤泽亮正表示，美国加强芯片出口限制，可能削弱其他国家自主决定出口管制政策的主权。",
+  "summary": "日本贸易大臣称美国芯片出口限制可能影响他国出口管制主权",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 53.8,
+  "level": "L1",
+  "impact": "芯片出口限制或影响半导体产业链，需关注相关产业链公司动态",
+  "cluster_id": "0da3091af637",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7331230927968087428,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2d90268f6e7e6b85",
   "ts": "2026-12-22T15:10:16+08:00",
   "title": "驻宋卡总领馆提醒领区中国公民注意防范登革热",
@@ -47,6 +96,31 @@
   "pushed": false,
   "sh": 12035874962427810785,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b7db5716c7a43935",
+  "ts": "2026-12-22T15:09:19+08:00",
+  "title": "Horizons Middle East & Africa 12/22/2026 (Video)",
+  "title_zh": "Horizons Middle East & Africa 12/22/2026 (视频)",
+  "body": "",
+  "summary": "Horizons发布中东非洲市场分析视频。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-22/horizons-middle-east-africa-12-22-2026-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "69c411bc6c9a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4760873079626799617,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -260,18 +334,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能支持相关产业链企业融资，影响相关板块表现。",
   "cluster_id": "6a2f6bf20e44",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7299036669654104931,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -386,17 +461,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "光刻机行业产能提升可能影响相关A股、ETF表现",
   "cluster_id": "ec718cc69711",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4966929802096731540,
-  "reason": "tier=55 ent=2['阿斯麦', '美国国会'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['阿斯麦', '美国国会'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502479,83 +502555,5 @@
   "pushed": false,
   "sh": 17763295096775773093,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=3"
- },
- {
-  "id": "32f82b9371ff38fa",
-  "ts": "2026-12-15T18:15:10+08:00",
-  "title": "公募年度业绩冠军争夺战白热化 上半年领跑基金纷纷回吐收益",
-  "title_zh": "公募年度业绩冠军争夺战白热化 上半年领跑基金纷纷回吐收益",
-  "body": "距2026年收官仅剩十余个交易日，公募年度业绩冠军争夺战进入冲刺阶段。数据显示，上半年197只主动权益基金收益翻倍，领跑者一度超180%；截至12月14日翻倍基金已悉数消失，其中63只由盈转亏，上半年排名前500的基金下半年以来无一取得正收益。目前易方达供给改革A、易方达产业机遇A分别以93.13%、89.39%的年内收益率暂居前两位，汇安趋势动力A以73.81%位居第三。上半年排名前500的基金下半年平均下跌48.10%，平均年内收益率仅剩2.91%，其中243只年内亏损。上半年冠军方正富邦核心优势A由第1名跌至第188名，规模由一季度末5.88亿元增至二季度末124.74亿元，下半年以来亏损59.37%。",
-  "summary": "公募年度业绩冠军争夺战进入冲刺阶段，上半年领跑基金下半年平均下跌48.10%，部分基金由盈转亏。",
-  "url": "https://news.10jqka.com.cn/20261215/c682909180.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "公募基金业绩波动可能影响投资者情绪，需关注相关基金净值变动。",
-  "cluster_id": "3b7d585dfa89",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 10638653923863298853,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "430768b1e0dd0b6c",
-  "ts": "2026-12-15T18:15:07+08:00",
-  "title": "华电科工：全资子公司中标唐山港煤炭储备基地项目 中标价格5.2亿元",
-  "title_zh": "华电科工：全资子公司中标唐山港煤炭储备基地项目 中标价格5.2亿元",
-  "body": "华电科工公告，公司全资子公司华电曹妃甸重工装备有限公司收到中标通知书，确定为唐山港煤炭商业储备基地后方堆场项目装卸工艺系统设备及配套设施采购二标段的中标人，中标价格5.2亿元。该项目招标人为唐山展铭供应链有限公司，与公司不存在关联关系。曹妃甸重工尚需与招标人签订书面合同，合同金额、条款等还需协商确定。",
-  "summary": "华电科工全资子公司中标唐山港煤炭储备基地项目，中标价5.2亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9651437.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能影响公司业绩及市场占有率。",
-  "cluster_id": "97e60952e418",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 52199441604841447,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "403ca70d62ef13c6",
-  "ts": "2026-12-15T18:15:00+08:00",
-  "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-  "title_zh": "“我们永远不会缺钱”：我和丈夫退休，拥有300万美元，为何我因成功而感到愧疚？",
-  "body": "“My career was in finance, so I am savvier than many about money.”",
-  "summary": "一位金融行业退休人士，拥有300万美元资产，却因成功感到愧疚。",
-  "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 55.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "807d1c7bda55",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 9681623260194267429,
-  "reason": "tier=80 ent=0[] pred=2 conv=1 combo=24 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
