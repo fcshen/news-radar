@@ -1,5 +1,29 @@
 [
  {
+  "id": "6d728a70cc45fe4d",
+  "ts": "2026-12-23T00:59:34+08:00",
+  "title": "乌克兰首都基辅响起爆炸声",
+  "title_zh": "",
+  "body": "当地时间12月22日，乌克兰首都基辅市响起多次爆炸声。(央视新闻)",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezvcn0815091.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "c30de9a023f4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11448858927122907551,
+  "reason": "tier=55 ent=1['乌克兰'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "8f9d7aa5a385f635",
   "ts": "2026-12-23T00:54:48+08:00",
   "title": "韩国忠清南道发生3.6级地震",
@@ -148,6 +172,31 @@
   "pushed": false,
   "sh": 1949272368394288945,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7943a081fff812c9",
+  "ts": "2026-12-23T00:49:20+08:00",
+  "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
+  "title_zh": "Trans-Caledon债权人任命Nedbank提供咨询",
+  "body": "Creditors of the Trans-Caledon Tunnel Authority, a state water company, have appointed Nedbank Group Ltd. to advise them as the firm is being wrapped into the South Africa National Water Resources Infrastructure Agency, the country’s water minister said in a reply to parliamentary questions.",
+  "summary": "南非国家水资源基础设施局将整合Trans-Caledon隧道管理局，债权人已任命Nedbank提供咨询。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6a0fdceda066",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 2679114030450624561,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502724,54 +502773,5 @@
   "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "c54e2fef7f5bb4b7",
-  "ts": "2026-12-16T05:22:01+08:00",
-  "title": "Gold prices climb over 1% as dollar weakens after mixed U.S. PPI report",
-  "title_zh": "金价上涨超1%，美元走软后美国PPI报告数据混合",
-  "body": "",
-  "summary": "金价上涨超1%，美元走软，美国PPI报告数据混合",
-  "url": "https://www.investing.com/news/commodities-news/gold-rises-as-lower-oil-prices-ease-inflation-concerns-dollar-caps-gains-5086373",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "美元走软可能提振黄金和部分大宗商品价格",
-  "cluster_id": "886ea32d4d0b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7018580941618888789,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e2358598b68b9576",
-  "ts": "2026-12-16T05:21:50+08:00",
-  "title": "摩根士丹利将海康威视评级上调至超配，目标价48元人民币",
-  "title_zh": "",
-  "body": "摩根士丹利将海康威视评级上调至超配，目标价48元人民币。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehive1285961.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8928a283191a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8681502785969279540,
-  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
