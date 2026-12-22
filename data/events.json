@@ -1,5 +1,53 @@
 [
  {
+  "id": "6672a089f3e08991",
+  "ts": "2026-12-22T21:36:20+08:00",
+  "title": "美国食品药品监督管理局发布针对ENDS烟草产品的环境评估",
+  "title_zh": "",
+  "body": "美国食品药品监督管理局发布针对ENDS烟草产品的环境评估。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezkps0942065.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f4b114611bef",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 23439162307094226,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "8abc7aed2582be28",
+  "ts": "2026-12-22T21:34:55+08:00",
+  "title": "内塔尼亚胡表示，仅靠封锁不会推翻伊朗政权",
+  "title_zh": "",
+  "body": "内塔尼亚胡表示，仅靠封锁不会推翻伊朗政权。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezkps0940975.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "40dfcb4b5d85",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1755674253839247487,
+  "reason": "tier=55 ent=2['伊朗', '内塔尼亚胡'] pred=1 conv=0 combo=32 rel=12 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "c1d80205e5de004b",
   "ts": "2026-12-22T21:34:04+08:00",
   "title": "中国致公党十六届五中全会在京开幕",
@@ -37,16 +85,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "汽车产业链相关公司可能受关注",
   "cluster_id": "522568df534a",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻",
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12999094967187215392,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502732,55 +502783,5 @@
   "pushed": false,
   "sh": 974887124116197937,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f9391d877e4a4e3f",
-  "ts": "2026-12-16T01:03:05+08:00",
-  "title": "Suzan DelBene buys Charlotte bonds, sells Tarrant County debt",
-  "title_zh": "苏珊·德尔本购买夏洛特债券，出售塔兰特县债务",
-  "body": "",
-  "summary": "苏珊·德尔本投资夏洛特债券，减持塔兰特县债务。",
-  "url": "https://www.investing.com/news/company-news/suzan-delbene-buys-charlotte-bonds-sells-tarrant-county-debt-93CH-5087975",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "475440ebd711",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12006886961705973399,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ab44ba2f0a93bc60",
-  "ts": "2026-12-16T01:02:20+08:00",
-  "title": "Fed tightening dims outlook for another US-Japan yen intervention",
-  "title_zh": "美联储加息前景削弱美日干预预期",
-  "body": "",
-  "summary": "美联储加息预期降低，美日干预可能性减弱。",
-  "url": "https://asia.nikkei.com/business/markets/currencies/fed-tightening-dims-outlook-for-another-us-japan-yen-intervention",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.8,
-  "level": "L0",
-  "impact": "美元走强可能影响日元汇率，进而影响日元计价资产表现。",
-  "cluster_id": "4c24026e13b5",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 1228111892544231892,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
  }
 ]
