@@ -1,5 +1,30 @@
 [
  {
+  "id": "dcd13c28d783c5e6",
+  "ts": "2026-12-23T06:34:42+08:00",
+  "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+  "title_zh": "北约内部：Palantir面临AI辅助目标定位的竞争和猜疑",
+  "body": "At Latvia’s largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians. Katrina Manson reports. (Source: Bloomberg)",
+  "summary": "北约在拉脱维亚进行实验，Palantir的AI辅助目标定位技术面临竞争和信任问题。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "fd7412b74dc8",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 6592658598177150555,
+  "reason": "tier=80 ent=1['nato'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c20e7df2fa753a7e",
   "ts": "2026-12-23T06:34:38+08:00",
   "title": "美国总统特朗普对（国会山批准并移交给他签字的）芯片出口限制立法草案持怀疑态度",
@@ -12,16 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6c3d73baa03b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10560417571175757222,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "d5c600a73d0aaff6",
@@ -502724,29 +502751,5 @@
   "sh": 3749258255345469444,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "aa624abf1ed535c5",
-  "ts": "2026-12-16T09:12:49+08:00",
-  "title": "韩美全球：将出售价值510亿韩元的Otak公司股份",
-  "title_zh": "",
-  "body": "韩美全球：将出售价值510亿韩元的Otak公司股份。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9aea247805ae",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 488966897781706712,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
