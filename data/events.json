@@ -1,5 +1,56 @@
 [
  {
+  "id": "abd36f2e60e018f9",
+  "ts": "2026-12-22T10:14:48+08:00",
+  "title": "Bank of Korea staff cry foul over proposed move out of Seoul",
+  "title_zh": "韩国银行员工对迁出首尔提议表示不满",
+  "body": "",
+  "summary": "韩国银行员工对迁出首尔提议表示不满，引发争议。",
+  "url": "https://asia.nikkei.com/economy/central-banks/bank-of-korea-staff-cry-foul-over-proposed-move-out-of-seoul",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e86bcf7be19f",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1391754160531115056,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4fb0a3b59ec36cc1",
+  "ts": "2026-12-22T10:14:27+08:00",
+  "title": "美众议院通过涉芯片出口管制法案，欧盟官员发声称“遗憾”",
+  "title_zh": "美众议院通过芯片出口管制法案 欧盟官员表遗憾",
+  "body": "据法新社等媒体报道，美国众议院当地时间周一（21日）投票通过了包括《硬件技术管制多边协调法案》（MATCH法案）在内的3项芯片出口管制法案，此前相关法案在参议院通过。在美国众议院投票结束后不久，有欧盟官员发声表示“遗憾”。欧盟委员会主席冯德莱恩21日晚些时候在社交平台X上发文批评MATCH法案，称美方相关立法“将引入域外出口管制措施，甚至针对其（美国）最亲密的伙伴”。“在法案生效之前，欧盟和美国还有机会寻求共识。我们呼吁美国伙伴抓住这一时机。”此外，欧洲理事会主席科斯塔同日也在X平台上对美国会通过MATCH法案表示“遗憾”。同样在21日晚些时候，荷兰首相罗布·耶滕在X平台上发声反对，称MATCH法案“没有必要”，并警告说相关法案将“扰乱全球价值链，导致不必要的价格上涨”，给消费者和行业造成经济损失。（环球网）",
+  "summary": "美国众议院通过芯片出口管制法案，欧盟官员表示遗憾。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 87.2,
+  "level": "L2",
+  "impact": "芯片行业受影响，可能影响相关A股、ETF、期货表现。",
+  "cluster_id": "b88a1cd1d6f4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 7467665019798058940,
+  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "7c4c740bddc62350",
   "ts": "2026-12-22T10:11:09+08:00",
   "title": "月之暗面发布Kimi K3.2 Flash",
@@ -63,16 +114,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "消费数据影响宏观经济预期，可能影响相关消费板块表现。",
   "cluster_id": "7fdef516b7fc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17100353364854048106,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -88,17 +140,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "经济数据下行，可能影响相关行业投资预期。",
   "cluster_id": "f65f7488d7bb",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4922611154276615430,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -138,17 +191,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响相关行业板块表现",
   "cluster_id": "7938eedee5ba",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 313713631005576985,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -649,6 +703,31 @@
   "pushed": false,
   "sh": 562322599889689237,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ba554c85a3c9c1ee",
+  "ts": "2026-12-22T09:59:48+08:00",
+  "title": "US passes bill to ban prediction market bets on death and war",
+  "title_zh": "美国通过法案禁止死亡和战争预测市场投注",
+  "body": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+  "summary": "美国通过法案，禁止预测市场投注死亡和战争。",
+  "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "b667a932e140",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 14500277185736214653,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502399,80 +502478,6 @@
   "pushed": false,
   "sh": 14199444739793963973,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ea4c9668f6f58942",
-  "ts": "2026-12-15T16:10:09+08:00",
-  "title": "扬帆新材(300637)：扬帆新材：关于变更签字注册会计师的公告",
-  "title_zh": "",
-  "body": "扬帆新材(300637)：扬帆新材：关于变更签字注册会计师的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-15/84aacc2a-a6b3-4842-911b-8a48d34fc5ec.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "81fde6fe72d6",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 12790540861219094772,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0b644afe72d73069",
-  "ts": "2026-12-15T16:10:06+08:00",
-  "title": "张道明任人保再保董事长",
-  "title_zh": "张道明任人保再保董事长",
-  "body": "12月15日，人保再保险股份有限公司（简称“人保再保”）公告，根据公司第三届董事会第二十七次会议决议，2026年第三次临时股东会决议，并经国家金融监督管理总局任职资格核准（金复[2026]641号），张道明任公司董事、董事长。公告显示，经人保再保第三届董事会第二十六次会议提名，2026年第二次临时股东会选举，并经国家金融监督管理总局任职资格核准（金复[2026]632号），楼数任公司董事。经公司第二届职工代表大会第三次会议选举，并经国家金融监督管理总局任职资格核准（金复[2026]500号），高建新任公司职工董事。",
-  "summary": "张道明获任人保再保董事长，楼数、高建新亦获任董事。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzq7447185.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4b1507bb3e6f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1387198331612664858,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1898557425727833",
-  "ts": "2026-12-15T16:10:03+08:00",
-  "title": "德国智库下调经济增长预期 能源价格上涨加剧通胀压力",
-  "title_zh": "德国智库Ifo下调经济增长预期 能源价格上涨加剧通胀压力",
-  "body": "金十数据12月15日讯，德国智库Ifo下调德国经济增长预期，理由是能源价格上涨对经济活动造成拖累。Ifo目前预计，德国经济今年将增长1.2%，2027年增长1.1%，低于9月预测的2026年增长1.4%、2027年增长1.2%。预计2028年经济增速将放缓至0.7%，此前预测为0.8%。Ifo预测主管Timo Wollmershaeuser表示：“经济复苏仍在持续，但基础依然狭窄，主要依靠财政政策以及人工智能热潮带动的海外需求支撑。”德国经济第三季度仅增长0.1%。能源价格再次大幅上涨、长期低水位以及汽车行业生产线转换拖累制造业，而高通胀则挤压了贸易及面向消费者的服务业。Ifo表示，明年经济复苏有望逐步扩大，企业扩大投资的计划以及全球经济强劲增长将提供支撑。该机构预计，德国通胀率将从今年的2.7%升至2027年的3.3%，随后于2028年回落至2.6%。能源价格预计将在2027年上涨10.2%。",
-  "summary": "德国智库Ifo下调德国经济增长预期，预计2028年经济增速放缓至0.7%，能源价格上涨预计在2027年上涨10.2%。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "德国经济放缓或影响出口，可能对相关出口型A股和ETF产生负面影响。",
-  "cluster_id": "aca6af04efc4",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16612568236330694649,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
