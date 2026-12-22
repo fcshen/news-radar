@@ -112,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "11e22cb82c89",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9569763155581739706,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "0edda5d86d301306",
@@ -1047,6 +1048,31 @@
   "pushed": false,
   "sh": 8285052973289335178,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "790e0045abde1241",
+  "ts": "2026-12-22T21:45:41+08:00",
+  "title": "Iran undergoes another shutdown amid energy woes, flu outbreak",
+  "title_zh": "伊朗因能源危机和流感疫情再次停摆",
+  "body": "As sanctions add to economic turmoil, people also challenged by energy shortages, which contribute to air pollution.",
+  "summary": "伊朗面临制裁和经济动荡，能源短缺加剧空气污染。",
+  "url": "https://www.aljazeera.com/news/2026/12/22/iran-undergoes-another-shutdown-amid-energy-woes-flu-outbreak?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.2,
+  "level": "L2",
+  "impact": "能源危机可能影响区域石油供应，需关注相关能源类ETF表现。",
+  "cluster_id": "ca4d9cf7943b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 803454208178981727,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -11206,16 +11232,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "水电和新能源行业相关公司受益可能增加。",
   "cluster_id": "7a9a484ccfef",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 3386086617992721586,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -502768,31 +502795,5 @@
   "pushed": false,
   "sh": 1447230305049441570,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "d81594ce300fef08",
-  "ts": "2026-12-16T01:37:29+08:00",
-  "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
-  "title_zh": "SEC不反对 WisdomTree 运营 500公司 ETF",
-  "body": "On Tuesday, the SEC's Division of Corporation Finance said it would not recommend charges against WisdomTree for its operation of that ETF.",
-  "summary": "美国证券交易委员会（SEC）不反对 WisdomTree 运营其500公司ETF。",
-  "url": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "可能推动更多ETF采用 tokenize 技术。",
-  "cluster_id": "f8f253faa2e0",
-  "sources": [
-   "The Block",
-   "Decrypt"
-  ],
-  "pushed": false,
-  "sh": 569442160606724177,
-  "reason": "tier=55 ent=2['SEC', 'sec '] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
