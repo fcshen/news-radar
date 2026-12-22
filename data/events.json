@@ -1,5 +1,79 @@
 [
  {
+  "id": "2fafdf3b0cb33b49",
+  "ts": "2026-12-23T04:33:47+08:00",
+  "title": "马里一客车起火致18死22伤",
+  "title_zh": "",
+  "body": "巴马科消息：据马里通讯社22日援引安全部门消息人士的话报道，该国一辆长途客车当天上午在南部焦伊拉区法纳市起火，造成18人死亡、22人受伤。(新华社)",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmk1705064.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8f86ee6dc9a3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16655938591239200034,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "0417d5c25429ac41",
+  "ts": "2026-12-23T04:31:23+08:00",
+  "title": "SpaceX scores historic Starship double catch in drive for full rocket reusability",
+  "title_zh": "SpaceX Starship实现历史性双回收，迈向全火箭可重复使用",
+  "body": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following Monday’s lift-off. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest...",
+  "summary": "SpaceX的Starship火箭成功实现轨道返回，首次实现全火箭可重复使用。",
+  "url": "https://www.scmp.com/news/world/united-states-canada/article/3379044/spacex-scores-historic-starship-double-catch-drive-full-rocket-reusability",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "839f2d0b1908",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 14545706511214970660,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "139b00e6f3c7ef46",
+  "ts": "2026-12-23T04:29:20+08:00",
+  "title": "Gemini expands prediction market business as crypto trading slows",
+  "title_zh": "Gemini扩展预测市场业务，加密交易放缓",
+  "body": "Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Polymarket-owned clearing provider.",
+  "summary": "Gemini衍生品清算所将于1月为首个外部交易所提供服务，取代Polymarket拥有的清算提供商。",
+  "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "加密市场变化可能影响相关ETF表现。",
+  "cluster_id": "ab6517a14a8c",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 4679801116974792318,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b5da9a2e7d383841",
   "ts": "2026-12-23T04:28:46+08:00",
   "title": "伊朗军方称将就美在伊拉克袭击伊朗公民事件采取果断且严厉的回击",
@@ -12,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响能源市场。",
   "cluster_id": "75a0a0909240",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4445451555092466761,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2278,16 +2353,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "eaf6289e6927",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12494919142232948963,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502690,83 +502766,6 @@
   "pushed": false,
   "sh": 7390415672672086544,
   "reason": "tier=55 ent=1['桥水'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "bf6a0f68a5b0a0ae",
-  "ts": "2026-12-16T07:50:02+08:00",
-  "title": "日本11月商品进口年率 27.5%，预期25.7%，前值21.60%",
-  "title_zh": "",
-  "body": "日本11月商品进口年率 27.5%，预期25.7%，前值21.60%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "deda6b2ec7ff",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 915301659048030900,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=4"
- },
- {
-  "id": "d99516ef2fd7c35d",
-  "ts": "2026-12-16T07:50:02+08:00",
-  "title": "日本11月未季调商品贸易帐 -12166亿日元，预期-6021亿日元，前值由-4765亿日元修正为-4807亿日元",
-  "title_zh": "日本11月未季调商品贸易帐 -12166亿日元，预期-6021亿日元，前值修正为-4807亿日元",
-  "body": "日本11月未季调商品贸易帐 -12166亿日元，预期-6021亿日元，前值由-4765亿日元修正为-4807亿日元。",
-  "summary": "日本11月贸易帐赤字扩大，预期与修正值均不及前值。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "日元贬值压力或加剧，影响出口相关板块。",
-  "cluster_id": "8bc84e635ef7",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 10838444958493906309,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6c2b7ec28d8b6810",
-  "ts": "2026-12-16T07:48:50+08:00",
-  "title": "国际货币基金组织工作人员报告：将阿根廷2026年GDP增长预期从10月《世界经济展望》中的2.1%下调至1.0%",
-  "title_zh": "国际货币基金组织报告：下调阿根廷2026年GDP增长预期",
-  "body": "国际货币基金组织工作人员报告：将阿根廷2026年GDP增长预期从10月《世界经济展望》中的2.1%下调至1.0%。",
-  "summary": "国际货币基金组织将阿根廷2026年GDP增长预期从2.1%下调至1.0%",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 21.5,
-  "level": "L0",
-  "impact": "阿根廷经济前景不确定性增加，可能影响相关投资",
-  "cluster_id": "2a259580e445",
-  "sources": [
-   "金十数据",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14305688174158299275,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  }
 ]
