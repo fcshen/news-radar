@@ -1,5 +1,81 @@
 [
  {
+  "id": "6f546f16ea900e87",
+  "ts": "2026-12-23T04:56:26+08:00",
+  "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+  "title_zh": "Nvidia ETF 第三季度涨约40%，谨慎入局",
+  "body": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+  "summary": "Nvidia反向ETF第四季度上涨约40%，但非长期投资者最佳选择。",
+  "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "芯片股ETF波动或加剧，需关注相关风险。",
+  "cluster_id": "2c154e22d614",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 469943949681567915,
+  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "168f207327f67ee7",
+  "ts": "2026-12-23T04:55:01+08:00",
+  "title": "美国中央司令部：12月22日，在阿曼湾，一架美军飞机使用精确制导弹药使悬挂巴拿马国旗的“Ken G”号商船失去航行能力，",
+  "title_zh": "美国中央司令部：12月22日，阿曼湾美军飞机击沉巴拿马国旗商船",
+  "body": "完全瘫痪了该船的推进系统，且未伤及船员。建议所有在地区水域作业的海员留意其部队发出的封锁警告。",
+  "summary": "美军飞机击沉悬挂巴拿马国旗的“Ken G”号商船，船员无伤。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafth1582685.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5232b1ffc7ff",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1440857603696262019,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2380614c6faac1c2",
+  "ts": "2026-12-23T04:54:38+08:00",
+  "title": "报告显示刚果（金）超六成家庭难以获得充足食物",
+  "title_zh": "世界粮食计划署：刚果（金）超六成家庭食物不足",
+  "body": "当地时间12月22日，世界粮食计划署和刚果（金）国家统计和营养机构在金沙萨发布了一份2026年粮食状况调查报告，报告显示该国62%的家庭难以获得充足的食物，其中11.4%的家庭面临严重粮食不安全问题。这项调查覆盖了全国26个省份的2.3万多个家庭。（央视新闻）",
+  "summary": "世界粮食计划署报告显示，刚果（金）62%家庭食物不足，11.4%面临严重粮食不安全。",
+  "url": "https://news.10jqka.com.cn/20261223/c683161825.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "10df644c3ccd",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 7232575819008493730,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "0aa73a3b499839a3",
   "ts": "2026-12-23T04:52:35+08:00",
   "title": "美国参议员沃伦：我至今记得，当年我一边工作一边带着两个年幼的孩子时，要找到负担得起且高质量的托育服务有多难",
@@ -436,17 +512,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 66.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "92a7e5b9eeed",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11826664669519485148,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=6 burst=1",
+  "tries": 1
  },
  {
   "id": "382a9f2e4bc9d799",
@@ -461,16 +540,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响相关地区资产表现",
   "cluster_id": "8bb730f5c5be",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 316582939128663080,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502698,79 +502778,5 @@
   "pushed": false,
   "sh": 9914439444042354119,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "cd246b989476b9bc",
-  "ts": "2026-12-16T08:01:01+08:00",
-  "title": "SK海力士股价下跌4%",
-  "title_zh": "",
-  "body": "SK海力士股价下跌4%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4980d4c313aa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5790762731700298250,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=4"
- },
- {
-  "id": "bec8a06d02818c42",
-  "ts": "2026-12-16T08:00:30+08:00",
-  "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
-  "title_zh": "加拿大、巴西、墨西哥G20后加强贸易联系",
-  "body": "",
-  "summary": "加拿大、巴西、墨西哥在G20峰会后同意深化贸易关系。",
-  "url": "https://www.investing.com/news/economy-news/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks-5088010",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "北美自由贸易区加强，可能影响相关出口企业及期货价格。",
-  "cluster_id": "6ad96ace1b8e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7386624681140455797,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6c15325896218f4e",
-  "ts": "2026-12-16T08:00:28+08:00",
-  "title": "Bulk homebuyers flock to select Hong Kong new launches for steady rental returns",
-  "title_zh": "香港大宗购房者青睐新盘，租金回报稳定",
-  "body": "Hong Kong’s bulk homebuyers are gravitating towards new developments offering competitive prices and rental returns, property agents say, with purchases concentrated in a handful of projects rather than spread across the wider residential market. Bulk transactions rose to 123 in November, marking a fourth consecutive monthly increase, although the total value of deals fell 23.1 per cent from October to HK$2.21 billion (US$282 million), according to Centaline Property Agency data. Even with the...",
-  "summary": "香港大宗购房者转向新开发项目，购买量集中在少数项目，11月大宗交易量连续四个月增长。",
-  "url": "https://www.scmp.com/business/banking-finance/article/3378184/bulk-homebuyers-flock-select-hong-kong-new-launches-steady-rental-returns",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.0,
-  "level": "L0",
-  "impact": "香港房地产市场活跃度可能影响相关投资",
-  "cluster_id": "0717f15f1ffb",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1267526704019128971,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
