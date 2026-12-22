@@ -1,5 +1,29 @@
 [
  {
+  "id": "14beca2a6287e8e0",
+  "ts": "2026-12-22T09:46:54+08:00",
+  "title": "卢军任四川省副省长",
+  "title_zh": "",
+  "body": "12月22日上午举行的四川省十四届人大常委会第三十一次会议，表决通过了省长施小琳向省人大常委会提出的任命案，决定任命卢军为四川省人民政府副省长。（川观新闻）",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f301fc64e5d5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1494111100975453848,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "4aa58a11ae4dd391",
   "ts": "2026-12-22T09:46:18+08:00",
   "title": "沪深京三市成交额超3000亿元",
@@ -85,16 +109,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "港股生物医药股走强可能影响A股相关板块表现。",
   "cluster_id": "d240ab30702c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9240946898711998350,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -134,16 +159,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司高管变动可能影响投资者信心。",
   "cluster_id": "c6bad214706e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7872546816752742443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -185,17 +211,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "物理AI概念股可能受提振",
   "cluster_id": "cd93c1685b4a",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5919085541124885096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -264,17 +291,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "自动驾驶概念股或受关注",
   "cluster_id": "c2268fcc2c97",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 866551391885690137,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1296,7 +1324,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6b40a62d3a27",
@@ -1304,11 +1332,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 3035760961280630817,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "45cf2c85868e8184",
@@ -502436,32 +502465,6 @@
   "pushed": false,
   "sh": 3922802903328826731,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5749488b9b674dff",
-  "ts": "2026-12-15T16:00:53+08:00",
-  "title": "河南省广播电视局原党组成员、副局长曹珺被双开",
-  "title_zh": "河南省广播电视局原党组成员、副局长曹珺被双开",
-  "body": "经查，曹珺丧失理想信念，背离初心使命，违反中央八项规定精神，收受可能影响公正执行公务的礼品、礼金、消费卡，接受可能影响公正执行公务的宴请；违反组织原则，在组织函询时不如实说明问题，利用职权为他人谋取人事利益；廉洁底线失守，利用职务便利为他人谋取利益并收受财物，借用管理和服务对象钱款，接受可能影响公正执行公务的旅游活动，将应由本人支付的费用由他人支付；违规干预司法活动；毫无纪法观念，大搞权钱交易，利用职务便利及职权、地位形成的便利条件，为他人谋取利益，非法收受巨额财物。",
-  "summary": "河南省广播电视局原副局长曹珺被开除党籍和公职。",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzp2132746.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "939af4b8a25b",
-  "sources": [
-   "新浪财经7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 16874301984428327825,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
