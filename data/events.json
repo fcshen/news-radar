@@ -1,5 +1,54 @@
 [
  {
+  "id": "8b4248efb21f4a52",
+  "ts": "2026-12-23T07:41:36+08:00",
+  "title": "德国联邦专利法院宣告英飞凌针对新芯半导体侵权判决所依据的核心专利权利要求无效；慕尼黑法院驳回其他侵权指控",
+  "title_zh": "德国联邦专利法院宣判英飞凌新芯专利无效；慕尼黑法院驳回其他指控",
+  "body": "德国联邦专利法院宣告英飞凌针对新芯半导体侵权判决所依据的核心专利权利要求无效；慕尼黑法院驳回其他侵权指控。",
+  "summary": "德国联邦专利法院认定英飞凌对新芯的核心专利无效，慕尼黑法院驳回其他侵权指控。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "英飞凌与新芯专利纠纷影响，需关注相关公司业绩及市场反应。",
+  "cluster_id": "2329bbc743dd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6219623697626333267,
+  "reason": "tier=55 ent=0[] pred=2 conv=1 combo=24 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "a7132ca364a3c129",
+  "ts": "2026-12-23T07:41:16+08:00",
+  "title": "美国总统特朗普：伊朗的情况非常糟糕，通货膨胀率达到301%，而且没有资金",
+  "title_zh": "",
+  "body": "伊朗的石油足够再用一周，之后将没有石油。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "7ba8bbfa0376",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9006446534163867911,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=0 burst=4"
+ },
+ {
   "id": "a1ba319620e5b215",
   "ts": "2026-12-23T07:40:47+08:00",
   "title": "美国总统特朗普：若伊朗不实质性投降，我们将对其作出决定",
@@ -12,16 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 43.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a5bab2ef51f9",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2809954462040441866,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "04a451d930f5888a",
@@ -71,6 +122,30 @@
   "pushed": false,
   "sh": 772353937672579438,
   "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "cff51eb968e8797f",
+  "ts": "2026-12-23T07:40:28+08:00",
+  "title": "网宿科技(300017)：网宿科技：投资者关系活动记录表",
+  "title_zh": "",
+  "body": "网宿科技(300017)：网宿科技：投资者关系活动记录表",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-23/22395ce8-0b91-41af-9803-cf89b64388fc.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 25,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1cae230b74e4",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 7787715035329216849,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
   "id": "b620963460c09adc",
@@ -158,16 +233,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2d47a3259f9f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 12762239159335243002,
-  "reason": "tier=55 ent=2['哈马斯', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=2['哈马斯', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "16b18e44edc698fc",
+  "ts": "2026-12-23T07:38:00+08:00",
+  "title": "产业链公司多举措防范网络安全风险",
+  "title_zh": "产业链公司多举措防范网络安全风险",
+  "body": "【产业链公司多举措防范网络安全风险】随着AI技术快速迭代，网络安全攻防格局正在发生深刻变化。近期，多起网络安全事件接连发生，监管部门也持续完善相关监管措施，网络安全受到广泛关注。专家表示，伴随AI快速迭代，网络攻击的覆盖范围和破坏力有所扩大，新的安全风险不断显现，推动网络安全需求发生变化。面对新的风险，国内网络安全厂商一方面利用AI提升传统防御能力，另一方面布局大模型自身安全领域，持续加强技术储备。",
+  "summary": "网络安全事件频发，产业链公司加强AI技术防御。",
+  "url": "https://finance.eastmoney.com/a/202612233961625134.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "网络安全概念股或受提振",
+  "cluster_id": "8a4720b6dea6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6743429714344756111,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "647b40f8a71a3b6f",
@@ -9602,18 +9703,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能刺激太空探索相关板块",
   "cluster_id": "44181936f740",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 3084878707226859816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502633,107 +502735,6 @@
   "pushed": false,
   "sh": 11982145145179548993,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4de6f690d37558eb",
-  "ts": "2026-12-16T10:06:43+08:00",
-  "title": "Oil prices edge higher on US inventory draw",
-  "title_zh": "美国库存减少 油价小幅上涨",
-  "body": "",
-  "summary": "美国原油库存减少，油价小幅上涨。",
-  "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "能源类ETF可能受益",
-  "cluster_id": "cf5115fd6f5c",
-  "sources": [
-   "Investing.com",
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 9884998500488998018,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "20e1d042f867b285",
-  "ts": "2026-12-16T10:06:29+08:00",
-  "title": "Oil holds near 4-mth lows amid supply glut concerns; U.S. inventory in focus",
-  "title_zh": "原油价格接近4个月低点；美国库存成焦点",
-  "body": "",
-  "summary": "原油价格受供应过剩担忧影响，接近四个月低点，美国库存数据备受关注。",
-  "url": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.2,
-  "level": "L0",
-  "impact": "原油价格波动可能影响能源相关ETF表现。",
-  "cluster_id": "a61bae5c020c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 628066645746483073,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fcd1ea651d439226",
-  "ts": "2026-12-16T10:06:06+08:00",
-  "title": "何小鹏：小鹏香港研发中心正式成立，在这里我们会聚焦物理AI方向，包括人形机器人、通用人工智能以及世界模型领域",
-  "title_zh": "何小鹏：小鹏香港研发中心成立",
-  "body": "何小鹏：小鹏香港研发中心正式成立，在这里我们会聚焦物理AI方向，包括人形机器人、通用人工智能以及世界模型领域。",
-  "summary": "小鹏汽车在香港成立研发中心，专注物理AI领域。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehukt1870066.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "小鹏汽车研发投入或影响相关产业链公司表现。",
-  "cluster_id": "cf5bd17fc3e8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9513176567992306954,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8be9049833cad9d0",
-  "ts": "2026-12-16T10:06:02+08:00",
-  "title": "Asian Coal Hits Three-Year High as China Cold Snap Boosts Demand",
-  "title_zh": "亚洲动力煤价格触及三年高点，中国寒潮推高需求",
-  "body": "Asian thermal coal prices rose to a three-year high, as cold weather increased demand in top importer China and traders looked to potential constraints in supply from Indonesia.",
-  "summary": "亚洲动力煤价格升至三年最高点，中国寒潮推高需求，印尼供应可能受限。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/asian-coal-hits-three-year-high-as-china-cold-snap-boosts-demand",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "煤炭相关股票和期货可能受提振",
-  "cluster_id": "ba11eb0961a4",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 352797136511314816,
-  "reason": "与市场无关",
   "engine": "primary"
  }
 ]
