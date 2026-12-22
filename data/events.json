@@ -1,5 +1,30 @@
 [
  {
+  "id": "908edfe740152a7b",
+  "ts": "2026-12-23T04:23:41+08:00",
+  "title": "塞内加尔财政部表示，世界银行批准了4亿美元的预算支持，以促进经济复苏和创造就业",
+  "title_zh": "",
+  "body": "塞内加尔财政部表示，世界银行批准了4亿美元的预算支持，以促进经济复苏和创造就业。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkezzmr1333851.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.7,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8502f20f832d",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3774772176823108600,
+  "reason": "tier=55 ent=2['财政部', '世界银行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=1"
+ },
+ {
   "id": "9a57fca977915403",
   "ts": "2026-12-23T04:20:16+08:00",
   "title": "智利将传唤英美资源集团首席执行官就矿山泄漏事件作证",
@@ -260,18 +285,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "美元指数下跌，或影响美元资产估值。",
   "cluster_id": "4b0b3686f4ae",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12866575695762227718,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -502744,30 +502770,5 @@
   "pushed": false,
   "sh": 9359721305076937834,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "5fc5b3f06ed28e25",
-  "ts": "2026-12-16T07:43:10+08:00",
-  "title": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
-  "title_zh": "教皇警告AI战争风险：部分科技公司实力已超过许多国家政府",
-  "body": "【教皇警告AI战争风险：部分科技公司实力已超过许多国家政府】北京时间12月16日，据路透社报道，当地时间周二，教皇利奥十四世谴责在战争中使用人工智能辅助的自动目标瞄准系统，称此类技术可能公然违反国际法，并呼吁各国领导人共同建立人工智能监管框架，防止AI让世界陷入无休止的战争循环。",
-  "summary": "教皇利奥十四世警告AI战争风险，呼吁建立监管框架。",
-  "url": "https://finance.eastmoney.com/a/202612163956257025.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4672cd4ba932",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5270469394943000609,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
