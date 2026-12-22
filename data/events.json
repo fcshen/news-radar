@@ -1,5 +1,29 @@
 [
  {
+  "id": "d01b51e56b1391f8",
+  "ts": "2026-12-22T13:43:05+08:00",
+  "title": "据报道，三星电子芯片部门下半年奖金最高可达基本工资的100%",
+  "title_zh": "",
+  "body": "据报道，三星电子芯片部门下半年奖金最高可达基本工资的100%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeytry0959269.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "440c416f9890",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12146463154702627967,
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
   "id": "9b9aa09b4cf303ee",
   "ts": "2026-12-22T13:42:37+08:00",
   "title": "Beijing and Hong Kong turn to pivotal 2027 as Xi gives Lee passing grade",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 10390050710397276793,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c030fdef3c4266f9",
+  "ts": "2026-12-22T13:39:07+08:00",
+  "title": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
+  "title_zh": "特朗普笑称“用优步代替特勤局专车” 优步CEO幽默回应",
+  "body": "中新网12月22日电 综合外媒报道，当地时间12月21日，美国总统特朗普在佛罗里达州的一场活动上开玩笑称，他打算以后不用特勤局专车，改坐美国网约车优步(Uber)。",
+  "summary": "特朗普在活动上开玩笑称将使用优步代替特勤局专车。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752849.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "672656d6e695",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 16014282275413182537,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -899,16 +948,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "公司增资可能影响股价及投资者信心。",
   "cluster_id": "c94e27a38c8e",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9714901271448127434,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502437,55 +502488,5 @@
   "sh": 9518453501408933683,
   "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=8 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "3d194494282fca21",
-  "ts": "2026-12-15T17:27:44+08:00",
-  "title": "华润新能源：2026年11月售电量69.91亿千瓦时，同比增加11.29%",
-  "title_zh": "华润新能源：2026年11月售电量69.91亿千瓦时，同比增加11.29%",
-  "body": "华润新能源公告，2026年11月公司售电量为69.91亿千瓦时，同比增加11.29%，其中风力发电项目售电量为56.68亿千瓦时，同比增加9.20%；太阳能发电项目售电量为13.22亿千瓦时，同比增加21.28%。2026年1-11月，公司累计售电量为663.35亿千瓦时，同比增加9.68%，其中风力发电项目售电量为499.23亿千瓦时，同比增加4.52%；太阳能发电项目售电量为164.12亿千瓦时，同比增加29.03%。",
-  "summary": "华润新能源11月售电量同比增11.29%，风电、太阳能发电量分别增9.20%和21.28%",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9614734.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "新能源板块或受积极影响",
-  "cluster_id": "098a632b6842",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8946158575270360208,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ab3b6e3cb2f41ae2",
-  "ts": "2026-12-15T17:27:40+08:00",
-  "title": "消息人士：印度香料航空将航班取消时间延长至12月31日",
-  "title_zh": "",
-  "body": "消息人士：印度香料航空将航班取消时间延长至12月31日。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefhip9614687.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0e1793bba7d3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8243689480751796881,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
