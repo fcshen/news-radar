@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "31df2160f4a8ca6f",
+  "ts": "2026-12-22T23:21:18+08:00",
+  "title": "新版“安保三文件”遭日本国内各界强烈批评与反对",
+  "title_zh": "新版“安保三文件”遭日本国内各界强烈批评与反对",
+  "body": "日本政府12月18日召开内阁会议，正式通过新版《国家安全保障战略》《国家防卫战略》和《防卫力整备计划》(统称“安保三文件”)。新文件提出将防卫开支大幅提升至66.3万亿日元(约合2.75万亿元人民币)，并明确表示将研究是否引进核动力潜艇。日本政府加速推进“再军事化”的举动，在日本国内引发了各界人士的强烈批评与抗议。",
+  "summary": "日本政府通过新版安保三文件，大幅提升防卫开支并考虑引进核动力潜艇，引发国内强烈反对。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-22/10753210.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响区域安全局势，需关注相关军工及国防相关板块动态",
+  "cluster_id": "ff5189d8da78",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 3613154955945861301,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "85603fef92f4b846",
   "ts": "2026-12-22T23:20:56+08:00",
   "title": "克里姆林宫：俄罗斯总统普京将向美国总统特朗普发送圣诞祝福信息",
@@ -86,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "国际市场波动可能影响相关投资情绪。",
   "cluster_id": "f41a8a249851",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 690242881270521712,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -622,6 +648,31 @@
   "pushed": false,
   "sh": 1264983180393845770,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "abf07cdd41c37e03",
+  "ts": "2026-12-22T23:06:08+08:00",
+  "title": "US approves $12bn ballistic warning system sale to Saudi Arabia",
+  "title_zh": "美国批准向沙特出售120亿美元弹道预警系统",
+  "body": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
+  "summary": "美国批准向沙特出售价值120亿美元的弹道预警系统，以应对也门胡塞武装的袭击。",
+  "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "9a0de76ee2da",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5557885250694597168,
+  "reason": "tier=55 ent=1['saudi'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a3cce32ad82ade46",
@@ -3779,18 +3830,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "可能影响在沙特有业务的中资机构及中国公民的投资决策。",
   "cluster_id": "91999a9e7ccf",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5873232870137283013,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502713,56 +502765,6 @@
   ],
   "pushed": false,
   "sh": 5228954636035821425,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c408613142de2be1",
-  "ts": "2026-12-16T03:39:08+08:00",
-  "title": "Olyvia Kwok Secures $100 Million in Revolving Facilities for Auction Guarantees",
-  "title_zh": "奥利维亚·郭获得1亿美元循环信贷用于拍卖担保",
-  "body": "",
-  "summary": "奥利维亚·郭获得1亿美元循环信贷，用于拍卖担保。",
-  "url": "https://www.investing.com/news/company-news/olyvia-kwok-secures-100-million-in-revolving-facilities-for-auction-guarantees-5088112",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a25ec5c63591",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6112532092392007297,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1a1af20b4a623716",
-  "ts": "2026-12-16T03:36:26+08:00",
-  "title": "US fires air traffic controllers for time card fraud",
-  "title_zh": "美国交通管制员因时间卡欺诈被解雇",
-  "body": "",
-  "summary": "美国交通管制员因时间卡欺诈被解雇，涉及40-70人。",
-  "url": "https://www.investing.com/news/stock-market-news/us-fires-air-traffic-controllers-for-time-card-fraud-5088110",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f98d1505fa1c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2115330162443562518,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
