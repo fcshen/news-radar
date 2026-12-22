@@ -12,17 +12,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d47fe4a04d79",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10278833449846830055,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "37609a49566e3a76",
@@ -123,6 +125,31 @@
   "pushed": false,
   "sh": 615875373658919902,
   "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "14c28e1dacdf2198",
+  "ts": "2026-12-22T09:29:18+08:00",
+  "title": "中电信人工智能公司完成二轮增资引战",
+  "title_zh": "中电信人工智能公司完成二轮增资引战",
+  "body": "【中电信人工智能公司完成二轮增资引战】中电信人工智能科技（北京）有限公司完成二轮增资引战，本轮由国调基金二期领投，同时引入战略投资者包括：国开金融、东方明珠、南京创新投资集团、远致星火、中国船舶、中石油昆仑资本、工银投资，老股东中车资本继续跟投。继2025年首轮增资引战之后，其市场化融资再下一城。",
+  "summary": "中电信人工智能公司完成二轮增资，引入国调基金二期等投资者。",
+  "url": "https://finance.eastmoney.com/a/202612223961076912.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能提升中电信人工智能公司股价，关注相关产业链投资机会。",
+  "cluster_id": "081900f69d41",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8531310994834655050,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "41279a9f2eec155d",
@@ -502435,31 +502462,6 @@
   "pushed": false,
   "sh": 3955769511468883247,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c728c2a2ea242ce6",
-  "ts": "2026-12-15T15:54:55+08:00",
-  "title": "Coinbase表示，由于支付服务商出现问题，波兰用户使用BLIK购买加密货币时可能遇到延迟或性能下降",
-  "title_zh": "Coinbase表示，由于支付服务商出现问题，波兰用户使用BLIK购买加密货币时可能遇到延迟或性能下降",
-  "body": "Coinbase表示，由于支付服务商出现问题，波兰用户使用BLIK购买加密货币时可能遇到延迟或性能下降。",
-  "summary": "Coinbase：波兰用户BLIK支付购买加密货币遇延迟或性能下降",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkeezzq7436665.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.0,
-  "level": "L0",
-  "impact": "加密货币支付渠道波动可能影响相关交易",
-  "cluster_id": "38bd008c1f79",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5716086869474775390,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
