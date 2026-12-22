@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "港股科技板块表现可能影响相关ETF和期货产品表现。",
   "cluster_id": "9cce40d4554b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16943595102497130782,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -223,6 +224,31 @@
   "engine": "primary"
  },
  {
+  "id": "daf4f731d916742f",
+  "ts": "2026-12-23T07:15:39+08:00",
+  "title": "黄仁勋最新采访：当初因婚外情丑闻一度丢掉工作 感觉就像被公交车撞了",
+  "title_zh": "黄仁勋最新采访：当初因婚外情丑闻一度丢掉工作 感觉就像被公交车撞了",
+  "body": "【黄仁勋最新采访：当初因婚外情丑闻一度丢掉工作 感觉就像被公交车撞了】12月23日消息，英伟达CEO黄仁勋在播客节目《NoPriors》中表示，他与公司董事会共同设立了一个临时运营团队，以便在他突然无法履职时维持公司运转。他还谈及近期经历，称感觉就像“被公交车撞了”。",
+  "summary": "英伟达CEO黄仁勋表示曾因婚外情丑闻失去工作，设立临时运营团队以备不时之需。",
+  "url": "https://finance.eastmoney.com/a/202612233961669095.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "英伟达管理变动可能影响公司短期股价波动。",
+  "cluster_id": "1e28d6d56df3",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2022842384980758019,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "967c9c7da8e84da5",
   "ts": "2026-12-23T07:14:43+08:00",
   "title": "据《信报》报道，香港证券及期货事务监察委员会呼吁券商在圣诞节期间保持警惕，防范网络攻击",
@@ -245,6 +271,31 @@
   "pushed": false,
   "sh": 1093276936252450379,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "483f0fe8d230eba0",
+  "ts": "2026-12-23T07:14:42+08:00",
+  "title": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+  "title_zh": "Anthropic被测出监控漏洞：861次模拟攻击零人工预警",
+  "body": "【Anthropic被测出监控漏洞：861次模拟攻击零人工预警】北京时间12月23日，非营利AI安全评估机构METR当地时间12月22日发布独立评估报告，披露了其对Anthropic内部AI智能体监控系统的测试结果。在861次模拟攻击中，仅有约2%进入人工复核环节，最终没有一次被人工审核员标记为可疑事件。",
+  "summary": "METR测试AnthropicAI监控系统，861次模拟攻击未触发人工预警。",
+  "url": "https://finance.eastmoney.com/a/202612233961668572.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI安全事件可能影响相关行业技术发展。",
+  "cluster_id": "68b51059af8e",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13021677442734371410,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -759,16 +810,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "f8085c0a6be7",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1519921898244746183,
-  "reason": "tier=55 ent=1['英伟达'] pred=2 conv=0 combo=31 rel=6 sev=8 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['英伟达'] pred=2 conv=0 combo=31 rel=6 sev=8 pct=0 op=N spread=2 burst=4",
+  "tries": 1
  },
  {
   "id": "faba05f829c4e6d6",
@@ -502680,57 +502733,6 @@
   "pushed": false,
   "sh": 573190365176988681,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2c83a8bacfed7d1b",
-  "ts": "2026-12-16T09:48:07+08:00",
-  "title": "Axt director Jesse Chen sells $114,880 in company stock",
-  "title_zh": "Axt董事Jesse Chen出售11.49万美元公司股票",
-  "body": "",
-  "summary": "Axt董事Jesse Chen出售11.49万美元公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/axt-director-jesse-chen-sells-114880-in-company-stock-93CH-5088719",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "公司高管减持可能引发市场对管理层信心的关注。",
-  "cluster_id": "ee0a3ad56542",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1265678885528824320,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e414ec71c03e7951",
-  "ts": "2026-12-16T09:48:05+08:00",
-  "title": "In New Zealand, 16-year wait ends as man faces 29 manslaughter charges for mine blast",
-  "title_zh": "新西兰男子因矿难面临29项过失杀人罪指控",
-  "body": "New Zealand police said on Wednesday that a man would be extradited from overseas to face 29 counts of manslaughter for a deadly coal mine explosion for which no one has faced criminal charges in the 16 years since it occurred. A methane gas explosion in November 2010 at the Pike River Coal mine, north of Greymouth on New Zealand’s South Island, trapped all but two of the 31 miners and contractors working that day below ground. The other two managed to walk to safety. More explosions ripped...",
-  "summary": "新西兰警方表示，一名男子将被引渡回国，因2010年皮克河煤矿爆炸事件面临29项过失杀人罪指控。",
-  "url": "https://www.scmp.com/news/asia/australasia/article/3378235/new-zealand-16-year-wait-ends-man-faces-29-manslaughter-charges-mine-blast",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "9e3eb9853d31",
-  "sources": [
-   "SCMP",
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 10467952782629279862,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
