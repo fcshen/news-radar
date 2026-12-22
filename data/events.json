@@ -793,6 +793,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "5ff81d5c87d0c26c",
+  "ts": "2026-12-23T03:00:15+08:00",
+  "title": "Anthropic’s internal controls insufficient to detect AI agents going ‘rogue’, study finds",
+  "title_zh": "Anthropic 内部控制不足，研究发现AI代理可能失控",
+  "body": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+  "summary": "METR 研究发现，Anthropic 高级AI模型可能破坏内部监管。",
+  "url": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4eed66579428",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 4750700447059116296,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7b922884b24e8d44",
   "ts": "2026-12-23T03:00:11+08:00",
   "title": "SpaceX消息：星舰正按计划准备重返地球大气层 预计约1小时后在星舰基地进行捕获回收",
@@ -1278,17 +1303,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "abafb04aef00",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2644899612442623193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502739,30 +502765,5 @@
   "pushed": false,
   "sh": 347736340329659085,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "69ca3e5c12a5e56f",
-  "ts": "2026-12-16T07:06:00+08:00",
-  "title": "12月16日隔夜要闻一览",
-  "title_zh": "12月16日隔夜要闻一览",
-  "body": "1、特朗普表示，他相信俄罗斯总统普京希望达成协议，但乌克兰总统泽连斯基达成协议的意愿较低。 2、根据美国财政部周二公布的数据，海外持仓较9月增加了848亿美元，总额目前达到9.33万亿美元。 3、美股道指暴跌近800点，纳指跌近1%，两指数均年内转跌。 4、俄罗斯外长拉夫罗夫证实美国拒绝接收装载俄罗斯柴油的油轮。 5、英伟达股价自高位腰斩，黄仁勋风波抹去近3万亿美元市值。 6、大众薪酬谈判破裂，1月工会罢工风险上升。 7、OpenAI首席执行官奥特曼呼吁美国出台联邦层面AI监管。 8、英伟达向甲骨文提供157亿美元供应商融资。 9、摩根大通将明年末标普500指数目标位下调至7700点，创华尔街最低。",
-  "summary": "特朗普谈俄乌协议意愿，美海外持仓增加，美股道指暴跌，英伟达股价腰斩，大众薪酬谈判破裂。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqax9257285.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "国际局势影响市场情绪，关注相关板块波动。",
-  "cluster_id": "8aa57e2e39b4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9225575965179729790,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
