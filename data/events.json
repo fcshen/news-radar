@@ -1,5 +1,54 @@
 [
  {
+  "id": "b2281de40581e9fd",
+  "ts": "2026-12-22T20:33:24+08:00",
+  "title": "机构：避险需求推动日元和瑞郎走强，日本干预汇市预期升温",
+  "title_zh": "机构：避险需求推动日元和瑞郎走强，日本干预汇市预期升温",
+  "body": "金十数据12月22日讯，由于市场风险偏好下降，投资者转向日元和瑞士法郎等避险货币，推动两种货币表现强于其他主要货币。XM分析师Achilleas Georgolopoulos指出，尽管如此，但日元兑美元汇率仍然偏弱，因此日本政府可能在圣诞假期前采取干预措施，以支撑日元。他表示，日本央行过去倾向于选择市场流动性较低的时段进行汇率干预。市场关注的重点是，干预能否真正稳定日元汇率。",
+  "summary": "避险情绪升温，日元和瑞郎走强，市场预期日本政府可能干预汇市。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "日元走强可能影响出口企业，需关注日元汇率变动对相关行业影响。",
+  "cluster_id": "c1575e638bbc",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16554044697617325185,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5339f01577670b11",
+  "ts": "2026-12-22T20:32:19+08:00",
+  "title": "12月22日，全球基金净卖出价值253亿印度卢比的印度股票",
+  "title_zh": "",
+  "body": "12月22日，全球基金净卖出价值253亿印度卢比的印度股票。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezkpv4959104.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "86f0ad9cdde3",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15027201157099779857,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "26223b1385460a42",
   "ts": "2026-12-22T20:32:08+08:00",
   "title": "内塔尼亚胡将于美国时间今天上午在福克斯电视台露面，数小时后，总理艾森科特将与美国总统特朗普会面",
@@ -99,6 +148,31 @@
   "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "f1fe231fb9523d4f",
+  "ts": "2026-12-22T20:31:00+08:00",
+  "title": "Medicare Advantage’s biggest winner in 2026? Humana’s stock.",
+  "title_zh": "Humana股票2026年或成Medicare Advantage最大赢家？",
+  "body": "The health insurer’s stock has soared 72% so far this year. Will next year be another banner year?",
+  "summary": "健康保险公司Humana今年股价上涨72%，明年可能再创新高。",
+  "url": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响相关医疗保险公司及ETF表现。",
+  "cluster_id": "aea510744e35",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 252905441656699413,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "30f8d2859527c362",
@@ -288,16 +362,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "7a9eb37fef89",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8989010234527506245,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1"
  },
  {
   "id": "2943a208887c47b1",
@@ -502657,79 +502732,5 @@
   "pushed": false,
   "sh": 4080972126737793490,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "d362132aba4c0a12",
-  "ts": "2026-12-15T23:45:31+08:00",
-  "title": "英国石油公司首席执行官：与孤立的资产相比，一体化模式可提供更高的价值",
-  "title_zh": "",
-  "body": "英国石油公司首席执行官：与孤立的资产相比，一体化模式可提供更高的价值。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefxfk1397778.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4a09d72ef924",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5769439429419095832,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "694ea9b9328ab813",
-  "ts": "2026-12-15T23:44:19+08:00",
-  "title": "问：你提到土耳其总统埃尔多安总统是个强硬的谈判者",
-  "title_zh": "",
-  "body": "特朗普：哦，他非常强硬。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefxfk1397148.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "65f71865d891",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7409866861748241920,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "e4339a71e86e2a00",
-  "ts": "2026-12-15T23:44:03+08:00",
-  "title": "特朗普谈伊朗：伊朗没有石油，预计本周就会耗尽",
-  "title_zh": "",
-  "body": "谁知道这意味着什么？",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-15/detail-inkefxfe7230964.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 39.3,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "02aefc74552e",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12714473978517742741,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=5"
  }
 ]
