@@ -1,5 +1,56 @@
 [
  {
+  "id": "fcba617a068a4a30",
+  "ts": "2026-12-23T04:41:09+08:00",
+  "title": "美银CEO：季度AI网络安全防御支出增加2亿美元",
+  "title_zh": "美银CEO：季度AI网络安全防御支出增加2亿美元",
+  "body": "金十数据12月23日讯，美国银行CEO布莱恩·莫伊尼汉表示，该行目前每季度用于防范网络攻击的支出，较两个季度前增加了2亿美元。随着先进人工智能模型降低了网络漏洞被利用的难度，各家银行正竞相修补安全漏洞。莫伊尼汉周二表示：“目前这方面的工作量非常大。”他还表示：“明年，我们还将着手解决当前已引发关注的加密问题。”他所指的是当前对人工智能和量子计算技术的进步可能削弱现有加密技术的安全性，进而威胁用于保护敏感金融数据的加密体系的担忧。",
+  "summary": "美银CEO表示，为防范网络攻击，每季度支出增加2亿美元。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "银行网络安全投入增加，可能影响相关IT及安全板块表现。",
+  "cluster_id": "f3bb9ee4ba9e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7868599876153083769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4ad584235f6749a1",
+  "ts": "2026-12-23T04:39:54+08:00",
+  "title": "Anthropic发布关于比特币及其他加密货币密码学升级的人工智能研究，其中包括保护这些加密货币免受量子攻击的潜在方法",
+  "title_zh": "Anthropic发布关于比特币及其他加密货币密码学升级的人工智能研究",
+  "body": "Anthropic发布关于比特币及其他加密货币密码学升级的人工智能研究，其中包括保护这些加密货币免受量子攻击的潜在方法。",
+  "summary": "Anthropic发布研究，探讨加密货币密码学升级及量子攻击防护方法。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfafth0645788.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "可能影响加密货币市场安全预期。",
+  "cluster_id": "039779c24ff5",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 9723496606233300769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c46ad6646488541a",
   "ts": "2026-12-23T04:38:36+08:00",
   "title": "马斯克：能抓到什么就抓什么",
@@ -260,17 +311,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响能源市场。",
   "cluster_id": "75a0a0909240",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4445451555092466761,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -296,6 +348,56 @@
   "pushed": false,
   "sh": 12511549996883829715,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=1"
+ },
+ {
+  "id": "012c6b008f579832",
+  "ts": "2026-12-23T04:27:52+08:00",
+  "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+  "title_zh": "以色列新总理艾森科特抵达佛罗里达与特朗普会面",
+  "body": "Israel’s new PM, Gadi Eisenkot, arrived in Florida to meet Donald Trump at his residence, Mar-a-Lago.",
+  "summary": "以色列新总理艾森科特抵达佛罗里达，将与美国总统特朗普会面。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e8c134fec4a8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3536628492671789669,
+  "reason": "tier=55 ent=1['netanyahu'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7d4356827d3910fb",
+  "ts": "2026-12-23T04:27:21+08:00",
+  "title": "Hong Kong’s Jimmy Lai hospitalised",
+  "title_zh": "香港黎智英入院治疗",
+  "body": "Pro-democracy campaigner and staunch critic of China is serving a 20-year jail sentence",
+  "summary": "这位民主运动人士和中国的坚定批评者正在服20年有期徒刑",
+  "url": "https://www.ft.com/content/847f52a1-1279-4f2b-9168-0c8cfc1ab436?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "342be29caa6d",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 15290508264198193,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "template"
  },
  {
   "id": "309e34b56a2ae69b",
@@ -502664,106 +502766,6 @@
   "pushed": false,
   "sh": 12064800568364265749,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "c882601d5c879b32",
-  "ts": "2026-12-16T07:58:25+08:00",
-  "title": "洁美科技(002859)：洁美科技：浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金报告书（草案）修订说明的公告",
-  "title_zh": "洁美科技(002859)：洁美科技：浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金报告书（草案）修订说明的公告",
-  "body": "洁美科技(002859)：洁美科技：浙江洁美电子科技股份有限公司发行股份购买资产并募集配套资金报告书（草案）修订说明的公告",
-  "summary": "洁美科技发布资产购买及配套资金募集报告书修订说明。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-16/b6e9e579-7ab9-4809-966f-af61f9392977.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "洁美科技股价可能受报告修订内容影响。",
-  "cluster_id": "15cc9863a31b",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 11837548573442206029,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "b38d512422615c89",
-  "ts": "2026-12-16T07:58:25+08:00",
-  "title": "洁美科技(002859)：洁美科技：独立财务顾问报告",
-  "title_zh": "",
-  "body": "洁美科技(002859)：洁美科技：独立财务顾问报告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-16/26cd4c03-06e3-4054-991c-af54fbc0ac1e.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "da603b80efad",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 2695065955604115796,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "05de3d73cf7e2394",
-  "ts": "2026-12-16T07:58:07+08:00",
-  "title": "Anthropic呼吁决策者立法，要求前沿AI公司嵌入独立评估机构",
-  "title_zh": "Anthropic呼吁决策者立法，要求前沿AI公司嵌入独立评估机构",
-  "body": "当地时间12月15日，Anthropic呼吁政策制定者在2027年通过相关法律，要求前沿人工智能（AI）开发企业在公司内部嵌入独立评估人员，并赋予其与内部安全团队相当的访问权限。Anthropic表示，公司已嵌入来自METR的评估团队，并正在扩大与其他独立评估机构的合作。Anthropic 明确了五个重点风险领域：失控风险、自动化AI研发、生物武器、网络攻击行动以及模型权重安全。该公司主张，独立验证机构应有权访问企业的内部模型、记录、算力及员工之间的沟通内容。此外，Anthropic还呼吁政府应有权寻求罚款或法院命令，限制相关模型的开发与部署。",
-  "summary": "Anthropic呼吁立法，要求AI公司内部嵌入独立评估人员。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqav1863519.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "AI监管加强，可能影响相关企业及行业。",
-  "cluster_id": "7a831a32d3af",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1240004097410615256,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "92774c20835d5f15",
-  "ts": "2026-12-16T07:57:45+08:00",
-  "title": "学习时报：何为“词元工厂”",
-  "title_zh": "学习时报：何为“词元工厂”",
-  "body": "【学习时报：何为“词元工厂”】近期，一条“看不见机器”的大模型生产线正火热运转——词元工厂。随着词元不断走上货架、进入场景，词元工厂也受到越来越多的关注，逐步从概念走向落地。今年以来，北京、重庆、内蒙古等地相继前瞻布局词元工厂。《北京市加快词元经济发展的行动方案（2026—2028年）》，提出强化生产端供给，高标准建设词元工厂，推动词元分发平台纳入新型基础设施布局。《重庆市促进词元驱动的数据产业高质量发展行动计划（2026—2028年）》，提出积极打造词元工厂。",
-  "summary": "北京、重庆、内蒙古等地布局词元工厂，推动词元分发平台建设。",
-  "url": "https://finance.eastmoney.com/a/202612163956354791.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "人工智能、大数据概念股可能受益",
-  "cluster_id": "d8bbbd643877",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14710341797007104578,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
