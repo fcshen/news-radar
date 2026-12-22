@@ -1,5 +1,55 @@
 [
  {
+  "id": "1a297ea46e087a5a",
+  "ts": "2026-12-22T08:22:51+08:00",
+  "title": "中信证券：预计美联储2027年1月将再次加息25bps",
+  "title_zh": "中信证券：预计美联储2027年1月将再次加息25bps",
+  "body": "中信证券研报称，尽管油价已从高位回落，海外流动性环境却未能随之有效放松。中信证券预计美联储2027年1月将再次加息25bps，十年美债收益率近期或延续区间震荡，但明年有望小幅下行。",
+  "summary": "中信证券预计美联储2027年1月加息25bps，十年美债收益率或震荡下行。",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyhzv7218199.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62,
+  "level": "L1",
+  "impact": "美联储加息预期影响全球资金流向，可能对A股、ETF、期货市场产生波动。",
+  "cluster_id": "de583bf1532a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9406351046318628024,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "39182343672074d9",
+  "ts": "2026-12-22T08:22:15+08:00",
+  "title": "英国有关对AI征税的呼声渐起",
+  "title_zh": "英国有关对AI征税的呼声渐起",
+  "body": "金十数据12月22日讯，据外媒报道，随着外界日益担忧AI可能对英国公共财政造成巨大冲击，要求政府对AI征税的呼声不断升高。经济学家和政界人士警告称，如果AI将收入从劳动者转移至企业，经济活动中将有更大比例的收入适用税率较低的企业利润税，而非劳动收入所适用的税率。英国公共政策研究所智库周二表示，由于大规模失业以及AI创造的利润流向在海外纳税的企业，到2036至2037财年，AI可能导致英国公共财政出现高达1100亿英镑（约合1400亿美元）的缺口。诺贝尔经济学奖得主西蒙·约翰逊表示，AI推动的经济结构变化意味着，各国政府最终需要重新平衡劳动和资本两类收入的税收负担。",
+  "summary": "英国对AI征税呼声升高，担忧AI冲击公共财政。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "AI税收政策可能影响科技股表现。",
+  "cluster_id": "0119e13dcf83",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16488101611420023256,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "abfd3fa538875be4",
   "ts": "2026-12-22T08:20:40+08:00",
   "title": "日本光学镜头制造商腾龙（Tamron）股价一度下跌17%；此前索尼撤回收购提案",
@@ -119,6 +169,31 @@
   "pushed": false,
   "sh": 12455028935536587790,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "e07cfee4bfbf9545",
+  "ts": "2026-12-22T08:18:59+08:00",
+  "title": "中信建投：重构消费投资范式，以大盘红利底仓承接确定性",
+  "title_zh": "中信建投：重构消费投资范式，以大盘红利底仓承接确定性",
+  "body": "【中信建投：重构消费投资范式，以大盘红利底仓承接确定性】中信建投研报表示，茅台、五粮液、国台近期密集召开营销会议，白酒行业全面转向TO C运营。头部酒企逐步摒弃压货模式，推进渠道转型、控库存稳价盘，资源向消费者培育倾斜。行业处于深度调整后的复苏第一阶段，旺季动销与价盘修复是核心观察点，关注龙头、业绩反转及份额提升标的。",
+  "summary": "中信建投研报称，白酒行业转向TO C运营，头部酒企推进渠道转型，行业处于复苏第一阶段。",
+  "url": "https://finance.eastmoney.com/a/202612223960860333.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "白酒股可能受益，关注龙头股表现。",
+  "cluster_id": "181564d39b7c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10465255547768183859,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "f3721ff0bc7b1ffc",
@@ -356,18 +431,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "AI技术发展或受影响，关注相关AI企业动态。",
   "cluster_id": "3c42c194704b",
   "sources": [
    "金十数据",
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4734560733100224050,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -502369,78 +502445,5 @@
   "sh": 1655362047528944769,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
- },
- {
-  "id": "f911afa99cfc23fc",
-  "ts": "2026-12-15T15:14:37+08:00",
-  "title": "欧元兑英镑EUR/GBP升至0.8371，接近三周高位",
-  "title_zh": "",
-  "body": "欧元兑英镑EUR/GBP升至0.8371，接近三周高位。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "07fe82e12a72",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 952520723093870494,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0fb7c4d50cbe3501",
-  "ts": "2026-12-15T15:14:33+08:00",
-  "title": "荷兰国际：债券市场需要的不仅是通胀见顶，更是通胀放缓",
-  "title_zh": "荷兰国际：债券市场需要的不仅是通胀见顶，更是通胀放缓",
-  "body": "金十数据12月15日讯，荷兰国际全球债务及利率策略主管Padhraic Garvey在报告中表示，市场普遍认为通胀率可能已经见顶，但这一判断仍有待数据验证。Garvey表示：“此外，仅仅见顶还不够。要缓解市场压力，必须看到通胀率以令人信服的方式持续回落，并逐步接近目标水平。”他指出，这类明确证据可能要到2027年第二季度才会显现，这意味着2027年第一季度通胀仍将是市场关注的主要主题，并继续令债券市场承压。这一前景意味着2027年第一季度收益率仍存在重新上行的风险，但该机构对第一季度之后的债券市场前景更加乐观。",
-  "summary": "荷兰国际认为通胀率见顶尚需验证，市场需通胀持续回落以缓解压力。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "债券市场短期承压，长期前景乐观。",
-  "cluster_id": "8a5a99afc4ed",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15245926845211193757,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6186c336f4a6bd7e",
-  "ts": "2026-12-15T15:14:19+08:00",
-  "title": "今日俄罗斯记者称，俄罗斯与乌克兰将于周二各自交换501名军人",
-  "title_zh": "",
-  "body": "今日俄罗斯记者称，俄罗斯与乌克兰将于周二各自交换501名军人。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e21aa01f89a8",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10748845381135274852,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
