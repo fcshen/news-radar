@@ -1,5 +1,53 @@
 [
  {
+  "id": "ff4094d5ece1abac",
+  "ts": "2026-12-23T05:12:29+08:00",
+  "title": "美国电网运营商PJM表示，预计电力缺口几乎翻倍至16313兆瓦",
+  "title_zh": "",
+  "body": "美国电网运营商PJM表示，预计电力缺口几乎翻倍至16313兆瓦。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "af0046039fe0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8643992607823413661,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "404d8d38c14a380b",
+  "ts": "2026-12-23T05:10:59+08:00",
+  "title": "电网运营商PJM表示，美国最大电力拍卖价格创下每兆瓦日337.83美元的新纪录",
+  "title_zh": "",
+  "body": "电网运营商PJM表示，美国最大电力拍卖价格创下每兆瓦日337.83美元的新纪录。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "de655f2e3cfc",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6323036011817830129,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "c0c2c9a95cc87bd6",
   "ts": "2026-12-23T05:10:26+08:00",
   "title": "富途控股(FUTU.O)：12月21日，旗下子公司与美国金融业监管局达成和解，同意支付1,000万美元罚款",
@@ -12,16 +60,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "子公司合规问题可能影响富途控股声誉及业务。",
   "cluster_id": "a1f171b66fa5",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4963183680074261494,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -502720,54 +502769,5 @@
   "sh": 3633202459194980559,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
- },
- {
-  "id": "c8971c0dd87b92a1",
-  "ts": "2026-12-16T08:15:26+08:00",
-  "title": "散播“骑手生日封号”谣言账号被封 美团：正对传谣和扩散账号追责",
-  "title_zh": "散播“骑手生日封号”谣言账号被封 美团：正对传谣和扩散账号追责",
-  "body": "【散播“骑手生日封号”谣言账号被封 美团：正对传谣和扩散账号追责】12月15日记者了解到，谣传“骑手生日当天被暂停接单”虚假图片并炒作热门话题的多个社交平台账号被封号。美团官方发布辟谣声明，北京、深圳等地网络举报官方账号先后转载辟谣内容。",
-  "summary": "多个社交平台账号因散播“骑手生日封号”谣言被封，美团官方辟谣。",
-  "url": "https://finance.eastmoney.com/a/202612153956093640.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "可能影响外卖行业相关公司股价波动",
-  "cluster_id": "9cdafed62b79",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11577884093471620186,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "c744bc37076be714",
-  "ts": "2026-12-16T08:15:18+08:00",
-  "title": "航行警告！渤海军事训练",
-  "title_zh": "",
-  "body": "据中国海事局网站消息，大港海事局发布航行警告，12月16日8时至18日17时，渤海部分海域进行军事训练，禁止驶入。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1281890.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "770b0213cfd5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13882687410780679833,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
