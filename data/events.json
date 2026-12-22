@@ -49,6 +49,30 @@
   "reason": "tier=55 ent=1['美国国会'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
+  "id": "19aa27cd36e46820",
+  "ts": "2026-12-23T04:14:10+08:00",
+  "title": "消息人士：土耳其仍是首个、也是迄今为止唯一一个将无人作战飞机实际编入其军事装备序列的国家",
+  "title_zh": "",
+  "body": "消息人士：土耳其仍是首个、也是迄今为止唯一一个将无人作战飞机实际编入其军事装备序列的国家。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbad08b12857",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7936333769663239938,
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "10f9503d23ce06ec",
   "ts": "2026-12-23T04:14:02+08:00",
   "title": "消息人士：土耳其国防公司Baykar再交付两架“红苹果”无人作战飞机，使现役机队规模达到五架",
@@ -136,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "美元指数下跌，或影响美元资产估值。",
   "cluster_id": "4b0b3686f4ae",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12866575695762227718,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -171,6 +196,31 @@
   "pushed": false,
   "sh": 16155862100418046576,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "3c056bfbb4d99387",
+  "ts": "2026-12-23T04:08:17+08:00",
+  "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+  "title_zh": "SpaceX首次在测试飞行中回收Starship火箭",
+  "body": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
+  "summary": "SpaceX成功回收Starship火箭的助推器和上层级。",
+  "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "52b4c817c8fe",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 217414181325750451,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "424b822da2e1df57",
@@ -420,6 +470,31 @@
   "pushed": false,
   "sh": 5806554194067935233,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "270f5daa30fb3b40",
+  "ts": "2026-12-23T03:58:08+08:00",
+  "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+  "title_zh": "Moderna今年涨幅最大，非AI公司",
+  "body": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+  "summary": "Moderna今年涨幅超730%，期间13次日涨幅超10%",
+  "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "生物科技股可能受提振",
+  "cluster_id": "cb380c5bce4d",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 828671130846167059,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502691,79 +502766,5 @@
   "pushed": false,
   "sh": 5266933395686523020,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "f8f78e006993303b",
-  "ts": "2026-12-16T07:40:26+08:00",
-  "title": "柘中股份(002346)：柘中股份：第六届董事会第六次会议决议公告",
-  "title_zh": "",
-  "body": "柘中股份(002346)：柘中股份：第六届董事会第六次会议决议公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-16/8c62b448-3a7e-4a14-93ca-298771db7223.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1aa6a9c585ac",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 8921456187605268809,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "2849b524f0b470b4",
-  "ts": "2026-12-16T07:40:09+08:00",
-  "title": "柘中股份(002346)：柘中股份：关于借款展期暨关联交易的公告",
-  "title_zh": "",
-  "body": "柘中股份(002346)：柘中股份：关于借款展期暨关联交易的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-16/ec6627de-eff6-486c-9953-68a78e30a8a1.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "61956b1746b1",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 1318676328406586488,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "57e8c0af6791324f",
-  "ts": "2026-12-16T07:40:03+08:00",
-  "title": "新股提示：羲禾科技今日申购",
-  "title_zh": "新股提示：羲禾科技今日申购",
-  "body": "今日可申购科创板羲禾科技。羲禾科技发行总数32547420股，发行市盈率69.31倍，申购代码为：787815，申购价格：88.7元，申购上限7500股。",
-  "summary": "羲禾科技今日可申购，发行总数3254.7万股，发行市盈率69.31倍。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehqca1252137.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "科创板新股申购，关注资金流向。",
-  "cluster_id": "7686f58a73a0",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2132926881849843985,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
  }
 ]
