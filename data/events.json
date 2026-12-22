@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "或影响人工智能、云计算相关板块表现。",
   "cluster_id": "4bd0bb2bc6da",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18350420718732357189,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -47,6 +48,31 @@
   "pushed": false,
   "sh": 511857023827613386,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d10276731cad94c4",
+  "ts": "2026-12-22T20:52:10+08:00",
+  "title": "上海市政府全体会议审议2027年《政府工作报告》，部署岁末年初工作",
+  "title_zh": "上海市政府全体会议审议2027年《政府工作报告》，部署岁末年初工作",
+  "body": "上海市政府今天（12月22日）举行全体会议，深入贯彻落实习近平总书记考察上海重要讲话精神和对上海工作重要指示要求，贯彻中央经济工作会议精神，落实十二届市委十次全会部署，审议2027年《政府工作报告》，部署岁末年初工作。市委副书记、市长朱忠明主持会议。朱忠明指出，今年全市经济向新向优发展，各区、各部门要全力以赴做好今年收官和明年开局工作，确保明年一季度实现“开门红”。要增强抓开局的责任感、紧迫感，打足工作提前量，谋定快动提早发力。要打好政策组合拳，加速释放存量政策效应，更好提升增量政策落地效果，充分听取基层和企业意见谋划储备政策，提升各方获得感。要树牢全市一盘棋思想，加强部门协作、市区联手，形成工作合力，确保工作顺利推进、取得实效。（澎湃）",
+  "summary": "上海市政府审议2027年工作报告，部署岁末年初工作。",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkezkps1842127.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "政策预期或影响经济，需关注相关板块表现。",
+  "cluster_id": "58ab594f5113",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9899434428558481931,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -135,16 +161,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响医药板块监管政策预期。",
   "cluster_id": "1eb23dfe13fc",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9899902680616463010,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -186,16 +214,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "a6ce7bfca530",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14131845405562854139,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "a0df858011ef094f",
+  "ts": "2026-12-22T20:50:12+08:00",
+  "title": "截至11月底，北京新设企业25.7万户",
+  "title_zh": "截至11月底，北京新设企业25.7万户",
+  "body": "中新网北京12月22日电 (记者 吕少威)北京市发展和改革委员会营商环境协调推进处处长许静22日在北京表示，截至11月底，北京新设企业25.7万户，其中科技型企业新设12万户，外资企业新设2707户，经营主体总量超过290万户。",
+  "summary": "北京11月底新设企业25.7万户，科技型企业占比近半。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-22/10753073.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "科技型企业增多，可能影响相关板块表现。",
+  "cluster_id": "f8e5c33a569c",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 10092199970578417363,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "b430f738318a9968",
@@ -220,6 +274,31 @@
   "pushed": false,
   "sh": 7661858689721016945,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "d7d9c307528c4fa6",
+  "ts": "2026-12-22T20:49:36+08:00",
+  "title": "推进科技创新与产业创新深度融合 中国科学院探索“长三角答卷”",
+  "title_zh": "推进科技创新与产业创新深度融合 中国科学院探索“长三角答卷”",
+  "body": "中新网北京12月22日电 (记者 孙自法)“助力12英寸大硅片全面覆盖国内所有技术节点需求，实现国产化大规模供应”“首创新型节能涂层技术，国际率先完成30万吨超大型油轮实船示范及长周期能效验证”“为盐碱地改良和粮食增产提供新方案，将土壤科学的原始创新转化为守护大国粮仓的现实生产力”……",
+  "summary": "中国科学院在长三角地区推进科技创新与产业深度融合，取得多项成果。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-22/10753071.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能促进相关科技创新企业股价表现",
+  "cluster_id": "f4e5ffa70a94",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 4893517789351460885,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -309,17 +388,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "25b05005656a",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 349989254820330185,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=4 burst=1"
  },
  {
   "id": "2a0ec494c65b1fcd",
@@ -502683,81 +502763,6 @@
   "pushed": false,
   "sh": 17170331675242643072,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "73a995ba3605cae9",
-  "ts": "2026-12-16T00:01:21+08:00",
-  "title": "S&P 500 wobbles as bank, healthcare losses offset AI gains; Oracle up",
-  "title_zh": "标普500指数波动：银行、医疗保健亏损抵消AI收益；甲骨文上涨",
-  "body": "",
-  "summary": "标普500指数因银行和医疗保健板块亏损而波动，但AI领域收益部分抵消亏损，甲骨文股价上涨。",
-  "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响科技股表现，需关注相关板块动态",
-  "cluster_id": "d7ddd00bc5ca",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14953852875331442704,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a0aa0b6b1818b67f",
-  "ts": "2026-12-16T00:00:43+08:00",
-  "title": "First Trust fund officer buys $22,740 in common shares",
-  "title_zh": "First Trust基金官员买入22,740美元普通股",
-  "body": "",
-  "summary": "First Trust基金官员购买价值22,740美元的普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/first-trust-fund-officer-buys-22740-in-common-shares-93CH-5087894",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6786baf13390",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12255917301728833037,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ebbf41939434852",
-  "ts": "2026-12-16T00:00:27+08:00",
-  "title": "Europe helped create the Chinese EV monster that threatens to eat its car market",
-  "title_zh": "欧洲助力中国电动汽车崛起，威胁欧洲车市",
-  "body": "",
-  "summary": "欧洲政策支持推动中国电动汽车行业发展，威胁欧洲汽车市场。",
-  "url": "https://asia.nikkei.com/spotlight/comment/europe-helped-create-the-chinese-ev-monster-that-threatens-to-eat-its-car-market",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "电动汽车产业链相关A股、ETF可能受益",
-  "cluster_id": "367880c482d5",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 204953800625500182,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
