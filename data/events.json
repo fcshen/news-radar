@@ -1,5 +1,29 @@
 [
  {
+  "id": "06dfe65f090763df",
+  "ts": "2026-12-22T09:55:07+08:00",
+  "title": "日本麦当劳将于明年初停售McPork和沙拉",
+  "title_zh": "",
+  "body": "日本麦当劳将于明年初停售McPork和沙拉。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-22/detail-inkeyiaa2695973.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "53125e6f79dc",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15454496389706218,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "60456c93080743f2",
   "ts": "2026-12-22T09:54:02+08:00",
   "title": "Kissei表示，正在仔细评估厚生劳动省的举措对盈利的影响",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 11299675846585004377,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "ca6aee12fac0bb01",
+  "ts": "2026-12-22T09:54:00+08:00",
+  "title": "ETF连续举牌创造历史 又8家上市公司被动增持到举牌",
+  "title_zh": "ETF连续举牌创造历史 又8家上市公司被动增持到举牌",
+  "body": "【ETF连续举牌创造历史 又8家上市公司被动增持到举牌】11月以来，已有八家科创板上市公司被ETF举牌。科创50ETF华夏本周举牌佰维存储，科创半导体ETF华夏自11月以来已举牌沪硅产业、京仪装备、艾森股份、华海清科等七家企业。相关ETF的规模猛增是促成举牌现象的直接原因，而这也是近期才有的ETF规模增长导致的大规模被动举牌局面。",
+  "summary": "11月科创50ETF华夏等ETF连续举牌8家科创板上市公司。",
+  "url": "https://finance.eastmoney.com/a/202612223961078981.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "ETF规模增长可能引发市场关注，被动增持或影响相关股票价格。",
+  "cluster_id": "6420d8fce25c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 9326837273727117954,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "cb7caa6ef494130a",
@@ -84,16 +133,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 44.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "可能影响追觅股价及京东合作相关股票表现。",
   "cluster_id": "670d89bef310",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14234591209551829945,
-  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -7320,18 +7371,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "浦东新区经济活力增强可能带动相关产业链表现",
   "cluster_id": "d0574178fa22",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7337185705192105572,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -502416,55 +502468,6 @@
   "pushed": false,
   "sh": 16890662851185465704,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c35b1bd9da65eff2",
-  "ts": "2026-12-15T16:02:50+08:00",
-  "title": "欧洲主要股指小幅低开",
-  "title_zh": "",
-  "body": "【欧洲主要股指小幅低开】欧洲斯托克50指数开盘跌0.2%，德国DAX指数跌0.4%，英国富时100指数跌0.1%，法国CAC40指数跌0.2%。",
-  "summary": "",
-  "url": "https://finance.eastmoney.com/a/202612153955750751.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6d286f57d92e",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9371648199937429704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "5d433af075cdea07",
-  "ts": "2026-12-15T16:02:39+08:00",
-  "title": "Bangladesh’s extreme heat blamed as 3 Russian nuclear workers die in 10 days",
-  "title_zh": "孟加拉国高温致3名俄核工死亡，俄增派医疗专家",
-  "body": "Three Russians employed at Bangladesh’s first nuclear power plant have died from cardiovascular conditions over 10 days, according to police, prompting Moscow to reinforce its medical specialists at the site. Some 30,000 Russians work at the Rooppur nuclear plant, built with the help of Russian state nuclear corporation Rosatom. Neither the Bangladeshi authorities nor the Russian group have reported any incident at the plant, but Rosatom noted the difficulty that the hot local weather posed for...",
-  "summary": "孟加拉国首个核电站3名俄籍工人因心血管疾病死亡，俄增派医疗专家。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3378145/bangladeshs-extreme-heat-blamed-3-russian-nuclear-workers-die-10-days",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "75465623d49b",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1291372847421063285,
-  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
