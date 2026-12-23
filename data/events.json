@@ -1,5 +1,30 @@
 [
  {
+  "id": "5ab4c55c6b091dd9",
+  "ts": "2026-12-23T09:18:51+08:00",
+  "title": "美国最大电网运营商警告明夏或将轮流停电",
+  "title_zh": "美国PJM联合电网警告：明年夏或轮流停电",
+  "body": "据美国方面22日消息，美国最大电网运营商PJM联合电网公司日前发出预警称，受数据中心用电激增影响，新的发电、输电设施建设跟不上快速增长的电力需求，其供电覆盖区域最早可能在2027年夏季出现临时性、受控的轮流停电，这类轮流停电属于电网应急手段，目的是避免发生更大规模的电网崩溃。PJM联合电网公司的供电范围覆盖美国东北部和中西部的13个州，为超过6700万人提供服务，同时为密布于区域内的众多人工智能数据中心供电。当前美国各州的数据中心耗电量正持续猛增，据美国电力研究所的估算，到2030年，美国总用电量中最多将有17%被数据中心消耗，当前这一比例仅为4%至5%。",
+  "summary": "美国PJM联合电网预警，因数据中心用电激增，供电区域可能2027年夏季实施轮流停电。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "数据中心用电需求增长，或影响相关电力设备股及能源股表现。",
+  "cluster_id": "25af70f411db",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 399616200972543014,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "920368321e562f6e",
   "ts": "2026-12-23T09:15:49+08:00",
   "title": "2026年12月23日银行间外汇市场人民币汇率中间价",
@@ -37,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "汇率变动可能影响跨境资金流动。",
   "cluster_id": "d223e9a91326",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5346212564892730913,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502708,30 +502734,5 @@
   "sh": 12456713886599513188,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "4506d6a8cf25f3bb",
-  "ts": "2026-12-16T11:33:47+08:00",
-  "title": "美元指数突破106关口，日内涨0.18%",
-  "title_zh": "",
-  "body": "美元指数突破106关口，日内涨0.18%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehyss6975160.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4de93c089deb",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 445648035171614375,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
