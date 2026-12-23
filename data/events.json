@@ -1,5 +1,55 @@
 [
  {
+  "id": "200d08916f03012f",
+  "ts": "2026-12-23T12:20:02+08:00",
+  "title": "美联储明年加息预期升至12月议息会议以来最高水平，但美元指数连续四个交易日高位盘整",
+  "title_zh": "",
+  "body": "今晚美国核心PCE数据将检验，进一步升温的紧缩预期能否推动美元突破前高。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238276",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 98.2,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "f727230b6dae",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 14022876362188883065,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "1f01d7aedce9efbe",
+  "ts": "2026-12-23T12:18:51+08:00",
+  "title": "拒绝唯流量导向！聚焦七大内容赛道 金橙指数发布",
+  "title_zh": "拒绝唯流量导向！聚焦七大内容赛道 金橙指数发布",
+  "body": "据《中国网络视听发展研究报告》显示，我国网络视听用户规模已达10.99亿，市场规模突破1.29万亿元，微短剧等新兴形态用户消费时长持续攀升。面对亿级用户、万亿级市场，当下的网络视听作品应该鼓励什么样的创作方向、涵养什么样的大众审美、培育什么样的行业生态？由中国网络视听协会出品的金橙指数给出了答案。2026金橙指数发布会于12月22日在北京举办，现场发布2026金橙指数研究成果。金橙指数是一套兼顾数据科学与人文立场的综合视听评价体系，至今已连续发布三年。坚持把社会效益放在首位，既看流量更看人心，致力于：既要算清经济账，更要算好文化账、人心账；摒弃唯流量导向，倡导“好作品自有流量、好节目自有观众”；引导行业产出更多有筋骨、有道德、有温度的精品力作。2026金橙指数的观测窗口期为2025年6月至2026年10月上线播出的视听作品，覆盖微短剧、播客、综艺、纪录片、动画片、网络故事片、电视剧（网络剧）七大内容赛道，累计测算作品超50万部，整体数据处理规模达到千亿级。（央视新闻）",
+  "summary": "金橙指数发布，覆盖微短剧等七大内容赛道，累计测算作品超50万部。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfawrk4281806.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响相关文化娱乐类上市公司业绩和投资偏好。",
+  "cluster_id": "f859c06b8fc9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5774485730382409385,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "2d6df8cbe0058e79",
   "ts": "2026-12-23T12:17:03+08:00",
   "title": "日本公布明年创纪录的151.7万亿日元预算",
@@ -62,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响粮食相关板块表现",
   "cluster_id": "e7fd61b9efa0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9678650262476712694,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -249,6 +300,31 @@
   "pushed": false,
   "sh": 8786651536234948548,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ea316145c72cc284",
+  "ts": "2026-12-23T12:07:40+08:00",
+  "title": "Chinese investors pile back into US stocks",
+  "title_zh": "中国投资者重返美股",
+  "body": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+  "summary": "中国投资者增加对美国股市的购买，同时中国持有的美国国债降至2008年以来最低水平。",
+  "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 38.0,
+  "level": "L0",
+  "impact": "可能增加对美股的信心，间接影响相关ETF表现。",
+  "cluster_id": "a02e6c57b4d1",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 10086855989155626071,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -4310,16 +4386,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "70ab93478c62",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9629533036227420243,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "caecfc719e7808cb",
@@ -502693,81 +502770,6 @@
   "pushed": false,
   "sh": 11684875037974548509,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f1ce580be6990514",
-  "ts": "2026-12-16T14:33:53+08:00",
-  "title": "科创50ETF易方达（588080）、中证1000ETF广发（560010）等部分宽基ETF午后成交再度放量",
-  "title_zh": "科创50ETF易方达（588080）、中证1000ETF广发（560010）等部分宽基ETF午后成交再度放量",
-  "body": "科创50ETF易方达（588080）、中证1000ETF广发（560010）等部分宽基ETF午后成交再度放量。",
-  "summary": "部分宽基ETF午后成交放量",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "部分ETF活跃度提升，可能影响相关ETF价格波动",
-  "cluster_id": "5b119b06f25b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7905893913551329732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5319cd185ea2ec2f",
-  "ts": "2026-12-16T14:33:30+08:00",
-  "title": "机构：欧洲央行若释放明年2月再加息信号 欧元有望反弹",
-  "title_zh": "机构：欧洲央行若释放明年2月再加息信号 欧元有望反弹",
-  "body": "金十数据12月16日讯， Marex外汇交易员Rory Glass在报告中表示，如果欧洲央行释放可能在2月会议上再次加息的任何信号，欧元兑美元汇率都将受到提振并出现反弹。 反之，如果欧洲央行释放偏鸽派的信号，随着市场计入欧洲央行与美联储、英国央行等其他央行之间更大的利率差距，欧元跌势可能进一步加剧。 他表示，市场已消化欧洲央行周四加息25个基点的预期，因此欧元走势将主要取决于欧洲央行对未来货币政策的指引。 LSEG数据显示，目前货币市场预计欧洲央行2月加息的概率约为20%。",
-  "summary": "欧洲央行若在2月会议释放加息信号，欧元兑美元有望反弹。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 62,
-  "level": "L1",
-  "impact": "欧元汇率变动可能影响相关外币计价资产价格。",
-  "cluster_id": "41ea610ee19e",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11105438676657352888,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d3c36eaee4ed20b9",
-  "ts": "2026-12-16T14:33:05+08:00",
-  "title": "设备体验事业部首次出现亏损，三星冻结600名高管薪酬",
-  "title_zh": "设备体验事业部首次亏损，三星冻结600名高管薪酬",
-  "body": "三星电子将冻结旗下设备体验事业部（DX）全部600余名高管明年的薪酬。该事业部正遭遇成立以来首次亏损，此举是一项力度很大的自救举措。受存储芯片价格大涨影响，手机、电视、家电等终端产品业务盈利水平急剧下滑，管理层借此释放信号：要为业绩疲软担责，带头走出危机。分析师认为，三星此举意在重整业务，力争明年重回盈利轨道；公司上下已有紧迫感——不能单纯归咎于外部环境恶化，指望靠外部环境自救。三星电子12月16日表示，DX事业部全体高管2027年薪资将冻结。该政策统一执行，不受本年度个人绩效评级影响，绩效优异者、以及为开拓新业务从海外引进的高管均不例外，目的是让管理层与全体高管共同承担利润下滑的责任。在上月例行高管人事调整中，DX事业部获提拔人数从去年的92人降至61人，降幅34%。",
-  "summary": "三星设备体验事业部首次亏损，冻结600余名高管明年薪酬。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyq6964576.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "三星业务调整可能影响相关供应链公司业绩。",
-  "cluster_id": "fad140604670",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16186154997734980164,
-  "reason": "tier=55 ent=1['三星'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
