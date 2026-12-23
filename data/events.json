@@ -1,5 +1,30 @@
 [
  {
+  "id": "10e7b74b994ffd93",
+  "ts": "2026-12-24T03:09:47+08:00",
+  "title": "以色列总理办公室：总理埃森科特强调，以色列公民的安全要求解除哈马斯的行政和军事能力，并防止来自伊朗的非传统威胁",
+  "title_zh": "以色列总理办公室：埃森科特强调以色列安全要求",
+  "body": "以色列总理办公室：总理埃森科特强调，以色列公民的安全要求解除哈马斯的行政和军事能力，并防止来自伊朗的非传统威胁。",
+  "summary": "以色列总理强调安全需解除哈马斯行政军事能力，防范伊朗非传统威胁。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "中东地区安全局势影响国际油价及地缘政治风险。",
+  "cluster_id": "f46aea2a4315",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17691484594409318662,
+  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "34762f2d986b879d",
   "ts": "2026-12-24T03:06:26+08:00",
   "title": "Chinese Princeton PhD student Eva Yi Xie breaks silence after ICE detention",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2b6926b1854b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15378690458350355762,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "f2a5a3bf81d51645",
@@ -61,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "787f53ae62ba",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8188309069847079762,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "aaeb850a24d33747",
@@ -297,6 +324,31 @@
   "engine": "template"
  },
  {
+  "id": "eae68b6ee25b8966",
+  "ts": "2026-12-24T03:01:05+08:00",
+  "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
+  "title_zh": "英格兰奥利·罗宾逊成为世界排名第一的测试级投球手",
+  "body": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is surreal .",
+  "summary": "英格兰投球手奥利·罗宾逊取代米切尔·斯特拉克，成为世界排名第一的测试级投球手。",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "77403054de9a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2392537906099044355,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b68941c92de83a24",
   "ts": "2026-12-24T03:00:13+08:00",
   "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
@@ -472,6 +524,31 @@
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "f3bc4f6c402aad93",
+  "ts": "2026-12-24T02:55:34+08:00",
+  "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
+  "title_zh": "世界首富埃隆·马斯克2026年财富增加2030亿美元",
+  "body": "The SpaceX CEO s net worth now stands at about $930bn as global wealth inequality continues to rise.",
+  "summary": "埃隆·马斯克财富增至约9300亿美元，全球贫富差距持续扩大。",
+  "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cf83b18f83ac",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 4466464265959003030,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "85618a98c8bb2b95",
   "ts": "2026-12-24T02:53:10+08:00",
   "title": "U.S. Oil Rig Count Continues to Creep Up",
@@ -494,6 +571,31 @@
   "pushed": false,
   "sh": 4865728621403965473,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6070d072d2e399b6",
+  "ts": "2026-12-24T02:53:07+08:00",
+  "title": "US new home sales hit four-year low amid mortgage rate spike",
+  "title_zh": "美国新房销售触及四年低点 房贷利率飙升",
+  "body": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
+  "summary": "美国新房销售下降，东北、西部和南部地区销售下滑，中西部地区上升。",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e1f958af791c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 471264049801464438,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -3257,17 +3359,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "地缘政治紧张或影响市场情绪。",
   "cluster_id": "d14c97d095c7",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11142655431895421079,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502870,105 +502973,5 @@
   "pushed": false,
   "sh": 9368844228638312426,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "2b696206daeb2ae2",
-  "ts": "2026-12-17T02:31:01+08:00",
-  "title": "McKesson executive sells $1.24 million in company stock",
-  "title_zh": "McKesson高管出售124万美元公司股票",
-  "body": "",
-  "summary": "McKesson公司一位高管近日出售了价值124万美元的公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/mckesson-executive-sells-124-million-in-company-stock-93CH-5090710",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能引发市场对高管对公司前景看法的猜测。",
-  "cluster_id": "b1617d73e257",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10588333192948400850,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "73667f2fca998f15",
-  "ts": "2026-12-17T02:30:55+08:00",
-  "title": "NODES Expands Its Reputation Advisory Practice With Crisis Management Services",
-  "title_zh": "NODES拓展声誉顾问业务，新增危机管理服务",
-  "body": "",
-  "summary": "NODES公司推出危机管理服务，扩大声誉顾问业务范围。",
-  "url": "https://www.investing.com/news/press-releases/nodes-expands-its-reputation-advisory-practice-with-crisis-management-services-5090709",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "40cb58daf4b2",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 19461684452137125,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "58dde830d40b445c",
-  "ts": "2026-12-17T02:30:20+08:00",
-  "title": "Pentagon declines to deny reports of troop buildup at Guantanamo Bay",
-  "title_zh": "五角大楼未否认古巴关塔那摩湾增兵报道",
-  "body": "The Trump administration is weighing a move that would send more US servicemembers to Cuba for training exercises .",
-  "summary": "五角大楼未否认向古巴关塔那摩湾增兵报道，考虑派遣美军进行训练。",
-  "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-declines-to-deny-reports-of-troop-buildup-at-guantanamo-bay?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "dd4a2b8f98d3",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 11384994341047863413,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6201c1b5981a5045",
-  "ts": "2026-12-17T02:30:17+08:00",
-  "title": "半导体主题ETF突破2000亿元 设备赛道资金与景气度共振",
-  "title_zh": "半导体主题ETF突破2000亿元 设备赛道资金与景气度共振",
-  "body": "【半导体主题ETF突破2000亿元 设备赛道资金与景气度共振】12月16日晚间，艾森股份、京仪装备双双披露股东权益变动公告，市场关注的ETF“举牌”上市公司情形再次进入大众视野。公告显示：科创半导体ETF华夏于12月14日至12月15日增持艾森股份126.3349万股，持股比例由5.00%增至6.03%；该基金还于12月15日增持京仪装备66.48万股，持股比例达到5.00%。",
-  "summary": "华夏科创半导体ETF增持艾森股份、京仪装备，持股比例提升。",
-  "url": "https://finance.eastmoney.com/a/202612173957254143.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "半导体ETF增持可能引发相关个股关注。",
-  "cluster_id": "bba8d1a90fad",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5835412805935088110,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
