@@ -1,5 +1,29 @@
 [
  {
+  "id": "fb6f51e0a35de0ba",
+  "ts": "2026-12-24T03:29:14+08:00",
+  "title": "克里姆林宫：普京与俄罗斯商界代表举行了传统的新年前夕会晤",
+  "title_zh": "",
+  "body": "克里姆林宫：普京与俄罗斯商界代表举行了传统的新年前夕会晤。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e6b8dc7f8673",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 697018578682118723,
+  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "9f5f2533d98815ab",
   "ts": "2026-12-24T03:27:41+08:00",
   "title": "橡树资本正为史上最大规模的垃圾债“到期墙”做准备",
@@ -138,17 +162,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "地缘政治紧张局势影响",
   "cluster_id": "7d1bb0dc38f4",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3346240177845528624,
-  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502955,31 +502980,6 @@
   "pushed": false,
   "sh": 2935858826110553861,
   "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ce9174cb192737ad",
-  "ts": "2026-12-17T02:46:32+08:00",
-  "title": "US seeks to revive Syria-Israel talks after change of Israeli government",
-  "title_zh": "美国寻求在以色列新政府上台后恢复叙以谈判",
-  "body": "By Feras DalateyDAMASCUS, Dec 16 (Reuters) - The United States is seeking a resumption of negotiations between Israel and Syria following the advent of a new Israeli government, US special envoy Thomas Barrack said on Wednesday.Barrack's remarks came shortly before two Nepalese peacekeepers were killed and 12 others wounded when the Israeli military fired a shell at a United Nations facility in southern Syria, underscoring the challenges facing US diplomatic efforts.The Israeli military said an artillery shell had \"inadvertently\" struck the UN facility.",
-  "summary": "美国寻求恢复以色列与叙利亚谈判，以色列军事误击联合国设施致和平人员伤亡。",
-  "url": "https://www.al-monitor.com/originals/2026/12/us-seeks-revive-syria-israel-talks-after-change-israeli-government",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ea635cde7e5d",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 3109893919127718932,
-  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
