@@ -1,5 +1,79 @@
 [
  {
+  "id": "8c257d9150cc7b32",
+  "ts": "2026-12-23T14:12:53+08:00",
+  "title": "中证1000 -2.45% 报 5982.29",
+  "title_zh": "",
+  "body": "中证1000（sh000852）当前 5982.29，涨跌幅 -2.45%，触及 ±2.4% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0008",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 16908547154334362486,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
+  "id": "fc63652caa0a6612",
+  "ts": "2026-12-23T14:12:45+08:00",
+  "title": "新加坡将国家网络威胁警戒级别上调至“升高”级别",
+  "title_zh": "",
+  "body": "新加坡将国家网络威胁警戒级别上调至“升高”级别。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d57fee61f958",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7032728321861265532,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a500a86fa1c3676c",
+  "ts": "2026-12-23T14:12:35+08:00",
+  "title": "北证50日内跌幅达3.01%，成分股中，蘅东光跌7.49%，奥迪威跌5.59%，并行科技跌5.48%，民士达跌5.17%",
+  "title_zh": "北证50日内跌幅3.01%，蘅东光等股跌超5%",
+  "body": "北证50日内跌幅达3.01%，成分股中，蘅东光跌7.49%，奥迪威跌5.59%，并行科技跌5.48%，民士达跌5.17%。",
+  "summary": "北证50成分股蘅东光、奥迪威、并行科技、民士达跌幅超5%。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcaxh4223254.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "北证50成分股波动可能影响相关ETF表现。",
+  "cluster_id": "451b55d04664",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14194128795468694870,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "7ed5f0d6c450dc74",
   "ts": "2026-12-23T14:10:29+08:00",
   "title": "振华科技、振华电子在深圳成立电子材料公司",
@@ -61,16 +135,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "卫星业务进展影响公司股价及行业预期。",
   "cluster_id": "1cb7930dc264",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2229472870103340235,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -9396,16 +9471,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "韩国半导体股抛售可能影响全球半导体产业链，间接影响A股相关板块。",
   "cluster_id": "9f01c81ff2fd",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1416325757072557149,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502745,79 +502821,5 @@
   "sh": 11676771485701649766,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "2070c98faab1966d",
-  "ts": "2026-12-16T15:24:27+08:00",
-  "title": "荷兰国际：市场对欧洲央行的政策预期已日益转向鸽派，2027年利率可能出现更明显的下行",
-  "title_zh": "",
-  "body": "荷兰国际：市场对欧洲央行的政策预期已日益转向鸽派，2027年利率可能出现更明显的下行。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1306838.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "20c222962a11",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 727873664948392076,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "9513718670fdc420",
-  "ts": "2026-12-16T15:24:20+08:00",
-  "title": "UK inflation unexpectedly holds at 3.6% in November",
-  "title_zh": "英国11月通胀意外持平于3.6%",
-  "body": "",
-  "summary": "英国11月通胀率维持3.6%，高于预期。",
-  "url": "https://www.investing.com/news/economy-news/uk-inflation-unexpectedly-holds-at-36-in-november-5089075",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "可能影响英国资产估值，需关注相关出口企业表现。",
-  "cluster_id": "b9e95b575805",
-  "sources": [
-   "Investing.com",
-   "BBC Business"
-  ],
-  "pushed": false,
-  "sh": 3822935531371457469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0d00ef3b0216d0eb",
-  "ts": "2026-12-16T15:23:58+08:00",
-  "title": "英国政府：清除行动可防止重要宽带和电话服务中断",
-  "title_zh": "",
-  "body": "英国政府：清除行动可防止重要宽带和电话服务中断。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c61272dad62e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14173638877760699612,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
