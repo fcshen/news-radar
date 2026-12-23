@@ -389,18 +389,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "原油多头情绪升温，或影响相关期货价格",
   "cluster_id": "35dd9c743a9b",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11818726358355711881,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -529,6 +530,31 @@
   "pushed": false,
   "sh": 9370390876228429390,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4f2729fec78c1852",
+  "ts": "2026-12-24T04:29:35+08:00",
+  "title": "Is Iran’s influence in the Middle East waning?",
+  "title_zh": "巴格达附近无人机袭击致伊朗支持伊拉克武装组织指挥官死亡",
+  "body": "Drone strike near Baghdad kills commander of an Iran-aligned Iraqi armed group.",
+  "summary": "巴格达附近无人机袭击，伊朗支持伊拉克武装组织指挥官死亡。",
+  "url": "https://www.aljazeera.com/video/inside-story/2026/12/23/is-irans-influence-in-the-middle-east-waning?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7d939519dd85",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2487884673256876979,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502974,30 +503000,5 @@
   "pushed": false,
   "sh": 5977936055451466978,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "f1db998da7dbb3a8",
-  "ts": "2026-12-17T03:35:11+08:00",
-  "title": "美国财长贝森特：市场正在投票反对民主党议程",
-  "title_zh": "",
-  "body": "美国财长贝森特：市场正在投票反对民主党议程。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1640711.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "68cd68ef08e3",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4821003522570784785,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
