@@ -1,5 +1,30 @@
 [
  {
+  "id": "21cbe27e44754deb",
+  "ts": "2026-12-24T05:33:42+08:00",
+  "title": "周三（12月23日），大豆基金收涨1.51%，纳斯达克100 ETF涨1.21%，农产品基金涨0.94%，美国房地产ET",
+  "title_zh": "周三（12月23日），大豆基金收涨1.51%，纳斯达克100 ETF涨1.21%，农产品基金涨0.94%，美国房地产ETF涨0.91%，标普500 ETF、道指ETF至多涨0.79%，黄金ETF涨0.49%，罗素2000 ETF涨0.45%，新兴市场ETF涨0.44%，巴克莱美国可转债ETF、做多美元指数、美国国债20+年ETF至多涨0.43%。 日元做多收跌0.12%，欧元做多跌0.28%，恐慌指数做多跌2.24%，美国布伦特油价基金跌3.04%",
+  "body": "F涨0.91%，标普500 ETF、道指ETF至多涨0.79%，黄金ETF涨0.49%，罗素2000 ETF涨0.45%，新兴市场ETF涨0.44%，巴克莱美国可转债ETF、做多美元指数、美国国债20+年ETF至多涨0.43%。 日元做多收跌0.12%，欧元做多跌0.28%，恐慌指数做多跌2.24%，美国布伦特油价基金跌3.04%。",
+  "summary": "多只美国ETF及基金上涨，部分商品基金下跌。",
+  "url": "https://wallstreetcn.com/livenews/3220015",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "美债、美元走势可能影响A股市场。",
+  "cluster_id": "c88140e9c83e",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11819704439738032266,
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b8835d726142453a",
   "ts": "2026-12-24T05:32:49+08:00",
   "title": "特朗普：自卢特尼克作证以来，股市出现上涨",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "94f26d8562e7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15634241218231074888,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "ca17bb1d168ddf9f",
@@ -36,16 +62,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c55013cba5bd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1885606942642167248,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "d6dc6c2df80aff94",
+  "ts": "2026-12-24T05:31:33+08:00",
+  "title": "SpaceX Throttled Starlink in Ukraine Over Unauthorized Drone Use",
+  "title_zh": "SpaceX限制乌克兰Starlink服务因无人机使用未经授权",
+  "body": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+  "summary": "SpaceX限制乌克兰使用其卫星互联网服务，因发现用于部署军事无人机。",
+  "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "4833846da250",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 2010641805169275330,
+  "reason": "tier=80 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "d67b88a51496ff13",
@@ -502953,56 +503005,6 @@
   "pushed": false,
   "sh": 2361373877269152870,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "85eed21a34bc7ec8",
-  "ts": "2026-12-17T04:18:45+08:00",
-  "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks",
-  "title_zh": "美国原油库存意外减少，中东油轮袭击事件，油价上涨3%",
-  "body": "",
-  "summary": "美国原油库存减少，中东油轮遭袭，油价上涨3%",
-  "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-on-us-inventory-draw-5088737",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "原油价格波动可能影响能源相关ETF及期货价格",
-  "cluster_id": "c6c4295fe9cd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12352109181463300528,
-  "reason": "tier=55 ent=0[] pred=4 conv=0 combo=20 rel=10 sev=0 pct=4 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "29a5e508531fe0d4",
-  "ts": "2026-12-17T04:18:23+08:00",
-  "title": "贝森特称美联储政策目光滞后，相关预期打压股市",
-  "title_zh": "贝森特称美联储政策目光滞后，相关预期打压股市",
-  "body": "美国财政部长斯科特·贝森特表示，美联储在设定利率时没有采用前瞻性思路，市场担心加息幅度过大，是近期股市抛售的诱因之一。贝森特周三在迈阿密的一场活动上称：“我希望美联储不要过度紧缩。我们已经看到汽车、房地产这类对利率敏感的板块，开始显现一些放缓迹象，市场也已经对此做出反应。”他认为股市下挫有两方面原因：一是民主党在中期选举获胜，投资者在预判未来可能出现增税、监管加码、扩容最高法院等不利局面，“市场在用脚投票，反对这类政策”；二是美联储政策层面的担忧。贝森特提出，货币政策决策者应当考量当下经济现状，而不是一直依赖简单粗暴的政策工具。美联储本月早些时候将基准利率上调25个基点，官员们同时预计2027年还会进一步加息。贝森特表示：“美联储现在或许过多盯着后视镜。”他批评美联储在拜登政府时期高通胀阶段失职、辜负美国民众，如今又只顾盯着过往数据，容易再次失误。",
-  "summary": "美国财政部长贝森特批评美联储政策，称其未采用前瞻性思路，市场担忧加息幅度过大。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekntx1661819.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "市场担忧美联储政策，可能影响风险偏好和利率敏感板块表现。",
-  "cluster_id": "3a7d17a53b95",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9223673446056014493,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
