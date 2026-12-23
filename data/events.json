@@ -37,17 +37,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "81ad0250a85d",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13986435229955668833,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "e467b236f363db5c",
+  "ts": "2026-12-23T13:52:00+08:00",
+  "title": "11月新能源销量TOP10：A0级小车引领纯电市场、小米澎程“重置”增程格局",
+  "title_zh": "11月新能源销量TOP10：A0级小车引领纯电市场、小米澎程“重置”增程格局",
+  "body": "【11月新能源销量TOP10：A0级小车引领纯电市场、小米澎程“重置”增程格局】全联汽车经销商商会最新数据显示，2026年11月国内新能源乘用车销量119.5万辆，环比增长13%，相比去年同期下滑2%；狭义乘用车当月市场渗透率为71.2%。1-11月累计销售975.9万辆、与去年同期累计相比下滑11.7%。",
+  "summary": "2026年11月中国新能源乘用车销量119.5万辆，环比增13%，同比降2%，1-11月累计销量975.9万辆，同比降11.7%",
+  "url": "https://finance.eastmoney.com/a/202612233962227168.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "新能源汽车销量增长或影响相关产业链公司业绩",
+  "cluster_id": "49f942c0345d",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7666514498965646357,
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "07565bbf7209a081",
@@ -502788,29 +502814,5 @@
   "sh": 4697190867344609691,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "eef702aea82a7b33",
-  "ts": "2026-12-16T15:15:48+08:00",
-  "title": "中国华电捐款2000万元支援甘肃会宁抗震救灾",
-  "title_zh": "",
-  "body": "12月15日，中国华电集团有限公司向甘肃省会宁县灾区捐款2000万元，全力支援抗震救灾和灾后重建工作。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1895286.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "de12949dcd01",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 194108346636706907,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
