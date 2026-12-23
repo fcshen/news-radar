@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d676b306a113",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2552034269389245023,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "e2e83a8642c8f237",
@@ -70,6 +72,31 @@
   "pushed": false,
   "sh": 672956747890578993,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e92606cdb4aab9fc",
+  "ts": "2026-12-24T02:07:45+08:00",
+  "title": "Tesla delivers first Cybercab to private customer amid US scrutiny",
+  "title_zh": "特斯拉向私人客户交付首辆Cybercab，美国监管审查中",
+  "body": "",
+  "summary": "特斯拉向私人客户交付首辆Cybercab，美国监管审查中。",
+  "url": "https://www.channelnewsasia.com/business/tesla-delivers-first-cybercab-private-customer-amid-us-scrutiny-6734741",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "特斯拉交付新车型可能影响电动车板块表现。",
+  "cluster_id": "f2c0e4300b69",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 663724731258644480,
+  "reason": "tier=55 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -232,17 +259,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e9f588f23b98",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6616978486424841039,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "db1a1ec2c26eb999",
@@ -502953,29 +502981,5 @@
   "sh": 12982690318318995559,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "04d58dd92f5b6603",
-  "ts": "2026-12-17T01:39:28+08:00",
-  "title": "谷歌将在Workspace套餐中纳入Gemini for Business",
-  "title_zh": "",
-  "body": "谷歌将在Workspace套餐中纳入Gemini for Business。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekhna6744514.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f46ea949139f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4627233731581357590,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
