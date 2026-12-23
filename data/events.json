@@ -1,5 +1,54 @@
 [
  {
+  "id": "e41b91f6105fff48",
+  "ts": "2026-12-24T02:35:30+08:00",
+  "title": "记者近日调研了解到，今年以来，共有200多家险资机构累计调研超过1.55万次，主要关注科技、银行、消费等行业",
+  "title_zh": "记者近日调研了解到，今年以来，共有200多家险资机构累计调研超过1.55万次，主要关注科技、银行、消费等行业",
+  "body": "机构预计2027年险企“开门红”保费收入有望双位数增长，分红险销售有利于险资机构春季配置权益资产。（上证报）",
+  "summary": "险资机构调研超1.55万次，关注科技、银行、消费等行业",
+  "url": "https://wallstreetcn.com/livenews/3219955",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "险资机构调研可能预示行业关注度提升",
+  "cluster_id": "4dfed027ddf3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12990639915452736370,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "96a15263858cdd45",
+  "ts": "2026-12-24T02:35:24+08:00",
+  "title": "塞尔维亚议会议长授权德扬·索斯基奇组建政府",
+  "title_zh": "",
+  "body": "塞尔维亚议会议长授权德扬·索斯基奇组建政府。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1407859.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "91fc99b828f1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13849731254459900539,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "9ca17684a2293064",
   "ts": "2026-12-24T02:32:29+08:00",
   "title": "加拿大央行会议纪要：非能源类生产者商品价格仍然偏高，进口价格也维持高位",
@@ -234,16 +283,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 66.2,
+  "score": 68.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "41a6de8566fc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5169964318775680310,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "87a96a4330c4d91c",
@@ -354,17 +404,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 58.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "395727dd2acc",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2740075596505210913,
-  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "c2b86bb4f0c08acf",
@@ -502915,56 +502966,6 @@
   "pushed": false,
   "sh": 17114214215204436191,
   "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "13166c075dce5d4a",
-  "ts": "2026-12-17T01:58:54+08:00",
-  "title": "Suzuki nears Ford in global sales, straining India supply chain",
-  "title_zh": "铃木销量逼近福特，印度供应链受压",
-  "body": "",
-  "summary": "铃木全球销量接近福特，印度供应链面临压力。",
-  "url": "https://asia.nikkei.com/business/automobiles/suzuki-nears-ford-in-global-sales-straining-india-supply-chain",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "汽车行业供应链紧张可能影响相关零部件供应商。",
-  "cluster_id": "594ef70b93f8",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 10443992301660930597,
-  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cd928000eb29b75c",
-  "ts": "2026-12-17T01:58:54+08:00",
-  "title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, South Korea",
-  "title_zh": "欧盟国家将投票决定取消日本、韩国的“欧洲制造”提案",
-  "body": "",
-  "summary": "欧盟国家计划投票决定是否取消对日本和韩国的“欧洲制造”标签要求。",
-  "url": "https://www.channelnewsasia.com/business/eu-countries-vote-made-in-europe-proposal-dropping-japan-south-korea-6721181",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "137f47d62889",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 5888158721949771813,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
