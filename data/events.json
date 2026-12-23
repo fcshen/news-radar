@@ -37,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ebbce1b93e6b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16577035556271934260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "475ab25ee13ea2fe",
@@ -120,6 +121,56 @@
   "pushed": false,
   "sh": 7816527177165101662,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "26b0e14f4bb87d4a",
+  "ts": "2026-12-23T12:08:19+08:00",
+  "title": "马斯克称Neuralink研发的视觉脑机接口已准备好进行首例人体植入",
+  "title_zh": "马斯克称Neuralink研发的视觉脑机接口已准备好进行首例人体植入",
+  "body": "【马斯克称Neuralink研发的视觉脑机接口已准备好进行首例人体植入】马斯克当地时间12月22日在社交平台上透露，旗下脑机接口公司Neuralink研发的视觉脑机接口设备Blindsight已准备好进行首例人体植入，目前正等待美国食品药品监督管理局（FDA）批准。",
+  "summary": "Neuralink视觉脑机接口Blindsight准备人体植入，待FDA批准。",
+  "url": "https://finance.eastmoney.com/a/202612233962184757.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响医疗设备、生物科技板块表现。",
+  "cluster_id": "43c38c14cd40",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8786651536234948548,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "927b33a0cdcd1982",
+  "ts": "2026-12-23T12:07:23+08:00",
+  "title": "Governments take services offline as AI hackers threaten Christmas",
+  "title_zh": "各国政府限制在线服务以应对假日黑客威胁",
+  "body": "Authorities in Australia, Switzerland and Japan are restricting access to online services amid concerns that hackers could exploit reduced staffing over the holidays.",
+  "summary": "澳大利亚、瑞士和日本政府限制假日期间在线服务，担忧黑客利用人员减少。",
+  "url": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "503c73721bde",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 7503396037283604562,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1625,16 +1676,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "191008b0b1ec",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 15947777095712180697,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502711,56 +502763,5 @@
   "pushed": false,
   "sh": 18260134698838149953,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "826455023374dee4",
-  "ts": "2026-12-16T14:31:42+08:00",
-  "title": "日韩股市收盘涨跌互现",
-  "title_zh": "",
-  "body": "日经225指数收跌0.28%，报58033.11点。韩国综指收涨0.59%，报5039.69点。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261216/c682939467.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c51556f095bb",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5515368568390689636,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "9284be5831a8cfbe",
-  "ts": "2026-12-16T14:31:30+08:00",
-  "title": "问界：家庭智慧旗舰SUV问界M8上市20个月累计交付突破200000台",
-  "title_zh": "",
-  "body": "问界：家庭智慧旗舰SUV问界M8上市20个月累计交付突破200000台。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyu1248156.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c107552449ff",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 586083120312472916,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
