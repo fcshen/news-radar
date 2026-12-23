@@ -1,5 +1,30 @@
 [
  {
+  "id": "e48ff6c0b595c3ef",
+  "ts": "2026-12-23T09:41:13+08:00",
+  "title": "港股重型机械股走强 第一拖拉机股份涨超5%",
+  "title_zh": "港股重型机械股走强 第一拖拉机股份涨超5% / Hong Kong heavy machinery stocks strengthen, First Tractor Co., Ltd. rises over 5%",
+  "body": "第一拖拉机股份(00038.HK)涨5.11%，中国重汽(03808.HK)涨2.88%，三一国际(00631.HK)涨1.92%，中联重科(01157.HK)涨1.28%。",
+  "summary": "第一拖拉机股份等重型机械股港股上涨。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfasia1558961.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "重型机械行业相关ETF可能受益",
+  "cluster_id": "6463852cc5dc",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4962448536687988289,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "12f4f575a6e92037",
   "ts": "2026-12-23T09:40:59+08:00",
   "title": "节卡机器人对优傲在华主体提起专利侵权诉讼",
@@ -184,16 +209,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "光子技术相关产业链或受关注",
   "cluster_id": "d7e19b635f85",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14485124968289217220,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -969,17 +995,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "消费市场增长可能影响相关消费类股票和消费相关ETF表现。",
   "cluster_id": "30da5dc70061",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4961296152341783841,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502714,33 +502741,5 @@
   "pushed": false,
   "sh": 1219720371893950699,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "4b6b59c4b77c5add",
-  "ts": "2026-12-16T12:02:31+08:00",
-  "title": "高盛预计美联储将在2027年1月加息25个基点，此前预测为3月加息",
-  "title_zh": "",
-  "body": "高盛预计美联储将在2027年1月加息25个基点，此前预测为3月加息。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehysw1270184.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "67fa4cdd8ba4",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12099916694059157170,
-  "reason": "tier=55 ent=2['高盛', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=8 burst=5"
  }
 ]
