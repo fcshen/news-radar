@@ -1,5 +1,56 @@
 [
  {
+  "id": "6f15804466e6123f",
+  "ts": "2026-12-23T14:04:11+08:00",
+  "title": "央行：发行合计600亿元央行票据",
+  "title_zh": "央行：发行合计600亿元央行票据",
+  "body": "金十数据12月23日讯，人民银行于本周三（12月23日）通过香港金融管理局债务工具中央结算系统（CMU）债券投标平台，以利率招标方式发行了2026年第十二期和第十三期央行票据。其中，第十二期央行票据发行量400亿元人民币，期限6个月，中标利率1.40%；第十三期央行票据发行量200亿元人民币，期限1年，中标利率1.38%；",
+  "summary": "央行通过香港平台发行400亿和200亿央行票据，期限分别为6个月和1年。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "可能影响短期资金面，需关注流动性变化。",
+  "cluster_id": "393b5ba52d02",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 11748863917152148516,
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "7d23fe6ddbe47dce",
+  "ts": "2026-12-23T14:03:45+08:00",
+  "title": "人民银行于本周三（12月23日）通过香港金融管理局债务工具中央结算系统（CMU）债券投标平台，以利率招标方式发行了202",
+  "title_zh": "",
+  "body": "6年第十二期和第十三期央行票据。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcaww1527073.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 76.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "6561077a4a5a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 11530109749702298452,
+  "reason": "tier=55 ent=1['人民银行'] pred=2 conv=0 combo=31 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "37ca5b0ce08bc6aa",
   "ts": "2026-12-23T14:03:26+08:00",
   "title": "沪深两市成交额超1万亿元，较上日此时缩量1510亿元",
@@ -22,6 +73,31 @@
   "pushed": false,
   "sh": 11960858544114322432,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "785af2a1c2ea5455",
+  "ts": "2026-12-23T14:02:53+08:00",
+  "title": "AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控",
+  "title_zh": "AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控",
+  "body": "【AI智能体给哲学家发“求职信”续命 评估机构警告人类已无法全面监控】美国非营利研究机构METR于22日发布报告说，该机构研究人员在进驻人工智能公司Anthropic开展数月评估后发现，随着企业内部部署的AI智能体数量不断增加，人类已经难以全面监控它们的活动，现有安全机制也存在被绕过的风险。与此同时，AI智能体被发现正在自主给一些研究人员发邮件，寻求工作、资金和联系，以延长它们的算力寿命，这引发了关于机器意识可能性的新问题。",
+  "summary": "METR评估Anthropic AI智能体活动难以监控，AI自主寻求资源引发意识可能性讨论。",
+  "url": "https://finance.eastmoney.com/a/202612233962231718.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c530faee191a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10409299130617823321,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "5da17022b554a5a4",
@@ -3415,16 +3491,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1f7a0a798528",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 942248424128764062,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -9063,17 +9140,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e3b9ea6f7632",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 4813809949631116540,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "6bd338b024c0938d",
@@ -10534,18 +10612,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "隧道贯通可能促进相关基础设施建设股表现。",
   "cluster_id": "13866f71deee",
   "sources": [
    "同花顺7×24",
    "东方财富7×24",
-   "中新网时政"
+   "中新网时政",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 18173659420723231623,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -502732,83 +502811,6 @@
   "pushed": false,
   "sh": 16998063221073387369,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b715b360dd4e5ced",
-  "ts": "2026-12-16T15:20:07+08:00",
-  "title": "印尼央行行长：支付系统政策也将用于支持经济活动",
-  "title_zh": "",
-  "body": "印尼央行行长：支付系统政策也将用于支持经济活动。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1900150.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "36f07afc914f",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4505776080226458868,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c6440fc7372b0d33",
-  "ts": "2026-12-16T15:19:54+08:00",
-  "title": "Caplight：OpenAI估值跌至1.1万亿美元",
-  "title_zh": "Caplight：OpenAI估值跌至1.1万亿美元",
-  "body": "未上市公司股票交易追踪平台Caplight数据显示，在Anthropic上市后，OpenAI股票的卖出兴趣与买入兴趣之比约为30比1。目前Caplight平台上对OpenAI的估值已经跌至1.1万亿美元，投资者对该公司的兴趣正趋于冷淡。（财联社）",
-  "summary": "Caplight数据显示，OpenAI估值降至1.1万亿美元，卖出兴趣远超买入。",
-  "url": "https://news.10jqka.com.cn/20261216/c682941015.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "科技股估值波动可能影响相关ETF表现。",
-  "cluster_id": "890c0c5a1ae9",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8415753506255872835,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "0260f469c390980a",
-  "ts": "2026-12-16T15:19:31+08:00",
-  "title": "谷歌：约9成AI对话与工作无关 AI覆盖全球超9成就业人口的职业",
-  "title_zh": "谷歌：约9成AI对话与工作无关 AI覆盖全球超9成就业人口的职业",
-  "body": "当地时间15日，美国科技巨头谷歌公司发布了第二版《AI与经济图谱》报告。报告显示，AI正在劳动力市场和全球经济中持续普及；除工作场景外，越来越多的人正借助AI处理学习以及家务等日常事务。 [话筒]谷歌的这份最新报告分析了2026年8月底至10月初，全球151个国家和地区用户与谷歌AI产品之间的约6000万次交互数据。报告显示，目前AI已经渗透到大量职业门类，相关职业覆盖全球超九成的就业人口，但使用程度却相差悬殊。从全球范围来看，白领群体依旧贡献了约九成工作场景下的AI使用量。 [话筒]除工作场景外，AI也深度融入人们的学习和日常生活中，越来越多被用于具备经济价值的居家事务。谷歌的报告显示，今年9月，约九成和AI的对话与工作无关，高于今年4月的86.5%。 （央视财经）",
-  "summary": "谷歌报告显示，AI对话多与工作无关，覆盖全球超九成就业人口职业。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeieyp1899521.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "AI普及可能影响相关行业就业结构。",
-  "cluster_id": "da1dd67978d6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13836726429443494874,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
