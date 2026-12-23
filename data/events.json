@@ -1,5 +1,103 @@
 [
  {
+  "id": "fec3d32a4345b2d4",
+  "ts": "2026-12-24T05:38:09+08:00",
+  "title": "美国总统特朗普：将降低肥料成本，在美国生产肥料",
+  "title_zh": "",
+  "body": "美国总统特朗普：将降低肥料成本，在美国生产肥料。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3220020",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b2571b0f1966",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 2196756845362488623,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b503afb129ffbcef",
+  "ts": "2026-12-24T05:37:39+08:00",
+  "title": "美国拟建立针对外国制造电网设备的审查机制",
+  "title_zh": "美国拟建立针对外国制造电网设备的审查机制",
+  "body": "根据美国能源部通过电子邮件发布的声明，该部门提议制定一项规则，旨在“保护美国电力基础设施免受外国威胁及供应链薄弱环节带来的风险”。美国能源部表示，拟议规则旨在建立一套机制，以识别和审查涉及由对美国国家安全构成风险的外国实体生产的大容量电力系统（bulk-power system）电气设备的交易。",
+  "summary": "美国能源部提议制定规则，审查涉及外国实体生产的大容量电力系统电气设备交易。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfekrx6472025.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "供应链安全受关注，相关设备制造商或受影响。",
+  "cluster_id": "22a4bbce257f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8563912065937497576,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a4a88e8ac0ea99b5",
+  "ts": "2026-12-24T05:37:34+08:00",
+  "title": "美国总统特朗普：我正在做过去40年里没有哪位总统做过的事——促成第二项农业法案最终获得通过",
+  "title_zh": "美国总统特朗普：我正在做过去40年里没有哪位总统做过的事——促成第二项农业法案最终获得通过",
+  "body": "美国总统特朗普：我正在做过去40年里没有哪位总统做过的事——促成第二项农业法案最终获得通过。",
+  "summary": "特朗普促成第二项农业法案通过。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响美国农业政策，间接影响相关农产品期货价格。",
+  "cluster_id": "c37c7c1dcbc3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12863639004561400303,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0b64d2076c33f920",
+  "ts": "2026-12-24T05:37:07+08:00",
+  "title": "特朗普：将出台多项措施降低化肥成本",
+  "title_zh": "",
+  "body": "特朗普：将出台多项措施降低化肥成本。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeksh1358265.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0d1b0ba4dae5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5621038484101693030,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "05b8d4f57774e31e",
   "ts": "2026-12-24T05:35:25+08:00",
   "title": "美国总统特朗普：关税正在让我们变得富有",
@@ -61,17 +159,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "94f26d8562e7",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15634241218231074888,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "ca17bb1d168ddf9f",
@@ -685,16 +784,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e90d1be5424d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1638954465208272429,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "adf541336efb5508",
@@ -502907,104 +503007,5 @@
   "sh": 6738581678783197969,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
- },
- {
-  "id": "c4037fe7642340d3",
-  "ts": "2026-12-17T04:22:29+08:00",
-  "title": "NYC Transit Gets Pushback on Planned 4% Fare, Toll Boost in 2027",
-  "title_zh": "纽约大都会交通局批准2027年预算，提议4%票价和通行费上涨",
-  "body": "New York’s Metropolitan Transportation Authority approved a nearly $23 billion budget for 2027 on Wednesday that proposes a 4% fare and toll hike, although some officials are pushing back against the timing of the increase.",
-  "summary": "纽约大都会交通局批准2027年预算，提议票价和通行费上涨4%，部分官员反对提价时间。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/nyc-transit-gets-pushback-on-planned-4-fare-toll-boost-in-2027",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8208176bef70",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 680034958224083548,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "17697bc36edce53f",
-  "ts": "2026-12-17T04:21:11+08:00",
-  "title": "美国空军表示，诺斯罗普·格鲁曼公司的“哨兵”洲际弹道导弹项目成本可能升至1850亿美元",
-  "title_zh": "",
-  "body": "美国空军表示，诺斯罗普·格鲁曼公司的“哨兵”洲际弹道导弹项目成本可能升至1850亿美元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknue1064990.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.7,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "09f856ab43c6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 301881587602076533,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "5aa8b038b0664fe0",
-  "ts": "2026-12-17T04:20:56+08:00",
-  "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
-  "title_zh": "Drift Foundation称尽管Velocity关闭，恢复努力将继续",
-  "body": "Millions of dollars in stolen crypto remain frozen or blocked, while redemptions from the recovery pool have more than quadrupled since Monday.",
-  "summary": "Drift Foundation表示，尽管Velocity关闭，被盗加密货币仍被冻结或阻止，恢复池赎回自周一以来增加四倍以上。",
-  "url": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.7,
-  "level": "L0",
-  "impact": "加密货币市场波动可能影响相关ETF表现。",
-  "cluster_id": "0948a47754f8",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 579416347013116689,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=5 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "94a340ed21a22dba",
-  "ts": "2026-12-17T04:19:47+08:00",
-  "title": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案",
-  "title_zh": "",
-  "body": "阿根廷众议院以139票赞成、113票反对通过米莱的选举改革法案。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6680865.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 15.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "54d596d98695",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17440084276693626318,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
