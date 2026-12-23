@@ -36,17 +36,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 87.2,
+  "score": 89.2,
   "level": "L2",
   "impact": "可能影响加密货币相关ETF及期货产品监管政策。",
   "cluster_id": "1c0f9980d882",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9103306875228209851,
-  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=35 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=35 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "9b162e99b027f7a7",
@@ -85,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "d6ff845e515f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15484410056025654849,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "ef020e4c985e394c",
