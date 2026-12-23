@@ -1,5 +1,80 @@
 [
  {
+  "id": "67165b5f6eca2b29",
+  "ts": "2026-12-24T07:36:54+08:00",
+  "title": "多地股市休市或提前收市 金银油汇交易提前结束",
+  "title_zh": "多地股市休市或提前收市 金银油汇交易提前结束",
+  "body": "金十数据12月24日讯，圣诞节前夕（12月24日），多地股市迎来休市或提前收市，具体而言，德国、意大利股市休市一日，澳大利亚股市提前于北京时间11:10收市，港股提前于12:08-12:10收市，英国股市提前于20:30收市，西班牙股市提前于21:00收市，法国股市提前于21:05收市，美国和加拿大股市提前于次日02:00收市。芝商所（CME）旗下美股、美债期货交易提前于次日02:15结束，贵金属、美油、外汇期货交易提前于次日02:45结束；洲际交易所（ICE）旗下布油交易提前于次日03:00结束。敬请各位投资者留意，提前做好风险管控。",
+  "summary": "多地股市提前休市，金银油汇期货交易提前结束。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响交易时间，需关注相关市场动态。",
+  "cluster_id": "f1391080bc61",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3785593559543152899,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8837d96da91180a2",
+  "ts": "2026-12-24T07:36:54+08:00",
+  "title": "马斯克送股效应？特朗普账户App登顶苹果App Store",
+  "title_zh": "马斯克送股效应？特朗普账户App登顶苹果App Store",
+  "body": "【马斯克送股效应？特朗普账户App登顶苹果App Store】北京时间12月24日，据《商业内幕》报道，截至当地时间周三上午，“特朗普账户”的官方应用，在苹果美国App Store免费应用下载排行榜中位居第一，在Google Play商店排名第二。特朗普账户是一项面向美国儿童的投资储蓄计划。",
+  "summary": "特朗普账户App在苹果App Store免费应用下载排行第一，Google Play排名第二。",
+  "url": "https://finance.eastmoney.com/a/202612243962745576.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4caf3b99feac",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14997112811478543496,
+  "reason": "tier=55 ent=2['苹果', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "a513674a361579cd",
+  "ts": "2026-12-24T07:36:19+08:00",
+  "title": "特朗普：美联储是我们最大的问题",
+  "title_zh": "",
+  "body": "特朗普：美联储是我们最大的问题。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeqyn7494669.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 60.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "0a46780e82e1",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13351786401777192538,
+  "reason": "tier=55 ent=2['美联储', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
   "id": "3ff2c3db6bbce1a8",
   "ts": "2026-12-24T07:35:01+08:00",
   "title": "美国中央司令部：预计乌克兰和俄罗斯将在停火期间完全履行承诺",
@@ -12,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.3,
+  "score": 58.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "4bd64127783e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10950994891961573898,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=0 burst=4"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=2 burst=4"
  },
  {
   "id": "7706a6e09f8d769f",
@@ -84,17 +160,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "6d20f6031170",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5120529504925381094,
-  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=3['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=4 burst=4",
+  "tries": 1
  },
  {
   "id": "a1dfd6b88051c65c",
@@ -133,16 +211,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "货币ETF规模增长可能影响短期利率债ETF表现。",
   "cluster_id": "f8f138b14941",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10629523149752918282,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "3a8f836e9b4874b3",
+  "ts": "2026-12-24T07:33:31+08:00",
+  "title": "AI热潮下的华尔街：交易员有望涨薪，初级岗位却面临被替代风险",
+  "title_zh": "AI热潮下的华尔街：交易员有望涨薪，初级岗位却面临被替代风险",
+  "body": "【AI热潮下的华尔街：交易员有望涨薪，初级岗位却面临被替代风险】据彭博社当地时间12月23日报道，AI热潮正在给华尔街带来两种截然不同的影响。一方面，AI基础设施建设带来的融资需求推动部分交易员薪酬上涨；另一方面，AI技术本身却可能让部分初级员工失去工作。",
+  "summary": "AI热潮推动华尔街交易员薪酬上涨，初级岗位面临被替代风险。",
+  "url": "https://finance.eastmoney.com/a/202612243962721820.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 19.8,
+  "level": "L0",
+  "impact": "AI技术可能影响金融行业就业结构。",
+  "cluster_id": "7520b098cd6e",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 469782459990682838,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -184,16 +288,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "ETF持股变动或影响市场透明度，需关注差异化披露政策对市场的影响。",
   "cluster_id": "2dc207089328",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4928166756768734945,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "8633dc60ab38d651",
+  "ts": "2026-12-24T07:32:12+08:00",
+  "title": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
+  "title_zh": "A股限售股解禁一览：61.75亿元市值限售股今日解禁",
+  "body": "【A股限售股解禁一览：61.75亿元市值限售股今日解禁】数据显示，周四（12月24日），共有9家公司限售股解禁，合计解禁量为13.18亿股，按最新收盘价计算，合计解禁市值为61.75亿元。从解禁市值来看，博源化工、新研股份、健信超导解禁市值居前，解禁市值分别为22.14亿元、21.31亿元、13.79亿元。",
+  "summary": "9家公司限售股解禁，合计13.18亿股，解禁市值61.75亿元。",
+  "url": "https://finance.eastmoney.com/a/202612243962728751.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "部分股票价格可能受解禁股影响。",
+  "cluster_id": "1ea46847bde7",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6660778219023186406,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -409,17 +539,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "可能影响小米集团及中创新航股价，需关注相关公司动态。",
   "cluster_id": "6f95ff8ef91c",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2495352388321556525,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -6498,10 +6629,11 @@
   "sources": [
    "Al Jazeera"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 860176261163764304,
   "reason": "tier=55 ent=2['russia', 'ukraine'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "56346338524b9b9f",
@@ -502932,132 +503064,6 @@
   "pushed": false,
   "sh": 16580826888863584361,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c64230cb1cd0a2ae",
-  "ts": "2026-12-17T06:29:56+08:00",
-  "title": "Hecla Mining to change audit firm and amends bylaws after board decisions",
-  "title_zh": "Hecla Mining 更换审计公司及修订章程",
-  "body": "",
-  "summary": "Hecla Mining决定更换审计公司并修订公司章程。",
-  "url": "https://www.investing.com/news/sec-filings/hecla-mining-to-change-audit-firm-and-amends-bylaws-after-board-decisions-93CH-5091187",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "68ddc3fadafd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 16222846568564184837,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a4d9b983eb082fa1",
-  "ts": "2026-12-17T06:28:56+08:00",
-  "title": "在短短一周多的时间里，黑客获取了超过1400万人的数据，并导致澳大利亚最大零售商的市值蒸发了40亿美元",
-  "title_zh": "短短一周多，黑客获取1400万人数据，澳最大零售商市值蒸发40亿美元",
-  "body": "由于资本充裕且相对缺乏数字安全防护，澳大利亚成为了网络攻击者的诱人目标。本月澳大利亚的网络攻击数量，相较于11月全月的记录，已激增129%。 澳大利亚在网络攻击面前的脆弱性归咎于其财富积累、对安全防护的投资不足，以及对黑客的惩罚后果较轻。今年澳大利亚在信息安全方面的支出预计将增长9.2%，低于13.1%的全球平均水平。 研究指出，由于澳大利亚资本充裕但数字防护相对薄弱，已成为网络攻击者的“诱人目标”。AI技术的飞速进步大幅降低了攻击门槛并提升了效率，使得本月澳大利亚的网络攻击数量较11月激增129%，其月度环比增幅在全球范围内仅次于日本。（彭博）",
-  "summary": "黑客获取1400万人数据，澳最大零售商市值蒸发40亿美元",
-  "url": "https://wallstreetcn.com/livenews/3216485",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响澳大利亚股市及零售业相关ETF和期货",
-  "cluster_id": "945c64aa9f87",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 10682701009696957109,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4e39c4cd0c99514b",
-  "ts": "2026-12-17T06:27:17+08:00",
-  "title": "UN Security Council deadlocked over choice of next secretary-general",
-  "title_zh": "联合国安理会就下任秘书长人选僵局",
-  "body": "World body scrambles to prepare for caretaker leader amid divisions over who should succeed António Guterres",
-  "summary": "联合国安理会就下任秘书长人选出现分歧，世界组织紧急准备临时领导人。",
-  "url": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "054a06d9322f",
-  "sources": [
-   "Financial Times",
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 13514413248086084,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3c6b1b82ee6be36c",
-  "ts": "2026-12-17T06:26:38+08:00",
-  "title": "美韩将公布战时指挥权移交目标年份",
-  "title_zh": "美韩将公布战时指挥权移交目标年份",
-  "body": "美韩联合声明称，美国与韩国预计将在 2027 年初于美国举办的第 58 届安保协商会议上，公布战时作战指挥权移交的目标年份。美国战争部长皮特·赫格塞斯与韩国国防部长姜信哲于 12 月 15 日在五角大楼会面，就朝鲜半岛安全局势与地区形势交换意见。双方重申共同承诺，确保同盟能够应对当前各类威胁，并计划继续推进同盟现代化相关讨论。",
-  "summary": "美韩计划于2027年初公布战时指挥权移交目标年份。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkektaa1010755.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "地区安全局势变化可能影响相关军工股表现。",
-  "cluster_id": "98d4dfdef853",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15720301927889973435,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "29065c7c07b4b519",
-  "ts": "2026-12-17T06:25:39+08:00",
-  "title": "澳大利亚零售巨头伍尔沃斯集团（Woolworths Group）首席执行官Amanda Bardwell表示，在遭受毁灭",
-  "title_zh": "澳大利亚零售巨头伍尔沃斯集团CEO：遭网络攻击，恢复需数周",
-  "body": "性网络攻击后，恢复在线服务至少需要数周时间，并警告未来几天门店将持续面临商品短缺。此次网络攻击严重扰乱了公司的供应链和配送系统，导致全国范围内肉类和生鲜农产品缺货。Bardwell坦承，全面恢复运营需要数月时间。由于在线购物服务将关闭至2027年，公司预计在关键的圣诞销售旺季将面临重大财务打击，首周销售损失已达1.8亿澳元（约合1.15亿美元），而主要竞争对手Coles Group将成为最大受益者。",
-  "summary": "伍尔沃斯CEO Bardwell称，网络攻击导致供应链中断，恢复需数周，圣诞销售季首周损失1.8亿澳元。",
-  "url": "https://wallstreetcn.com/livenews/3216484",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "供应链中断可能影响相关A股、ETF、期货产品价格。",
-  "cluster_id": "f3554babed25",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17966831812522987704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
