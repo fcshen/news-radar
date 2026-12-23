@@ -136,18 +136,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e0008352f1c5",
   "sources": [
    "金十数据",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10694048858086592909,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary"
  },
  {
@@ -922,16 +923,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0a7e96a8d2d7",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11099589985562614864,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "0f1691fe2b797121",
@@ -5756,17 +5758,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 18.9,
+  "score": 20.6,
   "level": "L0",
   "impact": "巴西能源项目合作可能影响相关能源股表现。",
   "cluster_id": "435b1344a300",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 16482556537416849955,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=1",
   "engine": "primary"
  },
  {
