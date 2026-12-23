@@ -1,5 +1,54 @@
 [
  {
+  "id": "e4f82b39e35779f2",
+  "ts": "2026-12-24T01:57:17+08:00",
+  "title": "穆迪将新思科技评级上调至A3，展望稳定",
+  "title_zh": "",
+  "body": "穆迪将新思科技评级上调至A3，展望稳定。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1390351.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "da118bb22b71",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17019760932870216634,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "8a288c90fd5162f3",
+  "ts": "2026-12-24T01:53:57+08:00",
+  "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
+  "title_zh": "美国参议员警告Meta、谷歌、OpenAI、SpaceX勿报复举报者",
+  "body": "",
+  "summary": "美国参议员警告四大科技公司不要对举报者进行报复。",
+  "url": "https://www.channelnewsasia.com/business/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-6734716",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 85.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "11d68996dea1",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 3254554496621308260,
+  "reason": "tier=55 ent=3['OpenAI', 'openai'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "01ac2b9f48347fad",
   "ts": "2026-12-24T01:51:19+08:00",
   "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
@@ -12,16 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8bc587d8b28d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14025548864370484097,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -47,6 +98,31 @@
   "pushed": false,
   "sh": 16750699068037271163,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "9e2da66b8b867c5c",
+  "ts": "2026-12-24T01:48:13+08:00",
+  "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+  "title_zh": "比特币四年周期2027年面临考验：加息、量子计算担忧影响机构需求",
+  "body": "Bitcoin’s four-year cycle faces a test in 2027 as investors weigh a possible rebound, bets on Fed rate hikes and concerns about quantum computing.",
+  "summary": "比特币四年周期在2027年面临考验，投资者权衡可能的反弹、美联储加息预期和量子计算担忧。",
+  "url": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 75.0,
+  "level": "L2",
+  "impact": "可能影响加密货币市场情绪，间接影响相关ETF表现。",
+  "cluster_id": "2e7c117dda31",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10217919237248523841,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "424ebf66ec4bd581",
@@ -3925,16 +4001,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 48.7,
-  "level": "L0",
+  "score": 50.4,
+  "level": "L1",
   "impact": "",
   "cluster_id": "6ac1050f23f9",
   "sources": [
-   "CNA Business"
+   "CNA Business",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 9777100495365597314,
-  "reason": "tier=55 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502909,81 +502986,6 @@
   "pushed": false,
   "sh": 3620060568279453266,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "20333e0e3b664e36",
-  "ts": "2026-12-17T01:23:10+08:00",
-  "title": "Nvidia executive takes on duties of employee Huang had affair with",
-  "title_zh": "英伟达高管接替黄仁勋出轨员工职务",
-  "body": "Chip group temporarily shifts responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave",
-  "summary": "英伟达芯片集团临时转移与CEO有染员工Kimberly Powell的职责。",
-  "url": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 51.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4bab67628204",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 18394342771587579930,
-  "reason": "tier=80 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5e9da22f2357c95b",
-  "ts": "2026-12-17T01:23:00+08:00",
-  "title": "America's Oil Patch Is No Longer Chasing Higher Prices",
-  "title_zh": "美国油气田不再追逐更高油价",
-  "body": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustained crude prices above their budgeting assumptions would not prompt them to alter their existing plans, highlighting the industry's reluctance to chase short-term commodity price gains. That restraint comes despite expectations of higher capital spending…",
-  "summary": "达拉斯联储调查显示，美国油气生产商不再因油价上涨而加速扩张，约四分之三的油气高管表示，即使油价持续高于预算假设，也不会改变现有计划。",
-  "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "美国油气投资谨慎，可能影响相关ETF和期货价格。",
-  "cluster_id": "5ba3dd035138",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 16692382451836292098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e190f33397e46f4f",
-  "ts": "2026-12-17T01:22:19+08:00",
-  "title": "SpaceX(SPCX.O)：超级重型助推器24号已在佛罗里达州Gigabay厂房内竖立，正在进行测试前准备工作",
-  "title_zh": "SpaceX(SPCX.O)：超级重型助推器24号已在佛罗里达州Gigabay厂房内竖立，正在进行测试前准备工作",
-  "body": "下一步，该助推器将被垂直运输至星舰39A发射台，开展一系列测试，包括在新建成发射台上进行首次推进剂加注操作。",
-  "summary": "SpaceX超级重型助推器24号竖立于佛罗里达州厂房，准备测试。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b283e7d2c54c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15210466907943971801,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
