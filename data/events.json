@@ -258,16 +258,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "627e17e34b59",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5515368568390689636,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "046751ebacbea7a8",
+  "ts": "2026-12-23T14:31:31+08:00",
+  "title": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
+  "title_zh": "厄尔尼诺致秘鲁渔业预计萎缩40.5% 创54年来最大跌幅",
+  "body": "中新网北京12月23日电 利马消息：秘鲁经济和财政部长埃尔默·库巴当地时间22日表示，受厄尔尼诺现象影响，秘鲁今年渔业预计萎缩40.5%，创1972年以来最大跌幅。",
+  "summary": "秘鲁受厄尔尼诺影响，渔业预计萎缩40.5%，为1972年以来最大跌幅。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753430.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 43.6,
+  "level": "L0",
+  "impact": "可能影响相关渔业相关股票及期货价格。",
+  "cluster_id": "e1b3b764fdc8",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 2883389800374692388,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "0058523796d60ae5",
@@ -536,7 +562,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "可能影响虚拟货币相关行业及挖矿设备需求。",
   "cluster_id": "986c90db3161",
@@ -544,11 +570,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9706335074340192488,
-  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=1['发改委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -502796,30 +502823,5 @@
   "sh": 432229163244106683,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "b135261f6c3ea138",
-  "ts": "2026-12-16T15:42:39+08:00",
-  "title": "广期所品种仓单及变化如下：碳酸锂期货仓单10407手，环比上个交易日减少1489手",
-  "title_zh": "",
-  "body": "多晶硅期货仓单11280手，环比上个交易日持平；工业硅期货仓单3977手，环比上个交易日持平。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "958ad272c689",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12602013804393776696,
-  "reason": "tier=55 ent=1['广期所'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
