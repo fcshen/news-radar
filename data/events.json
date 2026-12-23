@@ -1,5 +1,30 @@
 [
  {
+  "id": "4a41e609c4075a2a",
+  "ts": "2026-12-24T06:44:04+08:00",
+  "title": "山西新绛化工厂爆炸5人失联",
+  "title_zh": "山西新绛化工厂爆炸5人失联",
+  "body": "昨晚22时10分左右，山西省新绛经济技术开发区德鑫化工有限公司发生爆炸，造成该工厂工人5人失联。目前现场救援、医疗救治仍在进行，事故原因正在进一步调查中。(央视新闻)",
+  "summary": "山西新绛化工厂发生爆炸，5人失联，救援救治中。",
+  "url": "https://news.10jqka.com.cn/20261224/c683209329.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "化工板块可能受关注",
+  "cluster_id": "e49cdf1cd054",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 3193811510138244378,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "7481a2aa509d772e",
   "ts": "2026-12-24T06:39:21+08:00",
   "title": "SK海力士：将设立外部投资基金",
@@ -36,17 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 89.2,
+  "score": 91.2,
   "level": "L2",
   "impact": "可能影响加密货币相关ETF及期货产品监管政策。",
   "cluster_id": "1c0f9980d882",
   "sources": [
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 9103306875228209851,
-  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=35 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=35 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -172,6 +198,31 @@
   "pushed": false,
   "sh": 899770756518517380,
   "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c0a71def92005f7a",
+  "ts": "2026-12-24T06:32:54+08:00",
+  "title": "Chile shuts down major copper mine amid environmental contamination crisis",
+  "title_zh": "智利关闭大型铜矿 环境污染危机中英",
+  "body": "Anglo American executives face legal scrutiny over the country s greatest environmental tragedy .",
+  "summary": "智利因环境污染危机关闭主要铜矿，安格鲁-阿姆斯特朗高管面临法律审查。",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "776c9b25acfc",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 15360107115756488229,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2865,18 +2916,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 71.0,
+  "score": 73.0,
   "level": "L2",
   "impact": "可能影响半导体相关股票及ETF表现。",
   "cluster_id": "7517381d53f4",
   "sources": [
    "CNBC Top",
    "SCMP",
-   "MarketWatch"
+   "MarketWatch",
+   "NYT Business"
   ],
   "pushed": true,
   "sh": 16877036111788198673,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -3194,17 +3246,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 36.0,
+  "score": 38.0,
   "level": "L0",
   "impact": "可能缓解市场紧张情绪，对风险资产影响正面。",
   "cluster_id": "6a1f5e9d9bb8",
   "sources": [
    "Financial Times",
-   "Investing.com"
+   "Investing.com",
+   "Nikkei Asia"
   ],
   "pushed": false,
   "sh": 176547629940346749,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502985,56 +503038,6 @@
   "pushed": false,
   "sh": 1285155522057646485,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "41aaca4b4a016cbf",
-  "ts": "2026-12-17T05:20:41+08:00",
-  "title": "KBR board approves Trinzic spin-off, set for January 4",
-  "title_zh": "KBR董事会批准Trinzic分拆，定于1月4日",
-  "body": "",
-  "summary": "KBR董事会批准将Trinzic分拆，计划于1月4日实施。",
-  "url": "https://www.investing.com/news/company-news/kbr-board-approves-trinzic-spinoff-set-for-january-4-93CH-5091007",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "28def6673570",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4707073053360266268,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f1adebcee9a0a96c",
-  "ts": "2026-12-17T05:19:53+08:00",
-  "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
-  "title_zh": "商品市场对24小时交易看法不一，加密平台占优势",
-  "body": "Industry participants warned of risks from round-the-clock oil futures trading, while crude oil contracts on Hyperliquid drew $4.15 billion in monthly volume.",
-  "summary": "参与者警告全天候原油期货交易风险，Hyperliquid原油合约月交易量达41.5亿美元。",
-  "url": "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "加密货币交易活跃可能影响相关ETF表现。",
-  "cluster_id": "55cb6be76da3",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 14911931233394022460,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
