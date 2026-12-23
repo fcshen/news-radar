@@ -1,5 +1,54 @@
 [
  {
+  "id": "097ac05293abff53",
+  "ts": "2026-12-24T05:23:19+08:00",
+  "title": "特朗普：希望伊朗能够守规矩",
+  "title_zh": "",
+  "body": "特朗普：希望伊朗能够守规矩。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0cb4511e6d37",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13762097885711529112,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "6bf864dc1192418a",
+  "ts": "2026-12-24T05:22:00+08:00",
+  "title": "Does the stock market close early tomorrow for Christmas Eve? What’s open on Christmas Day?",
+  "title_zh": "MarketWatch：美国股市圣诞前夕提前收盘，圣诞节当天休市",
+  "body": "The U.S. stock market will close early at 1 p.m. ET on Thursday, and stay closed Friday for Christmas Day. Banks and mail delivery will also be affected.",
+  "summary": "美国股市将于周四下午1点提前收盘，周五圣诞节休市，银行和邮政服务也将受影响。",
+  "url": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "可能影响跨市场交易和隔夜交易机会。",
+  "cluster_id": "80fb86a28ae5",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 4704959926471287401,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9be9adcaa62dc27d",
   "ts": "2026-12-24T05:17:21+08:00",
   "title": "拉美货币上涨，投资者正在评估墨西哥和巴西发布的最新通胀数据，这些数据凸显出该地区顽固的价格压力",
@@ -502955,55 +503004,5 @@
   "sh": 12927747118250566890,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "78b5df59e8de87f3",
-  "ts": "2026-12-17T04:02:42+08:00",
-  "title": "BTG, J&F Among Bidders Looking at Raizen’s $8 Billion Fuel Arm",
-  "title_zh": "BTG、J&F等竞标Raizen 80亿美元燃料部门",
-  "body": "Glencore Plc, Canada’s Alimentation Couche-Tard Inc., Brazil’s J F, Grupo Votorantim and funds from the private equity asset management unity from BTG Pactual are potential bidders looking at Raizen SA’s fuel distribution business, according to a person familiar with the matter, as the sugar and ethanol producer prepares to kick off a sale process.",
-  "summary": "Glencore、Alimentation Couche-Tard、JF、Votorantim集团及BTG Pactual私募基金考虑竞购Raizen燃料分销业务。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/btg-j-f-among-bidders-looking-at-raizen-s-8-billion-fuel-arm",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "能源行业投资机会增加",
-  "cluster_id": "800c133ef907",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 18295551313776990095,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "07d40c33bab1f867",
-  "ts": "2026-12-17T04:02:34+08:00",
-  "title": "谷歌公司发布Gemini Live1和Gemini Live Duplex 1",
-  "title_zh": "",
-  "body": "谷歌公司发布Gemini Live1和Gemini Live Duplex 1。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3216433",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3b55138a815e",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4646001880017472258,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
