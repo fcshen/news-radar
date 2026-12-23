@@ -1,5 +1,54 @@
 [
  {
+  "id": "413c2dbb5cb1f55e",
+  "ts": "2026-12-23T22:19:57+08:00",
+  "title": "分析师：美国PCE数据印证通胀担忧，美联储加息周期或将延续",
+  "title_zh": "分析师：美国PCE数据印证通胀担忧，美联储加息周期或将延续",
+  "body": "金十数据12月23日讯，Northlight Asset Management首席投资官Chris Zaccarelli就美国周三最新经济数据表示，PCE数据进一步印证了此前的担忧，即通胀率仍远高于美联储的目标水平。美国第三季度GDP增速终值维持在4.3%不变，表明美国经济持续强劲扩张。与此同时，美国继续申领失业救济金人数降至约165万，创多年来新低。Zaccarelli表示：“美联储可能会继续加息，以期降低通胀率。只要失业率保持在低位，美联储就不太可能改变政策方向。”",
+  "summary": "美国PCE数据印证通胀担忧，GDP增速维持4.3%，失业救济金人数创新低。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 62,
+  "level": "L1",
+  "impact": "美联储加息预期增强，或影响全球金融市场。",
+  "cluster_id": "0b428580ca89",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11637603842831619426,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "9968d12ece399772",
+  "ts": "2026-12-23T22:18:17+08:00",
+  "title": "芬兰空军：对芬兰领空内被击落的物体来自哪个国家不予置评",
+  "title_zh": "",
+  "body": "芬兰空军：对芬兰领空内被击落的物体来自哪个国家不予置评。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "89ef306c7799",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8051051113935307512,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "3102085b41822de2",
   "ts": "2026-12-23T22:18:08+08:00",
   "title": "伊朗军方称，一艘运载天然气的船只在霍尔木兹岛触雷",
@@ -12,16 +61,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 72.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "c2cc62c5720c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 16625695693240481349,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
+  "tries": 1
  },
  {
   "id": "d12f8eaa7558aa35",
@@ -147,6 +199,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "2c6dffac5b9b0a14",
+  "ts": "2026-12-23T22:16:19+08:00",
+  "title": "2025年欧盟进口玩具近八成来自中国",
+  "title_zh": "2025年欧盟进口玩具近八成来自中国",
+  "body": "中新网布鲁塞尔12月23日电 (记者 德永健)在圣诞节到来之际，欧盟23日公布的统计数据显示，2025年欧盟玩具进口总额76亿欧元，近八成进口玩具来自中国。",
+  "summary": "2025年欧盟玩具进口总额76亿欧元，近八成来自中国。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753783.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "玩具相关行业可能受影响",
+  "cluster_id": "7c8c1c7d1101",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 13840100653217425928,
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0892728d5852878b",
   "ts": "2026-12-23T22:16:09+08:00",
   "title": "国际铜业研究组织（ICSG）数据显示，2026年10月全球精炼铜市场供应过剩2.6万公吨",
@@ -269,6 +346,31 @@
   "engine": "primary"
  },
  {
+  "id": "1a1a2ccfb1052400",
+  "ts": "2026-12-23T22:14:21+08:00",
+  "title": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+  "title_zh": "三亚加速布局黄金产业链 打造国际化高端化珠宝产业高地",
+  "body": "中新网三亚12月23日电 (张月和)三亚市黄金产业发展研讨会23日举行。其间，三亚市人民政府与中国黄金协会、三亚金谷园开发建设有限公司与周大生珠宝(海南)有限公司、紫金国际控股有限公司与民生银行海口分行分别签署战略合作协议，覆盖产业协同、项目落地、综合金融服务等领域。",
+  "summary": "三亚市举行黄金产业发展研讨会，签署多项战略合作协议。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753807.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "珠宝产业链相关公司可能受益",
+  "cluster_id": "a0823230791f",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 5310597210419757490,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "00a5719c132bcba8",
   "ts": "2026-12-23T22:13:59+08:00",
   "title": "加拿大经济10月实现增长 11月料再度萎缩",
@@ -281,16 +383,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "44095bf1903f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8239385250933092465,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "2f9c649c1da0788d",
@@ -315,6 +418,31 @@
   "pushed": false,
   "sh": 9300426138405805003,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b849013e7d916f9b",
+  "ts": "2026-12-23T22:12:49+08:00",
+  "title": "深圳盐田港年吞吐量首破1700万标箱",
+  "title_zh": "深圳盐田港年吞吐量首破1700万标箱",
+  "body": "中新网广州12月23日电(记者 蔡敏婕)盐田国际集装箱码头23日发布消息称，深圳盐田港区今年集装箱吞吐量突破1700万标箱，成为深圳首个达到该箱量的单体码头。",
+  "summary": "深圳盐田国际集装箱码头年吞吐量突破1700万标箱。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753763.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "港口吞吐量增长，或影响相关物流股表现。",
+  "cluster_id": "cd56150c860f",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 2896406142948448836,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3591,6 +3719,31 @@
   "pushed": false,
   "sh": 1373199514254019639,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "13068036674005c3",
+  "ts": "2026-12-23T21:31:43+08:00",
+  "title": "Altria, JT Lift Imperial Offer to £30 Billion in ‘Final’ Bid",
+  "title_zh": "英美烟草收购要约升至30亿英镑",
+  "body": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of about £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
+  "summary": "奥驰亚集团和日本烟草提出30亿英镑收购英国烟草公司帝国品牌。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2d7edbf8a9e8",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1269380325673076981,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502837,153 +502990,5 @@
   "sh": 446578467851732306,
   "reason": "tier=55 ent=2['苹果', '美光'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "57177ea69aa1f46e",
-  "ts": "2026-12-16T22:31:20+08:00",
-  "title": "美联储理事鲍曼：未获悉美联储遭受任何重大网络攻击",
-  "title_zh": "",
-  "body": "美联储理事鲍曼：未获悉美联储遭受任何重大网络攻击。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "174ac8d7b3c6",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1979638199103470268,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "cb30a705efea765c",
-  "ts": "2026-12-16T22:31:00+08:00",
-  "title": "捷普股价飙升23%，创下2009年以来最大单日涨幅",
-  "title_zh": "",
-  "body": "捷普股价飙升23%，创下2009年以来最大单日涨幅。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaeq0999790.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3fea1207cbc7",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 38307342600637096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5"
- },
- {
-  "id": "c15d3fba715876c3",
-  "ts": "2026-12-16T22:30:50+08:00",
-  "title": "美股算力云相关股票盘初普涨",
-  "title_zh": "",
-  "body": "甲骨文涨3.29%，CoreWeave涨8.18%，Nebius涨4.51%，IREN涨6.20%，Applied Digital涨4.92%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "00c5e5cdf576",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1251370953208294530,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f641b6f3adcd1791",
-  "ts": "2026-12-16T22:30:45+08:00",
-  "title": "特朗普获最高法院受理，将审查卡罗尔案8300万美元判决",
-  "title_zh": "",
-  "body": "特朗普获最高法院受理，将审查卡罗尔案8300万美元判决。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaee6788923.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "703344847741",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11200970026368529518,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=1 combo=34 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "924f1cd9ebcb4b5d",
-  "ts": "2026-12-16T22:30:38+08:00",
-  "title": "标普500指数高开36.05点，涨幅0.52%，报6929.51点",
-  "title_zh": "标普500指数高开36.05点，涨幅0.52%，报6929.51点",
-  "body": "道琼斯工业平均指数高开54.13点，涨幅0.11%，报47767.64点； 纳斯达克综合指数高开243.11点，涨幅1.05%，报23349.53点。",
-  "summary": "美三大股指高开，标普500指数涨0.52%，报6929.51点。",
-  "url": "https://wallstreetcn.com/livenews/3216308",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "外围股市上涨可能提振投资者信心。",
-  "cluster_id": "bfeefbda0f72",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12314531289251433193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d3a8892dd0d43395",
-  "ts": "2026-12-16T22:30:37+08:00",
-  "title": "美联储理事鲍曼：美联储正努力确保其系统能够有效应对网络安全风险",
-  "title_zh": "",
-  "body": "美联储理事鲍曼：美联储正努力确保其系统能够有效应对网络安全风险。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaeq0999613.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "90aa6d2bed11",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14536307053409811384,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
