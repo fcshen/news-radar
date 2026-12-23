@@ -1,5 +1,29 @@
 [
  {
+  "id": "40ab8008d6f2eb44",
+  "ts": "2026-12-24T06:03:04+08:00",
+  "title": "美国得州一仓库坍塌致3死2伤",
+  "title_zh": "",
+  "body": "据当地警方消息，美国得克萨斯州韦布县一处在建仓库23日发生坍塌，造成3人死亡、2人受伤。伤者已被送往医院接受救治。(新华社)",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261224/c683208684.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bbe587e01d08",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 14864954308854828641,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "b306400e4d928609",
   "ts": "2026-12-24T06:01:16+08:00",
   "title": "明晟公司MSCI新兴市场股票指数跌0.5%，发展中国家外汇指数涨0.1%",
@@ -160,18 +184,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bd0315112d3d",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3080181078749635180,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "328f755fe0da8460",
@@ -341,11 +366,12 @@
   "impact": "美元走强，黄金期货下跌可能影响相关ETF表现。",
   "cluster_id": "822c8e9c5e18",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 11004853660851566771,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=12 op=N spread=2 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -463,16 +489,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "供应链安全受关注，相关设备制造商或受影响。",
   "cluster_id": "22a4bbce257f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8563912065937497576,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -488,16 +515,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能影响美国农业政策，间接影响相关农产品期货价格。",
   "cluster_id": "c37c7c1dcbc3",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12863639004561400303,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -7081,16 +7109,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 46.0,
+  "score": 48.0,
   "level": "L0",
   "impact": "农业相关ETF或受益",
   "cluster_id": "2c53d248d64e",
   "sources": [
-   "MarketWatch"
+   "MarketWatch",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 672956747890578993,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502991,30 +503020,6 @@
   ],
   "pushed": false,
   "sh": 9939798308104283133,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "cd577315cda55331",
-  "ts": "2026-12-17T04:46:54+08:00",
-  "title": "美国众议员梅克斯公布黄仁勋证词文字稿",
-  "title_zh": "",
-  "body": "美国众议员梅克斯公布黄仁勋证词文字稿。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "80113b7b4f8a",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6880513194207924645,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
