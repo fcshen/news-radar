@@ -1,5 +1,29 @@
 [
  {
+  "id": "cefa8ba9e333467e",
+  "ts": "2026-12-23T14:56:08+08:00",
+  "title": "黄仁勋首次公开承认英伟达此前缺乏应对CEO突然离任的过渡机制",
+  "title_zh": "",
+  "body": "目前，他已向董事会提交书面接班计划，并组建临时运营团队。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238295",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d8c2fa85f0a1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17255003383127015335,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "96f6202dc5d48e02",
   "ts": "2026-12-23T14:55:46+08:00",
   "title": "今天（23日），中国互联网络信息中心发布第58次《中国互联网络发展状况统计报告》",
@@ -88,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "人工智能行业相关公司可能受益",
   "cluster_id": "9b8e0a5f3dc1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16626204251414151235,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -118,11 +143,62 @@
   "impact": "数字文娱行业增长可能影响相关上市公司业绩。",
   "cluster_id": "2d9a1cd979f8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15471692862842619620,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "a1c715e0d1c5df06",
+  "ts": "2026-12-23T14:55:00+08:00",
+  "title": "欧元对美元几乎回吐去年全部涨幅",
+  "title_zh": "欧元对美元几乎回吐去年全部涨幅",
+  "body": "目前，欧元对美元汇率已跌至1欧元兑1.07美元，今年以来跌幅近9%，如果维持当前水平至年底，欧元将录得2015年以来最大年度跌幅。目前欧元对美元已经几乎回吐去年的全部涨幅，推动欧元本轮走弱的原因，首先就是能源价格上涨。2月底美伊冲突爆发后，国际原油价格一度升至每桶约120美元，较冲突前水平上涨近七成；天然气价格也曾突破每兆瓦时100欧元，较冲突前翻了三倍多。由于国际油气结算长期高度依赖美元，能源账单增加意味市场需要卖出更多欧元、买入更多美元。 另外，法国作为欧元区第二大经济体，近年来财政赤字不断扩大。法国债务危机可能引发的外溢效应令外界对整个欧元区的增长前景开始担忧，也削弱了欧元区整体资产的吸引力。此外，欧洲内部的风险也足以让欧元维持弱势，因为法国的政治和财政问题可能将是一个反复出现的风险。在这种情况下，欧元对美元汇率明年可能进一步下探至1欧元对1.03美元。不过，也有分析师表示，现在市场对法国的局势或许过于悲观，又高估了美联储后续加息的幅度。（央视财经）",
+  "summary": "欧元兑美元汇率跌至1.07美元，今年跌幅近9%，能源价格上涨和法国财政问题为原因。",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfcawp6746648.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "欧元走弱可能影响欧洲资产，需关注其对A股和期货市场的影响。",
+  "cluster_id": "5aa42409576f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2749669283905769597,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a98a1bded426403b",
+  "ts": "2026-12-23T14:54:26+08:00",
+  "title": "Efron: Eisenkot Has Opportunity to Reset US-Israel Ties",
+  "title_zh": "Efron：埃因凯特有机会重置美以关系",
+  "body": "Shira Efron, RAND Distinguished Chair for Israel Policy, discusses the outcome of Israeli Prime Minister Gadi Eisenkot’s first in-person meeting with US President Donald Trump, the prospects for repairing US-Israel relations and uncertainty surrounding US military aid to Israel. She speaks with Abeer Abu Omar on Bloomberg’s Horizons Middle East and Africa. (Source: Bloomberg)",
+  "summary": "以色列总理埃因凯特与美国总统特朗普首次面对面会晤，讨论修复美以关系及军事援助不确定性。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-23/efron-eisenkot-has-opportunity-to-reset-us-israel-ties-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "474721aee35a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4586498025800150081,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -148,6 +224,31 @@
   "pushed": false,
   "sh": 11879954116712668024,
   "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e36a8457317eadc0",
+  "ts": "2026-12-23T14:53:40+08:00",
+  "title": "1000元整备一辆车？从“洗本”到隐瞒故障 揭秘二手车低成本翻新背后的生意经",
+  "title_zh": "1000元整备一辆车？从“洗本”到隐瞒故障 揭秘二手车低成本翻新背后的生意经",
+  "body": "【1000元整备一辆车？从“洗本”到隐瞒故障 揭秘二手车低成本翻新背后的生意经】一辆车龄5年、行驶里程10万公里的二手车，从收购到重新售出，需要花费多少整备费用？“1000元，连机油都给你换了。”近日，北京地区一位曾从事二手车销售的业内人士表示。另一位曾在某二手车整备中心工作的业内人士告诉记者，在北方某三线城市，如果本身车况较好，车商花费四五百元，便可完成一辆车的基础清洗、打磨及抛光等整备项目。",
+  "summary": "北京地区二手车整备费用低至1000元，北方三线城市四五百元。",
+  "url": "https://finance.eastmoney.com/a/202612233962236869.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "二手车市场整备成本降低可能影响二手车估值和交易价格。",
+  "cluster_id": "f6a64444174d",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1576744163523912108,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -213,16 +314,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "新能源汽车产业链相关公司可能受益",
   "cluster_id": "c6ee1cb44696",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17822689376212649126,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502733,108 +502835,6 @@
   "pushed": false,
   "sh": 4997809775338724995,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "05776df1bd023869",
-  "ts": "2026-12-16T15:53:49+08:00",
-  "title": "海关总署副署长王军会见联合国工业发展组织总干事代表邹刺勇",
-  "title_zh": "海关总署副署长王军会见联合国工业发展组织总干事代表邹刺勇",
-  "body": "12月15日，海关总署副署长王军在署会见联合国工业发展组织总干事代表邹刺勇。双方就加强合作，共同助力非洲国家更好满足中国海关检验检疫要求，提升农产品和食品合规能力，落实对非零关税措施和非洲农食产品输华“绿色通道”等交换意见。",
-  "summary": "海关总署副署长王军会见联合国工业发展组织代表，讨论加强合作及非洲农产品输华相关事宜。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeimhs7965679.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "可能影响农产品进口政策及贸易关系。",
-  "cluster_id": "85483d141191",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17050229880844453552,
-  "reason": "tier=55 ent=1['海关总署'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e6eae99d14b6d3a4",
-  "ts": "2026-12-16T15:53:46+08:00",
-  "title": "Truecaller CFO Odd Bolin steps down, Andreas Frid to take over",
-  "title_zh": "Truecaller CFO 奥德·博林辞职，安德烈亚斯·弗里德接任",
-  "body": "",
-  "summary": "Truecaller首席财务官奥德·博林辞职，由安德烈亚斯·弗里德接替。",
-  "url": "https://www.investing.com/news/stock-market-news/truecaller-cfo-odd-bolin-steps-down-andreas-frid-to-take-over-93CH-5089120",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ad5feeedc9ed",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12729699990855127413,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d1e4e37302c87f04",
-  "ts": "2026-12-16T15:53:10+08:00",
-  "title": "公司哪些材料供货海思芯片？是否昇腾芯片？有研粉材回应",
-  "title_zh": "公司哪些材料供货海思芯片？是否昇腾芯片？有研粉材回应",
-  "body": "有投资者向有研粉材（688456.SH）提问，公司哪些材料供货海思芯片？包含昇腾芯片吗？12月16日，公司回答表示，公司产品属于上游粉体原材料，下游客户终端应用场景较为多元，多数终端应用信息无法逐一确认。",
-  "summary": "有研粉材回应投资者提问，称公司产品为上游粉体原材料，多数终端应用信息无法确认。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeimhs1210872.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "芯片供应链信息可能影响相关公司股价。",
-  "cluster_id": "7d97f9f372e2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15206799308099929511,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "64406aeb3c75a4d2",
-  "ts": "2026-12-16T15:52:47+08:00",
-  "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-  "title_zh": "欧洲巴勒斯坦盟友与以色列关系正常化",
-  "body": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-  "summary": "欧洲国家与以色列关系改善，可能影响对以色列在加沙地带行为的问责。",
-  "url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "777fd0774735",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 1407023041460995121,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
