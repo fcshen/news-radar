@@ -24,6 +24,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "1ad819c530fb7cd8",
+  "ts": "2026-12-24T02:06:04+08:00",
+  "title": "SpaceX披露此前对乌克兰星链实施限速是因为无人机违规使用规模较大",
+  "title_zh": "SpaceX披露此前对乌克兰星链实施限速是因为无人机违规使用规模较大",
+  "body": "金十数据12月24日讯，SpaceX(SPCX.O)表示，今年10月发现星链网络存在大规模未经授权的无人机使用后，曾对乌克兰境内通信实施限速。公司随后主动取消乌克兰控制区内的相关限制，以保护当地平民，但在俄罗斯控制区仍保留限速措施。SpaceX称，美国空军此前签订的Starshield Roaming服务合同明确限定线路仅用于陆地和海上通信，不允许用于无人机或其他航空用途，也只允许通过授权军用终端接入。此次未经授权的使用主要涉及通过零售渠道购买的民用Starlink终端。此次声明发布前一周，美国众议院民主党议员提出法案，拟在相关事件调查完成前暂停向SpaceX提供联邦资金及发射许可。",
+  "summary": "SpaceX因无人机违规使用限速乌克兰星链，后取消控制区限速。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "可能影响SpaceX相关业务及合同执行。",
+  "cluster_id": "25561ccb67a3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 806259651905572549,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8f74a27fb12197dd",
   "ts": "2026-12-24T02:05:47+08:00",
   "title": "美国5年期国债收益率下降2.712%，低于预售时的2.725%",
@@ -502952,31 +502977,6 @@
   "pushed": false,
   "sh": 10297786944097414157,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c710d7e0138f0cf3",
-  "ts": "2026-12-17T01:36:35+08:00",
-  "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
-  "title_zh": "阿根廷运往伦敦的黄金引发米莱伊政治麻烦",
-  "body": "A billion dollars worth of gold bars sent from Buenos Aires to London have become an unlikely political headache for President Javier Milei just as he prepares for a contentious reelection bid next year.",
-  "summary": "阿根廷向伦敦运送价值10亿美元的黄金，引发总统米莱伊政治问题。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 58.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ba5477220308",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 8655394783095969861,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
