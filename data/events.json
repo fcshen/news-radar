@@ -1,5 +1,79 @@
 [
  {
+  "id": "baabe93fec05eaff",
+  "ts": "2026-12-24T02:37:06+08:00",
+  "title": "上海黄金交易所黄金T+D 12月23日（周三）晚盘收盘上涨0.23%报778.99元/克",
+  "title_zh": "上海黄金交易所黄金T+D 12月23日（周三）晚盘收盘上涨0.23%报778.99元/克",
+  "body": "上海黄金交易所白银T+D 12月23日（周三）晚盘收盘上涨1.19%报9976.0元/千克。",
+  "summary": "上海黄金交易所黄金T+D 12月23日晚盘上涨0.23%，报778.99元/克；白银T+D上涨1.19%，报9976.0元/千克。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "黄金价格上涨可能影响相关黄金ETF和期货价格。",
+  "cluster_id": "b89fe0eab418",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2478299917925582273,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "bf0f7b5a20b8ecca",
+  "ts": "2026-12-24T02:36:42+08:00",
+  "title": "塞尔维亚央行前行长绍什基奇被提名为总理候选人",
+  "title_zh": "",
+  "body": "塞尔维亚央行前行长绍什基奇被提名为总理候选人。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeiz6534870.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d6b04f3b0297",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6919025292289275262,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "a2d4b2241acb3325",
+  "ts": "2026-12-24T02:35:34+08:00",
+  "title": "A Stunning Report About How Anthropic Really Works",
+  "title_zh": "关于Anthropic工作方式的惊人报告",
+  "body": "Is this what it takes to win?",
+  "summary": "Bloomberg Markets报道了Anthropic的工作方式。",
+  "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/a-stunning-report-about-how-anthropic-really-works",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0855716fe383",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 4864205498377413922,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e41b91f6105fff48",
   "ts": "2026-12-24T02:35:30+08:00",
   "title": "记者近日调研了解到，今年以来，共有200多家险资机构累计调研超过1.55万次，主要关注科技、银行、消费等行业",
@@ -47,6 +121,31 @@
   "pushed": false,
   "sh": 13849731254459900539,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "cd5de857f075d155",
+  "ts": "2026-12-24T02:34:36+08:00",
+  "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+  "title_zh": "美国企业担忧中国对稀土出口加强限制",
+  "body": "Manufacturers are bracing for stricter curbs from China on critical minerals, in retaliation for legislation to restrict exports of U.S. chips to China.",
+  "summary": "美国制造商预期中国将因限制对华芯片出口而加强对关键矿物的出口限制。",
+  "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "稀土相关股票及期货可能受影响",
+  "cluster_id": "4197fc1a9aa1",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": false,
+  "sh": 16999696269775530636,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "9ca17684a2293064",
@@ -332,16 +431,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.6,
+  "score": 45.3,
   "level": "L0",
   "impact": "",
   "cluster_id": "459d6ff28693",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7191710881453094001,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "8583e36f97749fde",
@@ -563,6 +663,31 @@
   "pushed": false,
   "sh": 8757152319646749777,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "787a3e9fc9f0825b",
+  "ts": "2026-12-24T02:22:51+08:00",
+  "title": "Devon Ordered to Pay $50 Million in Permian Wastewater Dispute",
+  "title_zh": "Devon能源被判决赔偿5000万美元",
+  "body": "Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company’s disposal of oil-field wastewater.",
+  "summary": "德文能源公司因油田废水处理争议被西德克萨斯陪审团判决赔偿5000万美元。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-23/devon-ordered-to-pay-50-million-in-permian-wastewater-dispute",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6f3f84f922c4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9238748299052097612,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502843,129 +502968,5 @@
   "pushed": false,
   "sh": 5704027194227427332,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "89cfb42522c19e4e",
-  "ts": "2026-12-17T02:04:19+08:00",
-  "title": "Agomab Therapeutics stock jumps 11% as Guggenheim initiates at Buy",
-  "title_zh": "Agomab Therapeutics 股价上涨11%，Guggenheim 初始评级为买入",
-  "body": "",
-  "summary": "Agomab Therapeutics 股价因Guggenheim 初始给予买入评级而上涨11%",
-  "url": "https://www.investing.com/news/stock-market-news/agomab-therapeutics-stock-jumps-11-as-guggenheim-initiates-at-buy-5090681",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能引发相关概念股波动",
-  "cluster_id": "b993701f582f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 17654288669655819861,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "76c3eea1a28652b2",
-  "ts": "2026-12-17T02:04:00+08:00",
-  "title": "How AI helped us plan a trip to Italy on our Social Security budget — and save hundreds of dollars",
-  "title_zh": "MarketWatch：如何利用AI在社保预算内规划意大利之旅并节省数百美元",
-  "body": "Using AI to hammer out accommodations, transportation, activities, tours and restaurants.",
-  "summary": "MarketWatch利用AI规划意大利旅行，节省住宿、交通、活动等费用。",
-  "url": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ecce9671a9f5",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 808450255420410040,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8df12a6670b371a8",
-  "ts": "2026-12-17T02:03:54+08:00",
-  "title": "IFOP民调：法国极右翼国民联盟主席勒庞在总统选举第二轮假设性对决中，以51%对49%的支持率领先法国右翼共和党阵营的戛",
-  "title_zh": "",
-  "body": "纳市长利斯纳尔。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 23.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ef8b52bdc849",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8077009323381815300,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "fcaa08b72627ade6",
-  "ts": "2026-12-17T02:01:14+08:00",
-  "title": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
-  "title_zh": "Incoming House Speaker Jeffries backs mandatory AI safety tests",
-  "body": "",
-  "summary": "美国众议院议长杰弗里斯支持强制进行人工智能安全测试。",
-  "url": "https://www.channelnewsasia.com/business/incoming-house-speaker-jeffries-backs-mandatory-ai-safety-tests-6721171",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f6a477ed592e",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 17014494752936429587,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d217b780cabe3988",
-  "ts": "2026-12-17T02:00:53+08:00",
-  "title": "苹果公司正大幅缩减售价3,699美元的 Vision Pro 头显的销售与生产",
-  "title_zh": "苹果公司缩减Vision Pro头显销售与生产",
-  "body": "目前，美国99%的零售门店已不再提供该设备的线上下单与门店自提服务，且现有库存告急，短期内无补货计划。 除零售端收缩外，苹果已大幅放缓新一代 Vision Pro 硬件的研发，取消了部分软件项目，并将核心工程师团队重新分配至智能眼镜和 Siri AI 助手等高优先级产品线。 内部员工与供应链数据均表明，该设备正面临“清库存”状态，标志着苹果在空间计算领域的战略重心正发生实质性转移。",
-  "summary": "苹果缩减Vision Pro头显销售，零售端收缩，库存告急，研发放缓。",
-  "url": "https://wallstreetcn.com/livenews/3216403",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "苹果战略转移或影响相关产业链",
-  "cluster_id": "f27e7a4b568f",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17114214215204436191,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
