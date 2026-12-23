@@ -1,5 +1,53 @@
 [
  {
+  "id": "e60f05abf8be07b5",
+  "ts": "2026-12-24T01:00:14+08:00",
+  "title": "美国能源信息署称，上周美国天然气库存下降1010亿立方英尺",
+  "title_zh": "",
+  "body": "美国能源信息署称，上周美国天然气库存下降1010亿立方英尺。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyau7675065.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8fd1938b0b3c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6246080669335745075,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e43e89e53e231c2b",
+  "ts": "2026-12-24T00:58:52+08:00",
+  "title": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长",
+  "title_zh": "",
+  "body": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "723dbe667dfe",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1488002175311755781,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "787c6c510b45e149",
   "ts": "2026-12-24T00:57:27+08:00",
   "title": "电动汽车充电网络量质齐升 公共充电投资逻辑由粗放铺量转向精准布局",
@@ -623,6 +671,31 @@
   "reason": "tier=55 ent=1['阿斯麦'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
+  "id": "2caa985462f237f7",
+  "ts": "2026-12-24T00:37:27+08:00",
+  "title": "荷兰光刻机制造商阿斯麦(ASML)正计划游说美国国会议员，要求修改MATCH法案的实施机制，以保护其已在海外部署的设备",
+  "title_zh": "荷兰阿斯麦计划游说修改MATCH法案，保护海外设备",
+  "body": "知情人士称，阿斯麦希望获得继续维护海外设备的权利，并争取逐案申请出口许可，而非面临全面销售禁令。MATCH法案目前拟限制阿斯麦向海外出售部分较低端芯片制造设备，并禁止其为现有设备提供维护服务。 分析师指出，相比未来设备销售受限，无法继续维护海外现有设备可能是阿斯麦面临的更大风险。阿斯麦股价周二下跌超4%，第四季度累计下跌超25%。（CNBC）",
+  "summary": "阿斯麦计划游说美国国会议员修改MATCH法案，以保护海外设备维护权利。",
+  "url": "https://wallstreetcn.com/livenews/3219915",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "半导体设备供应商股价波动可能影响相关ETF表现。",
+  "cluster_id": "a5b39efd7ac8",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 192684754527044346,
+  "reason": "tier=55 ent=3['阿斯麦', '美国国会'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "985bcd25b6b0b8f0",
   "ts": "2026-12-24T00:35:25+08:00",
   "title": "阿斯麦计划游说反对美国针对英伟达的人工智能芯片法案",
@@ -957,16 +1030,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0beac0cac840",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14850112401219289611,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7c834089a5cef7f1",
@@ -2902,17 +2976,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响数据公信力，进而影响经济指标解读",
   "cluster_id": "318a0ea42008",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13629465520027347441,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -4118,17 +4193,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "能源化工板块可能承压",
   "cluster_id": "b2c65c99f03b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9099674076764561596,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=4 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "57a77cb86c584559",
@@ -502912,81 +502989,5 @@
   "pushed": false,
   "sh": 7394214913670735832,
   "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "45f9c09c6072ac7b",
-  "ts": "2026-12-17T00:31:51+08:00",
-  "title": "欧盟2035年燃油车“禁售令” 迎来重大调整",
-  "title_zh": "欧盟2035年燃油车“禁售令” 迎来重大调整",
-  "body": "【欧盟2035年燃油车“禁售令” 迎来重大调整】据央视财经报道，当地时间12月15日，欧洲议会表决通过一项提案，放宽欧盟对汽车制造商零排放车辆销量占比的要求，为2035年“禁售燃油车”目标松绑。",
-  "summary": "欧洲议会通过提案，放宽2035年燃油车禁售要求。",
-  "url": "https://finance.eastmoney.com/a/202612173957240913.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "汽车行业及新能源板块可能受影响。",
-  "cluster_id": "cff2f4abf161",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10004131256311312153,
-  "reason": "tier=55 ent=1['欧盟'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c46436262f72f987",
-  "ts": "2026-12-17T00:30:28+08:00",
-  "title": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式",
-  "title_zh": "习近平主席特使谌贻琴出席泰国诗丽吉王太后葬礼",
-  "body": "新华社曼谷12月16日电(记者常天童 刘杨)12月16日，习近平主席特使、国务委员谌贻琴在曼谷出席泰国诗丽吉王太后葬礼仪式。",
-  "summary": "习近平主席特使、国务委员谌贻琴出席泰国诗丽吉王太后葬礼仪式。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750065.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6fd1f7a4f3b8",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 394177990761636543,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "e5e078395f60bc86",
-  "ts": "2026-12-17T00:30:17+08:00",
-  "title": "德国DAX 30指数初步收跌1.41%，报24786.33点",
-  "title_zh": "德国DAX 30指数初步收跌1.41%，报24786.33点",
-  "body": "法国股指初步收跌1.45%，意大利股指初步收跌0.88%、银行指数跌1.19%，英国股指初步收跌0.96%。 希腊股市反弹1%。",
-  "summary": "德国DAX 30指数收跌1.41%，报24786.33点；法国、意大利、英国股指下跌；希腊股市反弹。",
-  "url": "https://wallstreetcn.com/livenews/3216370",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "外围股市下跌，可能影响风险偏好。",
-  "cluster_id": "18ca41542b1c",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1607451613451121065,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
