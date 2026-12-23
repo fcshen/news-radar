@@ -1,5 +1,30 @@
 [
  {
+  "id": "ffb979e243f77b62",
+  "ts": "2026-12-24T05:54:22+08:00",
+  "title": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界",
+  "title_zh": "特朗普：最先进的芯片留给美国 其他好的芯片出口世界",
+  "body": "金十数据12月24日讯，美国总统特朗普：我们的芯片政策很简单。我们要在美国制造芯片，把Blackwell等最先进的芯片留给自己，同时把其他非常、非常好的芯片出口到世界各地，包括那些高质量芯片。希望世界会依赖我们来制造芯片，而不是其他国家。",
+  "summary": "特朗普表示美国将保留最先进芯片生产，并将其他芯片出口全球。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "芯片行业政策变动可能影响相关A股和ETF表现。",
+  "cluster_id": "1c0242a1c826",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1190006818713818339,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c00c873f88a27b6f",
   "ts": "2026-12-24T05:52:17+08:00",
   "title": "Neuralink完成Link关键性研究的首例手术",
@@ -12,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "bd0315112d3d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3080181078749635180,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "328f755fe0da8460",
@@ -2892,18 +2918,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "6616727c813c",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5498427302844708769,
-  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "eb652f90fad6add0",
@@ -502989,31 +503016,6 @@
   "pushed": false,
   "sh": 848790875613206565,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "24d9f5b5c0cd1862",
-  "ts": "2026-12-17T04:42:42+08:00",
-  "title": "Bessent says dollar will still be world’s reserve currency in 25 years",
-  "title_zh": "贝森特：美元仍将是25年后的世界储备货币",
-  "body": "",
-  "summary": "贝森特预测美元未来25年仍将保持世界储备货币地位。",
-  "url": "https://www.investing.com/news/economy-news/bessent-says-dollar-will-still-be-worlds-reserve-currency-in-25-years-5090857",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 21.5,
-  "level": "L0",
-  "impact": "美元地位影响全球货币市场，可能间接影响相关资产价格。",
-  "cluster_id": "a74ea9427632",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1954897097022458290,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
