@@ -1,5 +1,31 @@
 [
  {
+  "id": "d35e4e63f096842e",
+  "ts": "2026-12-23T08:32:00+08:00",
+  "title": "日本东京一铁路线路发生列车脱轨事故",
+  "title_zh": "",
+  "body": "据日本方面23日消息，日本东京京成押上线押上站至京成曳舟站区间发生列车脱轨事故，线路暂停运行。另有人员受伤的消息。（央视）",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfamzn7794037.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "36fb1e8e9a76",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5443395106585274617,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+ },
+ {
   "id": "c1a22ebefa6cb001",
   "ts": "2026-12-23T08:30:13+08:00",
   "title": "玻利维亚洪灾已致6人死亡 35名矿工被困",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "南美矿业影响可能有限。",
   "cluster_id": "47ff68c55a22",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5205418226479849227,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -764,16 +791,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 19.8,
+  "score": 21.5,
   "level": "L0",
   "impact": "",
   "cluster_id": "817176199ccc",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 54120869211293316,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502689,30 +502717,5 @@
   "pushed": false,
   "sh": 8557063898184901013,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "c3e73d4ae0541de5",
-  "ts": "2026-12-16T10:57:02+08:00",
-  "title": "Why is NVIDIA stock falling after-hours today?",
-  "title_zh": "NVIDIA 股价盘后下跌原因",
-  "body": "",
-  "summary": "NVIDIA 盘后股价下跌。",
-  "url": "https://www.investing.com/news/stock-market-news/why-is-nvidia-stock-falling-afterhours-today-93CH-5088780",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "关注相关芯片股表现。",
-  "cluster_id": "549291e17364",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4759268681526840387,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
