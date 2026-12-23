@@ -1,5 +1,29 @@
 [
  {
+  "id": "6476e148cee3ffe5",
+  "ts": "2026-12-24T04:55:13+08:00",
+  "title": "美股英伟达盘中涨超4%",
+  "title_zh": "",
+  "body": "美股英伟达盘中涨超4.13%，现报140.5美元，总市值为3.37万亿美元。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261224/c683208400.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "113a42e7f215",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 2610655604363251578,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=0 burst=1"
+ },
+ {
   "id": "224aea847631f311",
   "ts": "2026-12-24T04:53:39+08:00",
   "title": "美国稀土股涨幅大幅收窄",
@@ -12,16 +36,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "1ff93650b180",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2808083458656707593,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "28b56573a69a8207",
@@ -118,6 +143,31 @@
   "pushed": false,
   "sh": 1709951448086723336,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "403e8b5e00b81930",
+  "ts": "2026-12-24T04:47:57+08:00",
+  "title": "大空头“迈克尔·伯里旗下基金新买入了博通和巴拉特·雷德罗两只股票",
+  "title_zh": "大空头迈克尔·伯里旗下基金买入博通、巴拉特·雷德罗",
+  "body": "大空头”迈克尔·伯里旗下基金新买入了博通和巴拉特·雷德罗（Barratt Redrow）两只股票。伯里做多博通股票及长期期权（Leaps），押注该公司进入营收超高速增长阶段。",
+  "summary": "迈克尔·伯里旗下基金新购博通和巴拉特·雷德罗股票，押注营收增长。",
+  "url": "https://finance.eastmoney.com/a/202612243962687061.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响相关公司股价及行业情绪。",
+  "cluster_id": "cd8bcab202aa",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5644719887656208729,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "9481b6a61e16b601",
@@ -502946,54 +502996,5 @@
   "sh": 839713635558795284,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "980e8d0f804c4c5e",
-  "ts": "2026-12-17T03:37:03+08:00",
-  "title": "Canadian yields rise amid elevated Fed rate hike odds, move into stocks",
-  "title_zh": "加拿大收益率上升，美联储加息预期增强，股市走强",
-  "body": "",
-  "summary": "加拿大收益率上升，美联储加息预期增强，投资者转向股市。",
-  "url": "https://www.investing.com/news/stock-market-news/canadian-yields-rise-amid-elevated-fed-rate-hike-odds-move-into-stocks-5090798",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "美元走强可能影响人民币汇率，对出口型ETF和期货有间接影响。",
-  "cluster_id": "82aa3b4c1f5c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 491290460089748658,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4427f60cd676afc0",
-  "ts": "2026-12-17T03:36:54+08:00",
-  "title": "美国财长贝森特：税法中存在一些不经济的规定，对此可以达成共识",
-  "title_zh": "",
-  "body": "美国财长贝森特：税法中存在一些不经济的规定，对此可以达成共识。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6662496.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e6e5d95b150d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5952830341640895370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
