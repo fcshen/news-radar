@@ -1,5 +1,79 @@
 [
  {
+  "id": "21b71329291ff966",
+  "ts": "2026-12-23T21:37:09+08:00",
+  "title": "参议员沃纳表示，将继续对英伟达进行调查",
+  "title_zh": "",
+  "body": "参议员沃纳表示，将继续对英伟达进行调查。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-23/detail-inkfctuq1505365.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.6,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "df35bc8799e1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3853537312634708446,
+  "reason": "tier=55 ent=1['英伟达'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
+  "id": "8d11ca2fed25cf59",
+  "ts": "2026-12-23T21:36:38+08:00",
+  "title": "天马微电子：终端厂商需通过显示体验升级支撑产品售价变化",
+  "title_zh": "天马微电子：终端厂商需通过显示体验升级支撑产品售价变化",
+  "body": "天马微电子负责人在接受证券时报记者采访时表示，随着存储等元器件价格上涨，手机整机成本结构发生变化，屏幕价格差异对整机定价的影响相较过去有所减弱，终端厂商也更需要通过显示体验升级来支撑产品售价。天马微电子判断，LCD不会完全退出手机市场，随着行业回归理性，LCD仍将在部分入门级产品中保有市场空间；关于OLED的升级迭代情况，公司认为，柔性OLED通过集成化设计、提高国产材料使用比例等方式仍有进一步优化成本的空间。（人民财讯）",
+  "summary": "天马微电子负责人表示，手机屏幕价格影响减弱，LCD仍存市场空间，OLED成本优化空间大。",
+  "url": "https://news.10jqka.com.cn/20261223/c683206846.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "手机产业链相关股票可能受影响",
+  "cluster_id": "c2760f9fddfd",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 4009843095005798092,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fe00ae29e9570643",
+  "ts": "2026-12-23T21:35:50+08:00",
+  "title": "ST华谊公告，三方将根据《狄仁杰》影视系列IP改编创作AI电影《狄仁杰之持械入唐》（暂定名），项目总计投资不低于1500",
+  "title_zh": "ST华谊公告：三方合作改编《狄仁杰》AI电影",
+  "body": "万元且不超过2000万元。张汉生负责策划、制作、后期、交付，不参与该项目投资、不承担相关费用；挖金客负责OTT大屏、运营商渠道、社媒及出海分发和商业化对接，提供渠道结算数据及AI工具、算力等；华谊电影负责IP授权、内容审核、发行、版权链确认及影视领域资源协调。协议自签订之日起有效期3个月，如后续三方未签订AI电影制作协议，经三方协商另行约定。",
+  "summary": "ST华谊与三方合作，改编《狄仁杰》IP为AI电影，投资1500-2000万元。",
+  "url": "https://wallstreetcn.com/livenews/3219841",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "影视项目合作可能影响公司业绩预期。",
+  "cluster_id": "81dfa634a9b6",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10370365880227582026,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "9a441cf5b706cac3",
   "ts": "2026-12-23T21:35:26+08:00",
   "title": "三峡新材：拟收购珠海赛纬100%股份并募集配套资金",
@@ -19,10 +93,11 @@
   "sources": [
    "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 352973338697665926,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=31 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "23794a537d8d377c",
@@ -37,16 +112,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "重组方案调整可能影响公司股价及投资者预期。",
   "cluster_id": "fd0901668cab",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14079851405009141023,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -307,16 +383,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "美债收益率上升或影响全球风险偏好，需关注其对A股、ETF、期货的影响",
   "cluster_id": "a1961012a517",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9807230068452885305,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -342,6 +419,31 @@
   "pushed": false,
   "sh": 14167128269318140323,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d5632dc38d63f53b",
+  "ts": "2026-12-23T21:31:43+08:00",
+  "title": "Altria, Japan Tobacco Raise Bid for Imperial, Say Offer is Final",
+  "title_zh": "英美烟草、日本烟草提高对帝国烟草的报价，称报价为最终报价",
+  "body": "Altria Group Inc. and Japan Tobacco Inc. made a final offer of £30 billion ($38.3 billion) to buy British tobacco company Imperial Brands Plc in what could be the biggest deal in the industry for a decade.",
+  "summary": "英美烟草和日本烟草提出300亿英镑（383亿美元）的最终报价收购英国烟草公司帝国烟草。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能影响烟草行业相关股票和期货价格。",
+  "cluster_id": "a8ab1596b9f1",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1373199514254019639,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "e62a9f14f8368f0e",
@@ -1011,6 +1113,31 @@
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "332eed6dba329adb",
+  "ts": "2026-12-23T21:21:50+08:00",
+  "title": "Kenya’s all-female biker group raise road safety awareness",
+  "title_zh": "肯尼亚女子摩托车队挑战性别刻板印象",
+  "body": "An all-female biker group in Kenya is challenging stereotypes that only men enjoy motorcycles.",
+  "summary": "肯尼亚成立一支全女性摩托车队，旨在提高道路安全意识。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/kenyas-all-female-biker-group-raise-road-safety-awareness?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3367170b8cc2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 219198793566658433,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3f7057cb367b38b2",
   "ts": "2026-12-23T21:20:24+08:00",
   "title": "提醒：北京时间21:30，将公布美国三季度GDP终值，11月个人消费支出(PCE)、耐用品订单初值，加拿大10月GDP",
@@ -1186,6 +1313,56 @@
   "pushed": false,
   "sh": 1050077605208570963,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "17d397211d0f5a76",
+  "ts": "2026-12-23T21:19:08+08:00",
+  "title": "Jake Paul and his titanium jaw ready for boxing return",
+  "title_zh": "Jake Paul 准备回归拳击，若输将退役",
+  "body": "Jake Paul has said he will quit boxing if he loses Thursday’s fight against Cedric Doumbe of France.",
+  "summary": "Jake Paul 表示，若周四与 Cedric Doumbe 的比赛中输掉，他将退出拳击。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/jake-paul-and-his-titanium-jaw-ready-for-boxing-return?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "607afe21e30b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2739605992343376049,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3dd4dd78d48e1c2b",
+  "ts": "2026-12-23T21:18:56+08:00",
+  "title": "Brussels moves to ‘reset’ ties with Israel",
+  "title_zh": "布鲁塞尔寻求与以色列重置关系",
+  "body": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
+  "summary": "欧盟委员会与以色列达成恢复关系的路线图。",
+  "url": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "80af00b4980f",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 9774036645266975829,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "26fbd6b4ef5cf818",
@@ -1859,6 +2036,56 @@
   "pushed": false,
   "sh": 16109401086836431154,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d40d555b32b46f9f",
+  "ts": "2026-12-23T21:10:46+08:00",
+  "title": "Cooper Flagg leads Mavericks past Warriors as Stephen Curry misses out",
+  "title_zh": "库珀·弗拉格率独行侠胜勇士，库里缺阵",
+  "body": "Veterans Stephen Curry, Draymond Green, Al Horford all rest for Warriors as Cooper Flagg nets 29 points for Mavericks.",
+  "summary": "独行侠库珀·弗拉格得到29分，勇士库里、格林、霍福德休战。",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/cooper-flagg-leads-mavericks-past-warriors-as-stephen-curry-misses-out?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cfab99b45c0f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 8007524890424730743,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "38902feeb7529e5c",
+  "ts": "2026-12-23T21:10:37+08:00",
+  "title": "Japan’s Akira Santillan given record seven-year tennis doping ban",
+  "title_zh": "日本网球运动员Santillan获七年禁赛记录",
+  "body": "The ban expires in December 2033 and is the largest suspension given by the ITIA for anti-doping violations.",
+  "summary": "日本网球运动员Santillan因违禁药物被国际网球反兴奋剂机构（ITIA）处以七年禁赛。",
+  "url": "https://www.aljazeera.com/sports/2026/12/23/japans-akira-santillan-given-record-seven-year-tennis-doping-ban?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4625d84cc29a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1715556638615261845,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502729,227 +502956,5 @@
   "pushed": false,
   "sh": 2051420043624072987,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "cacc47aa5f5f2058",
-  "ts": "2026-12-16T21:54:40+08:00",
-  "title": "也门塔伊兹省发生沙特领导的联军袭击事件，造成至少6名道路施工工人死亡，另有5人受伤",
-  "title_zh": "",
-  "body": "自黎明以来，沙特对也门民用区域的袭击已造成21人死亡，另有数十人受伤。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeivwf1848300.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4e8ba2154907",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 614198829017504199,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "28d18fffe101ab2a",
-  "ts": "2026-12-16T21:54:05+08:00",
-  "title": "胡塞武装称也门一营地遭袭致13人死亡",
-  "title_zh": "胡塞武装称也门一营地遭袭致13人死亡",
-  "body": "中新社北京12月16日电 萨那消息：当地时间16日，也门胡塞武装控制的马西拉电视台报道说，胡塞武装卫生部门表示，也门中部安置贝都因部落居民的帐篷区遭袭，造成13人死亡。",
-  "summary": "也门胡塞武装控制的帐篷区遭袭，造成13人死亡。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-16/10750048.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4129bf78cabf",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 14484130815061266561,
-  "reason": "tier=55 ent=1['胡塞'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4c750c22bd73873b",
-  "ts": "2026-12-16T21:53:59+08:00",
-  "title": "外籍人士在浙江邂逅东方文化 感受中国非遗之美",
-  "title_zh": "外籍人士在浙江邂逅东方文化 感受中国非遗之美",
-  "body": "中新社杭州12月16日电 (鲍梦妮)中国外交部主办的第三期经济、社会及文化权利人才研修班学员15日至16日走进浙江金华、杭州。15日在浙江婺剧艺术研究院观看《金猴闹春》等经典片段后，巴哈马外交部人权与人类安全司司长贾妮娜连称“太灵动了”，迫不及待要与“猴王”演员合影。",
-  "summary": "外交部研修班学员在浙江观看婺剧，外籍人士感受非遗之美。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-16/10750050.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "788ddea37e8e",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 17794854261390220167,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cf7bb56f5e733c29",
-  "ts": "2026-12-16T21:53:48+08:00",
-  "title": "中国宝安：下属子公司拟参设合伙企业 间接投资顺应动力电池材料公司",
-  "title_zh": "中国宝安：下属子公司拟参设合伙企业 间接投资顺应动力电池材料公司",
-  "body": "中国宝安(000009)12月16日公告，公司下属子公司江苏贝特瑞拟作为有限合伙人，与中财融商（北京）资本管理有限公司、眉山产投私募基金管理有限公司等共同出资设立北海顺应股权投资合伙企业（有限合伙）（暂定名）。合伙企业认缴出资总额为9亿元，其中江苏贝特瑞拟认缴出资额3000万元，占合伙企业认缴出资总额的3.33%。合伙企业投资标的为四川顺应动力电池材料有限公司，投资方式为股权投资。中国宝安称，下属子公司此次投资旨在围绕正极材料业务布局上游镍资源冶炼环节，锁定先进绿色冶炼技术与稳定原料供应能力。",
-  "summary": "中国宝安子公司拟出资设立合伙企业，投资动力电池材料公司。",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkeivwh6895099.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响电池材料板块相关股票表现。",
-  "cluster_id": "61a2301624e1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 31907500004767375,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "51acb5a8262fb585",
-  "ts": "2026-12-16T21:53:05+08:00",
-  "title": "机构：Anthropic有望凭借新模型和应用实现持续增长",
-  "title_zh": "机构：Anthropic有望凭借新模型和应用实现持续增长",
-  "body": "金十数据12月16日讯，派珀·桑德勒分析师在一份研究报告中表示，Anthropic的营收在六个季度内增至原来的约45倍，但其绝大部分商业化潜力仍有待释放。分析师表示：“持续推出的新模型不断突破成本与性能的边界（推动使用量和消耗量增长），我们认为Anthropic将受益于人工智能行业广泛的利好因素。”分析师指出，这些新模型、新功能以及智能体应用产品有望扩大用户采用范围、提升使用深度，并帮助公司在有序扩大业务规模的同时维持利润率。派珀·桑德勒首次覆盖Anthropic，给予“增持”评级，目标价为170美元。",
-  "summary": "Anthropic营收六个季度增至45倍，商业化潜力待释放。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "人工智能行业利好可能影响相关科技股表现。",
-  "cluster_id": "f071fb40d3d9",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2029259377714299907,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d3474e42b4d5b5c8",
-  "ts": "2026-12-16T21:52:27+08:00",
-  "title": "苹果国行iPhone支持地震预警",
-  "title_zh": "苹果国行iPhone支持地震预警",
-  "body": "【苹果国行iPhone支持地震预警】苹果于12月15日正式推送iOS27.3系统更新。新版本支持公共预警系统的警报推送，包括地震、台风等预警信息。这意味着，国行iPhone终于实现了系统级公共灾害预警信息接收能力。",
-  "summary": "苹果iOS27.3系统更新支持地震等公共预警系统警报推送。",
-  "url": "https://finance.eastmoney.com/a/202612163957138362.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响苹果供应链及消费电子板块。",
-  "cluster_id": "524be1b368c2",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 513162169024736580,
-  "reason": "tier=55 ent=1['苹果'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6c2e207f1dd07c9e",
-  "ts": "2026-12-16T21:52:10+08:00",
-  "title": "贝莱德私募信贷基金第四季度赎回申请率达9.4%",
-  "title_zh": "",
-  "body": "（路透）",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3216286",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "188cef13ac7b",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 13657866012838573205,
-  "reason": "tier=55 ent=1['贝莱德'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "908a4030bfa5ba75",
-  "ts": "2026-12-16T21:51:10+08:00",
-  "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-  "title_zh": "联合健康重组PBM为独立单元，发布2027年展望",
-  "body": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-  "summary": "联合健康将药品福利管理（PBM）业务重组为独立单元，并发布2027年业绩展望。",
-  "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d595c9f19057",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 2050184996589234392,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "448de82f688696a0",
-  "ts": "2026-12-16T21:51:03+08:00",
-  "title": "中央定调明年经济工作主线 这三类群体迎民生利好",
-  "title_zh": "",
-  "body": "晶采观察丨中央定调明年经济工作主线 这三类群体迎民生利好",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10750051.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b14fbf2670f9",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11001522752313463593,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
