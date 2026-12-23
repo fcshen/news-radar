@@ -1,5 +1,29 @@
 [
  {
+  "id": "b95362bdce9c46d2",
+  "ts": "2026-12-24T00:03:43+08:00",
+  "title": "也门武装部队：已对胡塞武装实施913次打击，其中包括80次空袭",
+  "title_zh": "",
+  "body": "在最近的打击中已消灭649名胡塞武装领导人和成员。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfcyaz7343657.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6449f5e42d20",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14449615926521437381,
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "6c99b49a2c233daa",
   "ts": "2026-12-24T00:02:25+08:00",
   "title": "应对恶劣天气 美国新泽西州将进入紧急状态",
@@ -18,7 +42,9 @@
   "cluster_id": "9621a02cd3ce",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 918266134391868288,
@@ -38,16 +64,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响SpaceX股价及卫星通信行业相关ETF表现。",
   "cluster_id": "b1aa2c4e68e9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10088778520797854565,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502967,31 +502994,6 @@
   "pushed": false,
   "sh": 2484761215879507428,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "ce6bac5318516a58",
-  "ts": "2026-12-17T00:01:04+08:00",
-  "title": "光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律",
-  "title_zh": "光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律",
-  "body": "【光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律】近日，中国科学院植物研究所研究团队与合作者利用冷冻电镜技术，成功解析了嗜热蓝藻、莱茵衣藻和挪威云杉三种代表性光合生物中光系统I-光系统II（PSI-PSII）超大复合体的精细结构，首次系统揭示了从原核蓝藻到真核绿藻及陆生植物中PSI-PSII的多样性组装机制，并阐明了两个光系统之间潜在的激发能溢出传递途径。相关研究成果在线发表于《自然》杂志。",
-  "summary": "中国科学院植物研究所团队解析了嗜热蓝藻、莱茵衣藻和挪威云杉中PSI-PSII超大复合体结构。",
-  "url": "https://finance.eastmoney.com/a/202612173957233156.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6c0a9b8345eb",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9946835276606494252,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
