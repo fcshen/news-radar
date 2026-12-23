@@ -1,5 +1,56 @@
 [
  {
+  "id": "920368321e562f6e",
+  "ts": "2026-12-23T09:15:49+08:00",
+  "title": "2026年12月23日银行间外汇市场人民币汇率中间价",
+  "title_zh": "2026年12月23日银行间外汇市场人民币汇率中间价",
+  "body": "美元/人民币报6.7081，上调（人民币贬值）21点； 欧元/人民币报7.1768，上调17点；港元/人民币报0.85629，下调0.2点； 英镑/人民币报8.5807，上调165点；澳元/人民币报4.3619，上调108点； 加元/人民币报4.6746，上调88点；100日元/人民币报4.1493，上调29点； 人民币/俄罗斯卢布报12.3218，下调160点；新西兰元/人民币报3.6139，上调141点； 人民币/林吉特报0.62264，下调15.8点；瑞士法郎/人民币报7.7545，上调118点； 新加坡元/人民币报5.1557，上调11点。",
+  "summary": "人民币对美元等货币汇率多数上调，港元下调。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "汇率变动可能影响跨境资金流动和资产配置。",
+  "cluster_id": "dd885f556eed",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15060693022428153936,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b21479a2977d723c",
+  "ts": "2026-12-23T09:15:25+08:00",
+  "title": "人民币兑美元中间价报6.7081，较上日调低21点",
+  "title_zh": "人民币兑美元中间价报6.7081，较上日调低21点",
+  "body": "人民币兑美元中间价报6.7081，较上日调低21点。 注：人民币中间价由中国外汇交易中心于每日银行间外汇市场开盘前向所有银行间外汇市场做市商询价，并将全部做市商报价作为人民币对美元汇率中间价的计算样本，去掉最高和最低报价后，将剩余做市商报价加权平均得到。人民币汇率中间价是即期银行间外汇交易市场和银行挂牌汇价的最重要参考指标。",
+  "summary": "人民币兑美元中间价下调21点至6.7081。",
+  "url": "https://news.10jqka.com.cn/20261223/c683169819.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "汇率变动可能影响跨境资金流动。",
+  "cluster_id": "d223e9a91326",
+  "sources": [
+   "同花顺7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5346212564892730913,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8290c59b8e36c40a",
   "ts": "2026-12-23T09:15:12+08:00",
   "title": "据报道，普华永道（PwC）多次拒绝为日本电机制造商尼得科（Nidec）的财务报告签字背书，促使普华永道全球高管紧急介入以",
@@ -36,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ef5973a34341",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15133014862076117487,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "1f700a196c837687",
@@ -85,16 +137,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "医药股可能受益，关注合作进展。",
   "cluster_id": "372cf40d6d5d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9761381269239946234,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "13f8b1dc6bdf61b4",
+  "ts": "2026-12-23T09:10:58+08:00",
+  "title": "ETF两市融资融券余额1270.04亿元 增加2.82亿元",
+  "title_zh": "东方财富7×24（media）ETF两市融资融券余额1270.04亿元 增加2.82亿元",
+  "body": "【ETF两市融资融券余额1270.04亿元 增加2.82亿元】数据显示，截至12月22日，ETF两市融资融券余额1270.04亿元，较上个交易日增加2.82亿元。",
+  "summary": "截至12月22日，ETF两市融资融券余额1270.04亿元，较前一日增2.82亿元。",
+  "url": "https://fund.eastmoney.com/a/202612233962047671.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "ETF市场融资融券活跃度提升。",
+  "cluster_id": "812daa0e3b5f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14210046425483708519,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -120,6 +198,31 @@
   "pushed": false,
   "sh": 16459056319937823622,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "ed41129abac632ed",
+  "ts": "2026-12-23T09:10:48+08:00",
+  "title": "12月22日股票型ETF份额变动前三",
+  "title_zh": "12月22日股票型ETF份额变动前三",
+  "body": "【12月22日股票型ETF份额变动前三】数据显示，2026年12月22日，股票型ETF份额增加前三：华泰柏瑞沪深300ETF+30.47亿份、易方达上证科创板50ETF+19.74亿份、华夏上证50ETF+10.74亿份。",
+  "summary": "华泰柏瑞沪深300ETF等三只ETF份额增加。",
+  "url": "https://fund.eastmoney.com/a/202612233962043472.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "可能反映市场对相关板块的看好。",
+  "cluster_id": "c3373ca61f03",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10689214499171942725,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -172,6 +275,31 @@
   "engine": "primary"
  },
  {
+  "id": "1ead2aaa8e28a389",
+  "ts": "2026-12-23T09:08:42+08:00",
+  "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+  "title_zh": "黎巴嫩前总理等50余人被控涉嫌贝鲁特大爆炸案",
+  "body": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+  "summary": "2020年8月4日贝鲁特大爆炸致220余人死伤。",
+  "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "69269ab7ba49",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1211892894444173376,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "06d8535da65ec89d",
   "ts": "2026-12-23T09:08:03+08:00",
   "title": "袁冰妍被判赔超2500万元 影视剧换掉一位女主角有多贵？",
@@ -194,6 +322,31 @@
   "pushed": false,
   "sh": 3569671823913281733,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "bbf3bf39cbacc328",
+  "ts": "2026-12-23T09:07:43+08:00",
+  "title": "PwC international executives rush to limit damage from Japan accounting fraud",
+  "title_zh": "普华永道拒绝为尼得克财务报告签字",
+  "body": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
+  "summary": "普华永道多次拒绝为尼得克财务报告签字",
+  "url": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a35117b8d31d",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 6313527316279860028,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -564,16 +717,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "可能影响相关公司投资布局。",
   "cluster_id": "ba2a5af60088",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6098536991104543674,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -2655,16 +2809,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "ETF资金流入可能反映市场情绪，需关注相关ETF表现。",
   "cluster_id": "cd2af4bf5320",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12928631952631757261,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -502578,156 +502733,5 @@
   "pushed": false,
   "sh": 445648035171614375,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "3e1c09f9379cf93e",
-  "ts": "2026-12-16T11:33:46+08:00",
-  "title": "布伦特原油日内涨1%，现报84.01美元/桶",
-  "title_zh": "",
-  "body": "布伦特原油日内涨1%，现报84.01美元/桶。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkehyss6975140.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f13de722fc37",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14315331905837583103,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "0423f9ea30ea98b1",
-  "ts": "2026-12-16T11:33:43+08:00",
-  "title": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
-  "title_zh": "斯里兰卡败诉：2022年债务违约后债券持有人诉讼",
-  "body": "Sri Lanka lost a legal fight with a bondholder who sued in the US after the South Asian nation defaulted on its debt for the first time in history in 2022 while struggling to stop an economic meltdown.",
-  "summary": "斯里兰卡在2022年首次债务违约后，在美国败诉于一位债券持有人。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/sri-lanka-loses-lawsuit-bondholder-filed-over-2022-debt-default",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 64.0,
-  "level": "L1",
-  "impact": "可能影响新兴市场债券投资情绪",
-  "cluster_id": "5f68bf04051e",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 8164747519394484630,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "54b8befbb82c6993",
-  "ts": "2026-12-16T11:33:32+08:00",
-  "title": "2026年空调行业用户满意度回落 产品与服务体验需优化",
-  "title_zh": "2026年空调行业用户满意度回落 产品与服务体验需优化",
-  "body": "中新网北京12月16日电 (记者 尹倩芸)中国质量协会16日发布2026年空调行业用户满意度测评结果。数据显示，本年度空调行业用户满意度为83分，同比下降2分。",
-  "summary": "2026年空调行业用户满意度83分，同比下降2分。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749544.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "空调行业相关上市公司业绩可能受影响。",
-  "cluster_id": "e5f1f5bfe629",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 8310459114883092698,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "386317f3b08f8f01",
-  "ts": "2026-12-16T11:33:12+08:00",
-  "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
-  "title_zh": "亚洲股市下跌：AI担忧及美联储鹰派预期影响",
-  "body": "",
-  "summary": "亚洲股市因人工智能担忧和美联储鹰派预期而下跌。",
-  "url": "https://www.investing.com/news/stock-market-news/asia-stocks-dip-as-ai-concerns-hawkish-fed-outlook-weigh-5088818",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.4,
-  "level": "L0",
-  "impact": "可能影响科技股和金融股表现",
-  "cluster_id": "3bb014992e61",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14496401106342787440,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "3429ed16a39d4631",
-  "ts": "2026-12-16T11:33:01+08:00",
-  "title": "期货午评：能源金属大涨！多晶硅涨超7%，碳酸锂涨超5%",
-  "title_zh": "期货午评：能源金属大涨！多晶硅涨超7%，碳酸锂涨超5%",
-  "body": "期货午评：早盘收盘，商品涨多跌少，多晶硅涨超7%，碳酸锂涨超5%，氢氧化锂涨超4%，沪锡涨近4%，焦煤、液化石油气、工业硅、聚乙烯涨超3%，跌幅方面，红枣、燃料油跌超2%，苹果跌近2%，豆油、豆二、菜油、低硫燃料油跌超1%。",
-  "summary": "多晶硅涨超7%，碳酸锂涨超5%，部分商品期货上涨，红枣等下跌。",
-  "url": "https://news.10jqka.com.cn/20261216/c682933221.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "能源金属期货上涨可能影响相关A股和ETF表现。",
-  "cluster_id": "8f4cb5b65d64",
-  "sources": [
-   "同花顺7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12231013749094183460,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=8 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "bdc315caae75e529",
-  "ts": "2026-12-16T11:32:43+08:00",
-  "title": "India's top court asks for Air India crash report to be submitted privately",
-  "title_zh": "印度最高法院要求私下审查航空事故报告",
-  "body": "Aviation safety experts have raised concerns over transparency and possible breaches of international aviation rules after India's Supreme Court requested a confidential review of the crash report.",
-  "summary": "印度最高法院要求对航空事故报告进行私下审查，引发航空安全专家对透明度和国际规则可能违规的担忧。",
-  "url": "https://www.channelnewsasia.com/asia/indias-top-court-asks-air-india-crash-report-submitted-privately-6719381",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "22cbc5df5f5d",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 1262556011317988908,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
