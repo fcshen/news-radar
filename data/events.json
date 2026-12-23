@@ -1,5 +1,30 @@
 [
  {
+  "id": "857cf5cbf75c09d3",
+  "ts": "2026-12-23T19:25:57+08:00",
+  "title": "分析师：美元进一步上涨空间或有限，市场已消化美联储加息预期",
+  "title_zh": "分析师：美元进一步上涨空间或有限，市场已消化美联储加息预期",
+  "body": "金十数据12月23日讯，XS.com分析师Simon-Peter Massabni表示，由于市场已充分计入美联储加息预期，美元短期内进一步上涨的空间可能有限。根据LSEG数据，市场预计美联储2027年将累计加息约60个基点，相当于至少加息两次。分析师认为，若美元指数要突破上周创下的21个月高点106.650，市场可能需要开始预期明年加息三次。",
+  "summary": "分析师认为，市场已消化美联储加息预期，美元上涨空间有限。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 62,
+  "level": "L1",
+  "impact": "美元走弱可能影响人民币汇率，进而影响A股和期货市场。",
+  "cluster_id": "f249fc1b4690",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4798739616254629560,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "4d27d6e996579de8",
   "ts": "2026-12-23T19:25:45+08:00",
   "title": "俄罗斯央行：当前价格增长率将在2027年上半年恢复至4%",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "bd5f58126ae4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 400536673508901730,
-  "reason": "tier=55 ent=2['央行', '俄罗斯'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=4 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=2['央行', '俄罗斯'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=4 op=N spread=2 burst=3"
  },
  {
   "id": "e4f30b35238cd156",
@@ -49,6 +75,31 @@
   "engine": "primary"
  },
  {
+  "id": "1213b9d10a5cd306",
+  "ts": "2026-12-23T19:24:39+08:00",
+  "title": "Aura Minerals secures copper-gold rights in Brazil’s Carajás",
+  "title_zh": "Aura Minerals获得巴西Carajás铜金权利",
+  "body": "",
+  "summary": "Aura Minerals在巴西Carajás获得铜金开采权。",
+  "url": "https://www.investing.com/news/company-news/aura-minerals-secures-coppergold-rights-in-brazils-carajas-93CH-5102154",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响相关铜金资源类股票表现。",
+  "cluster_id": "954b6db37771",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2571486706131118405,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "ed73d4a70401ff60",
   "ts": "2026-12-23T19:24:26+08:00",
   "title": "武汉公积金出台新规：初婚初育、多子女家庭货款额度上浮30%",
@@ -71,6 +122,31 @@
   "pushed": false,
   "sh": 7241856397688559659,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "03b0a58787aa4d73",
+  "ts": "2026-12-23T19:24:21+08:00",
+  "title": "Concord Acquisition Corp II extends deadline for business combination to 2027",
+  "title_zh": "康科德收购公司II延长业务合并截止日期至2027",
+  "body": "",
+  "summary": "康科德收购公司II将业务合并截止日期延长至2027年。",
+  "url": "https://www.investing.com/news/sec-filings/concord-acquisition-corp-ii-extends-deadline-for-business-combination-to-2027-93CH-5102153",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b9eac398eab0",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 3559807996770035988,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -199,6 +275,31 @@
   "engine": "primary"
  },
  {
+  "id": "ccab94b5e1d81395",
+  "ts": "2026-12-23T19:21:32+08:00",
+  "title": "万马科技：公司车联网累计连接总量已突破2000万辆",
+  "title_zh": "万马科技：公司车联网累计连接总量已突破2000万辆",
+  "body": "【万马科技：公司车联网累计连接总量已突破2000万辆】12月23日，万马科技在投资者关系活动中表示，公司车联网累计连接总量已突破2000万辆，其中海外市场连接量超过130万辆。",
+  "summary": "万马科技车联网连接量突破2000万辆，海外市场超130万辆。",
+  "url": "https://finance.eastmoney.com/a/202612233962433840.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "车联网业务增长可能影响公司业绩预期。",
+  "cluster_id": "088f0773e1ef",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1767475419280311047,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "21a75a3fcf2274a1",
   "ts": "2026-12-23T19:21:30+08:00",
   "title": "东望时代：控股股东公开征集转让6.00%股份过户完成",
@@ -298,6 +399,31 @@
   "pushed": false,
   "sh": 6716271387368641519,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
+ },
+ {
+  "id": "75e857053ee33203",
+  "ts": "2026-12-23T19:20:50+08:00",
+  "title": "Erste Group downgrades eBay stock rating on restructuring and GameStop deal risk",
+  "title_zh": "Erste Group下调eBay股票评级，关注重组及GameStop交易风险",
+  "body": "",
+  "summary": "Erste Group将eBay股票评级下调，因重组及GameStop交易风险。",
+  "url": "https://www.investing.com/news/analyst-ratings/erste-group-downgrades-ebay-stock-rating-on-restructuring-and-gamestop-deal-risk-93CH-5102142",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "关注电商及科技股风险，可能影响相关ETF表现。",
+  "cluster_id": "dcdf5721a274",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6205217169541486305,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "5f4ff47291163453",
@@ -576,6 +702,56 @@
   "engine": "primary"
  },
  {
+  "id": "d19f601c168bd232",
+  "ts": "2026-12-23T19:18:37+08:00",
+  "title": "Analysis-Fertilizer maker CF faces dimmer outlook after Iran war windfall",
+  "title_zh": "分析：化肥制造商CF在伊朗战争意外收益后前景黯淡",
+  "body": "",
+  "summary": "化肥制造商CF因伊朗战争意外收益，但前景可能变差。",
+  "url": "https://www.investing.com/news/stock-market-news/analysisfertilizer-maker-cf-faces-dimmer-outlook-after-iran-war-windfall-5102096",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.7,
+  "level": "L0",
+  "impact": "化肥行业相关ETF和期货可能受影响",
+  "cluster_id": "8b6773c93c20",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8011750211800635464,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "fc87853e9637e91b",
+  "ts": "2026-12-23T19:18:20+08:00",
+  "title": "Trump to sign first farm bill since 2018 at Mar-a-Lago",
+  "title_zh": "特朗普将在Mar-a-Lago签署2018年以来首份农业法案",
+  "body": "",
+  "summary": "美国总统特朗普计划在Mar-a-Lago签署自2018年以来的首份农业法案。",
+  "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ef0a102b453a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5203294747815955337,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "02207686c643ea82",
   "ts": "2026-12-23T19:17:56+08:00",
   "title": "青海：数量、质量、生态“三位一体”严守耕地保护红线",
@@ -648,6 +824,31 @@
   "pushed": false,
   "sh": 16495017442639054936,
   "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "9e867b8134ecf2a8",
+  "ts": "2026-12-23T19:17:07+08:00",
+  "title": "Blueport Acquisition shareholders to vote on SingAuto business combination and Abu Dhabi asset sale",
+  "title_zh": "Blueport 收购股东将投票决定 SingAuto 业务合并和阿布扎比资产出售",
+  "body": "",
+  "summary": "Blueport 收购案股东将就 SingAuto 业务合并及阿布扎比资产出售进行投票。",
+  "url": "https://www.investing.com/news/sec-filings/blueport-acquisition-shareholders-to-vote-on-singauto-business-combination-and-abu-dhabi-asset-sale-93CH-5102134",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "540cd803535c",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 17315865651300721205,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "8703058f6bef59bf",
@@ -502742,207 +502943,5 @@
   "pushed": false,
   "sh": 11180219363706339630,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "c6110774d71f0c3d",
-  "ts": "2026-12-16T20:00:10+08:00",
-  "title": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
-  "title_zh": "特朗普和习近平在G20峰会上的肢体语言：是真挚友谊还是政治表演？",
-  "body": "From friendly pats on the arm during the G20 summit to walking into Monday’s Mar-a-Lago banquet side by side, the body language between Chinese President Xi Jinping and US President Donald Trump was a striking display of personal diplomacy. Despite persistent friction over tariffs, AI and export controls, the two leaders spent much of the summit side by side, projecting a calibrated rapport that blended Trump’s tactile exuberance with Xi’s trademark composure. The choreography of warmth began as...",
-  "summary": "从G20峰会期间的友善拍臂，到周一并肩步入海湖庄园的晚宴，中国国家主席习近平和美国总统唐纳德·特朗普之间的肢体语言令人印象深刻地展现了个人外交。",
-  "url": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 77.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "9a5cc728491e",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 9805745059452195185,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "template",
-  "tries": 1
- },
- {
-  "id": "124600c95d354078",
-  "ts": "2026-12-16T20:00:01+08:00",
-  "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
-  "title_zh": "民主党提案暂停SpaceX联邦资金，直至完成Starlink调查",
-  "body": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-  "summary": "民主党提出法案，要求暂停对SpaceX的新政府资金和发射许可，直至完成对Starlink的调查。",
-  "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 64.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "c82ac98f6d35",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 9296284890973426052,
-  "reason": "tier=80 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "6ab224d803ea06fe",
-  "ts": "2026-12-16T20:00:01+08:00",
-  "title": "The mortgage market is 'frozen,' says MBA economist",
-  "title_zh": "MBA经济学家称：抵押贷款市场‘冻结’",
-  "body": "Mortgage demand hasn't been moving for several weeks, even as interest rates come down very slightly. Borrowers and buyers alike are finding little incentive.",
-  "summary": "抵押贷款需求数周未动，尽管利率略有下降。",
-  "url": "https://www.cnbc.com/2026/12/16/the-mortgage-market-is-frozen-says-mba-economist.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.1,
-  "level": "L0",
-  "impact": "房贷市场冻结可能影响相关金融产品需求。",
-  "cluster_id": "990e6146531b",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 9350607754374828235,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "746c71d37259e14c",
-  "ts": "2026-12-16T20:00:01+08:00",
-  "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-  "title_zh": "美国交通部寻求国会501亿美元重建空中交通系统",
-  "body": "The Department of Transportation is asking Congress for $50.1 billion to rebuild the national airspace system and make it faster and more resilient.",
-  "summary": "美国交通部向国会申请501亿美元资金，用于重建空中交通系统，提高其速度和弹性。",
-  "url": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e0fa862e2a5a",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 4530001544468198622,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "0b729c6878e574e2",
-  "ts": "2026-12-16T20:00:00+08:00",
-  "title": "After Six Years of Bond Losses, 5% Yields Lure Wall Street Back",
-  "title_zh": "华尔街资金经理押注美国债券惨淡行情或告终",
-  "body": "Money managers across Wall Street are wagering that a brutal run for US bonds may finally be inching toward an end.",
-  "summary": "华尔街资金经理押注美国债券市场可能结束连续六年亏损。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 54.0,
-  "level": "L1",
-  "impact": "美债市场动态可能影响全球资金流向，需关注其对A股、ETF及期货市场的影响。",
-  "cluster_id": "e70622ef4b21",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 7244810786523054428,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=8 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f8d4f74b592ad8b8",
-  "ts": "2026-12-16T19:59:41+08:00",
-  "title": "立讯精密：2026年第三季度A股每10股派现金红利0.600549元",
-  "title_zh": "立讯精密：2026年第三季度A股每10股派现金红利0.600549元",
-  "body": "立讯精密公告，公司2026年第三季度权益分派方案为：以截至公告披露日的总股本77.47亿股（其中A股总股本73.51亿股，H股总股本3.96亿股）为基数实施权益分派。A股权益分派以剔除回购专户持有2862.12万股后的A股总股本73.23亿股为基数，向A股股东每10股派发现金红利0.600549元（含税），合计派发现金4.4亿元（含税），不送红股，不以公积金转增股本。本次权益分派股权登记日为2026年12月22日，除权除息日为2026年12月23日。自本次权益分派除权除息之日起，公司回购价格上限由86.55元/股调整为86.49元/股。",
-  "summary": "立讯精密2026年第三季度向A股股东派发现金红利，每10股0.600549元。",
-  "url": "https://news.10jqka.com.cn/20261216/c682959189.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "可能影响立讯精密股价及投资者情绪。",
-  "cluster_id": "b1c378254be8",
-  "sources": [
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15026618839202816644,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a9e54a5d3182dcc6",
-  "ts": "2026-12-16T19:59:04+08:00",
-  "title": "Italy's Brunello Cucinelli investigates reports of hacker attack",
-  "title_zh": "意大利 Brunello Cucinelli 调查黑客攻击报道",
-  "body": "",
-  "summary": "意大利奢侈品牌 Brunello Cucinelli 正调查有关黑客攻击的报道。",
-  "url": "https://www.channelnewsasia.com/business/italys-brunello-cucinelli-investigates-reports-hacker-attack-6720431",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1a5eee2686ca",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 10004346622762227978,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "2a21b0a135f0d1c8",
-  "ts": "2026-12-16T19:59:00+08:00",
-  "title": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
-  "title_zh": "Can I ask for more severance pay? I’m scared they’ll just fire me.",
-  "body": "“I opted out of going through a formal PIP process, and that choice is saving everyone so much time and effort.”",
-  "summary": "员工选择不进行正式PIP流程，节省时间和精力。",
-  "url": "https://www.marketwatch.com/story/whats-a-smart-way-to-ask-for-more-severance-pay-im-scared-theyll-retract-the-offer-and-just-fire-me-eb252dc8?mod=mw_rss_topstories",
-  "source": "MarketWatch",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "096f5dbeab29",
-  "sources": [
-   "MarketWatch"
-  ],
-  "pushed": false,
-  "sh": 10328522378114685047,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
