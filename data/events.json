@@ -1,5 +1,31 @@
 [
  {
+  "id": "1449dd1f12bcc875",
+  "ts": "2026-12-24T04:41:16+08:00",
+  "title": "三菱日联：明年美债2y或因美联储转向降息而降至3.75%",
+  "title_zh": "三菱日联：明年美债2y或因美联储转向降息而降至3.75%",
+  "body": "金十数据12月24日讯，三菱日联预计，美联储可能因金融环境持续收紧及经济增长放缓而转向降息，推动美国国债收益率下行。该行策略师在周二报告中指出，当前金融条件收紧程度可能超出美联储的预期，市场定价的明年两次加息未必能够实现，美联储可能在第一季度至少加息一次，随后于年内转向降息。三菱日联预计，2027年底美国两年期国债收益率将降至3.75%，10年期收益率将降至4.375%。这一预测与华尔街多数大型银行预期相反。目前市场互换交易仍充分计入明年夏季前两次加息。三菱日联认为，若美联储长期维持紧缩政策，叠加AI投资及股市财富效应减弱，可能加剧经济放缓，迫使美联储采取比市场预期更大力度的宽松措施。",
+  "summary": "三菱日联预计美联储明年可能转向降息，推动美债收益率下行。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 98.2,
+  "level": "L3",
+  "impact": "美债收益率下降可能影响全球资金流向，需关注其对A股、ETF及期货市场的影响。",
+  "cluster_id": "3a73a46e584e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 11609968023866508991,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=4 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "6bc0f1f34e5fa847",
   "ts": "2026-12-24T04:33:37+08:00",
   "title": "现货黄金站上3620美元/盎司",
@@ -315,17 +341,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "美元指数上涨可能影响全球货币市场，间接影响A股、ETF、期货市场。",
   "cluster_id": "ed02fda1954b",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12954919081950511732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -502973,30 +503000,5 @@
   "sh": 1267197639012983913,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "4bdb9f678e8589a4",
-  "ts": "2026-12-17T03:26:51+08:00",
-  "title": "美国财长贝森特：G20峰会将于明年在爱丁堡举行",
-  "title_zh": "",
-  "body": "美国财长贝森特：G20峰会将于明年在爱丁堡举行。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkeknty6659130.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ec7511949552",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2219579704840425893,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
