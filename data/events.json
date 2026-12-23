@@ -1,5 +1,30 @@
 [
  {
+  "id": "01ac2b9f48347fad",
+  "ts": "2026-12-24T01:51:19+08:00",
+  "title": "乌拉圭宣布明年1月1日起对中国公民实施免签政策",
+  "title_zh": "乌拉圭明年1月1日起对中国公民免签",
+  "body": "当地时间12月22日，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免签条件的中国公民可经五个指定口岸入境，最长停留期限为90天，并可申请延长90天。（央视新闻）",
+  "summary": "乌拉圭将于2027年1月1日起对中国公民实施免签政策，停留期限最长90天。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeeks7566734.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8bc587d8b28d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14025548864370484097,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "afee32870c2500dc",
   "ts": "2026-12-24T01:49:22+08:00",
   "title": "达拉斯联储11月核心PCE物价指数年化环比上升2.4%，10月为上升2.8%",
@@ -132,16 +157,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "deaf0e2063c0",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9578475994843843171,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -207,17 +233,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "90e29e0bd245",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1367948369807281881,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "8a743fbc57624431",
@@ -466,6 +493,31 @@
   "pushed": false,
   "sh": 1033340111069036795,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "61d56cf4a3d230bf",
+  "ts": "2026-12-24T01:36:55+08:00",
+  "title": "Argentina approves tax breaks to attract AI data centre investment",
+  "title_zh": "阿根廷批准税收减免吸引AI数据中心投资",
+  "body": "Milei seeks to boost the economy ahead of next year s elections, but critics warn of risks to water and energy supplies.",
+  "summary": "阿根廷批准税收减免政策，旨在吸引AI数据中心投资。",
+  "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "可能影响科技股表现，需关注相关行业动态。",
+  "cluster_id": "fbc27f75bd5f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 311563138469628426,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -502931,57 +502983,6 @@
   ],
   "pushed": false,
   "sh": 15210466907943971801,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "54b6bdcf7d0555ce",
-  "ts": "2026-12-17T01:20:47+08:00",
-  "title": "L’Oreal, EssilorLuxottica Agree to Buy Minority Stakes in Armani",
-  "title_zh": "L’Oreal、EssilorLuxottica 约定收购 Armani 少数股权",
-  "body": "L’Oreal SA and EssilorLuxottica SA agreed to buy a combined 12% stake in Giorgio Armani SpA, deepening their longstanding commercial ties with the Italian fashion company.",
-  "summary": "L’Oreal 和 EssilorLuxottica 约定共同收购 Giorgio Armani 12%股权。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-16/l-oreal-essilorluxottica-agree-to-buy-minority-stakes-in-armani",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7cf0c8cfc44c",
-  "sources": [
-   "Bloomberg Markets",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 86755360654109446,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "75f522dc1b48413f",
-  "ts": "2026-12-17T01:19:48+08:00",
-  "title": "Wall Street holding gains as stocks find some footing after volatile trading",
-  "title_zh": "华尔街维持涨势 股票在波动交易后稳定",
-  "body": "",
-  "summary": "华尔街股市在波动交易后保持涨势，部分股票稳定。",
-  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-as-rate-hike-fears-tech-losses-batter-wall-st-5088692",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "市场情绪可能受到正面影响，关注相关板块表现。",
-  "cluster_id": "971b6998811c",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1230369061562710325,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
