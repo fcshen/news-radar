@@ -1,5 +1,54 @@
 [
  {
+  "id": "7a2b3bfefc9ffaa2",
+  "ts": "2026-12-23T23:49:25+08:00",
+  "title": "也门政府武装部队：在我们最近的打击中，消灭了649名胡塞武装的领导人和成员",
+  "title_zh": "",
+  "body": "也门政府武装部队：在我们最近的打击中，消灭了649名胡塞武装的领导人和成员。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4908770b226b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13845564045602980100,
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "dea6c2e539aff4a7",
+  "ts": "2026-12-23T23:47:24+08:00",
+  "title": "美民主党参议员要求审查美国联邦统计机构独立性及数据公信力",
+  "title_zh": "美民主党参议员要求审查美国联邦统计机构独立性及数据公信力",
+  "body": "金十数据12月23日讯，美国民主党参议员伊丽莎白·沃伦要求国会下属的无党派监督机构对负责发布就业数据、人口普查数据及其他重要经济指标的联邦统计机构进行审查，重点评估其独立性、运作能力和数据完整性。沃伦与另外两名民主党参议员在致美国政府问责局的信函中表示：“自2025年1月以来，多个统计机构和办公室经历了大规模人员削减、缺乏透明度且存在争议的政策调整，以及数据收集规模缩减。这些变化都在损害联邦统计数据的公信力。”这封日期为12月22日的信函将特朗普政府的相关举措称为对联邦统计体系的“持续攻击”。",
+  "summary": "民主党参议员要求审查美国联邦统计机构独立性及数据公信力，指其自2025年1月以来经历人员削减、政策调整和数据收集缩减。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响数据公信力，进而影响经济指标解读",
+  "cluster_id": "318a0ea42008",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13629465520027347441,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "412dd246432fb8d4",
   "ts": "2026-12-23T23:46:43+08:00",
   "title": "俄罗斯国防部：打击了黑海一艘向乌克兰切尔诺莫斯克港运送军事物资的船只",
@@ -22,6 +71,31 @@
   "pushed": false,
   "sh": 4802227047633582723,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "5f406ce3ef9dd40f",
+  "ts": "2026-12-23T23:46:39+08:00",
+  "title": "瑞穗金融集团旗下证券业务部门计划向日本个人投资者引入更多美国股票发行项目，进一步扩大其在Anthropic和SpaceX",
+  "title_zh": "瑞穗金融集团证券业务计划引入更多美国股票发行项目",
+  "body": "大型IPO项目中担任日本市场份额主承销商所取得的成功。瑞穗证券总裁滨本义郎表示，公司正在考虑扩大日本零售投资者可参与的产品范围，纳入更多美国上市公司的股票发行项目。这些发行将采用一种名为“非上市公开发行”的机制。通过该机制，发行公司无需在日本当地交易所上市，即可直接向日本散户投资者出售股票。随着美国科技公司寻求筹集更多资金，以支持全球人工智能基础设施建设，跨境股票承销业务正受到越来越多关注。（彭博）",
+  "summary": "瑞穗证券计划向日本个人投资者引入更多美国股票发行项目，采用非上市公开发行机制。",
+  "url": "https://wallstreetcn.com/livenews/3219902",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "美科技公司融资或影响相关ETF表现。",
+  "cluster_id": "3dc22cd3b9dc",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 5673642050606137237,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "49dcbe07afa533c7",
@@ -71,6 +145,31 @@
   "pushed": false,
   "sh": 8831424486763586995,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "33813dd198710706",
+  "ts": "2026-12-23T23:44:32+08:00",
+  "title": "Exclusive: Nayax CEO on growth, new markets, and path to $1 billion in revenue",
+  "title_zh": "Nayax CEO谈增长、新市场及营收达10亿美元的路径",
+  "body": "",
+  "summary": "Nayax CEO讨论公司增长策略、拓展新市场及实现10亿美元营收目标。",
+  "url": "https://www.investing.com/news/stock-market-news/exclusive-nayax-ceo-on-growth-new-markets-and-path-to-1-billion-in-revenue-5102585",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能引发投资者关注Nayax及其业务发展，影响相关股票表现。",
+  "cluster_id": "76eed016745b",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9709229119672953342,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "1ec6d897e4f1b613",
@@ -443,6 +542,31 @@
   "engine": "primary"
  },
  {
+  "id": "c45a56e849fe40c0",
+  "ts": "2026-12-23T23:33:46+08:00",
+  "title": "Anthropic, SpaceX among market cap stock movers on Wednesday",
+  "title_zh": "Anthropic、SpaceX 市值变动周三影响市场",
+  "body": "",
+  "summary": "Anthropic 和 SpaceX 周三市值变动。",
+  "url": "https://www.investing.com/news/stock-market-news/anthropic-spacex-among-market-cap-stock-movers-on-wednesday-93CH-5102582",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "科技股可能受影响。",
+  "cluster_id": "85355584e3aa",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 12783832592923673107,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8e820ebb38acde48",
   "ts": "2026-12-23T23:32:58+08:00",
   "title": "一“码”一“单”见证金融高水平开放步伐加快",
@@ -492,6 +616,31 @@
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "625aa074f5654bbf",
+  "ts": "2026-12-23T23:32:07+08:00",
+  "title": "Crude Oil Inventories Rise, Defying Forecasts and Previous Trends",
+  "title_zh": "原油库存上升，违逆预期及先前趋势",
+  "body": "",
+  "summary": "原油库存意外增加，超出预期。",
+  "url": "https://www.investing.com/news/economic-indicators/crude-oil-inventories-rise-defying-forecasts-and-previous-trends-93CH-5102581",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "905cfea12af3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11380039285666992473,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "09b15ca47da09011",
   "ts": "2026-12-23T23:31:09+08:00",
   "title": "美国至12月18日当周EIA车用汽油总产量引伸需求数据 957.44万桶/日，前值938.49万桶/日",
@@ -515,6 +664,31 @@
   "pushed": false,
   "sh": 15064529642623919913,
   "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4f00e17e555b8bb5",
+  "ts": "2026-12-23T23:30:59+08:00",
+  "title": "Progressive officer Steven Broz sells $277,780 in common stock",
+  "title_zh": "Progressive高管Steven Broz出售27.77万美元普通股",
+  "body": "",
+  "summary": "Progressive公司高管Steven Broz出售价值27.77万美元的普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/progressive-officer-steven-broz-sells-277780-in-common-stock-93CH-5102579",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e11e14b54124",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9290948647895979521,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -604,16 +778,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "稀土行业及芯片相关企业可能受影响。",
   "cluster_id": "46e528a27218",
   "sources": [
-   "OilPrice"
+   "OilPrice",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 231865204266486697,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -2393,17 +2568,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "可能影响当地化工行业相关企业股价。",
   "cluster_id": "abc4bc08a88a",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 278865488588256702,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -502799,179 +502975,5 @@
   "pushed": false,
   "sh": 946636565655782662,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "0249e37f15d649c1",
-  "ts": "2026-12-16T23:52:30+08:00",
-  "title": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议",
-  "title_zh": "意法半导体扩大与亚马逊云科技合作 再签数十亿美元供应协议",
-  "body": "意法半导体扩大了与亚马逊云科技(AWS)的合作关系，与这家美国科技公司签署第二份价值数十亿美元的供应协议，为人工智能数据中心提供激光器。意法半导体周三在声明中表示，协议包含认股权证，给予亚马逊旗下AWS最多购买1,360万股该公司股票的权利，相关权证将分批归属。认股权证的初始行权价约为40.80美元，归属期为七年。意法半导体微控制器业务集团总裁Remi el-Ouazzane在媒体电话会议上表示，这项价值数十亿美元的协议是在今年2月宣布的协议基础上进一步扩大合作，预计从2028年开始对公司业绩产生影响。公司拒绝进一步透露协议的具体金额或期限。",
-  "summary": "意法半导体与亚马逊云科技签署数十亿美元供应协议，提供激光器。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "半导体行业合作增加，可能影响相关公司股价。",
-  "cluster_id": "b163aac4e697",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 6064005839811798047,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "5638a98f861937bb",
-  "ts": "2026-12-16T23:52:04+08:00",
-  "title": "Arm Holdings：Arm与Anthropic携手合作，将AI智能体连接至物理世界",
-  "title_zh": "",
-  "body": "Arm Holdings：Arm与Anthropic携手合作，将AI智能体连接至物理世界。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaeq1042505.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d92663b02de9",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 10458704834949719822,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "c3e57c60562dee8d",
-  "ts": "2026-12-16T23:51:57+08:00",
-  "title": "欧盟与印度正式签署贸易协定，降低对美依赖",
-  "title_zh": "欧盟与印度正式签署贸易协定，降低对美依赖",
-  "body": "金十数据12月16日讯，印度与欧盟周三正式签署贸易协定，结束近20年的谈判，旨在应对特朗普关税政策及全球贸易不确定性，推动贸易关系和供应链多元化。根据协议，双方将分阶段取消或降低欧盟对印度96.6%的出口商品及印度对欧盟99.5%的出口商品关税，印度还将允许最多25万辆欧洲制造的汽车以优惠税率进入其市场。印度与欧盟合计占全球经济总量的25%及全球贸易的三分之一，该协议仍需获得欧洲议会批准。双方还计划深化半导体、人工智能及量子计算等战略技术合作，并加强医药和清洁能源供应链。不过，印度与俄罗斯的长期关系及其采购俄罗斯石油的问题，仍是双方存在的重要分歧。",
-  "summary": "印度与欧盟签署贸易协定，取消大部分关税，深化技术合作。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 67.2,
-  "level": "L1",
-  "impact": "可能影响全球贸易格局，需关注相关行业及国家政策变化。",
-  "cluster_id": "7f1b54c951c1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11839941314762227763,
-  "reason": "tier=55 ent=2['印度', '欧盟'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "049d2888c3320fdf",
-  "ts": "2026-12-16T23:47:27+08:00",
-  "title": "英国金融行为监管局（FCA）官员 Rathi 表示，将在2月16日前争取与尽可能多的贷款机构就汽车金融赔偿的结构化时间表",
-  "title_zh": "",
-  "body": "达成一致。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-16/detail-inkekaeq1041162.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8f7e2211f9c7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2639641455493768983,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "8118340a5299b1de",
-  "ts": "2026-12-16T23:47:17+08:00",
-  "title": "据以色列媒体：总理埃森科特听取了今天早些时候在叙利亚南部发生的事件详情汇报",
-  "title_zh": "",
-  "body": "总理下令对事件经过展开全面深入调查，并提供一切必要的医疗援助和撤离工作支持。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "86cedae7b4df",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9266794547666544941,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a95203174fd7aad7",
-  "ts": "2026-12-16T23:47:14+08:00",
-  "title": "Beyond politics: Viral moments from this year’s G20 summit",
-  "title_zh": "G20峰会：病毒式瞬间",
-  "body": "G20 summits are never short of viral moments as world leaders meet, greet, and interact. This year was no exception.",
-  "summary": "今年G20峰会涌现多个病毒式瞬间。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/beyond-politics-viral-moments-from-this-years-g20-summit?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1a79902bf054",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9548835767075508583,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1d44ecf417f791b3",
-  "ts": "2026-12-16T23:46:57+08:00",
-  "title": "遭美方扣押的俄罗斯记者获释回国",
-  "title_zh": "",
-  "body": "据俄罗斯方面16日消息，此前在美国被扣押的俄罗斯第一频道电视台记者米哈伊尔·阿金琴科已获释，正在乘机返回俄罗斯。（央视新闻）",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 58.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "ae83978ede06",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1236819836788478549,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
