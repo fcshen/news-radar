@@ -1,5 +1,53 @@
 [
  {
+  "id": "afee32870c2500dc",
+  "ts": "2026-12-24T01:49:22+08:00",
+  "title": "达拉斯联储11月核心PCE物价指数年化环比上升2.4%，10月为上升2.8%",
+  "title_zh": "",
+  "body": "达拉斯联储11月核心PCE物价指数年化环比上升2.4%，10月为上升2.8%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1387203.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f57e692a3167",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16750699068037271163,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "424ebf66ec4bd581",
+  "ts": "2026-12-24T01:48:05+08:00",
+  "title": "OpenAI：目前正通过Voyager向部分企业和研究机构提供提前体验，希望借此降低动画制作门槛，让个人创作者和小型团队",
+  "title_zh": "",
+  "body": "也能完成以往需要大型制作团队才能实现的项目。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fb849aff4e1d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2695355567229084458,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "9dbd74c2a54ad37e",
   "ts": "2026-12-24T01:47:44+08:00",
   "title": "OpenAI：模型还支持生成与画面动作同步的音效",
@@ -2304,16 +2352,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关公司股价及投资者情绪。",
   "cluster_id": "f2d941f4b1a6",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11655585835825538929,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502934,56 +502983,6 @@
   "pushed": false,
   "sh": 1230369061562710325,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "27417f0f55269570",
-  "ts": "2026-12-17T01:18:01+08:00",
-  "title": "也门胡塞武装：在过去24小时内，沙特战斗机进行了97次空袭和导弹攻击，目标是萨达、塔伊兹、拉赫吉、阿尔乔夫、马里布、达赫",
-  "title_zh": "也门胡塞武装：沙特战斗机近24小时空袭多省",
-  "body": "和伊布等省的民用设施。自冲突升级以来，沙特和美国的空袭总数已达到8024次。",
-  "summary": "沙特近24小时对也门多省进行97次空袭和导弹攻击。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "中东地缘政治紧张，可能影响能源市场。",
-  "cluster_id": "60fe3db2b106",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6476347867889006290,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=15 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2f8c09e98a22fc69",
-  "ts": "2026-12-17T01:17:53+08:00",
-  "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-  "title_zh": "特朗普政府下，污染者未受惩罚：有毒气体和柴油泄漏案件减少",
-  "body": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-  "summary": "特朗普政府时期，对违反清洁空气法和清洁水法的公司提起的案件大幅减少。",
-  "url": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "75a1b523e836",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 5917121905456676652,
-  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
