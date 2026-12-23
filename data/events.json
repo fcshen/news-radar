@@ -1,5 +1,30 @@
 [
  {
+  "id": "14de7395b60f6c2b",
+  "ts": "2026-12-24T02:57:51+08:00",
+  "title": "阿拉伯议员艾哈迈德·提比当选以色列议会卫生委员会主席后，以色列右翼议员对此表示抗议，称这一任命“可耻”",
+  "title_zh": "阿拉伯议员艾哈迈德·提比当选以色列议会卫生委员会主席，右翼议员抗议",
+  "body": "阿拉伯议员艾哈迈德·提比当选以色列议会卫生委员会主席后，以色列右翼议员对此表示抗议，称这一任命“可耻”。",
+  "summary": "阿拉伯议员艾哈迈德·提比当选以色列议会卫生委员会主席，以色列右翼议员表示抗议。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfeekk1415806.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0e8aedc479ac",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6748875563133253660,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e06440b57f194662",
   "ts": "2026-12-24T02:57:11+08:00",
   "title": "一名以色列高级官员表示，各方打算制定一项联合行动计划，并在此基础上推进",
@@ -109,17 +134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9cd5c37f124a",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 245980611364486304,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -160,16 +186,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "可能增加全球增长主题ETF投资机会。",
   "cluster_id": "53059e21c477",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13754155318625198831,
-  "reason": "tier=55 ent=1['高盛'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['高盛'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -384,18 +411,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "d6b04f3b0297",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6919025292289275262,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "a2d4b2241acb3325",
@@ -1027,16 +1055,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "美债收益率走低，或影响全球资金流向。",
   "cluster_id": "7d8639adfbb4",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9352316857552471915,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -502941,31 +502970,6 @@
   "pushed": false,
   "sh": 14921321645040689236,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d8244fa62d767cf8",
-  "ts": "2026-12-17T02:19:10+08:00",
-  "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-  "title_zh": "‘圣诞老人’上涨行情存疑，如何对冲",
-  "body": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
-  "summary": "Mike Khouw展示如何通过QQQ的1月看跌期权策略对冲科技股进一步下跌。",
-  "url": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "科技股投资者可考虑期权策略对冲风险。",
-  "cluster_id": "3903307c8ed0",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 756785226624355367,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
