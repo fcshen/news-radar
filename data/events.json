@@ -1,5 +1,30 @@
 [
  {
+  "id": "4f81fb96f98fcd56",
+  "ts": "2026-12-24T06:57:24+08:00",
+  "title": "英矽智能创始人：公司正彻底停用Claude",
+  "title_zh": "英矽智能创始人：公司正彻底停用Claude",
+  "body": "据上海证券报，英矽智能创始人兼联合首席执行官亚历克斯·扎沃洛科夫（Alex Zhavoronkov）12月22日在X上发文称，公司正彻底停用Claude。扎沃洛科夫表示，在英矽智能，公司发现甚至无法对Claude在药物研发任务中的表现进行恰当的基准评测，但现在按照公司政策正在彻底停用Claude。他称，就在不久前，Anthropic还可能收购或入股英矽智能，如今却成了公司的竞争对手。英矽智能是AI制药领域独角兽企业，2025年已在港交所上市，2026年密集达成多项全球商业化合作，累计对外授权交易潜在总额近110亿美元；今年7月启动首款AI驱动发现的候选药物Rentosertib口服治疗特发性肺纤维化的III期临床试验。",
+  "summary": "英矽智能宣布停用Claude，称无法对其在药物研发中的表现进行评估。",
+  "url": "https://news.10jqka.com.cn/20261224/c683209414.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "英矽智能股价可能受影响。",
+  "cluster_id": "cf32b218b7a1",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 82559636279988609,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5b7a76888656a452",
   "ts": "2026-12-24T06:55:32+08:00",
   "title": "据《香港经济日报》报道，针对日益增长的与人工智能相关的网络安全风险及潜在诈骗，香港金融管理局（HKMA）要求银行在圣诞和",
@@ -70,10 +95,11 @@
   "sources": [
    "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 11885493076956518848,
   "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "604656d9c1443fd3",
@@ -368,10 +394,11 @@
   "sources": [
    "Investing.com"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5062217946454649245,
   "reason": "tier=55 ent=3['SEC', 'micron'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=12 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "7481a2aa509d772e",
@@ -546,10 +573,11 @@
   "sources": [
    "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6511756685934177580,
   "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "454a96ca6654b007",
@@ -749,6 +777,31 @@
   "pushed": false,
   "sh": 5838983585595713297,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "aa1e7c83aadaed04",
+  "ts": "2026-12-24T06:29:53+08:00",
+  "title": "AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单)",
+  "title_zh": "AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单)",
+  "body": "【AI制药带火“卖铲人”！基因测序迎景气周期 多股获融资加仓(名单)】AI制药热潮带动基因测序仪需求，生命科学设备商成\"卖铲人\"。机构认为，医疗器械行业拐点已至，创新与出海双击值得关注。",
+  "summary": "AI制药推动基因测序需求，生命科学设备商受益，医疗器械行业拐点显现。",
+  "url": "https://finance.eastmoney.com/a/202612243962707510.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "医疗器械板块可能受提振，关注相关个股和ETF表现。",
+  "cluster_id": "6bd9ba4dea61",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 933764975644585290,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -502990,56 +503043,6 @@
   "pushed": false,
   "sh": 2841366658720003931,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "cacca39d672f7291",
-  "ts": "2026-12-17T05:37:30+08:00",
-  "title": "以色列国防部长利伯曼与美国国防部长赫格塞思就伊朗威胁及地区稳定问题举行会谈，双方同意近期会面",
-  "title_zh": "以色列国防部长利伯曼与美国国防部长赫格塞思会谈",
-  "body": "以色列国防部长利伯曼与美国国防部长赫格塞思就伊朗威胁及地区稳定问题举行会谈，双方同意近期会面。",
-  "summary": "以色列国防部长与美国国防部长就伊朗威胁及地区稳定问题会谈，双方同意近期再会。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekszv1575657.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "中东地区局势影响全球能源市场，可能影响相关行业表现。",
-  "cluster_id": "8a4db081f163",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13160682425461173782,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a581581cbd5c322a",
-  "ts": "2026-12-17T05:36:43+08:00",
-  "title": "Nu Skin Enterprises updates bylaws to include exclusive forum provisions",
-  "title_zh": "Nu Skin Enterprises 更新章程包括专属法庭条款",
-  "body": "",
-  "summary": "Nu Skin Enterprises 更新公司章程，新增专属法庭条款。",
-  "url": "https://www.investing.com/news/sec-filings/nu-skin-enterprises-updates-bylaws-to-include-exclusive-forum-provisions-93CH-5091077",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b7b592da65f2",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10867864300601778466,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
