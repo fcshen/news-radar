@@ -1,5 +1,31 @@
 [
  {
+  "id": "d42e2cbbc41b3bdd",
+  "ts": "2026-12-25T03:23:13+08:00",
+  "title": "配合美国封锁措施 以色列据称制定对伊军事行动方案",
+  "title_zh": "配合美国封锁措施 以色列据称制定对伊军事行动方案",
+  "body": "以色列总理埃森科特周四召开安全内阁会议，向部长通报首次会见美国总统特朗普的情况。埃森科特正优先确定伊朗境内的潜在打击目标，并协调军方与政治层面的行动计划。埃森科特还向内阁表示，以色列正在制定一项军事行动方案，以配合美国对伊朗实施的封锁。",
+  "summary": "以色列总理召开安全内阁会议，讨论对伊军事行动方案。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7227312.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "中东地区局势紧张，或影响能源市场。",
+  "cluster_id": "7e6145bffaa5",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1350448807882007216,
+  "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "95d553f13c79d0bf",
   "ts": "2026-12-25T03:19:55+08:00",
   "title": "内塔尼亚胡表示，伊朗正试图恢复其核能力，并发展针对以色列的其他威胁；他还表示，一项联合行动已经决定，但被多次推迟",
@@ -22,6 +48,31 @@
   "pushed": false,
   "sh": 10113353051745159287,
   "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b4373a90077fdc48",
+  "ts": "2026-12-25T03:16:27+08:00",
+  "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+  "title_zh": "加拿大银行应对网络攻击警告后的现金短缺担忧",
+  "body": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+  "summary": "加拿大居民因网络攻击警告，提现困难。",
+  "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 60.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "e31b25e0ce33",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 8332244259520841879,
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -503082,55 +503133,5 @@
   "sh": 5794215052007727644,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "9ef3e13de14bea5a",
-  "ts": "2026-12-17T20:30:29+08:00",
-  "title": "黄金假跌破，新的震荡下边界在何处，反弹是否结束",
-  "title_zh": "",
-  "body": "金十研究员Steven正在直播，立即观看>>",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "31937eb34668",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 13905590800303681313,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "664ce315d9e745e7",
-  "ts": "2026-12-17T20:30:24+08:00",
-  "title": "Russian strikes kill 8 in Ukraine as EU responds with new sanctions",
-  "title_zh": "俄罗斯空袭乌克兰，欧盟回应新制裁",
-  "body": "Russian forces target Kharkiv and Zaporizhia regions, killing one child and injuring two others, authorities say.",
-  "summary": "俄罗斯军队袭击乌克兰哈尔科夫和扎波罗热地区，造成一名儿童死亡，两人受伤。",
-  "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 86.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "2bb80830b52d",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 1271486075740416372,
-  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=2 conv=0 combo=37 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
  }
 ]
