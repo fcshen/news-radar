@@ -1,5 +1,30 @@
 [
  {
+  "id": "d0128c6c96e52679",
+  "ts": "2026-12-25T03:15:09+08:00",
+  "title": "AI anxiety adds edge to South Korea's student protest against judge impeachment",
+  "title_zh": "AI焦虑加剧韩国学生反对法官弹劾抗议",
+  "body": "",
+  "summary": "韩国学生因AI焦虑反对法官弹劾，抗议活动升级。",
+  "url": "https://asia.nikkei.com/spotlight/society/ai-anxiety-adds-edge-to-south-korea-s-student-protest-against-judge-impeachment",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5da5bbcd99c1",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 4729839165956812823,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "fdfd13f8b7bce1bf",
   "ts": "2026-12-25T03:12:03+08:00",
   "title": "美国总统特朗普与以色列总理艾森科特会面后，艾森科特在耶路撒冷总理办公室召开以色列安全内阁会议",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ccf52631ca9f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4087130561574889586,
-  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -164,16 +190,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b168e5d75077",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16666719949630801170,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "ad870479d73ab0c9",
@@ -2424,17 +2451,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6e72925d362e",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6818492184812754098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "ec0747f7ccf3617f",
@@ -503103,31 +503131,6 @@
   "pushed": false,
   "sh": 5189678121994967097,
   "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "80efae2f1752794f",
-  "ts": "2026-12-17T20:30:00+08:00",
-  "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
-  "title_zh": "新能 Nexus 中国报告：AI 任务调整助中国缓解电力约束",
-  "body": "China’s eight national AI computing clusters could use workload flexibility for lower-sensitivity tasks to reduce data center and power costs, ease the grid congestion, and lower emissions, a new report by New Energy Nexus (NEX) China has shown. NEX China and Tsinghua University have conducted scenario simulations based on market conditions in 2025 across China’s eight national computing clusters. The results showed that costs and emissions can fall together, allowing data to take 40 milliseconds to travel between data centers, instead…",
-  "summary": "新能 Nexus 中国报告称，中国八大数据集群可通过调整任务降低成本和排放。",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "数据中心和电力成本降低可能影响相关产业链公司业绩。",
-  "cluster_id": "1c94693bd911",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 7521472101080018467,
-  "reason": "与市场无关",
   "engine": "primary"
  }
 ]
