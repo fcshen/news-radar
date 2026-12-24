@@ -1,5 +1,54 @@
 [
  {
+  "id": "b010a5f148f19a49",
+  "ts": "2026-12-24T21:45:00+08:00",
+  "title": "近段时间以来，香港金融安全风险事件频发引发关注",
+  "title_zh": "近段时间以来，香港金融安全风险事件频发引发关注",
+  "body": "围绕相关问题，香港金管局发言人24日回应称，金管局正筹备更多措施，包括与业界共同制订全新“网络韧性测试框架”，为银行提供一套系统性的测试方法，评估其应对实际入侵情境及从中恢复的能力。（界面新闻）",
+  "summary": "香港金管局回应金融安全风险事件，正筹备更多措施。",
+  "url": "https://wallstreetcn.com/livenews/3220478",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "香港金融稳定或影响相关投资情绪。",
+  "cluster_id": "0d7ad002333a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4084904215413894457,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "96b9c87d3012237d",
+  "ts": "2026-12-24T21:43:31+08:00",
+  "title": "美国联邦航空管理局表示，拉瓜迪亚机场因大风实施地面停飞",
+  "title_zh": "",
+  "body": "美国联邦航空管理局表示，拉瓜迪亚机场因大风实施地面停飞。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfhazu7303725.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "548bebd64209",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 721761804326439091,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "1fc79a5fc813c366",
   "ts": "2026-12-24T21:41:54+08:00",
   "title": "WTI原油日内跌1%，现报80.47美元/桶",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "9d4a6368ba70",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14146478608659502055,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "94feecffdeaff2fc",
@@ -210,17 +260,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能提升公司短期业绩预期，关注相关产业链投资机会。",
   "cluster_id": "4873bf4b1033",
   "sources": [
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1014128744164146392,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1401,6 +1452,30 @@
   "sh": 7774383548191180060,
   "reason": "与市场无关",
   "engine": "primary"
+ },
+ {
+  "id": "69006d4aa81a3ca1",
+  "ts": "2026-12-24T21:05:45+08:00",
+  "title": "看中国丨深圳：在“奇迹之城”读懂奋进中国",
+  "title_zh": "",
+  "body": "新华社深圳12月24日电 题：深圳：在“奇迹之城”读懂奋进中国",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-24/10754407.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "31d79fcbb74d",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 7000789081322199269,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "7edaf0b7eec79293",
@@ -503075,80 +503150,6 @@
   "pushed": false,
   "sh": 1394934186508827012,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "317200090106ed92",
-  "ts": "2026-12-17T18:42:03+08:00",
-  "title": "丰田基洛斯汽车宣布组织架构调整",
-  "title_zh": "",
-  "body": "丰田基洛斯汽车宣布组织架构调整。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupz0418630.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e8e5d86ff3f0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9563087498257163423,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "ed7f034f0d37eb68",
-  "ts": "2026-12-17T18:41:39+08:00",
-  "title": "金岭矿业公告，公司于2026年12月17日与新疆中新建能源矿业集团有限责任公司签署协议，转让所持塔什库尔干县金钢矿业有限",
-  "title_zh": "金岭矿业公告：转让塔什库尔干县金钢矿业100%股权",
-  "body": "责任公司100%股权，总价款1.85亿元。交易完成后金钢矿业不再纳入公司合并报表范围，预计增加公司合并报表利润总额约1.77亿元。本次交易尚需提交公司股东会审议，并需取得双方国资主管部门批准。",
-  "summary": "金岭矿业转让塔什库尔干县金钢矿业100%股权，交易金额1.85亿元。",
-  "url": "https://wallstreetcn.com/livenews/3216813",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "公司利润预期增加，可能影响股价。",
-  "cluster_id": "b4718180bce6",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9401976096900551431,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "3a653b3b2ffe99c9",
-  "ts": "2026-12-17T18:41:29+08:00",
-  "title": "Anger in Kashmir as India appoints 5 unelected members to regional assembly",
-  "title_zh": "印度任命5名非选举成员至克什米尔地区议会",
-  "body": "Critics condemn the move as New Delhi s attempt to blunt lawmaking powers of Muslim legislators in the disputed region.",
-  "summary": "印度任命5名非选举成员至克什米尔地区议会，引发批评。",
-  "url": "https://www.aljazeera.com/news/2026/12/17/anger-in-kashmir-as-india-appoints-5-unelected-members-to-regional-assembly?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a68a86dbb676",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 121634836629555729,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
