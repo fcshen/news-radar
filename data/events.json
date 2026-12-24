@@ -1,5 +1,30 @@
 [
  {
+  "id": "621ec74082311b79",
+  "ts": "2026-12-25T00:14:01+08:00",
+  "title": "Tokyo startup Atom teams with chipmaker Renesas on robots made in Japan, not China",
+  "title_zh": "东京初创Atom与芯片制造商瑞萨合作生产日本机器人",
+  "body": "",
+  "summary": "东京初创公司Atom与瑞萨电子合作，在日本而非中国生产机器人。",
+  "url": "https://asia.nikkei.com/business/technology/tokyo-startup-atom-teams-with-chipmaker-renesas-on-robots-made-in-japan-not-china",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 43.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c61aab9a07b3",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1091262031380492089,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8a1640c8a803acad",
   "ts": "2026-12-25T00:09:51+08:00",
   "title": "俄罗斯总统普京指出，俄罗斯从未干预美国选举，而欧洲和乌克兰却存在此类干预，且他们甚至毫不掩饰",
@@ -38,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 67.2,
+  "score": 69.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "93f913983b34",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6760380600088153163,
-  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "4d8c4c1a927e37a1",
@@ -272,6 +298,31 @@
   "pushed": false,
   "sh": 698734884393104247,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3ee5a3bf8ad4e933",
+  "ts": "2026-12-25T00:04:11+08:00",
+  "title": "Two Indian crew missing after tankers struck off Oman coast",
+  "title_zh": "伊朗官员称油轮在霍尔木兹海峡遭水雷袭击",
+  "body": "Iran s military officials say at least three tankers struck naval mines in the Strait of Hormuz on Thursday.",
+  "summary": "伊朗官员称至少三艘油轮在霍尔木兹海峡遭水雷袭击。",
+  "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "18366d83fd53",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 17591470351081959188,
+  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503057,54 +503108,5 @@
   "pushed": false,
   "sh": 3935877962249044503,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "00e0603045cd10e6",
-  "ts": "2026-12-17T19:58:41+08:00",
-  "title": "天佑德酒：董事会审议通过2027年度日常关联交易预计等三项议案",
-  "title_zh": "天佑德酒：董事会审议通过2027年度日常关联交易预计等三项议案",
-  "body": "天佑德酒公告，公司于2026年12月17日召开第六届董事会第六次会议（临时），会议应出席董事10名，实际出席董事9名，审议通过《关于公司2027年度日常关联交易预计的议案》，表决结果为赞成9票，关联董事李银会回避表决；审议通过《关于使用闲置自有资金进行委托理财额度预计的议案》，表决结果为赞成10票；审议通过《关于全资子公司向青海天佑德教育基金会捐赠的议案》，表决结果为赞成10票。",
-  "summary": "天佑德酒董事会通过2027年度日常关联交易预计等三项议案。",
-  "url": "https://news.10jqka.com.cn/20261217/c683005652.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "公司财务状况或关联交易可能影响股价。",
-  "cluster_id": "1db22bc22176",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 2109356090560960444,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "b3f57776e8f057e8",
-  "ts": "2026-12-17T19:58:35+08:00",
-  "title": "英国首相伯纳姆表示，需要降低英国能源成本以提升生产力",
-  "title_zh": "",
-  "body": "英国首相伯纳姆表示，需要降低英国能源成本以提升生产力。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1538546.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3591966135bf",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11854571375799378742,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
  }
 ]
