@@ -1,5 +1,54 @@
 [
  {
+  "id": "38e179f7b9a6347c",
+  "ts": "2026-12-25T01:56:14+08:00",
+  "title": "据伊通社（IRNA）：又一艘违规油轮无视警告和规定，在霍尔木兹海峡航行时触及水雷起火并停航",
+  "title_zh": "",
+  "body": "计入本次事件，过去两天内在霍尔木兹海峡东部触雷起火的违规船舶已达12艘。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "851e7bca2f15",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6181424526876376288,
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "88383971c1151c39",
+  "ts": "2026-12-25T01:53:00+08:00",
+  "title": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
+  "title_zh": "MarketWatch：房贷利率小幅上升，对2027年购房者无帮助",
+  "body": "Rates have been stuck in a narrow range and above 7% for several months.",
+  "summary": "房贷利率数月来维持在7%以上窄幅区间。",
+  "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "房贷利率上升可能影响房地产市场，间接影响相关行业和金融产品。",
+  "cluster_id": "7efc290b12f7",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 18262867719329253299,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "2e38e76c5582cac4",
   "ts": "2026-12-25T01:51:16+08:00",
   "title": "微软公司被指控通过其Teams视频会议平台侵犯了一项用于在虚拟课堂中管理实时音视频流的专利",
@@ -5327,17 +5376,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "44a8db02b65f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1898937043233550692,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "141e451c4994414b",
@@ -503068,53 +503118,5 @@
   "pushed": false,
   "sh": 2943851251389117678,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "8851f69fb259a7ad",
-  "ts": "2026-12-17T20:11:19+08:00",
-  "title": "英国首相伯纳姆：英国必须发展自己的人工智能产业，而不是依赖美国等国家",
-  "title_zh": "",
-  "body": "英国首相伯纳姆：英国必须发展自己的人工智能产业，而不是依赖美国等国家。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "adbb1419f160",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11830208721395648342,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "99e97a451afa98db",
-  "ts": "2026-12-17T20:11:13+08:00",
-  "title": "跟踪美国就业数据，国际金复苏之路漫长",
-  "title_zh": "",
-  "body": "点击观看金十研究员直播分析>",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a3d47a98454c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4368921342145345386,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
