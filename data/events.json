@@ -1,5 +1,80 @@
 [
  {
+  "id": "b181505aabad52ff",
+  "ts": "2026-12-24T16:18:38+08:00",
+  "title": "法国内政部表示，该部遭到网络攻击",
+  "title_zh": "",
+  "body": "法国内政部表示，该部遭到网络攻击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffncu1268959.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bf7226829f96",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4132523078520549459,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "a628e4716c1eca8e",
+  "ts": "2026-12-24T16:17:48+08:00",
+  "title": "商务部：2027年将加快智能产品推广应用，全链条扩大汽车消费",
+  "title_zh": "商务部：2027年将加快智能产品推广应用，全链条扩大汽车消费",
+  "body": "12月24日，商务部举行例行新闻发布会。商务部新闻发言人黄玲介绍了明年扩内需的相关举措。她表示，商品消费方面，我们将加快智能产品推广应用，全链条扩大汽车消费，大力发展入境消费，实施零售业创新提升工程，推动商品消费持续扩容升级。服务消费方面，我们将深入实施服务消费提质惠民行动，推进新业态新模式新场景试点，加快培育银发经济、体验消费、文旅康养、家政服务等消费增长点，更好满足不同群体的消费需求。 （澎湃新闻）",
+  "summary": "商务部宣布2027年将推广智能产品，扩大汽车消费，推动服务消费提质。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkffnea7447152.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "汽车、智能产品相关板块可能受益",
+  "cluster_id": "208397a82488",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 10548698478657683975,
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a05b373dffa31f86",
+  "ts": "2026-12-24T16:17:31+08:00",
+  "title": "据央视，2027年度载人航天飞行任务清单来了，具体如下： 一、神舟二十五号载人飞行任务和神舟二十六号载人飞行任务 发射地",
+  "title_zh": "央视：2027载人航天任务清单公布",
+  "body": "点：酒泉航天发射场 飞行乘组：由3名航天员组成 对接方式：神舟二十五号载人飞船（任务代号SZ-25）发射后对接于核心舱径向端口；神舟二十六号载人飞船（任务代号SZ-26）发射后对接于核心舱前向端口。 主要任务：实施航天员出舱活动和货物气闸舱出舱任务；继续开展空间科学实验和技术试验；开展空间站平台管理工作、航天员保障相关工作以及科普教育等重要活动。",
+  "summary": "神舟二十五号、二十六号载人飞船将于酒泉发射，将进行出舱活动、科学实验等。",
+  "url": "https://wallstreetcn.com/livenews/3220279",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6b821aaadf49",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 10982239215918030602,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "279fb7f4b5629db5",
   "ts": "2026-12-24T16:17:00+08:00",
   "title": "中国贸促会新闻发言人就美国国会审议通过《2026年出口管制现代化法案》发表谈话",
@@ -12,18 +87,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 93.2,
+  "score": 95.2,
   "level": "L2",
   "impact": "半导体产业链受影响，可能影响相关A股、ETF表现。",
   "cluster_id": "05fbed548cc2",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2823336477573143076,
-  "reason": "tier=55 ent=1['美国国会'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美国国会'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=4 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "720a8469e86b92c2",
@@ -48,6 +125,30 @@
   "pushed": false,
   "sh": 9542778715508967826,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "52d4db44b0f77f9b",
+  "ts": "2026-12-24T16:16:07+08:00",
+  "title": "华凯易佰(300592)：华凯易佰：关于非独立董事辞任的公告",
+  "title_zh": "",
+  "body": "华凯易佰(300592)：华凯易佰：关于非独立董事辞任的公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-24/da16044b-4ea0-456e-8053-86b2f35b9d0c.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 25,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "7a8d757b17bb",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 12055186281854858408,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "68949e0cf5029210",
@@ -122,6 +223,31 @@
   "pushed": false,
   "sh": 532539263037340511,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "db1bd396df7d29f8",
+  "ts": "2026-12-24T16:13:35+08:00",
+  "title": "北京市发布寒潮蓝色预警：最低气温将降至-11℃左右",
+  "title_zh": "北京市发布寒潮蓝色预警：最低气温将降至-11℃左右",
+  "body": "【北京市发布寒潮蓝色预警：最低气温将降至-11℃左右】据北京市气象局，12月24日16时10分北京市发布寒潮蓝色预警：受强冷空气影响，预计25日至26日北京市将出现寒潮天气，最低气温降幅8～10℃，25日夜间平原地区最低气温将降至-11℃左右，请注意防范。",
+  "summary": "北京市发布寒潮蓝色预警，预计25日至26日最低气温降幅8～10℃，平原地区最低气温将降至-11℃左右。",
+  "url": "https://finance.eastmoney.com/a/202612243963368555.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响能源、农业相关板块。",
+  "cluster_id": "3a99ff8fb502",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3464000547542109862,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "06f2bbc3ec4d5fd7",
@@ -502973,130 +503099,5 @@
   "sh": 7909915906895025959,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "e4b32e8c5fd05913",
-  "ts": "2026-12-17T14:48:28+08:00",
-  "title": "FINAL HOUR: Get 55% off InvestingPro before our Cyber Monday Extended Sale ends",
-  "title_zh": "InvestingPro Cyber Monday优惠活动最后阶段",
-  "body": "",
-  "summary": "InvestingPro Cyber Monday活动最后阶段，提供55%折扣。",
-  "url": "https://www.investing.com/news/stock-market-news/final-hour-get-55-off-investingpro-before-our-cyber-monday-extended-sale-ends-5081505",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "98acb0a43fa5",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13214564221966996018,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dda931ed6413b9c4",
-  "ts": "2026-12-17T14:48:12+08:00",
-  "title": "高途高级副总裁罗沫鸣离职",
-  "title_zh": "",
-  "body": "多知从多名知情人士处获悉，高途集团高级副总裁、KA业务线负责人罗沫鸣已于近日离职。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfm1530944.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c0e4eb75a906",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2105430033664434955,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "e487528183e94412",
-  "ts": "2026-12-17T14:47:35+08:00",
-  "title": "How selling Russian missiles to Indonesia could unlock Turkey’s F-35 comeback",
-  "title_zh": "特朗普批准解除土耳其制裁，土耳其或重返F-35项目",
-  "body": "President Donald Trump has triggered the approval process to lift US sanctions on Turkey’s defence procurement agency, paving the way for Ankara’s return to the F-35 stealth fighter programme seven years after it was kicked out. To remove the main legal obstacles to returning to the American fold, Turkey was negotiating the sale to Indonesia of the Russian-made S-400 air-defence systems it acquired in 2019, President Recep Tayyip Erdogan disclosed on Wednesday. Moscow, which must approve the...",
-  "summary": "特朗普批准解除对土耳其的制裁，土耳其正协商出售俄制S-400给印尼，以重返F-35项目。",
-  "url": "https://www.scmp.com/week-asia/politics/article/3378437/how-selling-russian-missiles-indonesia-could-unlock-turkeys-f-35-comeback",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 94.0,
-  "level": "L2",
-  "impact": "土耳其国防订单可能影响相关军工企业股价。",
-  "cluster_id": "117aa70e525f",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 1261611318387853751,
-  "reason": "tier=80 ent=2['russia', 'turkey'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "e7f8a1b996a99dac",
-  "ts": "2026-12-17T14:46:56+08:00",
-  "title": "奥林匹克峰会再次呼吁尊重体育的政治中立性",
-  "title_zh": "",
-  "body": "16日在瑞士洛桑国际奥委会总部召开的第十五届奥林匹克峰会再次呼吁，各方应尊重体育运动的政治中立原则。（新华社）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfm1529691.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "01b1f0015965",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13614499333347024086,
-  "reason": "与市场无关"
- },
- {
-  "id": "8d3b511678b0c355",
-  "ts": "2026-12-17T14:46:37+08:00",
-  "title": "日本交易所集团（JPX）总裁山崎表示，需要成立一个委员会来讨论延长交易时间",
-  "title_zh": "",
-  "body": "日本交易所集团（JPX）总裁山崎表示，需要成立一个委员会来讨论延长交易时间。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemqfz3716772.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8308a05af499",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1501408992750211135,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5"
  }
 ]
