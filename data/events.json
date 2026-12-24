@@ -1,5 +1,30 @@
 [
  {
+  "id": "230766277ea947af",
+  "ts": "2026-12-24T12:33:48+08:00",
+  "title": "Can JSW Become India's Next Car Giant? (Video)",
+  "title_zh": "JSW能否成为印度的下一个汽车巨头？（视频）",
+  "body": "",
+  "summary": "JSW考虑进入汽车行业，计划投资约50亿美元。",
+  "url": "https://www.bloomberg.com/news/videos/2026-12-24/can-jsw-become-india-s-next-car-giant-video",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a674ea400150",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 488932947184633884,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "90bb32e23af3c03a",
   "ts": "2026-12-24T12:32:08+08:00",
   "title": "中美就吉隆坡经贸磋商联合安排延期达成共识",
@@ -12,17 +37,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "中美经贸关系稳定发展或对相关行业有利。",
   "cluster_id": "03e60f3fe1c9",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5442702027377893961,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -164,17 +190,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响公积金相关企业财务状况。",
   "cluster_id": "a51473e59d3d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2027614204983507363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -190,16 +217,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "边境安全加强可能影响相关军工企业订单。",
   "cluster_id": "b8892e9eb30b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14015645515217522489,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e988d71b427405f3",
+  "ts": "2026-12-24T12:27:05+08:00",
+  "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+  "title_zh": "韩国银行、券商逾70%考虑稳定币交易",
+  "body": "A Bank of Korea survey also found that around 40% of respondents planned to increase their equity investments in crypto exchanges.",
+  "summary": "韩国银行调查显示，逾70%银行和券商考虑稳定币交易，约40%计划增加对加密交易所的股权投资。",
+  "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "可能增加加密货币相关投资需求。",
+  "cluster_id": "b15da62451f9",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 9074898387006073488,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503054,56 +503107,5 @@
   "sh": 6792695721687343873,
   "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
- },
- {
-  "id": "3540215243377695",
-  "ts": "2026-12-17T10:28:34+08:00",
-  "title": "灿芯股份推出高速PSRAM接口控制器IP",
-  "title_zh": "灿芯股份推出高速PSRAM接口控制器IP",
-  "body": "12月17日，灿芯股份宣布推出xSPI PSRAM控制器IP。该IP全面支持8位/16位Xccela、Hyperbus规范的PSRAM，亦可以兼容xSPI接口NOR Flash/ NAND Flash/EEPROM，为可穿戴设备、物联网、机器视觉设备、端侧AI、智能家居、智慧医疗及智慧工厂等应用场景的SoC芯片，提供高性能、低功耗、高性价比、低引脚数的内存接口解决方案。",
-  "summary": "灿芯股份发布xSPI PSRAM控制器IP，支持多种PSRAM规范，兼容多种存储接口。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemcrw0978413.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "半导体设备相关概念股可能受益",
-  "cluster_id": "50697e5f4176",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4919769553487410016,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "86fd3911c462237b",
-  "ts": "2026-12-17T10:27:55+08:00",
-  "title": "中证1000 +1.24% 报 6269.02",
-  "title_zh": "",
-  "body": "中证1000（sh000852）当前 6269.02，涨跌幅 +1.24%，触及 ±1.2% 档位。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/realstock/company/sh000852/nc.shtml",
-  "source": "行情异动",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "quote",
-  "score": 74.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "quote:sh0008",
-  "sources": [
-   "行情异动"
-  ],
-  "pushed": true,
-  "sh": 12676357982290932214,
-  "reason": "行情触发",
-  "tries": 1
  }
 ]
