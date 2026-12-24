@@ -1,5 +1,54 @@
 [
  {
+  "id": "4ad3023e69a474dc",
+  "ts": "2026-12-25T05:16:10+08:00",
+  "title": "美国联邦航空管理局将调查达美航空868号航班事件",
+  "title_zh": "",
+  "body": "美国联邦航空管理局将调查达美航空868号航班事件。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9a00e46e8d1e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10396443777505617027,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "d505a94670b76e7c",
+  "ts": "2026-12-25T05:15:32+08:00",
+  "title": "富时A50期指连续夜盘收跌0.02%，报12687点",
+  "title_zh": "",
+  "body": "富时A50期指连续夜盘收跌0.02%，报12687点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhtxe0979671.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "345e9afc205b",
+  "sources": [
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 13541977632905713126,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "d2a608e116b21cc0",
   "ts": "2026-12-25T05:06:20+08:00",
   "title": "截至12月15日，纽交所集团的卖空总量为237.9亿股，其中纽交所202亿股、纽交所高增长板25.7亿股、纽交所美国板1",
@@ -134,16 +183,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.2,
+  "score": 18.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "eae00e2f8834",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1156510968183592949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "b14ef3058bf3aff0",
@@ -391,6 +441,31 @@
   "pushed": false,
   "sh": 17855084903209020986,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "c3c97cbbd9db8bf2",
+  "ts": "2026-12-25T04:50:24+08:00",
+  "title": "我国二手商品交易市场加速扩容 循环经济成为消费新引擎",
+  "title_zh": "我国二手商品交易市场加速扩容 循环经济成为消费新引擎",
+  "body": "【我国二手商品交易市场加速扩容 循环经济成为消费新引擎】当抽屉深处那台旧手机被重新点亮，当闲置相机、家电和潮玩被挂上平台，当短视频里一句“那旧的呢”把回收梗推上春晚，你才注意到，那些被封存的闲置物品，正在迎来更理性的定价与更可信的流转。",
+  "summary": "二手商品交易市场扩容，循环经济成为消费新动力。",
+  "url": "https://finance.eastmoney.com/a/202612253963706251.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "二手交易平台相关股票可能受益",
+  "cluster_id": "78d6facc50fc",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 40683631733576763,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -3247,18 +3322,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 77.2,
+  "score": 79.2,
   "level": "L2",
   "impact": "中东地区地缘政治紧张，可能影响能源市场。",
   "cluster_id": "11fcf506b1ff",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 12404837877359270344,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -503061,82 +503137,6 @@
   "pushed": false,
   "sh": 10220853290190559287,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b72cc2b2043a4182",
-  "ts": "2026-12-17T21:00:00+08:00",
-  "title": "A Model Predator",
-  "title_zh": "《断层线》调查杰弗里·爱泼斯坦与模特行业的联系及其在人口贩卖网络中的作用",
-  "body": "Fault Lines investigates Jeffrey Epstein s links to the modelling industry and its role in his trafficking network.",
-  "summary": "《断层线》节目调查杰弗里·爱泼斯坦与模特行业联系及其人口贩卖网络。",
-  "url": "https://www.aljazeera.com/video/fault-lines/2026/12/17/a-model-predator?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8fa31f48b7d7",
-  "sources": [
-   "Al Jazeera",
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 2662600635617731755,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "81f67548858f3c51",
-  "ts": "2026-12-17T21:00:00+08:00",
-  "title": "RBC aims to elbow in to Wall Street’s lucrative hedge fund servicing business",
-  "title_zh": "加拿大皇家银行进军华尔街对冲基金服务业务",
-  "body": "Canadian bank is launching a US prime brokerage and has poached senior bankers from rivals",
-  "summary": "加拿大皇家银行推出美国顶级经纪业务，从竞争对手挖角资深银行家。",
-  "url": "https://www.ft.com/content/50a3e220-fad2-4be0-b352-70d637bb9e20?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "97d5621ca527",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 154215303049719088,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "86a46efd8dff1ac0",
-  "ts": "2026-12-17T20:59:49+08:00",
-  "title": "政策红利加速释放 海口开放动能跃升",
-  "title_zh": "政策红利加速释放 海口开放动能跃升",
-  "body": "中新网海口12月17日电 (记者 张茜翼)进口货物平均通关时间压缩20%，“零关税”政策享惠主体达5749家，新增经营主体11.3万户……自贸港封关运作一年，海口用一组组数据，勾勒出海南自贸港核心引领区的开放热度。",
-  "summary": "海口自贸港封关一年，通关时间缩短，零关税政策惠及5749家主体，新增经营主体11.3万户。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750642.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "海南自贸港政策或提振相关行业投资",
-  "cluster_id": "f1799322f755",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 5538645193847599432,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
