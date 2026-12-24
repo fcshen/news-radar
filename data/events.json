@@ -1,5 +1,54 @@
 [
  {
+  "id": "b198577561c40396",
+  "ts": "2026-12-24T16:49:29+08:00",
+  "title": "据中东和北非通讯社报道，埃及2026年本地小麦产量将达到500万吨",
+  "title_zh": "",
+  "body": "据中东和北非通讯社报道，埃及2026年本地小麦产量将达到500万吨。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9ef1e8b8f350",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10122635767297991506,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "e016178a3838e9b2",
+  "ts": "2026-12-24T16:49:08+08:00",
+  "title": "网易有道信息技术（北京）有限公司发生工商变更，丁磊卸任董事长，由周枫接任",
+  "title_zh": "网易有道信息技术（北京）有限公司发生工商变更，丁磊卸任董事长，由周枫接任",
+  "body": "对此，网易有道回应称，此次系有道国内运营主体的常规工商变更。周枫先生作为有道的创始人兼CEO，长期担任公司法定代表人，全面负责有道的战略与日常经营。 本次变更将董事长职务一并交由周枫先生担任，使公司治理层面的权责与实际经营角色更加一致，属于正常的企业治理安排，公司运营一切如常。（21财经）",
+  "summary": "网易有道发生工商变更，丁磊卸任董事长，周枫接任。",
+  "url": "https://wallstreetcn.com/livenews/3220301",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ae19d51d2715",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 667895902729110382,
+  "reason": "tier=55 ent=1['网易'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "d836272c8a647b8b",
   "ts": "2026-12-24T16:48:35+08:00",
   "title": "瑞立科密：2027年度拟申请不超过18亿元综合授信额度",
@@ -187,16 +236,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "美国房地产市场影响可能波及全球，需关注相关产业链影响。",
   "cluster_id": "9fb2eed8706b",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1073249943545244683,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -11658,16 +11708,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "地缘政治紧张局势缓解，或对相关板块带来正面影响。",
   "cluster_id": "32527ae1e2b2",
   "sources": [
-   "中新网国际"
+   "中新网国际",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16061809637255275626,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503057,58 +503108,6 @@
   "pushed": false,
   "sh": 9446288771177363568,
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b1c7ad8c6ed10fde",
-  "ts": "2026-12-17T15:12:17+08:00",
-  "title": "港股猪肉股持续走低，中粮家佳康(01610.HK)跌超15%，德康农牧(02419.HK)跌超3%，牧原股份(02714",
-  "title_zh": "",
-  "body": ".HK)、万洲国际(00288.HK)等跟跌。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "3bde86778738",
-  "sources": [
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12272593171467270862,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1"
- },
- {
-  "id": "0ea65e8e21433330",
-  "ts": "2026-12-17T15:12:09+08:00",
-  "title": "Imperial Brands rejects £38 per-share cash takeover bid from Altria, Japan Tobacco",
-  "title_zh": "帝国烟草拒绝阿尔特里亚、日本烟草每股38英镑现金收购要约",
-  "body": "",
-  "summary": "帝国烟草拒绝来自阿尔特里亚和日本烟草的每股38英镑现金收购要约。",
-  "url": "",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响相关烟草股股价及行业并购预期。",
-  "cluster_id": "6a04d9bf587a",
-  "sources": [
-   "Investing.com",
-   "Financial Times",
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 6025288358702972933,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  }
 ]
