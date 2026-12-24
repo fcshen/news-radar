@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "742732c69719",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9020713827602017292,
-  "reason": "tier=55 ent=2['三星', '印度'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['三星', '印度'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "24573973bfbf49ae",
@@ -46,6 +47,31 @@
   "pushed": false,
   "sh": 15016173100163826871,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "fe11120f2055aa57",
+  "ts": "2026-12-25T05:56:26+08:00",
+  "title": "美国30年期贷款利率升至7.21%",
+  "title_zh": "美国30年期贷款利率升至7.21%（Freddie Mac）",
+  "body": "中新社华盛顿12月24日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间24日公布数据显示，美国30年期固定抵押贷款平均利率升至7.21%，该数据已经连续14周维持在7%以上。",
+  "summary": "美国30年期固定抵押贷款平均利率连续14周维持在7%以上。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754473.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "美债收益率上升，或影响全球资金流向。",
+  "cluster_id": "d5a1dde95c13",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 4330718548054869533,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -503123,29 +503149,5 @@
   "sh": 806554456516625100,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "141915f3a4fac53d",
-  "ts": "2026-12-17T21:01:47+08:00",
-  "title": "Go.ai将收购Choji.ai，交易条款未披露",
-  "title_zh": "",
-  "body": "Go.ai将收购Choji.ai，交易条款未披露。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvy6935883.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9d5065d93da0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6990079905982989434,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
