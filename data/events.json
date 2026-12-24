@@ -1,5 +1,29 @@
 [
  {
+  "id": "49b394d707c41136",
+  "ts": "2026-12-25T03:31:55+08:00",
+  "title": "贝森特表示，伊朗仅有的矿山都是地下矿山",
+  "title_zh": "",
+  "body": "贝森特表示，伊朗仅有的矿山都是地下矿山。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1052612.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "0fa09619fdf2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3997423800238492729,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "357292e845365fa5",
   "ts": "2026-12-25T03:30:17+08:00",
   "title": "美国财长贝森特：伊斯兰革命卫队领导层，走到阳光下亲眼看看你们的失职如何摧毁了一个本应跻身世界前20的经济体",
@@ -61,16 +85,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "中东地缘政治紧张，可能影响能源市场。",
   "cluster_id": "f4c905c98f27",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3910698604625854618,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -86,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6ceea97dd7da",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6290479096296244114,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "27a39f7f57248c28",
@@ -836,18 +862,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "e58535366bcb",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10242339118228304778,
-  "reason": "tier=55 ent=2['财政部', '土耳其'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=2['财政部', '土耳其'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "764ee861a851cf7e",
@@ -503103,29 +503130,5 @@
   "sh": 8103370624014841788,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "0aab55b069f25589",
-  "ts": "2026-12-17T20:31:58+08:00",
-  "title": "美沙民用核能协议原本最快本周生效，却因特朗普坚持要求沙特先与以色列建交而陷入变数",
-  "title_zh": "",
-  "body": "胡塞武装持续袭击沙特目标，进一步削弱利雅得对美国安全承诺的信心。",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237887",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bbe5380d4986",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14007080945552157000,
-  "reason": "tier=55 ent=3['以色列', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
