@@ -1,5 +1,30 @@
 [
  {
+  "id": "a1fa5758e05a1a0c",
+  "ts": "2026-12-24T09:59:32+08:00",
+  "title": "也门胡塞武装称袭击了沙特首都利雅得的发电站",
+  "title_zh": "",
+  "body": "也门胡塞武装称袭击了沙特首都利雅得的发电站。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfevha1326704.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "20df602b7e71",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15069415009759746533,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "826859977ee267a3",
   "ts": "2026-12-24T09:58:07+08:00",
   "title": "宇树股价重回700元",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6581767998ba",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17475599805941662690,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "76d4dfa2c1d74130",
@@ -134,16 +160,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "f5c609ca9ec3",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14301722244855595043,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=8 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=8 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -335,16 +362,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "公司业务拓展，可能影响相关板块估值。",
   "cluster_id": "6e59a2c0117f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16199760262443893962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503058,31 +503086,6 @@
   "pushed": false,
   "sh": 14254536630334025535,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "7be09d2297d0953b",
-  "ts": "2026-12-17T08:34:41+08:00",
-  "title": "12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期",
-  "title_zh": "12月17日投资避雷针：ST南都踩雷私募 5240万元部分逾期",
-  "body": "【12月17日投资避雷针：这家上市公司踩雷私募 5240万元本金部分逾期】公司方面重点关注包括：1）ST南都因涉嫌信息披露违法违规被证监会立案；2）百胜智能购买的私募基金产品合计5240万元存在无法收回风险；海外市场重点关注包括：1）国际贵金属期货普遍收跌，COMEX黄金期货跌1.65%，COMEX白银期货跌1.81%；2）OpenAI寻求扩大银行信贷额度，部分银行对增加AI行业风险敞口持谨慎态度。",
-  "summary": "ST南都涉嫌信息披露违规被立案，百胜智能私募基金产品5240万元部分逾期。",
-  "url": "https://finance.eastmoney.com/a/202612173957361077.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "ST南都股价波动，私募基金产品风险可能影响相关ETF和期货合约。",
-  "cluster_id": "bb917b800cdc",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15037506268906130401,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=39 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
