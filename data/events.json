@@ -1,5 +1,30 @@
 [
  {
+  "id": "278c040c788ce6a3",
+  "ts": "2026-12-25T02:55:55+08:00",
+  "title": "特朗普称未来几周将评估是否对古巴采取军事行动",
+  "title_zh": "特朗普称未来几周将评估是否对古巴采取军事行动",
+  "body": "金十数据12月25日讯，据NBC新闻报道，美国总统特朗普周四表示，美国政府将在未来几周内评估是否有必要对古巴采取军事行动，并称：“我们还不知道，但未来几周内会弄清楚。”他还表示，目前尚不清楚古巴是否正在制造武器。本月早些时候，他曾表示，在自己卸任前，古巴可能会发生一些变化，并称美国干预可能导致古巴领导层更迭。特朗普周四再次被问及美国军事介入是否会改变古巴政权时表示，目前无法确定，并以美国与伊朗的军事冲突为例，称美国已经在伊朗先后推翻两个政权，而当地如今已出现第三个政权。此前有报道称，美国国防部正计划向关塔那摩湾调派数百名军人进行训练演习，但相关官员强调，目前尚未下达任何军事行动命令。",
+  "summary": "特朗普表示未来几周评估对古巴军事行动，称古巴可能制造武器。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "国际局势不确定性增加，可能影响相关投资情绪。",
+  "cluster_id": "cc14378d44de",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17219699834281519869,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a1cf468ecd5389a6",
   "ts": "2026-12-25T02:53:24+08:00",
   "title": "市场消息：特朗普表示，我们会查清古巴是否在制造武器",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "5251fb69e865",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3893144237743156189,
-  "reason": "tier=55 ent=2['伊朗', '真主党'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '真主党'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503105,31 +503131,6 @@
   "pushed": false,
   "sh": 1362927310563533961,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5df875e8b5eeb4fc",
-  "ts": "2026-12-17T20:27:41+08:00",
-  "title": "中国国家能源局：“十五五”时期煤炭消费将迎来“拐点”",
-  "title_zh": "中国国家能源局：“十五五”时期煤炭消费将迎来“拐点”",
-  "body": "中新社北京12月17日电 中国国家能源局副局长汪剑波17日在媒体发表署名文章指出，“十五五”时期是煤炭转型发展的重要变革期，煤炭消费将迎来“拐点”。",
-  "summary": "中国国家能源局指出，“十五五”时期煤炭消费将迎来拐点。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750566.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "煤炭行业政策变动可能影响相关股票和期货价格。",
-  "cluster_id": "4ae9e5b1d0b4",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 5779323494450201644,
-  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
