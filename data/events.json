@@ -74,6 +74,31 @@
   "engine": "primary"
  },
  {
+  "id": "e2e0ae07a976d223",
+  "ts": "2026-12-24T20:08:50+08:00",
+  "title": "美股今晚提前3小时休市",
+  "title_zh": "美股今晚提前3小时休市",
+  "body": "【美股今晚提前3小时休市】美股今晚提前3小时休市，盘中交易时段为北京时间22:30至次日02:00，盘后交易时段为次日02:00至次日06:00。12月25日休市。",
+  "summary": "美股今晚提前3小时休市，交易时段调整，12月25日休市。",
+  "url": "https://finance.eastmoney.com/a/202612243963544781.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "美盘休市或影响隔夜市场情绪。",
+  "cluster_id": "de29d84632ec",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16465445356266455736,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8db1a1d65c23665a",
   "ts": "2026-12-24T20:08:21+08:00",
   "title": "黄金重新站上3629，反弹能走多远",
@@ -235,17 +260,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "cd7de3b72dfc",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16003929906600566881,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=4 burst=1"
  },
  {
   "id": "393565634c480bdf",
@@ -260,17 +286,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "旅游相关行业可能受益",
   "cluster_id": "71a15781ef7a",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15962135528050367521,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -503153,31 +503180,6 @@
   "pushed": false,
   "sh": 10498365548517031741,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "377fb1516c65ec2c",
-  "ts": "2026-12-17T17:47:07+08:00",
-  "title": "Philippine Senate convicts Sara Duterte, removes her from office",
-  "title_zh": "菲律宾参议院宣判萨拉·杜特尔特有罪，将其免职",
-  "body": "",
-  "summary": "菲律宾参议院以40-70票通过决议，宣判总统女儿萨拉·杜特尔特有罪，并解除其职务。",
-  "url": "https://asia.nikkei.com/politics/philippine-senate-convicts-sara-duterte-removes-her-from-office",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "954e86797d2e",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 10311351593688676716,
-  "reason": "tier=80 ent=0[] pred=1 conv=1 combo=20 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
