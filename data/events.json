@@ -1,5 +1,30 @@
 [
  {
+  "id": "cf2606540e3a7c2c",
+  "ts": "2026-12-24T19:50:38+08:00",
+  "title": "工商银行公告，本次向特定对象发行股票的数量为105.49亿股，发行价格为9.48元/股",
+  "title_zh": "工商银行公告：向特定对象发行105.49亿股，9.48元/股",
+  "body": "发行募集资金总额为1000亿元，募集资金净额为999.69亿元。本次发行对象为财政部、中国烟草、上海烟草、云南中烟、湖南中烟和湖南烟草，发行对象以现金方式全额认购。其中，财政部认购金额为700亿元，中国烟草认购金额为100亿元，上海烟草认购金额为50亿元，云南中烟认购金额为50亿元，湖南中烟认购金额为50亿元，湖南烟草认购金额为50亿元。",
+  "summary": "工商银行向特定对象发行105.49亿股，发行价9.48元/股，募集资金999.69亿元。",
+  "url": "https://wallstreetcn.com/livenews/3220436",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "可能影响市场对工商银行股票的估值。",
+  "cluster_id": "f82fc63e535b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9250281523713427950,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "55e55d368b06536f",
   "ts": "2026-12-24T19:49:05+08:00",
   "title": "鲁比奥敦促特朗普在古巴问题上采取长远策略",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "82471785ae62",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16762827992097881330,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "39a5f392437b4c98",
@@ -196,6 +222,32 @@
   "pushed": false,
   "sh": 14498158003867222331,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "581e856b425eab75",
+  "ts": "2026-12-24T19:44:30+08:00",
+  "title": "佳禾食品：12月25日开市起继续停牌 预计不超过3个交易日",
+  "title_zh": "佳禾食品：12月25日开市起继续停牌 预计不超过3个交易日",
+  "body": "【佳禾食品：12月25日开市起继续停牌 预计不超过3个交易日】12月24日，佳禾食品公告，公司股票将于12月25日开市起继续停牌，预计继续停牌时间不超过3个交易日。公司控股股东、实际控制人柳新荣、唐正青以及一致行动人吉安市汇鑫管理咨询有限公司、柳新仁正在筹划重大事项，该事项可能导致公司控制权发生变更。目前该事项正在推进中，尚存在不确定性。",
+  "summary": "佳禾食品自12月25日起继续停牌，预计不超过3个交易日，因筹划重大事项可能导致公司控制权变更。",
+  "url": "https://finance.eastmoney.com/a/202612243963529452.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "可能影响相关股票短期波动",
+  "cluster_id": "8c21524b6157",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9695670358093513272,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -960,17 +1012,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 76.2,
+  "score": 78.2,
   "level": "L2",
   "impact": "可能影响市场资金流向，需关注相关板块表现。",
   "cluster_id": "1407fb80c256",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 16163851898787626479,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "tries": 1
  },
@@ -13923,11 +13976,12 @@
   "cluster_id": "392049217a2b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1627263750601498627,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=1 conv=0 combo=32 rel=12 sev=15 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=1 conv=0 combo=32 rel=12 sev=15 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "8e9a512ba542243f",
@@ -503135,55 +503189,6 @@
   ],
   "pushed": false,
   "sh": 13825209450996909497,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "43b3595a956ad1db",
-  "ts": "2026-12-17T17:33:51+08:00",
-  "title": "Citi expects memory market conditions to soften in 1H27",
-  "title_zh": "花旗预计存储器市场行情将在2027年上半年走软",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/stock-market-news/citi-expects-memory-market-conditions-to-soften-in-1h27-93CH-5091946",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ecaffe582d19",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 117562843394403617,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
- },
- {
-  "id": "3c33ed79a8bc250f",
-  "ts": "2026-12-17T17:33:31+08:00",
-  "title": "胶州湾第二隧道“海天号”完成国内首例海底超大直径盾构机原位拆解",
-  "title_zh": "胶州湾第二隧道“海天号”完成国内首例海底超大直径盾构机原位拆解",
-  "body": "经过夜以继日的连续掘进，在海平面下近百米的胶州湾第二隧道主隧道内，超大直径盾构机“海天号”顺利完成南线3255米穿海掘进任务，迎来“退场时刻”。12月16日，“海天号”盾构机拆机完成，成为国内首例在海底完成原位拆解的超大直径盾构机。重达411吨的“动力心脏”主驱动系统，分两次由自行式模块运输车，进行水平外运。晚上7时许，一台400吨履带吊缓缓起吊，将拆解后的核心部件从井口稳稳吊出。（观海新闻）",
-  "summary": "胶州湾第二隧道“海天号”盾构机完成海底掘进任务并原位拆解。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupi1555208.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响相关基础设施建设类股票表现。",
-  "cluster_id": "fed04994662d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4661569522413699459,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
