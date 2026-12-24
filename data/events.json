@@ -1,5 +1,30 @@
 [
  {
+  "id": "40f31d03bb924129",
+  "ts": "2026-12-24T14:30:07+08:00",
+  "title": "外资抛售韩国股票规模创新纪录",
+  "title_zh": "外资抛售韩国股票规模创新纪录",
+  "body": "截至12月22日，外国投资者今年在韩国综合股价指数（Kospi）成分股上创下最大年度净卖出纪录，金额超过230万亿韩元（约合1717.4亿美元），高度集中于半导体板块：仅半导体行业净卖出就达到200.5万亿韩元，占全部净卖出规模约87%。",
+  "summary": "外国投资者今年在韩国Kospi成分股净卖出超230万亿韩元，半导体板块净卖出占87%。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfffwp7650471.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "韩股抛售或影响半导体产业链投资情绪。",
+  "cluster_id": "1cecca7b0660",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 217696986026590951,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "81bb2afe2b3f2916",
   "ts": "2026-12-24T14:27:38+08:00",
   "title": "群益证券(香港)：海光信息深算四号正式发布，予“买进”建议",
@@ -1420,17 +1445,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "宽基ETF交易活跃，可能反映市场情绪变化。",
   "cluster_id": "e9ee321ed341",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17157876773999138881,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503099,33 +503125,5 @@
   "pushed": false,
   "sh": 2326120464898880126,
   "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=4 op=Y spread=2 burst=5"
- },
- {
-  "id": "4e9b0d84347d871f",
-  "ts": "2026-12-17T12:13:55+08:00",
-  "title": "Omdia：2026年全球半导体收入预计将达1.9万亿美元",
-  "title_zh": "Omdia：2026年全球半导体收入预计将达1.9万亿美元",
-  "body": "根据Omdia的最新研究，2026年全球半导体收入预计将达到1.9万亿美元。2026年第三季度，市场创下另一个历史新高，环比增长近19%，达到5212亿美元。",
-  "summary": "Omdia预测2026年全球半导体收入达1.9万亿，第三季度创历史新高。",
-  "url": "https://news.10jqka.com.cn/20261217/c682982815.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.5,
-  "level": "L0",
-  "impact": "半导体行业表现或影响相关ETF及个股表现。",
-  "cluster_id": "fa4a0aa59ec6",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 5928610058046108506,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=6 burst=5",
-  "engine": "primary"
  }
 ]
