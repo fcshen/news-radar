@@ -1,5 +1,30 @@
 [
  {
+  "id": "afc362dc5d070162",
+  "ts": "2026-12-25T01:02:48+08:00",
+  "title": "Nissan seeks Toyota, Honda investment as Japan auto industry faces shake-up",
+  "title_zh": "日产寻求丰田、本田投资，日本汽车业面临重组",
+  "body": "",
+  "summary": "日产寻求丰田和本田投资，以应对日本汽车行业的重组。",
+  "url": "https://asia.nikkei.com/business/automobiles/nissan-seeks-toyota-honda-investment-as-japan-auto-industry-faces-shake-up",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "汽车行业投资动态可能影响相关股票和ETF表现。",
+  "cluster_id": "71cf262a3271",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 6728502347099998736,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e258c5e27a572192",
   "ts": "2026-12-25T01:01:31+08:00",
   "title": "房地美：美国房贷利率从7.15%升至7.21%",
@@ -12,17 +37,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "c624e23d41fa",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11483297378080561018,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=6 burst=5"
  },
  {
   "id": "c933adac5a1999d1",
@@ -261,17 +288,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "fc926fdbdd03",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 371503018354698921,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -373,6 +401,31 @@
   "pushed": false,
   "sh": 7300088763631534984,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "eccc4928a5949448",
+  "ts": "2026-12-25T00:45:16+08:00",
+  "title": "深交所八问*ST动力微信号文章 近期公司股价已连续10个交易日低于1元",
+  "title_zh": "深交所八问*ST动力微信号文章 近期公司股价已连续10个交易日低于1元",
+  "body": "【深交所八问*ST动力微信号文章 近期公司股价已连续10个交易日低于1元】12月24日晚，深交所披露《关于对雄安新动力科技股份有限公司的问询函》（创业板问询函〔2026〕第129号），就*ST动力（300152.SZ，即新动力，股价0.95元）前一日在微信公众号发布的一篇掺氢锅炉项目进展文章展开核实。问询函共提出八个问题，比如要求上市公司说明文章所述项目归属、燃烧器系统设计与供货、锅炉试运行数据及第三方检测结论等表述的事实依据。交易所要求公司于2027年1月8日前报送书面说明并对外披露，同时抄送派出机构。",
+  "summary": "深交所就*ST动力微信公众号文章提出八个问题，要求说明项目归属等事实依据。",
+  "url": "https://finance.eastmoney.com/a/202612243963683980.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "可能影响*ST动力股价及投资者情绪。",
+  "cluster_id": "b121d7565606",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7259408666059899674,
+  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503051,57 +503104,6 @@
   "pushed": false,
   "sh": 4813973116334275052,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d0821b438d0275ba",
-  "ts": "2026-12-17T20:04:46+08:00",
-  "title": "恒瑞医药：回购50万股A股股份 用于员工持股计划",
-  "title_zh": "恒瑞医药：回购50万股A股股份 用于员工持股计划",
-  "body": "恒瑞医药公告称，2026年12月17日公司通过上海证券交易所回购50万股A股股份，回购价格区间为45.25元/股-46.28元/股，支付总金额2287.12万元，本次回购股份拟持作库存股，用于A股员工持股计划。本次回购股份占回购前已发行股份（不含库存股）的比例为0.008%。截至2026年12月17日，公司已发行股份（不含库存股）为63.76亿股，库存股为259.22万股，已发行股份总数为63.79亿股。",
-  "summary": "恒瑞医药回购50万股A股，用于员工持股计划。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1542478.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "公司回购可能影响股价及员工持股计划预期。",
-  "cluster_id": "a33098cbf7a0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 343399103581432035,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "9abad0b575fa93e6",
-  "ts": "2026-12-17T20:04:41+08:00",
-  "title": "英国央行：货币政策委员会认为，在等待（通胀）第二轮效应证据方面“有一定等待空间”，但推迟收紧政策也存在成本",
-  "title_zh": "英国央行：货币政策委员会认为，在等待（通胀）第二轮效应证据方面“有一定等待空间”，但推迟收紧政策也存在成本",
-  "body": "英国央行：货币政策委员会认为，在等待（通胀）第二轮效应证据方面“有一定等待空间”，但推迟收紧政策也存在成本。",
-  "summary": "英国央行货币政策委员会认为等待通胀第二轮效应证据有空间，推迟政策收紧存在成本。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 48.7,
-  "level": "L0",
-  "impact": "或影响市场对英国货币政策预期，进而影响相关资产价格。",
-  "cluster_id": "5b11bc7ccf72",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3071239366787545361,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  }
 ]
