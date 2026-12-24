@@ -1,5 +1,55 @@
 [
  {
+  "id": "67b5d32e713c14cd",
+  "ts": "2026-12-25T02:23:18+08:00",
+  "title": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
+  "title_zh": "伊朗称过去两天12艘船在霍尔木兹海峡以东触雷起火",
+  "body": "伊朗军队海军当地时间24日称，又有一艘油轮在无视警告与相关规定的情况下航经霍尔木兹海峡，在触雷后起火并停航。伊朗军队称，算上这艘船，过去两天内，在霍尔木兹海峡以东触雷并起火的船只总数已达12艘。（央视新闻）",
+  "summary": "伊朗海军称，过去两天12艘船在霍尔木兹海峡以东触雷起火。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1018801.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 73.2,
+  "level": "L2",
+  "impact": "中东地区地缘政治紧张，可能影响能源市场。",
+  "cluster_id": "11fcf506b1ff",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12404837877359270344,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "17cfc8908ee1d921",
+  "ts": "2026-12-25T02:22:22+08:00",
+  "title": "Mp Materials(MP.N)和美国稀土公司(USAR.O)盘后分别涨3.69%和4.73%",
+  "title_zh": "Mp Materials(MP.N)和美国稀土公司(USAR.O)盘后分别涨3.69%和4.73%",
+  "body": "Mp Materials(MP.N)和美国稀土公司(USAR.O)盘后分别涨3.69%和4.73%。",
+  "summary": "Mp Materials和美国稀土公司盘后股价上涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "稀土概念股可能受提振",
+  "cluster_id": "6111d2e1ad4a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 733490873231385473,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "307021b18efede04",
   "ts": "2026-12-25T02:18:00+08:00",
   "title": "Chinese, Western firms eye East Timor gas field, oil minister says",
@@ -61,17 +111,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L2",
   "impact": "可能影响美元流动性，间接影响全球金融市场。",
   "cluster_id": "5e8b082f7d4e",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9270656422568317506,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "e7bba2c9f51f5441",
@@ -296,6 +348,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "7ffdc49317a9d2cc",
+  "ts": "2026-12-25T02:01:52+08:00",
+  "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+  "title_zh": "埃塞俄比亚警告苏丹准军事RSF远离边境",
+  "body": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+  "summary": "苏丹军方称无人机来自埃塞俄比亚领土，引发地区冲突担忧。",
+  "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6ed3a4ec686c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10080888452031832578,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "a0636026eac88dd5",
   "ts": "2026-12-25T02:01:03+08:00",
   "title": "The Best AI Large Language Models of 2026",
@@ -510,16 +587,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "851e7bca2f15",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6181424526876376288,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "47977e9f506d7255",
@@ -503045,81 +503123,6 @@
   "pushed": false,
   "sh": 4816253190876061688,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "13508e78a8fd793c",
-  "ts": "2026-12-17T20:18:24+08:00",
-  "title": "哈萨克斯坦部长：哈萨克斯坦仍致力于履行欧佩克+协议",
-  "title_zh": "",
-  "body": "哈萨克斯坦部长：哈萨克斯坦仍致力于履行欧佩克+协议。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4068bde8b7ac",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9259877575450573517,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "68b07090d1ec9cfa",
-  "ts": "2026-12-17T20:18:04+08:00",
-  "title": "贝特利：第五届董事会第一次会议选举王全为董事长，聘任欧阳旭频为总经理",
-  "title_zh": "贝特利：第五届董事会第一次会议选举王全为董事长，聘任欧阳旭频为总经理",
-  "body": "贝特利公告，公司第五届董事会第一次会议于2026年12月17日召开，应出席董事9人，实际出席9人，会议审议通过选举王全为公司第五届董事会董事长暨执行董事，并选举产生战略和投资委员会、审计委员会、提名委员会及薪酬与考核委员会各专门委员会委员。同时，董事会同意聘任欧阳旭频担任公司总经理，聘任鲁斌、刘洪志担任公司副总经理，聘任夏小华担任公司财务负责人（财务总监），聘任刘洪志担任公司董事会秘书，聘任潘虹担任公司证券事务代表，上述人员任职期限均至第五届董事会任期届满。",
-  "summary": "贝特利董事会选举王全为董事长，欧阳旭频为总经理。",
-  "url": "https://news.10jqka.com.cn/20261217/c683006396.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 16.8,
-  "level": "L0",
-  "impact": "公司管理层变动可能影响公司战略决策。",
-  "cluster_id": "dd23f6f5ef7d",
-  "sources": [
-   "同花顺7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 16706288121647029484,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a409de06daef855d",
-  "ts": "2026-12-17T20:18:03+08:00",
-  "title": "珠海中富：拟2.24亿元出售杭州中富100%股权，尚需股东会审议",
-  "title_zh": "珠海中富：拟2.24亿元出售杭州中富100%股权，尚需股东会审议",
-  "body": "珠海中富公告，公司拟以现金交易方式向苏州可得转让其持有的杭州中富100%股权，交易价格为2.24亿元。杭州中富100%股权评估值为2.13亿元，增值率18.61%。本次交易构成重大资产重组，不构成重组上市。公司第十二届董事会2026年第九次会议已审议通过《股权转让协议之补充协议》等议案，本次交易方案及相关事宜尚需经上市公司股东会审议通过。",
-  "summary": "珠海中富拟以2.24亿元出售杭州中富100%股权，需股东会审议。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvn0952211.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能影响珠海中富及杭州中富股价。",
-  "cluster_id": "468ff42fd367",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15870431061686109538,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
