@@ -1,5 +1,30 @@
 [
  {
+  "id": "bc210c6c67da18d2",
+  "ts": "2026-12-25T04:26:53+08:00",
+  "title": "据悉土耳其拟向印尼转让俄制S-400导弹系统",
+  "title_zh": "据悉土耳其拟向印尼转让俄制S-400导弹系统",
+  "body": "金十数据12月25日讯，据两名知情人士（其中包括一名美国官员）周四透露，土耳其预计将在未来数小时内启动向印尼转交俄制S-400防空导弹系统的工作。此举有望为土耳其采购美国制造的F-35战斗机扫清障碍。知情人士表示，相关设备已于周四开始打包，为预计中的转交行动做准备。另据土耳其国防部周四表示，土方已经启动移交S-400系统的相关程序，但未透露设备的接收方及具体运输时间表。",
+  "summary": "土耳其计划向印尼转交俄制S-400导弹系统，为购买F-35战斗机做准备。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响区域安全局势，间接影响相关军工企业股票表现。",
+  "cluster_id": "e0976feecc63",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10828273255594411644,
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "abdb74931184964e",
   "ts": "2026-12-25T04:24:20+08:00",
   "title": "伊拉克政府发言人表示，近期多次发生的油轮袭击事件对伊拉克造成的损失已超过7亿美元",
@@ -12,17 +37,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.7,
+  "score": 29.1,
   "level": "L0",
   "impact": "",
   "cluster_id": "cc2f5820f18d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3928497136562091134,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "e17ca38dd1fee100",
@@ -503111,31 +503138,5 @@
   "pushed": false,
   "sh": 10464538787915674339,
   "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ada9d21e3c53de68",
-  "ts": "2026-12-17T20:52:10+08:00",
-  "title": "上海：加快建设全国一体化算力网 培育词元经济",
-  "title_zh": "上海：加快建设全国一体化算力网 培育词元经济",
-  "body": "上海市通信管理局党组成员、副局长戴斌12月17日在第五届算力网络与数字经济论坛暨2026年“算力浦江”大会上致辞时表示，“十五五”时期是信息通信行业巩固提升竞争优势和领先地位的重要阶段，也是推动新一代通信网、算力网从蓝图走向现实的关键窗口期。围绕构建算力一体化发展发局，上海正着力健全管理制度和技术规范，推动算力产业高质量发展。",
-  "summary": "上海市通信管理局强调加快算力网建设，推动产业高质量发展。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvn0978276.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "算力相关产业链或受政策支持影响",
-  "cluster_id": "2745f54973ef",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10630064787254527751,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
