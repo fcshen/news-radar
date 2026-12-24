@@ -1,5 +1,55 @@
 [
  {
+  "id": "d792696ee2aae5ca",
+  "ts": "2026-12-25T06:48:23+08:00",
+  "title": "特朗普表示，将很快签署其他一些重大法案",
+  "title_zh": "",
+  "body": "特朗普表示，将很快签署其他一些重大法案。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhyfa0896861.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 29.1,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "9fb227f86fce",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4495869848653209562,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+ },
+ {
+  "id": "c346ca27c211fbce",
+  "ts": "2026-12-25T06:47:24+08:00",
+  "title": "US student loan firm Navient investigates alleged theft of 1.1 million records",
+  "title_zh": "美国学生贷款公司Navient调查涉嫌窃取110万记录",
+  "body": "",
+  "summary": "美国学生贷款公司Navient正在调查一起涉嫌窃取110万记录的事件。",
+  "url": "https://www.channelnewsasia.com/business/us-student-loan-firm-navient-investigates-alleged-theft-11-million-records-6736576",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f43da004aa1a",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 14545011245007315602,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b430decc54b734c0",
   "ts": "2026-12-25T06:44:12+08:00",
   "title": "日本外务大臣茂木敏充将于1月中旬访问美国",
@@ -37,17 +87,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "中东地区安全局势影响国际油价，需关注相关能源股动态。",
   "cluster_id": "4b4b1dba4700",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12287517797282954711,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -123,6 +174,31 @@
   "pushed": false,
   "sh": 4715462744580375280,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e3f1084b0eb3e46e",
+  "ts": "2026-12-25T06:42:08+08:00",
+  "title": "伦铝逼空未了 LME一个月内第四次出手！隔夜升水上限再砍一半",
+  "title_zh": "伦铝逼空未了 LME一个月内第四次出手！隔夜升水上限再砍一半",
+  "body": "【伦铝逼空未了 LME一个月内第四次出手！隔夜升水上限再砍一半】尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。",
+  "summary": "LME一个月内第四次干预伦铝市场，隔夜升水上限减半。",
+  "url": "https://finance.eastmoney.com/a/202612253963731583.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "可能影响铝相关期货价格波动。",
+  "cluster_id": "d9a216f54328",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16321660537726909699,
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -4298,7 +4374,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "国际局势不确定性增加，可能影响相关投资情绪。",
   "cluster_id": "cc14378d44de",
@@ -4306,11 +4382,12 @@
    "金十数据",
    "新浪财经7×24",
    "东方财富7×24",
-   "中新网国际"
+   "中新网国际",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17219699834281519869,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -503082,81 +503159,5 @@
   "sh": 49478141115466797,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "49753343b4606d2e",
-  "ts": "2026-12-17T21:15:47+08:00",
-  "title": "欧洲央行：将采取依赖数据、逐次会议决策的方式",
-  "title_zh": "",
-  "body": "欧洲央行：将采取依赖数据、逐次会议决策的方式。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "dd47e0e552b1",
-  "sources": [
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4287889796522982996,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "2452153ac919f8a5",
-  "ts": "2026-12-17T21:15:45+08:00",
-  "title": "欧洲央行：能源冲击将带来更强的通胀压力",
-  "title_zh": "",
-  "body": "欧洲央行：能源冲击将带来更强的通胀压力。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenfce6343978.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4a0218ae9337",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4000649388576272784,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "e64671f11caea74f",
-  "ts": "2026-12-17T21:15:41+08:00",
-  "title": "European Central Bank follows Fed with interest rate hike",
-  "title_zh": "欧洲央行跟随美联储加息",
-  "body": "",
-  "summary": "欧洲央行加息，跟随美联储步伐。",
-  "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 89.0,
-  "level": "L2",
-  "impact": "可能影响全球市场情绪，需关注相关资产表现。",
-  "cluster_id": "a09bca270827",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": true,
-  "sh": 3676184082079027175,
-  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
