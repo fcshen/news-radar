@@ -1,5 +1,54 @@
 [
  {
+  "id": "2fc036005237005c",
+  "ts": "2026-12-24T23:12:20+08:00",
+  "title": "以色列国家安全总局（辛贝特）称，伊朗试图在以色列抗议活动周边煽动暴力",
+  "title_zh": "",
+  "body": "以色列国家安全总局（辛贝特）称，伊朗试图在以色列抗议活动周边煽动暴力。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a5c0f15f2fe0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7974180498652580962,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "db8ebdbb00b7b437",
+  "ts": "2026-12-24T23:11:09+08:00",
+  "title": "内蒙古一储能项目坍塌致4死6伤事故调查报告公布",
+  "title_zh": "内蒙古一储能项目坍塌致4死6伤事故调查报告公布",
+  "body": "近日，内蒙古自治区应急管理厅在官网发布《乌兰察布卓资县中铁建发展集团乌兰察布压缩空气储能有限公司“7·31”较大坍塌事故调查报告》（下称事故调查报告），对事故经过、直接原因和相关责任作出认定。事故调查报告显示，2026年7月31日3时25分许，上述公司发生一起坍塌事故，造成4人死亡、6人受伤，直接经济损失892.69万元。经调查认定，该事故是一起因储气硐室围岩受两组断续闭合的隐蔽不利节理面相互切割，在爆破振动、开挖卸荷及施工扰动共同作用下，造成围岩残余构造应力集中，诱发具有一定岩爆特征的围岩破裂，同时由于支护施作不及时，施工、监理、评价、爆破等环节存在问题，属地政府及有关部门履职不力导致的围岩失稳坍塌事故。事故调查报告对有关单位及人员提出处理建议。其中，中铁建储能公司党委书记王采成等12人已被公安机关采取刑事强制措施，对中铁十五局压缩空气储能项目部总工程师吴宇等3人建议移送司法机关处理。报告还提出对多家项目参建单位共20人的处罚建议，及对8名公职人员追责问责建议。（央视新闻）",
+  "summary": "乌兰察布储能项目发生坍塌，造成4死6伤，直接经济损失892.69万元。",
+  "url": "https://news.10jqka.com.cn/20261224/c683253124.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "储能行业安全风险受关注",
+  "cluster_id": "93277d66c7c0",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 1317418930557443072,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "84fdd921c5a4754b",
   "ts": "2026-12-24T23:08:14+08:00",
   "title": "叙利亚首都一出租车发生爆炸 已致2死多伤",
@@ -48,6 +97,31 @@
   "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
+ },
+ {
+  "id": "95d806f5119420c9",
+  "ts": "2026-12-24T23:08:00+08:00",
+  "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+  "title_zh": "MarketWatch：你同龄人中财富排名前10%的净值是多少？",
+  "body": "The economy is difficult for many young Americans right now, but they can still move up the net-worth ladder over time.",
+  "summary": "许多年轻美国人在经济上面临困难，但仍有机会提升净值。",
+  "url": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5ddfce9f5dc5",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 7189831117189115621,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "31544bab1d5f939c",
@@ -188,7 +262,8 @@
   "impact": "",
   "cluster_id": "44c04514ef76",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 751784469678068166,
@@ -334,17 +409,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "486ea4b8a831",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11405305786591625362,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c161fe712beeafb3",
+  "ts": "2026-12-24T23:00:34+08:00",
+  "title": "Several injured in car explosion in Syria’s Damascus",
+  "title_zh": "叙利亚大马士革发生汽车爆炸 多人受伤",
+  "body": "Syria s Internal Security Forces say blast took place in a taxi in the Mezzeh district.",
+  "summary": "叙利亚大马士革梅扎赫区一辆出租车发生爆炸，造成多人受伤。",
+  "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fd7347d8f280",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 257168796520562401,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503024,106 +503125,6 @@
   "pushed": false,
   "sh": 3133649889566744374,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e47b108dc2a75268",
-  "ts": "2026-12-17T19:28:23+08:00",
-  "title": "阳光乳业：第七届董事会完成换届，选举胡霄云为董事长",
-  "title_zh": "阳光乳业：第七届董事会完成换届，选举胡霄云为董事长",
-  "body": "阳光乳业公告，公司第七届董事会第一次会议于2026年12月17日召开，审议通过选举胡霄云为公司第七届董事会董事长；选举陈明坤、顾兴斌、周永兵为审计委员会委员，陈明坤任主任委员；聘任高道平为总经理，徐其华、杨发兴、侯鹏为副总经理，艾剑波为财务负责人，杨发兴为董事会秘书，涂建琴为证券事务代表，徐亮亮为审计部负责人，任期均与第七届董事会任期相同。各项议案均获7票同意。",
-  "summary": "阳光乳业完成董事会换届，胡霄云当选董事长，其他高管亦获任命。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1516107.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 17.7,
-  "level": "L0",
-  "impact": "公司治理结构变动，可能影响股价及管理层决策。",
-  "cluster_id": "929308668918",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4359688750967567045,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dd25180e9e283667",
-  "ts": "2026-12-17T19:27:59+08:00",
-  "title": "意大利工业部长将于1月召集斯特兰蒂斯代表，审议该公司在意大利的计划",
-  "title_zh": "",
-  "body": "意大利工业部长将于1月召集斯特兰蒂斯代表，审议该公司在意大利的计划。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "efc3c91295aa",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15310763226075301163,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "3742b179f26030d4",
-  "ts": "2026-12-17T19:27:25+08:00",
-  "title": "*ST建艺：持股5%以上股东部分股份将被司法强制执行",
-  "title_zh": "*ST建艺：持股5%以上股东部分股份将被司法强制执行",
-  "body": "*ST建艺公告称，公司持股5%以上股东刘海云所持公司78.65万股股份（占公司总股本的0.49%），将被广东省深圳市福田区人民法院于2026年12月21日至2027年1月20日强制卖出。截至目前，刘海云直接持有公司股份3329.17万股，占公司总股本20.86%，已被全部冻结。本次司法强制执行将导致股东被动减持，实际处置情况存在不确定性，不会导致公司控制权变更，不会对公司治理及持续经营产生重大影响。",
-  "summary": "*ST建艺股东刘海云部分股份被司法强制执行，占公司总股本0.49%，刘海云持股20.86%已被全部冻结。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemyvf1515592.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股东减持或影响公司股价波动。",
-  "cluster_id": "5d8c98f035ad",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4799642942932406475,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dbf6b293ef29ab08",
-  "ts": "2026-12-17T19:27:21+08:00",
-  "title": "茂硕电源：间接控股股东国有股权无偿划转",
-  "title_zh": "茂硕电源：间接控股股东国有股权无偿划转",
-  "body": "【茂硕电源：间接控股股东国有股权无偿划转】茂硕电源(002660.SZ)公告称，公司间接控股股东济南工控30%股权拟由济南市国资委无偿划转至济南新旧动能。本次划转系国有资产内部调整，完成后公司控股股东仍为济南产发科技集团，实际控制人仍为济南产业发展投资集团。",
-  "summary": "茂硕电源间接控股股东济南工控30%股权将无偿划转至济南新旧动能。",
-  "url": "https://finance.eastmoney.com/a/202612173958072850.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响公司股权结构和实际控制人。",
-  "cluster_id": "343bced661db",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8083805437870374948,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
