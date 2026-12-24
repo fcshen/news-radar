@@ -495,17 +495,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 75.2,
+  "score": 77.2,
   "level": "L2",
   "impact": "中东地区地缘政治紧张，可能影响能源市场。",
   "cluster_id": "11fcf506b1ff",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 12404837877359270344,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -1974,16 +1975,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6e72925d362e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6818492184812754098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ec0747f7ccf3617f",
