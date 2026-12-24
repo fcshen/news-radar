@@ -1,5 +1,55 @@
 [
  {
+  "id": "a021b1006382a662",
+  "ts": "2026-12-24T09:17:22+08:00",
+  "title": "日本计划将日本国债额提高逾一倍至958亿美元",
+  "title_zh": "",
+  "body": "日本计划将日本国债额提高逾一倍至958亿美元。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a5aed198b295",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6699887175779246828,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "ced4b37f406217ef",
+  "ts": "2026-12-24T09:16:54+08:00",
+  "title": "俄外长称霍尔木兹海峡危机根源必须解决",
+  "title_zh": "俄外长称霍尔木兹海峡危机根源必须解决",
+  "body": "俄罗斯外交部长拉夫罗夫23日在俄罗斯-阿拉伯合作论坛第七届部长级会议后表示，论坛详细讨论了海湾地区局势。与会各方一致认为，现阶段必须防止新的、足以摧毁整个地区的战争发生。拉夫罗夫表示，在今年2月28日美国和以色列对伊朗发动大规模袭击之前，霍尔木兹海峡的航运是开放的，且不收取通行费用。只有造成当前局面的根本原因得到解决，霍尔木兹海峡航运才可能恢复到战前水平。中东地区的冲突应该在没有外部干涉的情况下，通过广泛的地区对话来解决。",
+  "summary": "俄罗斯外长拉夫罗夫表示，霍尔木兹海峡航运恢复需解决根本原因。",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfevhk7453915.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "中东局势影响能源供应，或对相关行业产生影响。",
+  "cluster_id": "a9292f38d315",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 4613524743242324080,
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "8c94d98d3c235a53",
   "ts": "2026-12-24T09:16:30+08:00",
   "title": "焦煤连续主力合约日内涨4%，现报1439.50元",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "88ef55faa603",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6633457027594918463,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=2 burst=5"
  },
  {
   "id": "a07a81f9613f1664",
@@ -61,18 +112,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "汇率变动可能影响跨境资金流动。",
   "cluster_id": "a5155d07b49e",
   "sources": [
    "同花顺7×24",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3323958901839880225,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -147,6 +199,31 @@
   "pushed": false,
   "sh": 13014687934754031253,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "3c1050a9627787e5",
+  "ts": "2026-12-24T09:13:38+08:00",
+  "title": "核心PCE同比涨幅创近三年新高 交易员维持1月加息押注",
+  "title_zh": "核心PCE同比涨幅创近三年新高 交易员维持1月加息押注",
+  "body": "【核心PCE同比涨幅创近三年新高 交易员维持1月加息押注】美国商务部23日公布的数据显示，美国11月个人消费支出价格指数同比上涨3.8%，维持在3年多以来的高位。其中，11月服务价格同比涨幅从此前两个月的3.6%升至3.7%，为2025年1月以来的最高水平；当月商品价格同比涨幅从10月的4.5%回落至3.8%。扣除食品和能源后，11月核心个人消费支出价格指数同比涨幅从前月的3.3%升至3.4%，为2023年11月以来最高水平。",
+  "summary": "美国11月核心PCE同比涨幅达3.4%，创近三年新高。",
+  "url": "https://forex.eastmoney.com/a/202612243963075369.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 58.2,
+  "level": "L1",
+  "impact": "美加息预期升温，可能影响全球金融市场。",
+  "cluster_id": "0371453c6a16",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5470566963331633499,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=8 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -503014,82 +503091,6 @@
   "pushed": false,
   "sh": 14421440846483444867,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "77cf13b54026f90d",
-  "ts": "2026-12-17T08:00:00+08:00",
-  "title": "Iran war live: Houthi attack on Saudi power plant causes limited outage",
-  "title_zh": "也门胡塞武装袭击沙特电力设施",
-  "body": "A Houthi attack on a power plant in southern Saudi Arabia sparks a limited outage with no casualties reported.",
-  "summary": "也门胡塞武装袭击沙特南部一电力设施，造成局部停电，无人员伤亡。",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/iran-war-live-houthi-attack-on-saudi-power-plant-causes-limited-outage?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 89.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "725c2db8c320",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 5489444140352323709,
-  "reason": "tier=55 ent=3['iran', 'saudi'] pred=2 conv=0 combo=37 rel=29 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "7a0fc3145e776e7a",
-  "ts": "2026-12-17T07:59:07+08:00",
-  "title": "价格破局呼唤调控升级",
-  "title_zh": "价格破局呼唤调控升级",
-  "body": "【价格破局呼唤调控升级】2026年的生猪市场，给全行业上了一堂沉重的风险课。全国生猪均价创10年新低，两度探底。即便能繁母猪调减到正常保有量的96%，猪价却迟迟不见有力反弹。这一现象表明，单纯盯着母猪数量，或许已难以熨平猪价的剧烈波动。想要让猪价走出持续低迷，行业调控需要从“管数量”向“管效率”升级。",
-  "summary": "2026年生猪均价创新低，母猪数量调整未有效提升猪价。",
-  "url": "https://finance.eastmoney.com/a/202612173957274774.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "可能影响养殖类股票及期货价格。",
-  "cluster_id": "66346046e582",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 780145115596667043,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "3bd49c2cffe50ab7",
-  "ts": "2026-12-17T07:58:54+08:00",
-  "title": "证监会部署稳市场 建机制摆在首位",
-  "title_zh": "证监会部署稳市场 建机制摆在首位",
-  "body": "【证监会部署稳市场 建机制摆在首位】资本市场事关经济发展大局。中央经济工作会议明确，完善资本市场稳市机制，促进资本市场平稳健康发展。稳市场明年应该怎么干？近日，中国证监会研究部署贯彻落实举措，加快把资本市场平稳健康发展的“路线图”变为“施工图”。",
-  "summary": "证监会部署稳市场措施，强调机制建设。",
-  "url": "https://finance.eastmoney.com/a/202612173957340240.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "市场稳定性预期增强",
-  "cluster_id": "fe48521c8f4f",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17080269940738101784,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
