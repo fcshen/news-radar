@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8202bcba35b0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14001229395215786819,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "611d1287b9b2a25c",
@@ -36,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "683df33c1d92",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14073568556019630028,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "886daf1cd4280f12",
@@ -60,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能引发相关产业链投资关注",
   "cluster_id": "5263660976de",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 578467372324484766,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -95,6 +98,31 @@
   "pushed": false,
   "sh": 1228045247278225941,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "d77dc79fea1f6231",
+  "ts": "2026-12-24T09:30:00+08:00",
+  "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
+  "title_zh": "嘉士伯印度即将上市 酒精饮料制造商排队IPO",
+  "body": "Carlsberg India Ltd.’s trading debut on Thursday will set the tone for a wave of initial public offerings by alcoholic beverage makers seeking to tap growing demand for premium products in the world’s third-largest alcohol market.",
+  "summary": "嘉士伯印度周四上市，酒精饮料制造商排队进行首次公开募股。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "酒精饮料行业IPO可能影响相关股票表现。",
+  "cluster_id": "1bcfa18d7572",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 46410903413374076,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -171,6 +199,31 @@
   "pushed": false,
   "sh": 12100067823707760791,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "363577bdf759a2ab",
+  "ts": "2026-12-24T09:28:26+08:00",
+  "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+  "title_zh": "Evernode 遭黑客攻击后关闭及重启，警告勿购 EVR",
+  "body": "Evernode said its smart contracts lack an emergency pause function, forcing them to have to shut the network down.",
+  "summary": "Evernode 因智能合约缺乏紧急暂停功能，被迫关闭网络。",
+  "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "加密货币市场波动可能影响相关ETF表现。",
+  "cluster_id": "5071874f0450",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 1623681889110480289,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503045,57 +503098,6 @@
   "pushed": false,
   "sh": 17117088979996460900,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "440b84ebb8dd3a91",
-  "ts": "2026-12-17T08:12:51+08:00",
-  "title": "新西兰第三季度经济增速不及预期 预示央行未来加息步伐将缓慢",
-  "title_zh": "新西兰第三季度经济增速不及预期 预示央行未来加息步伐将缓慢",
-  "body": "新西兰第三季度经济增长低于预期，强化了投资者对央行未来几个月将采取渐进加息方式的预期。周四公布的官方数据显示，新西兰第三季度国内生产总值环比增长0.3%，低于0.5%的预期。GDP同比增长1.7%，也低于2.1%的预期。数据公布后，新西兰元跌幅扩大，一度跌至0.5314美元，创下17年来新低。对政策较为敏感的2年期国债收益率下跌3个基点至3.80%，抹去了此前2个基点的涨幅。“此次经济复苏将比以往任何一次都要慢，”ASB Bank高级经济学家Mark Smith表示。“这给了新西兰央行时间逐步缓慢取消货币刺激措施，而不是积极行动。”",
-  "summary": "新西兰第三季度GDP增长低于预期，新西兰元贬值，国债收益率下跌。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxiy0964112.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 97.2,
-  "level": "L3",
-  "impact": "新西兰央行加息步伐放缓，可能影响全球资本流向。",
-  "cluster_id": "7891180996e0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 11228488362194088080,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "4d7b73a6df2891aa",
-  "ts": "2026-12-17T08:12:20+08:00",
-  "title": "Analysis-China’s welfare crackdown risks squeezing the consumers it needs",
-  "title_zh": "分析：中国福利打击风险挤压所需消费者",
-  "body": "",
-  "summary": "中国加强福利政策审查，可能影响消费者支出。",
-  "url": "https://www.investing.com/news/economy-news/analysischinas-welfare-crackdown-risks-squeezing-the-consumers-it-needs-5091336",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.0,
-  "level": "L0",
-  "impact": "消费者信心或受影响，影响消费相关板块表现。",
-  "cluster_id": "de382aba557f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1100981305440038143,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=4",
   "engine": "primary"
  }
 ]
