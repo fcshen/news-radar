@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "AI概念股可能受提振",
   "cluster_id": "5fad1c43a645",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5486885092367433807,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -163,17 +164,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "人工智能产业发展或受政策支持，相关概念股可能受益。",
   "cluster_id": "ec1b4eb685c2",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9612525258003432841,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -263,16 +265,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ba32361ae93f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2834960789156517601,
-  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -400,6 +403,31 @@
   "engine": "primary"
  },
  {
+  "id": "2709facede201218",
+  "ts": "2026-12-24T09:31:15+08:00",
+  "title": "Dell director Lynn Vojvodich Radakovich sells $684,730 in stock",
+  "title_zh": "戴尔董事Lynn Vojvodich Radakovich出售68.47万美元股票",
+  "body": "",
+  "summary": "戴尔董事Lynn Vojvodich Radakovich出售价值68.47万美元的股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/dell-director-lynn-vojvodich-radakovich-sells-684730-in-stock-93CH-5103588",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b2c9c8e75bb8",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 1280861884699008528,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "be644ab4c380efcd",
   "ts": "2026-12-24T09:31:01+08:00",
   "title": "华为nova 17系列发布会定档1月5日",
@@ -423,6 +451,31 @@
   "pushed": false,
   "sh": 14001229395215786819,
   "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "38b78b4e3f103c25",
+  "ts": "2026-12-24T09:30:59+08:00",
+  "title": "Lamar Advertising director sells $455,700 in common stock",
+  "title_zh": "Lamar Advertising董事出售45.57万美元普通股",
+  "body": "",
+  "summary": "Lamar Advertising董事出售价值45.57万美元的普通股。",
+  "url": "https://www.investing.com/news/insider-trading-news/lamar-advertising-director-sells-455700-in-common-stock-93CH-5103586",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f58149fef8bb",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10853317937188470308,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "611d1287b9b2a25c",
@@ -649,6 +702,31 @@
   "pushed": false,
   "sh": 18063821570959272459,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "15157d1fe3322928",
+  "ts": "2026-12-24T09:26:57+08:00",
+  "title": "Japan to more than double retail bond issuance in fiscal 2027, Bloomberg reports",
+  "title_zh": "日本2027财年零售债券发行量将翻倍 - Bloomberg",
+  "body": "",
+  "summary": "日本计划在2027财年将零售债券发行量增加一倍以上。",
+  "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能影响日本债券市场，间接影响相关投资产品。",
+  "cluster_id": "e691d446ffda",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2159149622451899924,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503014,82 +503092,5 @@
   "reason": "tier=55 ent=1['iran'] pred=2 conv=0 combo=31 rel=32 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "a49e248bbacad166",
-  "ts": "2026-12-17T08:20:41+08:00",
-  "title": "医保钱包2.0跨省就医购药功能上线18天 惠及17.71万人次",
-  "title_zh": "医保钱包2.0跨省就医购药功能上线18天 惠及17.71万人次",
-  "body": "据国家医保局消息，截至12月15日，医保钱包2.0上线跨省异地就医购药功能仅18天，跨省就医购药达17.71万人次，医保钱包使用金额4761万元，金额排名前三位的就医省份有：上海、北京和广东。医保钱包2.0让个人账户余额变成了家庭互助的健康资金池，给更多家庭成员跨省异地就医购药带来福祉。",
-  "summary": "医保钱包2.0跨省就医购药功能上线18天，惠及17.71万人次，使用金额4761万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkekxit1570095.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2cac0554455f",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14793322640818839041,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "d640e01c29dd3dee",
-  "ts": "2026-12-17T08:20:14+08:00",
-  "title": "中信建投指出，当前昇腾AI生态已经跨越迁移适配阶段，进入到原生共建的新周期，DeepSeek等一众国内大模型厂商围绕昇腾",
-  "title_zh": "中信建投：昇腾AI生态进入原生共建新周期",
-  "body": "生态在训练、推理等环节持续进行深度适配和优化。伴随厂商适配进度的持续加快以及新业务场景的持续打开，昇腾生态的持续丰富壮大有望带动相关硬件产业链迎来持续发展机会，建议重点关注昇腾相关产业链的标的。",
-  "summary": "中信建投指出，昇腾AI生态进入原生共建新周期，DeepSeek等国内大模型厂商持续适配。",
-  "url": "https://wallstreetcn.com/livenews/3216518",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 19.8,
-  "level": "L0",
-  "impact": "昇腾相关产业链或迎发展机会",
-  "cluster_id": "b31d932300dc",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4629214368304792891,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "92c1a0e57a4c4f52",
-  "ts": "2026-12-17T08:20:01+08:00",
-  "title": "日本智能投顾公司Folio在东京证券交易所成长市场新上市，其初始交易价格较发行价下跌 7.6%",
-  "title_zh": "日本智能投顾公司Folio在东京证券交易所成长市场新上市，其初始交易价格较发行价下跌 7.6%",
-  "body": "日本智能投顾公司Folio在东京证券交易所成长市场新上市，其初始交易价格较发行价下跌 7.6%。",
-  "summary": "Folio在东京证券交易所成长市场上市，首日交易价跌7.6%",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 43.2,
-  "level": "L0",
-  "impact": "智能投顾行业动态，关注相关概念股表现",
-  "cluster_id": "828027089476",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4950936626233350318,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
