@@ -1,5 +1,55 @@
 [
  {
+  "id": "41c530b8c9de10e1",
+  "ts": "2026-12-24T19:46:30+08:00",
+  "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+  "title_zh": "巴基斯坦西北部葬礼发生爆炸致至少19死",
+  "body": "ISLAMABAD, Dec 24 (Reuters) - A suspected suicide bombing at a funeral in the Khyber district of northwest Pakistan killed at least 19 people on Thursday, police said, underscoring domestic security challenges.The explosion took place in the Khyber district of Khyber Pakhtunkhwa province, along Pakistan's border with Afghanistan. It is part of a wider area that has long been home to Islamist militant groups, which operate on both sides of the border.",
+  "summary": "巴基斯坦西北部Khyber地区葬礼发生疑似自杀式爆炸，造成至少19人死亡。",
+  "url": "https://www.al-monitor.com/originals/2026/12/bombing-funeral-northwest-pakistan-kills-least-19-police-say",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 31.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2fcd3da4d399",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 2093532457477865990,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "608fb911c1ddfa0b",
+  "ts": "2026-12-24T19:46:29+08:00",
+  "title": "国务院国资委：扎实推进第二阶段未来产业启航行动，打造一批未来产业主力军企业",
+  "title_zh": "国务院国资委：扎实推进第二阶段未来产业启航行动，打造一批未来产业主力军企业",
+  "body": "金十数据12月24日讯，在12月23日至24日举行的中央企业负责人会议上，国务院国资委主任程福波表示，2027年要切实抓好产业转型发展。认真做好中央企业发展“十五五”规划年度目标任务分解实施，坚守实体经济根基，坚持因企制宜、因地制宜，加快建设现代化产业体系。要进一步优化新兴产业、未来产业布局。深入开展焕新行动，聚焦人工智能、集成电路、航空航天、低空经济、6G等领域，立足企业资源禀赋，遴选启动新一批“百大工程”，培养一批具备市场竞争力和生态引领力的新型主体，打造新兴支柱产业。扎实推进第二阶段未来产业启航行动，打造一批未来产业主力军企业，加快培育细分赛道科技型龙头企业。",
+  "summary": "国务院国资委要求扎实推进未来产业启航行动，打造主力军企业。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "可能推动相关科技板块表现",
+  "cluster_id": "4556a7cafab0",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1177921132182089252,
+  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "14ce4e123010a9fe",
   "ts": "2026-12-24T19:44:34+08:00",
   "title": "AI开始审查学术论文了 AI揪出数百篇论文数据异常",
@@ -636,16 +686,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 74.2,
+  "score": 76.2,
   "level": "L2",
   "impact": "可能影响市场资金流向，需关注相关板块表现。",
   "cluster_id": "1407fb80c256",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 16163851898787626479,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "tries": 1
  },
@@ -503136,58 +503187,5 @@
   "pushed": false,
   "sh": 14164045743860396549,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3"
- },
- {
-  "id": "9799931ff3889704",
-  "ts": "2026-12-17T17:30:22+08:00",
-  "title": "无问芯穹发布EvoInf开源社区",
-  "title_zh": "无问芯穹发布EvoInf开源社区",
-  "body": "12月17日，无问芯穹发起国内首个以领域知识驱动Agent持续进化的开源社区EvoInf，首批开源RSI（递归自我改进）for Infra三大Agent项目，并同步完成昇腾、沐曦、海光、摩尔线程四大国产芯片平台的Day0适配。该社区旨在通过开放共建，激活领域知识，在真实的任务反馈中驱动Agent系统持续进化，加速专业能力向现实生产力的转化。",
-  "summary": "无问芯穹发布EvoInf开源社区，首批开源RSI for Infra三大Agent项目，完成四大国产芯片平台适配。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkemupq0953592.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "技术进步可能影响相关产业链公司业绩。",
-  "cluster_id": "3f911fea75ea",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2381152479264996228,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "11a663647b946eff",
-  "ts": "2026-12-17T17:30:07+08:00",
-  "title": "Chinese investment in East Timor declines after offshore field runs out of gas: analysts",
-  "title_zh": "中国对东帝汶投资下降：分析师称",
-  "body": "Chinese investment in East Timor has declined following the depletion of an offshore gas field, but is expected to keep helping the country – one of the poorest in Southeast Asia – improve basic infrastructure, analysts say. Inflows from China totalled US$22.2 million last year, down from US$37.6 million in 2024 and US$39.9 million in 2023, according to East Timor’s central bank. Some Chinese investors had lost interest in East Timor following the depletion of its Bayu-Undan offshore natural gas...",
-  "summary": "中国对东帝汶投资因海上气田枯竭而减少，去年投资额为2200万美元，较前两年有所下降。",
-  "url": "https://www.scmp.com/economy/global-economy/article/3378471/chinese-investment-east-timor-declines-after-offshore-field-runs-out-gas-analysts",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d388edd5ecb2",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 1417403731974925361,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
