@@ -1,5 +1,54 @@
 [
  {
+  "id": "a1cf468ecd5389a6",
+  "ts": "2026-12-25T02:53:24+08:00",
+  "title": "市场消息：特朗普表示，我们会查清古巴是否在制造武器",
+  "title_zh": "",
+  "body": "市场消息：特朗普表示，我们会查清古巴是否在制造武器。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprh1034546.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a365f67ca899",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11415703306580741712,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "b3d0150246ef11c1",
+  "ts": "2026-12-25T02:53:00+08:00",
+  "title": "两名安全消息人士透露，伊拉克伊朗支持的“真主党旅”所属两辆车辆在Jurf al-Sakhar遇袭，造成5人死亡",
+  "title_zh": "两名安全消息人士透露，伊拉克伊朗支持的“真主党旅”所属两辆车辆在Jurf al-Sakhar遇袭，造成5人死亡",
+  "body": "两名安全消息人士透露，伊拉克伊朗支持的“真主党旅”所属两辆车辆在Jurf al-Sakhar遇袭，造成5人死亡。",
+  "summary": "伊拉克伊朗支持真主党旅车辆遇袭，5人死亡。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfhprq7213128.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "5251fb69e865",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3893144237743156189,
+  "reason": "tier=55 ent=2['伊朗', '真主党'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "04cb47bd395446cc",
   "ts": "2026-12-25T02:47:05+08:00",
   "title": "美国国防部发布新网络战略 寻求加强与私营企业合作",
@@ -503082,56 +503131,5 @@
   "sh": 5779323494450201644,
   "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "db2b60994db9cbac",
-  "ts": "2026-12-17T20:27:16+08:00",
-  "title": "‘Streets on fire’: Political violence grips Israel for another night",
-  "title_zh": "“街道起火”：以色列政治暴力再次笼罩社会",
-  "body": "Critics claim Israel s history of racial policies fuels the ongoing protests and tensions within its society.",
-  "summary": "以色列发生政治暴力，社会抗议持续升级。",
-  "url": "https://www.aljazeera.com/news/2026/12/17/streets-on-fire-political-violence-grips-israel-for-another-night?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6b691896b1c8",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 12757044637995665414,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4298098a961801bb",
-  "ts": "2026-12-17T20:27:03+08:00",
-  "title": "Singaporean soldier jailed for abandoning military service to fight for Ukraine",
-  "title_zh": "新加坡士兵因战乌克兰被判处三年半监禁",
-  "body": "Singapore has sentenced a man to three and a half years in prison for abandoning his military service to fight for Ukraine in its war with Russia, authorities said on Thursday. A military court convicted Donovan Liaw Wei Heng, 24, of desertion and “abetting the waging of war against a power at peace” with Singapore, according to a joint statement from the defence and home ministries. He had been serving full-time in Singapore’s National Service when he left the city state to join Ukraine’s war...",
-  "summary": "新加坡士兵因放弃军事服务参战乌克兰被判处三年半监禁。",
-  "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378514/singaporean-soldier-jailed-abandoning-military-service-fight-ukraine",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 77.0,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "c4bdfee449d0",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": true,
-  "sh": 10766551189995309542,
-  "reason": "tier=80 ent=1['ukraine'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
  }
 ]
