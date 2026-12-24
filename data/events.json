@@ -1,5 +1,30 @@
 [
  {
+  "id": "a7d928d68f471799",
+  "ts": "2026-12-25T00:31:09+08:00",
+  "title": "普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规",
+  "title_zh": "普京：俄乌首轮节日停火总体得到遵守 仅发生轻微违规",
+  "body": "金十数据12月25日讯，俄罗斯总统普京周四表示，俄乌首轮节日停火总体得到遵守，期间虽发生一些轻微违规，但并不严重。俄乌双方周四启动停火，暂未报告重大袭击或打击事件，但双方均指责对方违反停火协议。乌克兰方面报告称，俄军仍实施了炮击、轻武器射击及无人机袭击。",
+  "summary": "普京称俄乌首轮节日停火总体遵守，轻微违规。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "地缘政治紧张局势影响全球金融市场。",
+  "cluster_id": "b62a99adbdd5",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2271820090517971997,
+  "reason": "tier=55 ent=1['普京'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6e10f83430843f60",
   "ts": "2026-12-25T00:30:24+08:00",
   "title": "Yemen's Houthis seize key peak overlooking besieged city",
@@ -503083,31 +503108,5 @@
   "sh": 220052426874718203,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "36b81bc0c2771818",
-  "ts": "2026-12-17T20:00:26+08:00",
-  "title": "英国央行将2027年中期的消费者价格指数（CPI）峰值预测从5%下调至4%左右",
-  "title_zh": "",
-  "body": "英国央行将2027年中期的消费者价格指数（CPI）峰值预测从5%下调至4%左右。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 80.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "b397754a1908",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": true,
-  "sh": 17076706122197067782,
-  "reason": "tier=55 ent=2['央行', '英国央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=8 op=N spread=2 burst=3",
-  "tries": 1
  }
 ]
