@@ -12,16 +12,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 79.2,
+  "score": 83.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "a35d8462a1cf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14297144896407297372,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=4 burst=5",
+  "tries": 1
  },
  {
   "id": "d53cc54739b417b0",
