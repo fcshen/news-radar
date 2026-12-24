@@ -1,5 +1,102 @@
 [
  {
+  "id": "902e4077ebe684b3",
+  "ts": "2026-12-24T11:05:19+08:00",
+  "title": "中国11月本年迄今全国发电装机容量年率 10.8%，前值10.9%",
+  "title_zh": "",
+  "body": "中国11月本年迄今全国发电装机容量年率 10.8%，前值10.9%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "04d7e3d03944",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14409659305968812604,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "946d15ecb1b7b4ad",
+  "ts": "2026-12-24T11:05:07+08:00",
+  "title": "一辆没有方向盘、踏板和外后视镜的金色汽车，自己开到了新主人面前",
+  "title_zh": "",
+  "body": "赶在2026年结束前，马斯克终于实现了向私人客户交付售价低于3万美元的无人驾驶汽车的承诺。",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238389",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a76193b702d8",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11694046397287663447,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "a53be64d373e8668",
+  "ts": "2026-12-24T11:04:06+08:00",
+  "title": "12月24日，国家能源局发布1-11月份全国电力统计数据",
+  "title_zh": "12月24日，国家能源局发布1-11月份全国电力统计数据",
+  "body": "截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%。其中，太阳能发电装机容量13.4亿千瓦，同比增长15.7%；风电装机容量7.2亿千瓦，同比增长20.0%。1-11月份，全国发电设备累计平均利用2633小时，比上年同期降低224小时。",
+  "summary": "1-11月全国发电装机容量42亿千瓦，同比增长10.8%，太阳能和风电装机容量增长显著。",
+  "url": "https://wallstreetcn.com/livenews/3220108",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "能源设备相关板块可能受装机容量增长影响。",
+  "cluster_id": "680494c42c8a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 388244460209316520,
+  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "aa8e78b6026683f7",
+  "ts": "2026-12-24T11:04:03+08:00",
+  "title": "惠誉：澳大利亚房价下跌不太可能影响担保债券",
+  "title_zh": "",
+  "body": "惠誉：澳大利亚房价下跌不太可能影响担保债券。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-24/detail-inkfezqh7436565.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "973bca765990",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16948684420755088225,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "a6b7c1f1b7d537ea",
   "ts": "2026-12-24T11:02:30+08:00",
   "title": "国家能源局：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%",
@@ -86,17 +183,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "81da6d68c310",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14036103812803985867,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "d4e78ca8d74a268c",
@@ -502960,108 +503058,6 @@
   "pushed": false,
   "sh": 9806379920307317721,
   "reason": "tier=55 ent=1['港交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0f81ef5d8bf868f2",
-  "ts": "2026-12-17T09:36:27+08:00",
-  "title": "港股大模型股拉升，MINIMAX-W涨超6%",
-  "title_zh": "",
-  "body": "港股大模型股拉升，MINIMAX-W涨超6%，智谱涨超4%。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261217/c682974422.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "91620cad5fc5",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 9223443539064824874,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5"
- },
- {
-  "id": "91442ec1489b200a",
-  "ts": "2026-12-17T09:36:27+08:00",
-  "title": "DeepSeek入股具身智能公司理格万物",
-  "title_zh": "DeepSeek入股理格万物",
-  "body": "企查查APP显示，近日，理格万物（北京）科技有限公司发生工商变更，新增DeepSeek关联公司杭州深度求索人工智能基础技术研究有限公司等为股东，同时注册资本增至109.09万元。企查查信息显示，该公司成立于2026年9月，经营范围包含：企业管理咨询；企业管理；信息咨询服务（不含许可类信息咨询服务）等。公开信息显示，该公司由逐际动力前人形机器人基础模型负责人俞涛创办，官方定位“大语言模型＋具身智能”。",
-  "summary": "DeepSeek关联公司入股理格万物，注册资本增至109.09万元。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "人工智能概念股可能受关注。",
-  "cluster_id": "e51d500c6946",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10749888086185099787,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "58a8b6f347c32c09",
-  "ts": "2026-12-17T09:35:24+08:00",
-  "title": "OpenAI最新一轮融资遇冷，投资者转而看好Anthropic",
-  "title_zh": "OpenAI最新一轮融资遇冷，投资者转而看好Anthropic",
-  "body": "12月17日，据报道，OpenAI寻求以1.25万亿美元估值融资最多200亿美元，但最新一轮融资尚未完成。据投资者透露，公司11月初已完成约110亿美元融资，剩余资金仍在募集，投资者对其高估值日益谨慎。OpenAI第四季度营收表现不及预期、现金消耗较高，以及部分客户对新模型反响不佳，均影响融资进展。相比之下，已上市的Anthropic凭借企业客户业务和收入增长更受投资者青睐。（界面）",
-  "summary": "OpenAI寻求200亿融资未完成，估值过高引发投资者谨慎；Anthropic受青睐。",
-  "url": "https://news.10jqka.com.cn/20261217/c682974387.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "科技股表现可能受影响",
-  "cluster_id": "598bc37108bf",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9546086823957724690,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "386382d3f28dec02",
-  "ts": "2026-12-17T09:35:18+08:00",
-  "title": "What you need to know about the new India-US trade deal",
-  "title_zh": "印度-美国新贸易协议要点",
-  "body": "",
-  "summary": "印度与美国达成新贸易协议，涉及商品和服务贸易。",
-  "url": "https://www.channelnewsasia.com/asia/india-us-trade-deal-g20-what-you-need-know-6717296",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "50bd3c93171a",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 266136011284725844,
-  "reason": "tier=55 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
