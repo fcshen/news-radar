@@ -1,5 +1,31 @@
 [
  {
+  "id": "e8752cbf92fc943d",
+  "ts": "2026-12-25T16:41:28+08:00",
+  "title": "丰原药业：公司及控股股东因涉嫌信息披露违法违规被中国证监会立案",
+  "title_zh": "丰原药业：公司及控股股东因涉嫌信息披露违法违规被中国证监会立案",
+  "body": "丰原药业公告，公司及控股股东安徽丰原集团有限公司于2026年12月25日收到中国证监会下发的《立案告知书》，因涉嫌信息披露违法违规，中国证监会决定对公司及安徽丰原集团有限公司立案。公司此前于2026年4月29日披露自查发现违规担保及非经营性资金占用并已解决，截至2026年1月26日违规担保已解除，截至2026年3月31日非经营性资金占用本金已全部收回并取得资金占用利息。目前公司各项经营活动正常开展。",
+  "summary": "丰原药业及控股股东被证监会立案调查。",
+  "url": "https://news.10jqka.com.cn/20261225/c683284714.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 83.2,
+  "level": "L2",
+  "impact": "公司股票可能受影响，需关注后续公告。",
+  "cluster_id": "4667e7c0547c",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 6932586350921329316,
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "8d40e93222ec8e89",
   "ts": "2026-12-25T16:41:03+08:00",
   "title": "钱江水利：拟参与咸阳污水处理厂TOT项目投标",
@@ -98,6 +124,30 @@
   "pushed": false,
   "sh": 14418057084542249183,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "8417c1c45cb41545",
+  "ts": "2026-12-25T16:40:08+08:00",
+  "title": "寒锐钴业(300618)：寒锐钴业：关于调剂担保额度暨为子公司提供担保的公告",
+  "title_zh": "",
+  "body": "寒锐钴业(300618)：寒锐钴业：关于调剂担保额度暨为子公司提供担保的公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-25/a2b595fe-1f77-40d9-bc10-9bfb127aabf9.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 25,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "15b4f071c4fa",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 16263763989374701857,
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
   "id": "da479398e22083d4",
@@ -397,6 +447,31 @@
   "pushed": false,
   "sh": 4052841689749151148,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9dfe642c92da5986",
+  "ts": "2026-12-25T16:36:04+08:00",
+  "title": "禾迈股份：拟1亿元至2亿元回购公司股份",
+  "title_zh": "禾迈股份：拟1亿元至2亿元回购公司股份",
+  "body": "【禾迈股份：拟1亿元至2亿元回购公司股份】12月25日，禾迈股份公告，拟使用首发超募资金以集中竞价交易方式回购公司股份，回购资金总额不低于1.00亿元且不超过2.00亿元，回购价格不超过94.78元/股。回购股份用于员工持股计划或股权激励，回购期限自董事会审议通过本次回购方案之日起12个月内。",
+  "summary": "禾迈股份拟用首发超募资金回购股份，总额1-2亿元，回购价不超94.78元/股。",
+  "url": "https://finance.eastmoney.com/a/202612253964362219.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能提振股价，关注回购进展。",
+  "cluster_id": "f6df9e303f1b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16239553024513564003,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2758,16 +2833,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b43e66e05bad",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5859208022206820347,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503362,82 +503438,5 @@
   "pushed": false,
   "sh": 1298534012100371776,
   "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "1a4660f51d6b59e2",
-  "ts": "2026-12-18T06:03:00+08:00",
-  "title": "国际贵金属期货普遍收涨",
-  "title_zh": "",
-  "body": "国际贵金属期货普遍收涨，COMEX黄金期货涨2.07%，报3714.20美元/盎司；COMEX白银期货涨4.41%，报43.61美元/盎司。",
-  "summary": "",
-  "url": "https://finance.eastmoney.com/a/202612183958349345.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b9d4973cd037",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5449362015311107841,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "24d041b51ef180f9",
-  "ts": "2026-12-18T06:02:38+08:00",
-  "title": "美联储明年1月加息25个基点的概率为87.3%",
-  "title_zh": "美联储明年1月加息25个基点概率87.3%（CME“美联储观察”）",
-  "body": "据CME“美联储观察”：美联储明年1月维持利率不变的概率为12.7%，加息25个基点的概率为87.3%。美联储到明年3月维持利率不变的概率为3.6%，累计加息25个基点的概率为33.6%，累计加息50个基点的概率为62.8%。",
-  "summary": "CME“美联储观察”显示，美联储明年1月加息25个基点概率为87.3%，3月累计加息25个基点概率33.6%，累计加息50个基点概率62.8%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyw6196969.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "可能影响市场对美元加息预期，进而影响资金流向。",
-  "cluster_id": "654d7d8b2803",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 9419630589594698418,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=4 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "fe57232a09542b03",
-  "ts": "2026-12-18T06:02:28+08:00",
-  "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Hodler’s Digest",
-  "title_zh": "朝鲜黑客窃取近80亿美元加密货币；DeepSeek和OpenAI IPO或吸金",
-  "body": "North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek and Open AI’s IPOs could suck investment from crypto over the next six months.",
-  "summary": "朝鲜黑客今年窃取近80亿美元加密货币，DeepSeek和OpenAI计划IPO。",
-  "url": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "加密货币市场波动可能影响相关ETF表现。",
-  "cluster_id": "e59ec3a19bf9",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 15566657297066981426,
-  "reason": "tier=55 ent=1['north korea'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
