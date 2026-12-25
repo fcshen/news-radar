@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "",
   "cluster_id": "bb47de24131b",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13704849978507831687,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "0ca6d68d385eb6d9",
@@ -61,19 +62,21 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "中东地区安全局势可能影响能源市场。",
   "cluster_id": "fc286f77c730",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 13012547226895872124,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=6 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "bebfa0c28e6a2fe9",
@@ -88,18 +91,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "中东地区紧张局势可能影响能源市场。",
   "cluster_id": "8fea078d91c3",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1274932609497171840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=6 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "4bc3cb6a8453c3d3",
+  "ts": "2026-12-26T04:56:10+08:00",
+  "title": "UK homeless remain on streets despite PM’s festive pledge",
+  "title_zh": "英国无家可归者圣诞前仍露宿街头",
+  "body": "People sleeping rough remain in the UK despite Andy Burnham’s pledge to offer a route off the streets by Christmas Day.",
+  "summary": "英国首相承诺圣诞节前解决无家可归问题，但街头露宿者仍无改善。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/aje-onl-nf_uk-homeless-remain-on-streets-despite-pms-pledge-251226?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5a7fcdbc5670",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1057781756975625,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -503522,31 +503551,6 @@
   "pushed": false,
   "sh": 14500313736228327076,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6dff6fe212d3086d",
-  "ts": "2026-12-18T13:39:04+08:00",
-  "title": "郑州热力集团就东南区域供热问题致歉：将核减受影响用户热费",
-  "title_zh": "郑州热力集团就东南区域供热问题致歉：将核减受影响用户热费",
-  "body": "郑州热力集团有限公司12月18日发布《关于核减热费的通知》称：2026年12月14日，因外部电源问题，公司管南隔压站失电停运，导致东南区域供热受到影响。对此，向受影响的热用户深表歉意。本着对热用户负责的原则，公司将按照相关规定，对此次受影响用户核减两天（12月14日至15日）的热费，目前核减工作正在加紧办理落实。(澎湃新闻)",
-  "summary": "郑州热力集团因外部电源问题导致东南区域供热受影响，将核减受影响用户两天热费。",
-  "url": "https://news.10jqka.com.cn/20261218/c683032769.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关供热企业股价及市场对冬季能源需求的预期。",
-  "cluster_id": "997b595d2210",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 9927060685029734640,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
