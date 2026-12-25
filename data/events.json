@@ -100,6 +100,55 @@
   "engine": "primary"
  },
  {
+  "id": "df1a030f1c1c87a5",
+  "ts": "2026-12-25T12:23:51+08:00",
+  "title": "Christmas Eve flooding hits California’s Bay Area",
+  "title_zh": "圣诞前夕加利福尼亚湾区洪水泛滥",
+  "body": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+  "summary": "加利福尼亚湾区圣诞前夕遭遇异常高潮，街道被洪水淹没，发布沿海洪水预警。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ae8608e0c074",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5146208242761746449,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f6b55645e724afc0",
+  "ts": "2026-12-25T12:23:49+08:00",
+  "title": "（年终特稿）线下相遇：外籍人士看见融居中国",
+  "title_zh": "",
+  "body": "中新社北京12月25日电 题：线下相遇：外籍人士看见融居中国",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754676.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e54ede88e85",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 16387552304283330860,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "07bf227661f2873e",
   "ts": "2026-12-25T12:21:36+08:00",
   "title": "Trump signals selective China chip curbs by saying only ‘elite’ tech is off limits",
@@ -163,17 +212,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.5,
+  "score": 34.2,
   "level": "L0",
   "impact": "华为手机代工信息可能影响相关供应商股价。",
   "cluster_id": "07ada95baf4f",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5970536957578125661,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -224,6 +274,31 @@
   "pushed": false,
   "sh": 344529771646899655,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "791bddf364a8b491",
+  "ts": "2026-12-25T12:16:29+08:00",
+  "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+  "title_zh": "特立尼达和多巴哥降级与古巴关系，美古紧张升级",
+  "body": "Cuba denounces Trinidad s decision to downgrade ties, calling it total submission to US policy.",
+  "summary": "特立尼达和多巴哥降级与古巴的外交关系，古巴对此表示谴责。",
+  "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "2b268e55231d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1955085018280291445,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503273,81 +503348,6 @@
   "pushed": false,
   "sh": 156539515068384822,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7c54a88aff6198a3",
-  "ts": "2026-12-18T00:42:47+08:00",
-  "title": "House of Doge to be delisted from Nasdaq following default notice and withdrawal",
-  "title_zh": "狗狗币交易所从纳斯达克退市",
-  "body": "",
-  "summary": "狗狗币交易所因违约通知和撤回申请，将从纳斯达克退市。",
-  "url": "https://www.investing.com/news/sec-filings/house-of-doge-to-be-delisted-from-nasdaq-following-default-notice-and-withdrawal-93CH-5093143",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 77.2,
-  "level": "L2",
-  "impact": "可能影响加密货币市场情绪。",
-  "cluster_id": "907f98308524",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9915365387583697976,
-  "reason": "tier=55 ent=1['nasdaq'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "dc980f6e8fb8d7b8",
-  "ts": "2026-12-18T00:42:27+08:00",
-  "title": "La sequía provocada por El Niño agrava la escasez de gas natural en Colombia",
-  "title_zh": "哥伦比亚天然气短缺加剧，El Niño影响电力生产",
-  "body": "Colombia importa cantidades récord de gas natural mientras El Niño reduce la generación hidroeléctrica. Algunas industrias ya están recortando su producción o recurriendo al carbón. (Source: Bloomberg)",
-  "summary": "哥伦比亚因El Niño现象减少水电，进口天然气量创新高，部分行业减产或转用煤炭。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "南美能源股可能受影响",
-  "cluster_id": "6a289c5f52aa",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 14789919825523159576,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b8f71f84577033bd",
-  "ts": "2026-12-18T00:42:25+08:00",
-  "title": "S&P 500, Nasdaq jump 2% as chips extend rally; Lutnick testimony in focus",
-  "title_zh": "标普500、纳斯达克指数涨2%，芯片股延续涨势；Lutnick作证受关注",
-  "body": "",
-  "summary": "标普500和纳斯达克指数上涨2%，芯片股涨势持续，Lutnick作证成为焦点。",
-  "url": "https://www.investing.com/news/economy-news/wall-st-futures-rise-as-chips-extend-rally-micron-results-awaited-5092050",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "芯片股表现可能影响相关ETF，关注科技板块动态。",
-  "cluster_id": "6b47259fc418",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9845456050222012865,
-  "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
