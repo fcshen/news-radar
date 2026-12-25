@@ -1,5 +1,29 @@
 [
  {
+  "id": "1ef9e2b94379c351",
+  "ts": "2026-12-26T07:54:34+08:00",
+  "title": "厄瓜多尔沿海省份强降雨造成至少8人死亡",
+  "title_zh": "",
+  "body": "据当地媒体25日报道，厄瓜多尔北部沿海省份埃斯梅拉达斯圣诞节期间出现强降雨及山体滑坡等灾害，造成至少8人死亡、多人受伤。（新华社）",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfminh6662010.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "89f55d927ba8",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5053199618503377051,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "d37cd1fb34d3389f",
   "ts": "2026-12-26T07:51:48+08:00",
   "title": "马斯克：SpaceX 团队在每一次训练运行中，都大幅提高了训练算力的能源利用效率",
@@ -336,16 +360,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "关注航运板块及相关ETF表现，可能影响相关期货合约价格。",
   "cluster_id": "0b29499016ff",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17835171334204474532,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -503519,31 +503544,5 @@
   "sh": 14038926330907127163,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "1004386cccc4b3b5",
-  "ts": "2026-12-18T14:05:32+08:00",
-  "title": "大和证券：日本央行声明偏鹰，或维持每三个月加息一次",
-  "title_zh": "大和证券：日本央行声明偏鹰，或维持每三个月加息一次",
-  "body": "金十数据12月18日讯， 大和证券经济学家Kento Minami表示，日本央行周五发布的货币政策声明立场偏鹰，表明货币政策既有必要也有空间进一步收紧。日本央行在声明中继续对物价上行风险保持警惕，并维持金融环境仍然宽松的判断。Minami说：“几乎没有迹象表明加息步伐将放缓，日本央行仍有可能维持大约每三个月加息一次的节奏。”",
-  "summary": "大和证券经济学家表示，日本央行声明偏鹰，或维持每三个月加息一次节奏。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 100.0,
-  "level": "L3",
-  "impact": "日元走强，可能影响出口型ETF表现。",
-  "cluster_id": "556a9fa5c1ce",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 1012777536207085588,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
  }
 ]
