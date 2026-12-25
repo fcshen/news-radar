@@ -1,5 +1,29 @@
 [
  {
+  "id": "0b5fc381c4efaf31",
+  "ts": "2026-12-25T13:35:25+08:00",
+  "title": "德国基尔世界经济研究所指出，目前欧盟已经成为了乌克兰“最后的贷款人”，在乌克兰获得外国预算支持总额当中占到最重要的位置",
+  "title_zh": "",
+  "body": "但是乌克兰需要的援助似乎越来越多，欧洲方面能给的却越来越少。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3220728",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 37.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d76552a5a90b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9377103966809986741,
+  "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "529bdba000d66870",
   "ts": "2026-12-25T13:33:55+08:00",
   "title": "Tai Tong Riding Club takes in 4 horses from Hong Kong stable facing closure",
@@ -22,6 +46,31 @@
   "pushed": false,
   "sh": 10454594685467658060,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "92d2b6b051e6e017",
+  "ts": "2026-12-25T13:32:11+08:00",
+  "title": "Why is Japan Tobacco stock rising today?",
+  "title_zh": "日本烟草股价今日上涨原因",
+  "body": "",
+  "summary": "日本烟草股价今日上涨，无具体原因公布。",
+  "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "d29a1b45f3e1",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 6029987466148940566,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -839,16 +888,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "14b57439b3b1",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 8314151297832269255,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503346,56 +503396,6 @@
   ],
   "pushed": false,
   "sh": 10889069765116750170,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b45b00586ecfc316",
-  "ts": "2026-12-18T01:32:09+08:00",
-  "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-  "title_zh": "美光盘后发布财报，吉姆·克莱默看涨股票",
-  "body": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
-  "summary": "美光科技盘后发布财报，投资俱乐部每日上午10:20举行“晨会”讨论。",
-  "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.1,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6f7a39f515f7",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 1008806615212254423,
-  "reason": "tier=80 ent=1['micron'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0c986eb87d965f5a",
-  "ts": "2026-12-18T01:31:57+08:00",
-  "title": "Jeep maker Stellantis cash burn fuels investor fears of capital raise",
-  "title_zh": "Jeep制造商Stellantis资金消耗引发投资者对增资的担忧",
-  "body": "",
-  "summary": "Stellantis资金消耗加剧，投资者担忧可能进行增资。",
-  "url": "https://www.investing.com/news/stock-market-news/jeep-maker-stellantis-cash-burn-fuels-investor-fears-of-capital-raise-5093229",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "汽车行业相关ETF和个股可能受影响",
-  "cluster_id": "a7936233e43d",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 11930604267574143257,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
