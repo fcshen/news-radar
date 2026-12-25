@@ -63,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "地缘政治紧张可能影响相关板块表现。",
   "cluster_id": "440be1d3ff92",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10029794287117470188,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -348,6 +349,31 @@
   "pushed": false,
   "sh": 13853516372481815026,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "288b228229615395",
+  "ts": "2026-12-25T22:15:09+08:00",
+  "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+  "title_zh": "圣诞追踪传统：一次误拨电话引发的NORAD传统",
+  "body": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
+  "summary": "1955年一次误拨电话引发NORAD追踪圣诞老人的传统。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "432224292b56",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1912100945001622696,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "b1074f56ca4cacfe",
@@ -503523,32 +503549,6 @@
   "pushed": false,
   "sh": 12588289800104953972,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "27122dae9b940c6f",
-  "ts": "2026-12-18T11:55:34+08:00",
-  "title": "苏盐井神增资至9.55亿 增幅约22%",
-  "title_zh": "苏盐井神增资至9.55亿 增幅约22%",
-  "body": "天眼查App显示，近日，苏盐井神（603299）发生工商变更，注册资本由约7.82亿人民币增至约9.55亿人民币，增幅约22%。江苏苏盐井神股份有限公司成立于2001年4月，法定代表人为吴旭峰，经营范围包括食盐、井矿盐、盐类产品的生产、加工等，由江苏省盐业集团有限责任公司、国家绿色发展基金股份有限公司、淮安市民生产业投资发展有限公司等共同持股。",
-  "summary": "苏盐井神注册资本增至9.55亿，增幅约22%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0693386.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "公司增资可能影响股价及投资者信心。",
-  "cluster_id": "e2a3f3dc8a4d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17333999670664170511,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
