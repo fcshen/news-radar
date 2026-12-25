@@ -1,5 +1,30 @@
 [
  {
+  "id": "cf603bd2eff4e4c6",
+  "ts": "2026-12-25T13:56:14+08:00",
+  "title": "Southeast Asia bucks global downtrend in test scores as AI challenges rise",
+  "title_zh": "东南亚在测试成绩上逆全球趋势，面对人工智能挑战",
+  "body": "",
+  "summary": "东南亚国家在测试成绩上逆全球趋势，同时面临人工智能带来的挑战。",
+  "url": "https://asia.nikkei.com/business/education/southeast-asia-bucks-global-downtrend-in-test-scores-as-ai-challenges-rise",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5bf1a3c7f100",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 9885546246293334613,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "30de4374b9774dd0",
   "ts": "2026-12-25T13:53:44+08:00",
   "title": "韩国海关：因利用人工智能发起的黑客攻击，约86万人的数据遭泄露",
@@ -36,17 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "可能影响小米金融板块表现。",
   "cluster_id": "f3408ec1166d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4787340452127356495,
-  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['小米'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -112,16 +138,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "半导体设备行业动态，关注相关上市公司业绩。",
   "cluster_id": "1a9ee6b32652",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1585090070616830987,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "8adc03083dc0b6e1",
+  "ts": "2026-12-25T13:51:21+08:00",
+  "title": "小鹏X9陷漏水争议！车主：换过几次了 没用；业内人士认为“可能是加工工艺存在瑕疵”",
+  "title_zh": "小鹏X9陷漏水争议！车主：换过几次了 没用；业内人士认为“可能是加工工艺存在瑕疵”",
+  "body": "【小鹏X9陷漏水争议！车主：换过几次了 没用；业内人士认为“可能是加工工艺存在瑕疵”】“换过几次了，没用。”12月23日，一位小鹏X9车主在接受记者采访时表示，他车辆的A柱密封条曾出现脱落情况，尽管售后门店已多次更换相关零部件，但问题至今仍未得到解决。从该车主此前在社交媒体上发布的图片来看，其车辆A柱处的密封条已出现明显脱离车身的情况。除A柱密封条脱落外，该车主的车辆还曾出现右侧滑门漏水的问题，目前已接受维修。",
+  "summary": "小鹏X9车主反映A柱密封条脱落，多次更换无效，右侧滑门漏水。",
+  "url": "https://finance.eastmoney.com/a/202612253964282910.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e731ad5cefb4",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14291528874783775631,
+  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503351,54 +503403,5 @@
   "sh": 16544095085885982914,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "b28970bd4cdaaf52",
-  "ts": "2026-12-18T01:48:40+08:00",
-  "title": "Exclusive-Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
-  "title_zh": "哈萨克斯坦Lavrentyev集团考虑收购俄罗斯Raiffeisen，文件显示",
-  "body": "",
-  "summary": "哈萨克斯坦Lavrentyev集团考虑收购俄罗斯Raiffeisen银行，据文件显示。",
-  "url": "https://www.channelnewsasia.com/business/exclusive-kazakhstans-lavrentyev-group-considered-raiffeisen-russia-buy-document-shows-6723831",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能影响俄罗斯银行业股表现",
-  "cluster_id": "49d1610d0df6",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 14439465948917190148,
-  "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "8847511ae7825153",
-  "ts": "2026-12-18T01:48:20+08:00",
-  "title": "惠誉评级：2026年下半年担保债券评级缓冲保持稳定",
-  "title_zh": "",
-  "body": "惠誉评级：2026年下半年担保债券评级缓冲保持稳定。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "295f3db2bb65",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2394023232633073745,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
