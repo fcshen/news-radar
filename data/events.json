@@ -1,5 +1,30 @@
 [
  {
+  "id": "0bef73acd6451ff0",
+  "ts": "2026-12-26T05:48:19+08:00",
+  "title": "Finland says downed object was probably a Russian cruise missile",
+  "title_zh": "芬兰称坠毁物体可能是俄罗斯巡航导弹",
+  "body": "Incident this week is the latest in an escalating series of incursions by Moscow into Nato airspace",
+  "summary": "芬兰表示本周坠毁物体可能是俄罗斯巡航导弹，为北约领空侵犯事件之一。",
+  "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.7,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "85232384ae39",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 2444175086920793218,
+  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2f2a391c73be8359",
   "ts": "2026-12-26T05:46:26+08:00",
   "title": "Sudan's military and rival RSF battle near Ethiopian border",
@@ -503538,30 +503563,5 @@
   "pushed": false,
   "sh": 9001182052128956854,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "2f1c872563047891",
-  "ts": "2026-12-18T13:42:19+08:00",
-  "title": "Exclusive-Huawei targets over 2 million AI chips in 2027 but memory shortage threatens goal, sources say",
-  "title_zh": "华为2027年目标AI芯片超200万片，内存短缺或威胁目标",
-  "body": "",
-  "summary": "华为计划2027年生产超过200万片AI芯片，但内存短缺可能影响目标达成。",
-  "url": "https://www.investing.com/news/stock-market-news/exclusivehuawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sourcessay-5094266",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "华为芯片业务影响相关产业链，需关注供应链风险。",
-  "cluster_id": "58fa2da3f18e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 12189481574548016580,
-  "reason": "tier=55 ent=1['huawei'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
