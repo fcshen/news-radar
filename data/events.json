@@ -12,17 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "67e2d90ef64b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1874073881474829330,
-  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "d30ce14ec8fdc728",
@@ -426,6 +427,31 @@
   "pushed": false,
   "sh": 995528803866021213,
   "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2005162e6337b6d7",
+  "ts": "2026-12-26T02:52:16+08:00",
+  "title": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+  "title_zh": "证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善",
+  "body": "【证监会拟加强资信评级机构备案管理 对现行要求进行细化和完善】中国证监会12月25日就《加强资信评级机构从事证券评级业务备案管理的规定（征求意见稿）》（下称“规定”）公开征求意见。规定在建立评级机构退出机制、强化备案规范要求、加强日常备案管理等方面作出规范，明确了证券评级机构注销备案的情形、资信评级机构从事证券评级业务备案需持续满足的规定要求等内容。意见反馈截至2027年1月25日。",
+  "summary": "证监会就资信评级机构备案管理规定公开征求意见。",
+  "url": "https://bond.eastmoney.com/a/202612263964703170.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "可能影响评级机构业务规范，间接影响相关投资决策。",
+  "cluster_id": "350eb8b1273f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6428448280062311040,
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -503516,30 +503542,5 @@
   "pushed": false,
   "sh": 9381926544228557313,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "e94a269ce5ba726a",
-  "ts": "2026-12-18T13:30:03+08:00",
-  "title": "Australia stocks higher at close of trade; S&P/ASX 200 up 0.73%",
-  "title_zh": "澳大利亚股市收盘上涨；S&P/ASX 200 指数上涨 0.73%",
-  "body": "",
-  "summary": "澳大利亚股市收盘时上涨，S&P/ASX 200 指数上涨 0.73%",
-  "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-073-5094248",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能提振投资者信心，关注相关板块表现",
-  "cluster_id": "18001bf79464",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4883450729693661210,
-  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
