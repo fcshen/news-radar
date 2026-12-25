@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "e0ac036b481a374c",
+  "ts": "2026-12-25T08:31:48+08:00",
+  "title": "曝AI部门负责人吴永辉将离开字节跳动 知情人士：将回到美国硅谷继续工作生活 去年2月刚加入字节",
+  "title_zh": "曝AI部门负责人吴永辉将离开字节跳动 知情人士：将回到美国硅谷继续工作生活 去年2月刚加入字节",
+  "body": "【曝AI部门负责人吴永辉将离开字节跳动 知情人士：将回到美国硅谷继续工作生活 去年2月刚加入字节】记者12月24日从知情人士处获悉，两周前卸任字节跳动AI部门负责人的吴永辉，即将离职。据了解，吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。截至发稿，字节跳动未就此发布公开说明。",
+  "summary": "字节跳动AI部门负责人吴永辉即将离职，计划返回美国硅谷。",
+  "url": "https://finance.eastmoney.com/a/202612253963963070.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4aad47848aad",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 2165342515164090213,
+  "reason": "tier=55 ent=1['字节跳动'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "35e0c3b453139809",
   "ts": "2026-12-25T08:31:45+08:00",
   "title": "从地缘政治突变到杠杆踩踏，从美债风暴到AI交易反转，2026年全球市场十场惊魂轮番上演，2027年的风险伏笔也已浮现",
@@ -184,16 +209,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "可能影响军工板块及相关产业链。",
   "cluster_id": "16abd4bf23ab",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17209453880332222029,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -259,16 +285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "欧洲天然气供应变化可能影响相关能源股及期货价格。",
   "cluster_id": "d0d1a8ea656b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4776757954457412136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -503140,30 +503167,5 @@
   "pushed": false,
   "sh": 16522353913410147431,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "8f7fd4786f1ae65d",
-  "ts": "2026-12-17T22:03:03+08:00",
-  "title": "欧洲央行行长拉加德：金融环境宽松正在抵消此前的紧缩效应",
-  "title_zh": "",
-  "body": "欧洲央行行长拉加德：金融环境宽松正在抵消此前的紧缩效应。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "b914e152ef86",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8091378005912287761,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
