@@ -1,5 +1,55 @@
 [
  {
+  "id": "d8e24b68bf9dd1b6",
+  "ts": "2026-12-25T20:53:42+08:00",
+  "title": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
+  "title_zh": "伊朗外长：美国军事存在为基础的波斯湾安全架构已被证明无效",
+  "body": "伊朗外长阿拉格齐表示，以美国军事存在为基础的波斯湾安全架构已被证明无效，并导致更多威胁出现。阿拉格齐在塔什干举行的新闻发布会上说，以美国军事存在为基础的地区安全架构已经崩溃，美国在波斯湾地区乃至整个中东的军事存在及其军事基地不仅未能保障这些国家的安全，实际上反而给它们制造了更多威胁。这些军事基地既未能保护以色列，也未能保护东道国，甚至未能保护自身。阿拉格齐指出，伊朗认为有必要建立一个涵盖地区所有国家、排除任何外国军事存在的新地区安全架构。地区国家也已得出结论，现有安全体系必须修正，相关讨论和对话已经在进行中。",
+  "summary": "伊朗外长称美国军事存在在波斯湾的安全架构无效，呼吁建立新架构。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0804857.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "中东地缘政治紧张，可能影响相关能源出口和地缘政治风险溢价。",
+  "cluster_id": "d8729a4c489e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6820973183045764624,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "e77cfebae5aa1f2f",
+  "ts": "2026-12-25T20:52:44+08:00",
+  "title": "Hong Kong’s catering sector set to earn HK$670m over Christmas Eve, Christmas Day",
+  "title_zh": "香港餐饮业圣诞夜及圣诞日预计收入6.7亿港元",
+  "body": "Hong Kong’s catering sector is forecast to net HK$670 million (US$85.50 million) over Christmas Eve and Christmas Day this year, as crowds of revellers braved a cold snap and packed the festive hotspots on Friday. Simon Wong Ka-wo, president of the Hong Kong Federation of Restaurants and Related Trades, said business turnover on Christmas Eve grew roughly 10 per cent year on year to about HK$350 million. “Definitely, the figure has yet to break the record. Before the Covid-19 pandemic, turnover...",
+  "summary": "香港餐饮业圣诞夜及圣诞日预计收入6.7亿港元，同比增长约10%。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3379364/hong-kongs-catering-sector-set-earn-hk670m-over-christmas-eve-christmas-day",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "de4997ea77cf",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 1092113702497743389,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "812a1d923dce40da",
   "ts": "2026-12-25T20:51:16+08:00",
   "title": "普京称俄罗斯已克服过去一年的主要挑战",
@@ -37,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "半导体行业供应链紧张可能影响相关上市公司业绩。",
   "cluster_id": "5bc5caaa0f26",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 627013329251117572,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -62,16 +113,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能促进科技板块债券发行，影响相关ETF表现。",
   "cluster_id": "4b5424f8b631",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6869010872667157819,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -97,6 +149,31 @@
   "pushed": false,
   "sh": 1636052197206881145,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "e1961b50901ca024",
+  "ts": "2026-12-25T20:48:16+08:00",
+  "title": "Russia’s Samolet secures about $2.3 bln debt restructuring deal with banks",
+  "title_zh": "俄罗斯Samolet与银行达成约23亿美元债务重组协议",
+  "body": "",
+  "summary": "俄罗斯Samolet与银行达成约23亿美元债务重组协议。",
+  "url": "https://www.investing.com/news/company-news/russias-samolet-secures-about-23-bln-debt-restructuring-deal-with-banks-5104089",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1b75d5ec8db5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 162088744321213683,
+  "reason": "tier=55 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "3ccc3f1914d46a73",
@@ -503473,79 +503550,5 @@
   "sh": 13170148384543675934,
   "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "a38d73e7f9c3370c",
-  "ts": "2026-12-18T11:03:17+08:00",
-  "title": "日本央行：CPI涨幅可能加速至明显高于2%的水平",
-  "title_zh": "",
-  "body": "日本央行表示，CPI涨幅可能加速至明显高于2%的水平。",
-  "summary": "",
-  "url": "https://forex.eastmoney.com/a/202612183958879589.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "055b7a6702f6",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 6712211471873097734,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "tries": 1
- },
- {
-  "id": "68e764e45e158971",
-  "ts": "2026-12-18T11:03:07+08:00",
-  "title": "三井物产将股票回购计划规模扩大至3000亿日元",
-  "title_zh": "",
-  "body": "三井物产将股票回购计划规模扩大至3000亿日元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnxk3096240.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7f4e3f4ad96b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10397660148904417097,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "467d7a6ea902ffa0",
-  "ts": "2026-12-18T11:02:44+08:00",
-  "title": "日本央行：受进口价格上涨等因素影响，CPI持续上升，近期约为2.5%",
-  "title_zh": "",
-  "body": "日本央行：受进口价格上涨等因素影响，CPI持续上升，近期约为2.5%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "",
-  "cluster_id": "e0a80d14a508",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 699801915865490260,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "tries": 1
  }
 ]
