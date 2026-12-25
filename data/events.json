@@ -1,5 +1,55 @@
 [
  {
+  "id": "ab4b751b30d160d6",
+  "ts": "2026-12-25T21:12:40+08:00",
+  "title": "京东PC端上线语音支付功能",
+  "title_zh": "京东PC端上线语音支付功能",
+  "body": "京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。据介绍，京东语音支付主打“开口即付，轻松搞定”的体验。在AI协助用户选定商品并进入收银台页面、展示金额后，用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。具体来说，已接入京东收银台的商家可一键升级开通语音支付；新商家和开发者则可由AI协助完成从配置到上线的全流程。接入语音支付后，商家网站从展示信息的“橱窗”变成直接成交的“柜台”。同时，该能力不绑定特定硬件终端，也不依赖单一AI软件，可适配各类支持网页操作的AI工具，帮助商家更快承接AI购物带来的交易机会。（新浪科技）",
+  "summary": "京东PC端推出语音支付功能，用户可通过语音完成支付。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyz6412709.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "语音支付技术可能影响电商行业竞争格局。",
+  "cluster_id": "327dabdc71fa",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 359862794702317606,
+  "reason": "tier=55 ent=1['京东'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c5440608e215d1e1",
+  "ts": "2026-12-25T21:12:17+08:00",
+  "title": "记者据Wind数据统计，自9月28日至12月24日，全市场1661只可统计的股票型ETF（含跨境ETF）合计净流入100",
+  "title_zh": "",
+  "body": "63.67亿元。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3221005",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e032ecba15b7",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 4911059290820766876,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "1def0d9ba986c12f",
   "ts": "2026-12-25T21:12:03+08:00",
   "title": "深圳警方通报：22岁女子许某某高坠死亡，排除刑案可能",
@@ -22,6 +72,31 @@
   "pushed": false,
   "sh": 4868406605257673863,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "46d5d73b0d6c2e12",
+  "ts": "2026-12-25T21:11:38+08:00",
+  "title": "30名华人青年学子获人工智能领域“云程奖” 候选人平均年龄25岁",
+  "title_zh": "30名华人青年学子获人工智能领域“云程奖” 候选人平均年龄25岁",
+  "body": "中新网上海12月25日电 (记者 李姝徵)尚未走出校园，他们中已有人的原创算法被上千家企业采用，还有人研发的开源模型下载量超过5000万次。2026云程奖24日晚在上海张江人工智能创新小镇揭晓，30名来自海内外高校的华人青年学子获奖。",
+  "summary": "30名华人青年学子获人工智能领域“云程奖”，平均年龄25岁。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754985.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6f7865cbd651",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 7125607991718459393,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d71eba7d91bd5e54",
@@ -136,17 +211,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0ba53eaa0b3b",
   "sources": [
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5564565168589950208,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "5b9a931d9b300476",
@@ -503475,80 +503551,5 @@
   "sh": 7326516287843875847,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "9909019919cd481c",
-  "ts": "2026-12-18T11:10:57+08:00",
-  "title": "马杜罗再次主张享有司法豁免权 要求美方撤销起诉",
-  "title_zh": "马杜罗主张司法豁免权 要求美方撤销起诉",
-  "body": "委内瑞拉总统马杜罗的辩护团队17日以马杜罗夫妇作为主权国家元首及第一夫人应享有司法豁免权为由，要求美方撤销对其提起的刑事诉讼。马杜罗夫妇当天在美国纽约南区联邦地区法院出席听证会。美检方在文件中称，美方认定马杜罗夫妇不享有司法豁免权，因为美国政府自2019年起就不再承认马杜罗为委内瑞拉领导人，委内瑞拉政府也未代表他们主张此类豁免权。委内瑞拉媒体报道称，负责审理案件的美国联邦法官阿纳莉萨·托雷斯质疑美方可能在阻碍委政府为马杜罗申请豁免。美检方回应称，这是外交问题，而非法院应该关心的问题，马杜罗被指控的行为不可被认为是“主权行为”，因此不具备豁免权。马杜罗的辩护团队称，委政府并未明确撤销马杜罗所享有的豁免权。此外，尽管美国官方不承认马杜罗的合法总统地位，但事实上将其作为国家元首对待，这应被作为享有豁免权来考量。托雷斯表示将于晚些时候作出裁决。如美方起诉未被驳回，该案将于2027年6月14日开始审理。（新华社）",
-  "summary": "委内瑞拉总统马杜罗要求美国撤销对其的刑事诉讼，称应享有司法豁免权。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwq6031499.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8a0067c763d7",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4382845789233027859,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a909cea1b4cb0cdb",
-  "ts": "2026-12-18T11:10:53+08:00",
-  "title": "医保目录扩容叠加出海放量，恒生创新药ETF华泰柏瑞涨超2.4%",
-  "title_zh": "医保目录扩容叠加出海放量，恒生创新药ETF华泰柏瑞涨超2.4%（恒生创新药ETF华泰柏瑞）",
-  "body": "【医保目录扩容叠加出海放量，恒生创新药ETF华泰柏瑞涨超2.4%】今日市场医药生物方向表现突出。截至今日10:26，恒生创新药ETF华泰柏瑞（520500）强势上涨2.4%，跟踪的恒生创新药指数同步走强。消息面上，2026年版医保药品目录新增107种药品，其中51种为1类创新药，创历年新高，商保目录也首次打通了品种转入基本医保的通道。",
-  "summary": "恒生创新药ETF华泰柏瑞涨超2.4%，医保目录新增107种药品，其中51种为1类创新药。",
-  "url": "https://finance.eastmoney.com/a/202612183958881453.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "创新药相关ETF或个股可能受益",
-  "cluster_id": "282d6488a367",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15053163769864212279,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "7bf999f7c6a4fb87",
-  "ts": "2026-12-18T11:10:42+08:00",
-  "title": "中国11月份稀土及其制品出口12,085吨，同比降3%",
-  "title_zh": "",
-  "body": "中国11月份稀土及其制品出口12,085吨，同比降3%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwu0648431.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "11a4cf58bb94",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14055672913469171393,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
  }
 ]
