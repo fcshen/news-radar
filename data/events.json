@@ -1,5 +1,30 @@
 [
  {
+  "id": "99169db1a9f0cbf6",
+  "ts": "2026-12-25T21:04:52+08:00",
+  "title": "阿拉伯国家联盟 ：俄罗斯与阿拉伯国家贸易额已达400亿美元，经济合作日益多元化",
+  "title_zh": "阿拉伯国家联盟：俄罗斯与阿拉伯国家贸易额达400亿美元，经济合作多元化",
+  "body": "12月25日，阿拉伯国家联盟秘书长纳比勒·法赫米表示，俄罗斯与阿拉伯国家之间的贸易额正逐年快速增长，双方合作已从原材料和农产品贸易拓展至双向投资及技术领域。目前，俄罗斯与阿拉伯国家的贸易额已达400亿美元，较2022年近乎翻倍。此外，阿盟已与俄罗斯会展基金会（Roscongress）签署谅解备忘录，以加强双方在经济、贸易及信息领域的合作。",
+  "summary": "俄罗斯与阿拉伯国家贸易额增长，合作领域拓展。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfyn0812918.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "俄阿经济合作增强，可能影响相关资源类股票及贸易相关ETF表现。",
+  "cluster_id": "a5bfa5aa7d1b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17496438028607868990,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "9764237a83d9df88",
   "ts": "2026-12-25T21:02:55+08:00",
   "title": "健之佳：第七届董事会完成换届，选举蓝波为董事长并聘任其为总经理",
@@ -159,17 +184,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "期货市场波动可能影响相关板块股票表现",
   "cluster_id": "1a570df77e03",
   "sources": [
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12312866888547279725,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503526,29 +503552,5 @@
   "sh": 1326775079573187365,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "38fdd82383ec7e7b",
-  "ts": "2026-12-18T11:06:49+08:00",
-  "title": "日本央行又向前迈出加息一步，并明确表示将继续按需提高政策利率",
-  "title_zh": "",
-  "body": "两名委员主张暂时按兵不动，以便进一步观察此前加息的滞后影响。点击查看...",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/237943",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 62,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "6d392a469fb1",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 404723128360463810,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=0 burst=5"
  }
 ]
