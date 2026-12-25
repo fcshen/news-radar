@@ -12,16 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能刺激相关区域地产股、基础设施建设股表现。",
   "cluster_id": "6773ff193005",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1308191541834367784,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -37,17 +39,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 87.2,
+  "score": 89.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "c7dd6f472ab0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6080081940678544920,
-  "reason": "tier=55 ent=2['伊朗', '内塔尼亚胡'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['伊朗', '内塔尼亚胡'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "782e3e8856f0c6e2",
