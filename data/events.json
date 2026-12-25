@@ -1,5 +1,29 @@
 [
  {
+  "id": "8e3692528adf7f76",
+  "ts": "2026-12-26T05:04:41+08:00",
+  "title": "据半岛电视台：卡塔尔外交部表示已就伊朗袭击卡塔尔天然气运输船“北方号”（Al Shamal）一事，向联合国及安理会致函，",
+  "title_zh": "",
+  "body": "要求伊朗立即停止针对邻国的一切敌对行动。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bb47de24131b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 13704849978507831687,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "0ca6d68d385eb6d9",
   "ts": "2026-12-26T05:00:34+08:00",
   "title": "Taiwan's 'family friendly' tech industry holds back working moms",
@@ -142,7 +166,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "aff0cf9c80d0",
@@ -150,11 +174,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13791634102881297694,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -195,17 +220,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "2c1d8dec2d98",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1877610152967842618,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b36ebcfd156b2c4d",
@@ -503522,30 +503548,5 @@
   "sh": 9927060685029734640,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d6aa52a50b01c896",
-  "ts": "2026-12-18T13:38:38+08:00",
-  "title": "俄罗斯任命的官员称，乌克兰袭击卢甘斯克俄控区，造成3人死亡、8人受伤",
-  "title_zh": "",
-  "body": "俄罗斯任命的官员称，乌克兰袭击卢甘斯克俄控区，造成3人死亡、8人受伤。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "f37d388f90c3",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14831532577873821873,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
  }
 ]
