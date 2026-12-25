@@ -26,6 +26,31 @@
   "engine": "primary"
  },
  {
+  "id": "a5863d1cef0c3e62",
+  "ts": "2026-12-25T15:20:34+08:00",
+  "title": "资管大佬称美联储或比预期更早转向 贵金属将迎重大利好",
+  "title_zh": "资管大佬称美联储或比预期更早转向 贵金属将迎重大利好",
+  "body": "【资管大佬称美联储或比预期更早转向 贵金属将迎重大利好】Crescat Capital创始人兼首席执行官Kevin Smith最新表示，为应对迫在眉睫的经济衰退威胁，美联储将不得不比市场目前预期的更早改变其鹰派政策路线——这一转变将对贵金属市场产生极大的利好影响。他指出，本世纪以来，贵金属市场此前只有两次出现过如此深度超卖且极具吸引力的局面。而这两次之后，黄金和白银都迎来了惊人的牛市行情。这两次分别发生在2008年秋季雷曼兄弟破产后紧接着的那段时期，以及2020年3月的市场恐慌之际。",
+  "summary": "Crescat Capital首席执行官Kevin Smith预计美联储将提前转向鹰派政策，贵金属市场将受益。",
+  "url": "https://finance.eastmoney.com/a/202612253964319859.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 63.2,
+  "level": "L1",
+  "impact": "贵金属价格可能上涨，影响相关ETF和期货交易。",
+  "cluster_id": "250175d08582",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11390448088910843537,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "8d22d777b2e0895a",
   "ts": "2026-12-25T15:20:13+08:00",
   "title": "中国足协公示“励志计划”拟补贴球员 魏祥鑫、徐彬入围",
@@ -165,18 +190,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "中美经贸关系紧张可能影响相关产业链及科技股表现。",
   "cluster_id": "0eb10a456073",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1873655644353674489,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -192,16 +218,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "国债期货下跌可能影响市场对利率预期，进而影响相关金融产品表现。",
   "cluster_id": "ed80a3315a06",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2415651229433956321,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2403,18 +2430,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "0b64c77c4c3c",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4985983529945535273,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "7b1590bebecaf82b",
@@ -503415,30 +503444,5 @@
   "pushed": false,
   "sh": 1831181301605060487,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ebce24e244598cae",
-  "ts": "2026-12-18T03:32:23+08:00",
-  "title": "据Meta首席产品官克里斯・考克斯一份规划公司2027年AI路线图的内部备忘录显示，Meta计划在明年上半年面向大型企业",
-  "title_zh": "Meta计划2027年上半年推出Muse AI助手企业版",
-  "body": "推出Muse AI助手企业版本。这份备忘录勾勒出一份宏大发展蓝图，内容还包括拓展WhatsApp产品功能、发布全新AI硬件设备、推出可与头部竞品比肩能力的AI大模型。 这款待发布产品名为Muse for Enterprise（企业版Muse）。它将把Meta近期最重要产品Muse助手，和公司发力企业AI服务的战略目标相结合。 Meta现已面向小微企业推出 “Muse小企业版”，但Muse此前主要聚焦消费级场景，例如购物、邮件管理。考克斯在备忘录中写道，Meta希望推动更多中小企业与创作者使用Muse小企业版开展业务运营，同时将大型企业视作把AI技术变现的又一大机遇。备忘录没有说明企业版Muse的具体功能细节以及销售模式。（The Information）",
-  "summary": "Meta内部备忘录显示，计划明年上半年推出面向大型企业的Muse AI助手企业版。",
-  "url": "https://wallstreetcn.com/livenews/3217088",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "Meta AI产品发展或影响相关AI概念股表现。",
-  "cluster_id": "8145bc3be0be",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4699782217925863637,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
