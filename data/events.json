@@ -1,5 +1,79 @@
 [
  {
+  "id": "1bfea679f16fee91",
+  "ts": "2026-12-25T16:17:55+08:00",
+  "title": "金十图示：2026年12月25日（周五）沪深港通南向资金流向",
+  "title_zh": "",
+  "body": "金十图示：2026年12月25日（周五）沪深港通南向资金流向",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "267e192a567b",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9755913378656288639,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "3e674140abd2d694",
+  "ts": "2026-12-25T16:17:05+08:00",
+  "title": "特朗普：将通过北约向乌克兰提供“爱国者”拦截弹",
+  "title_zh": "特朗普：将通过北约向乌克兰提供“爱国者”拦截弹",
+  "body": "美国总统特朗普24日说，美国将通过北约向乌克兰提供一批“爱国者”导弹防御系统的拦截弹，相关费用由北约承担。据彭博社报道，特朗普在位于佛罗里达州的海湖庄园回答记者提问时说，“我们正把它们运往欧洲，交给北约。北约会承担相关费用。”他还说，乌克兰迫切需要这些导弹。乌克兰总统泽连斯基22日在同特朗普通电话后表示，美方近日推进防空拦截弹供应，相关装备预计很快运抵乌克兰。乌克兰近期多次敦促美国加快交付“爱国者”拦截弹。泽连斯基此前曾公开批评美方拖延导弹供应。（新华社）",
+  "summary": "特朗普表示将通过北约向乌克兰提供“爱国者”拦截弹，费用由北约承担。",
+  "url": "https://news.10jqka.com.cn/20261225/c683281225.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "地缘政治紧张，或影响相关军工企业股价。",
+  "cluster_id": "241a839d30f7",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 16293051158887300942,
+  "reason": "tier=55 ent=3['乌克兰', '北约'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "351eba7606cb427b",
+  "ts": "2026-12-25T16:16:55+08:00",
+  "title": "新天然气：对外投资涉及仲裁裁决 正评估对交易影响",
+  "title_zh": "新天然气：对外投资涉及仲裁裁决 正评估对交易影响",
+  "body": "新天然气公告称，公司境外下属公司佳鹰有限公司拟以等值14.40亿元人民币的港币现金对价，收购王耀昆持有的共创投资控股集团有限公司100%已发行股份及相关资产权益。此前因交易对方王耀昆与第三方鑫都集团的禁止令及未决仲裁，交割先决条件尚未满足。近日深圳国际仲裁院就相关仲裁作出裁决，裁定王耀昆应向鑫都公司支付本次交易对价的20%，鑫都公司若因优先购买权违约遭实际损失可另行主张。公司非仲裁当事人，裁决未直接涉及公司当前应履行义务，不会对日常生产经营产生不利影响。公司正跟进裁决情况并评估对本次交易的后续影响。",
+  "summary": "新天然气收购共创投资股权，因仲裁裁决待定。",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfivmi7053765.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "交易不确定性可能影响股价波动。",
+  "cluster_id": "8edb72532693",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3359339514914931970,
+  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "c0d5dd3a7c271413",
   "ts": "2026-12-25T16:14:55+08:00",
   "title": "日本汽车零部件进口五年激增70%，采购中国产品成行业趋势",
@@ -518,16 +592,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "",
   "cluster_id": "fee5c290bcdd",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2622364108526836832,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
+  "tries": 1
  },
  {
   "id": "d2a2edda25a35d73",
@@ -8821,17 +8897,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 58.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "AI相关成本下降可能影响相关产业链公司盈利预期。",
   "cluster_id": "d93b95282d66",
   "sources": [
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13381848995663782162,
-  "reason": "tier=55 ent=1['高盛'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['高盛'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503358,81 +503435,5 @@
   "pushed": false,
   "sh": 13554504471004350481,
   "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "b1975b0a135d8ea7",
-  "ts": "2026-12-18T05:18:33+08:00",
-  "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
-  "title_zh": "美国人口普查：遣返潮中移民率创72年新低",
-  "body": "Analysts warn of long-term risks to US labour force and diversity amid historic dips in migration and sluggish growth.",
-  "summary": "美国移民率创72年新低，劳动力及多样性面临长期风险。",
-  "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "劳动力市场变化可能影响相关行业表现。",
-  "cluster_id": "285b47e4efe2",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 7150477789911615814,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "5e2a86df249213a2",
-  "ts": "2026-12-18T05:17:03+08:00",
-  "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-  "title_zh": "耐克业绩不及预期，全球主要市场销售额下降",
-  "body": "",
-  "summary": "耐克业绩不及预期，全球主要市场销售额均出现下滑。",
-  "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-  "source": "CNBC Top",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "运动服饰板块可能承压",
-  "cluster_id": "e281f20befa8",
-  "sources": [
-   "CNBC Top"
-  ],
-  "pushed": false,
-  "sh": 7977329814147006422,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "1a1fc48a04902d68",
-  "ts": "2026-12-18T05:16:58+08:00",
-  "title": "美光科技：在HBM领域，预计2027日历年行业总潜在市场规模（TAM）将同比增长两倍，接近2000亿美元",
-  "title_zh": "美光科技：在HBM领域，预计2027年行业总潜在市场规模（TAM）将同比增长两倍，接近2000亿美元",
-  "body": "美光科技：在HBM领域，预计2027日历年行业总潜在市场规模（TAM）将同比增长两倍，接近2000亿美元。",
-  "summary": "美光科技预计2027年HBM市场规模将增长两倍，近2000亿美元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenvyv1337024.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 29.1,
-  "level": "L0",
-  "impact": "HBM相关产业链公司可能受益",
-  "cluster_id": "cc55700a3d2c",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2453314663838964594,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary"
  }
 ]
