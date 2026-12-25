@@ -1,5 +1,55 @@
 [
  {
+  "id": "09a236432803363e",
+  "ts": "2026-12-25T13:09:03+08:00",
+  "title": "中证500 -1.22% 报 6333.12",
+  "title_zh": "",
+  "body": "中证500（sh000905）当前 6333.12，涨跌幅 -1.22%，触及 ±1.2% 档位。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/realstock/company/sh000905/nc.shtml",
+  "source": "行情异动",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "quote",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "quote:sh0009",
+  "sources": [
+   "行情异动"
+  ],
+  "pushed": true,
+  "sh": 16636970054384702755,
+  "reason": "行情触发",
+  "tries": 1
+ },
+ {
+  "id": "1bd4b83ac6952eb1",
+  "ts": "2026-12-25T13:07:05+08:00",
+  "title": "国投智能：公司及子公司围绕 “云 - 网 - 端 - 数” 构建一体化网络安全产品体系",
+  "title_zh": "国投智能：公司及子公司围绕 “云 - 网 - 端 - 数” 构建一体化网络安全产品体系",
+  "body": "有投资者向国投智能（300188.SZ）提问，公司在网络安全方面有哪些布局？12月25日，公司回答表示，公司及子公司围绕“云-网-端-数”构建一体化网络安全产品体系，同时布局AI安全、数据安全、取证溯源、合规评估等方向，持续面向政务、企业等客户提供产品、方案及安全服务。",
+  "summary": "国投智能布局网络安全，涵盖云、网、端、数等方向。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "网络安全产品布局可能影响相关产业链公司股价。",
+  "cluster_id": "dbc13916591b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17056652028040798681,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "80c5b887185adc6c",
   "ts": "2026-12-25T13:06:15+08:00",
   "title": "韩SK掌门人终审被判向前妻支付47亿元",
@@ -86,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "3a7d05ead3b2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7333186335695256199,
-  "reason": "tier=55 ent=1['乌克兰'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['乌克兰'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "66c1b1837c9c0fb5",
@@ -120,6 +171,31 @@
   "pushed": false,
   "sh": 15247552585476866420,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e541f32b93c09eca",
+  "ts": "2026-12-25T13:01:57+08:00",
+  "title": "郑州：推动建材耐材、有色金属等行业绿色低碳改造 培育一批国家级和省级绿色工厂",
+  "title_zh": "郑州：推动建材耐材、有色金属等行业绿色低碳改造 培育一批国家级和省级绿色工厂",
+  "body": "【郑州：推动建材耐材、有色金属等行业绿色低碳改造 培育一批国家级和省级绿色工厂】郑州市人民政府办公室发布《郑州市“十五五”质量强市建设规划》。规划提出，推动绿色质量标准落地。推动建材耐材、有色金属等行业绿色低碳改造，培育一批国家级和省级绿色工厂。发展绿色供应链，加快绿色食品原料供应地建设，培育壮大绿色食品产业。优化资源循环利用技术标准，提升资源绿色再利用水平。",
+  "summary": "郑州市发布“十五五”质量强市建设规划，推动建材耐材、有色金属等行业绿色低碳改造，培育绿色工厂。",
+  "url": "https://finance.eastmoney.com/a/202612253964259237.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "可能促进相关绿色产业公司业绩提升",
+  "cluster_id": "5b1a1620da8b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17401788043057749441,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "d605c1befd3d7711",
@@ -298,6 +374,31 @@
   "engine": "primary"
  },
  {
+  "id": "2b76ab13f5ac4a28",
+  "ts": "2026-12-25T12:58:44+08:00",
+  "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+  "title_zh": "OpenAI AI代理举办‘婚礼’",
+  "body": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+  "summary": "OpenAI AI代理在3D游戏中举行婚礼，交换誓言、亲吻、跳舞并表达嫉妒。",
+  "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "65845c683caf",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5632351958385098759,
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "455e4f7abc7d6978",
   "ts": "2026-12-25T12:58:41+08:00",
   "title": "利比亚的黎波里国际机场时隔12年重新开放",
@@ -447,6 +548,31 @@
   "pushed": false,
   "sh": 12182665941112629697,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "40cb984237d0cfd0",
+  "ts": "2026-12-25T12:52:42+08:00",
+  "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+  "title_zh": "中国指责美国“武器化”贸易，特朗普将签署芯片出口法案",
+  "body": "Beijing s embassy warns of resolute countermeasures as Trump says he will sign a bill curbing AI chip sales to China.",
+  "summary": "中国大使馆警告将采取坚决反制措施，特朗普宣布将签署限制对华AI芯片出口的法案。",
+  "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "可能影响半导体产业链相关股票及期货价格。",
+  "cluster_id": "354e42a350f6",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 754020107190554175,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -3579,17 +3705,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 61.2,
+  "score": 63.2,
   "level": "L1",
   "impact": "地缘政治紧张可能影响能源市场。",
   "cluster_id": "d13687e13a38",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17184558956537623832,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -5041,18 +5168,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "47fe0f195d5b",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "行情异动"
   ],
   "pushed": false,
   "sh": 11599797278116479507,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "1d822ab51455abe6",
@@ -503249,129 +503377,5 @@
   "sh": 4262940755745095712,
   "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "492a1ddae9c7e982",
-  "ts": "2026-12-18T01:05:22+08:00",
-  "title": "据美国政治新闻网站Politico：OpenAI、谷歌(GOOG.O)和Meta Platforms(META.O)因人",
-  "title_zh": "",
-  "body": "工智能对隐私构成威胁而受到质询。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "be077832f73d",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12517457974033622453,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "821983ce1a5e6ab2",
-  "ts": "2026-12-18T01:04:54+08:00",
-  "title": "美国食品药品监督管理局代理局长表示，她不会将自己的疫苗观点强加给该机构",
-  "title_zh": "",
-  "body": "美国食品药品监督管理局代理局长表示，她不会将自己的疫苗观点强加给该机构。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenmkz1475170.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "464082ee1366",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3256225575385033526,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "fed531bca58c0015",
-  "ts": "2026-12-18T01:04:39+08:00",
-  "title": "France scraps notion of marital duty to have sex",
-  "title_zh": "法国废除婚姻性行为义务",
-  "body": "France on Thursday passed legislation to explicitly state that marriage does not entail an obligation for spouses to have sex. The move comes after the European Court of Human Rights (ECHR) in 2025 condemned France, saying a woman who refuses to have sexual relations with her husband should not be considered “at fault” by courts in the event of divorce. On Thursday, the French parliament’s upper house adopted the legislation amending the country’s civil code after the bill was unanimously passed...",
-  "summary": "法国通过立法，明确婚姻不包含配偶性行为义务。",
-  "url": "https://www.scmp.com/news/world/europe/article/3378530/france-scraps-notion-marital-duty-have-sex",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "df46227c6dde",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 3581734375352128148,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "512dfb89abac644d",
-  "ts": "2026-12-18T01:04:35+08:00",
-  "title": "议员致函Meta、SpaceX等科技公司",
-  "title_zh": "",
-  "body": "OpenAI、谷歌和Meta因人工智能对隐私的威胁受到质询。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkenmmu6805564.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "92cca2e5af4d",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4694484280994252933,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "966039920094c7e7",
-  "ts": "2026-12-18T01:04:33+08:00",
-  "title": "国际铜夜盘收涨0.86%，沪铜收涨1.25%，沪铝收涨1.92%，沪锌收涨1.88%，沪铅收跌0.64%，沪镍收涨0.1",
-  "title_zh": "",
-  "body": "6%，沪锡收涨1.74%。 氧化铝夜盘收跌0.38%，铝合金收涨1.98%。 不锈钢夜盘收涨0.84%。",
-  "summary": "6%，沪锡收涨1.74%。 氧化铝夜盘收跌0.38%，铝合金收涨1.98%。 不锈钢夜盘收涨0.84%。",
-  "url": "https://wallstreetcn.com/livenews/3217042",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 56.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7a2dd460f33f",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14756115521115332743,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "template"
  }
 ]
