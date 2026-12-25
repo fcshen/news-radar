@@ -1,5 +1,30 @@
 [
  {
+  "id": "7a14cfc0c568c0bf",
+  "ts": "2026-12-26T04:33:39+08:00",
+  "title": "马斯克：SpaceX AI训练效率仍有较大提升空间",
+  "title_zh": "马斯克：SpaceX AI训练效率仍有较大提升空间",
+  "body": "金十数据12月26日讯，SpaceX(SPCX.O)创始人马斯克此前表示，公司仅需20天即可利用22万块英伟达GB300训练3.6万亿参数模型，训练数据量约130万亿Token。Epoch AI研究员估算，该训练计算量约为微软MAI-Base-2模型的数倍，马斯克随后进一步上调了计算量估算值，并指出目前训练仍以BF16为最低计算精度，未来采用NVFP4量化技术，并优化NVLink和以太网传输效率，仍有望进一步缩短训练时间。他指出，目前计算资源相对充足，GPU之间的通信效率、网络带宽及大规模集群的故障处理仍是主要瓶颈。其中，星链团队将卫星网络通信优化技术应用于AI训练网络层，有效解决连接不稳定和数据包开销问题，成为此次大规模训练的重要技术支撑。",
+  "summary": "SpaceX创始人马斯克称AI训练效率可提升，采用NVFP4技术优化。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "AI技术发展可能影响相关产业链。",
+  "cluster_id": "6a0739bdf4e3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5192967471552004161,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "9eb9564fcd934445",
   "ts": "2026-12-26T04:32:31+08:00",
   "title": "芬兰国防部称，俄罗斯军用飞机疑似于周五在芬兰湾上空侵犯芬兰领空",
@@ -503513,31 +503538,5 @@
   "pushed": false,
   "sh": 12415686258947474054,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "be209532d27cd00b",
-  "ts": "2026-12-18T13:35:05+08:00",
-  "title": "币安公布抗量子升级时间表：部分系统升级已完成约80%",
-  "title_zh": "币安公布抗量子升级时间表：部分系统升级已完成约80%",
-  "body": "【币安公布抗量子升级时间表：部分系统升级已完成约80%】北京时间12月18日，据加密货币行业媒体The Block报道，加密货币交易平台币安（Binance）于当地时间12月17日公布抗量子升级路线图，涉及平台基础设施、冷钱包及区块链网络三个层面，并承诺投入至少1000万美元，支持行业应对未来量子计算带来的安全挑战。",
-  "summary": "币安发布抗量子升级计划，已完成80%系统升级。",
-  "url": "https://finance.eastmoney.com/a/202612183958928895.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "可能影响加密货币市场安全预期。",
-  "cluster_id": "507e7bdcd514",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5488635607406090597,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
