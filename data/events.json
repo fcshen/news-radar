@@ -1,5 +1,79 @@
 [
  {
+  "id": "96f3c3e5659508a8",
+  "ts": "2026-12-25T11:02:12+08:00",
+  "title": "Vietnam to move Hanoi stocks to Ho Chi Minh City exchange",
+  "title_zh": "越南将迁址河内股票至胡志明市交易所",
+  "body": "",
+  "summary": "越南计划将河内股票市场迁至胡志明市交易所。",
+  "url": "https://asia.nikkei.com/business/markets/equities/vietnam-to-move-hanoi-stocks-to-ho-chi-minh-city-exchange",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "df6e8074c2ce",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 1006192309361052983,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "3012a37ab8a66d33",
+  "ts": "2026-12-25T11:01:48+08:00",
+  "title": "隔夜SHIBOR报1.2380%，上涨0.00个基点",
+  "title_zh": "",
+  "body": "7天SHIBOR报1.2905%，上涨3.05个基点。3个月SHIBOR报1.3799%，上涨0.09个基点。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2cf533152f14",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9261690618457358655,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "a713e07642f1b720",
+  "ts": "2026-12-25T11:01:46+08:00",
+  "title": "12月23日芝加哥商业交易所（CME）能源类商品成交量报告已在金十数据中心更新",
+  "title_zh": "",
+  "body": "欢迎点击查看",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4a8eb57b085c",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9286079891805837139,
+  "reason": "tier=55 ent=1['cme'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "eb49cee99dea5837",
   "ts": "2026-12-25T11:00:13+08:00",
   "title": "Tencent restructures Hunyuan AI team amid ‘life and death’ race: source",
@@ -72,6 +146,31 @@
   "pushed": false,
   "sh": 6631754073995743297,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "bb98d6fbd2e7d263",
+  "ts": "2026-12-25T10:59:01+08:00",
+  "title": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击",
+  "title_zh": "美国收紧芯片出口管制后 二级GPU市场迎来供应冲击",
+  "body": "【美国收紧芯片出口管制后 二级GPU市场迎来供应冲击】美国政府近期收紧了先进芯片的出口管制，导致大量英伟达GPU取消了原本的出口订单，被迫在美国二级市场出售，造成了供过于求的局面。",
+  "summary": "美国政府收紧芯片出口管制，英伟达GPU出口订单取消，二级市场供应增加。",
+  "url": "https://finance.eastmoney.com/a/202612253964224388.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "芯片相关企业股价波动，二级市场交易活跃度提升。",
+  "cluster_id": "cbc360ca9b0c",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6092505401469155217,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "4a06309c5ba5bdc3",
@@ -161,16 +260,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3bb3a8ecb9ff",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12287995876277473044,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -186,16 +286,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响新能源板块相关公司股价。",
   "cluster_id": "6a8970d591bf",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12511702588266510206,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "cf0bfdf2144328f7",
+  "ts": "2026-12-25T10:55:45+08:00",
+  "title": "主力资金监控：N羲禾净买入超17亿",
+  "title_zh": "主力资金监控：N羲禾净买入超17亿",
+  "body": "【主力资金监控：N羲禾净买入超17亿】数据显示，今日主力资金净流入稀土永磁、大金融、VPN概念等板块，净流出机器人概念、电子、华为产业链等板块，其中机器人概念板块净流出超90亿元。个股方面，N羲禾资金净买入超17亿元位居首位，盛和资源、启明星辰、英洛华主力资金净流入居前；瑞芯微遭净卖出超6亿元位居首位，东方海洋、蓝色光标、双环传动主力资金净流出额居前。",
+  "summary": "N羲禾净买入超17亿，主力资金流入稀土永磁等板块，流出机器人概念等板块。",
+  "url": "https://finance.eastmoney.com/a/202612253964224726.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "稀土永磁等板块可能受关注，机器人概念板块可能承压。",
+  "cluster_id": "315f59872a77",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3651242950556662217,
+  "reason": "与市场无关",
   "engine": "primary"
  },
  {
@@ -236,16 +362,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "de84a1124ce4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2385506651049350390,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "5dc482a9904db4da",
@@ -503140,129 +503267,5 @@
   "sh": 2487518991094374137,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "93809e845b3df4f0",
-  "ts": "2026-12-17T23:50:41+08:00",
-  "title": "爱沙尼亚内政部长表示，如果俄罗斯的破坏活动持续下去，欧洲国家计划采取更“协调一致”的应对措施",
-  "title_zh": "爱沙尼亚内政部长：欧洲国家计划协调应对俄罗斯破坏活动",
-  "body": "爱沙尼亚内政部长表示，如果俄罗斯的破坏活动持续下去，欧洲国家计划采取更“协调一致”的应对措施。",
-  "summary": "爱沙尼亚内政部长称，若俄罗斯破坏活动持续，欧洲国家将采取更协调措施。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmmh0838432.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "地缘政治紧张可能影响全球金融市场。",
-  "cluster_id": "d76345267916",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5194609976671369913,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4429ab364e5532f9",
-  "ts": "2026-12-17T23:50:32+08:00",
-  "title": "数据中心股Coreweave股价拉升涨超10%",
-  "title_zh": "",
-  "body": "数据中心股Coreweave股价拉升涨超10%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmkz1436802.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5b24243e7fab",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 619244983469532022,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
- },
- {
-  "id": "9d9b6bbfbdf8df31",
-  "ts": "2026-12-17T23:48:26+08:00",
-  "title": "中国南方航空：将密切关注天气动态，动态调整航班运行",
-  "title_zh": "中国南方航空：将密切关注天气动态，动态调整航班运行",
-  "body": "中国南方航空表示，受冷空气和暖湿气流影响，17日夜间至19日，西北东部、华中、 西南东部、华南北部、华东中部有新一轮较大范围雨雪冰冻天气发展。预计对西安、郑州、南阳、武汉、长沙、贵阳、合肥、南京等机场的航班运行造成影响。南航将密切关注天气动态，动态调整航班运行。请各位旅客留意航班变动及短信通知，对于受影响的旅客，我们将全力做好服务保障工作。",
-  "summary": "南航受雨雪冰冻天气影响，将动态调整航班运行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmkz1435842.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "航空股可能受天气影响波动",
-  "cluster_id": "385e13481107",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11560514438503238091,
-  "reason": "与市场无关",
-  "engine": "primary"
- },
- {
-  "id": "0eb299a7edcefa83",
-  "ts": "2026-12-17T23:48:20+08:00",
-  "title": "罗马尼亚国防部：罗马尼亚当局记录到11月底有人试图招募人员，计划对米哈伊尔·科格尔尼恰努空军基地进行破坏活动",
-  "title_zh": "罗马尼亚国防部：记录破坏米哈伊尔·科格尔尼恰努空军基地计划",
-  "body": "罗马尼亚国防部：罗马尼亚当局记录到11月底有人试图招募人员，计划对米哈伊尔·科格尔尼恰努空军基地进行破坏活动。",
-  "summary": "罗马尼亚国防部称，11月底有人试图招募人员破坏空军基地。",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmmh0837325.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "332a0fa8ce3e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5834683071602982333,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6300cce748035a6f",
-  "ts": "2026-12-17T23:47:02+08:00",
-  "title": "波兰公用事业公司Tauron表示，其电力销售部门检测到网络事件",
-  "title_zh": "",
-  "body": "波兰公用事业公司Tauron表示，其电力销售部门检测到网络事件。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmmu6769736.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.3,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f301857ebad2",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3463518100494245998,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  }
 ]
