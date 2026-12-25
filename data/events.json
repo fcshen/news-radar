@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "bb47a2237b35f64a",
+  "ts": "2026-12-26T00:34:02+08:00",
+  "title": "Projectile strikes tanker off Saudi Arabia’s Al Jubail, UKMTO says",
+  "title_zh": "沙特阿卜杜拉港油轮遭袭击，英国海事组织称",
+  "body": "",
+  "summary": "沙特阿卜杜拉港一油轮遭不明物体袭击，英国海事组织发布声明。",
+  "url": "https://www.investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.9,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "a579c770aa12",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10947598185548732436,
+  "reason": "tier=55 ent=1['saudi'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "bd7cafb0e56760df",
   "ts": "2026-12-26T00:34:01+08:00",
   "title": "日本防卫预算连续第15年创新高 暴露“再军事化”野心",
@@ -260,17 +285,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "089fb6e6893c",
   "sources": [
    "同花顺7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6115476657600971979,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "34a64b2ae60985c9",
@@ -503512,30 +503538,5 @@
   "sh": 8863513745776513437,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "f87be997d814f970",
-  "ts": "2026-12-18T13:01:14+08:00",
-  "title": "中新网评：WPS，对诈骗不设防？",
-  "title_zh": "",
-  "body": "中新网北京12月18日电(钟兴真)一个拥有数亿用户的办公软件，在用户被“钓鱼”诈骗后，却宣称“没有专门的反诈对接渠道”。",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750922.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bd29e3aa5217",
-  "sources": [
-   "中新网财经",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 144837580371125257,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
