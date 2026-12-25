@@ -1,5 +1,30 @@
 [
  {
+  "id": "aff3c74a4ba80397",
+  "ts": "2026-12-25T08:20:42+08:00",
+  "title": "中信证券：建议关注白电龙头中期成长性及盈利修复弹性",
+  "title_zh": "中信证券：建议关注白电龙头中期成长性及盈利修复弹性",
+  "body": "中信证券研报指出，本轮家电国补有效带动存量更新需求释放，但与上一轮家电普及周期不同，政策更多影响需求释放节奏。2026年以来，因前期更新需求集中释放、消费降级及原材料成本上涨，白电企业经营有所承压。据测算，冰洗前期透支需求量已消化大半，空调仍有一定消化空间。展望2027年，政策有望延续，叠加收入及盈利基数回落、原材料价格边际改善，建议关注白电龙头中期成长性及盈利修复弹性。",
+  "summary": "中信证券指出，家电国补带动需求释放，白电企业经营承压，政策有望延续，建议关注白电龙头中期成长性和盈利修复。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "关注白电龙头股表现，可能影响相关ETF和期货价格。",
+  "cluster_id": "c7c8d36125a2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6712759120218365420,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "ebfac94f0a0aebee",
   "ts": "2026-12-25T08:20:07+08:00",
   "title": "中信证券：绿氨、绿色甲醇CCER方法学发布 绿氢下游应用经济性有望改善",
@@ -237,16 +262,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "投资者可关注高分红、低估值个股的投资机会。",
   "cluster_id": "d721128cf6de",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1016510275359184599,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -339,16 +365,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "5ed68283bd29",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8357519606005753365,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -503136,33 +503163,5 @@
   "pushed": false,
   "sh": 2450875465136230544,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "6e49cbcc00f5fd39",
-  "ts": "2026-12-17T22:00:16+08:00",
-  "title": "LIVE: US Congress debates overruling Trump veto against Epstein bill",
-  "title_zh": "美国国会辩论推翻特朗普对爱泼斯坦法案的否决",
-  "body": "Amid controversy, Trump opposes Epstein records bill, saying it won t enhance public transparency as intended.",
-  "summary": "特朗普反对爱泼斯坦档案法案，称其不会增强公共透明度。",
-  "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "2f371296e39d",
-  "sources": [
-   "Al Jazeera",
-   "CNBC Top",
-   "SCMP",
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 16190798127313209676,
-  "reason": "tier=55 ent=2['congress', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=6 burst=5",
-  "engine": "primary"
  }
 ]
