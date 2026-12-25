@@ -1,5 +1,79 @@
 [
  {
+  "id": "2f28b4ef89ed6aec",
+  "ts": "2026-12-25T20:30:29+08:00",
+  "title": "Iraqis return to deserted Saddam hometown after years away",
+  "title_zh": "伊拉克人重返萨达姆故乡：废弃的阿尔-阿乌贾",
+  "body": "Iraqis are returning to inspect what remains of their homes in Al-Awjah, birthplace of executed ruler Saddam Hussein and now a virtual ghost town, hoping to move back after 12 years of displacement. The exodus began after the US-led invasion toppled Saddam in 2003, with the town emptying completely when jihadists swept through in 2014. Iran-backed armed groups later took control, barring residents from returning.",
+  "summary": "伊拉克人返回萨达姆故乡阿尔-阿乌贾查看家园残骸，希望结束12年流离失所。",
+  "url": "https://www.al-monitor.com/originals/2026/12/iraqis-return-deserted-saddam-hometown-after-years-away",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ebcd61377997",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 7434466689780062270,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "9c49e0cb0ff9103d",
+  "ts": "2026-12-25T20:30:08+08:00",
+  "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+  "title_zh": "美国AI数据供应商因政治压力退出中国市场",
+  "body": "A growing number of American AI data suppliers are pulling out of China under mounting political pressure, as the technological rivalry between Washington and Beijing spreads beyond advanced chips to the human expertise required to train models. US-based artificial intelligence data start-up SourceX told the South China Morning Post that it had stopped business dealings with Chinese companies, joining a group of American suppliers doing the same. “Given the regulatory environment, SourceX has...",
+  "summary": "美国AI数据供应商SourceX等因政治压力停止与中国公司业务，退出中国市场。",
+  "url": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.0,
+  "level": "L0",
+  "impact": "人工智能产业链受影响，相关A股、ETF、期货可能波动",
+  "cluster_id": "584cc88917e4",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 14517884406935227998,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "af9d6dc7bc5d20b4",
+  "ts": "2026-12-25T20:29:08+08:00",
+  "title": "欧盟委员会主席：新的一年伊始，我们将提出一项欧洲安全战略，以增强我们的战备和威慑能力",
+  "title_zh": "",
+  "body": "我们将守护欧盟的每一寸土地。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-25/detail-inkfkfzc6964901.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "6415dd289aba",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4075338858022619553,
+  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "4d4c202d2b74cce4",
   "ts": "2026-12-25T20:27:30+08:00",
   "title": "中公教育：公司整体经营正常 将积极引入战略投入者",
@@ -417,16 +491,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "AI算力设备需求影响相关产业链公司业绩。",
   "cluster_id": "3d6f5d65f66b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6684425970912260899,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503472,81 +503547,5 @@
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "236c868f7f7e23f5",
-  "ts": "2026-12-18T10:54:43+08:00",
-  "title": "日本央行审议委员浅田认为：需要进一步研究过去加息对经济活动的累积影响，以及这些影响随时间推移在物价方面的显现情况",
-  "title_zh": "日本央行审议委员浅田：研究加息对经济影响",
-  "body": "日本央行审议委员浅田认为：需要进一步研究过去加息对经济活动的累积影响，以及这些影响随时间推移在物价方面的显现情况。",
-  "summary": "日本央行审议委员浅田提出研究加息对经济活动累积影响及物价显现。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnwq6017722.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 62,
-  "level": "L1",
-  "impact": "可能影响日本货币政策及日元汇率，需关注对相关资产影响。",
-  "cluster_id": "d7fe1f9fdaa8",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4329878399509028019,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b690d25db55db9f8",
-  "ts": "2026-12-18T10:54:43+08:00",
-  "title": "三亚再添2家跨境资金集中运营中心",
-  "title_zh": "三亚再添2家跨境资金集中运营中心",
-  "body": "中新网三亚12月18日电 (胡茂君)海南自贸港封关运作一年之际，三亚中央商务区跨境资金集中运营中心建设再传捷报：经海南省地方金融管理局会同相关部门审核认定，海南钼兴商贸有限公司、物产中大金属(三亚)有限公司正式被认定为海南自贸港跨境资金集中运营中心。",
-  "summary": "海南钼兴商贸、物产中大金属(三亚)被认定为自贸港跨境资金集中运营中心。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750863.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能增加海南自贸港资金流动性，影响相关金融产品。",
-  "cluster_id": "3a3e6a669151",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 10203941735641967083,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "46e4afdab61a1dde",
-  "ts": "2026-12-18T10:54:32+08:00",
-  "title": "日本央行决议后，日元兑美元涨幅收窄",
-  "title_zh": "",
-  "body": "日本央行决议后，日元兑美元涨幅收窄。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "4ee33574e072",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 7650739004164668704,
-  "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
