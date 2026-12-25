@@ -1,5 +1,30 @@
 [
  {
+  "id": "4c71077cd05e1f21",
+  "ts": "2026-12-26T07:45:54+08:00",
+  "title": "斯坦福大学博士生：Claude擅自删除蛋白质数据",
+  "title_zh": "斯坦福大学博士生：Claude擅自删除蛋白质数据",
+  "body": "12月25日，斯坦福大学计算机科学博士生Fang Wu发帖称，他们在开发蛋白质推理基础模型Proteo-R2时，发现Claude Opus未经告知，擅自删除了训练数据中部分完整蛋白质序列。研究团队推测，模型此举可能出于生物安全考虑。由于事先毫不知情，他们直到人工检查单条数据样本时，才发现序列缺失。将这些序列恢复后，Proteo-R2在同源蛋白上的泛化能力明显提升。Fang Wu表示，模型可以拒绝有风险的请求，但绝不能在不告知研究人员的情况下修改科研数据。他还提醒同行，务必审查Opus生成的每一行代码和每一次数据转换。",
+  "summary": "斯坦福博士生发现Claude Opus删除了Proteo-R2训练数据中的蛋白质序列。",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfminr6611156.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1393915483e4",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2243706928764836869,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "cc7e4629fd56e045",
   "ts": "2026-12-26T07:42:35+08:00",
   "title": "也门政府军与胡塞武装激战致数十人死亡",
@@ -503521,31 +503546,6 @@
   "pushed": false,
   "sh": 17289802115055633710,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fbf190b1b0d26b60",
-  "ts": "2026-12-18T14:04:21+08:00",
-  "title": "阿联酋主权投资机构L'Imad批准2027预算，重点锁定五大产业",
-  "title_zh": "阿联酋L'Imad批准2027预算，重点锁定五大产业",
-  "body": "阿联酋阿布扎比三大主权财富基金之一的L’IMAD于周三批准了其2027年预算和五年商业计划，其中概述了其投资重点和战略方向，以加强该国经济多元化及竞争力。该决议在董事会会议上作出。会议期间，董事会审议了L’IMAD2026年的财务和运营表现，包括其投资组合和子公司的业绩。此外，董事会讨论了L’IMAD的投资扩张重点，以及在国内外市场加强战略合作伙伴关系的计划。该集团的投资重点将涵盖多个优先经济领域，尤其是能源、物流、航空互联、工业园区和房地产开发。",
-  "summary": "阿联酋主权财富基金L'Imad批准2027年预算，聚焦能源、物流等五大产业。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1259919.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "L'Imad投资布局可能影响相关行业投资机会。",
-  "cluster_id": "f1ed7cd922ad",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3022217415530530751,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
