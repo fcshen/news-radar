@@ -1,5 +1,54 @@
 [
  {
+  "id": "60f381b499619120",
+  "ts": "2026-12-26T00:29:21+08:00",
+  "title": "东吴证券给予Anthropic“新增”评级",
+  "title_zh": "",
+  "body": "东吴证券给予Anthropic“新增”评级。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfknhz6950104.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "67d388aef13b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4917369714334336560,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "23509e12743f86f2",
+  "ts": "2026-12-26T00:28:23+08:00",
+  "title": "也门胡塞武装：在过去24小时内，沙特阿拉伯空军进行了135次空袭和导弹攻击，目标是首都萨那等地的民用设施",
+  "title_zh": "也门胡塞武装：沙特空军24小时135次空袭萨那等民用设施",
+  "body": "自从对我国的升级行动开始以来，沙特-美国联军的空袭和导弹攻击总计已达到9297次。",
+  "summary": "沙特空军24小时内对也门萨那等地民用设施进行135次空袭和导弹攻击。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "中东地区局势紧张可能影响能源供应及地缘政治风险。",
+  "cluster_id": "253935ca5a48",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5900221384781264065,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3b4a26cd45158c95",
   "ts": "2026-12-26T00:27:37+08:00",
   "title": "科威特敦促伊拉克政府采取必要措施，制止武装组织的此类袭击，确保伊拉克领土不被用作针对科威特的“敌对行动”的发射台",
@@ -37,16 +86,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6e8617c7492a",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14431608975187678024,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "7340377134725f84",
@@ -503484,55 +503534,6 @@
   "pushed": false,
   "sh": 5981384198955425877,
   "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "85cd60095ec9223f",
-  "ts": "2026-12-18T13:00:49+08:00",
-  "title": "波兰监管机构宣布2027年家庭用电价格保持不变",
-  "title_zh": "",
-  "body": "波兰监管机构宣布2027年家庭用电价格保持不变。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepnxm9564785.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "bfc98cc03ed0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7108865778669446922,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "79b1248d6c742b28",
-  "ts": "2026-12-18T13:00:31+08:00",
-  "title": "France set to adopt budget after Lecornu proposes more generous pensions",
-  "title_zh": "法国拟通过预算 李科尔努提议更慷慨的养老金",
-  "body": "Premier’s minority government expected to survive a confidence vote in the National Assembly",
-  "summary": "法国总理少数派政府预计将度过国民议会的不信任投票。",
-  "url": "https://www.ft.com/content/a27f4008-2ba1-46a5-b9ba-357cf8f35d94?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "696cab525d88",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 9594817862171349553,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
