@@ -1,5 +1,55 @@
 [
  {
+  "id": "04b98be9be5770a6",
+  "ts": "2026-12-25T11:08:19+08:00",
+  "title": "特朗普称不允许古巴对美国构成“任何威胁”",
+  "title_zh": "特朗普称不允许古巴对美国构成“任何威胁”",
+  "body": "美国总统特朗普24日称，不允许古巴拥有任何可能对美国构成威胁的军事力量，“哪怕是一丁点儿威胁”。特朗普当天在佛罗里达州接受媒体采访时称，美方已与古巴方面进行接触，国务卿鲁比奥一直在与古巴方面沟通。“我们不想让他们拥有任何可能对美国构成威胁的军事力量，哪怕是一丁儿点威胁。”他说，“我们将在接下来一段时间看看古巴会发生什么。”特朗普同日在接受美国全国广播公司电话采访时表示，美国将评估是否对古巴采取军事行动，并在未来几周内作出决定。被问及美国军事介入古巴的可能性时，特朗普说，“我们目前还不清楚，但在接下来的几周内我们会弄清楚的”。他还说，古巴问题在日程安排上“还有点早”，暗示军事行动并非迫在眉睫。（新华社）",
+  "summary": "特朗普表示不允许古巴拥有对美国构成威胁的军事力量，将与古巴方面沟通并评估军事行动。",
+  "url": "https://news.10jqka.com.cn/20261225/c683268256.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "地缘政治紧张可能影响全球金融市场，需关注相关风险。",
+  "cluster_id": "b0ffa4378c2a",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 13429125679886517483,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "607e89fcf8aeb3d5",
+  "ts": "2026-12-25T11:07:05+08:00",
+  "title": "固废企业的下一个风口会是绿电直连吗？",
+  "title_zh": "固废企业的下一个风口会是绿电直连吗？",
+  "body": "【固废企业的下一个风口会是绿电直连吗？】2026年5月，国家发展改革委、国家能源局印发了《关于有序推动多用户绿电直连发展有关事项的通知》，对于多用户绿电直连的模式给予明确定义，允许风电、太阳能发电、生物质发电等新能源发电不直接接入公共电网，通过专用线路和变电设施向多个用户供给绿电，实现供给电量清晰溯源和分配。",
+  "summary": "国家发改委、能源局发布通知，推动多用户绿电直连发展，新能源发电可向多个用户直接供给绿电。",
+  "url": "https://finance.eastmoney.com/a/202612253964224578.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "可能影响固废企业及新能源相关板块的投资机会。",
+  "cluster_id": "8436d27b7520",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14296679873803616552,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d5b05167033edbbc",
   "ts": "2026-12-25T11:07:04+08:00",
   "title": "研究称苹果有望明年成为全球首家6万亿美元公司",
@@ -136,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能影响网络安全，需关注相关软件安全更新。",
   "cluster_id": "45c92790da9c",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16002168079574926367,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -1068,18 +1119,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "半导体产业链相关股票或受影响",
   "cluster_id": "20d296ded34b",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 17002064283981618297,
-  "reason": "tier=55 ent=1['台积电'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=12 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['台积电'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=12 op=N spread=6 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -4400,17 +4452,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ea5ef67c6a94",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2397627952052744730,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503224,56 +503277,5 @@
   "pushed": false,
   "sh": 15068078056844593246,
   "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=15 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "fd07e4a5928e324a",
-  "ts": "2026-12-17T23:55:42+08:00",
-  "title": "Earnings call transcript: Microbix Q4 2026 revenue rises 32% as loss narrows",
-  "title_zh": "Microbix 2026年第四季度营收增长32%，亏损缩窄",
-  "body": "",
-  "summary": "Microbix 2026年第四季度营收增长32%，亏损缩窄。",
-  "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-microbix-q4-2026-revenue-rises-32-as-loss-narrows-93CH-5093095",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "生物科技板块可能受提振。",
-  "cluster_id": "5ed58cbb9bed",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4697368976652808791,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b52511295a0b9854",
-  "ts": "2026-12-17T23:55:23+08:00",
-  "title": "美国联邦能源监管委员会批准新墨西哥州Oracle-OpenAI数据中心的管道项目",
-  "title_zh": "",
-  "body": "美国联邦能源监管委员会批准新墨西哥州Oracle-OpenAI数据中心的管道项目。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-17/detail-inkenmmh0840889.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "385e421914f9",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4048316636113719911,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  }
 ]
