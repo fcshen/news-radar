@@ -1,5 +1,79 @@
 [
  {
+  "id": "f19547f097faeb97",
+  "ts": "2026-12-25T10:48:48+08:00",
+  "title": "Visual investigation: How location data is siphoned in Japan",
+  "title_zh": "视觉调查：日本如何窃取位置数据",
+  "body": "",
+  "summary": "日本报道显示，位置数据被非法收集和利用。",
+  "url": "https://asia.nikkei.com/spotlight/cybersecurity/visual-investigation-how-location-data-is-siphoned-in-japan",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "66eebf7ece69",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 11503453078187109856,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "4604ef98adcdbc05",
+  "ts": "2026-12-25T10:47:34+08:00",
+  "title": "父子接力筑梦新疆 河南教师播撒希望种子",
+  "title_zh": "",
+  "body": "中新网郑州12月25日电 题：父子接力筑梦新疆 河南教师播撒希望种子",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754603.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "bf8204427e00",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3412049845831824153,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "29fcb1fbeec06b0d",
+  "ts": "2026-12-25T10:44:00+08:00",
+  "title": "中国式现代化的底座愈加坚实（大国小家这一年）",
+  "title_zh": "中国式现代化的底座愈加坚实（大国小家这一年）",
+  "body": "在枫未农事服务中心，种粮大户邱守先(右)在手机上查看农情信息。承亚波摄 秦皇岛在旗生态食品有限公司成型车间生产杂粮豆包。孟宪凤摄 从化区荔博园里的华农智慧巡园系统。邓小玲摄 数据来源：农业农村部",
+  "summary": "秦皇岛农事服务中心邱守先查看农情信息，旗生态食品有限公司生产杂粮豆包，从化区荔博园使用智慧巡园系统。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754599.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2a7912862647",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 16114777964945945177,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "4375cc2fd6112db9",
   "ts": "2026-12-25T10:43:59+08:00",
   "title": "广东省教育发展“十五五”规划：前瞻布局具身智能、量子科技等前沿未来学科",
@@ -64,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响相关文化娱乐板块公司股价。",
   "cluster_id": "30876f2d013f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8314693742836953778,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -114,17 +189,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "半导体产业链相关股票或受影响",
   "cluster_id": "20d296ded34b",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 17002064283981618297,
-  "reason": "tier=55 ent=1['台积电'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['台积电'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -3237,16 +3313,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响区域交通和房地产市场",
   "cluster_id": "a37110f76adc",
   "sources": [
-   "中新网财经"
+   "中新网财经",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9722609689182424872,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503184,79 +503261,5 @@
   "sh": 404138461623723063,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "104f7da2f2240914",
-  "ts": "2026-12-17T23:35:34+08:00",
-  "title": "Nvidia and AMD among market cap stock movers on Thursday",
-  "title_zh": "英伟达和AMD周四市值变动",
-  "body": "",
-  "summary": "英伟达和AMD周四市值变动",
-  "url": "https://www.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5093068",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "可能影响相关芯片股表现",
-  "cluster_id": "464d2c468972",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5857217610269410923,
-  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "703ab3b8e84266ba",
-  "ts": "2026-12-17T23:35:33+08:00",
-  "title": "Schwab traders scramble as thinkorswim outage stretches into a second day",
-  "title_zh": "Schwab交易者应对thinkorswim故障持续第二天",
-  "body": "",
-  "summary": "Schwab交易平台thinkorswim故障已持续至第二天，影响交易者。",
-  "url": "https://www.investing.com/news/stock-market-news/schwab-traders-scramble-as-thinkorswim-outage-stretches-into-a-second-day-5093067",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "可能影响部分交易者操作，需关注故障修复进度。",
-  "cluster_id": "d3c916a324c6",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4129934141124621985,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "67290cb7942bcf0b",
-  "ts": "2026-12-17T23:34:37+08:00",
-  "title": "俄罗斯总统普京：俄罗斯对对话和恢复关系持开放态度",
-  "title_zh": "",
-  "body": "俄罗斯总统普京：俄罗斯对对话和恢复关系持开放态度。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "36f8e5d64cec",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14831892881969514224,
-  "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
