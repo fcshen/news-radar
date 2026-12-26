@@ -1,5 +1,30 @@
 [
  {
+  "id": "8484d36582071bf3",
+  "ts": "2026-12-26T15:01:01+08:00",
+  "title": "Nvidia开源新AI智能体 可将代码转化为可编辑的3D场景",
+  "title_zh": "Nvidia开源新AI智能体 可将代码转化为可编辑的3D场景",
+  "body": "金十数据12月26日讯，英伟达(NVDA.O)研究员Yukang Chen发文宣布，推出名为nano-code2video的开源AI智能体，该智能体能够直接根据代码生成可编辑的3D场景。在一段拉力赛演示中，AI 智能体在Blender软件中构建了一辆赛车（细化至底盘结构），模拟了轮胎物理特性​​，甚至还呈现了挡风玻璃上的泥水被雨刮器清除的过程。Yukang Chen团队将这套智能体框架与公开可用的GPT-6.3 Astra模型进行了结合。Chen表示，其生成的效果与OpenAI在发布GPT-Ada（尚未正式推出）时所展示的拉力赛场景不相上下。据该团队介绍，生成这段视频共动用了515个智能体，运行耗时33小时；期间总计消耗了62.8亿个Token，成本为4518.60美元。",
+  "summary": "英伟达发布开源AI智能体nano-code2video，可生成3D场景。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "cb899699ac05",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15525954910715004239,
+  "reason": "tier=55 ent=1['nvidia'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ff786342063861e6",
   "ts": "2026-12-26T15:00:08+08:00",
   "title": "Xi urges Politburo to resist ‘corrosive influence’ at year-end meeting",
@@ -503561,29 +503586,5 @@
   "pushed": false,
   "sh": 2091626081011686067,
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "70ee9c8e6f83ac0b",
-  "ts": "2026-12-18T15:39:30+08:00",
-  "title": "港股港口航运板块持续走强，招商局港口(00144.HK)、中远海控(01919.HK)涨超3%，中国外运(00598.H",
-  "title_zh": "",
-  "body": "K)、东方海外国际(00316.HK)等跟涨。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c330e8c4fd39",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3318242651252588260,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=1"
  }
 ]
