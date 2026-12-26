@@ -1,5 +1,31 @@
 [
  {
+  "id": "fe296e384643652f",
+  "ts": "2026-12-26T18:36:17+08:00",
+  "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+  "title_zh": "俄罗斯在圣诞节停火后袭击基辅，一人死亡",
+  "body": "",
+  "summary": "俄罗斯袭击基辅，造成一人死亡，此前双方曾宣布停火。",
+  "url": "https://www.investing.com/news/world-news/mayor-says-missiles-struck-kyiv-after-christmas-ceasefire-5104124",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 80.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "efe5d8a563b4",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": true,
+  "sh": 4281361958911597392,
+  "reason": "tier=55 ent=1['russia'] pred=3 conv=0 combo=36 rel=22 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "06380c5a35bab727",
   "ts": "2026-12-26T18:32:40+08:00",
   "title": "据日经新闻：出光兴产计划最早于2029年实现一种用于光通信组件的新材料“EO聚合物”的商业化",
@@ -139,17 +165,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能提升云南相关行业投资预期。",
   "cluster_id": "2d2bfa2bdc0a",
   "sources": [
    "中新网财经",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3507355751238608501,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -503574,30 +503601,5 @@
   "reason": "tier=55 ent=1['上交所'] pred=2 conv=0 combo=31 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "b9107a39106638ea",
-  "ts": "2026-12-18T16:10:30+08:00",
-  "title": "PEL和平精英职业联赛联盟就开票异常问题致歉",
-  "title_zh": "PEL和平精英职业联赛联盟就开票异常问题致歉",
-  "body": "12月18日，PEL和平精英职业联赛联盟发布关于2026和平精英刺激杯开票异常提示的说明：2026和平精英刺激杯总决赛暨年度荣誉颁发盛典在12月18日14时正式开票后，我们注意到，部分用户在购票时出现关于“需满足游戏等级及活跃要求”的提示。经核查，上述提示系同一时间购票人数较多、游戏接口繁忙所致，票务平台在接口请求失败后返回了错误的提示文本。本次购票不设任何游戏等级、活跃度等限制，所有用户完成游戏账号绑定后，均可按票务平台流程正常购票。",
-  "summary": "PEL和平精英刺激杯开票出现异常，因购票人数多导致接口繁忙，已致歉。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1247293.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7e90d1b106d4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16486866226830847872,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
