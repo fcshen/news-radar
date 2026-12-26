@@ -1,5 +1,30 @@
 [
  {
+  "id": "9f89427e26b5b730",
+  "ts": "2026-12-26T15:40:08+08:00",
+  "title": "How a ground robot helps Ukraine evacuate civilians from frontline village",
+  "title_zh": "乌克兰使用地面机器人疏散平民",
+  "body": "When Nina Posunko, 88, first laid eyes on the vehicle that would carry her out of the kill zone, it looked to her like some strange creature. Two days earlier, she had learned how she would leave her frontline village: on a ground robot. Ukraine has come to rely on such robots in the kill zone, where drones hunt anything that moves. The robots mostly haul food and ammunition to frontline positions, sparing soldiers dangerous trips into the zone, which has expanded to up to 30km (19 miles) on...",
+  "summary": "乌克兰在战区使用地面机器人疏散平民，机器人主要运送物资。",
+  "url": "https://www.scmp.com/news/world/russia-central-asia/article/3379391/how-ground-robot-helps-ukraine-evacuate-civilians-frontline-village",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5f5bb4fa6f13",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 4865880882226505066,
+  "reason": "tier=80 ent=1['ukraine'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5ba48e69d2bb1e37",
   "ts": "2026-12-26T15:38:50+08:00",
   "title": "我国日均词元调用量超1200万亿",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能反映市场活跃度提升。",
   "cluster_id": "5a631c611d07",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13124620785039741789,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -75,6 +101,31 @@
   "engine": "primary"
  },
  {
+  "id": "35a91fa742637170",
+  "ts": "2026-12-26T15:30:35+08:00",
+  "title": "At least 14 people killed in retirement home fire in southern Brazil",
+  "title_zh": "巴西南部养老院火灾致至少14死",
+  "body": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+  "summary": "巴西圣卡塔琳娜州一养老院发生火灾，至少14人死亡，8人受伤。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "95bd8338addf",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1297941490076225376,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "3c0528f17763f065",
   "ts": "2026-12-26T15:25:35+08:00",
   "title": "国内金饰克价维持稳定",
@@ -97,6 +148,31 @@
   "pushed": false,
   "sh": 2547907036038881439,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b11b295e5760b939",
+  "ts": "2026-12-26T15:22:36+08:00",
+  "title": "Hezbollah supporters clash with security forces in Beirut after Christmas",
+  "title_zh": "黎巴嫩贝鲁特政府总部附近真主党支持者与安全部队冲突",
+  "body": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
+  "summary": "黎巴嫩贝鲁特政府总部附近，真主党支持者与安全部队发生冲突。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "78aeb2adcf4a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2523466666165103570,
+  "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "ccbdbcdc75fbd944",
@@ -503523,81 +503599,6 @@
   "pushed": false,
   "sh": 4905499173097893678,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c1c9c7f978024ecb",
-  "ts": "2026-12-18T15:43:23+08:00",
-  "title": "协鑫能科参投DeepSeek融资以算电协同布局AI大模型生态",
-  "title_zh": "协鑫能科参投DeepSeek融资以算电协同布局AI大模型生态",
-  "body": "近日，DeepSeek第二轮融资落地。据公开信息及上市公司公告，协鑫能科全资子公司鑫未来（苏州）产业投资有限公司，作为有限合伙人通过天津砺思星深股权投资合伙企业（有限合伙）参与本轮投资，此前公告显示其认缴出资1亿元并已完成实缴；该基金为砺思资本旗下主体，最终募资规模75.2亿元，资金已实缴到位，投向DeepSeek相关主体。本次投资是协鑫能科继2026年8月参投幺正量子A轮融资之后，在前沿科技赛道的又一布局。（经济观察报）",
-  "summary": "协鑫能科子公司参投DeepSeek第二轮融资，资金投向AI大模型生态。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1222639.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "AI概念股可能受关注",
-  "cluster_id": "ed2b60b351c5",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10952272445625921723,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fd52d6a9e2679cc8",
-  "ts": "2026-12-18T15:43:06+08:00",
-  "title": "Japan overhauls its defense strategy: 5 things to know",
-  "title_zh": "日本重塑国防战略：5个要点",
-  "body": "",
-  "summary": "日本发布新的国防战略，强调网络和太空安全。",
-  "url": "https://asia.nikkei.com/spotlight/explainer/japan-overhauls-its-defense-strategy-5-things-to-know",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2a24a183ebaf",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 7249937116531923733,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "847ab1aef2076d14",
-  "ts": "2026-12-18T15:42:26+08:00",
-  "title": "昱能科技：拟以0.8亿-1.5亿元回购股份用于股权激励",
-  "title_zh": "昱能科技：拟以0.8亿-1.5亿元回购股份用于股权激励",
-  "body": "昱能科技公告称，公司拟通过集中竞价交易方式回购股份，回购资金总额不低于8000万元、不超过1.50亿元，回购价格不超过40.45元/股，按上限测算回购数量为197.79万股至370.85万股，占总股本比例1.28%至2.40%。回购股份将用于员工持股计划或股权激励，回购期限为董事会审议通过之日起12个月内。公司控股股东、实控人及一致行动人、董监高、持股5%以上股东未来6个月内暂无减持计划。",
-  "summary": "昱能科技拟回购8000万-1.5亿元股份，用于股权激励，回购期限12个月。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk5965836.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "公司回购可能提升股价预期，短期利好相关股票。",
-  "cluster_id": "f675e7095028",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11843948302639064005,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
