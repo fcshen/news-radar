@@ -1,5 +1,29 @@
 [
  {
+  "id": "88e096549a4d3af0",
+  "ts": "2026-12-26T21:33:30+08:00",
+  "title": "航行警告！渤海军事活动",
+  "title_zh": "",
+  "body": "金十数据12月26日讯，据中国海事局网站消息，秦皇岛海事局发布航行警告，12月27日0时30日0时，渤海部分海域开展军事活动，禁止驶入。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1d2f5a597470",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 209686377498913931,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "915e500c861791e8",
   "ts": "2026-12-26T21:29:16+08:00",
   "title": "雷诺因发动机起火风险对Alpine车型发布紧急召回",
@@ -223,6 +247,32 @@
   "sh": 9384802858301424810,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "d4f30cc29608424f",
+  "ts": "2026-12-26T21:13:59+08:00",
+  "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl",
+  "title_zh": "以色列对加沙地带袭击 致至少4人死亡",
+  "body": "The number of people killed in Israeli attacks across Gaza since last year s ceasefire has exceeded 1,830.",
+  "summary": "自去年停火以来，以色列在加沙地带的袭击已造成至少1830人死亡。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 77.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "b002fcd0ca7d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 7528670473701835425,
+  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "37ae905406b8d77c",
@@ -503566,56 +503616,6 @@
   "pushed": false,
   "sh": 10312908542612436478,
   "reason": "tier=55 ent=1['上交所'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4521c73272e66d06",
-  "ts": "2026-12-18T16:39:06+08:00",
-  "title": "国泰航空11月旅客周转量同比增长3%",
-  "title_zh": "",
-  "body": "国泰航空11月旅客周转量同比增长3%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnk6012223.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f3163ac91a13",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 975869635908642548,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=2 burst=1"
- },
- {
-  "id": "18d6f1f5ac45d77f",
-  "ts": "2026-12-18T16:38:27+08:00",
-  "title": "洁雅股份(301108)：洁雅股份：关于2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的公告",
-  "title_zh": "洁雅股份(301108)：洁雅股份：关于2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的公告",
-  "body": "洁雅股份(301108)：洁雅股份：关于2025年限制性股票激励计划首次授予部分第一个归属期符合归属条件的公告",
-  "summary": "洁雅股份2025年限制性股票激励计划首次授予部分符合归属条件。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/2df4a2ee-1f07-45c9-b29e-3a9c879ba912.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司股价及员工持股信心。",
-  "cluster_id": "caba132190e9",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 127971622931019104,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
