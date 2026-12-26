@@ -1,5 +1,30 @@
 [
  {
+  "id": "855561253759133c",
+  "ts": "2026-12-26T17:55:11+08:00",
+  "title": "意大利支付集团Nexi被攻击 4.2万笔交易受影响",
+  "title_zh": "意大利支付集团Nexi被攻击 4.2万笔交易受影响",
+  "body": "金十数据12月26日讯，意大利支付集团Nexi SpA表示，本周早些时候披露的一起网络安全事件仅波及了少数交易和客户。该集团此举旨在消除客户对此次数据泄露事件的担忧。Nexi在周五发布于其官网的一份声明中称，此次事件导致约4.2万笔交易相关的银行卡数据受损。这一数字仅占该集团每年处理的420亿笔交易总量的0.0001%。根据12月21日发布的另一份声明，这家总部位于米兰的支付公司于12月10日发现其某个系统遭到未经授权的访问，并随即采取措施控制了事态。后续调查显示，部分支付交易数据已被窃取，其中包括银行卡详细信息；在极少数情况下，还涉及银行卡安全码。Nexi表示，仅凭这些泄露的数据，无法完成需要“强客户身份验证”的支付操作，例如生物识别验证或通过智能手机应用程序进行确认。该公司已通知所有受影响的客户及支付网络，加强了欺诈监测，并向包括意大利数据保护监管机构在内的有关部门进行了通报。",
+  "summary": "意大利支付集团Nexi遭网络攻击，4.2万笔交易数据受损。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "可能影响相关金融科技公司股价及网络安全板块表现。",
+  "cluster_id": "662af8725563",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2539492568703838196,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "32cf41a5ada389ea",
   "ts": "2026-12-26T17:53:58+08:00",
   "title": "古巴紧张局势加剧，航班追踪数据显示多达19架美空军加油机飞往佛罗里达州",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "茅台代售制调整可能影响相关产品销售和渠道商业绩预期。",
   "cluster_id": "2dff5a981e33",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1892813968779682934,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -503583,32 +503609,6 @@
   "pushed": false,
   "sh": 7484787179886821516,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "62642a52a5b85629",
-  "ts": "2026-12-18T16:06:20+08:00",
-  "title": "上交所：发布上证REITs全收益指数和上证REITs价格指数",
-  "title_zh": "上交所：发布上证REITs全收益指数和上证REITs价格指数",
-  "body": "上海证券交易所和中证指数有限公司将于2026年12月21日正式发布上证REITs全收益指数和上证REITs价格指数，为市场提供更多投资标的。上证REITs全收益指数从上海证券交易所上市的不动产投资信托基金（REITs）中选取满足一定流动性条件和上市时间要求的REITs作为指数样本，并将样本分红计入指数收益，以反映沪市上市REITs在计入分红收益后的整体表现。上证REITs价格指数从上海证券交易所上市的不动产投资信托基金（REITs）中选取满足一定流动性条件和上市时间要求的REITs作为指数样本，以反映沪市上市REITs的整体表现。",
-  "summary": "上交所将发布上证REITs全收益指数和上证REITs价格指数。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1243518.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能增加REITs投资关注度。",
-  "cluster_id": "dc491302de36",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9799991693536588918,
-  "reason": "tier=55 ent=1['上交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
