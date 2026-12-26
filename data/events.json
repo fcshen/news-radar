@@ -1,5 +1,79 @@
 [
  {
+  "id": "b34c35d1dc99b8ff",
+  "ts": "2026-12-26T18:57:46+08:00",
+  "title": "Tesla car hit by Rolls-Royce outside Tsim Sha Tsui shopping centre, police say",
+  "title_zh": "特斯拉汽车在香港尖沙咀被劳斯莱斯碰撞，4人受伤",
+  "body": "A Tesla private car was hit by a Rolls-Royce on Saturday afternoon outside a harbourfront shopping centre in Tsim Sha Tsui, leaving four people injured, according to police. The force said on Saturday that the crash took place outside K11 MUSEA at 2.49pm, when the Tesla was driving westbound on Salisbury Road, followed by the Rolls-Royce. “As they drove by [the shopping centre], [the Tesla] stopped due to traffic lights. The [Rolls-Royce] was suspected of hitting it,” the spokesman said. The...",
+  "summary": "特斯拉汽车在香港尖沙咀购物中心外被劳斯莱斯碰撞，造成4人受伤。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3379405/tesla-car-hit-rolls-royce-outside-tsim-sha-tsui-shopping-centre-police-say",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 74.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "66dc1820d3ad",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 16301699149243386930,
+  "reason": "tier=80 ent=1['tesla'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
+  "id": "5b07f9d32ef8f17e",
+  "ts": "2026-12-26T18:57:44+08:00",
+  "title": "Argos所有者Swift Partners接近达成5亿英镑融资协议",
+  "title_zh": "",
+  "body": "Argos所有者Swift Partners接近达成5亿英镑融资协议。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnerq0373383.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "38c8a5c59f6e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14482448300271992996,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "ce140a58eef46065",
+  "ts": "2026-12-26T18:54:55+08:00",
+  "title": "市场消息：乌克兰基辅再次响起空袭警报",
+  "title_zh": "",
+  "body": "市场消息：乌克兰基辅再次响起空袭警报。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4c724328e90e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15737880609963952448,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "e53c3b9c07ce6a87",
   "ts": "2026-12-26T18:50:28+08:00",
   "title": "Cousin of slain chef Jacky Liang to break news to victim’s mother in China",
@@ -68,11 +142,12 @@
   "cluster_id": "223e7e0b7ba8",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1621243309588158477,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=2 burst=3",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -1274,17 +1349,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "南美农业出口受影响，可能影响相关期货价格。",
   "cluster_id": "f1dab2b43fc4",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14757177860413220867,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
  },
  {
@@ -2175,11 +2251,12 @@
   "sources": [
    "华尔街见闻",
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17628345456906866776,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=4 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "ba0b49e29fc3f6c4",
@@ -503521,81 +503598,5 @@
   "sh": 2369132565017939308,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "8b92b0991ded1f43",
-  "ts": "2026-12-18T16:13:10+08:00",
-  "title": "豪威集团：申请延期回复上交所购买资产监管问询函",
-  "title_zh": "豪威集团：申请延期回复上交所购买资产监管问询函",
-  "body": "豪威集团公告称，公司于2026年12月4日收到上海证券交易所关于购买资产相关事项的监管问询函，原需在收函后10个交易日内回复并履行信息披露义务。鉴于本次交易各方拟对问询函回复内容及所涉交易方案进一步优化完善，且各方尚需履行相应决策程序，公司已向上交所申请延期回复，延期时间不超过5个交易日，将在延期期限届满前提交回复并履行信息披露义务。",
-  "summary": "豪威集团申请延期回复上交所关于购买资产的监管问询函。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0651591.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "豪威集团购买资产进展可能影响相关产业链公司股价。",
-  "cluster_id": "58b495407b20",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5711411343808329438,
-  "reason": "tier=55 ent=1['上交所'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "559aa461d7309cda",
-  "ts": "2026-12-18T16:12:48+08:00",
-  "title": "文远知行：首款前装量产右舵Robotaxi GXR正式下线",
-  "title_zh": "文远知行：首款前装量产右舵Robotaxi GXR正式下线",
-  "body": "12月18日，文远知行WeRide宣布，全球首款前装量产右舵RobotaxiGXR正式下线。右舵RobotaxiGXR将率先落地新加坡和中国香港。预计2027年右舵Robotaxi部署规模将达到200-300台，到2032年有望增至数万台。目前，文远知行已成为Uber在美国以外最大的Robotaxi服务提供商，并与多家出行平台签署具有约束力的合作协议，计划在未来两年内向海外市场投放超过3000台Robotaxi。",
-  "summary": "文远知行首款量产右舵Robotaxi GXR下线，将部署新加坡和中国香港。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1249669.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "自动驾驶概念股可能受关注。",
-  "cluster_id": "650152ac2eef",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 7788157794132532496,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "12fe1df4f8de4eae",
-  "ts": "2026-12-18T16:12:20+08:00",
-  "title": "市场消息：中信资本寻求出售麦当劳中国股份以偿还债务",
-  "title_zh": "",
-  "body": "市场消息：中信资本寻求出售麦当劳中国股份以偿还债务。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1249119.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "20ce8437e9d2",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 6588182941601250332,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
