@@ -1,5 +1,30 @@
 [
  {
+  "id": "67b42b4c68a03b2e",
+  "ts": "2026-12-26T17:15:18+08:00",
+  "title": "近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措",
+  "title_zh": "近日，围绕美国人工智能公司 Anthropic 旗下 Claude 的数据获取和模型使用政策，中国科技行业出现一波限制措施",
+  "body": "施。中国播客基础设施平台声湃（WavPub）、蚂蚁集团旗下 AI 团队 inclusionAI，以及国内 AI 企业原点星辉（StartLux）先后采取行动，分别从内容访问、开源模型授权等方面限制 Anthropic 获取或使用相关资源。 此次争议与 Anthropic 近期调整 Claude 模型使用政策有关。该公司宣布限制外部用户利用新一代 Opus 模型开展大语言模型预训练相关研究，涉及训练数据、模型架构和优化技术等方向。这一政策引发部分开源社区和 AI 开发者不满，相关抵制行动也逐渐扩展至国内科技行业。（IT之家）",
+  "summary": "中国科技行业限制 Anthropic Claude 数据获取和模型使用",
+  "url": "https://wallstreetcn.com/livenews/3221212",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "AI 领域政策变动可能影响相关企业业绩",
+  "cluster_id": "7cf902c68a09",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11885315723841518852,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "a3495cdfcfa32e53",
   "ts": "2026-12-26T17:11:15+08:00",
   "title": "多家中国企业反制Anthropic：声湃、蚂蚁inclusionAI、原点星辉接连出手",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "AI行业政策变动可能影响相关企业业绩。",
   "cluster_id": "8be84d8520f3",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10914939046701406722,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -503589,29 +503615,5 @@
   "sh": 14487385352095536505,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
- },
- {
-  "id": "5bdf4baab3c2aae1",
-  "ts": "2026-12-18T16:00:27+08:00",
-  "title": "花园生物(300401)：花园生物：关于花园转债预计触发转股价格向下修正条件的提示性公告",
-  "title_zh": "",
-  "body": "花园生物(300401)：花园生物：关于花园转债预计触发转股价格向下修正条件的提示性公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/119b61b5-41fd-4a23-b61b-301d1d7f0173.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 52,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "f69cebfc57bf",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 5808101631422554344,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
  }
 ]
