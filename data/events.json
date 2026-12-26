@@ -12,17 +12,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "地缘政治紧张可能影响能源和军工板块",
   "cluster_id": "886287e82cd6",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1623114326841485236,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "5072420b51ea47c4",
+  "ts": "2026-12-26T13:04:40+08:00",
+  "title": "数智化改造持续推进 AI如何赋能物业行业转型升级",
+  "title_zh": "数智化改造持续推进 AI如何赋能物业行业转型升级",
+  "body": "中新网北京12月26日电 随着国家深入实施“人工智能+”行动，推动人工智能与生活服务等领域深度融合，商业设施数智化改造持续推进。与此同时，传统物业巡检在点位覆盖、异常发现时效等方面仍面临挑战。如何借助人工智能技术提升巡检效率、强化风险预警、优化管理资源配置，正成为物业行业探索转型升级的重要方向。",
+  "summary": "国家推动AI与生活服务融合，物业行业探索数智化改造。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755185.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "AI技术应用可能影响相关科技股表现。",
+  "cluster_id": "36bf3c039b6d",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 17605127558465261798,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -48,6 +74,31 @@
   "pushed": false,
   "sh": 15859425788695570953,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "6fd7a25471f15f35",
+  "ts": "2026-12-26T13:01:44+08:00",
+  "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+  "title_zh": "阿尔贾泽拉独家：巴勒斯坦妇女揭露以色列军队虐待",
+  "body": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+  "summary": "巴勒斯坦妇女Siham Tantash称在以色列军队突袭其家时遭受袭击。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b4abaf2ec5fd",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3992858422625645762,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -272,6 +323,31 @@
   "pushed": false,
   "sh": 4827964367892924624,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "ce22bbf5db506fe7",
+  "ts": "2026-12-26T12:53:51+08:00",
+  "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+  "title_zh": "艾森科特将恢复内塔尼亚胡的常规简报",
+  "body": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+  "summary": "以色列总理宣布恢复内塔尼亚胡的常规简报，内塔尼亚胡呼吁更多反政府抗议。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "e3a65e096d0b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3852486608777291877,
+  "reason": "tier=55 ent=1['netanyahu'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503506,80 +503582,5 @@
   "pushed": false,
   "sh": 13572119789621000213,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "f41c2a09b5d2eda9",
-  "ts": "2026-12-18T15:25:27+08:00",
-  "title": "日本国家安全战略将无人机、弹药储备及持续进行长期战争的能力列为优先事项",
-  "title_zh": "",
-  "body": "日本国家安全战略将无人机、弹药储备及持续进行长期战争的能力列为优先事项。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptes0735654.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "3e7d1016bd3d",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2284788944966954145,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=15 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "2a845ad897708771",
-  "ts": "2026-12-18T15:25:20+08:00",
-  "title": "企查查APP显示，近日，株洲润时新能源有限公司成立，经营范围包含：新兴能源技术研发",
-  "title_zh": "企查查APP显示，株洲润时新能源有限公司成立，经营范围包含：新兴能源技术研发",
-  "body": "太阳能发电技术服务；热力生产和供应；在线能源计量技术研发等。企查查股权穿透显示，该公司由宁德时代间接全资持股。（证券时报）",
-  "summary": "株洲润时新能源有限公司成立，宁德时代间接全资持股，经营范围涉及新兴能源技术。",
-  "url": "https://wallstreetcn.com/livenews/3217373",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "宁德时代新能源业务拓展，可能影响相关产业链投资。",
-  "cluster_id": "d3cba16f7928",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12709543335524695094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8fc914f43dbec07f",
-  "ts": "2026-12-18T15:25:13+08:00",
-  "title": "消息人士称，印度炼油商计划寻求新条款，以免除其在不可抗力情况下的石油采购义务",
-  "title_zh": "",
-  "body": "消息人士称，印度炼油商计划寻求新条款，以免除其在不可抗力情况下的石油采购义务。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptes0735390.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "eea6dbeca179",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6623588250444119185,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  }
 ]
