@@ -124,6 +124,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "36ba1a7027507a0c",
+  "ts": "2026-12-27T05:25:48+08:00",
+  "title": "Poland and Finland report new Russian military airspace violations",
+  "title_zh": "波兰和芬兰报告俄罗斯军事领空违规",
+  "body": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+  "summary": "波兰和芬兰报告俄罗斯军事领空违规，引发对俄乌战争可能蔓延至北约国家的担忧。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "40a5da14aefa",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6998423905001398102,
+  "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "398a544ded6b66e5",
   "ts": "2026-12-27T05:23:08+08:00",
   "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
@@ -585,16 +610,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b0774c1e616b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1205432033216315687,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503553,31 +503579,6 @@
   "pushed": false,
   "sh": 1802188424854653274,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f964e62ef3808e5f",
-  "ts": "2026-12-18T17:21:47+08:00",
-  "title": "菲前副总统莎拉：无计划参加2028年总统选举",
-  "title_zh": "菲前副总统莎拉：无计划参加2028年总统选举",
-  "body": "菲律宾前副总统莎拉·杜特尔特18日说，她对菲律宾参议院弹劾法庭的裁定并不意外，目前没有计划参加2028年菲律宾总统选举。 莎拉当天在菲南部棉兰老岛达沃市一场活动上表示，她已接受裁定结果，正在国际刑事法院受审的父亲、菲前总统罗德里戈·杜特尔特知晓这一结果。 莎拉是罗德里戈·杜特尔特的长女，她被指控在任期内拥有来源不明的财富等。莎拉此前多次予以否认。菲参议院7月宣布启动对莎拉的弹劾审判。在17日的投票中，莎拉被弹劾。弹劾法庭表示，根据菲律宾宪法，莎拉被免职，且不得继续担任公职。（新华社）",
-  "summary": "菲律宾前副总统莎拉·杜特尔特表示无计划参加2028年总统选举，已接受参议院弹劾审判结果。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0710930.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 16.8,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5694cd2a6c0f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12005245529541856280,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
