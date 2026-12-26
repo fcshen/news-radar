@@ -1,5 +1,30 @@
 [
  {
+  "id": "07cdbe91acb0b40e",
+  "ts": "2026-12-26T11:20:09+08:00",
+  "title": "From Xi-Trump-Putin trilateral to AI in maths: top 10 SCMP expert interviews in 2026",
+  "title_zh": "《南华早报》2026年十大专家访谈：从三国峰会到AI数学应用",
+  "body": "Catch up on SCMP’s Open Questions and Open Dialogue interviews, featuring leading thinkers, economists and strategists on the biggest geopolitical and economic shifts of 2026. If you would like to see more of our reporting, please consider subscribing. 1. Historian Wang Gungwu on why Xi thinks ‘only the party can save China’ 2. John Mearsheimer, Jeffrey Sachs and Zheng Yongnian on the Xi-Trump-Putin meeting 3. ‘Most exciting and most dangerous of times’: Shing-Tung Yau on AI in maths 4....",
+  "summary": "《南华早报》发布2026年十大专家访谈，涵盖地缘经济变化。",
+  "url": "https://www.scmp.com/news/china/article/3378469/xi-trump-putin-trilateral-ai-maths-top-10-scmp-expert-interviews-2026",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "21d994d66fb1",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9921642087197218404,
+  "reason": "tier=80 ent=2['putin', 'trump'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "3413df21437e932d",
   "ts": "2026-12-26T11:15:32+08:00",
   "title": "工信部：推进产业提质升级 促进服务型制造创新发展",
@@ -87,18 +112,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "电商业务协同可能影响相关公司业绩预期。",
   "cluster_id": "6ad8a1a779ec",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6507966381490595826,
-  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "5dc98e920e2c901f",
+  "ts": "2026-12-26T11:13:01+08:00",
+  "title": "时政特稿｜2026：历史坐标上的开局之年",
+  "title_zh": "",
+  "body": "“逝者如斯夫，不舍昼夜。”",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755136.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f59cf5028c5b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 14440322443695410212,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "cb6dd909cee11a86",
+  "ts": "2026-12-26T11:12:57+08:00",
+  "title": "辛识平：城映山河，读懂自信昂扬的中国",
+  "title_zh": "",
+  "body": "新华社北京12月24日电#8195;题：城映山河，读懂自信昂扬的中国",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755139.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "61c3091aeadc",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 13982786363041272713,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "c21d3f0824631e23",
@@ -302,6 +376,31 @@
   "pushed": false,
   "sh": 6370232124611679337,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "83a71382f0d4a277",
+  "ts": "2026-12-26T11:03:47+08:00",
+  "title": "习声回响丨开局答卷 阔步向新 硬核智造擦亮大国名片",
+  "title_zh": "习声回响丨开局答卷 阔步向新 硬核智造擦亮大国名片",
+  "body": "具身智能在多领域大显身手，重型燃气轮机首次成套出口，“天宫”迎来首位外籍航天员，全球最快高铁CR450动车组完成设计定型，国产大飞机加快商用进程……“十五五”开局之年，从人工智能、量子科技等前沿领域到深海、深空、深地等战略领域，再到大飞机、动车组等民生领域关键核心技术，各行各业牢记习近平总书记嘱托，持续做大做强先进制造业，打造科技自立自强的工程重器，让“中国智造”成为我国出海新名片，为推进中国式现代化和人民幸福生活提供有力支撑。",
+  "summary": "人工智能、量子科技等领域取得进展，先进制造业做大做强。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755137.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "科技创新领域企业可能受益，相关板块表现或受提振。",
+  "cluster_id": "dd6de2384a9b",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 3506071816077937873,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503472,105 +503571,6 @@
   "pushed": false,
   "sh": 8031784409162090079,
   "reason": "tier=55 ent=1['中际旭创'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "47e43647d2224d28",
-  "ts": "2026-12-18T15:01:48+08:00",
-  "title": "深圳艾为电气技术股份有限公司创业板IPO审核状态更新为“已问询”",
-  "title_zh": "",
-  "body": "深圳艾为电气技术股份有限公司创业板IPO审核状态更新为“已问询”。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptes0708758.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4ab5eadcc538",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14717475252398497729,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "f0c7bf83dd787179",
-  "ts": "2026-12-18T15:01:47+08:00",
-  "title": "法国央行预计第四季度增长0.2%",
-  "title_zh": "",
-  "body": "法国央行预计第四季度增长0.2%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2a26f70ab4bc",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17621226270455084257,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "4009373e81f822a6",
-  "ts": "2026-12-18T15:01:23+08:00",
-  "title": "智元2026合作伙伴大会在澳门举行 澳门科学馆具身智能体验区正式开放",
-  "title_zh": "智元2026合作伙伴大会在澳门举行 澳门科学馆具身智能体验区正式开放",
-  "body": "12月18日，2026智元合作伙伴大会·澳门在澳门科学馆会议中心举行。大会由智元创新（上海）科技股份有限公司主办，澳门科学馆、锐维达机器人有限公司（Rovital）联合主办，澳门经济及科技发展局支持，汇聚澳门特区政府代表、行业专家、渠道伙伴及场景方代表等300余人。据了解，大会期间，由智元提供技术支持、Rovital与澳门科学馆联合建设的澳门科学馆智能科技厅（具身智能体验区）正式开放。",
-  "summary": "智元2026合作伙伴大会在澳门科学馆举行，智能科技厅正式开放。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "智能科技发展可能影响相关板块投资。",
-  "cluster_id": "9665d84d2be6",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4982488446067990177,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7190b93d197b122d",
-  "ts": "2026-12-18T15:01:14+08:00",
-  "title": "德国11月PPI同比增长8.5% 预期增长8%",
-  "title_zh": "德国11月PPI同比增长8.5% 预期增长8% 东方财富7×24",
-  "body": "【德国11月PPI同比增长8.5% 预期增长8%】德国11月PPI同比增长8.5%，预期增长8%，前值增长8.1%；11月PPI环比增长0.4%，预期下降0.2%，前值增长1.4%。",
-  "summary": "德国11月PPI同比增长8.5%，预期8%，前值8.1%；环比增长0.4%，预期降0.2%，前值增1.4%。",
-  "url": "https://finance.eastmoney.com/a/202612183958976715.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "德国PPI增长超预期，或影响全球通胀预期。",
-  "cluster_id": "d2414f82e61d",
-  "sources": [
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 14344805644623184577,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary"
  }
 ]
