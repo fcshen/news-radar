@@ -77,6 +77,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
+  "id": "7fd8da19f56819c7",
+  "ts": "2026-12-26T17:01:21+08:00",
+  "title": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+  "title_zh": "全球媒体聚焦 | 美国涉芯片出口管制法案威胁全球供应链稳定",
+  "body": "12月25日，商务部新闻发言人就美拟签署《2026年出口管制现代化法案》答记者问时重申，美国国会推动的相关立法严重干涉他国主权，严重破坏国际经贸秩序，严重冲击全球产供链稳定，严重阻碍科技普惠发展与良性竞争，对此坚决反对。美相关立法如若实施，必将引发国际产供链的巨大震荡和混乱，美方对此应承担全部责任。",
+  "summary": "美国拟签署《2026年出口管制现代化法案》，商务部发言人表示反对。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755283.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 65.2,
+  "level": "L1",
+  "impact": "全球供应链可能受影响，相关行业或面临不确定性。",
+  "cluster_id": "d64c560d3a25",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 432878431788461625,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "e45779940723be41",
   "ts": "2026-12-26T17:00:39+08:00",
   "title": "据俄罗斯国防部称，在停火机制实施期间，特别军事行动区域内共记录到乌克兰武装部队违反停火协议的行为达5924次",
@@ -272,16 +297,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "可能对相关工程机械股有正面影响。",
   "cluster_id": "cf30787ede68",
   "sources": [
-   "中新网财经"
+   "中新网财经",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9528674438089661706,
-  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503584,31 +503610,6 @@
   "pushed": false,
   "sh": 9375993854374351426,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6dcaa785a79114fd",
-  "ts": "2026-12-18T16:00:08+08:00",
-  "title": "Chinese scientists create edible noodle-like battery to power implants",
-  "title_zh": "复旦大学科学家研发可食用面条状电池为植入物供电",
-  "body": "Just like the human body, the millions of electronic medical devices implanted in people each year need a reliable source of fuel to keep running. The life-saving devices are sealed inside the body and run on an internal battery. When the battery runs out, surgery is usually needed to replace it. Eliminating the pre-integrated battery could reduce overall system volume by up to 90 per cent. Scientists at Fudan University in Shanghai may have found a new way forward, having developed a tiny,...",
-  "summary": "复旦大学研发可食用面条状电池，用于植入式医疗设备。",
-  "url": "https://www.scmp.com/news/china/science/article/3378582/chinese-scientists-create-edible-noodle-battery-power-implants",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "17681750e198",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 38317169043752997,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
