@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "65f19285b12d766f",
+  "ts": "2026-12-26T10:38:16+08:00",
+  "title": "US warship spotted off Cuban coast as fears of strike grow",
+  "title_zh": "美国军舰在古巴海岸附近被发现，袭击担忧加剧",
+  "body": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
+  "summary": "美国军舰出现在古巴海岸附近，美古关系紧张。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "5ab13cb9b6f1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 6008017179382442004,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "5b8f75d3ee247616",
   "ts": "2026-12-26T10:37:03+08:00",
   "title": "A股年内分红超2.5万亿元",
@@ -503530,31 +503555,6 @@
   "pushed": false,
   "sh": 3323991959070578823,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f03aebed41d00d6f",
-  "ts": "2026-12-18T14:54:21+08:00",
-  "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
-  "title_zh": "亚洲股市上涨，但AI担忧持续，日元走强",
-  "body": "",
-  "summary": "亚洲股市上涨，日元走强，日本央行加息。",
-  "url": "https://www.investing.com/news/economy-news/asian-stocks-riseafter-us-tech-rally-yen-frail-beforeboj-5094036",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "日元走强可能影响出口型ETF表现。",
-  "cluster_id": "4546ec2d6283",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2401298210982331472,
-  "reason": "tier=55 ent=1['boj'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
