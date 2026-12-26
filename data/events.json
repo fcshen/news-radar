@@ -1,5 +1,30 @@
 [
  {
+  "id": "541b17693f690cb9",
+  "ts": "2026-12-26T23:08:29+08:00",
+  "title": "根据智利大学全国地震中心报告，当地时间26日11时57分，智利北部阿塔卡马大区近海海域发生5.5级地震，震源深度10公里",
+  "title_zh": "智利北部近海发生5.5级地震",
+  "body": "根据智利大学全国地震中心报告，当地时间26日11时57分，智利北部阿塔卡马大区近海海域发生5.5级地震，震源深度10公里。",
+  "summary": "智利北部阿塔卡马大区近海发生5.5级地震，震源深度10公里。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "5146fdcec211",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8502653018579927365,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "4088eb4620250cbb",
   "ts": "2026-12-26T23:05:00+08:00",
   "title": "沙特领导的联军：任何违反联合国检查机制的船只都将被处置，行动符合国际人道法与海洋法",
@@ -70,6 +95,32 @@
   "pushed": false,
   "sh": 838717274267722120,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a495dd5042ec1ab8",
+  "ts": "2026-12-26T22:58:17+08:00",
+  "title": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
+  "title_zh": "黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元",
+  "body": "【黑客借助AI攻击多家银企直联支付账户 有企业被盗划数百万元】近日，多位支付行业人士向财新反映，50 多家第三方支付机构的银企直连业务端口的结算账户遭到黑客借助 AI 工具发起的入侵，个别企业账户资金被盗划数百万元，最近一波攻击发生在 12 月 24 日夜间。这是自 2026 年 9 月末以来，黑客借助 AI 密集攻击全球金融系统潮的首个中国大陆案例。据支付行业人士透露，银企业务的网银接口多数使用了金蝶、用友等 ERP 系统。攻击者通过系统漏洞进入企业侧 ERP、OA 系统后，修改系统代码，并向银行下发划款指令。支付链条中还涉及部分第三方支付机构。",
+  "summary": "50多家第三方支付机构银企直连账户遭AI攻击，企业账户资金被盗划数百万元。",
+  "url": "https://stock.eastmoney.com/a/202612263965140078.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "可能影响支付行业及金融系统安全，需关注相关企业风险。",
+  "cluster_id": "6e4365eed1e4",
+  "sources": [
+   "东方财富7×24",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2410532039322239122,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -1401,16 +1452,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "",
   "cluster_id": "e1d5ba1ae2cd",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6304288508104527745,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=8 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "48f718ab8c560a96",
@@ -503549,55 +503601,5 @@
   "pushed": false,
   "sh": 17706667364417155852,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "f660820e3189a1d2",
-  "ts": "2026-12-18T16:52:27+08:00",
-  "title": "扬电科技(301012)：扬电科技：关于变更部分募集资金用途后开立募集资金专户并签订四方监管协议的公告",
-  "title_zh": "扬电科技(301012)：扬电科技：关于变更部分募集资金用途后开立募集资金专户并签订四方监管协议的公告",
-  "body": "扬电科技(301012)：扬电科技：关于变更部分募集资金用途后开立募集资金专户并签订四方监管协议的公告",
-  "summary": "扬电科技变更部分募集资金用途，开立专户并签订监管协议。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/081bff13-1c4d-419e-af48-a2267abe9e09.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司资金使用效率及投资者信心。",
-  "cluster_id": "21e7cffb0c31",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 1753521989421333900,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e0c16a2d816de9af",
-  "ts": "2026-12-18T16:52:27+08:00",
-  "title": "汇成真空(301392)：汇成真空：兴业证券股份有限公司关于广东汇成真空科技股份有限公司2026年度定期现场检查报告",
-  "title_zh": "汇成真空(301392)：兴业证券股份有限公司关于广东汇成真空科技股份有限公司2026年度定期现场检查报告",
-  "body": "汇成真空(301392)：汇成真空：兴业证券股份有限公司关于广东汇成真空科技股份有限公司2026年度定期现场检查报告",
-  "summary": "兴业证券发布汇成真空2026年度定期现场检查报告。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/020aa0cc-ee78-4dd2-8904-be8702c9a4ff.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "可能影响公司业绩预期。",
-  "cluster_id": "11706ee0fb7d",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 313775079072226243,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
