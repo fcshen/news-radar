@@ -1,5 +1,30 @@
 [
  {
+  "id": "f7157db1d8b6b7a4",
+  "ts": "2026-12-26T11:56:02+08:00",
+  "title": "印度央行就金价下跌征求黄金放贷机构纾困意见",
+  "title_zh": "印度央行就金价下跌征求黄金放贷机构纾困意见",
+  "body": "知情人士称，印度央行正面向主营黄金贷款的大型非银行放贷机构征集意见，研讨可出台哪些监管举措，缓解金价下跌带来的冲击。相关机构提出多项建议：临时放宽不良资产认定标准、允许部分还款的借款人延长贷款期限，以及下调黄金贷款公司的资本充足率要求。放贷机构还重申此前诉求，希望将一级资本要求从12%降至10%，与其他贷款公司标准保持一致。印度央行尚未承诺采纳任何一项提议措施。",
+  "summary": "印度央行征求黄金放贷机构意见，研讨应对金价下跌监管措施。",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmpup6636859.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "黄金贷款机构政策调整可能影响黄金市场。",
+  "cluster_id": "c6ca3f62c628",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3616903097950930952,
+  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "83072eed7891edb4",
   "ts": "2026-12-26T11:53:31+08:00",
   "title": "向新向智 外企在华投建创新型基础设施",
@@ -12,17 +37,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "外资投资增加可能提振相关产业链A股表现",
   "cluster_id": "12bf00cbf78f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3639041136443636200,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "2120630bfa7e6c5f",
+  "ts": "2026-12-26T11:53:23+08:00",
+  "title": "蚂蚁发布 Ling-3.3-flash模型并同步适配平头哥芯片",
+  "title_zh": "蚂蚁发布Ling-3.3-flash模型并同步适配平头哥芯片",
+  "body": "【蚂蚁发布 Ling-3.3-flash模型并同步适配平头哥芯片】蚂蚁百灵今日发布并开源新一代 Flash 模型 Ling-3.3-flash。该模型延续上一代 560B 总参数、25B 激活参数的规模，支持 1M Token 上下文。定价方面，Ling-3.3-flash 每百万 Token 输入2.2元、输出8.8元，缓存命中0.22元。《科创板日报》记者获悉，Ling-3.3-flash 已完成对平头哥真武系列AI芯片的适配。目前，真武AI芯片已在蚂蚁阿福、灵光等核心C端产品中实现规模化部署，在高并发的真实生产环境中支撑用户请求。",
+  "summary": "蚂蚁发布新一代Flash模型Ling-3.3-flash，支持1M Token上下文，已适配平头哥芯片。",
+  "url": "https://finance.eastmoney.com/a/202612263964917143.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "人工智能领域技术进步可能影响相关上市公司业绩。",
+  "cluster_id": "86d96ebece50",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11853662264971932815,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c06995a41de3b5dc",
+  "ts": "2026-12-26T11:53:22+08:00",
+  "title": "中国向新说丨开局之年具身智能加速落地 以创新赋能千行百业",
+  "title_zh": "",
+  "body": "从聚光灯下会跳舞",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755161.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8b1a25905367",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 9340604455165642873,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "b3a5788e1c9799b8",
@@ -46,6 +121,31 @@
   ],
   "pushed": false,
   "sh": 5345716906296432066,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a4f26effae89cee5",
+  "ts": "2026-12-26T11:49:50+08:00",
+  "title": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+  "title_zh": "解码成果转化“陕西路径”：从“锁在抽屉”到“走向市场”",
+  "body": "科技成果转化是衔接创新链与产业链、把科研存量转化为发展增量的关键一环。2022年，陕西以体制机制改革为突破口，在全省高校院所部署开展职务科技成果单列管理、技术转移人才评价和职称评定、横向科研项目结余经费出资科技成果转化“三项改革”试点，为科研人员减负松绑，为成果转化铺路架桥。",
+  "summary": "陕西试点职务科技成果单列管理、技术转移人才评价等改革，促进成果转化。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755165.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "科研机构改革可能影响相关板块投资。",
+  "cluster_id": "66a9c789129d",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 15432772391782649393,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -229,6 +329,31 @@
   "engine": "primary"
  },
  {
+  "id": "bbe6290da64d014a",
+  "ts": "2026-12-26T11:42:02+08:00",
+  "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+  "title_zh": "马来西亚国王内阁任命排除Zahid，安瓦尔表示：Bernama",
+  "body": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama cited Prime Minister Anwar Ibrahim as saying.",
+  "summary": "马来西亚国王指示辞职的UMNO内阁成员留任，但该指示不适用于党首Ahmad Zahid Hamidi。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4ce1bd662bf4",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5064597416700381706,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f8ab363851fd065c",
   "ts": "2026-12-26T11:39:42+08:00",
   "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
@@ -365,18 +490,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "f674fc5a6e29",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7504404256050235317,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "fed56b9295a6e667",
@@ -503448,133 +503574,5 @@
   "sh": 5293492508915154080,
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
   "tries": 1
- },
- {
-  "id": "9e0ef112a07f80ca",
-  "ts": "2026-12-18T15:08:08+08:00",
-  "title": "花旗策略师：度过可能充满挑战的2027年第一季度后 5至10年期美债将显现做多价值",
-  "title_zh": "",
-  "body": "花旗策略师指出，在度过可能充满挑战的2027年第一季度后，5至10年期美债将显现做多价值。",
-  "summary": "",
-  "url": "https://bond.eastmoney.com/a/202612183958980734.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "26cfd9cced27",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11676092830168655900,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "a02ec99131336bae",
-  "ts": "2026-12-18T15:07:48+08:00",
-  "title": "中国台湾今日股市交易呈现外资净买超207.7亿元新台币",
-  "title_zh": "",
-  "body": "中国台湾今日股市交易呈现外资净买超207.7亿元新台币。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptes0716522.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d5c20cf45e5a",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7612719880268419174,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "84f52f0b14b04e5d",
-  "ts": "2026-12-18T15:07:34+08:00",
-  "title": "电影《暮光之城》全系列内地定档",
-  "title_zh": "电影《暮光之城》全系列内地定档",
-  "body": "12月18日，电影《暮光之城》全系列电影正式定档，将于2027年1月13日起依次登陆内地院线。五部影片上映的具体排期为：《暮光之城（20周年重逢版）》1月13日；《暮光之城：新月》1月14日；《暮光之城：月食》1月15日；《暮光之城：破晓（上）》1月21日；《暮光之城：破晓（下）》1月22日。",
-  "summary": "《暮光之城》全系列电影将于2027年1月13日至22日在内地院线依次上映。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepten6067117.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d345d09d15f5",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4926609066648228883,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "a6ec43d730c61411",
-  "ts": "2026-12-18T15:07:22+08:00",
-  "title": "今年1至11月全国铁路发送旅客45亿人次",
-  "title_zh": "今年1至11月全国铁路发送旅客45亿人次",
-  "body": "今年以来，中国国家铁路集团有限公司坚持以人民为中心的发展思想，持续深化运输供给侧结构性改革，精心组织旅客运输，深入挖掘运力资源，优化客运产品供给，提升出行服务品质，1至11月全国铁路累计发送旅客45亿人次，同比增长5.1%，创历史同期新高，有力保障了旅客平安便捷温馨出行，为“流动的中国”注入了新活力。（中国铁路）",
-  "summary": "1至11月全国铁路发送旅客45亿人次，同比增长5.1%，创历史新高。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "旅客运输增长或影响相关交通运输类上市公司业绩。",
-  "cluster_id": "b42c7b4eaf59",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "中新网时政",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14128574613507188702,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f581403f41d1b553",
-  "ts": "2026-12-18T15:07:05+08:00",
-  "title": "Nepalis demand Israel ‘answer for the attack’ after UN peacekeepers killed in Syria",
-  "title_zh": "尼泊尔要求以色列对叙利亚袭击事件负责",
-  "body": "Dozens of Nepalis protested outside the ⁠embassy of Israel ⁠in Kathmandu on Friday, two ⁠days after an Israeli artillery strike killed four nationals of the Himalayan nation who were working as UN peacekeepers in southern Syria. They formed part of the UN Disengagement Observer Forces (UNDOF), deployed to guard the buffer zone ‌in the Israeli-occupied Golan Heights. Eleven others were also injured in the incident, the deadliest in decades for the UNDOF. UNDOF was established to oversee the...",
-  "summary": "尼泊尔民众在以色列大使馆外抗议，四名尼泊尔联合国维和人员在叙利亚遭以色列炮击身亡。",
-  "url": "https://www.scmp.com/news/asia/south-asia/article/3378591/nepalis-demand-israel-answer-attack-after-un-peacekeepers-killed-syria",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 62.0,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "5bdca6a7e053",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 12052807129017290230,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
