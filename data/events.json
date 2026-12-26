@@ -1,5 +1,31 @@
 [
  {
+  "id": "eb5890fd147cdf47",
+  "ts": "2026-12-26T20:41:09+08:00",
+  "title": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都",
+  "title_zh": "也门胡塞武装：为回应沙特敌方针对发电站的袭击，我们的武装部队开展了三次重大军事行动： 第一次行动的目标是位于沙特敌方首都",
+  "body": "利雅得的8号发电站。此次打击精准命中目标，造成了严重破坏。 第二次行动的目标是位于沙特敌方首都利雅得的5号发电站。打击精准命中，并引发了火灾。 第三次行动的目标是位于哈米斯穆沙伊特（Khamis Mushait）的一套雷达系统。打击精准命中，导致该系统瘫痪。",
+  "summary": "也门胡塞武装对沙特发电站和雷达系统发动三次袭击，造成破坏。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "中东地区地缘政治紧张，可能影响能源市场。",
+  "cluster_id": "5a528c004aed",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14539120450868966645,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "4f2779450b318f66",
   "ts": "2026-12-26T20:39:43+08:00",
   "title": "国家创业投资引导基金京津冀基金在津签约 6只子基金落地总规模49亿元",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能吸引资金流向相关行业ETF，影响相关板块期货价格。",
   "cluster_id": "8b697ba31a15",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11831471074678255137,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503585,31 +503612,6 @@
   "pushed": false,
   "sh": 14137804430504867902,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4b082e95b3b92f99",
-  "ts": "2026-12-18T16:29:11+08:00",
-  "title": "中国汽车流通协会：11月全国二手车市场交易量154.58万辆",
-  "title_zh": "中国汽车流通协会：11月全国二手车市场交易量154.58万辆",
-  "body": "据中国汽车流通协会，2026年11月，全国二手车市场交易量154.58万辆，环比增长2.55%，同比下降11.47%，交易金额为952.92亿元。2026年1-11月，二手车累计交易量1741.70万辆，同比下降4.50%，与同期相比减少81.99万辆，累计交易金额为11254.90亿元。",
-  "summary": "2026年11月，全国二手车交易量154.58万辆，环比增2.55%，同比降11.47%，交易额952.92亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0666480.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "二手车市场交易量波动可能影响相关汽车产业链公司业绩。",
-  "cluster_id": "5cce256f36e3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1672324893250193210,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
