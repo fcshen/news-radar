@@ -1,5 +1,30 @@
 [
  {
+  "id": "e53c3b9c07ce6a87",
+  "ts": "2026-12-26T18:50:28+08:00",
+  "title": "Cousin of slain chef Jacky Liang to break news to victim’s mother in China",
+  "title_zh": "纽约地铁站遇害中国厨师Jacky Liang的亲戚将向其母通报死讯",
+  "body": "The cousin of Jacky Liang Jiecai, the Chinese immigrant chef fatally attacked at a New York subway station last month, plans to travel to southern China to break the news of his death to the victim’s 75-year-old mother. Jimmy Wu Jiming announced his plans in a statement provided to the South China Morning Post by the family’s legal team on Saturday. “My family and I will soon travel to our ancestral village in Enping, Guangdong, China, to honour Jacky’s life and memory,” Wu said. “There, in...",
+  "summary": "中国厨师Jacky Liang在纽约地铁站遇害，其亲戚计划前往中国向其母通报死讯。",
+  "url": "https://www.scmp.com/news/china/article/3379404/cousin-slain-chef-jacky-liang-break-news-victims-mother-china",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "8e61c81ca5c7",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 1438045946266650700,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "770b53bfd3034cc9",
   "ts": "2026-12-26T18:43:25+08:00",
   "title": "伊朗革命卫队海军：整个霍尔木兹海峡均处于伊朗伊斯兰革命卫队海军的情报监视与智能管控之下",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "380e837a50d9",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10737077096868733401,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "e053a9f71d3237fc",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 60.6,
+  "score": 62,
   "level": "L1",
   "impact": "中东地区地缘政治紧张可能影响能源市场。",
   "cluster_id": "223e7e0b7ba8",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 1621243309588158477,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -124,6 +151,31 @@
   "pushed": false,
   "sh": 287486981213752364,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
+ },
+ {
+  "id": "4b9fad12c3888179",
+  "ts": "2026-12-26T18:31:39+08:00",
+  "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+  "title_zh": "“鱼几乎消失”：在咸海边缘，一场生存之战",
+  "body": "Kazakh fishing communities hope the reconstruction of Kokaral Dam will help restore their livelihoods.",
+  "summary": "哈萨克斯坦渔村希望 Kokaral 大坝重建能恢复生计。",
+  "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1b3d8046c15e",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10215330575092925963,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "b62f18a54dd6e698",
@@ -254,6 +306,31 @@
   "engine": "primary"
  },
  {
+  "id": "2260a41b98e62516",
+  "ts": "2026-12-26T18:25:09+08:00",
+  "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+  "title_zh": "孟加拉国数千人抗议，前总理哈西娜计划周一返回",
+  "body": "Police say 15,000 of Hasina s supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+  "summary": "孟前总理哈西娜支持者举行抗议，部分阻断交通，投掷燃烧弹。",
+  "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "441beab7768a",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 17661371145395301621,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "07833d1b3c9635a1",
   "ts": "2026-12-26T18:24:57+08:00",
   "title": "中国天楹首批电制甲醇发车",
@@ -279,6 +356,31 @@
   "pushed": false,
   "sh": 2681839344257143023,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "1fcc0ec45365e657",
+  "ts": "2026-12-26T18:24:52+08:00",
+  "title": "China says US must ‘stop threatening Cuba’",
+  "title_zh": "中国谴责美国对古巴的威胁",
+  "body": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+  "summary": "中国外交部谴责美国对古巴的威胁。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.9,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "be1136fd7b68",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10064660321840810515,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=3",
   "engine": "primary"
  },
  {
@@ -503495,109 +503597,5 @@
   "pushed": false,
   "sh": 6588182941601250332,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "280e7be22e7f92ca",
-  "ts": "2026-12-18T16:12:19+08:00",
-  "title": "ECB rates are still ’very moderate’ after hikes, Moulin says",
-  "title_zh": "欧洲央行利率仍‘非常适度’——Moulin 表示",
-  "body": "",
-  "summary": "欧洲央行Moulin表示，加息后利率仍处于‘非常适度’水平。",
-  "url": "https://www.investing.com/news/economy-news/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-5094376",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 30.0,
-  "level": "L0",
-  "impact": "或对欧元区经济预期产生影响，需关注相关资产表现。",
-  "cluster_id": "5e96248454b0",
-  "sources": [
-   "Investing.com",
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 16453958474437872130,
-  "reason": "tier=55 ent=1['ecb'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "ceab684992abe25b",
-  "ts": "2026-12-18T16:12:10+08:00",
-  "title": "宇通客车：拟6.82亿元收购宇通商用车100%股权",
-  "title_zh": "宇通客车：拟6.82亿元收购宇通商用车100%股权",
-  "body": "宇通客车公告称，公司拟以自有资金6.82亿元购买控股股东宇通集团持有的宇通商用车100%股权，本次交易构成关联交易，不构成重大资产重组，无需提交股东会审议。本次交易以2026年9月30日为评估基准日，采用市场法评估，评估增值率9.23%。交易完成后宇通商用车将成为公司全资子公司，纳入合并报表范围，可拓展公司产品矩阵，完善新能源商用车关键零部件布局，减少关联交易。",
-  "summary": "宇通客车拟以6.82亿元收购宇通商用车100%股权，交易构成关联交易。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0650517.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "宇通客车股价可能受收购消息影响。",
-  "cluster_id": "58f6a0a68b83",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13247338931252453576,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=12 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "24d03b85aa2a56c9",
-  "ts": "2026-12-18T16:11:58+08:00",
-  "title": "宇通客车：聘任晁莉红为公司副总经理",
-  "title_zh": "宇通客车：聘任晁莉红为公司副总经理",
-  "body": "宇通客车公告称，根据总经理提名，公司于2026年12月18日召开相关会议，审议通过聘任晁莉红为公司副总经理的议案，任期与本届董事会一致。晁莉红为研究生学历，历任公司品牌管理部部长、国内营销副总监、宇通商用车有限公司董事长等职，现任郑州宇通集团有限公司副董事长，未持有公司股份，系公司持股5%以上股东郑州宇通集团有限公司的董事，不存在相关任职禁止情形。",
-  "summary": "宇通客车聘任晁莉红为副总经理，任期与董事会一致。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 9.1,
-  "level": "L0",
-  "impact": "公司管理层变动，可能影响投资者对公司未来发展的预期。",
-  "cluster_id": "c4ee2db3717b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8165525886340113578,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "cfbf17feba149e83",
-  "ts": "2026-12-18T16:11:30+08:00",
-  "title": "三友化工：间接控股股东三友集团44.2099%股权转让完成，曹国控成为第一大股东",
-  "title_zh": "三友化工：间接控股股东三友集团44.2099%股权转让完成，曹国控成为第一大股东",
-  "body": "三友化工公告，公司间接控股股东三友集团的股权结构发生变动。三友集团第一大股东德龙重工通过非公开协议方式将其持有的三友集团44.2099%股权全部转让给其间接控股股东曹国控。本次股权转让完成后，曹国控直接持有三友集团44.2099%股权，成为三友集团第一大股东，三友集团其他股东及持股比例保持不变。本次变动不会导致公司控股股东、实际控制人发生变化，控股股东仍为唐山三友碱业（集团）有限公司，实际控制人仍为唐山市国有资产监督管理委员会。",
-  "summary": "三友集团44.2099%股权由德龙重工转让给曹国控，曹国控成第一大股东。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0649923.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能影响三友化工股权结构和公司治理。",
-  "cluster_id": "e7ca34a61566",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10636410394411931922,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
