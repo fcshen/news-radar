@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6f8d81915f01",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4653848137472403304,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "496675185b0bb60e",
@@ -73,6 +74,30 @@
   "engine": "primary"
  },
  {
+  "id": "cc9343f21b011613",
+  "ts": "2026-12-26T12:19:32+08:00",
+  "title": "习言道｜习近平：共产党就是为老百姓服务的",
+  "title_zh": "",
+  "body": "中新网12月26日电 题：(中国共产党的KPI)习近平：共产党就是为老百姓服务的",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755173.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "b80deb3d9f31",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 1883819785714321808,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f18a8ec4a8dae17b",
   "ts": "2026-12-26T12:15:07+08:00",
   "title": "At least 17 dead in Ecuador landslides triggered by heavy rains",
@@ -120,6 +145,31 @@
   "pushed": false,
   "sh": 1021263804266427033,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a32546efe8238fd4",
+  "ts": "2026-12-26T12:09:58+08:00",
+  "title": "China to speed up AI data rules and build national data market",
+  "title_zh": "中国加快人工智能数据规则制定，构建国家数据市场",
+  "body": "",
+  "summary": "中国加速制定人工智能数据规则，旨在建立国家数据市场。",
+  "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "可能促进数据相关行业发展和政策支持",
+  "cluster_id": "af1d348b0f2d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 9832874360592144456,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503529,53 +503579,5 @@
   "pushed": false,
   "sh": 1901941872408937005,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ead7218a90228977",
-  "ts": "2026-12-18T15:13:01+08:00",
-  "title": "道达尔能源表示，将采购每条生产线25%的产能，为期20年，相当于每年150万吨",
-  "title_zh": "",
-  "body": "道达尔能源表示，将采购每条生产线25%的产能，为期20年，相当于每年150万吨。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1321178.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "92632c64f5c3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4057930535069277405,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=1"
- },
- {
-  "id": "1a5a06dcfa7bfa9e",
-  "ts": "2026-12-18T15:12:55+08:00",
-  "title": "国家能源局综合司：开展煤炭洗选提质增效试点工作",
-  "title_zh": "",
-  "body": "国家能源局综合司：开展煤炭洗选提质增效试点工作。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1321091.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cf0aa3115ae1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6800882438760609188,
-  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
