@@ -1,5 +1,55 @@
 [
  {
+  "id": "c114853209eb3297",
+  "ts": "2026-12-27T01:46:58+08:00",
+  "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+  "title_zh": "巴黎郊区男子被正式起诉抛掷双胞胎婴儿",
+  "body": "An investigating judge on Saturday formally charged a man accused of throwing baby twins out of a third-floor window in a Paris suburb, killing one and critically injuring the other, the Bobigny prosecutor’s office told Agence France-Presse. The 48-year-old suspect, named only as Aboubacar G, denies the allegations he committed the crime that happened on Wednesday in the northeastern suburb of Pantin, despite testimony from multiple witnesses. Another judge later on Saturday ordered the suspect...",
+  "summary": "巴黎郊区一男子被控抛掷双胞胎婴儿，一死一重伤。",
+  "url": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "77d87cab72e1",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9867570582042454336,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "b9584e840eb56a70",
+  "ts": "2026-12-27T01:46:30+08:00",
+  "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+  "title_zh": "也门胡塞导弹被拦截，沙特首都利雅得两人死亡",
+  "body": "Dec 26 (Reuters) - Two women were killed in Riyadh on Saturday and 24 people injured by falling shrapnel from an intercepted Houthi cruise missile, Saudi authorities said, in the first deaths in the capital linked to the fighting since October.The deaths come amid escalating fighting between ​Yemen's Iran-aligned Houthis and Saudi-backed Yemeni government forces.One woman was Egyptian and the other was Syrian, authorities said. The debris caused little damage to buildings, they added.",
+  "summary": "沙特利雅得发生胡塞导弹拦截事件，造成两人死亡，24人受伤。",
+  "url": "https://www.al-monitor.com/originals/2026/12/two-women-killed-riyadh-shrapnel-intercepted-houthi-missile",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "00002df691f6",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 1804719667818079205,
+  "reason": "tier=80 ent=1['houthi'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "08c67468ec87b9e5",
   "ts": "2026-12-27T01:44:21+08:00",
   "title": "美国财长贝森特：2018年，总统特朗普曾多次警告欧洲领导人不要依赖俄罗斯能源",
@@ -283,16 +333,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 66.0,
+  "score": 68.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "62e80ebf6a8d",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "中东观察AlMonitor"
   ],
   "pushed": false,
   "sh": 212064046014925042,
-  "reason": "tier=80 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['hezbollah'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503541,54 +503592,5 @@
   "pushed": false,
   "sh": 12852052505820551580,
   "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "57aa1afbc1d8ba82",
-  "ts": "2026-12-18T17:04:27+08:00",
-  "title": "金埔园林(301098)：金埔园林：关于对外担保的进展公告",
-  "title_zh": "",
-  "body": "金埔园林(301098)：金埔园林：关于对外担保的进展公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/aa513514-279b-4ae9-afe3-261c9d9f9854.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "82ad8893c43d",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 6778614692094054832,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "3588d00f30b65142",
-  "ts": "2026-12-18T17:04:23+08:00",
-  "title": "Micron guidance underwhelms; Bank of Japan lifts rates - what’s moving markets",
-  "title_zh": "美光科技展望不及预期；日本央行加息 - 市场动态",
-  "body": "",
-  "summary": "美光科技发布展望低于预期；日本央行提高利率。",
-  "url": "https://www.investing.com/news/economy-news/micron-guidance-underwhelms-bank-of-japan-lifts-rates--whats-moving-markets-5094483",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "可能影响市场对科技股和货币政策预期。",
-  "cluster_id": "ca52c9ebb3fd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5371299985650430000,
-  "reason": "tier=55 ent=2['micron', 'bank of japan'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
