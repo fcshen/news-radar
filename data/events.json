@@ -136,16 +136,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "管道建设或影响相关能源股、期货价格。",
   "cluster_id": "4fda3656f04d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4297499628792099188,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -192,7 +193,8 @@
   "cluster_id": "8be3293b723d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8322536120438141026,
@@ -597,6 +599,31 @@
   "pushed": false,
   "sh": 8939609755659941527,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "e86b82d214ad4863",
+  "ts": "2026-12-26T12:13:19+08:00",
+  "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+  "title_zh": "中国计划于2027年对太阳能和锂电池产能进行管控",
+  "body": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
+  "summary": "中国计划从2027年起对太阳能和锂电池行业产能进行调控，以应对无序和过度竞争。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "太阳能和锂电池相关A股、ETF或期货可能受政策影响，需关注产能调控细节。",
+  "cluster_id": "059bf8fa3073",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 8918596360212727312,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503552,31 +503579,6 @@
   "pushed": false,
   "sh": 14621843036813577800,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7c6eef23a35f340c",
-  "ts": "2026-12-18T15:20:20+08:00",
-  "title": "机构：今年香港住宅市场呈现“先升后整固”格局 明年楼价料将平稳整固",
-  "title_zh": "机构：今年香港住宅市场呈现“先升后整固”格局 明年楼价料将平稳整固",
-  "body": "【机构：今年香港住宅市场呈现“先升后整固”格局 明年楼价料将平稳整固】普缙集团发表《香港楼市回顾坐2026望2027》香港地产市场分析报告，指2026年香港住宅市场呈现“先升后整固”格局，全年成交量料约6.7万宗，创近十年次高；其中豪宅物业表现尤为突出，逾5,000万港元一手成交总额破历史纪录。展望2027年，尽管外围高息环境持续，但在专才及高净值客群持续流入的支持下，预计明年住宅楼价将平稳整固，租金维持向好。",
-  "summary": "普缙集团报告显示，2026年香港住宅市场成交量料约6.7万宗，豪宅物业成交总额破历史纪录，预计2027年楼价平稳整固。",
-  "url": "https://hk.eastmoney.com/a/202612183958990233.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 17.2,
-  "level": "L0",
-  "impact": "香港房地产市场动态可能影响相关地产股及投资产品表现。",
-  "cluster_id": "a2c8a4abf29e",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4210600553954526874,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
