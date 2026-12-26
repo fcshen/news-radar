@@ -38,16 +38,67 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 58.9,
+  "score": 60.6,
   "level": "L1",
   "impact": "",
   "cluster_id": "cacb1a145e0a",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17628345456906866776,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=Y spread=2 burst=1"
+ },
+ {
+  "id": "ba0b49e29fc3f6c4",
+  "ts": "2026-12-26T16:45:30+08:00",
+  "title": "把政策语言译成企业语言 ——甬商总会“2027大展望”助企看清大势、赢得主动",
+  "title_zh": "把政策语言译成企业语言 ——甬商总会“2027大展望”助企看清大势、赢得主动",
+  "body": "12月25日，由甬商总会与宁波市工商联联合主办、宁波银行协办的“预见未来探见机会2027大展望——宏观经济与大类资产策略会”，在宁波国际会议中心隆重举行。甬商总会会长班子、监事长、理事及会员代表，以及特邀新企联会员等200余位商界精英齐聚一堂，共同洞悉2027年宏观大势，探寻发展先机。",
+  "summary": "甬商总会举办2027年宏观经济与大类资产策略会，探讨未来发展趋势。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755261.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 17.2,
+  "level": "L0",
+  "impact": "可能引发市场对宏观经济趋势的关注，影响相关投资决策。",
+  "cluster_id": "53d177e886f9",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 1171184869495292416,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "b3d290fe42813413",
+  "ts": "2026-12-26T16:44:50+08:00",
+  "title": "长株潭城际铁路开通运营十周年 累计发送旅客1.28亿人次",
+  "title_zh": "长株潭城际铁路开通运营十周年 累计发送旅客1.28亿人次",
+  "body": "中新社长沙12月26日电 (记者 鲁毅)12月26日，湖南首条跨市城市轨道交通线路长株潭城际铁路开通运营十周年。记者从中国铁路广州局集团有限公司获悉，十年间，这条城际通道累计发送旅客1.28亿人次，安全运营3652天。",
+  "summary": "长株潭城际铁路开通十周年，累计发送旅客1.28亿人次，安全运营3652天。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755248.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能影响区域交通股表现。",
+  "cluster_id": "118db64fba98",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 15315072853342594326,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "87ea503a2d57f20b",
@@ -2764,17 +2815,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "农产品价格波动可能影响相关产业链。",
   "cluster_id": "528b00db7cb1",
   "sources": [
    "中新网国际",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7393380241393708771,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503561,54 +503613,5 @@
   "sh": 16562534727669633019,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "d8d11eff7d45021c",
-  "ts": "2026-12-18T15:55:42+08:00",
-  "title": "Counterpoint：2027年超5000万部智能手机将搭载翻新存储芯片",
-  "title_zh": "Counterpoint：2027年超5000万部智能手机将搭载翻新存储芯片",
-  "body": "Counterpoint Research预测，搭载翻新存储芯片的智能手机出货量将从2026年的约2000万部增至2027年的超5000万部，占全球出货量比例从1.9%升至4.9%，即每20部约有1部采用；2027年全球智能手机出货量或同比降6%。翻新芯片采购成本或比同容量全新芯片低40%至60%，目前主要用于入门级和低端手机。研究总监Tarun Pathak称这只是短期权宜之计，供货能否持续是最大变量。（第一财经）",
-  "summary": "Counterpoint预测2027年翻新存储芯片智能手机出货量将超5000万部，全球占比将升至4.9%，翻新芯片成本低于全新芯片。",
-  "url": "https://news.10jqka.com.cn/20261218/c683036039.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "翻新存储芯片应用增加可能影响相关产业链公司业绩。",
-  "cluster_id": "4f9becd44690",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 10648964603968505111,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "acc7b5e4ca26fb6f",
-  "ts": "2026-12-18T15:55:37+08:00",
-  "title": "湖南卫视传媒公司登记成立",
-  "title_zh": "",
-  "body": "天眼查App显示，近日，湖南卫视传媒有限公司成立，法定代表人为蔡怀军，注册资本10亿人民币，经营范围包括广播电视节目制作经营、演出经纪、营业性演出、互联网新闻信息服务、互联网直播技术服务、网络文化经营等。股东信息显示，该公司由湖南广播影视集团有限公司全资持股。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "85e62b4e88e4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4754463023606991868,
-  "reason": "与市场无关"
  }
 ]
