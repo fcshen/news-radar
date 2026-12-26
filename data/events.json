@@ -1,5 +1,30 @@
 [
  {
+  "id": "6f604835315175cf",
+  "ts": "2026-12-27T03:48:18+08:00",
+  "title": "美国民主党人批特朗普借对古巴动武转移焦点",
+  "title_zh": "美国民主党人批特朗普借对古巴动武转移焦点",
+  "body": "金十数据12月27日讯，就权衡对古巴动武一事，美国密歇根州民主党当选参议员阿卜杜勒·埃尔-赛义德表示，特朗普正在进行“军阀式冒险主义”，借此转移公众对美国国内“生活成本危机”的注意力。而生活成本问题正是帮助民主党结束共和党对参众两院控制权的因素之一。埃尔-赛义德表示：“军事行动既没有必要，也缺乏正当理由，而且将是非法的。”",
+  "summary": "美国民主党参议员批特朗普对古巴动武，称其转移国内焦点。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "国际政治局势影响市场情绪。",
+  "cluster_id": "0f5b0160f24d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9276763787442677930,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "18a9afa37034c39c",
   "ts": "2026-12-27T03:33:21+08:00",
   "title": "芬兰总统斯图布：事实是俄罗斯处境不佳",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8d69231165a3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4306867860859242777,
-  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['哈马斯'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503548,31 +503574,6 @@
   "pushed": false,
   "sh": 7412823298400528206,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "7a6f31eafe79fde0",
-  "ts": "2026-12-18T17:12:12+08:00",
-  "title": "Israel arrests 11 as right-wing pro-Netanyahu protests turn violent",
-  "title_zh": "以色列逮捕11人 右翼支持内塔尼亚胡抗议活动暴力升级",
-  "body": "Journalists are attacked while covering the pro-Netanyahu, antigovernment demonstrations.",
-  "summary": "以色列逮捕11名抗议者，报道内塔尼亚胡支持示威活动时记者遭攻击。",
-  "url": "https://www.aljazeera.com/news/2026/12/18/israel-arrests-11-as-right-wing-protests-turn-violent?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "72e8c8fa19a0",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9157208338295483257,
-  "reason": "tier=55 ent=2['israel', 'netanyahu'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
