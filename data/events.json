@@ -50,6 +50,31 @@
   "engine": "primary"
  },
  {
+  "id": "f81cc00b1ac9f88b",
+  "ts": "2026-12-27T00:55:29+08:00",
+  "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+  "title_zh": "伊朗：霍尔木兹海峡油轮遭水雷碰撞起火",
+  "body": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+  "summary": "伊朗海军称一油轮在霍尔木兹海峡遭水雷碰撞起火。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "1c59db237d00",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 9497990469268688521,
+  "reason": "tier=55 ent=2['iran', 'hormuz'] pred=1 conv=0 combo=32 rel=19 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "af99c6ab61ad9a2c",
   "ts": "2026-12-27T00:55:20+08:00",
   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
@@ -702,16 +727,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "e7a3b3587a43",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16686997795560861105,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "775376282446d104",
@@ -503565,30 +503591,5 @@
   "pushed": false,
   "sh": 14160080009374876027,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "c4735a1af1125911",
-  "ts": "2026-12-18T17:02:12+08:00",
-  "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
-  "title_zh": "美银哈特内特：股市暴跌触发反向买入信号",
-  "body": "The steep equity market selloff in December has triggered a contrarian buy signal, according to Bank of America Corp. strategists.",
-  "summary": "美银策略师哈特内特指出，12月股市大幅下跌触发反向买入信号。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 26.3,
-  "level": "L0",
-  "impact": "可能引发投资者对市场底部预期的讨论，影响短期市场情绪。",
-  "cluster_id": "7d2d358a330a",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 5207266981112553346,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
  }
 ]
