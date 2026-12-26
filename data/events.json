@@ -1,5 +1,31 @@
 [
  {
+  "id": "3db3ba82690234bb",
+  "ts": "2026-12-26T20:53:10+08:00",
+  "title": "China reportedly buys Russian Il-78MK-90A flying tankers as PLA Air Force expands range",
+  "title_zh": "中国空军采购升级版俄制伊尔-78MK-90A空中加油机",
+  "body": "The Chinese air force has reportedly ordered upgraded Russian Il-78MK-90A aerial refuelling tankers as Beijing seeks to extend the range and endurance of its growing fleet of warplanes. This comes amid a broader push by the People’s Liberation Army to strengthen its logistical capabilities to sustain increasingly lengthy operations far from home shores, including the construction of larger naval replenishment ships. Defence intelligence outlet Janes, citing an unnamed Russian industry source,...",
+  "summary": "中国空军订购俄制升级版伊尔-78MK-90A空中加油机，以扩展战机航程。",
+  "url": "https://www.scmp.com/news/china/military/article/3379408/china-reportedly-buys-russian-il-78mk-90a-flying-tankers-pla-air-force-expands-range",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 82.0,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "a6c7d67c0488",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 4496079467942017556,
+  "reason": "tier=80 ent=1['russia'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "9935608be1415a89",
   "ts": "2026-12-26T20:52:43+08:00",
   "title": "厄瓜多尔国家石油公司在厄尔尼诺引发洪水后暂停主要炼油厂生产",
@@ -12,16 +38,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "11aa4803ed7c",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 310541138512339248,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "275ce88c4ac32c78",
+  "ts": "2026-12-26T20:47:35+08:00",
+  "title": "Iranian military says four tankers catch fire after hitting mines near Strait",
+  "title_zh": "伊朗军方：四艘油轮在海峡附近触雷起火",
+  "body": "",
+  "summary": "伊朗军方称，四艘油轮在霍尔木兹海峡附近触雷起火。",
+  "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.5,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "698f2e905af3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 317622667710679554,
+  "reason": "tier=55 ent=1['iran'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "0fb247a945cd927d",
@@ -503566,57 +503618,5 @@
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "0673ee479c6c38da",
-  "ts": "2026-12-18T16:31:29+08:00",
-  "title": "市场监管总局：保时捷（中国）汽车销售有限公司召回部分进口911、Panamera系列汽车",
-  "title_zh": "市场监管总局：保时捷（中国）汽车销售有限公司召回部分进口911、Panamera系列汽车",
-  "body": "日前，保时捷（中国）汽车销售有限公司根据《缺陷汽车产品召回管理条例》《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。召回编号S2026M0154V：自2027年1月15日起，召回2023年8月28日至2026年10月6日生产的911、Panamera系列汽车，共计1789辆。本次召回范围内的部分车辆，因方向盘内部线束在装配时未按规范布线，线束可能被夹在喇叭触点板与定位适配器之间并受到挤压，造成线束绝缘层破损，进而引发线束短路、过热。极端情况下，过热线束可能与驾驶员安全气囊点火回路导通，造成气囊意外展开，影响驾驶员对车辆的控制，增加发生事故及人员受伤的风险，存在安全隐患。",
-  "summary": "保时捷中国召回1789辆911、Panamera系列汽车，因方向盘线束问题。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxpf9459135.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "汽车行业或受影响",
-  "cluster_id": "1a448a039368",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 3840528263292114858,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8c72e69cc58ae4f9",
-  "ts": "2026-12-18T16:31:13+08:00",
-  "title": "在岸人民币兑美元收盘报6.70269，较上一交易日上涨97点",
-  "title_zh": "",
-  "body": "在岸人民币兑美元收盘报6.70269，较上一交易日上涨97点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1266337.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "e71b44a35415",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16584647020403330083,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1"
  }
 ]
