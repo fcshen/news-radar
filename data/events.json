@@ -322,6 +322,31 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
+  "id": "50bca7e24005478a",
+  "ts": "2026-12-27T05:55:15+08:00",
+  "title": "洪都拉斯一家庭聚会发生枪击事件 致6人死亡",
+  "title_zh": "洪都拉斯一家庭聚会发生枪击事件 致6人死亡",
+  "body": "【洪都拉斯一家庭聚会发生枪击事件 致6人死亡】当地时间12月26日，据洪都拉斯警方消息，该国东部奥兰乔省帕图卡市一场家庭聚会期间发生枪击事件，已造成6人死亡、多人受伤。",
+  "summary": "洪都拉斯家庭聚会发生枪击，6死多伤。",
+  "url": "https://finance.eastmoney.com/a/202612273965150691.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "f065ac499bb7",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 8628133680757753633,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6781677c60eaf378",
   "ts": "2026-12-27T05:51:47+08:00",
   "title": "当地时间周日，以色列总理埃森科特将召集一次由国家安全委员会牵头的“特别会议”，讨论暴力和煽动仇恨问题",
@@ -733,17 +758,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "6ac32d1c9f4d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14520615651826294851,
-  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b467c8e633eace60",
@@ -503553,30 +503579,5 @@
   "pushed": false,
   "sh": 5828380925206622778,
   "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "ac24e73bf3d44a72",
-  "ts": "2026-12-18T17:27:45+08:00",
-  "title": "从“人防”到“技防”：山西阳泉高新区工贸安全治理变革",
-  "title_zh": "从“人防”到“技防”：山西阳泉高新区工贸安全治理变革",
-  "body": "中新网阳泉12月18日电 (任丽娜)一块调度大屏，13路分布在厂区各个风险点位的探测器24小时在线值守；一双经过工业场景专项训练的“AI眼”，紧盯车间里每一顶安全帽、每一副防护手套，也捕捉着作业区里不该出现的手机和隐蔽烟头。在阳泉高新技术产业开发区，一场扎根基层的安全生产治理变革，正从试点车间的屏幕上，一步步延伸为整个工贸行业的治理常态。",
-  "summary": "山西阳泉高新区工贸行业实施安全生产治理变革，采用AI技术监控风险。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751124.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "可能影响相关行业安全生产设备供应商股价。",
-  "cluster_id": "ec617ea1235b",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 929521861414713106,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
