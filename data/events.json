@@ -1,5 +1,30 @@
 [
  {
+  "id": "48d79365d1f3be28",
+  "ts": "2026-12-27T03:58:16+08:00",
+  "title": "一名以色列国防官员表示，以色列国防军周六在一次空袭中试图刺杀真主党最高军事指挥官比拉勒·阿布·伊萨，空袭结果仍不清楚",
+  "title_zh": "以色列国防军空袭真主党指挥官，结果未知",
+  "body": "一名以色列国防官员表示，以色列国防军周六在一次空袭中试图刺杀真主党最高军事指挥官比拉勒·阿布·伊萨，空袭结果仍不清楚。",
+  "summary": "以色列国防军空袭真主党最高军事指挥官，结果尚不明确。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfnzve0105600.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "中东地区紧张局势可能影响相关地区资产表现。",
+  "cluster_id": "0403a7352b1b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11207761320488143419,
+  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2eb1dc1c941d4b93",
   "ts": "2026-12-27T03:56:06+08:00",
   "title": "20 women killed in second Nigeria stampede during Christmas food distribution: officials",
@@ -1207,17 +1232,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.3,
+  "score": 41.0,
   "level": "L0",
   "impact": "",
   "cluster_id": "21df9e0b3d5b",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 557839079968486233,
-  "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "4d951c7bb63c25ef",
@@ -503552,30 +503578,5 @@
   "pushed": false,
   "sh": 1658556242834784526,
   "reason": "tier=55 ent=2['美团', '理想汽车'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=12 op=N spread=6 burst=3"
- },
- {
-  "id": "dc40c5ede15025cb",
-  "ts": "2026-12-18T17:13:42+08:00",
-  "title": "美光业绩公布后，美国芯片股在盘前交易中下跌",
-  "title_zh": "",
-  "body": "英特尔下跌3%，Cerebras下跌3.2%，AMD下跌2.5%，英伟达下跌2%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1c3e6a2ad4cd",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 500541025010099495,
-  "reason": "tier=55 ent=1['美光'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=3"
  }
 ]
