@@ -1,5 +1,82 @@
 [
  {
+  "id": "57865b46791ff345",
+  "ts": "2026-12-26T17:01:24+08:00",
+  "title": "中国地震台网自动测定：12月26日16时58分在四川泸州市泸县附近（北纬29.08度，东经105.45度）发生4.6级左",
+  "title_zh": "",
+  "body": "右地震，最终结果以正式速报为准。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnerq0304175.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "fb444246f122",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7987934269100076649,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "e45779940723be41",
+  "ts": "2026-12-26T17:00:39+08:00",
+  "title": "据俄罗斯国防部称，在停火机制实施期间，特别军事行动区域内共记录到乌克兰武装部队违反停火协议的行为达5924次",
+  "title_zh": "俄罗斯国防部：乌克兰违反停火协议5924次",
+  "body": "据俄罗斯国防部称，在停火机制实施期间，特别军事行动区域内共记录到乌克兰武装部队违反停火协议的行为达5924次。",
+  "summary": "俄罗斯国防部称，乌克兰武装部队在停火期间违反协议5924次。",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfnerq0303815.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "",
+  "cluster_id": "b89ba564917f",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17365481059488549696,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=2 burst=3",
+  "engine": "primary"
+ },
+ {
+  "id": "c697ea8ebbbec6d8",
+  "ts": "2026-12-26T16:56:37+08:00",
+  "title": "以色列防长要求调查内塔尼亚胡",
+  "title_zh": "以色列防长要求调查内塔尼亚胡",
+  "body": "金十数据12月26日讯，据以色列媒体12月25日报道，以色列国防部长利伯曼当天呼吁调查前总理内塔尼亚胡在下台前一天下令以色列国防军打击伊朗一事。利伯曼称，内塔尼亚胡在新旧政府权力交接前夕，未经法律规定的批准程序，指示以军准备采取军事行动，企图造成以色列“不得不发动战争”的既成事实，此举“超越了他的权限”并违反以色列基本法相关规定。",
+  "summary": "以色列国防部长利伯曼要求调查前总理内塔尼亚胡下令打击伊朗一事。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 89.2,
+  "level": "L2",
+  "impact": "",
+  "cluster_id": "ec8d95c22789",
+  "sources": [
+   "金十数据",
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 7843840413330332208,
+  "reason": "tier=55 ent=2['以色列', '内塔尼亚胡'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=2 burst=1",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "8b2c6ba18d393631",
   "ts": "2026-12-26T16:56:01+08:00",
   "title": "总投资约5亿元 两个重点项目在厦门成功拿地",
@@ -12,17 +89,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "可能影响相关产业链公司股价。",
   "cluster_id": "f2ec94248029",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7561186083531977575,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -69,7 +147,8 @@
   "impact": "可能影响市民出行及部分户外活动，对股市影响有限。",
   "cluster_id": "4898043c5f74",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10185727686673705871,
@@ -503531,86 +503610,6 @@
   "pushed": false,
   "sh": 2600283802591336788,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8bdb00e7a4f61a3a",
-  "ts": "2026-12-18T15:58:13+08:00",
-  "title": "财政部发布全国政府性基金预算收支情况",
-  "title_zh": "财政部发布全国政府性基金预算收支情况",
-  "body": "1-11月，全国政府性基金预算收入34752亿元，同比下降13.7%。分中央和地方看，中央政府性基金预算收入4932亿元，同比增长25.3%；地方政府性基金预算本级收入29820亿元，同比下降17.9%，其中，国有土地使用权出让收入22557亿元，同比下降22.5%。 1-11月，全国政府性基金预算支出80004亿元，同比下降13.2%。分中央和地方看，中央政府性基金预算本级支出5676亿元，同比下降37.5%；地方政府性基金预算支出74328亿元，同比下降10.5%，其中，国有土地使用权出让收入相关支出31275亿元，同比下降18.7%。",
-  "summary": "1-11月，全国政府性基金预算收入34752亿元，同比下降13.7%，地方政府性基金预算本级收入29820亿元，同比下降17.9%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxnq0637820.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "政府基金预算收入下降，可能影响地方财政支出，进而影响相关行业投资。",
-  "cluster_id": "6a4e9dcbeacf",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9665393186520377274,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "52ca99b3a2664b22",
-  "ts": "2026-12-18T15:58:01+08:00",
-  "title": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
-  "title_zh": "伊朗外长：伊方诉求得到满足前不会重开霍尔木兹海峡",
-  "body": "金十数据12月18日讯，据伊朗伊斯兰共和国广播电视台17日报道，伊朗外交部长阿拉格齐当天表示，在伊方诉求得到满足之前，霍尔木兹海峡不会重新开放。阿拉格齐在采访中说，伊朗方面的诉求包括解除近期实施的所有制裁和封锁，恢复战前状态。美方必须履行此前在伊斯兰堡接受并签署的协议，并取消此后实施的制裁。阿拉格齐说：“只有在确信协议能够确保战争不再发生、伊朗人民利益得到保障以及伊方目标得以实现的情况下，我们才会进行谈判并达成协议。敌方在军事上未能实现的目标，在政治和谈判中同样无法实现。”阿拉格齐还表示，如果美方拒绝接受伊方条件，继续实施海上封锁，当前局面将会持续。伊方将继续行使自卫权，直至敌方放弃军事、经济和政治施压手段，接受一份能够保障伊朗人民利益的协议。",
-  "summary": "伊朗外长表示，在诉求得到满足前不会重开霍尔木兹海峡，要求解除制裁和恢复战前状态。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 76.2,
-  "level": "L2",
-  "impact": "中东地缘政治紧张，或影响能源市场及相关股票表现。",
-  "cluster_id": "368af84a6976",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "华尔街见闻",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": true,
-  "sh": 10377069931163469976,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=8 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "83f1986aba2c3deb",
-  "ts": "2026-12-18T15:57:35+08:00",
-  "title": "Qatar continuing mediation efforts between US and Iran, prime minister says",
-  "title_zh": "卡塔尔继续在美伊之间斡旋",
-  "body": "Doha has played key mediation role between Washington and Tehran in efforts to keep dialogue open and avoid escalation.",
-  "summary": "卡塔尔在美伊对话中扮演关键调解角色。",
-  "url": "https://www.aljazeera.com/news/2026/12/18/qatar-continuing-mediation-efforts-between-us-and-iran-prime-minister-says?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "a56427fc1208",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 4200596723652983899,
-  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
