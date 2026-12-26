@@ -1,5 +1,55 @@
 [
  {
+  "id": "0376c332d07ce138",
+  "ts": "2026-12-26T14:03:12+08:00",
+  "title": "伊朗外长重申，与美国之间不存在“严肃的谈判轨道”",
+  "title_zh": "",
+  "body": "伊朗外长重申，与美国之间不存在“严肃的谈判轨道”。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5993327.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "42b9544b48ea",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9761700122007349268,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "2a208fd3217ac198",
+  "ts": "2026-12-26T14:00:48+08:00",
+  "title": "韩国启动核潜艇建造程序",
+  "title_zh": "韩国启动核潜艇建造程序",
+  "body": "韩国总统李在明26日在社交媒体上宣布，韩国已启动核动力潜艇建造程序，将通过落实相关预算，着手展开详细的设计工作。李在明称，韩国可以凭借自主技术建造核动力潜艇。根据此前韩美两国元首达成的协议，美方已同意韩国将核材料用于潜艇建造。目前，韩美双方正就从美国引进潜艇燃料用浓缩铀的相关程序进行协商。（新华社）",
+  "summary": "韩国宣布启动核动力潜艇建造，将进行详细设计，美方同意提供核材料。",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmuai5991705.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "韩国国防开支增加可能影响相关军工企业股价。",
+  "cluster_id": "be44d5720b82",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1388258908123998409,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "383c66e0c0e71366",
   "ts": "2026-12-26T14:00:36+08:00",
   "title": "工业和信息化部：将建立保持制造业合理比重投入机制",
@@ -12,16 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "制造业相关板块可能受益",
   "cluster_id": "36d251d29eb6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2126687766918297113,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -47,6 +99,31 @@
   "pushed": false,
   "sh": 3451364561846224926,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "a75d493989b084a4",
+  "ts": "2026-12-26T14:00:01+08:00",
+  "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+  "title_zh": "Syz Group预测2027年市场情景：央行遭AI攻击、UBS迁至迈阿密",
+  "body": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+  "summary": "Syz Group预测2027年市场情景，包括央行遭受AI攻击、UBS迁至迈阿密等10种情景。",
+  "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 49.0,
+  "level": "L0",
+  "impact": "可能影响金融科技和网络安全领域投资。",
+  "cluster_id": "f40e5f2194bb",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 13653323042512003673,
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -1864,18 +1941,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "ea58a2033dc2",
   "sources": [
    "东方财富7×24",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11568165178914052963,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -503512,82 +503590,6 @@
   "pushed": false,
   "sh": 217570647999512708,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fd4c64a55802d200",
-  "ts": "2026-12-18T15:31:05+08:00",
-  "title": "卢旺达拟自2027年年中接收欧洲五国遣返移民",
-  "title_zh": "卢旺达拟自2027年年中接收欧洲五国遣返移民",
-  "body": "当地时间12月17日，卢旺达内政部长樊尚·比鲁塔表示，卢旺达计划于2027年1月与德国、丹麦、奥地利、希腊和荷兰签署移民合作谅解备忘录，并于2027年年中接收首批被遣返移民。他强调，这一合作旨在打击人口贩运网络，减少进入欧洲的非法移民数量。（央视新闻）",
-  "summary": "卢旺达计划与德国、丹麦、奥地利、希腊和荷兰签署移民合作备忘录，2027年年中接收首批被遣返移民。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkepxni1208769.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c4dd3e8354a3",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9223499658193151236,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "8d303107bb108044",
-  "ts": "2026-12-18T15:30:57+08:00",
-  "title": "香港银行同业结算公司：网站已恢复正常 支付系统服务不受影响",
-  "title_zh": "香港银行同业结算公司：网站已恢复正常 支付系统服务不受影响",
-  "body": "【香港银行同业结算公司：网站已恢复正常 支付系统服务不受影响】香港银行同业结算有限公司表示，基于网络安全考虑，曾短暂停止其公众网站服务作为预防性措施，目前网站已恢复正常运作，其他服务包括银行同业支付系统的服务不受影响。",
-  "summary": "香港银行同业结算公司网站短暂关闭后恢复正常，支付系统服务未受影响。",
-  "url": "https://bank.eastmoney.com/a/202612183958994877.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1b611394e9f8",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10198129822983559992,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "b77a05d5f718827f",
-  "ts": "2026-12-18T15:30:55+08:00",
-  "title": "Relay Therapeutics officer sells $249,575 in common stock",
-  "title_zh": "Relay Therapeutics 高管出售24.95万美元普通股",
-  "body": "",
-  "summary": "Relay Therapeutics 高管出售价值24.95万美元的普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/relay-therapeutics-officer-sells-249575-in-common-stock-93CH-5094395",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "584a97a3d9f2",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10663038168701916754,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
