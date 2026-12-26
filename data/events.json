@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "5f607ff0dbc53e47",
+  "ts": "2026-12-26T08:10:03+08:00",
+  "title": "巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元",
+  "title_zh": "巴菲特13亿购可口可乐股 分红近8.5亿",
+  "body": "【巴菲特花13亿美元买的可口可乐股票 今年分红近8.5亿美元】12月15日，伯克希尔·哈撒韦收到可口可乐派发的2.12亿美元现金股息。仅这一季，伯克希尔拿到的钱就接近1994年全年的三倍。这是可口可乐今年最后一次派息。据报道，伯克希尔今年从可口可乐获得的现金股息合计8.48亿美元，平均每天约232万美元。",
+  "summary": "巴菲特持有可口可乐股票，今年获得近8.5亿美元分红。",
+  "url": "https://finance.eastmoney.com/a/202612263964704286.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可口可乐分红影响其股价，可能间接影响相关ETF和期货产品。",
+  "cluster_id": "cae3bf858bd7",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14936460709335508575,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "a0a5ac8dfc5c9c8d",
   "ts": "2026-12-26T08:06:05+08:00",
   "title": "年末债券型ETF资金面分化 万亿元“关口”反复拉锯",
@@ -97,6 +122,31 @@
   "pushed": false,
   "sh": 50746358299633012,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "166811cebb3cd195",
+  "ts": "2026-12-26T08:01:00+08:00",
+  "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+  "title_zh": "英国人转向 Boxing Day 销售购买必需品",
+  "body": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
+  "summary": "英国消费者在 Boxing Day 销售中购买日常必需品，而非奢侈品。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 47.0,
+  "level": "L0",
+  "impact": "英国消费模式变化可能影响相关零售股表现。",
+  "cluster_id": "dc950393ba5a",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 9246102319187499105,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -224,6 +274,32 @@
   "sh": 7909775294456428051,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "b2fdb7620fd82397",
+  "ts": "2026-12-26T08:00:00+08:00",
+  "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+  "title_zh": "也门胡塞控制港口遭空袭，伊朗海军称两油轮附近海域遭水雷爆炸",
+  "body": "An air attack hits a Houthi-run Yemen fuel port as Iran s navy says mines set two tankers ablaze near Hormuz.",
+  "summary": "也门胡塞控制港口遭空袭，伊朗海军称两油轮附近海域遭水雷爆炸",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 84.2,
+  "level": "L2",
+  "impact": "中东地区紧张局势可能影响能源供应，需关注相关能源类ETF表现",
+  "cluster_id": "f4905b64105c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 1445393340321094184,
+  "reason": "tier=55 ent=2['iran', 'houthi'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "e9a1239134a3f20d",
@@ -920,7 +996,8 @@
   "impact": "休闲食品行业竞争加剧，相关企业股价可能波动。",
   "cluster_id": "d4faeb63fcea",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 11295983099621042049,
@@ -2278,7 +2355,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 70.2,
+  "score": 72.2,
   "level": "L2",
   "impact": "中东地区安全局势可能影响能源市场。",
   "cluster_id": "fc286f77c730",
@@ -2286,11 +2363,12 @@
    "华尔街见闻",
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 13012547226895872124,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=1 conv=0 combo=32 rel=12 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary",
   "tries": 1
  },
@@ -503468,82 +503546,6 @@
   "pushed": false,
   "sh": 2976065243668933668,
   "reason": "tier=55 ent=4['高通', '央行'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "074ab645ce0105f9",
-  "ts": "2026-12-18T14:12:16+08:00",
-  "title": "《2026中国网络文学出海趋势报告》发布：海外市场规模由29.05亿元增至69.83亿元",
-  "title_zh": "《2026中国网络文学出海趋势报告》发布：海外市场规模由29.05亿元增至69.83亿元",
-  "body": "12月18日，第五届上海国际网络文学周正式开幕，《2026中国网络文学出海趋势报告》正式发布。报告显示，网络文学与漫剧的协同，正在深刻重塑海外市场的增长结构。“十四五”时期，网络文学的海外市场实现了总规模倍增，由29.05亿元增至69.83亿元。2026年，WebNovel（起点国际）的原创作品量，已经达到了标志性的百万级别，有606部作品阅读量突破了千万。每天，全世界有62.7万的作家在这里码字，他们的创作吸引了5.37亿累计访问用户。(上观新闻)",
-  "summary": "《2026中国网络文学出海趋势报告》发布，网络文学海外市场规模增长近两倍，原创作品量达百万级别。",
-  "url": "https://news.10jqka.com.cn/20261218/c683033535.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "网络文学出海市场增长可能影响相关文化娱乐公司业绩。",
-  "cluster_id": "05acf5f24eb9",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14706991646571814083,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f938c303c807ed96",
-  "ts": "2026-12-18T14:11:33+08:00",
-  "title": "欧洲央行官员卡西克：前景已变得更加令人担忧",
-  "title_zh": "",
-  "body": "欧洲央行官员卡西克：前景已变得更加令人担忧。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1264822.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "f923586c4393",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 12505757127041283573,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "46bdc87a5de0cf23",
-  "ts": "2026-12-18T14:11:22+08:00",
-  "title": "中信证券：部分头部零售企业现金充沛、资产估值水平低，政策利好有望推动估值修复",
-  "title_zh": "中信证券：部分头部零售企业现金充沛、资产估值水平低，政策利好有望推动估值修复",
-  "body": "据中信证券，商贸零售业是直面终端的重要民生产业，是承接内需释放的重要场景，同样是吸纳就业的重要业态。中央经济工作会议高度重视零售业发展，\"零售业创新提升工程\"为首次写入中央经济工作会议，点名“加快培育”“ 银发经济、体验消费” 等众多服务业态；部分品目消费税征收后移，未来有望下划至地方，“引导地方改善消费环境”，有望整体利好零售业态。部分头部零售企业现金充沛、资产估值水平低，政策利好有望推动估值修复。",
-  "summary": "中信证券指出，部分零售企业现金充足，估值低，政策利好可能推动估值修复。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeptem1264613.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.3,
-  "level": "L0",
-  "impact": "零售板块可能受益，关注相关个股及ETF表现。",
-  "cluster_id": "3ac5bd043434",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 294796393987199110,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  }
 ]
