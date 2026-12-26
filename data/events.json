@@ -1,5 +1,29 @@
 [
  {
+  "id": "3c0528f17763f065",
+  "ts": "2026-12-26T15:25:35+08:00",
+  "title": "国内金饰克价维持稳定",
+  "title_zh": "",
+  "body": "金十数据12月26日讯，今日国内黄金饰品价格对比显示，品牌足金饰品报价较昨日保持稳定，变化不大，多家报价维持在1093-1098元/克。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "44f2523e2624",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 2547907036038881439,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "ccbdbcdc75fbd944",
   "ts": "2026-12-26T15:18:57+08:00",
   "title": "智元在横琴长隆飞船乐园部署机器人超600台，新增百台机器人巡游项目",
@@ -38,18 +62,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "可能影响健康相关行业政策及市场预期",
   "cluster_id": "1e272064ef3b",
   "sources": [
    "新浪财经7×24",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14160889988319027541,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -444,17 +469,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能影响日本金融数据安全，需关注相关行业政策变动。",
   "cluster_id": "2eb0cfaa2401",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5478506149471086749,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503572,30 +503598,5 @@
   "pushed": false,
   "sh": 2552082980128148028,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "f64b98198eac2c67",
-  "ts": "2026-12-18T15:41:40+08:00",
-  "title": "US’s Bessent says the dollar’s reign will endure. Why he’s probably right",
-  "title_zh": "美国贝森特：美元霸权将持续，他可能说得对",
-  "body": "The greenback still has no serious challenger, despite the efforts of Washington s rivals.",
-  "summary": "美元仍无严重对手，尽管华盛顿的对手努力。",
-  "url": "https://www.aljazeera.com/economy/2026/12/18/uss-bessent-says-the-dollars-reign-will-endure-why-hes-probably-right?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 21.5,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "424f3b5683c4",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 794745339332870291,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary"
  }
 ]
