@@ -1,5 +1,29 @@
 [
  {
+  "id": "666b6c923d121ef5",
+  "ts": "2026-12-26T19:41:46+08:00",
+  "title": "据沙特媒体哈达斯（Alhadath）：在伊拉克“真主旅”的多名领导人被捕后，该组织发表的一份声明中包含了针对伊拉克总理阿",
+  "title_zh": "",
+  "body": "里·扎伊迪的威胁。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "40ccb8dfac53",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1624632063411924492,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "96c0d7359af95674",
   "ts": "2026-12-26T19:40:50+08:00",
   "title": "全国大众冰雪季主会场首次设在广东",
@@ -92,7 +116,9 @@
   "cluster_id": "6b73708c6b5d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 72850336039089054,
@@ -392,7 +418,8 @@
   "cluster_id": "8d902d233586",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6637686238445453477,
@@ -503570,31 +503597,6 @@
   "pushed": false,
   "sh": 1311232996870457761,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "096b5553ec6a2ddb",
-  "ts": "2026-12-18T16:21:04+08:00",
-  "title": "Equinor与大阪燃气签署巴布亚新几内亚液化天然气长期供货协议",
-  "title_zh": "Equinor与大阪燃气签署巴布亚新几内亚液化天然气长期供货协议",
-  "body": "Equinor周五发布公告称，公司与大阪燃气达成长期协议，自2027年起，每年从巴布亚新几内亚PNG LNG项目采购30万吨液化天然气。这批液化天然气将向KP Hides Ltd.采购，该公司代表库穆尔石油控股旗下子公司开展相关业务。库穆尔石油是巴布亚新几内亚的国家能源公司。另外，巴布亚液化天然气项目本周已作出最终投资决定。",
-  "summary": "Equinor与大阪燃气签订长期液化天然气采购协议，自2027年起每年采购30万吨。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "液化天然气需求预期增加，或影响相关产业链。",
-  "cluster_id": "b3973a0ce6db",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9954936921751150303,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
