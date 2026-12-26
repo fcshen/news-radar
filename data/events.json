@@ -1,5 +1,30 @@
 [
  {
+  "id": "5d6ea2441dd6d34d",
+  "ts": "2026-12-26T16:04:13+08:00",
+  "title": "Intense winter monsoon to bring 5-degree low, icing risk to parts of Hong Kong",
+  "title_zh": "香港天文台警告：强烈冬季季风将带来5度低温，周日高地结冰风险",
+  "body": "The Hong Kong Observatory has warned of a cold and windy weekend under an intense winter monsoon, with temperatures expected to drop as low as 5 degrees Celsius (41 Fahrenheit) in the New Territories and icing conditions on high ground on Sunday. The forecaster said on Saturday that the weather would be mainly cloudy in the afternoon and fine at night, with temperatures at its Tsim Sha Tsui headquarters ranging between 11 and 14 degrees. “It will be very cold over parts of the New Territories....",
+  "summary": "香港天文台预计周日新界地区气温降至5度，高地有结冰风险。",
+  "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3379394/intense-winter-monsoon-bring-5-degree-low-icing-risk-parts-hong-kong",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "香港天气影响旅游业和交通运输，可能间接影响相关行业股票表现。",
+  "cluster_id": "2f44a129ce7b",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 12688583122250254901,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1cc493940d6477c6",
   "ts": "2026-12-26T16:02:30+08:00",
   "title": "乌称基辅遭袭 全市实施紧急停电",
@@ -73,6 +98,31 @@
   "pushed": false,
   "sh": 14089159096857673812,
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=21 sev=15 pct=0 op=N spread=2 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a9d4aeabcb77b672",
+  "ts": "2026-12-26T16:01:48+08:00",
+  "title": "美军远征基地舰现身古巴近海",
+  "title_zh": "美军远征基地舰现身古巴近海",
+  "body": "【美军远征基地舰现身古巴近海】据参考消息援引路透社12月25日报道，圣诞节假期期间，一艘邮轮上的乘客在古巴海岸外发现一艘美国海军军舰。当前，美国可能发动军事打击的担忧正笼罩着这个岛国。",
+  "summary": "美国海军军舰在古巴近海被发现。",
+  "url": "https://finance.eastmoney.com/a/202612263965109186.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "国际局势紧张，可能影响全球金融市场。",
+  "cluster_id": "8c87f7eba1b6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 402012508614625152,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -468,16 +518,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "可能影响职业健康保险相关行业及产品表现",
   "cluster_id": "a531321cbf3f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3391876105131318782,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503554,55 +503605,5 @@
   "sh": 646515055992840139,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
- },
- {
-  "id": "b40f26045704ef2f",
-  "ts": "2026-12-18T15:48:27+08:00",
-  "title": "政策声明：1. 利率决议：以7比2的投票结果加息25个基点至1.5%，近四十年来首次在一年内三次加息，利率升至31年以来",
-  "title_zh": "政策声明：1. 利率决议：以7比2的投票结果加息25个基点至1.5%，近四十年来首次在一年内三次加息，利率升至31年以来",
-  "body": "最高水平。审议委员浅田统一郎和佐藤绫野投下反对票。2. 利率前景：日本央行表示，预计将根据经济、物价和金融形势发展继续加息；预计加息后金融环境仍将保持宽松。3. 经济与通胀：日本经济可能继续温和增长；经济活动和物价总体走势与基准情景相符；由于多种价格上行压力，潜在通胀存在超过2%的风险；受进口价格上涨等因素影响，CPI持续上升，近期约为2.5%。4. 市场反应：美元兑日元USD/JPY在决议公布后日短线走高40点，随后震荡下跌，一度跌至日低160.77；日经225指数午后扩大涨幅；日本国债期货走强。植田和男新闻发布会：1. 经济前景：预计日本经济将继续温和增长；私人消费受天气及一次性因素影响，但总体稳健。2. 通胀前景：存在中长期通胀预期上升，以及潜在CPI通胀率超过2%这一物价稳定目标的风险；通胀发展大致符合预期，通胀走势与10月的预测基本一致；潜在通胀水平已大致达到2%，但这并不意味着2%的目标已经以可持续且稳定的方式实现。3. 利率前景：希望在不预设加息节奏的情况下，在每次会议上仔细审视经济、物价和金融形势的发展，从而作出适当的货币政策决定；未来进一步加息并无预设的节奏；一旦获得更多数据，将修正中性利率的估算区间。4. 其他方面：对政策调整后立即出现的外汇波动不予置评；希望金融机构在应对网络攻击时迅速采取对策；预计下一财年的薪资谈判将带来与本财年大致相当的薪资涨幅；人工智能热潮的演变可能给经济带来下行风险。5. 市场反应：植田和男记者会期间，日元回吐此前涨幅，截至发稿，美元兑日元USD/JPY报161.24，日内跌0.17%。日本10年期国债收益率上涨3.4个基点，报2.701%。",
-  "summary": "日本央行加息25个基点至1.5%，预计继续加息。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 80.2,
-  "level": "L3",
-  "impact": "日元走弱，国债收益率上升。",
-  "cluster_id": "6b9b8840b802",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 14185031539764180568,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "3c6041c7edebdde0",
-  "ts": "2026-12-18T15:48:27+08:00",
-  "title": "君正股份(300223)：君正股份：投资者关系活动记录表",
-  "title_zh": "",
-  "body": "君正股份(300223)：君正股份：投资者关系活动记录表",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/794687af-5d0b-4688-9ed3-c222086badc5.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f09f469b3856",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 2791283235834052945,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
