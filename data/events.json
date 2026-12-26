@@ -1,5 +1,30 @@
 [
  {
+  "id": "85dba53bd47b4df0",
+  "ts": "2026-12-26T15:56:57+08:00",
+  "title": "河北可再生能源并网装机容量超1.65亿千瓦",
+  "title_zh": "河北可再生能源并网装机容量超1.65亿千瓦",
+  "body": "近年来，河北省有序布局风电、光伏发电和生物质发电等可再生能源项目，扩大抽水蓄能电站、新型储能电站建设力度并持续完善电网骨干网架，促进可再生能源装机容量稳健增长，助力经济绿色低碳发展。据介绍，截至2026年10月，河北省可再生能源并网装机容量达16586.5万千瓦，占电力总装机容量的73.4%。（新华社）",
+  "summary": "河北省可再生能源装机容量达16586.5万千瓦，占电力总装机容量73.4%。",
+  "url": "https://finance.sina.cn/7x24/2026-12-26/detail-inkfmyki6509035.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "可再生能源发展或影响电力行业及新能源板块。",
+  "cluster_id": "e57f7a04d5dd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14154922690997691157,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "90b4202e980f0dfe",
   "ts": "2026-12-26T15:49:46+08:00",
   "title": "据也门胡塞武装方面消息，当地时间26日，也门荷台达省萨利夫港和拉斯伊萨港遭到连续空袭，阿姆兰省阿姆兰市东部一座发电站遭空",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "地缘政治风险上升，可能影响能源市场及区域安全。",
   "cluster_id": "667879093b87",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14519975927169290627,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2989,16 +3015,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "8bd138cb467f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3328099569440918445,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "ced0720ef67f96e2",
@@ -503574,29 +503601,5 @@
   "sh": 9923998612621178432,
   "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "4e5ffbeff8e932fa",
-  "ts": "2026-12-18T15:46:27+08:00",
-  "title": "腾亚精工(301125)：腾亚精工：关于完成工商变更登记并换发营业执照的公告",
-  "title_zh": "",
-  "body": "腾亚精工(301125)：腾亚精工：关于完成工商变更登记并换发营业执照的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/914fefa1-f5e3-4a1f-bf67-d20a9a099ea7.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fe6130003430",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 11066496466700738916,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
