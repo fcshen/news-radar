@@ -1,5 +1,30 @@
 [
  {
+  "id": "c63f6591a559eeac",
+  "ts": "2026-12-27T07:51:02+08:00",
+  "title": "南苏丹一军用直升机坠毁致15人死亡",
+  "title_zh": "南苏丹军用直升机坠毁15死",
+  "body": "南苏丹人民国防军26日证实，一架军用直升机25日在该国北部瓦拉普州坠毁，机上15人全部遇难。南苏丹人民国防军发言人卢勒·鲁瓦伊·库昂表示，军方指挥部将成立一个调查委员会，以查明坠机原因。初步调查结果显示，飞行员曾报告直升机出现技术故障，后在东通季县紧急降落处理故障。随后，直升机再次起飞，不久后在空中发生爆炸。据报道，这架飞机当时正在撤离北通季县阿拉贝克村社区冲突中的伤员。（新华社）",
+  "summary": "南苏丹军用直升机坠毁，15人遇难，军方成立调查委员会。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnkx9949868.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "1d78f434dbcf",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3449049940704346170,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "c2d5769e16c5a81b",
   "ts": "2026-12-27T07:49:47+08:00",
   "title": "埃及北部发生火车追尾事故 致1死1伤",
@@ -161,17 +186,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "3274d5454037",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7100359455199475498,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "286fc308e077f29e",
@@ -321,6 +347,31 @@
   "pushed": false,
   "sh": 10738471790834610263,
   "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "8e910a4d6c9dbeda",
+  "ts": "2026-12-27T07:25:44+08:00",
+  "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+  "title_zh": "曼城击败纽卡斯尔，布莱顿再胜，利物浦战平赫尔城",
+  "body": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+  "summary": "曼城2-1胜纽卡斯尔，布莱顿胜富勒姆，利物浦战平赫尔城。",
+  "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "caf975ee92f2",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3103127318687325325,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -1496,16 +1547,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 57.0,
+  "score": 59.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "a82e5126fa3d",
   "sources": [
-   "SCMP"
+   "SCMP",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 4297793589865344616,
-  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -503506,60 +503558,6 @@
   "pushed": false,
   "sh": 13839275188263250447,
   "reason": "tier=55 ent=1['中金所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "0549eb2bbb16a75b",
-  "ts": "2026-12-18T17:37:25+08:00",
-  "title": "福斯达：拟投资4.01亿元建设二期项目并向全资子公司增资3.06亿元",
-  "title_zh": "福斯达：拟投资4.01亿元建设二期项目并向全资子公司增资3.06亿元",
-  "body": "福斯达公告，公司近日与江苏启东吕四港经济开发区管理委员会签署《二期投资协议书》，计划投资福斯达海洋工程与装备智能制造二期项目，总投资金额4.01亿元，项目建设期约18个月，工业用地总面积约245亩；同时向项目实施主体全资子公司福斯达海洋工程（江苏）有限公司增资3.06亿元，资金来源为公司自有或自筹资金。该事项已经公司第四届董事会第十三次会议审议通过，无需提交公司股东会审议。",
-  "summary": "福斯达计划投资4.01亿元建设二期项目，向全资子公司增资3.06亿元。",
-  "url": "https://news.10jqka.com.cn/20261218/c683049153.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "公司投资扩产，可能影响业绩预期。",
-  "cluster_id": "e131b02a84d3",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 7203785175281694534,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "2a53893184aa5d74",
-  "ts": "2026-12-18T17:36:47+08:00",
-  "title": "南向资金今日大幅净卖出126.49亿元",
-  "title_zh": "南向资金今日净卖出126.49亿港元",
-  "body": "港股通（沪）方面，盈富基金、恒生中国企业分别获净卖出44.05亿港元、18.92亿港元；腾讯控股净买入额居首，金额为2.1亿港元；港股通（深）方面，盈富基金、南方恒生科技分别获净卖出25.91亿港元、13.52亿港元；MINIMAX-W净买入额居首，金额为0.55亿港元。",
-  "summary": "港股通沪、深分别净卖出盈富基金、南方恒生科技等，腾讯控股净买入。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "港股通资金流向或影响相关ETF表现。",
-  "cluster_id": "d061e41c2316",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9760220304474396807,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
