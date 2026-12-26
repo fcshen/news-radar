@@ -533,16 +533,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 56.3,
+  "score": 58.0,
   "level": "L1",
   "impact": "",
   "cluster_id": "f9a9af25090c",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 275986798302423177,
-  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
+  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=2 burst=1",
   "engine": "primary"
  },
  {
