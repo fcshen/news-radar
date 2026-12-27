@@ -49,6 +49,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
+  "id": "62942851718bf11a",
+  "ts": "2026-12-27T13:06:12+08:00",
+  "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+  "title_zh": "美国大使称古巴是“有史以来最孤立”",
+  "body": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+  "summary": "美国驻联合国大使Mike Waltz表示，古巴目前处于有史以来最外交孤立的状态。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "3ab083d5cc79",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 720718448544105107,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "e2d223312bfe9b95",
   "ts": "2026-12-27T13:03:47+08:00",
   "title": "央行上海总部：11月末长三角地区本外币各项存款余额93.1万亿元，同比增长7.9%",
@@ -919,17 +944,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "可能促进相关基础设施建设类股票表现。",
   "cluster_id": "5b77b6975dfa",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8852501293256409864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -503584,31 +503610,5 @@
   "sh": 11789033636275566515,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "dbac185029dc621f",
-  "ts": "2026-12-18T18:22:55+08:00",
-  "title": "据报道，瑞士宝盛计划放弃金融机构客户",
-  "title_zh": "",
-  "body": "据报道，瑞士宝盛计划放弃金融机构客户。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0634137.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "d2ca77595a96",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6440746847681685799,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  }
 ]
