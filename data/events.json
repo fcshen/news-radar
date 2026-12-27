@@ -1,5 +1,31 @@
 [
  {
+  "id": "3a9621a71216dccd",
+  "ts": "2026-12-27T09:52:28+08:00",
+  "title": "企业涨价惯性推升通胀 美联储陷入两难",
+  "title_zh": "企业涨价惯性推升通胀 美联储陷入两难",
+  "body": "过去很长一段时间，美国企业的思路是压低价格抢占市场份额，挤压供应商利润，而不是试探客户的价格承受底线。疫情打破了这一模式。物资短缺叠加旺盛需求，迫使原本不愿涨价的企业上调售价，买家也接受了。随后，2025年关税落地、今年伊朗冲突引发能源冲击、AI热潮催生芯片抢购潮，每一次事件都成为涨价的新理由，也给企业提供了更好的涨价掩护。 如果企业持续这样涨价，通胀可能稳定在3%而不是2%。这个数字听起来差距不大，但在3%的通胀水平下，一美元大约23年就会贬值一半；而在2%的水平，这一过程需要35年。 这会让美联储陷入两难：要么接受更高的通胀，要么大幅加息压制需求，直到涨价不再有利可图，而这种政策在历史上往往会把经济拖入衰退。 全球投资机构凯雷集团首席经济学家杰森·托马斯称：“2021年之前，管理层不愿意承担这类风险，当时普遍认为涨价会得不偿失。但从那以后，企业几乎一有机会就愿意放手一试，并且大多获得了更高营收与更丰厚利润率的回报。” 这一轮通胀和美联储以往应对的类型也不一样。政策制定者长期重点关注劳动力市场：劳动力紧缺推高薪资，企业再把成本转嫁出去。但今年薪资增长已经放缓，这不再是主要风险。当前风险来自原材料、零部件、能源成本上涨，同时需求保持强劲背景下企业的定价行为。",
+  "summary": "美国企业涨价，通胀可能稳定在3%，美联储面临两难选择。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpstm5382466.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 90.2,
+  "level": "L2",
+  "impact": "通胀预期影响资产价格，需关注美联储政策调整。",
+  "cluster_id": "265ef52cb2d1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 739745053814792347,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "tries": 1
+ },
+ {
   "id": "ed3c2fefc8e30123",
   "ts": "2026-12-27T09:50:29+08:00",
   "title": "外媒：数千人在特拉维夫举行反政府抗议活动，已造成74人受伤，29人被捕",
@@ -23,6 +49,30 @@
   "sh": 18239766826006033058,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "1868ffde0d4d5957",
+  "ts": "2026-12-27T09:50:02+08:00",
+  "title": "以色列国防军：以军击毙一名向叙利亚南部以军哨所开火的恐怖分子",
+  "title_zh": "",
+  "body": "以军士兵正在继续展开搜查，以消除该地区的其他威胁。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "47630bcb1ed3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 725825902397222021,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "e7211296e0fb963e",
@@ -287,7 +337,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "电子设备行业盈利能力增强可能影响相关上市公司业绩预期。",
   "cluster_id": "177f1c495775",
@@ -296,11 +346,12 @@
    "华尔街见闻",
    "金十数据",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 14126411047151838850,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary"
  },
  {
@@ -503530,56 +503581,6 @@
   "pushed": false,
   "sh": 15024390005070165760,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e3f1c0f72e28de72",
-  "ts": "2026-12-18T17:57:20+08:00",
-  "title": "圆通速递公告，2026年11月业务完成量31.45亿票，同比增长8.98%",
-  "title_zh": "",
-  "body": "快递产品单票收入2.20元，同比下降1.94%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3217511",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8aadf55b50b8",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 4945537353074277792,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=3"
- },
- {
-  "id": "a0a2797330e8f1da",
-  "ts": "2026-12-18T17:56:50+08:00",
-  "title": "*ST晶华：公司目前生产经营未发生重大变化",
-  "title_zh": "*ST晶华：公司目前生产经营未发生重大变化",
-  "body": "金十数据12月18日讯，*ST晶华发布异动公告，公司股票交易连续2个交易日内（2026年12月17日、2026年12月18日）收盘价格跌幅偏离值累计达到30%，根据《上海证券交易所交易规则》《上海证券交易所科创板股票异常交易实时监控细则》的有关规定，属于股票交易异常波动情形。经公司自查，并发函问询控股股东及实际控制人，截至本公告披露日，公司、公司控股股东及实际控制人不存在应披露而未披露的重大信息。公司目前生产经营未发生重大变化。",
-  "summary": "*ST晶华股票连续两日跌幅偏离值累计30%，公司自查未发现重大信息。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "投资者关注公司基本面，可能影响股价短期波动。",
-  "cluster_id": "49e495c9487e",
-  "sources": [
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14552053725220993258,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
