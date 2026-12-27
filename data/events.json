@@ -1,5 +1,31 @@
 [
  {
+  "id": "9eaad659bf233c95",
+  "ts": "2026-12-28T06:17:31+08:00",
+  "title": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+  "title_zh": "大批军机抵达佛州 美军动作频频 古巴强硬表态：不惧怕战争",
+  "body": "金十数据12月28日讯，公开飞行数据显示，26日有超过20架美国空军飞机从美国多座军事基地抵达佛罗里达州，该州与古巴的最近距离约150公里。这一部署正值多方披露美国正酝酿针对古巴的行动预案之时，外界关于美国或对古巴采取军事行动的猜测持续升温。面对美国的军事威胁，古巴国家主席迪亚斯-卡内尔27日表示，古巴不寻求战争，但也不惧怕战争，将捍卫国家主权和领土完整。同时，加勒比共同体（加共体）27日表示，愿作为美国和古巴之间的沟通方。美国国内则有议员和前政府官员对军事行动提出质疑，警告不要对古巴发动打击。",
+  "summary": "美国空军多架飞机抵达佛罗里达州，古巴强硬回应不惧战争。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "9b941e03764d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 7306109152084435239,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响全球金融市场。"
+ },
+ {
   "id": "76a0377877d2d0bb",
   "ts": "2026-12-28T06:12:14+08:00",
   "title": "仅需4小时08分 今起京沪高铁可“一站直达”",
@@ -75,6 +101,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "网络安全概念股可能受关注。"
+ },
+ {
+  "id": "e105f5252fee752d",
+  "ts": "2026-12-28T06:04:48+08:00",
+  "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+  "title_zh": "亚洲股市谨慎开局，比特币上涨：市场综述",
+  "body": "Asian stocks were poised for a subdued start to the holiday-shortened week as investors remained wary of the fallout from the US move to impose tighter restrictions on chip exports to China. Bitcoin climbed toward $50,000.",
+  "summary": "亚洲股市因担忧美国对中国芯片出口限制影响而谨慎开盘，比特币价格上涨。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 54.0,
+  "level": "L1",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "5c1160b76947",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 14815556551661717750,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "芯片出口限制可能影响相关A股和半导体ETF表现。"
  },
  {
   "id": "36c9fb4f9311dce6",
@@ -378,18 +430,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 83.2,
+  "score": 85.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "463b6f3d0812",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5119054046852773980,
-  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
-  "impact_ai": "可能影响芯片行业投资和供应链布局。"
+  "impact_ai": "可能影响芯片行业投资和供应链布局。",
+  "tries": 1
  },
  {
   "id": "7681955d5c3af9cc",
@@ -503768,56 +503822,6 @@
   "pushed": false,
   "sh": 1217001488580381793,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "031dd0b9dd8707c1",
-  "ts": "2026-12-18T21:11:20+08:00",
-  "title": "Ocugen at Barclays ophthalmology day: platform bet targets big eye diseases",
-  "title_zh": "Ocugen 在巴克莱眼科日：平台投资瞄准重大眼科疾病",
-  "body": "",
-  "summary": "Ocugen 在巴克莱眼科日展示其眼科疾病平台投资。",
-  "url": "https://www.investing.com/news/transcripts/ocugen-at-barclays-ophthalmology-day-platform-bet-targets-big-eye-diseases-93CH-5079508",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "263d9b9f4964",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 17936594336297769963,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a2b89b1de5de2f9c",
-  "ts": "2026-12-18T21:11:17+08:00",
-  "title": "日本通过新版“安保三文件” 民众在首相官邸前集会抗议",
-  "title_zh": "日本通过新版“安保三文件” 民众在首相官邸前集会抗议",
-  "body": "当地时间18日，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。",
-  "summary": "日本政府通过新版“安保三文件”，民众集会抗议。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-18/10751356.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响地区安全局势，需关注相关军工及国防类股票动态。",
-  "cluster_id": "9c9ba22923f5",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 4043663339262857360,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
