@@ -140,18 +140,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 74.2,
+  "score": 76.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "f3452f089385",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 15558250659282288257,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
-  "impact_ai": "国际地缘政治紧张局势可能影响全球金融市场。"
+  "impact_ai": "国际地缘政治紧张局势可能影响全球金融市场。",
+  "tries": 1
  },
  {
   "id": "858dd120566f79c7",
