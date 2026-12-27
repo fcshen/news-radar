@@ -1,5 +1,82 @@
 [
  {
+  "id": "508b653d3dd9afa1",
+  "ts": "2026-12-27T10:07:46+08:00",
+  "title": "Japan must have immigration debate, not close its doors",
+  "title_zh": "日本必须进行移民辩论，而非关闭大门",
+  "body": "",
+  "summary": "日本需就移民政策展开讨论，而非关闭国门。",
+  "url": "https://asia.nikkei.com/spotlight/comment/japan-must-have-immigration-debate-not-close-its-doors",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "2d12e9fe73e3",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 6155555874431439745,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "f8dbd9c8ba675b33",
+  "ts": "2026-12-27T10:06:00+08:00",
+  "title": "中证协最新一期的内部刊物《传导》发布了《平准基金与央行协同稳市机制研究》",
+  "title_zh": "中证协《传导》发布《平准基金与央行协同稳市机制研究》",
+  "body": "文章由中证协首席经济学家（发展战略）专业委员会供稿。文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。文章建议，综合指数跌幅、估值分位、波动率、成交流动性、ETF折溢价、两融风险、信用利差、外资流动和赎回压力等指标，设置预期管理、平准基金入市、央行工具支持三层响应机制。",
+  "summary": "中证协内部刊物发布平准基金与央行协同稳市机制研究，披露国家队持仓及央行支持工具。",
+  "url": "https://wallstreetcn.com/livenews/3221291",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 59.2,
+  "level": "L1",
+  "impact": "可能影响市场预期管理及平准基金入市决策。",
+  "cluster_id": "9dbe6d442e11",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 8884077070698145651,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "c92ffe96307f9da3",
+  "ts": "2026-12-27T10:01:59+08:00",
+  "title": "以色列特拉维夫反政府示威骚乱已致123人受伤",
+  "title_zh": "以色列特拉维夫反政府示威骚乱已致123人受伤",
+  "body": "以色列中部城市特拉维夫26日晚举行大规模反政府示威，随后引发骚乱。以色列急救组织27日凌晨通报称，现场已有包括示威者和警察在内的至少123人受伤。（新华社）",
+  "summary": "以色列特拉维夫发生反政府示威，导致至少123人受伤。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpstm5387376.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "中东地区局势动荡可能影响相关能源及地缘政治板块表现。",
+  "cluster_id": "c45a7a3c7db4",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 2534680975075249194,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "fe58ad6b81e2f5f2",
   "ts": "2026-12-27T10:00:39+08:00",
   "title": "中央广播电视总台将集中发布一批“人工智能+传媒”技术创新成果",
@@ -12,16 +89,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响传媒相关概念股表现。",
   "cluster_id": "b5bb2f1c34bc",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3035743359625857152,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -447,6 +525,31 @@
   "pushed": false,
   "sh": 14662883938487374048,
   "reason": "tier=55 ent=1['统计局'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "fdcea236780dbf81",
+  "ts": "2026-12-27T09:37:04+08:00",
+  "title": "Clashes erupt at anti-government protests in Israel",
+  "title_zh": "以色列特拉维夫爆发反政府抗议活动",
+  "body": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+  "summary": "周六，数千人在特拉维夫参加反政府抗议。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "c746587eed3d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3532252440986208782,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503483,107 +503586,5 @@
   "sh": 955235330238822298,
   "reason": "与市场无关",
   "engine": "primary"
- },
- {
-  "id": "f0ef2e854010d319",
-  "ts": "2026-12-18T18:00:07+08:00",
-  "title": "黑土地上的调研笔记：一份田野建言登上国家级表彰台",
-  "title_zh": "黑土地上的调研笔记：一份田野建言登上国家级表彰台",
-  "body": "中新网哈尔滨12月18日电 (李岩妍)隆冬的黑土地，田垄间还残存着未消融的残雪，调研组的成员踩着冻土，蹲在侵蚀沟边查看土层损毁情况。正是这一次次行走于松嫩、三江平原田间地头的实地走访，催生了一份来自龙江大地的参政建言。",
-  "summary": "调研组实地走访龙江大地，提出田野建言，获国家级表彰。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751178.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "aacb66a65c0f",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 5917418895946302989,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "dff3b19fec1a6312",
-  "ts": "2026-12-18T18:00:00+08:00",
-  "title": "South Korea Approves Another $7.6 Billion for Massive Texas Gas Power Plant",
-  "title_zh": "韩国批准76亿美元投资德克萨斯州大型天然气发电厂",
-  "body": "South Korea has approved a $7.6-billion tranche for the investment vehicle developing a major gas power plant in Texas, the South Korean Ministry of Finance and Economy said on Friday. The $22.3-billion Project Star in Encinal, Texas, will be an energy infrastructure campus with 6.47 gigawatts (GW) of generation capacity powered by natural gas from Texas, one of the U.S. companies selected to develop the power plant, NextEra Energy, said earlier this year. At full scale, Project Star will support a privately funded 5 GW data center campus that…",
-  "summary": "韩国批准76亿美元投资德克萨斯州天然气发电厂项目。",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/South-Korea-Approves-Another-76-Billion-for-Massive-Texas-Gas-Power-Plant.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 27.2,
-  "level": "L0",
-  "impact": "能源基础设施投资增加，或影响相关能源股表现。",
-  "cluster_id": "475322219060",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 9150588684543232943,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "cf90148e1dd78022",
-  "ts": "2026-12-18T18:00:00+08:00",
-  "title": "Colombia Faces Tough Rate Call as Growth Stalls: Decision Guide",
-  "title_zh": "哥伦比亚央行面临加息与经济放缓的艰难抉择",
-  "body": "Colombia’s central bank faces a difficult choice as accelerating inflation makes the case for another interest rate hike just as the economy shows increasing signs of weakness.",
-  "summary": "哥伦比亚央行面临加息压力，同时经济显现疲软迹象。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/colombia-faces-tough-rate-call-as-growth-stalls-decision-guide",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 71.0,
-  "level": "L2",
-  "impact": "南美货币波动可能影响相关投资",
-  "cluster_id": "46b16c4e34df",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": true,
-  "sh": 15128120299201759971,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "fc810001ceceff67",
-  "ts": "2026-12-18T17:59:47+08:00",
-  "title": "国家互联网信息办公室发布第二十六批境内区块链信息服务备案编号",
-  "title_zh": "",
-  "body": "国家互联网信息办公室发布第二十六批境内区块链信息服务备案编号。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcvf5952189.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "c020766bc3fa",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14626413700806338657,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  }
 ]
