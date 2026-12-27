@@ -1,5 +1,30 @@
 [
  {
+  "id": "6e7a1ca344f06bdf",
+  "ts": "2026-12-27T12:30:06+08:00",
+  "title": "航行警告！渤海海峡黄海北部执行军事任务",
+  "title_zh": "航行警告！渤海海峡黄海北部执行军事任务",
+  "body": "据中国海事局网站消息，大连海事局发布航行警告，2026年12月27日16时至2027年1月10日16时，渤海海峡黄海北部部分海域执行军事任务，禁止驶入。",
+  "summary": "大连海事局发布航行警告，渤海海峡黄海北部部分海域12月27日至1月10日执行军事任务，禁止驶入。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpwzi5330943.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "军事任务可能影响相关海域航运，间接影响相关行业公司业绩。",
+  "cluster_id": "56de11afed30",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 17603641780872255531,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "d4014eed2923a15d",
   "ts": "2026-12-27T12:27:06+08:00",
   "title": "Japan defence chief Koizumi in a tight spot over soldier’s alleged fatal assault",
@@ -37,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响能源板块及环保ETF表现",
   "cluster_id": "8bb8d827a0be",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2552594449028250466,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -266,17 +292,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "1ba84aa8cc03",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5195375533770016887,
-  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "df735b21e7608741",
@@ -503579,30 +503606,5 @@
   "sh": 2154961707625367757,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "7c18f87450c06025",
-  "ts": "2026-12-18T18:16:48+08:00",
-  "title": "安哥拉2月将装载29船原油，而1月计划装载26船",
-  "title_zh": "",
-  "body": "安哥拉2月将装载29船原油，而1月计划装载26船。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuh5954808.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1d1dddd3c9fa",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5672882024337401667,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3"
  }
 ]
