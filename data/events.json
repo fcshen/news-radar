@@ -1,5 +1,56 @@
 [
  {
+  "id": "897e93250ad2b3bd",
+  "ts": "2026-12-28T06:47:02+08:00",
+  "title": "受超强厄尔尼诺现象影响，巴西多个主要城市连日来经历持续高温天气",
+  "title_zh": "受超强厄尔尼诺现象影响，巴西多个主要城市连日来经历持续高温天气",
+  "body": "当地时间12月27日，巴西国家气象研究所宣布将最高级别高温预警延长至29日23时59分。此次预警覆盖巴西全国10个州及联邦区，共涉及1940个市镇，包括圣保罗、里约热内卢和首都巴西利亚，预警覆盖人口约9800万。",
+  "summary": "巴西宣布全国高温预警，覆盖人口近亿。",
+  "url": "https://wallstreetcn.com/livenews/3221360",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "658d9eb2b575",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11987565858354846098,
+  "reason": "与市场无关",
+  "engine": "primary",
+  "impact_ai": "巴西高温可能影响农产品出口，进而影响相关期货价格。"
+ },
+ {
+  "id": "463523f1a03fff4b",
+  "ts": "2026-12-28T06:45:36+08:00",
+  "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+  "title_zh": "立法者对与古巴的潜在战争感到反感和特朗普加强威胁",
+  "body": "Democrats, who will assume power in the House and Senate next week, would forcefully push back on any new military conflicts.",
+  "summary": "民主党将强烈反对任何新的军事冲突。",
+  "url": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.0,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "e345b882d3e3",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 7702778095524816767,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "dc5551915696c98e",
   "ts": "2026-12-28T06:43:40+08:00",
   "title": "古巴国家主席：不希望但也不惧怕发生战争",
@@ -297,16 +348,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9b941e03764d",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 7306109152084435239,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响全球金融市场。"
  },
@@ -503790,56 +503842,6 @@
   ],
   "pushed": false,
   "sh": 14279614054576739,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d4056b4da44cea4a",
-  "ts": "2026-12-18T21:13:15+08:00",
-  "title": "广西推动AI赋能千行百业超级联赛“智慧城市”大赛成果落地",
-  "title_zh": "广西推动AI赋能千行百业超级联赛“智慧城市”大赛成果落地",
-  "body": "中新网南宁12月18日电(胡田田)当前，在南宁市江滨休闲公园的一处邕江排口，正有一台智能监测设备正对管口的水流、水质作全天候监测。它能识别水体浑浊、异色等情况，也能监测管网水位，研判江水倒灌风险。遇到险情，系统会马上发出预警，运维人员十几分钟即可到场处置。",
-  "summary": "广西邕江排口部署智能监测设备，全天候监测水质和水位，遇险情可快速预警。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751333.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "人工智能应用推广可能影响相关科技股表现。",
-  "cluster_id": "2fd1459f3818",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 137500399574581275,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9135b8e0ade419e3",
-  "ts": "2026-12-18T21:13:13+08:00",
-  "title": "交通赋能“中国铅笔第一镇” 助浙江山区产业奔赴大市场",
-  "title_zh": "交通赋能“中国铅笔第一镇” 助浙江山区产业奔赴大市场",
-  "body": "中新网丽水12月18日电(蓝伊旎 瞿鸿)在“中国铅笔第一镇”——浙江丽水庆元县竹口镇，每年有超50亿支铅笔沿着龙庆高速奔赴各地。",
-  "summary": "浙江庆元县竹口镇铅笔产业通过龙庆高速运输，年产量超50亿支。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751344.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "铅笔相关产业链公司可能受益",
-  "cluster_id": "ade75969a5ad",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11610354755512259082,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
