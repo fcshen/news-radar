@@ -12,16 +12,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "4e855ed8e6f0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5586425088032641189,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "4e7fd146a5fab345",
+  "ts": "2026-12-27T23:01:03+08:00",
+  "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
+  "title_zh": "2026年预测市场：内幕交易引发监管和法律压力",
+  "body": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
+  "summary": "预测市场今年交易量创新高，内幕交易丑闻加剧监管压力。",
+  "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "5f2e119b1b7b",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 188329189182551015,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能加强监管对内幕交易的打击，影响相关市场参与者的交易行为。"
  },
  {
   "id": "b51694e2ce47fdb8",
@@ -48,6 +75,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响全球金融市场。"
+ },
+ {
+  "id": "6270cb1751a4c926",
+  "ts": "2026-12-27T22:54:31+08:00",
+  "title": "‘The first wish is to feel safe’: Gaza’s youth write their hopes for 2027",
+  "title_zh": "加沙青年展望2027：首要愿望是安全",
+  "body": "After years of war and displacement, young Palestinians are slowly reclaiming routines and ambitions for the year ahead.",
+  "summary": "加沙青年在战后逐渐恢复日常生活和未来愿景。",
+  "url": "https://www.aljazeera.com/features/longform/2026/12/27/the-first-wish-is-to-feel-safe-gazas-youth-write-their-hopes-for-2027?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "dd5c0a823e54",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10332573138341430539,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2167591cff2c455b",
@@ -99,6 +151,31 @@
   "reason": "tier=55 ent=1['百度'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "太空科技概念股可能受关注"
+ },
+ {
+  "id": "6a3b5fd7da7e828d",
+  "ts": "2026-12-27T22:50:32+08:00",
+  "title": "Stampede kills concertgoers at french rapper Tiakola’s Cameroon show",
+  "title_zh": "法国说唱歌手Tiakola喀麦隆演唱会发生踩踏事件",
+  "body": "A crowd crush has killed at least nine concertgoers in Cameroon.",
+  "summary": "喀麦隆一场Tiakola演唱会发生踩踏，造成至少9人死亡。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "ae51f5a6425b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3609357616034700453,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "879c1f384611fc08",
@@ -503656,81 +503733,6 @@
   "pushed": false,
   "sh": 5386550166813654526,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "42cca73ea264af85",
-  "ts": "2026-12-18T20:11:25+08:00",
-  "title": "游族网络CEO陈芳：公司内部多款AI原生游戏完成立项",
-  "title_zh": "游族网络CEO陈芳：公司内部多款AI原生游戏完成立项",
-  "body": "12月18日，2026年度中国游戏产业年会大会在上海市徐汇区西岸国际会展中心举办。游族网络CEO陈芳在大会上表示，AI发展至今已不再只是内容生产工具，而是重塑游戏产业结构、组织形态、产品设计与玩家参与方式的核心变量。陈芳介绍，目前AI已赋能游族网络的全球化业务全链路。此外，公司内部每周均有多款AI原生游戏完成立项，两款在研的AI原生游戏产品分别为：中式悬疑题材AI原生叙事探索游戏与《异闻同行》和双人联机互动影游《代号：双人》。",
-  "summary": "游族网络CEO陈芳表示，公司内部多款AI原生游戏完成立项，AI赋能全球化业务全链路。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkcc5906804.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "AI游戏发展或影响公司业绩和股价",
-  "cluster_id": "b5f89d4ebd85",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8429210065341645806,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "12d3e8adaf98a833",
-  "ts": "2026-12-18T20:11:13+08:00",
-  "title": "报告聚焦“人生第一证”监管 专家建言妥善实施数字化管理",
-  "title_zh": "报告聚焦“人生第一证”监管 专家建言妥善实施数字化管理",
-  "body": "中新网北京12月18日电 (记者 张素)“以数字化管理能力提升为抓手，发好‘人生第一证’，筑牢人口全生命周期数据安全底座。”华中科技大学商业信息应用与网络安全研究院院长、管理学院教授王林18日在北京表示。",
-  "summary": "华中科技大学专家建议以数字化管理提升人口数据安全。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751276.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "292f3c19ddf1",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 6351339412496004109,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6d7a46611d6bc11c",
-  "ts": "2026-12-18T20:10:56+08:00",
-  "title": "以色列总理艾森科特：我已承诺在18个月内摧毁或瓦解哈马斯的军事和治理机构，我们将做到这一点",
-  "title_zh": "以色列总理艾森科特：我已承诺在18个月内摧毁或瓦解哈马斯的军事和治理机构，我们将做到这一点",
-  "body": "以色列总理艾森科特：我已承诺在18个月内摧毁或瓦解哈马斯的军事和治理机构，我们将做到这一点。",
-  "summary": "以色列总理承诺18个月内摧毁哈马斯军事和治理机构。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0582041.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "中东地区局势紧张可能影响能源价格及全球金融市场。",
-  "cluster_id": "9153fff5e33e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15359658089314314267,
-  "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
