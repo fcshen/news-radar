@@ -1,5 +1,30 @@
 [
  {
+  "id": "4fbe1ede39a08f3f",
+  "ts": "2026-12-27T08:03:47+08:00",
+  "title": "马斯克：GPU实际利用率高于MFU指标，训练迭代速度核心看耗时",
+  "title_zh": "马斯克：GPU实际利用率高于MFU指标，训练迭代速度核心看耗时",
+  "body": "马斯克表示：“我们GPU的实际运行利用率远高于MFU指标所体现的水平。实际上根本无法持续达到100%的MFU，因为该指标的分母设定得极高。对于特定位宽而言，最贴合实际的指标是训练集群的平均功耗、峰值功耗除以系统可稳定输出的最大功率。HBM的功耗会高得出乎意料。对于训练迭代速度来说，真正关键的只有实际耗时（同等智能水平前提下）。”",
+  "summary": "马斯克称GPU实际利用率超MFU指标，训练迭代速度关键看耗时。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpnmh6134822.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "可能影响芯片及相关产业链公司股价。",
+  "cluster_id": "219742d5736f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2862129978647418947,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "b98fc9c02077ef9c",
   "ts": "2026-12-27T08:02:14+08:00",
   "title": "马斯克：加入 SpaceX 超级智能团队，一同朝着 K3 级文明的目标建设",
@@ -503531,32 +503556,6 @@
   "pushed": false,
   "sh": 10443222793877046734,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f5324bee2c606974",
-  "ts": "2026-12-18T17:38:27+08:00",
-  "title": "华立科技(301011)：华立科技：关于2024年股票期权与限制性股票激励计划注销部分股票期权及作废部分第二类限制性股票的公告",
-  "title_zh": "华立科技(301011)：华立科技：关于2024年股票期权与限制性股票激励计划注销部分股票期权及作废部分第二类限制性股票",
-  "body": "华立科技(301011)：华立科技：关于2024年股票期权与限制性股票激励计划注销部分股票期权及作废部分第二类限制性股票的公告",
-  "summary": "华立科技注销部分股票期权及作废部分第二类限制性股票。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/ad7b625f-bca1-44d6-ab06-36f3b10ba314.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "公司股权结构变动，可能影响股价及期权价值。",
-  "cluster_id": "c118ae683451",
-  "sources": [
-   "深交所公告",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9299888701745886652,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
