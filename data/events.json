@@ -1,5 +1,29 @@
 [
  {
+  "id": "e5cac08230c25fc1",
+  "ts": "2026-12-27T22:13:55+08:00",
+  "title": "黎巴嫩真主党高级官员表示，在以色列国防军的空袭导致军事领导人丧生后，该组织正在权衡“所有选项”",
+  "title_zh": "",
+  "body": "真主党称此举为“美以升级事态”的行为。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "64bd250382e9",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6920114108580462617,
+  "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=5"
+ },
+ {
   "id": "18e6e323302a47b1",
   "ts": "2026-12-27T22:06:09+08:00",
   "title": "【公告全知道】华为鲲鹏+数字货币+量子科技+数据安全+AI应用！公司在抗量子密码技术领域已形成全链条技术布局",
@@ -880,16 +904,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 50.4,
+  "score": 52.1,
   "level": "L1",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "f92911530685",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2709736065095706686,
-  "reason": "tier=55 ent=2['央行', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=2['央行', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "97a479632159fe2e",
@@ -503669,31 +503694,6 @@
   "pushed": false,
   "sh": 12266092583831573365,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "fb4c7f8167911d18",
-  "ts": "2026-12-18T20:04:27+08:00",
-  "title": "CytoSorbents regains Nasdaq compliance after equity raise",
-  "title_zh": "CytoSorbents恢复纳斯达克合规性，完成股权融资",
-  "body": "",
-  "summary": "CytoSorbents通过股权融资恢复纳斯达克合规。",
-  "url": "https://www.investing.com/news/company-news/cytosorbents-regains-nasdaq-compliance-after-equity-raise-93CH-5094876",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9492e93843a4",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7577874440890138774,
-  "reason": "tier=55 ent=1['nasdaq'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
