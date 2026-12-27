@@ -17,7 +17,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from radar import ai as ai_mod
-from radar import collectors, impact as impact_mod, notify, translate
+from radar import collectors, impact as impact_mod, notify, relevance, translate
 from radar.config import load_config
 from radar.dedupe import fingerprint, simhash, find_cluster_by_title
 from radar.score import apply_score
@@ -188,6 +188,10 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
 
             ev["cluster_id"] = fp[:12]
             apply_score(ev, cfg, source_count=1)
+
+            # 综合媒体里的刑案/踩踏/娱乐/人物故事，明显与金融市场无关，不进看板
+            if relevance.is_noise(ev, cfg):
+                continue
 
             # 行情异动：并入同一 10 分钟窗口的首条，不重复推
             if ev["channel"] == "quote":

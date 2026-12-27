@@ -461,9 +461,19 @@ def _ann_items(pairs, base, limit, prefix=""):
 
 
 def _fetch_shfe(src, limit):
-    """上期所：公告列表静态 HTML，直连即可。"""
+    """上期所：公告列表静态 HTML，直连即可；偶发连接重置，重试一次。"""
     base = "https://www.shfe.com.cn/publicnotice/notice/"
-    html = _get(base, headers={"Referer": "https://www.shfe.com.cn/"}).text
+    html = ""
+    for _ in range(2):
+        try:
+            html = _get(base, headers={"Referer": "https://www.shfe.com.cn/"},
+                        timeout=15).text
+            if len(html) > 2000:
+                break
+        except Exception:
+            html = ""
+    if not html:
+        return []
     # <div class="info_item_title"> <a href="./202611/t...html" ...>标题</a> </div>
     # <div class="info_item_date">2026-11-27</div>
     pat = re.compile(

@@ -114,6 +114,15 @@ class Store:
         for e in rows:
             item = {k: e[k] for k in self.FEED_FIELDS
                     if e.get(k) not in (None, "", [])}
+            # 旧版本入库的消息没有影响解读、或只有单段 AI 判断；生成 feed 时
+            # 统一按「股市/基金/期货」三段补齐，旧 AI 判断挪到 impact_ai 不丢，
+            # 保证看板 400 条每一条底部格式一致，且不改历史 events.json 归档。
+            old_imp = item.get("impact") or ""
+            if not old_imp.startswith("股市："):
+                from . import impact as impact_mod
+                item["impact"] = impact_mod.explain(item)
+                if old_imp and old_imp != "无关" and not item.get("impact_ai"):
+                    item["impact_ai"] = old_imp
             body = (e.get("body") or "").strip()
             if body:
                 item["body"] = body[: self.BODY_CAP]

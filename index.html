@@ -317,20 +317,30 @@ function paintMeta(){
     : `库内 ${ALL.length} 条`;
 }
 
-// 两条数据通道，并发的目的是防单线路卡死，不是抢快：
-//   PAGES  自有域名，带上秒级 ?t= 会真正回源，能拿到 2 分钟内的数据（实测滞后 ~120s）
-//   RAW    raw.githubusercontent.com，缓存被 Fastly 锁死在 300 秒，?t= 穿不透
-//          （实测带参数仍滞后 470 秒），只在 Pages 构建排队/不通时接住
-//   CDN    jsDelivr 缓存约 12 小时，只在上面两条全挂时兜底，不参与常规竞速
+// 数据通道：国内直连优先，多线路并发竞速，谁先返回完整且较新的 JSON 就用谁。
+// 2026-12-27 实测（国内无 VPN 直连）：
+//   fcshen.github.io/data/feed.json  10s 以上且常中途截断（367KB 只到 311KB）
+//   gh-proxy / gcore.jsdelivr        2~4s 完整 367KB，带 CORS，分钟级新鲜
+// 所以不再把 GitHub 当唯一出口，国内镜像作为主力，Pages 作为较新数据的补充。
 const PAGES="data/feed.json";
 const RAW="https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json";
-const CDN="https://cdn.jsdelivr.net/gh/fcshen/news-radar@main/data/feed.json";
+const CHANNELS=[
+  "https://gh-proxy.com/https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json",
+  "https://gcore.jsdelivr.net/gh/fcshen/news-radar@main/data/feed.json",
+  "https://cdn.jsdelivr.net/gh/fcshen/news-radar@main/data/feed.json",
+  "https://ghproxy.net/https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json",
+  PAGES,
+  RAW
+];
 
-// 缓存键必须每轮都变，否则 CDN 会把 10 分钟前的副本原样发回来——
-// 这正是"刚推来的通知点开却找不到"的根因。用秒级参数，一次轮询一个键。
+// 同源 Pages 带秒级 ?t= 强制回源拿最新；镜像平时走 CDN 缓存（更快更稳、不穿透），
+// 只有手动刷新 / 深链重试时才递增 BUST 换键，避免每次 15 秒轮询都打穿镜像缓存。
 function bust(u){
-  return u + (u.indexOf("?")>=0?"&":"?") + "t=" + Math.floor(Date.now()/1000)
-            + (BUST ? "." + BUST : "");
+  const sep = u.indexOf("?")>=0 ? "&" : "?";
+  if(u === PAGES){
+    return u + sep + "t=" + Math.floor(Date.now()/1000) + (BUST ? "." + BUST : "");
+  }
+  return BUST ? u + sep + "b=" + BUST : u;
 }
 let BUST=0;   // 手动刷新/深层链接重试时递增，保证换一个缓存键，不吃回旧副本
 
@@ -349,31 +359,27 @@ async function load(manual){
   if(manual) btn.classList.add("spin");
   if(manual) BUST++;                       // 强制刷新要换缓存键，否则可能又拿回同一份旧数据
   const ctl=new AbortController();
-  const kill=setTimeout(()=>ctl.abort(),20000);
+  const kill=setTimeout(()=>ctl.abort(),12000);
   try{
-    // 两条并发，谁先给出完整数据就用谁；若先到的那份本身是旧的（raw 恒定旧 5 分钟），
-    // 再等最多 5 秒取较新的一份。90 秒是判新旧的分界线：数据侧 2 分钟一提交，
-    // 正常滞后应在 3 分钟以内，超过 90 秒就说明拿到的是缓存副本。
+    // 全部线路并发，谁先给出完整 JSON 就用谁；若先到的是过期缓存（>90s），
+    // 再等最多 4 秒从其它线路里挑 generated 最新的一份。
+    // 单线路 12 秒超时：国内镜像正常 2~4 秒，慢线路自动放弃，不拖死整页。
     const tag = u => grab(bust(u), ctl.signal)
       .then(j => ({j, g: Date.parse((j && j.generated) || "") || 0}));
-    const reqs = [tag(PAGES), tag(RAW)];
-    let j = null;
-    try{
-      let win = await Promise.any(reqs);
-      if(Date.now() - win.g > 90*1000){
-        const settled = await Promise.race([
-          Promise.allSettled(reqs),
-          new Promise(r=>setTimeout(()=>r(null),5000))
-        ]);
-        const all = (settled||[]).filter(r => r.status === "fulfilled").map(r => r.value);
-        if(all.length) win = all.reduce((a,b) => (b.g > a.g ? b : a), win);
-      }
-      j = win.j;
-    }catch(_){
-      // 上面两条都不通才轮到镜像和全量归档
-      try{ j = await grab(bust(CDN), ctl.signal); }
-      catch(__){ j = await grab("data/events.json", ctl.signal); }
+    const reqs = CHANNELS.map(tag);
+    let win = await Promise.any(reqs);
+    // 若先到的是过期缓存（>90s），或跟上次看到的一样旧（镜像缓存未刷新），
+    // 再等最多 3 秒从其它线路里挑 generated 最新的一份，避免一直吃旧副本。
+    const prev = Date.parse(GEN || "") || 0;
+    if(Date.now() - win.g > 90*1000 || (prev && win.g <= prev)){
+      const settled = await Promise.race([
+        Promise.allSettled(reqs),
+        new Promise(r=>setTimeout(()=>r(null),3000))
+      ]);
+      const all = (settled||[]).filter(r => r.status === "fulfilled").map(r => r.value);
+      if(all.length) win = all.reduce((a,b) => (b.g > a.g ? b : a), win);
     }
+    const j = win.j;
     ALL = Array.isArray(j) ? j : (j.events||[]);
     if(!Array.isArray(j) && j.total) TOTAL=j.total;
     if(!Array.isArray(j) && j.generated) GEN=j.generated;
@@ -382,11 +388,11 @@ async function load(manual){
   }catch(err){
     if(!ALL.length){
       const why = err && err.name==="AbortError"
-        ? "网络太慢，20 秒没下完"
+        ? "多条线路暂时都没响应"
         : "读不到数据（"+((err&&err.message)||"网络异常")+"）";
       $("list").innerHTML=`<div class="empty"><b>${why}</b><br>
-        点右上角刷新可重试，也会每分钟自动重试<br>
-        <small>国内网络访问 GitHub 时常有波动，开 VPN 会快很多</small></div>`;
+        点右上角刷新可重试，也会每 15 秒自动重连<br>
+        <small>已启用国内直连备用线路，无需 VPN</small></div>`;
     }
   }finally{
     clearTimeout(kill);

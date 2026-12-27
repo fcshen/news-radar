@@ -496,7 +496,7 @@ sources:
     tier: authority
     region: intl
     enabled: true
-    interval: 120
+    interval: 300
     limit: 15
     url: "https://www.coindesk.com/arc/outboundfeeds/rss/"
     skip:
@@ -641,14 +641,6 @@ sources:
     interval: 600
     url: "https://www.boj.or.jp/en/rss/whatsnew.xml"
 
-  - name: 美国能源署EIA
-    type: rss
-    tier: official
-    region: intl
-    enabled: true
-    interval: 600
-    url: "https://www.eia.gov/rss/todayinenergy.xml"
-
   # IMF 官网已对非浏览器请求返回 403，改用 SEC 执法公告（对中概/港股监管风险更直接）
   - name: 美国SEC
     type: rss
@@ -669,12 +661,14 @@ sources:
     url: "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=office-of-foreign-assets-control"
 
   # ===== 海外 · 商品与地缘垂直 =====
+  # EIA 官网 RSS 对所有非浏览器出口稳定 403（2026-12-27 实测，jina 也超时），
+  # 已由此源覆盖原油/天然气/能源市场；原 EIA 条目移除，避免每轮白等并报失败。
   - name: OilPrice
     type: rss
     tier: media
     region: intl
     enabled: true
-    interval: 300
+    interval: 180
     url: "https://oilprice.com/rss/main"
 
   # ISW 全站被 Cloudflare 拦（403），改用国防一号 + 中东观察
