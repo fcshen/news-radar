@@ -1,5 +1,55 @@
 [
  {
+  "id": "393830e7040b47aa",
+  "ts": "2026-12-27T11:48:28+08:00",
+  "title": "深圳市森林火险黄色预警信号",
+  "title_zh": "深圳市森林火险黄色预警信号",
+  "body": "深圳市森林防灭火指挥部和深圳市气象台2026年12月27日11时10分联合发布全市陆地森林火险黄色预警信号，预计我市天气将持续干燥，森林火险气象等级较高，林内可燃物较易燃烧，森林火灾较易发生。有关主管部门加大巡山护林力度，严格管制野外火源。（深圳天气）",
+  "summary": "深圳市发布森林火险黄色预警，预计天气干燥，森林火灾风险高。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpwzp0824280.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响户外活动，间接影响相关行业。",
+  "cluster_id": "a1ecdf13988c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11145175232558746246,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
+  "id": "98a563c12881ea6f",
+  "ts": "2026-12-27T11:47:22+08:00",
+  "title": "美联储纪要揭晓加息分歧，日本央行摘要牵动日元防线",
+  "title_zh": "",
+  "body": "美国初请或现失真，芯片法案悬念犹存，叠加俄乌停火再启与伊朗风险未消，跨年市场将如何定价？点击查看…",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/237905",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L3",
+  "impact": "",
+  "cluster_id": "9ff8b09dac73",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 52145942420732560,
+  "reason": "tier=55 ent=3['央行', '美联储'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "f0bf2693da19c258",
   "ts": "2026-12-27T11:46:30+08:00",
   "title": "机构：HBM需求不再高度依赖英伟达 明年占比将降至43%",
@@ -214,16 +264,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 94.2,
+  "score": 96.2,
   "level": "L3",
   "impact": "韩国央行政策调整可能影响韩元汇率及韩国股市。",
   "cluster_id": "bd171920ca02",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 14437082509406747282,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "tries": 1
  },
@@ -503547,58 +503598,6 @@
   "pushed": false,
   "sh": 18270574249498143695,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "e220820b4fa5d760",
-  "ts": "2026-12-18T18:10:20+08:00",
-  "title": "ST国晟：控股股东所持11.63%公司股份被轮候冻结",
-  "title_zh": "ST国晟：控股股东所持11.63%公司股份被轮候冻结",
-  "body": "ST国晟公告称，公司控股股东国晟能源持有公司股份8229.58万股，占公司总股本的12.47%。本次被轮候冻结股份合计7677.90万股，占其持股数量的93.30%，占公司总股本的11.63%，轮候冻结起始日为2026年12月17日，申请方为安徽省淮北市烈山区人民法院，系控股股东自身债务及为上市公司控股子公司担保的债务逾期所致。截至公告披露日，国晟能源累计被冻结股份7878.67万股，占其持股的95.74%、公司总股本的11.94%；累计被轮候冻结2.63亿股，占其持股的319.34%、公司总股本的39.82%；累计被标记350.92万股，合并合计占其持股的419.34%、公司总股本的52.28%。国晟能源累计质押股份占其持股的99.51%，目前该事项暂不影响公司生产经营及治理，但若后续无法解决，可能影响公司控制权稳定。国晟能源需履行业绩补偿义务合计1.30亿元，已支付9983.85万元，剩余3000万元需于2026年12月31日前支付。",
-  "summary": "ST国晟控股股东国晟能源所持11.63%股份被冻结，涉及自身债务及子公司担保债务。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "可能影响公司控制权稳定，需关注后续进展。",
-  "cluster_id": "506307ee7ef5",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7110777642256378789,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=12 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "f75cea56d7bfd3e8",
-  "ts": "2026-12-18T18:10:17+08:00",
-  "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-  "title_zh": "英国计划废除700年历史贵族院：接下来会发生什么？",
-  "body": "Labour leaders, as far back as the early 1900s, have sought to eliminate the unelected House of Lords.",
-  "summary": "英国工党领袖自20世纪初起寻求废除无选举权的贵族院。",
-  "url": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "9e7ca0b366c8",
-  "sources": [
-   "Al Jazeera",
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 13871669515095708148,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
