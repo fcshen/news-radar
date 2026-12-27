@@ -12,18 +12,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "052aa3a7fab1",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7952433267245056287,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "铁路运输效率提升，或影响相关物流股表现。"
  },
@@ -817,6 +818,32 @@
   "pushed": false,
   "sh": 5373930731453589304,
   "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "4028beec9466ab1e",
+  "ts": "2026-12-28T00:21:43+08:00",
+  "title": "规则收紧、整合加速、技术落地 2026年汽车产业进入规则与效率重建期",
+  "title_zh": "规则收紧、整合加速、技术落地 2026年汽车产业进入规则与效率重建期",
+  "body": "【规则收紧、整合加速、技术落地 2026年汽车产业进入规则与效率重建期】2026年，中国汽车产业在增长与调整交织中走到规则重建的节点。海南明确2030年禁售燃油车时间表、隐藏式门把手被写入强制国标、L3级自动驾驶进入限定路段试点、前11个月汽车出口首次突破千万辆……一系列标志性事件表明，行业正在告别以规模为单一尺度的扩张周期，进入以规则、效率和结构为关键的深度调整期。",
+  "summary": "2026年，中国汽车产业规则收紧，技术落地，进入深度调整期。",
+  "url": "https://finance.eastmoney.com/a/202612283965312759.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "15e323ac355a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17328251585751533070,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "汽车产业链相关公司受政策影响，需关注技术升级和整合进度。"
  },
  {
   "id": "4f8175ae16653e3b",
@@ -503730,31 +503757,5 @@
   "sh": 1081991089966630107,
   "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "df852b32cb3a9711",
-  "ts": "2026-12-18T20:30:00+08:00",
-  "title": "The Red Sea Could Become the Next Strait of Hormuz",
-  "title_zh": "红海可能成为下一个霍尔木兹海峡",
-  "body": "The next major conflict over the Red Sea may be much closer than it appeared even a few weeks ago. Ethiopia is pushing for access to Eritrea's coast, and Eritrea is preparing its defense. Fighting has intensified in northern Ethiopia, Eritrea is reportedly mobilizing troops, and the dispute is pulling in countries that have spent years competing for influence over the ports and shipping routes connecting the Red Sea to the Indian Ocean. This is another potential Hormuz setup developing at the southern end of the Red Sea. The regional alignments…",
-  "summary": "埃塞俄比亚寻求进入厄立特里亚海岸，双方紧张关系升级，涉及多个国家争夺红海至印度洋港口和航线。",
-  "url": "https://oilprice.com/Energy/Energy-General/The-Red-Sea-Could-Become-the-Next-Strait-of-Hormuz.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 91.2,
-  "level": "L2",
-  "impact": "区域紧张局势可能影响能源运输，对相关能源股和期货价格产生影响。",
-  "cluster_id": "01c536690545",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": true,
-  "sh": 9531908505261327386,
-  "reason": "tier=55 ent=2['red sea', 'hormuz'] pred=1 conv=0 combo=32 rel=39 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
  }
 ]
