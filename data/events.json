@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "392d590f4143045c",
+  "ts": "2026-12-27T19:25:00+08:00",
+  "title": "融资资金出逃股曝光（附名单）",
+  "title_zh": "融资资金出逃股曝光（附名单）",
+  "body": "【融资资金出逃股曝光（附名单）】近一周（12月18日至24日），A股融资余额窄幅震荡，由2.2万亿元上方小幅回落至最新的21845.53亿元。融资资金呈现净偿还态势，金额合计225.15亿元。",
+  "summary": "近一周A股融资余额小幅回落，融资资金净偿还225.15亿元。",
+  "url": "https://finance.eastmoney.com/a/202612273965246341.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "融资资金流向可能影响个股及市场情绪。",
+  "cluster_id": "8f0aa5796241",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1026623099665722447,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "ed317935d36b10dc",
   "ts": "2026-12-27T19:24:24+08:00",
   "title": "俄罗斯北极港口断电近一周，诺镍重要物流枢纽受影响",
@@ -258,16 +283,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 73.2,
+  "score": 75.2,
   "level": "L2",
   "impact": "",
   "cluster_id": "c2eb16f9f3db",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": true,
   "sh": 12947114464515352605,
-  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "tries": 1
  },
@@ -503616,32 +503642,6 @@
   "pushed": false,
   "sh": 12835202127734798207,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "ce9d8b20898838c6",
-  "ts": "2026-12-18T19:36:56+08:00",
-  "title": "健帆生物：全资子公司拟100万元受让泽维医疗100%股权",
-  "title_zh": "健帆生物：全资子公司拟100万元受让泽维医疗100%股权",
-  "body": "健帆生物公告称，公司全资子公司湖北健帆拟以自有资金100.00万元受让珠海泽维医疗科技有限公司100%股权，交易完成后泽维医疗将成为公司全资孙公司，纳入合并报表范围。泽维医疗董事黄河系公司实控人、董事长兼总裁董凡之弟，本次交易构成关联交易，关联董事已回避表决，无需提交股东会审议，不构成重大资产重组。本次交易有利于完善血液净化全产业链布局，不会对公司财务状况及经营成果产生重大影响。",
-  "summary": "健帆生物全资子公司拟以100万元受让泽维医疗100%股权，纳入合并报表。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuf1289316.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "可能影响血液净化产业链布局",
-  "cluster_id": "c5f501aa5e20",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 17337018116449514713,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=3",
   "engine": "primary"
  }
 ]
