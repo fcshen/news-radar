@@ -1,5 +1,54 @@
 [
  {
+  "id": "69296ba143fed7d0",
+  "ts": "2026-12-27T14:15:03+08:00",
+  "title": "伊朗总统向议会提交年度预算案",
+  "title_zh": "",
+  "body": "伊朗总统向议会提交年度预算案。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "a626f822ab0a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10651031199697986971,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "e225d24dbd22cf66",
+  "ts": "2026-12-27T14:14:28+08:00",
+  "title": "香港特区政府财政司司长陈茂波今日（27日）表示，在中央坚实支持、特区政府与社会各界齐心打拼下，香港今年的经济表现胜于预期",
+  "title_zh": "香港特区政府财政司司长陈茂波：香港经济表现胜于预期",
+  "body": "陈茂波指出，香港今年前三季度实质本地生产总值按年增长5.1%，是5年来同期最快；全年增长预测亦上调至4.8%。全球对人工智能相关电子产品的殷切需求，带动贸易强劲增长，内部需求及投资亦表现稳健。",
+  "summary": "香港前三季度GDP增长5.1%，全年增长预测上调至4.8%，贸易和内部需求增长强劲。",
+  "url": "https://wallstreetcn.com/livenews/3221300",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.6,
+  "level": "L0",
+  "impact": "香港经济向好可能提振相关行业表现，需关注对内地经济影响。",
+  "cluster_id": "7a5e50d36cfa",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11685472569874437658,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "838e7b14a5f4cc29",
   "ts": "2026-12-27T14:03:29+08:00",
   "title": "陈茂波：香港前三季度经济增速近5年最快",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "香港经济强劲或提振相关行业信心。",
   "cluster_id": "e64230d2abaa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7677295883967082037,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -88,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 17.7,
+  "score": 18.6,
   "level": "L0",
   "impact": "",
   "cluster_id": "51bcbdceb248",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16209789980714798136,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -249,6 +300,31 @@
   "pushed": false,
   "sh": 2404883721384639993,
   "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "03f85589c320e6bb",
+  "ts": "2026-12-27T13:51:42+08:00",
+  "title": "Malaysia’s UMNO Leader Says Party Will Rejoin Government",
+  "title_zh": "马来西亚UMNO将重返政府",
+  "body": "Malaysia’s United Malays National Organisation will return to Prime Minister Anwar Ibrahim’s cabinet, reversing its earlier decision to exit the government, party chief Ahmad Zahid Hamidi said on Sunday.",
+  "summary": "马来西亚UMNO党首表示将重返安瓦尔·易卜拉欣领导的政府。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-s-umno-leader-says-party-will-rejoin-government",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 40.8,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "4216eff978a8",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1163196635852732939,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503537,79 +503613,5 @@
   "pushed": false,
   "sh": 8045015678215301859,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "aa5d7c04a8fa3a9e",
-  "ts": "2026-12-18T18:29:32+08:00",
-  "title": "诺和诺德已获得美国批准，可销售其新一代减重注射剂，为希望获得比其重磅产品 Wegovy 通常减重效果更强的患者提供新选择",
-  "title_zh": "",
-  "body": "诺和诺德在一份声明中表示，该药物通用名为 cagrisema，在美国将以商品名Glemway销售。对于自费患者，公司将以149美元的一次性入门价提供部分剂量，后续剂量价格为299美元。诺和诺德未披露使用医保患者的费用。未来一年，Glemway 的商业成功对这家丹麦制药公司至关重要。诺和诺德需要借助这款新产品，与礼来市场领先的Zepbound展开竞争，同时又不能蚕食Wegovy的销售额。（彭博）",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3217536",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "95a32b8c4239",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11114605664070165306,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "a649578f54ec371c",
-  "ts": "2026-12-18T18:29:14+08:00",
-  "title": "锦富技术：股东赛尔新能源终止协议转让5%股份",
-  "title_zh": "锦富技术：股东赛尔新能源终止协议转让5%股份",
-  "body": "锦富技术公告，公司持股5%以上股东泰兴市赛尔新能源科技有限公司此前与浙江长风策企业管理有限公司签订《股份转让协议》，拟以6.2元/股转让其所持公司64955771股无限售流通股股份（占公司总股本的5%），交易总价款为4.03亿元。截至告知函出具日，上述协议转让事项尚未取得深圳证券交易所出具的《上市公司股份协议转让确认书》，未完成相关股份的过户登记手续。经双方协商一致，《股份转让协议》自2026年12月18日起解除，本次协议转让事项终止。",
-  "summary": "锦富技术股东赛尔新能源终止转让5%股份协议。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuf1237221.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "可能影响公司股权结构和股价波动。",
-  "cluster_id": "9cd82eae7ae5",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 18355770309793315957,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=2 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "7a177471e7117a51",
-  "ts": "2026-12-18T18:29:05+08:00",
-  "title": "何氏眼科：董事会聘任孙琦为董事会秘书",
-  "title_zh": "",
-  "body": "何氏眼科公告，公司第四届董事会第五次会议于2026年12月18日以通讯方式召开，应出席董事7名，实际出席董事7名，会议审议通过《关于聘任董事会秘书的议案》，同意聘任孙琦女士担任公司董事会秘书，任期自董事会审议通过之日起至第四届董事会届满之日止，表决结果为同意7票、反对0票、弃权0票。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuf1237138.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 10.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2d6819e83073",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12195868342193003469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
