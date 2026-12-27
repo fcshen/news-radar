@@ -1,5 +1,30 @@
 [
  {
+  "id": "b47eb1504f1ae7b4",
+  "ts": "2026-12-27T10:18:59+08:00",
+  "title": "玻利维亚总统：极端高温天气已致13人死亡",
+  "title_zh": "玻利维亚总统：极端高温天气已致13人死亡",
+  "body": "玻利维亚总统帕斯26日说，该国南部塔里哈省近日遭遇的极端高温天气已致13人死亡。帕斯26日在社交媒体上发文说，受超级厄尔尼诺现象引发的相关极端高温天气影响，塔里哈省贝尔梅霍和比亚蒙特斯已有13人死亡。他向死者家属表示慰问。该国气象部门的数据显示，比亚蒙特斯近日最高气温持续超过40摄氏度，最高达44.2摄氏度。（新华社）",
+  "summary": "玻利维亚塔里哈省遭遇极端高温，已导致13人死亡。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfpstr0906782.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "可能影响南美地区经济活动，需关注相关产业链影响。",
+  "cluster_id": "262219bd33e5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7943352091062717218,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "5832b895a64553a8",
   "ts": "2026-12-27T10:17:30+08:00",
   "title": "马斯克：SpaceX将尽快向美国所有在上周首次转账之后认领账户的儿童每人转让2股股票",
@@ -62,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响科技板块及相关产业链公司人才战略布局。",
   "cluster_id": "f163e252c59b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9855728751658746425,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -365,16 +391,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "",
   "cluster_id": "b627808d388f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17939759137986711876,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503561,30 +503588,5 @@
   "pushed": false,
   "sh": 9417379393195117059,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
- },
- {
-  "id": "b4c2a0c18e23b257",
-  "ts": "2026-12-18T18:00:32+08:00",
-  "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-  "title_zh": "CoreWeave：支撑AI繁荣的数据中心巨头，债务高筑",
-  "body": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-  "summary": "CoreWeave将数据中心业务发展壮大，为微软、OpenAI、英伟达等提供服务，目前面临巨额债务。",
-  "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-  "source": "NYT Business",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "数据中心行业债务风险可能影响相关产业链",
-  "cluster_id": "703756eb328f",
-  "sources": [
-   "NYT Business"
-  ],
-  "pushed": false,
-  "sh": 343409557456413379,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
