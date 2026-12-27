@@ -1,5 +1,55 @@
 [
  {
+  "id": "34e61ac59a909e08",
+  "ts": "2026-12-27T15:57:07+08:00",
+  "title": "三星发生数据泄露，1600多份信息被外泄",
+  "title_zh": "三星发生数据泄露，1600多份信息被外泄",
+  "body": "金十数据12月27日讯，韩媒报道称，三星电子发生数据泄露，超过1600条记录外泄，包含员工手机号等个人信息。个人信息保护委员会在收到该议员办公室的信息后，已于12月23日对本次攻击展开调查。事件报告显示，黑客从三星芯片部门一家外包商的代码仓库窃取数字证书，利用该证书登录三星内部文档共享平台并下载文件。",
+  "summary": "三星电子数据泄露，1600多条记录外泄，含员工个人信息。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能影响三星电子声誉及供应链安全。",
+  "cluster_id": "627b2f90f8ef",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1338804219765002939,
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "a66937a47248f01c",
+  "ts": "2026-12-27T15:56:32+08:00",
+  "title": "兴发集团：持股5%以上股东拟增持2亿-3.5亿元股份",
+  "title_zh": "兴发集团：持股5%以上股东拟增持2亿-3.5亿元股份",
+  "body": "兴发集团公告称，公司持股5%以上股东浙江金帆达生化股份有限公司，当前持有公司股份1.76亿股，持股比例14.72%，拟自公告披露之日起6个月内，通过上交所集中竞价交易方式，使用银行专项贷款及自有资金增持公司A股股份，增持金额不低于2亿元、不超过3.5亿元，不设增持价格区间，将择机实施。浙江金帆达已获中国银行杭州分行最高3亿元的增持专项贷款承诺，贷款期限不超过3年。本次增持不触及要约收购，不会导致公司控股股东及实控人变化，增持计划存在无法实施的风险。",
+  "summary": "兴发集团股东浙江金帆达拟增持2-3.5亿元股份，不设价格区间。",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqiri0711709.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "可能引发市场关注，影响股价波动。",
+  "cluster_id": "d047cbe5e7a6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13898013390289387884,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=8 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6df55c4c74b08e24",
   "ts": "2026-12-27T15:55:27+08:00",
   "title": "全国首条8英寸硅光量产线落地苏州",
@@ -12,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "半导体设备行业可能受益",
   "cluster_id": "3e4358332223",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 16839467607969073921,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -46,6 +97,55 @@
   ],
   "pushed": false,
   "sh": 12147420729679847809,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "355e158af8dfe1d5",
+  "ts": "2026-12-27T15:53:12+08:00",
+  "title": "（走进中国乡村）长三角“菜园子”冬日采收忙 产品畅销海内外",
+  "title_zh": "",
+  "body": "中新社安徽马鞍山12月27日电 题：长三角“菜园子”冬日采收忙 产品畅销海内外",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755580.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "883c002dbe41",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 4680451993630245720,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "946066b9d0548b00",
+  "ts": "2026-12-27T15:52:14+08:00",
+  "title": "入珠融湾 大湾区工程清花高速建成通车",
+  "title_zh": "入珠融湾 大湾区工程清花高速建成通车",
+  "body": "中新网广东清远12月27日电 (记者 蔡敏婕)清远清新至广州花都高速公路(以下简称“清花高速”)通车活动27日在广东省清远市清城区清花大桥举行，这条串联广州、清远两市三区七镇的广清新通道正式开通，清远清新至广州花都通行时间缩短约20分钟，粤港澳大湾区北部高速路网再添关键一链。",
+  "summary": "清花高速通车，缩短广州、清远通行时间约20分钟。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755579.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "可能促进区域物流效率，影响相关物流股表现。",
+  "cluster_id": "17f12c1efea2",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 163011799306748507,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
@@ -1303,17 +1403,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "可能影响投资者对生益科技股票的估值和交易行为。",
   "cluster_id": "74c3c142c0f4",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14250271572843038753,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -503525,106 +503626,5 @@
   "pushed": false,
   "sh": 8210327133151015416,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "9b078dee1896b0dc",
-  "ts": "2026-12-18T18:54:04+08:00",
-  "title": "瑞安航空首席执行官：可以肯定的是，我们将继续尝试抓住油价下跌的机会进一步进行对冲",
-  "title_zh": "",
-  "body": "瑞安航空首席执行官：可以肯定的是，我们将继续尝试抓住油价下跌的机会进一步进行对冲。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0660289.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "46fdf6505032",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6609809388363164370,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "306bda68925f61be",
-  "ts": "2026-12-18T18:53:59+08:00",
-  "title": "安德利：拟1.18亿元出售礼泉安德利100%股权",
-  "title_zh": "安德利：拟1.18亿元出售礼泉安德利100%股权",
-  "body": "安德利公告，公司全资子公司白水安德利拟将其持有的礼泉安德利果蔬汁有限公司100%股权转让予烟台联发水产有限公司，交易价格为1.18亿元，定价参照评估报告经双方协商确定。本次交易完成后，礼泉安德利不再纳入公司合并报表范围。截至公告披露日，本次交易尚未完成交割，须在满足若干交割先决条件、受让方支付交易对价后方可完成。本次交易不构成关联交易，亦不构成重大资产重组，无需提交股东会审议。",
-  "summary": "安德利拟以1.18亿元出售礼泉安德利100%股权，交易未完成交割。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuf1258665.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "公司资产结构变动，关注后续财务影响。",
-  "cluster_id": "d2c7d9fde3bb",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13503203447534542419,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "0c80550010b3fdde",
-  "ts": "2026-12-18T18:53:51+08:00",
-  "title": "晶方科技：拟发行境外上市外资股（H股）股票并申请在香港联交所主板挂牌上市",
-  "title_zh": "",
-  "body": "晶方科技：拟发行境外上市外资股（H股）股票并申请在香港联交所主板挂牌上市。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3217574",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7d54e76cedf0",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2325830429938109046,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "e7b3c207373dcc3b",
-  "ts": "2026-12-18T18:53:38+08:00",
-  "title": "欧洲天然气录得伊朗战事以来最长周度连跌",
-  "title_zh": "欧洲天然气录得伊朗战事以来最长周度连跌",
-  "body": "欧洲天然气价格有望创下 2 月以来最长连跌周，充足供应压制行情，资金在假期前了结多头头寸。基准期货周五虽然上涨，但仍有望连续第五周收跌，是伊朗冲突冲击全球能源市场以来持续时间最长的一轮回落。美国天然气出口创纪录、中东供气恢复、亚洲需求走弱共同推动价格下行，目前价格接近近四个月低点。欧洲天然气管网体系仍偏脆弱。当前库存处于同期历史低位，中东冲突持续，天气预报反复波动，行情震荡。价格依旧较去年同期高出一倍以上。汇丰油气分析师萨德南・阿里本周在报告中表示：“市场仍面临天气冲击与供应中断的潜在风险。”",
-  "summary": "欧洲天然气价格连续五周下跌，创伊朗战事以来最长连跌周。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0660053.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
-  "impact": "欧洲天然气价格波动可能影响能源相关ETF表现。",
-  "cluster_id": "94f07b9fdb06",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3590734651027572236,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
  }
 ]
