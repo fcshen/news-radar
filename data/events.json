@@ -1,5 +1,31 @@
 [
  {
+  "id": "81349d98288f31de",
+  "ts": "2026-12-28T06:30:10+08:00",
+  "title": "2 big things we're watching in the stock market in the week ahead",
+  "title_zh": "美联储12月会议纪要下周重点关注",
+  "body": "The Federal Reserve's December meeting minutes are the main event.",
+  "summary": "美联储12月会议纪要下周公布。",
+  "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "faea52b88554",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": false,
+  "sh": 10650036089357216346,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响美联储政策预期，进而影响市场情绪。"
+ },
+ {
   "id": "8c6469141e4c682e",
   "ts": "2026-12-28T06:27:27+08:00",
   "title": "12月27日，黎巴嫩真主党高级军事指挥官阿布·伊萨的葬礼在黎首都贝鲁特南郊举行",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "2dc16706a2bf",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9288884296342451007,
-  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "3b0b8f9bd6236feb",
@@ -36,16 +63,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：相关标的现货波动与资金占用可能变化，交易所风控趋严时活跃度或下降｜基金：挂钩对应品种的商品 ETF 与结构化产品跟随调整，杠杆产品需留意｜期货：期货合约保证金、持仓限额与交割规则直接改变资金成本与博弈结构",
   "cluster_id": "cls:2573833",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14042790025100556838,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "MOM产品可能增加机构资金配置选择，影响市场资金流向。"
  },
@@ -87,16 +115,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "cls:2573832",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14339499800674777360,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "市场情绪改善，ETF资金流入，期货交易者关注政策动向。"
  },
@@ -456,18 +485,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7c5c5788730a",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17560857607175796024,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary"
  },
  {
@@ -612,17 +643,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "6dae9eb17bdf",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17492970152132061508,
-  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['霍尔木兹'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "f90e3bc4d88219c2",
@@ -637,17 +669,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cd4e88f26abb",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1626823912193640465,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "3267ed11d4cc155c",
@@ -503801,31 +503834,6 @@
   ],
   "pushed": false,
   "sh": 5959961135589620199,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "107d851ec65ccde3",
-  "ts": "2026-12-18T21:12:27+08:00",
-  "title": "Agnico Eagle converts W2 Critical Minerals receipts to shares",
-  "title_zh": "阿格尼科艾格将W2关键矿产收入转为股份",
-  "body": "",
-  "summary": "阿格尼科艾格将W2关键矿产收入转为公司股份。",
-  "url": "https://www.investing.com/news/company-news/agnico-eagle-converts-w2-critical-minerals-receipts-to-shares-93CH-5094999",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响相关矿产类ETF和期货价格。",
-  "cluster_id": "e88112f8926e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 17552592881648640317,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
