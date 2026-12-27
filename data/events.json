@@ -1,5 +1,78 @@
 [
  {
+  "id": "95fc54f1fbb645e5",
+  "ts": "2026-12-28T07:01:32+08:00",
+  "title": "WTI原油周一小幅高开0.17%",
+  "title_zh": "",
+  "body": "WTI原油周一小幅高开0.17%。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "b84c87c187e1",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14178452916284186701,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "9e6f39e0c71c081a",
+  "ts": "2026-12-28T07:00:38+08:00",
+  "title": "财联社12月28日电，美股股指期货低开，其中纳指期货跌0.1%。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2573837?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2573837",
+  "sources": [
+   "财联社电报",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 10558254127269883303,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+ },
+ {
+  "id": "ff730844659de42a",
+  "ts": "2026-12-28T07:00:04+08:00",
+  "title": "钯金期货日内涨1%，现报942.00美元/盎司",
+  "title_zh": "",
+  "body": "钯金期货日内涨1%，现报942.00美元/盎司。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrrkt0341912.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "132747c555eb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4939998753832872675,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "1f67b68debff66c4",
   "ts": "2026-12-28T06:55:35+08:00",
   "title": "Mistral AI：已与相关当局进行独立调查，受影响客户正在被直接通知",
@@ -900,10 +973,11 @@
   "sources": [
    "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 16796608121955459163,
   "reason": "tier=55 ent=2['以色列', '真主党'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "71e2b3768e05afa0",
@@ -503767,80 +503841,5 @@
   "sh": 6156184110687386664,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "c8328fdf7535e4ae",
-  "ts": "2026-12-18T21:14:47+08:00",
-  "title": "中国北方首次船对船LNG加注作业在天津港完成",
-  "title_zh": "中国北方首次船对船LNG加注作业在天津港完成",
-  "body": "中新社天津12月18日电 (记者 王君妍)液化天然气(LNG)加注船“海洋石油302”轮18日在天津港为双燃料汽车滚装船“桂江口”轮加注2550立方米LNG。",
-  "summary": "天津港完成北方首次船对船LNG加注，加注2550立方米。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751325.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "LNG加注业务可能影响相关能源股表现。",
-  "cluster_id": "bf0bb4df93f2",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 16127927002809825412,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4ff8edd9c60cc805",
-  "ts": "2026-12-18T21:14:26+08:00",
-  "title": "珠免集团：拟发行股份及支付现金购买免税公司49%股权，尽职调查审计评估持续推进",
-  "title_zh": "珠免集团：拟发行股份及支付现金购买免税公司49%股权，尽职调查审计评估持续推进",
-  "body": "珠免集团公告，公司筹划以发行股份及支付现金方式购买珠海投资控股有限公司持有的珠海市免税企业集团有限公司26%股权及珠海康格投资有限公司持有的免税公司23%股权并募集配套资金，本次交易构成关联交易。2026年11月25日，公司董事会审议通过相关预案。截至本公告披露日，本次交易涉及的尽职调查、审计和评估等相关工作正在持续推进中。此外，公司此前向珠海投捷控股有限公司转让珠海格力房产有限公司100%股权，截至本公告披露日，公司已收到投捷控股支付的第二期款项16.55亿元及相应利息。",
-  "summary": "珠免集团拟收购免税公司49%股权，尽职调查等持续进行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0616498.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "可能影响相关公司股价及行业动态。",
-  "cluster_id": "72a235d82089",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 11878705072535127244,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=8 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1c98b41ab6b39d5a",
-  "ts": "2026-12-18T21:14:18+08:00",
-  "title": "埃克森美孚美股盘前跌超2%",
-  "title_zh": "",
-  "body": "埃克森美孚美股盘前跌超2%，现报146.67美元。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261218/c683057191.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f83a80aa646a",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14040381708580989907,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  }
 ]
