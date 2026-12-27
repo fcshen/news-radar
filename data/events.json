@@ -111,17 +111,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "2cec368e8955",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 1226535303022220175,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "065aa72d5386f043",
+  "ts": "2026-12-27T21:27:13+08:00",
+  "title": "Goldman’s 10 questions for 2026: What they predicted vs. what actually happened",
+  "title_zh": "高盛2026年10问：预测与实际发生对比",
+  "body": "",
+  "summary": "高盛回顾其对2026年的预测与实际结果对比。",
+  "url": "https://www.investing.com/news/economy-news/goldmans-10-questions-for-2026-what-they-predicted-vs-what-actually-happened-5104195",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "8818296c5f67",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 4829627815619315956,
+  "reason": "tier=55 ent=1['goldman'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "0595254e11c7e5d8",
@@ -236,16 +262,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 96.0,
+  "score": 100.0,
   "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "33ea637342c2",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "Investing.com",
+   "中东观察AlMonitor"
   ],
   "pushed": true,
   "sh": 2696745365638743094,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=4 burst=5",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "以色列央行政策变动可能影响区域经济及金融市场。"
@@ -503655,30 +503683,5 @@
   "sh": 13777568004541426528,
   "reason": "tier=55 ent=2['央行', '日本央行'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
   "tries": 1
- },
- {
-  "id": "cc18c3af5c431db4",
-  "ts": "2026-12-18T20:01:31+08:00",
-  "title": "SHARONAI：该融资是预期中的第二笔GPU融资，将支持到2026年和2027年部署超过68,000个英伟达GPU",
-  "title_zh": "",
-  "body": "SHARONAI：该融资是预期中的第二笔GPU融资，将支持到2026年和2027年部署超过68,000个英伟达GPU。",
-  "summary": "SHARONAI：该融资是预期中的第二笔GPU融资，将支持到2026年和2027年部署超过68,000个英伟达GPU。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0575441.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4ab0d8ae8682",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3378276048438562968,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template"
  }
 ]
