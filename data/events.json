@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "79f616ab2e14",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6157150444354043057,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "11c03b3cb6e687bc",
@@ -211,18 +212,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "000274825447",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 14376519187628900736,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "中东地区地缘政治紧张，可能影响能源市场。"
  },
@@ -510,17 +512,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 16.8,
+  "score": 17.7,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "803ec70b669d",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 17794949295404838518,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b24d7422c1d25ab5",
