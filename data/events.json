@@ -1,5 +1,30 @@
 [
  {
+  "id": "c0d9713046a51d38",
+  "ts": "2026-12-27T22:33:34+08:00",
+  "title": "喀麦隆官方声明称，在一场演唱会开始前的体育场踩踏事件中，至少有21人死亡",
+  "title_zh": "",
+  "body": "喀麦隆官方声明称，在一场演唱会开始前的体育场踩踏事件中，至少有21人死亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-27/detail-inkfqynx5567884.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cbeb92bf7703",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3496802986529679505,
+  "reason": "与市场无关"
+ },
+ {
   "id": "b213fad89e62127d",
   "ts": "2026-12-27T22:32:28+08:00",
   "title": "上海警方通报“16岁女生持刀伤人”",
@@ -936,17 +961,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 66.2,
+  "score": 68.2,
   "level": "L1",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "c630170844dc",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7212049606388794180,
-  "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "fd309c6b8c63358b",
@@ -503690,30 +503716,5 @@
   "pushed": false,
   "sh": 13982652279616875536,
   "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "903d2c71eeb8a147",
-  "ts": "2026-12-18T20:07:17+08:00",
-  "title": "UN votes on terms of peacekeepers’ exit. What that means for Lebanon",
-  "title_zh": "联合国投票决定维和部队撤离条件。对黎巴嫩的影响",
-  "body": "Beirut wants UNIFIL to stay to monitor hostilities and support aid delivery in Israel-occupied southern Lebanon.",
-  "summary": "联合国投票决定维和部队撤离条件，贝鲁特希望联合国部队继续留在黎巴嫩南部以监控敌对行动和支持援助。",
-  "url": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0bd639c4604f",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 14213396066497599732,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
