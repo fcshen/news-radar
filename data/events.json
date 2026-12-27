@@ -1,5 +1,29 @@
 [
  {
+  "id": "48f020a2c7c7b855",
+  "ts": "2026-12-28T01:22:46+08:00",
+  "title": "美国媒体：两支乌克兰军事单位参与了2024年推翻叙利亚阿萨德政权的攻势，他们和叙利亚反对派武装协同行动，参与攻占阿勒颇以",
+  "title_zh": "",
+  "body": "及袭击俄军基地的行动。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreun5671082.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "0e2d390ee387",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1162224540016301763,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f391382d01f7625c",
   "ts": "2026-12-28T01:17:29+08:00",
   "title": "欧洲第二大电信公司沃达丰遭遇网络攻击",
@@ -416,18 +440,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 63.2,
+  "score": 65.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "99bbb652f6e2",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 11968882945972426264,
-  "reason": "tier=55 ent=2['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=2['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张局势可能影响市场情绪。"
  },
@@ -503731,31 +503756,6 @@
   "pushed": false,
   "sh": 762843381531806742,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "64b71030533dd139",
-  "ts": "2026-12-18T20:30:11+08:00",
-  "title": "Chinese idiom ‘people mountain people sea’ enters Oxford dictionary",
-  "title_zh": "成语“人山人海”进入牛津词典",
-  "body": "The phrase “people mountain people sea” – a direct translation of a Chinese idiom – has entered one of the English language’s most authoritative dictionaries. State media have framed the addition as a sign of China’s growing cultural influence, while online reactions mix pride and mild scepticism. Communist Party newspaper Guangming Daily reported that the English phrase, a word-for-word rendering of the Chinese expression ren shan ren hai, meaning “a huge crowd of people”, was added to the...",
-  "summary": "成语“人山人海”被收录进牛津词典，被视为中国文化影响力扩大的标志。",
-  "url": "https://www.scmp.com/news/china/article/3378570/chinese-idiom-people-mountain-people-sea-enters-oxford-dictionary",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f4241109a757",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 12279131422323238682,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
