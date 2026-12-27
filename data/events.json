@@ -2281,16 +2281,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 59.7,
+  "score": 61.4,
   "level": "L1",
   "impact": "",
   "cluster_id": "32d53ff83c23",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 203792892706368136,
-  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=2['israel', 'hezbollah'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
