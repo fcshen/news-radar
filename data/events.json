@@ -25,6 +25,31 @@
   "engine": "primary"
  },
  {
+  "id": "d92fd6ce72da2092",
+  "ts": "2026-12-27T13:02:53+08:00",
+  "title": "普京签令，宣布征召28.6万俄公民参军服役",
+  "title_zh": "普京签令征召28.6万俄公民参军",
+  "body": "中新网12月27日电 综合俄罗斯媒体报道，俄罗斯总统普京25日签署总统令，宣布征召28.6万俄公民参军服役。该总统令自签署之日起生效，目前已在俄法律信息网站公布。",
+  "summary": "普京签署总统令，征召28.6万俄公民参军。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755529.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "地缘政治紧张可能影响能源市场。",
+  "cluster_id": "fdf38300c2ed",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 6192105021469529585,
+  "reason": "tier=55 ent=1['普京'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "58e223fd57caacc6",
   "ts": "2026-12-27T13:00:32+08:00",
   "title": "Botswana Minister on De Beers and Diamond Outlook",
@@ -3753,16 +3778,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "国际局势紧张可能影响全球金融市场。",
   "cluster_id": "9c1d3c4e10ae",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 10579240861041799041,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503583,30 +503609,6 @@
   ],
   "pushed": false,
   "sh": 8953118705635382619,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "9527d19bdb486311",
-  "ts": "2026-12-18T18:22:27+08:00",
-  "title": "福瑞医科(300049)：福瑞医科：福瑞医科：简式权益变动报告书",
-  "title_zh": "",
-  "body": "福瑞医科(300049)：福瑞医科：福瑞医科：简式权益变动报告书",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-18/73efbd5c-0060-4d3f-8d16-ed53e6b17c0d.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "43bfe61e1b02",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 13079808752998280467,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
