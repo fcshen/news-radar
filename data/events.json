@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "可能影响环保和农业相关板块动态",
   "cluster_id": "7dbfb9397fd3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 765993364385955929,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -420,6 +421,31 @@
   "pushed": false,
   "sh": 3519085203776081169,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "633574cee27348cf",
+  "ts": "2026-12-27T11:55:34+08:00",
+  "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+  "title_zh": "塞尔维亚总统选举在致命工厂爆炸阴影下进行",
+  "body": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+  "summary": "塞尔维亚总统选举因致命工厂爆炸受影响，学生支持候选人领先。",
+  "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "ea39e9195f6e",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10517264415787591725,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -503577,29 +503603,5 @@
   "sh": 9233926932056516776,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
- },
- {
-  "id": "13de0bb2193af2fd",
-  "ts": "2026-12-18T18:15:37+08:00",
-  "title": "瑞安航空首席执行官表示，即便油价维持在当前水平，明年的燃油支出仍将增加约10亿欧元",
-  "title_zh": "",
-  "body": "瑞安航空首席执行官表示，即便油价维持在当前水平，明年的燃油支出仍将增加约10亿欧元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcvf5965310.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 18.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "682cad7a00a9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8672988880084750363,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3"
  }
 ]
