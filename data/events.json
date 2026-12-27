@@ -1,5 +1,30 @@
 [
  {
+  "id": "3a69e73822625059",
+  "ts": "2026-12-27T15:38:02+08:00",
+  "title": "欧安组织拟定轮值主席国安排 暂免“政治瘫痪”",
+  "title_zh": "欧安组织拟定轮值主席国安排 暂免“政治瘫痪”",
+  "body": "金十数据12月27日讯，瑞士外交部长伊尼亚齐奥·卡西斯26日晚在社交平台X上宣布，欧洲安全与合作组织（欧安组织）已就未来4年轮值主席国安排方案达成共识。该协议在欧安组织现任轮值主席国瑞士一年任期临近结束前达成，只要在截至12月31日的5天“沉默期”内无成员反对，即视为通过，打破了威胁该组织正常运行乃至未来存续的僵局。",
+  "summary": "欧安组织就未来4年轮值主席国安排达成共识，打破政治僵局。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "81db4889838a",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11644081968787775873,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1d9b53126aaf541f",
   "ts": "2026-12-27T15:37:55+08:00",
   "title": "古巴各界反对美国对古军事威胁",
@@ -61,17 +86,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "金饰需求增加可能影响相关产业链公司业绩。",
   "cluster_id": "48623b1c27a4",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11853125227586156746,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -162,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "可能影响相关股票交易情绪，需关注复牌后股价表现。",
   "cluster_id": "3295484c24d7",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16348616913990836926,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -1136,16 +1163,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "中东地区地缘政治紧张，可能影响相关地区资产价格。",
   "cluster_id": "f128abf2d154",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5662077078906748939,
-  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['真主党'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -4373,7 +4401,8 @@
   "impact": "可能影响户外活动，间接影响相关行业。",
   "cluster_id": "a1ecdf13988c",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11145175232558746246,
@@ -503579,31 +503608,5 @@
   "pushed": false,
   "sh": 5947005309741462888,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "984590dce73ef034",
-  "ts": "2026-12-18T18:48:38+08:00",
-  "title": "Bank of England’s Mann favours early rate hikes to see off inflation risks",
-  "title_zh": "英格兰银行曼恩：青睐提前加息应对通胀风险",
-  "body": "",
-  "summary": "英格兰银行官员曼恩表示，为应对通胀风险，倾向于提前加息。",
-  "url": "https://www.investing.com/news/economy-news/bank-of-englands-mann-favours-early-rate-hikes-to-see-off-inflation-risks-5094662",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 90.2,
-  "level": "L2",
-  "impact": "可能影响市场对加息预期的反应。",
-  "cluster_id": "4284222e4ba5",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": true,
-  "sh": 267472172696799777,
-  "reason": "tier=55 ent=1['bank of england'] pred=2 conv=0 combo=31 rel=37 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "tries": 1
  }
 ]
