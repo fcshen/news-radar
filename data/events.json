@@ -1,5 +1,31 @@
 [
  {
+  "id": "41cca9b4624e6c3e",
+  "ts": "2026-12-27T21:38:13+08:00",
+  "title": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
+  "title_zh": "（年终特稿）投资中国共享机遇 侨界与中国经济同行",
+  "body": "中新社北京12月27日电 (记者 门睿)回望2026年，从引资引智投资中国，到精准助力中企出海，再到在华创业共享机遇，侨界力量以多种方式参与中国经济发展，助力中外经贸往来。",
+  "summary": "侨界以多种方式参与中国经济发展，助力中外经贸往来。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755701.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "94ac9d293a5b",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 17518206844847528586,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "侨资企业表现可能影响相关板块表现。"
+ },
+ {
   "id": "f4fc9858ad852cbd",
   "ts": "2026-12-27T21:32:17+08:00",
   "title": "沃达丰表示，部分用户信息被第三方获取",
@@ -138,11 +164,12 @@
   "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
   "cluster_id": "cls:2573773",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12624351305367185935,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=40 sev=8 pct=0 op=Y spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响相关行业投资，需关注制造业PMI及消费税调整对市场的影响。"
  },
@@ -175,9 +202,9 @@
   "id": "1e31f886f02517f3",
   "ts": "2026-12-27T21:18:09+08:00",
   "title": "Bank of Israel Governor Yaron to Step Down by March",
-  "title_zh": "以色列央行行长雅龙将于3月卸任",
+  "title_zh": "以色列央行行长亚隆将于3月辞职",
   "body": "Bank of Israel Governor Amir Yaron said he’ll step down by March, ending an eight-year tenure in which he helped the economy weather the Covid pandemic, elections and an ongoing multi-front war.",
-  "summary": "",
+  "summary": "以色列央行行长亚隆宣布将于3月辞职，结束其八年的任期。",
   "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march",
   "source": "Bloomberg Markets",
   "tier": "authority",
@@ -191,9 +218,12 @@
   "sources": [
    "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 2696745365638743094,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "以色列央行政策变动可能影响区域经济及金融市场。"
  },
  {
   "id": "af3e1a96898f336f",
@@ -727,6 +757,32 @@
   "pushed": false,
   "sh": 17418307855697967144,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "096e106191339faa",
+  "ts": "2026-12-27T20:58:05+08:00",
+  "title": "Israel Kills Hezbollah Military Chief as Mideast Tensions Flare",
+  "title_zh": "以色列击毙真主党军事首领 中东紧张局势升级",
+  "body": "Tensions erupted across the Middle East over the weekend, with Israel escalating its fight against Hezbollah in Lebanon and Iran-backed proxy groups involved in confrontations in Saudi Arabia and Iraq.",
+  "summary": "以色列对真主党在黎巴嫩及伊朗支持的代理组织在沙特和伊拉克的冲突中升级军事行动。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "db17278cb6a3",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 12805504741281782828,
+  "reason": "tier=80 ent=2['israel', 'hezbollah'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "中东地缘政治紧张可能影响能源市场。"
  },
  {
   "id": "2cd8e21d43e7cca9",
@@ -1388,7 +1444,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6ca9af66a512",
@@ -1396,11 +1452,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6961010565907240791,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1"
  },
  {
   "id": "94987c2e3ecf38e1",
@@ -503620,54 +503677,6 @@
   ],
   "pushed": false,
   "sh": 3056243253480539103,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d8b905e440ad3ec9",
-  "ts": "2026-12-18T20:01:10+08:00",
-  "title": "欧洲央行管委温施：随着欧洲央行在预测中更加充分地考虑实际工资因素，对央行的经济预测比以往更有信心",
-  "title_zh": "",
-  "body": "欧洲央行预测显示通胀将实现软着陆。2.3%接近2%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "7a4bb6828c72",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1062692458685682892,
-  "reason": "tier=55 ent=2['央行', '欧洲央行'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "af8520c374203371",
-  "ts": "2026-12-18T20:01:06+08:00",
-  "title": "洲际交易所（ICE）的大宗商品可追溯平台获得荷兰批准",
-  "title_zh": "",
-  "body": "洲际交易所（ICE）的大宗商品可追溯平台获得荷兰批准。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkae5889214.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "701b727119c4",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1771332477801345262,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
