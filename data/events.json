@@ -1,5 +1,31 @@
 [
  {
+  "id": "09ac99d4004f0b10",
+  "ts": "2026-12-28T06:02:36+08:00",
+  "title": "1. 泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+  "title_zh": "泽连斯基：乌首次使用本国弹道导弹打击俄境内目标",
+  "body": "2. 普京：希望乌克兰实现和平 俄方愿恢复与欧洲全面关系。3. 斯洛伐克总理：乌克兰通往欧盟的道路将需要多年时间。4. 克里姆林宫发言人佩斯科夫表示，伦敦正试图向俄罗斯冻结资产伸手，并在考虑多种行动方案。",
+  "summary": "乌克兰首次使用本国弹道导弹打击俄境内目标，普京表示希望乌克兰实现和平。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "59e144cbc91e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 778526957469721668,
+  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张，可能影响市场情绪。"
+ },
+ {
   "id": "4f4e6eb4671d7cb7",
   "ts": "2026-12-28T06:02:01+08:00",
   "title": "美联储明年1月加息25个基点的概率为85%",
@@ -26,6 +52,32 @@
   "tries": 1,
   "engine": "primary",
   "impact_ai": "可能影响市场对美元加息预期，进而影响汇率及资产价格。"
+ },
+ {
+  "id": "26115e40902efcae",
+  "ts": "2026-12-28T06:01:53+08:00",
+  "title": "汇市盘初，美元指数DXY微涨0.03%，报106.16；澳元兑美元AUD/USD跌0.3%，报0.65",
+  "title_zh": "汇市盘初，美元指数DXY微涨0.03%，报106.16；澳元兑美元AUD/USD跌0.3%，报0.65",
+  "body": "汇市盘初，美元指数DXY微涨0.03%，报106.16；澳元兑美元AUD/USD跌0.3%，报0.65。",
+  "summary": "美元指数微涨，澳元兑美元下跌。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "9964daf8c30f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14504195012910449134,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "美元走强可能影响部分出口企业利润，澳元下跌可能影响相关投资收益。"
  },
  {
   "id": "e8e45e7ad468192b",
@@ -503760,55 +503812,5 @@
   "pushed": false,
   "sh": 5952336486012825187,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5"
- },
- {
-  "id": "7453b14e4f4bb4af",
-  "ts": "2026-12-18T21:07:47+08:00",
-  "title": "Grace Meng reports Alphabet stock purchases in two accounts",
-  "title_zh": "谷歌母公司Alphabet股票在两账户购买",
-  "body": "",
-  "summary": "谷歌母公司Alphabet在两个账户购买股票。",
-  "url": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-stock-purchases-in-two-accounts-93CH-5094991",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能引发投资者对科技股的关注。",
-  "cluster_id": "c481916093d1",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1770184316488216285,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "45a622ff245e7f6a",
-  "ts": "2026-12-18T21:07:43+08:00",
-  "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-  "title_zh": "Anthropic 提供 1 亿美元测试 Claude 的生物理论",
-  "body": "The AI discoveries are branching into biology, but this round won’t be taking scientists’ jobs—in fact the opposite.",
-  "summary": "Anthropic 向 Claude 提供资金测试其生物理论，非取代科学家工作。",
-  "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-  "source": "Decrypt",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "69167e6bf66b",
-  "sources": [
-   "Decrypt"
-  ],
-  "pushed": false,
-  "sh": 285797861379052387,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
