@@ -1,5 +1,31 @@
 [
  {
+  "id": "042eeb75e3f1dcb0",
+  "ts": "2026-12-28T00:49:20+08:00",
+  "title": "有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权",
+  "title_zh": "有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权",
+  "body": "【有色金属2027年投资展望：紧缩尾声渐近 供给端重掌定价权】2026年的有色金属，是“过山车”的一年。黄金先涨后跌，铜在供应扰动与关税预期中冲高回落，铝在中东冲突与印尼扩产之间反复摇摆。多家机构在2027年展望：当加息周期走向尾声，被压制的定价权正回到供给端——黄金靠央行，铜靠矿山，铝靠低库存。",
+  "summary": "2026年有色金属价格波动，多家机构预测2027年供给端将重掌定价权。",
+  "url": "https://finance.eastmoney.com/a/202612283965314432.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 54.6,
+  "level": "L1",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "3acdf1d1ff8f",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 3448260267268473514,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响有色金属相关ETF和期货价格，需关注供需变化。"
+ },
+ {
   "id": "350270e4a28f7035",
   "ts": "2026-12-28T00:48:10+08:00",
   "title": "苏丹国防部长：武装部队总司令布尔汉主持召开的安全与国防委员会会议，讨论了本国安全和军事形势的最新进展",
@@ -421,17 +447,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 75.2,
+  "score": 77.2,
   "level": "L2",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "bce41fe9de24",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "SCMP"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 4702661604140404880,
-  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=2['russia', 'ukraine'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "ddf4a3b5fa5d6881",
@@ -503721,31 +503749,6 @@
   "pushed": false,
   "sh": 4559865697849457619,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "3eb0c3f89cae5e65",
-  "ts": "2026-12-18T20:28:54+08:00",
-  "title": "海南省与中国铁塔股份有限公司签署战略合作协议",
-  "title_zh": "海南省与中国铁塔股份有限公司签署战略合作协议",
-  "body": "海南日报消息，12月18日，海南省政府与中国铁塔股份有限公司签署战略合作协议。双方将聚焦新型数字基础设施建设、全域感知能力提升、绿色能源服务提质等方面开展合作。",
-  "summary": "海南省政府与中国铁塔签署合作协议，涉及数字基础设施建设等。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkcc5913448.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能影响通信设备相关股票表现",
-  "cluster_id": "7d1d799ae9e8",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15146570701566249195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
