@@ -12,17 +12,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "电子设备行业盈利能力增强可能影响相关上市公司业绩预期。",
   "cluster_id": "177f1c495775",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14126411047151838850,
-  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['统计局'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "26f74463a374a528",
+  "ts": "2026-12-27T09:30:46+08:00",
+  "title": "海军四川舰试验稳步推进 创新设计带来哪些新能力？",
+  "title_zh": "海军四川舰试验稳步推进 创新设计带来哪些新能力？",
+  "body": "今天(12月27日)，海军四川舰迎来下水两周年。从下水命名到首次海试，从攻击-21舰载察打一体隐身无人机成功起降，到按计划即将加入人民海军战斗序列，这艘新一代两栖攻击舰一路稳步成长。一起通过短片回顾这两年的重要时刻。",
+  "summary": "海军四川舰下水两周年，稳步推进试验，成功起降察打一体无人机。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "可能影响国防军工板块，需关注相关企业动态。",
+  "cluster_id": "c5877d7bd286",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 15257341792247195123,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
  {
@@ -220,7 +247,8 @@
    "新浪财经7×24",
    "同花顺7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 3896012127767976910,
@@ -503553,31 +503581,5 @@
   "reason": "tier=80 ent=2['iran', 'hormuz'] pred=4 conv=0 combo=42 rel=24 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "tries": 1
- },
- {
-  "id": "5edc31af42c07ab9",
-  "ts": "2026-12-18T17:54:40+08:00",
-  "title": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场",
-  "title_zh": "广药集团赴马来西亚交流 携手多方共拓大健康与医药市场",
-  "body": "据广药白云山消息，12月14日至17日，广药集团党委书记、董事长李小军率队赴马来西亚开展系列走访调研与商务拜访，对接当地国际贸易企业、行业总会、大型集团及农业科研机构，聚焦王老吉及大健康产品渠道深耕、新品引进与本地化生产、中成药注册准入、康养业态融合、现代农业全链条合作与种源创新等方向拓展合作，推进广药集团在马来西亚及东南亚市场的国际化发展新布局。",
-  "summary": "广药集团董事长李小军率队赴马来西亚，与当地企业对接，拓展大健康与医药市场合作。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuh5936960.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "广药集团国际化布局可能影响其海外业务表现。",
-  "cluster_id": "ab02086d670f",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7156228648146409262,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
