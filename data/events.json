@@ -249,6 +249,31 @@
   "engine": "primary"
  },
  {
+  "id": "5a3cbfbf753c8aad",
+  "ts": "2026-12-27T15:49:28+08:00",
+  "title": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+  "title_zh": "以色列空袭真主党指挥官，抗议埃因凯特政府",
+  "body": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+  "summary": "以色列空袭贝鲁特附近真主党指挥官，特拉维夫冲突中120多人受伤。",
+  "url": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "",
+  "cluster_id": "680199c0edb3",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 4014053763782629892,
+  "reason": "tier=80 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "a6c87ec84f3d7686",
   "ts": "2026-12-27T15:47:51+08:00",
   "title": "菲律宾西达沃省附近海域发生5.5级地震",
@@ -316,7 +341,8 @@
   "impact": "可能影响农业、水资源相关板块，需关注相关企业动态。",
   "cluster_id": "1c9ecec97cf4",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9913566717091841162,
@@ -1026,17 +1052,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "可能引发市场对公司未来发展的关注。",
   "cluster_id": "2bd4e9ef4c6f",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4677249356880230824,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -1102,16 +1129,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "激励股票变动或影响公司股价。",
   "cluster_id": "5bcafdc9f329",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10961505613208342944,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -2112,16 +2140,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 59.2,
+  "score": 61.2,
   "level": "L1",
   "impact": "",
   "cluster_id": "a95c3a5e07d5",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3940751609183432520,
-  "reason": "tier=55 ent=3['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=3['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -503602,31 +503631,6 @@
   ],
   "pushed": false,
   "sh": 6963226806759314892,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "90b42f550ac0a4d7",
-  "ts": "2026-12-18T18:55:11+08:00",
-  "title": "安德利：2026年1-11月营收2.09亿元 净亏损83.50万元",
-  "title_zh": "安德利：2026年1-11月营收2.09亿元 净亏损83.50万元",
-  "body": "礼泉安德利果蔬汁有限公司公告称，2026年1-11月实现营业收入2.09亿元，净亏损83.50万元。截至2026年11月30日，公司总资产1.35亿元，总负债1776.81万元，所有者权益合计1.17亿元，未分配利润为-83.50万元。烟台中山有限责任会计师事务所对公司相关财务报表出具了无保留意见的审计报告。",
-  "summary": "安德利2026年1-11月营收2.09亿元，净亏损83.50万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcuf1259697.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "fdddf1b1228f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9260458085328902752,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
