@@ -12,16 +12,16 @@ import signal
 import sys
 import time
 import traceback
-from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta
 from pathlib import Path
 
 from radar import ai as ai_mod
-from radar import collectors, notify, translate
+from radar import collectors, impact as impact_mod, notify, translate
 from radar.config import load_config
 from radar.dedupe import fingerprint, simhash, find_cluster_by_title
 from radar.score import apply_score
-from radar.store import Store, is_future, make_event, now, iso, atomic_write
+from radar.store import Store, PushedLedger, is_future, make_event, now, iso, atomic_write
 
 ROOT = Path(__file__).resolve().parent
 STOP = False
@@ -97,22 +97,32 @@ def _quote_key(ts):
     return f"{ts[:14]}{bucket}"
 
 
-def run_round(cfg, store, dry_run=False, verbose=True):
+def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
     """抓一轮，返回 (新增数, 推送数)。"""
     srcs = active_sources(cfg)
+    ledger = ledger or PushedLedger(store.dir)
     results = []
+    # 按「谁先抓完先处理」收结果，不再按提交顺序逐个阻塞等：
+    # 以前某个 jina 源卡 20~40 秒，会把后面已经抓好的新浪/金十全堵住。
     with ThreadPoolExecutor(max_workers=min(8, max(1, len(srcs)))) as pool:
         futures = {pool.submit(collectors.collect, s): s for s in srcs}
-        for fut in futures:
-            src = futures[fut]
-            try:
-                items, status = fut.result(timeout=60)
-            except Exception as exc:
-                items, status = [], f"超时 {type(exc).__name__}"
-            results.append((src, items, status))
-            if verbose:
-                flag = "✓" if items else "·"
-                print(f"  {flag} {src['name']:<14} {status}")
+        try:
+            for fut in as_completed(futures, timeout=45):
+                src = futures[fut]
+                try:
+                    items, status = fut.result(timeout=5)
+                except Exception as exc:
+                    items, status = [], f"超时 {type(exc).__name__}"
+                results.append((src, items, status))
+                if verbose:
+                    flag = "✓" if items else "·"
+                    print(f"  {flag} {src['name']:<14} {status}")
+        except TimeoutError:
+            for fut, src in futures.items():
+                if not fut.done():
+                    results.append((src, [], "超时 45s"))
+                    if verbose:
+                        print(f"  · {src['name']:<14} 超时 45s")
 
     # 近期事件构成聚类池（带标题，用于标题相似度判定）
     recent = store.recent(240)
@@ -230,8 +240,8 @@ def run_round(cfg, store, dry_run=False, verbose=True):
                 ev, cfg, today=_today_key())
         if summary:
             ev["summary"] = summary
-        if impact:
-            ev["impact"] = impact
+        # 规则解读保底统一三段式；AI 判断作为补充行，两者不互相覆盖
+        impact_mod.apply(ev, impact)
         return ev
 
     def _run_batch(batch):
@@ -249,16 +259,26 @@ def run_round(cfg, store, dry_run=False, verbose=True):
         for ev in evs:
             if ev.get("level") == "L0":
                 continue
+            # 全局推送账本：跨轮、跨进程、跨重启的最后一道防重复闸门
+            if ledger.already(ev):
+                ev["pushed"] = True
+                continue
             ev["tries"] = int(ev.get("tries", 0)) + 1
             if notify.push_event(cfg, ev, dry_run=dry_run):
                 ev["pushed"] = True  # 只有真的送达才置位；失败留给下一轮补推
+                ledger.mark(ev)      # 立即原子落盘，防止超时被杀后重推
                 n += 1
+        if n and not dry_run:
+            # 通知后台提交脚本：有新推送就打破 120 秒等待，尽快上看板
+            try:
+                atomic_write(store.dir / ".urgent", {"at": iso(now())}, compact=True)
+            except Exception:
+                pass
         return n
 
-    # 分两批走：要推送的（L2/L3）先摘要 → 先入库 → 立刻推，其余慢慢排队。
-    #
-    # 不拆的话，一轮里混进二三十条普通消息时，最该抢先的那条会排在两并发
-    # 队列的末尾，光等摘要就要几十秒，通知也跟着晚到——而通知的价值全在"快"。
+    # 分两批走：要推送的（L2/L3）先给规则解读 → 先入库 → 立刻推，
+    # 推送发出去之后再补 AI 摘要/研判（只更新看板，不拖慢通知）。
+    # 以前把 AI 放在推送前，两并发队列排几条就把紧急消息压了几十秒。
     pq_ids = {e["id"] for e in push_queue}
     urgent = [e for e in new_events if e["id"] in pq_ids]
     rest = [e for e in new_events if e["id"] not in pq_ids]
@@ -267,16 +287,22 @@ def run_round(cfg, store, dry_run=False, verbose=True):
     pushed = 0
 
     if urgent:
-        _run_batch(urgent)
+        for ev in urgent:
+            impact_mod.apply(ev)
         added += store.add_events(urgent)
         store.save_events()          # 先落盘，下一轮数据提交就能带上它
         # 新事件优先，随后是老事件（本轮只补了信源、分数够了才补推的）
         pushed += _push([e for e in push_queue if e["id"] in pq_ids])
         pushed += _push([e for e in push_queue if e["id"] not in pq_ids])
+        _run_batch(urgent)           # 通知已送达，再补 AI 摘要与更细研判
+        store.save_events()
     elif push_queue:
         pushed += _push(push_queue)
 
     if rest:
+        # 先给每条补统一三段式影响解读（零延迟、100% 覆盖）
+        for ev in rest:
+            impact_mod.apply(ev)
         # 一轮最多做这么多次 AI 摘要。新源接入后的首轮可能一次灌进上百条
         # （回溯 60 分钟），全量排队会把一轮拖到几分钟，30 秒的采集节奏就断了。
         # 只挑分数最高的若干条去摘要，其余保留原文——宁可少一段摘要，
@@ -286,7 +312,7 @@ def run_round(cfg, store, dry_run=False, verbose=True):
         _run_batch(rest[:AI_PER_ROUND])
         added += store.add_events(rest)
 
-    pushed += sweep_unpushed(cfg, store, dry_run=dry_run)
+    pushed += sweep_unpushed(cfg, store, dry_run=dry_run, ledger=ledger)
 
     # 记录每个源最后一次抓取的结果，供 tools/source_health.py 显示"为什么零产出"。
     # 光统计条目数只能看出"没出东西"，看不出是被墙、还是接口改版、还是 RSS 停了。
@@ -302,13 +328,14 @@ def run_round(cfg, store, dry_run=False, verbose=True):
     return added, pushed, results, skipped_old
 
 
-def sweep_unpushed(cfg, store, dry_run=False, limit=6):
+def sweep_unpushed(cfg, store, dry_run=False, limit=6, ledger=None):
     """补推兜底：把「推送失败」和「静默时段压住」的 L2/L3 再送一次。
 
     没有这一步，一次网络抖动就会让一条重大事件永久静默——这是「不漏」的洞。
     """
     if in_quiet_hours(cfg):
         return 0
+    ledger = ledger or PushedLedger(store.dir)
     rt = cfg.get("runtime") or {}
     win = int(rt.get("retry_minutes", 90))
     max_tries = int(rt.get("retry_max", 3))
@@ -325,9 +352,13 @@ def sweep_unpushed(cfg, store, dry_run=False, limit=6):
 
     sent = 0
     for ev in cand[:limit]:
+        if ledger.already(ev):
+            ev["pushed"] = True
+            continue
         ev["tries"] = int(ev.get("tries", 0)) + 1
         if notify.push_event(cfg, ev, dry_run=dry_run):
             ev["pushed"] = True
+            ledger.mark(ev)
             sent += 1
         else:
             break                    # 通道整体不通，这一轮别再硬打
@@ -362,6 +393,7 @@ def run(minutes=0, dry_run=False, data_dir=None, once=False, on_round=None):
     max_minutes = minutes or int(rt.get("max_run_minutes", 350))
 
     store = Store(data_dir or (ROOT / "data"))
+    ledger = PushedLedger(store.dir)
     translate.load_cache(_cache_path(store.dir))
     deadline = now() + timedelta(minutes=max_minutes)
 
@@ -392,7 +424,7 @@ def run(minutes=0, dry_run=False, data_dir=None, once=False, on_round=None):
             rounds += 1
             print(f"\n[{cur:%H:%M:%S}] 第 {rounds} 轮 · {len(due)} 个源到期")
             try:
-                added, pushed, _, skipped = run_round(cfg, store, dry_run=dry_run)
+                added, pushed, _, skipped = run_round(cfg, store, dry_run=dry_run, ledger=ledger)
                 print(f"  → 新增 {added} · 推送 {pushed} · 跳过旧条目 {skipped}")
                 store.save_all()
                 if on_round:

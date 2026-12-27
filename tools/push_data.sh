@@ -21,6 +21,8 @@ MSG="${1:-data: $(date -u +%Y-%m-%dT%H:%MZ)}"
 FLAG="${RUNNER_TEMP:-/tmp}/pushfail.log"
 
 git add data/ 2>/dev/null || true
+# .urgent 只是给后台提交脚本看的信号文件，不进仓库
+git reset -q HEAD -- data/.urgent 2>/dev/null || true
 if git diff --cached --quiet; then
   echo "· 无变更"
 else

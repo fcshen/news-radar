@@ -126,7 +126,7 @@ jobs:
         run: |
           bash tools/push_data.sh "data: 首轮 $(date -u +%Y-%m-%dT%H:%MZ)"
 
-      - name: 采集主循环 + 每 2 分钟提交数据
+      - name: 采集主循环 + 急件即时提交
         env:
           BARK_URL: ${{ secrets.BARK_URL }}
           # 备用通道，没在仓库里配 Secret 时为空，代码会自动跳过
@@ -135,20 +135,31 @@ jobs:
           ZHIPU_API_KEY: ${{ secrets.ZHIPU_API_KEY }}
           SILICONFLOW_API_KEY: ${{ secrets.SILICONFLOW_API_KEY }}
         run: |
-          # 后台：每 2 分钟把 data/ 提交一次。这是手机端"看到最新"的主要延迟来源，
-          # 采集本身 30 秒一轮，但数据不进仓库，前端就永远读不到。
+          # 后台提交：事件驱动 + 兜底。
+          # 老版固定 sleep 120，导致紧急消息推送到了手机、看板却还要等最多 2 分钟。
+          # 现在 main.py 每推送成功一条就写 data/.urgent，后台 5 秒内感知并立即提交
+          # （35 秒节流，避免 Pages 构建超限）；没有急件时仍每 120 秒兜底一次。
           #
-          # 为什么不设成 10 分钟（旧版）：GitHub Pages 对 branch 部署有约 10 次/小时
-          # 的软构建限制，超出时它只会"跳过这次构建"、推迟到下一次，并不会丢数据
-          # （commit 已经进仓库）。也就是说超限的代价是构建频率自动退化回 10 分钟，
-          # 不会比旧版更差；没超限时则快 5 倍。所以 120 秒是纯增益。
-          #
-          # 提交/推送全部交给 tools/push_data.sh：那里显式 fetch + rebase，
-          # 不依赖 upstream，也不会被残留的 rebase 卡死。
+          # 提交/推送全部交给 tools/push_data.sh：显式 fetch + rebase，不依赖 upstream。
           (
+            last=0
             while true; do
-              sleep 120
-              bash tools/push_data.sh || true
+              if [ -f data/.urgent ]; then
+                now=$(date +%s)
+                if [ $((now - last)) -ge 35 ]; then
+                  rm -f data/.urgent
+                  bash tools/push_data.sh "data: 急件 $(date -u +%Y-%m-%dT%H:%MZ)" || true
+                  last=$(date +%s)
+                fi
+                sleep 5
+              else
+                sleep 20
+                now=$(date +%s)
+                if [ $((now - last)) -ge 120 ]; then
+                  bash tools/push_data.sh || true
+                  last=$(date +%s)
+                fi
+              fi
             done
           ) &
           python main.py --minutes ${{ inputs.minutes || '20' }}

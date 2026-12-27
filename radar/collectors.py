@@ -52,6 +52,12 @@ def _parse_dt(text, fmt=None):
     if not text:
         return datetime.now(TZ)
     text = str(text).strip()
+    # ISO 8601（含毫秒与 Z 后缀），比逐个 strptime 更通用
+    try:
+        dt = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        return dt if dt.tzinfo else dt.replace(tzinfo=TZ)
+    except ValueError:
+        pass
     candidates = [
         "%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M:%S%z",
         "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%dT%H:%M:%S", "%Y/%m/%d %H:%M:%S",
@@ -604,7 +610,79 @@ def fetch_exchange(src, limit=30):
     return fn(src, limit)
 
 
+def fetch_cls(src, limit=30):
+    """财联社电报：免密钥签名接口，A 股/期货最快的一手快讯。
+
+    签名算法来自 newsnow / RSSHub：md5(sha1(按字典序排列的 query 字符串))。
+    绝大多数电报没有 title，只有 brief，需要把【】内的提要抽成标题。
+    """
+    import hashlib
+    import urllib.parse
+    rn = str(int(limit or 30))
+    params = {
+        "appName": "CailianpressWeb", "os": "web", "sv": "7.7.5",
+        "last_time": str(int(time.time())), "refresh_type": "1", "rn": rn,
+    }
+    q = urllib.parse.urlencode(sorted(params.items()))
+    sign = hashlib.md5(hashlib.sha1(q.encode()).hexdigest().encode()).hexdigest()
+    url = "https://www.cls.cn/v1/roll/get_roll_list?" + q + "&sign=" + sign
+    r = _get(url, headers={"Referer": "https://www.cls.cn/telegraph"}, timeout=12)
+    data = r.json().get("data") or {}
+    out = []
+    for k in data.get("roll_data") or []:
+        if k.get("is_ad"):
+            continue
+        title = clean_text(k.get("title") or "").strip()
+        brief = clean_text(k.get("brief") or "").strip()
+        if not title:
+            m = re.match(r"^【([^】]+)】", brief)
+            title = m.group(1).strip() if m else brief[:60]
+        elif brief.startswith("【"):
+            brief = re.sub(r"^【[^】]+】\s*", "", brief)
+        ct = k.get("ctime")
+        try:
+            ts = datetime.fromtimestamp(int(ct), TZ) if ct else datetime.now(TZ)
+        except (TypeError, ValueError):
+            ts = datetime.now(TZ)
+        eid = k.get("id")
+        share = k.get("shareurl") or (f"https://www.cls.cn/detail/{eid}" if eid else "")
+        out.append({"title": title, "body": brief if brief != title else "",
+                    "url": share, "ts": ts, "lang": "zh",
+                    "key": f"cls:{eid}"})
+    return out
+
+
+def fetch_mktnews(src, limit=50):
+    """MktNews 快讯：免密钥 JSON，全球市场英文快讯，分钟级更新。"""
+    r = _get("https://api.mktnews.net/api/flash?type=0&limit=50",
+             headers={"Origin": "https://mktnews.net",
+                      "Referer": "https://mktnews.net/"}, timeout=12)
+    out = []
+    for item in r.json().get("data") or []:
+        inner = item.get("data") or {}
+        content = clean_text(inner.get("content") or "").strip()
+        title = clean_text(inner.get("title") or "").strip()
+        if not title:
+            m = re.match(r"^【([^】]+)】\s*(.*)$", content, re.S)
+            if m:
+                title, content = m.group(1).strip(), m.group(2).strip()
+            else:
+                title, content = content[:80], ""
+        if not title:
+            continue
+        out.append({
+            "title": title, "body": content if content != title else "",
+            "url": f"https://mktnews.net/flashDetail.html?id={item.get('id')}",
+            "ts": _parse_dt(item.get("time")),
+            "lang": "en" if _looks_en(title) else "zh",
+            "key": f"mktnews:{item.get('id')}",
+        })
+    return out
+
+
 DISPATCH = {
+    "cls": fetch_cls,
+    "mktnews": fetch_mktnews,
     "rss": fetch_rss,
     "sina": fetch_sina,
     "jin10": fetch_jin10,

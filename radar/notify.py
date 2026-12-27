@@ -105,6 +105,9 @@ def format_message(ev):
     if ev.get("impact"):
         lines.append(f"影响（推断）：{ev['impact']}")
         lines.append("")
+    if ev.get("impact_ai"):
+        lines.append(f"AI 研判：{ev['impact_ai']}")
+        lines.append("")
     if ev.get("alts"):
         lines.append("同组：" + "；".join(ev["alts"]))
         lines.append("")

@@ -230,12 +230,26 @@ keywords:
 
 # ----------------------------------------------------------
 # 渠道清单
-#   type: rss | sina | jin10 | szse | exchange | telegram | quote
+#   type: rss | sina | jin10 | szse | exchange | cls | mktnews | telegram | quote
 #   tier: official | exchange | authority | media | unverified
 #   region: cn | intl   （仅用于展示与统计，不影响流程）
 # ----------------------------------------------------------
 sources:
   # ===== 国内 · 快讯与财经媒体 =====
+  # 财联社电报：A 股/期货最快的一手快讯，免密钥签名接口（来自 newsnow/RSSHub）。
+  # 2026-12-27 实测境外出口返回 30 条秒级电报，带 ctime 与唯一 id。
+  # 只剥掉纯个股异动与 ETF 停牌播报，保留政策/宏观/期货/公司重大事项。
+  - name: 财联社电报
+    type: cls
+    tier: media
+    region: cn
+    enabled: true
+    interval: 30
+    limit: 30
+    skip:
+      - "^(?!.*(期货|主力合约|央行|证监会|国务院|监管|关税|美联储|降息|加息|非农|CPI|PPI|政策)).*(涨停|连板|跌停|股价创|红盘|翻红)"
+      - "ETF.*(停牌|复牌|申购|赎回)"
+
   # 新浪/金十与同花顺/东财一样，快讯流里混着大量"某股涨停/某板块拉升/红盘"
   # 的异动噪音。统一套上同款 skip 正则 + limit，只留政策/期货/宏观类，
   # 避免把 400 条的看板窗口刷满。（金十本身期货与宏观强，规则更宽松）
@@ -419,6 +433,30 @@ sources:
     url: "https://www.stats.gov.cn/sj/zxfb/rss.xml"
 
   # ===== 海外 · 通讯社与主流媒体 =====
+  # FinHot 中文精选：免密钥、免注册，把 27 个一手监管/通讯社源按「事件」聚类，
+  # 自带中文标题与摘要。2026-12-27 实测 /feed.xml 返回 50 条、分钟级更新。
+  # 它本身已做故事聚类，与本雷达的聚类层叠加，能进一步压低重复推送。
+  - name: FinHot精选
+    type: rss
+    tier: media
+    region: cn
+    enabled: true
+    interval: 120
+    limit: 30
+    url: "https://finhot.wangdada8208.xyz/feed.xml"
+
+  # MktNews 快讯：免密钥 JSON，全球市场英文快讯，分钟级。
+  # 地缘政治占比偏高，用 skip 只留市场/政策/商品/公司相关，避免刷屏。
+  - name: MktNews快讯
+    type: mktnews
+    tier: media
+    region: intl
+    enabled: true
+    interval: 60
+    limit: 25
+    skip:
+      - "^(?!.*(market|fed|rate|inflation|oil|gold|china|stock|bond|tariff|sanction|earnings|central bank|crypto|copper|opec|trade)).*(israel|hamas|ukraine|gaza|lebanon|killed|airstrike|explosion)"
+
   # Reuters 官方 RSS 已于 2026 年彻底下线（outboundfeeds 全 404），
   # Google News 的 site: 代理虽然能取到条目，但链接指向 news.google.com，
   # 国内手机打不开，不符合"不开 VPN 也能读"的要求，故不采用。

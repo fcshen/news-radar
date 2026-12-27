@@ -68,6 +68,11 @@
   .item.open .sum{display:block;-webkit-line-clamp:unset;overflow:visible}
   .imp{font-size:13px;color:#c9a227;margin:0 0 8px;padding-left:9px;border-left:2px solid #4a3d13}
   .imp b{font-weight:500;color:#e0b536}
+  div.imp{padding:7px 9px;background:rgba(201,162,39,.06);border-radius:0 6px 6px 0}
+  .impr{display:block;margin-top:3px;line-height:1.5;color:#b8b0a0}
+  .impr i{font-style:normal;color:#e0b536;margin-right:6px;font-weight:500}
+  .imp.ai{color:#9fb8d8;border-left-color:#2a3d59}
+  .imp.ai b{color:#bcd3f0}
   .orig{font-size:12px;color:#6b7280;margin:0 0 6px;line-height:1.4;
         display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
   .item.open .orig{-webkit-line-clamp:unset;overflow:visible}
@@ -163,7 +168,7 @@
 <script>
 const TL={official:"官方",exchange:"交易所",authority:"权威媒体",media:"媒体",unverified:"未证实"};
 const LV={L3:"强提醒",L2:"即时",L1:"摘要",L0:"归档"};
-const POLL=30000;   // 30 秒一轮：数据侧已压到 2 分钟一提交，轮询再慢就白等
+const POLL=15000;   // 15 秒一轮：紧急推送触发即时提交，轮询快些才能第一时间上屏
 let ALL=[], TOTAL=0, FILTER="rec", LAST_SEEN=Number(localStorage.getItem("lastSeen")||0);
 // 展开状态与列表分离：列表每 60 秒重建一次，靠这个集合保住已展开的卡片
 const OPEN=new Set();
@@ -211,7 +216,19 @@ function render(){
     // 摘要下方补原文：摘要会丢信源和限定词，展开卡片时要能核对原话
     const rawBody=(hasSum&&bodyTxt&&bodyTxt!==e.title)
       ?`<p class="rawbody">${esc(bodyTxt)}</p>`:"";
-    const imp=e.impact?`<p class="imp"><b>影响（推断）</b>　${esc(e.impact)}</p>`:"";
+    const impHtml=(()=>{
+      const s=e.impact||"";
+      if(!s) return "";
+      if(s.includes("股市：")&&s.includes("基金：")&&s.includes("期货：")){
+        const parts=s.split("｜").map(x=>x.trim()).filter(Boolean);
+        return `<div class="imp"><b>影响（推断）</b>${parts.map(p=>{
+          const m=p.match(/^(股市|基金|期货)：(.*)$/);
+          return m?`<span class="impr"><i>${m[1]}</i>${esc(m[2])}</span>`:`<span class="impr">${esc(p)}</span>`;
+        }).join("")}</div>`;
+      }
+      return `<p class="imp"><b>影响（推断）</b>　${esc(s)}</p>`;
+    })();
+    const impAi=e.impact_ai?`<p class="imp ai"><b>AI 研判</b>　${esc(e.impact_ai)}</p>`:"";
     const wait=(e.alts&&e.alts.length)?`<span class="badge">同组 ${e.alts.length}</span>`:"";
     const more=(e.sources&&e.sources.length>1)?`<span class="badge">${e.sources.length} 源</span>`:"";
     const link=e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener"
@@ -221,7 +238,7 @@ function render(){
         <div class="dot" style="background:var(--${lv.toLowerCase()})"></div></div>
       <div class="body">
         <p class="ttl">${fresh}${esc(head)}</p>
-        ${orig}${sum}${rawBody}${imp}
+        ${orig}${sum}${rawBody}${impHtml}${impAi}
         <div class="foot">
           <span class="src">${esc(e.source)}</span>
           <span class="badge t-${esc(e.tier)}">${TL[e.tier]||e.tier||"媒体"}</span>

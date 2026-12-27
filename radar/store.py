@@ -101,7 +101,7 @@ class Store:
     # 手机端首屏只需要最近若干条 + 展示必需的字段。events.json 是全量归档
     # （900+ 条、约 900KB），在移动网络下首屏要等十几秒，故另出一份精简版。
     FEED_FIELDS = ("id", "ts", "title", "title_zh", "summary", "url", "source",
-                   "tier", "region", "lang", "level", "impact", "alts")
+                   "tier", "region", "lang", "level", "impact", "impact_ai", "alts")
     FEED_LIMIT = 400
     BODY_CAP = 220
 
@@ -145,6 +145,66 @@ class Store:
     def save_all(self):
         self.save_events()
         self.save_seen()
+
+
+class PushedLedger:
+    """全局推送去重账本（跨轮、跨进程、跨重启）。
+
+    为什么需要 --------------------------------------------------------------
+    `event["pushed"]` 只有在主循环正常保存时才落盘；一旦运行被超时掐断、
+    或同一事件被不同源以不同措辞拆成两条、或旧事件合并信源后分数越过阈值，
+    都可能把已经推过的消息再推一次。这个账本在**推送前**做最后一道闸门，
+    成功送达立即原子落盘，从根上杜绝重复推送。
+    """
+    def __init__(self, data_dir, keep_hours=24):
+        self.path = Path(data_dir) / "pushed.json"
+        self.keep_hours = keep_hours
+        self.records = read_json(self.path, {})   # key -> {"at": iso, "t": title}
+        self._prune()
+
+    def _prune(self):
+        cutoff = iso(now() - timedelta(hours=self.keep_hours))
+        self.records = {k: v for k, v in self.records.items()
+                        if (v.get("at", "") if isinstance(v, dict) else str(v)) >= cutoff}
+
+    @staticmethod
+    def _fp(ev):
+        import hashlib
+        title = (ev.get("title") or "").strip()[:120]
+        key = f"{ev.get('cluster_id', '')}|{title.lower()}"
+        return hashlib.md5(key.encode("utf-8")).hexdigest()[:16]
+
+    def already(self, ev):
+        """返回 True 表示这条（或语义相同的主题）近 24 小时内已推过。"""
+        if self._fp(ev) in self.records:
+            return True
+        if ev.get("cluster_id") and f"c:{ev['cluster_id']}" in self.records:
+            return True
+        title = (ev.get("title") or "").strip()
+        if len(title) < 8:
+            return False
+        try:
+            from .dedupe import same_event
+            for rec in self.records.values():
+                t = rec.get("t") if isinstance(rec, dict) else ""
+                if t and same_event(title, t):
+                    return True
+        except Exception:
+            pass
+        return False
+
+    def mark(self, ev):
+        """记录并立即落盘，避免进程被杀后丢失推送记忆。"""
+        at = iso(now())
+        title = (ev.get("title") or "").strip()[:160]
+        self.records[self._fp(ev)] = {"at": at, "t": title}
+        if ev.get("cluster_id"):
+            self.records[f"c:{ev['cluster_id']}"] = {"at": at, "t": title}
+        self._prune()
+        try:
+            atomic_write(self.path, self.records, compact=True)
+        except Exception:
+            pass
 
 
 def make_event(*, title, body, url, ts, source, tier, region,
