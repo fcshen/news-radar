@@ -1,5 +1,31 @@
 [
  {
+  "id": "45674a4fcf983523",
+  "ts": "2026-12-28T07:25:43+08:00",
+  "title": "马来亚银行新加坡周日晚上在一份公告中表示，网络安全事件影响了其Maybank2u SG网上银行平台",
+  "title_zh": "马来亚银行新加坡周日晚上在一份公告中表示，网络安全事件影响了其Maybank2u SG网上银行平台",
+  "body": "约有1160名客户受到未经授权活动的影响。银行表示，将向138名遭遇未经授权资金转账的客户退还损失，涉及金额22.7万新元（17.464万美元）。自12月25日起，网上银行访问受限，手机银行、银行卡和ATM服务仍然可用。",
+  "summary": "马来亚银行新加坡Maybank2u SG网上银行发生网络安全事件，约1160名客户受影响。",
+  "url": "https://wallstreetcn.com/livenews/3221370",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "e1a4d1854e12",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 8759891665903127420,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "可能引发金融科技板块关注，影响相关股票表现。"
+ },
+ {
   "id": "f0fbfb2267daf599",
   "ts": "2026-12-28T07:23:55+08:00",
   "title": "人民日报： 中国“人形机器人”走进欧洲汽车工厂",
@@ -38,16 +64,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2573850",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6929825665846455400,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "康诺亚-B股价可能受新适应症批准影响。"
  },
@@ -153,6 +180,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "房地产板块可能受政策调整影响，需关注相关公司业绩变化。"
+ },
+ {
+  "id": "f5ac1cedf9fc7e77",
+  "ts": "2026-12-28T07:19:34+08:00",
+  "title": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+  "title_zh": "内蒙古自治区党委老干部局原局长辛晓瑞被“双开”",
+  "body": "中新网12月28日电 据内蒙古自治区纪委监委消息：经内蒙古自治区党委批准，内蒙古自治区纪委监委对内蒙古自治区党委老干部局原局长，自治区党委组织部原副部长(兼)辛晓瑞严重违纪违法问题进行了立案审查调查。",
+  "summary": "内蒙古自治区党委老干部局原局长辛晓瑞被双开。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755717.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 40.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "5f3f1dc792f1",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 5053538203259906368,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "225fc9dbafe6e02c",
@@ -503834,57 +503886,6 @@
   "pushed": false,
   "sh": 9933323546596231988,
   "reason": "tier=55 ent=1['bank of japan'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "999aadd97200e978",
-  "ts": "2026-12-18T21:30:33+08:00",
-  "title": "白银连续主力合约日内跌2%，现报10142.00元",
-  "title_zh": "",
-  "body": "白银连续主力合约日内跌2%，现报10142.00元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkak0629766.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "03d550dab9a1",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2040770557469526627,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "f50b2d69fc9f4925",
-  "ts": "2026-12-18T21:30:32+08:00",
-  "title": "巴西今年确诊猴痘已超3000例 5人死亡",
-  "title_zh": "巴西今年确诊猴痘已超3000例 5人死亡",
-  "body": "金十数据12月18日讯，巴西卫生部17日公布的数据显示，截至16日，巴西今年累计报告猴痘确诊病例达3002例，是去年全年确诊病例数2倍多，并已有5人死亡。据多家媒体报道，巴西今年累计猴痘确诊病例数创2022年以来新高，仅次于2022年疫情暴发时的1万多例。15日、16日这两天，巴西新增报告确诊病例70例，另有2635例疑似病例尚在调查中。圣保罗州和里约热内卢州疫情最为严重，前者累计确诊972例、死亡2人，后者累计确诊865例、死亡3人。",
-  "summary": "巴西猴痘确诊病例超3000例，死亡5人，疫情严重。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能影响全球疫苗和医药股表现",
-  "cluster_id": "5b85cd508403",
-  "sources": [
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9145719636779586633,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
