@@ -961,18 +961,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "c630170844dc",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 7212049606388794180,
-  "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=6 burst=5",
+  "tries": 1
  },
  {
   "id": "fd309c6b8c63358b",
