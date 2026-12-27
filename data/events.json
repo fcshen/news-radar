@@ -1,5 +1,30 @@
 [
  {
+  "id": "4cacf20fa6308d27",
+  "ts": "2026-12-27T09:17:33+08:00",
+  "title": "美国加紧策划对古巴秘密袭击 俄媒称约20架美国军机佛罗里达集结",
+  "title_zh": "美国加紧策划对古巴秘密袭击 俄媒称约20架美国军机佛罗里达集结",
+  "body": "今日俄罗斯通讯社26日援引公开飞行数据报道称，当天，大约20架美国空军飞机从美国多座基地抵达佛罗里达州。该州与古巴的最近距离约150公里。报道称，约20架不同型号军机于25日夜间开始飞往佛罗里达州，包括KC-135“同温层”加油机、KC-46A“飞马”加油机和C-17“环球霸王”III运输机等。报道称，这些军机分别从美国加利福尼亚州、华盛顿州、缅因州、新泽西州和堪萨斯州起飞。雷达信息还显示，一架波音E－3B“哨兵”预警机被发现在亚拉巴马州上空消失，随后又出现在佛罗里达州上空。飞行数据还显示，一架C-17“环球霸王”III运输机从德国拉姆施泰因空军基地起飞，飞往美国南部，随后在南卡罗来纳州上空从雷达上消失。据美国媒体近日披露，美国政府正加紧策划对古巴实施军事打击或秘密袭击。当地时间24日，有目击者拍摄到一艘美军军舰出现在古巴近海海域。（新华社）",
+  "summary": "俄媒报道，约20架美空军机从多州起飞，集结佛罗里达，距离古巴约150公里。",
+  "url": "https://news.10jqka.com.cn/20261227/c683305580.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "国际局势紧张可能影响全球金融市场。",
+  "cluster_id": "9c1d3c4e10ae",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 10579240861041799041,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "52ccf56aad94cf78",
   "ts": "2026-12-27T09:15:20+08:00",
   "title": "祝贺！吉利星座07组卫星发射成功",
@@ -17,11 +42,38 @@
   "impact": "",
   "cluster_id": "e1beeb3b34d2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3896012127767976910,
   "reason": "与市场无关"
+ },
+ {
+  "id": "47b6b78350e7f6ac",
+  "ts": "2026-12-27T09:15:19+08:00",
+  "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+  "title_zh": "武宜高铁开通一周年 宜昌北站客流超200万",
+  "body": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
+  "summary": "武宜高铁开通一周年，宜昌北站客流超200万。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "高铁开通可能带动沿线城市经济发展，影响相关行业公司业绩。",
+  "cluster_id": "9a6e155e6ec6",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 16747363042190878171,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "7b2d469b359b33de",
@@ -163,16 +215,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "面板技术进步可能影响相关产业链公司股价。",
   "cluster_id": "938907baab6a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10191462521468887616,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary"
  },
  {
@@ -503523,56 +503576,6 @@
   "pushed": false,
   "sh": 4947820070462320984,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "657adab48d7e2b2f",
-  "ts": "2026-12-18T17:49:44+08:00",
-  "title": "印度一份声明显示，4月1日至12月17日，印度直接税净收入同比增长12.1%，至19.1万亿卢比",
-  "title_zh": "印度直接税净收入同比增长12.1%",
-  "body": "印度一份声明显示，4月1日至12月17日，印度直接税净收入同比增长12.1%，至19.1万亿卢比。",
-  "summary": "印度4月1日至12月17日直接税净收入同比增长12.1%，至19.1万亿卢比。",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqcun0603394.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "印度经济表现或影响全球市场情绪。",
-  "cluster_id": "6a3d0c09a39a",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7234670502121939863,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "04e14937b364ece0",
-  "ts": "2026-12-18T17:49:05+08:00",
-  "title": "Nike stock rating reaffirmed by BTIG amid revenue miss, cost discipline",
-  "title_zh": "耐克股票评级获BTIG确认 营收不及预期成本控制良好",
-  "body": "",
-  "summary": "耐克营收不及预期，BTIG维持股票评级。",
-  "url": "https://www.investing.com/news/analyst-ratings/nike-stock-rating-reaffirmed-by-btig-amid-revenue-miss-cost-discipline-93CH-5094600",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "或影响投资者对耐克及其相关行业股票的看法。",
-  "cluster_id": "bf54da2955e9",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5662472482583927253,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
