@@ -1,5 +1,30 @@
 [
  {
+  "id": "4e404b6f97138339",
+  "ts": "2026-12-29T00:42:46+08:00",
+  "title": "U.S. President Trump signed the Kelly Act, requiring federal courts to issue lif",
+  "title_zh": "特朗普签署凯利法案，要求联邦法院发布生命线",
+  "body": "",
+  "summary": "美国总统特朗普签署凯利法案，要求联邦法院发布生命线。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2bd88-7998-7dd3-b2b0-16be70fd0096",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 271421651277661058,
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "9f4c281359166159",
   "ts": "2026-12-29T00:40:44+08:00",
   "title": "欧股主要指数收盘普涨",
@@ -198,7 +223,8 @@
    "新浪财经7×24",
    "华尔街见闻",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10987655265276813674,
@@ -13986,18 +14012,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "d43946bc82c9",
   "sources": [
    "金十数据",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 5064250921821980285,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响美元汇率及大宗商品价格预期。"
  },
@@ -505985,31 +506012,6 @@
   "pushed": false,
   "sh": 11816772370350784894,
   "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "238b321b249966ff",
-  "ts": "2026-12-21T04:40:00+08:00",
-  "title": "Eurostar reports data security incident involving supplier app",
-  "title_zh": "欧铁报告供应商应用数据安全事件",
-  "body": "",
-  "summary": "欧铁报告供应商应用发生数据安全事件。",
-  "url": "https://www.channelnewsasia.com/business/eurostar-reports-data-security-incident-involving-supplier-app-6728351",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2b6e1c864ac9",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 11026066742318279896,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
