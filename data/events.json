@@ -1,5 +1,29 @@
 [
  {
+  "id": "c1624f707ecaf4b8",
+  "ts": "2026-12-29T06:15:56+08:00",
+  "title": "标普道琼斯指数公司：将Axiom Solutions纳入标普500指数，取代Aptiv",
+  "title_zh": "",
+  "body": "标普道琼斯指数公司：将Axiom Solutions纳入标普500指数，取代Aptiv。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3222064",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "e282bf73e88b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 532696200768354986,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "91f5e3b2b06dbb30",
   "ts": "2026-12-29T06:12:38+08:00",
   "title": "最近24小时，现货比特币跌2%，暂报48660美元，亚太时段持续下跌、北京时间15:45跌至47678.38美元，50日",
@@ -38,19 +62,45 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2575019",
   "sources": [
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5155721974608597931,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "黄金、白银价格下跌可能影响相关ETF表现"
+ },
+ {
+  "id": "b4a729e95f44fe80",
+  "ts": "2026-12-29T06:12:01+08:00",
+  "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+  "title_zh": "谷歌阻止 Gemini 协助用户破解加密",
+  "body": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart.",
+  "summary": "谷歌宣布将阻止 Gemini 协助用户破解加密，但将继续支持开发者保障软件安全和学生学习密码学。",
+  "url": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "54a264de834d",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 702016184318526047,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "03d28808a804039e",
@@ -247,11 +297,12 @@
    "新浪财经7×24",
    "金十数据",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 10032129205869938227,
-  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=2['美联储', 'cme'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=12 op=N spread=8 burst=1"
  },
  {
   "id": "9e527a7ef1727105",
@@ -2145,16 +2196,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "ac854de956b4",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 16592642995645932938,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "关注相关板块个股表现，可能影响相关ETF和期货交易。"
  },
@@ -4453,16 +4505,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8c16827c2f63",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17268661951665949209,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "国际局势紧张可能影响全球金融市场。"
  },
@@ -4688,16 +4741,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "1f804d538e48",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 10828242850885560475,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "资金流入提振市场信心，关注科创板块表现。"
  },
@@ -4990,17 +5044,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "0b3252e1254f",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13735316501093608689,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "fd655a8590637a5c",
@@ -506140,59 +506195,5 @@
   "pushed": false,
   "sh": 2843584255815391112,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "47759048850a7919",
-  "ts": "2026-12-21T09:35:47+08:00",
-  "title": "多只软件ETF涨幅居前",
-  "title_zh": "",
-  "body": "软件ETF华夏、软件ETF汇添富、软件ETF国泰等多只软件ETF涨超3%。科大讯飞、深信服涨超5%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkeweav7651582.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f8aad211b980",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16198746677015790666,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "5f8d40ccca9c3881",
-  "ts": "2026-12-21T09:35:27+08:00",
-  "title": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目",
-  "title_zh": "烽火通信旗下长江计算中标中国移动新一代人工智能超节点设备集采项目",
-  "body": "近日，中国移动2026年至2027年新一代人工智能超节点设备（第二批）集中采购项目中标结果公布。烽火通信旗下长江计算成功中标，中标金额约31.78亿元（含税）。本次中标，充分体现了中国移动对长江计算产品性能、批量交付能力以及生态适配水平的高度认可。(烽火通信)",
-  "summary": "烽火通信旗下长江计算中标中国移动2026-2027年人工智能超节点设备集采项目，中标金额约31.78亿元。",
-  "url": "https://news.10jqka.com.cn/20261221/c683076719.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "烽火通信业绩或受此利好影响",
-  "cluster_id": "3a4945669796",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15276072142769264694,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
