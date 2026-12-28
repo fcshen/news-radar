@@ -1,5 +1,82 @@
 [
  {
+  "id": "2d393742b48f662a",
+  "ts": "2026-12-28T09:21:37+08:00",
+  "title": "财联社12月28日电，央行今日进行560亿元人民币隔夜逆回购操作，操作利率为1.25%。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2573943?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 99.2,
+  "level": "L2",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "cls:2573943",
+  "sources": [
+   "财联社电报",
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 3164887148387188787,
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
+  "tries": 1
+ },
+ {
+  "id": "c7b7102734497f84",
+  "ts": "2026-12-28T09:21:25+08:00",
+  "title": "财联社12月28日电，香港恒生指数跌0.19%，报22653.63点；恒生科技指数跌0.37%，报3608.31点。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2573942?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2573942",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 10056485977193825181,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "2021e5df453af52e",
+  "ts": "2026-12-28T09:20:08+08:00",
+  "title": "小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策",
+  "title_zh": "小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策",
+  "body": "【小特朗普罕见反思：中国在考虑100年后的目标 美国政客却为了赢得选举采取一些极其愚蠢的政策】当地时间12月26日，美国总统特朗普的长子小唐纳德·特朗普接受美国播客节目《查理·柯克秀》的采访，罕见地对共和党中期选举失利以及美国经济面临的深层次问题进行反思。",
+  "summary": "小特朗普在播客节目中反思美国中期选举及经济问题。",
+  "url": "https://finance.eastmoney.com/a/202612283965397712.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "4a9b6517ca07",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7084550011957608910,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "美国政策变动可能影响全球金融市场，需关注相关政策动态。"
+ },
+ {
   "id": "28fba667cab65e69",
   "ts": "2026-12-28T09:16:49+08:00",
   "title": "宇树王兴兴再出资10万元成立合伙企业",
@@ -37,16 +114,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.4,
+  "score": 30.8,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "857742f5fb4b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9334443336016467089,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "电子行业相关股票可能受景气度分化影响，需关注业绩和订单变化。"
  },
@@ -75,6 +154,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=0 burst=5"
  },
  {
+  "id": "fbf3b73a250aaa3f",
+  "ts": "2026-12-28T09:16:01+08:00",
+  "title": "贾跃亭宣布FFR重返CES：将首秀“杀手级”机器狗新品",
+  "title_zh": "贾跃亭宣布FFR重返CES：将首秀“杀手级”机器狗新品",
+  "body": "【贾跃亭宣布FFR重返CES：将首秀“杀手级”机器狗新品】12月28日，贾跃亭发文宣布：美西时间2027年1月4日下午2点，FFR将举办FF Robotics CES 2027“四核全智”机器人生态发布会，带来三大发布：Built in USA机器人世界3.0及首款BIU版新品首秀，该新品定位中大型四足机器人，号称“两倍担当、一半价格”；发布FF OmniMind教育大脑，称在夺得RoboColiseum全球具身智能仿真评测第二季总冠军后，将推出“开源开放的冠军大脑”；发布安防巡检生态解决方案1.0。",
+  "summary": "贾跃亭宣布FFR将参加CES 2027，发布新品机器狗及安防解决方案。",
+  "url": "https://finance.eastmoney.com/a/202612283965395944.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "b30367566326",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14964504221272338177,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响相关科技股表现"
+ },
+ {
   "id": "dfe14ef6e1a867a2",
   "ts": "2026-12-28T09:15:38+08:00",
   "title": "人民币兑美元中间价报6.7017，较上日调低13点",
@@ -87,7 +192,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "dc9f940400a2",
@@ -95,11 +200,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5419431243074888195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "dd6371b600a36132",
@@ -140,16 +246,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f9fafcf7629f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7357991305065708790,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响相关医药股股价及ETF表现。"
  },
@@ -381,6 +488,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "零跑汽车销量增长可能影响相关产业链公司股价。"
+ },
+ {
+  "id": "ac927594ad1dde65",
+  "ts": "2026-12-28T09:09:53+08:00",
+  "title": "AI公司Mistral确认遭入侵 受影响AI工作空间已停用 宝马、空客是其合作伙伴",
+  "title_zh": "AI公司Mistral确认遭入侵 受影响AI工作空间已停用 宝马、空客是其合作伙伴",
+  "body": "【AI公司Mistral确认遭入侵 受影响AI工作空间已停用 宝马、空客是其合作伙伴】据法新社报道，当地时间12月27日，法国人工智能公司Mistral证实，其AI工具Vibe于11月遭到入侵。公司表示，未经授权的访问在数小时内得到控制，受影响的客户已收到通知。",
+  "summary": "法国AI公司Mistral证实其AI工具Vibe于11月遭入侵，受影响AI工作空间已停用，宝马、空客为合作伙伴。",
+  "url": "https://finance.eastmoney.com/a/202612283965394014.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "92f07fef7177",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5269530589183757939,
+  "reason": "tier=55 ent=1['空客'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "可能影响相关企业声誉及业务，需关注合作伙伴财务状况及行业动态。"
  },
  {
   "id": "d3effc9f6e87096d",
@@ -940,18 +1073,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 31.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "50629bd05610",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 12500844676974155067,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=6 burst=4",
   "engine": "primary",
   "impact_ai": "物流行业相关股票可能受益"
  },
@@ -4522,16 +4656,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 94.2,
+  "score": 96.2,
   "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "ca7c275029c9",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 11929675840406179916,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=4",
   "tries": 1
  },
  {
@@ -7853,17 +7988,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "b3e24a4d3e2b",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13269793889798976840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "港股ETF增长可能吸引部分资金流向A股相关板块。"
  },
@@ -503987,131 +504123,6 @@
   "pushed": false,
   "sh": 15239798067885137845,
   "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a97601bcf967e5bc",
-  "ts": "2026-12-18T22:43:44+08:00",
-  "title": "机构：消费支出走弱，加拿大央行暂停加息显得合理",
-  "title_zh": "机构：消费支出走弱，加拿大央行暂停加息显得合理",
-  "body": "金十数据12月18日讯，牛津经济研究院经济学家迈克尔·达文波特表示，第四季度消费者支出走弱，应足以让加拿大央行相信没有必要进一步加息。10月名义零售销售额和实际零售销售量均大幅下降，加拿大统计局预计11月名义零售销售额将进一步下滑。达文波特表示，11月零售销售额下降可能反映了汽油价格下跌的影响，因此实际零售销售量可能有所回升。这位经济学家预计，在今年前三季度消费者支出表现稳健之后，招聘步伐放缓、金融环境适度收紧，以及美加贸易争端引发的就业不安全感加剧，将对2027年消费者支出构成压力。",
-  "summary": "加拿大经济学家认为，消费者支出走弱，加拿大央行暂停加息合理。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 94.2,
-  "level": "L3",
-  "impact": "加拿大央行政策或影响加元汇率及加拿大相关资产。",
-  "cluster_id": "ac0787ba985d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 9750048174535603232,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "96b5cc7c4c066e74",
-  "ts": "2026-12-18T22:42:58+08:00",
-  "title": "US Natural Gas Dips on Warm Outlooks Nationwide, Storage Surplus",
-  "title_zh": "美国天然气期货下跌，因全国气温预期转暖",
-  "body": "US natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
-  "summary": "美国天然气期货下跌，因全国气温预期转暖至月底及一月初。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "天然气相关ETF或期货价格可能承压",
-  "cluster_id": "be064352d276",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 10333451723932647451,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "6324630266db2d79",
-  "ts": "2026-12-18T22:42:38+08:00",
-  "title": "哥伦比亚首都发生爆炸袭击致1死4伤",
-  "title_zh": "",
-  "body": "哥伦比亚首都波哥大市长卡洛斯·费尔南多·加兰18日通过社交媒体证实，波哥大市中心17日晚发生一起爆炸袭击事件，造成1人死亡、4人受伤。（新华社）",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "da4384a1e9ab",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9811761853332867203,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "86824e7ca8c97bed",
-  "ts": "2026-12-18T22:42:08+08:00",
-  "title": "​广东：要按照“严防增量、妥处存量、严防‘爆雷’”要求，有力有序有效防范化解金融风险",
-  "title_zh": "广东：要按照“严防增量、妥处存量、严防‘爆雷’”要求，有力有序有效防范化解金融风险",
-  "body": "金十数据12月18日讯，广东省金融系统工作会议12月18日在广州召开。会议强调，要以更高站位、更实举措落实好中央经济工作会议以及全国金融系统工作会议部署，不断强化对经济高质量发展的金融支持并实现金融自身高质量发展。会议要求，要按照“严防增量、妥处存量、严防‘爆雷’”要求，有力有序有效防范化解金融风险，统筹用好化险资源稳妥推进中小金融机构改革化险，有力震慑打击非法金融活动，优化完善适应房地产发展新模式的金融服务。要持续加强全过程监管，推动金融机构深耕主业、强身健体，提升金融管理部门监管履职能力，加大金融风险问责力度。要持续提高金融服务高质量发展质效，加强财政、产业和金融政策协同，积极推动“债贷联动”、“投贷联动”和“险资入粤”，做好对“扩投资、促消费、稳外贸”的金融服务保障，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费、外贸新业态等领域的支持力度，完善适应科技创新规律的金融服务模式，力促经济向新向优向好发展。",
-  "summary": "广东省金融系统工作会议强调防范金融风险，推动中小金融机构改革化险。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "可能加强金融监管，影响相关金融产品风险偏好。",
-  "cluster_id": "8f8b7302e672",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10058838172642081533,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b1d4b45dcd647de8",
-  "ts": "2026-12-18T22:41:06+08:00",
-  "title": "伊拉克总理：将不再允许民兵武装派别独立存在",
-  "title_zh": "伊拉克总理：将不再允许民兵武装派别独立存在",
-  "body": "当地时间12月18日，据伊拉克总理媒体办公室声明，伊拉克总理兼武装部队总司令扎伊迪在巴比伦省北部主持安全会议时说，今后将不再允许民兵武装派别独立存在，所有民兵武装派别相关人员都将纳入“人民动员组织”，服从伊武装部队总司令的命令。（央视新闻）",
-  "summary": "伊拉克总理宣布将整合民兵武装派别，纳入人民动员组织。",
-  "url": "https://news.10jqka.com.cn/20261218/c683058183.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "中东地区局势或受影响",
-  "cluster_id": "636465db0404",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 17205034143912820118,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
