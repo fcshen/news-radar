@@ -1,5 +1,81 @@
 [
  {
+  "id": "e88325a9bc8a38ae",
+  "ts": "2026-12-29T07:00:10+08:00",
+  "title": "Wu Qing’s 2027 challenge: keeping China stocks afloat after state rescue",
+  "title_zh": "吴清2027年挑战：在政府救助后维持中国股市浮沉",
+  "body": "China’s stock market chief confronts a tough year in 2027 as sustaining equities and restoring investor confidence emerge as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China Securities Regulatory Commission (CSRC) nearly three years ago, as the world’s second-largest stock market reaches a critical juncture after unprecedented support from China’s top leadership helped stem turbulent...",
+  "summary": "中国证监会主席吴清面临2027年维持股市稳定和恢复投资者信心的挑战。",
+  "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 52.0,
+  "level": "L1",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "f5e8193f8dee",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 9424538823920994563,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "监管政策可能影响市场情绪和交易行为。"
+ },
+ {
+  "id": "f53469539760c50b",
+  "ts": "2026-12-29T07:00:07+08:00",
+  "title": "WTI原油突破81美元/桶，日内涨0.22%",
+  "title_zh": "",
+  "body": "WTI原油突破81美元/桶，日内涨0.22%。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftyrq9860769.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "ffaf8335b3ed",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6336397295596561653,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "8d204ea4b3d3090e",
+  "ts": "2026-12-29T07:00:00+08:00",
+  "title": "Why Iraq Won't Leave OPEC in 2027",
+  "title_zh": "伊拉克不会在2027年离开欧佩克",
+  "body": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in November, is already close to the most it can sustain by the International Energy Agency's count, and is trying to pass a 2027 budget that is at least $28 billion short. If Iraq walked out and Saudi Arabia answered by flooding the market, the price of oil…",
+  "summary": "伊拉克请求增加配额被沙特拒绝，11月欧佩克+会议未获配额，否认考虑退出。",
+  "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+  "source": "OilPrice",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 65.2,
+  "level": "L1",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "9a43ab6c6054",
+  "sources": [
+   "OilPrice"
+  ],
+  "pushed": false,
+  "sh": 5995092512548856356,
+  "reason": "tier=55 ent=2['OPEC', 'opec'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "伊拉克产量超限，退出可能影响油价。"
+ },
+ {
   "id": "e31d0b8fbbb0fe1f",
   "ts": "2026-12-29T06:57:46+08:00",
   "title": "伊朗外交部表示，伊朗外长阿拉格齐与阿曼外交大臣巴德尔·布赛义迪周一通电话，讨论了地区局势发展",
@@ -1497,7 +1573,7 @@
   "sources": [
    "MktNews快讯"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 9488874960144337027,
   "reason": "tier=55 ent=1['intel'] pred=2 conv=0 combo=31 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
@@ -2927,7 +3003,7 @@
   "sources": [
    "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 12972850018285795804,
   "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
@@ -506144,82 +506220,6 @@
   "pushed": false,
   "sh": 15436052860716836897,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2715f4e1876dc933",
-  "ts": "2026-12-21T10:04:54+08:00",
-  "title": "A股贵金属板块震荡下行，赤峰黄金跌超8%，山金国际、西部黄金、山东黄金、招金黄金等个股跟跌",
-  "title_zh": "A股贵金属板块震荡下行，赤峰黄金跌超8%，山金国际、西部黄金、山东黄金、招金黄金等个股跟跌",
-  "body": "A股贵金属板块震荡下行，赤峰黄金跌超8%，山金国际、西部黄金、山东黄金、招金黄金等个股跟跌。",
-  "summary": "A股贵金属板块震荡下行，赤峰黄金等个股跌幅较大。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "贵金属板块波动或影响相关ETF和期货价格。",
-  "cluster_id": "901ab3ef9bc2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1986676898668350873,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "21210f10bb68f478",
-  "ts": "2026-12-21T10:04:22+08:00",
-  "title": "东京公寓降价幅度创纪录，超过雷曼时期水平",
-  "title_zh": "东京公寓降价幅度创纪录，超过雷曼时期水平",
-  "body": "东京公寓卖家在日本首都核心区域以创纪录的幅度下调挂牌价，降幅超过雷曼兄弟危机时期，显示楼市压力不断加大。据房地产研究机构东京 KANTEI 数据，11 月东京都心六区挂牌价平均降幅扩大至 8.5%，超过 2008 年 12 月录得的 8.1%。近 60% 的房源出现降价，两项指标均为 2005 年有可比记录以来的最高水平。上述数据表明，随着卖家难以出手、库存升至空前水平，议价能力正向买方转移。日本央行上周五决定将基准利率上调至 1.5%，抵押贷款成本上升可能抑制潜在购房者的需求，从而加剧市场下行。东京 KANTEI 高级研究员高桥雅之表示，对进一步加息的预期以及不断上涨的生活成本，正使潜在买家更加谨慎。即便在以自住需求为主的地区，前景也在恶化。他称近期市场状况尤为艰难，并预计这轮价格调整将持续到 2027 年。",
-  "summary": "东京公寓降价幅度创新高，超雷曼时期，近60%房源降价。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewece1237374.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 74.2,
-  "level": "L2",
-  "impact": "日元贬值预期增强，关注日资企业及日元相关ETF表现。",
-  "cluster_id": "8e800c2211bd",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 4667041433934194343,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=38 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "b86d936efb4e872a",
-  "ts": "2026-12-21T10:03:40+08:00",
-  "title": "Tokyo Condo Price Cuts Hit Record, Surpass Lehman-Era Levels",
-  "title_zh": "东京公寓降价创新高，超雷曼时代水平",
-  "body": "Tokyo condominium sellers are cutting asking prices by record margins in the heart of the Japanese capital, eclipsing Lehman-era reductions in a sign of mounting stress in the housing market.",
-  "summary": "东京公寓降价幅度创新高，超过雷曼时代水平",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-21/tokyo-condo-price-cuts-hit-record-surpass-lehman-era-levels",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "日资地产股可能承压",
-  "cluster_id": "ce66e7b3480d",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 16513823809874337844,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
