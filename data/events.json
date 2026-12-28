@@ -37,17 +37,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 95.2,
+  "score": 97.2,
   "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "5439eb3c2139",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 13873049437470745186,
-  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=55 ent=1['美联储'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "tries": 1
  },
  {
   "id": "5ae5f85b622e410e",
