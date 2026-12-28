@@ -178,6 +178,32 @@
   "engine": "primary"
  },
  {
+  "id": "67be9774a901daa8",
+  "ts": "2026-12-29T01:42:15+08:00",
+  "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities",
+  "title_zh": "SEC 为废除Citadel Securities支持的旧规则辩护",
+  "body": "The Securities and Exchange Commission is defending the rescission of a rule intended to ensure trades were executed at the best displayed price on an exchange, saying the measure has not kept up with market developments and deserved to fall by the wayside.",
+  "summary": "美国证监会（SEC）为废除旨在确保交易所交易以最佳显示价格执行的旧规则进行辩护，称该措施未跟上市场发展。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/sec-defends-ending-decades-old-rule-backed-by-citadel-securities",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 55.0,
+  "level": "L1",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "c25d74611e2e",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10819352691282875408,
+  "reason": "tier=80 ent=2['SEC', 'sec '] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响交易执行价格透明度"
+ },
+ {
   "id": "bcc3d93584c2ada5",
   "ts": "2026-12-29T01:41:12+08:00",
   "title": "古巴总统：对古巴的政策不能由佛罗里达州的少数人主导",
@@ -506043,32 +506069,5 @@
   "pushed": false,
   "sh": 14270016207250261349,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "edb74d886ef8ef08",
-  "ts": "2026-12-21T07:00:41+08:00",
-  "title": "布伦特原油开盘上涨0.7%",
-  "title_zh": "",
-  "body": "布伦特原油开盘上涨0.7%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevtpk1334655.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 45.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6edb72227b96",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14859627535670591609,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=4"
  }
 ]
