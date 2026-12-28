@@ -1,5 +1,32 @@
 [
  {
+  "id": "1b8d1049c27d64f7",
+  "ts": "2026-12-29T05:49:03+08:00",
+  "title": "财联社12月29日电，英伟达CEO黄仁勋于12月22日赠出93.3万股股票‌。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2575016?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2575016",
+  "sources": [
+   "财联社电报",
+   "华尔街见闻",
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 3610467809217921435,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
+ },
+ {
   "id": "d8737d464d905868",
   "ts": "2026-12-29T05:46:29+08:00",
   "title": "Dollar index rises 0.32% to 106.399",
@@ -3741,7 +3768,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "39fc39de2996",
@@ -3749,11 +3776,12 @@
    "华尔街见闻",
    "财联社电报",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1409347703193141814,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=1",
   "engine": "primary",
   "impact_ai": "美元指数上涨可能影响人民币汇率，进而影响A股及期货市场"
  },
@@ -506166,31 +506194,5 @@
   "pushed": false,
   "sh": 12659337718700916981,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "eeb6f4a31473dbcc",
-  "ts": "2026-12-21T09:20:33+08:00",
-  "title": "历时89天 中国大洋100航次第二航段科考今天结束",
-  "title_zh": "历时89天 中国大洋100航次第二航段科考今天结束",
-  "body": "记者从自然资源部了解到，今天（12月21日），执行中国大洋100航次第二航段任务的“深海一号”科考船将靠泊深圳。本航段历时89天，完成“蛟龙”号载人潜水器国产化升级后7000米级海试，最大下潜深度7056.9米，装备升级成效得到验证。同时，本航段还完成“数字化深海典型生境”大科学计划及国际合作等任务，并进一步深化了我国和南太平洋岛国海洋合作。（央视新闻）",
-  "summary": "中国大洋100航次第二航段结束，深海一号科考船完成7000米级海试。",
-  "url": "https://news.10jqka.com.cn/20261221/c683076006.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "1347fe3f5f31",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 257153708018918095,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
