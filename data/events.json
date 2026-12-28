@@ -1,5 +1,54 @@
 [
  {
+  "id": "b94a4d370c8bd6fe",
+  "ts": "2026-12-29T04:22:19+08:00",
+  "title": "The UN Security Council will meet on Tuesday to discuss Cuba.",
+  "title_zh": "联合国安理会将于周二讨论古巴",
+  "body": "",
+  "summary": "联合国安理会将于周二召开会议，讨论古巴相关议题。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2be51-78ee-7dd3-b2b2-38ae5e17b970",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 801901703883964671,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "0589fc616ceadf39",
+  "ts": "2026-12-29T04:21:54+08:00",
+  "title": "乌克兰总理：我们的目标只有一个，即乌克兰加入欧盟",
+  "title_zh": "",
+  "body": "乌克兰总理：我们的目标只有一个，即乌克兰加入欧盟。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkftuis9916869.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6a11d1b8c8ad",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14005664419600305443,
+  "reason": "tier=55 ent=2['乌克兰', '欧盟'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "5dbba1ccbd7d8f56",
   "ts": "2026-12-29T04:20:15+08:00",
   "title": "National Grid: Proposed new rates in New York state will take effect after the c",
@@ -62,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "16484f0686b3",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9829886324178318125,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "816bd38c8d52ddaf",
@@ -264,17 +314,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2575004",
   "sources": [
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10772152429599173027,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -506115,56 +506166,6 @@
   "pushed": false,
   "sh": 17919246269059835285,
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "1ec474637e1dd01a",
-  "ts": "2026-12-21T08:18:00+08:00",
-  "title": "千禾味业主动申请注销“千禾0”商标 把判断权交给配料表",
-  "title_zh": "千禾味业主动申请注销“千禾0”商标 把判断权交给配料表",
-  "body": "【千禾味业主动申请注销“千禾0”商标 把判断权交给配料表】据悉，千禾味业已于12月11日正式主动递交“千禾0”商标注销申请。过去几年里，“千禾0”曾是千禾味业最成功的一次符号创造。消费者的健康诉求，也就是不额外添加防腐剂、色素、味精，被表达成一个巨大的数字0，印在酱油瓶身最显眼的位置。但如今，千禾决定放弃这个符号。",
-  "summary": "千禾味业申请注销“千禾0”商标，曾作为健康标识。",
-  "url": "https://finance.eastmoney.com/a/202612203959905654.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "公司品牌策略调整可能影响市场认知。",
-  "cluster_id": "afa0f1e283d7",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12090486910969797639,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "71f6b5efe0656c6f",
-  "ts": "2026-12-21T08:17:00+08:00",
-  "title": "救命钱被抽走八成 谁在大发“病难财”？",
-  "title_zh": "救命钱被抽走八成 谁在大发“病难财”？",
-  "body": "【救命钱被抽走八成 谁在大发“病难财”？】近日记者暗访发现，广州、佛山等多地街头出现打着“公益”旗号的推广摊位。工作人员穿着红马甲，以“一元购”“免费领”吸引市民，拿到手机后迅速转发大病筹款链接。有市民的181名微信好友在半分钟内收到群发消息。更令人咋舌的是，推广方张口开出84%～85%的抽成比例，而且“没有商量余地”。筹款10万元，患者只能拿到1.5万至1.6万元。",
-  "summary": "广州、佛山等地出现公益旗号摊位，推广大病筹款链接，抽成高达84%-85%。",
-  "url": "https://finance.eastmoney.com/a/202612203959923368.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "20c36b538990",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9818271750589807885,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
