@@ -1,5 +1,30 @@
 [
  {
+  "id": "28fba667cab65e69",
+  "ts": "2026-12-28T09:16:49+08:00",
+  "title": "宇树王兴兴再出资10万元成立合伙企业",
+  "title_zh": "宇树王兴兴再出资10万元成立合伙企业",
+  "body": "企查查APP显示，近日，芯灵创新（上海）企业管理咨询合伙企业（有限合伙）成立，出资额10万元，经营范围包含企业管理咨询；社会经济咨询服务；财务咨询。企查查股权穿透显示，该企业由王兴兴间接全资持股。此前，王兴兴已出资10万元成立芯生创新（上海）企业管理咨询合伙企业（有限合伙）。",
+  "summary": "王兴兴出资10万元成立芯灵创新企业管理咨询合伙企业，经营范围涵盖咨询。",
+  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrvss6148179.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "4d32cb8fc821",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13838300655244288585,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "5bad7c30d29d245a",
   "ts": "2026-12-28T09:16:14+08:00",
   "title": "中信证券：预计四季度电子行业整体景气度维持但预期开始有所分化",
@@ -62,17 +87,45 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "dc9f940400a2",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5419431243074888195,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5"
+ },
+ {
+  "id": "dd6371b600a36132",
+  "ts": "2026-12-28T09:15:33+08:00",
+  "title": "2026年12月28日银行间外汇市场人民币汇率中间价",
+  "title_zh": "2026年12月28日银行间外汇市场人民币汇率中间价",
+  "body": "美元/人民币报6.7017，上调（人民币贬值）13点； 欧元/人民币报7.1628，上调9点；港元/人民币报0.85507，上调2.4点； 英镑/人民币报8.5586，上调45点；澳元/人民币报4.3573，下调55点； 加元/人民币报4.6637，下调2点；100日元/人民币报4.1350，上调8点； 人民币/俄罗斯卢布报12.2590，下调167点；新西兰元/人民币报3.6074，上调16点； 人民币/林吉特报0.6212，上调0.4点；瑞士法郎/人民币报7.7613，上调131点； 新加坡元/人民币报5.1537，上调46点。",
+  "summary": "人民币对美元等货币汇率多数上调，澳元/人民币下调。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "fbbcf34d1a55",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15060693021358737424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "汇率变动可能影响跨境投资和进出口企业成本。"
  },
  {
   "id": "dbef67cc94ac3324",
@@ -225,6 +278,32 @@
   "reason": "tier=55 ent=1['贵州茅台'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "白酒板块可能受研报推荐影响，相关个股或受关注。"
+ },
+ {
+  "id": "c1c24eaaa396d996",
+  "ts": "2026-12-28T09:12:37+08:00",
+  "title": "全面从严治党妨碍了经济社会发展吗",
+  "title_zh": "全面从严治党妨碍了经济社会发展吗",
+  "body": "【全面从严治党妨碍了经济社会发展吗】“全面从严治党是妨碍了经济社会发展还是保障和促进了经济社会发展？”在党的二十届五中全会第二次全体会议上，习近平总书记对这一问题作出明确回答：“如果说全面从严治党对经济社会发展有影响，那么这种影响就是积极的而不是消极的。”这一论断不仅回应了现实中的一些错误认识，更深刻揭示了管党治党与经济发展之间的内在关联。要把道理真正讲透，还需厘清三个问题：“妨碍发展论”究竟错在哪里，“严”通过什么机制作用于“活”，全面从严治党的制度优势又该如何转化为发展动能。",
+  "summary": "习近平总书记在二十届五中全会强调，全面从严治党对经济社会发展有积极影响。",
+  "url": "https://finance.eastmoney.com/a/202612283965394851.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "65c460e37a37",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7358471684741746946,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "可能影响政策预期，需关注政策对金融市场的潜在影响。"
  },
  {
   "id": "fb105c529d759301",
@@ -504034,79 +504113,5 @@
   "sh": 17205034143912820118,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "fd272e4cea1c1bba",
-  "ts": "2026-12-18T22:39:36+08:00",
-  "title": "美光财报发布后，美国芯片股下跌；英特尔下跌 2.8%，AMD 下跌 1.2%，英伟达下跌 1%",
-  "title_zh": "美光财报发布后，美国芯片股下跌；英特尔下跌 2.8%，AMD 下跌 1.2%，英伟达下跌 1%",
-  "body": "美光财报发布后，美国芯片股下跌；英特尔下跌 2.8%，AMD 下跌 1.2%，英伟达下跌 1%。",
-  "summary": "美光发布财报后，美国芯片股普遍下跌，英特尔、AMD、英伟达股价分别下跌2.8%、1.2%、1%",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "美光财报影响芯片行业情绪，或对相关A股、ETF、期货产生影响",
-  "cluster_id": "a1e4cbb15628",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 13869792334391846882,
-  "reason": "tier=55 ent=3['英伟达', '英特尔'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "2a9a8482e4f6916a",
-  "ts": "2026-12-18T22:39:34+08:00",
-  "title": "当地时间12月18日，据伊拉克总理媒体办公室声明，伊拉克总理兼武装部队总司令扎伊迪在巴比伦省北部主持安全会议时说，今后将",
-  "title_zh": "伊拉克总理宣布将整合民兵武装",
-  "body": "不再允许民兵武装派别独立存在，所有民兵武装派别相关人员都将纳入“人民动员组织”，服从伊武装部队总司令的命令。（央视）",
-  "summary": "伊拉克总理扎伊迪表示将整合民兵武装，纳入人民动员组织。",
-  "url": "https://wallstreetcn.com/livenews/3217712",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8d6e03df5afb",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 8848470210332854166,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "19c2e6c4539a7903",
-  "ts": "2026-12-18T22:38:56+08:00",
-  "title": "美国银行全球研究恢复对CrowdStrike的覆盖，评级为买入，目标价295美元",
-  "title_zh": "",
-  "body": "美国银行全球研究恢复对CrowdStrike的覆盖，评级为买入，目标价295美元。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "f4b84199f986",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7605294878972569324,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
