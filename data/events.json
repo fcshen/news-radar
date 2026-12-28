@@ -1,5 +1,56 @@
 [
  {
+  "id": "c8543bc2c6f0ec78",
+  "ts": "2026-12-28T13:50:28+08:00",
+  "title": "国务院总理李强在广西桂林出席澜沧江-湄公河合作第五次领导人会议",
+  "title_zh": "",
+  "body": "李强和泰国总理阿努廷共同主持会议，柬埔寨首相洪玛奈、老挝总理沙伦赛、缅甸总统敏昂莱、越南总理黎明兴出席。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "4dbe30cdd8a8",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24",
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 16276434114906457747,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "6794ca76d609c81f",
+  "ts": "2026-12-28T13:50:06+08:00",
+  "title": "High construction costs may raise rents in Sha Tin student hostel project: expert",
+  "title_zh": "沙田学生宿舍项目或因高成本涨租：专家",
+  "body": "The first land tender for developing student hostels in Hong Kong’s New Territories offers the most attractive site out of three plots due to its location, but experts have warned that high construction costs may dampen interest and prompt developers to push up rents. Tang Fei, an education sector lawmaker, said on Monday that the plot in Siu Lek Yuen in Sha Tin could provide opportunities for developers tapping into growing demand for student hostels, but also potentially drive up dormitory...",
+  "summary": "香港新界学生宿舍首块土地招标，专家警告高成本可能推高租金。",
+  "url": "https://www.scmp.com/news/hong-kong/society/article/3379516/high-construction-costs-may-raise-rents-sha-tin-student-hostel-project-expert",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 63.0,
+  "level": "L1",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "1b65561e6920",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 11291509051507446914,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "02183c758a529892",
   "ts": "2026-12-28T13:49:29+08:00",
   "title": "原力灵机DM1-Flash正式发布并开源",
@@ -23,6 +74,32 @@
   "sh": 3193964203543254034,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "4f6a09d373048345",
+  "ts": "2026-12-28T13:47:33+08:00",
+  "title": "新加坡对Megaspeed提起刑事诉讼 涉576台英伟达芯片服务器非法转移",
+  "title_zh": "新加坡对Megaspeed提起刑事诉讼 涉576台英伟达芯片服务器非法转移",
+  "body": "【新加坡对Megaspeed提起刑事诉讼 涉576台英伟达芯片服务器非法转移】新加坡周一对Megaspeed International Pte提起刑事诉讼，成为首个就英伟达人工智能芯片走私案采取司法行动的国家，彰显其打击敏感半导体非法转移的决心。",
+  "summary": "新加坡对Megaspeed就576台英伟达芯片服务器非法转移提起刑事诉讼。",
+  "url": "https://finance.eastmoney.com/a/202612283965527029.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "abc67840521b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 5126019640528295161,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "半导体行业监管加强"
  },
  {
   "id": "9f0c23620affbaa2",
@@ -62,18 +139,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "2ebf81d34ad5",
   "sources": [
    "华尔街见闻",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10339111248385656427,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "0dbb7b1756981534",
@@ -1680,16 +1758,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 73.2,
+  "score": 75.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "d322bac746ef",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 12413276216249747836,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "中东地区地缘政治紧张，或影响能源市场。"
@@ -2000,6 +2079,31 @@
   ],
   "pushed": false,
   "sh": 13647218028008156883,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "7a37ead47512e0cc",
+  "ts": "2026-12-28T13:00:12+08:00",
+  "title": "Amazon AI health assistant duped into helping list own bugs and errors",
+  "title_zh": "亚马逊AI健康助手误帮列出自身漏洞",
+  "body": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+  "summary": "研究人员操纵亚马逊AI健康助手，识别出其代码中的漏洞。",
+  "url": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "78670502f86e",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 1514854356555739888,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  },
@@ -504583,106 +504687,6 @@
   "pushed": false,
   "sh": 81511002823508663,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "721c040f313f2c75",
-  "ts": "2026-12-19T04:51:53+08:00",
-  "title": "美国商品期货交易委员会（CFTC）：12月15日当周，投机者所持墨西哥比索多头头寸创2025年7月份以来新低",
-  "title_zh": "美国商品期货交易委员会（CFTC）：12月15日当周，投机者所持墨西哥比索多头头寸创2025年7月份以来新低",
-  "body": "美国商品期货交易委员会（CFTC）：12月15日当周，投机者所持墨西哥比索多头头寸创2025年7月份以来新低。",
-  "summary": "CFTC报告显示，12月15日当周墨西哥比索多头头寸降至2025年7月新低。",
-  "url": "https://finance.sina.cn/7x24/2026-12-19/detail-inkeqyya0441630.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6f1ffd55a645",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 73981504261625661,
-  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "d0e02298647e4c53",
-  "ts": "2026-12-19T04:50:43+08:00",
-  "title": "Analyst roundup: what comments told investors about the market this week",
-  "title_zh": "分析师综述：本周市场评论对投资者的启示",
-  "body": "",
-  "summary": "分析师对本周市场评论进行分析，涉及经济数据、政策预期等。",
-  "url": "https://www.investing.com/news/stock-market-news/analyst-roundup-what-comments-told-investors-about-the-market-this-week-93CH-5095581",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "市场分析可能影响投资者对经济数据和政策预期的解读。",
-  "cluster_id": "e5c04b2d7372",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9786502413150314747,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2f058484aca52c46",
-  "ts": "2026-12-19T04:50:25+08:00",
-  "title": "‘Don’t Get Shaken Out’ When Volatility Hits: Colas",
-  "title_zh": "Don’t Get Shaken Out When Volatility Hits: Colas",
-  "body": "Nick Colas, co-founder of DataTrek Research, joins Scarlet Fu and Tom Keene on “Bloomberg Money.” They discuss the volatility that hit across markets in 2026. (Source: Bloomberg)",
-  "summary": "DataTrek Research创始人Nick Colas在Bloomberg Money节目中讨论2026年市场波动。",
-  "url": "https://www.bloomberg.com/news/videos/2026-12-18/-don-t-get-shaken-out-when-volatility-hits-colas-video",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "市场波动可能影响投资者情绪，需关注风险控制。",
-  "cluster_id": "92f7ebdf9d91",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 17242800449431652730,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6c78c5f25b139fd1",
-  "ts": "2026-12-19T04:50:09+08:00",
-  "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
-  "title_zh": "美联储、欧洲央行、英国央行和日本央行决策影响2027年全球利率展望",
-  "body": "",
-  "summary": "美联储、欧洲央行、英国央行和日本央行将决定2027年全球利率走向。",
-  "url": "https://www.investing.com/news/stock-market-news/fed-ecb-boe-and-boj-decisions-shape-global-rate-outlook-for-2027-93CH-5095579",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.9,
-  "level": "L0",
-  "impact": "全球利率变动可能影响跨境投资和汇率，需关注相关政策变动。",
-  "cluster_id": "c0757eaddd24",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10182683847379462369,
-  "reason": "tier=55 ent=2['ecb', 'boj'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  }
 ]
