@@ -1,5 +1,54 @@
 [
  {
+  "id": "9723b01310bdef86",
+  "ts": "2026-12-29T04:53:18+08:00",
+  "title": "Al Arabiya TV reports that Egypt will strengthen ties with Syria based on common",
+  "title_zh": "阿拉伯iya电视台：埃及将加强与叙利亚的关系",
+  "body": "",
+  "summary": "埃及计划加强与叙利亚的关系。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2be6d-d6f4-7dd3-b2b2-90d5137ffc28",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 12474981005830933911,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "494c853c4b408e70",
+  "ts": "2026-12-29T04:53:13+08:00",
+  "title": "据阿拉比亚电视台：埃及称将基于共同点加强与叙利亚的关系",
+  "title_zh": "",
+  "body": "据阿拉比亚电视台：埃及称将基于共同点加强与叙利亚的关系。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "150ad73333bb",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12339451401485991925,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "34678016e7882bf6",
   "ts": "2026-12-29T04:52:30+08:00",
   "title": "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：相关标的现货波动与资金占用可能变化，交易所风控趋严时活跃度或下降｜基金：挂钩对应品种的商品 ETF 与结构化产品跟随调整，杠杆产品需留意｜期货：期货合约保证金、持仓限额与交割规则直接改变资金成本与博弈结构",
   "cluster_id": "cls:2575008",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5491936430576839501,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "AI行业安全担忧可能影响相关企业股价及行业信心。"
  },
@@ -88,16 +138,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
   "cluster_id": "3d1423ff619a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 449054963721346816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "88fec5f75d93990c",
@@ -314,16 +365,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b36b126a8f01",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 15602027989095069704,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "49114ef6539b6e85",
@@ -872,16 +924,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e0bdfb5a8a9e",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12303078025882656984,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "国际关系紧张可能影响全球金融市场，需关注相关投资风险。"
  },
@@ -506119,56 +506172,6 @@
   "pushed": false,
   "sh": 16846523673276318680,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "95ff86dccb9c20b3",
-  "ts": "2026-12-21T08:41:58+08:00",
-  "title": "全球基金11月买入10年期日本国债规模创19个月新高",
-  "title_zh": "全球基金11月买入10年期日本国债规模创19个月新高",
-  "body": "日本证券业协会周一公布的最新数据显示，上个月海外投资者主导了日本国债的净买入。净买入总额达到4.64万亿日元，其中约一半为2年期或5年期票据。全球基金净买入1.84万亿日元的10年期国债，创下自2025年4月以来的最高水平。",
-  "summary": "日本证券业协会数据显示，11月全球基金净买入1.84万亿日元10年期日本国债，创19个月新高。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevxva8653559.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "日元走强或影响A股出口型公司业绩，期货市场日元汇率波动可能加剧。",
-  "cluster_id": "933ef61c161b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12088301352422237761,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "029386be74b7b222",
-  "ts": "2026-12-21T08:41:13+08:00",
-  "title": "骑手不跑单了 还能干什么？",
-  "title_zh": "骑手不跑单了 还能干什么？",
-  "body": "【骑手不跑单了 还能干什么？】从被差评刺痛的外卖员，到持证上岗的维修师傅；从掐点跑高峰的骑手，到苦学话术的带货主播——一些骑手正在寻找“二次成长”的可能。记者采访发现，职业上升通道狭窄、收入波动明显、社会保障尚存短板，让转型成为一些骑手的主动选择，但时间碎片化、职业能力难以获得认证、培训保障不足等现实困难，让他们面临“想升升不了、想转转不成”的尴尬。专家指出，构建多方协同的支持体系，托举骑手实现“二次成长”，考验着技能认证与培训保障体系的适配能力。",
-  "summary": "外卖骑手寻求职业转型，面临技能认证和培训困难。",
-  "url": "https://finance.eastmoney.com/a/202612213959984568.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "骑手转型可能影响相关服务行业就业市场。",
-  "cluster_id": "1fbcb5942b0e",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 371583000955342066,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
