@@ -26,6 +26,32 @@
   "impact_ai": "期货市场国际化提升，可能影响相关期货品种的国际定价权。"
  },
  {
+  "id": "0d8b49a301903f61",
+  "ts": "2026-12-28T08:30:18+08:00",
+  "title": "地平线再获头部车企投资近7.8亿港元 涉芯片、智驾、出海等多领域",
+  "title_zh": "地平线再获比亚迪投资近7.8亿港元 涉芯片、智驾、出海",
+  "body": "【地平线再获头部车企投资近7.8亿港元 涉芯片、智驾、出海等多领域】12月27日记者从地平线方面了解到，公司于12月25日与比亚迪签署为期五年的全方位战略合作协议。同日，比亚迪宣布在既有持股基础上进一步增持地平线股份，若认股权证悉数行使，潜在投资总额约7.8亿港元。",
+  "summary": "地平线与比亚迪签署五年战略合作，比亚迪增持股份，潜在投资总额约7.8亿港元。",
+  "url": "https://finance.eastmoney.com/a/202612283965378757.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "f0ba8447b8e6",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 16774347398037815112,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "比亚迪股价可能受此消息影响，关注相关产业链公司动态。"
+ },
+ {
   "id": "3738a69f8ae2025e",
   "ts": "2026-12-28T08:30:09+08:00",
   "title": "Hong Kong student enrolment at Harvard jumps 23% despite US visa crackdown",
@@ -49,6 +75,31 @@
   "sh": 367426654198907924,
   "reason": "tier=80 ent=1['lme'] pred=0 conv=0 combo=6 rel=27 sev=0 pct=12 op=N spread=0 burst=4",
   "tries": 1,
+  "engine": "primary"
+ },
+ {
+  "id": "5377f84d9edfcb9a",
+  "ts": "2026-12-28T08:30:00+08:00",
+  "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+  "title_zh": "美国国家安全局警告：AI自我改进能力可能压倒现有安全防御",
+  "body": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+  "summary": "美国国家安全局警告，AI自我改进能力可能威胁现有安全。",
+  "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "cf5d76534791",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 17898663581906186259,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -243,16 +294,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "595f68a0bad4",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8298932223003163112,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "ETF资金流入或影响相关ETF价格表现。"
  },
@@ -685,16 +737,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "aad1d3ecedce",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13267914831215742997,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "c235276534e2a1a9",
@@ -503966,54 +504020,5 @@
   "sh": 52601337453512726,
   "reason": "tier=55 ent=2['nasdaq', 'nyse'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "36a9202c3bce7d68",
-  "ts": "2026-12-18T22:08:25+08:00",
-  "title": "Fiserv launches post-quantum security practice for banks",
-  "title_zh": "Fiserv推出银行后量子安全实践",
-  "body": "",
-  "summary": "Fiserv推出针对银行的量子安全实践。",
-  "url": "https://www.investing.com/news/company-news/fiserv-launches-postquantum-security-practice-for-banks-93CH-5095150",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "be20064221ca",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 11607537108504389781,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "db26ffa8820b1d5e",
-  "ts": "2026-12-18T22:07:11+08:00",
-  "title": "泽连斯基：停火协议也应适用于黑海地区",
-  "title_zh": "",
-  "body": "乌克兰总统泽连斯基表示，停火协议也应适用于黑海地区。",
-  "summary": "",
-  "url": "https://finance.eastmoney.com/a/202612183959362581.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "",
-  "cluster_id": "d09e78f33ac3",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7962399386811512946,
-  "reason": "tier=55 ent=1['泽连斯基'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=5"
  }
 ]
