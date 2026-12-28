@@ -469,6 +469,31 @@
   "impact_ai": "相关行业ETF或期货可能受关注"
  },
  {
+  "id": "98c3249f9c26b994",
+  "ts": "2026-12-28T08:17:14+08:00",
+  "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+  "title_zh": "特朗普燃料禁令致古巴医疗危机加剧",
+  "body": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+  "summary": "联合国警告，美国制裁下的医疗危机使古巴面临史上最艰难年份。",
+  "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "9531568a98f8",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 830001181828320268,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=37 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "93e00a6d63df7a49",
   "ts": "2026-12-28T08:16:43+08:00",
   "title": "谷歌开始为Gemini新模型部署安全防护措施",
@@ -764,18 +789,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "aad1d3ecedce",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 13267914831215742997,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "c235276534e2a1a9",
@@ -802,6 +828,33 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "科技板块可能受益于国际化扩张。"
+ },
+ {
+  "id": "138067bafd3e8e9d",
+  "ts": "2026-12-28T08:09:28+08:00",
+  "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+  "title_zh": "特朗普拒绝签署限制对华芯片销售法案",
+  "body": "The president accused the Export Controls Modernization Act of 2026 of harming the US s relationship with China.",
+  "summary": "美国总统特朗普拒绝签署《2026年出口管制现代化法案》，该法案旨在限制对中国的芯片销售。",
+  "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "3bef303282b9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 267052284376418613,
+  "reason": "tier=55 ent=2['congress', 'trump'] pred=0 conv=0 combo=8 rel=39 sev=0 pct=0 op=N spread=0 burst=4",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中美贸易关系紧张可能影响相关产业链"
  },
  {
   "id": "fde036e5940406c6",
@@ -503972,55 +504025,5 @@
   "pushed": false,
   "sh": 8840509090382565279,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f23e9467de6ce242",
-  "ts": "2026-12-18T22:08:30+08:00",
-  "title": "Fr8Tech launches AI assistant in Fleet Rocket TMS with MCP server",
-  "title_zh": "Fr8Tech 推出 Fleet Rocket TMS 中的 AI 助手及 MCP 服务器",
-  "body": "",
-  "summary": "Fr8Tech 在其货运管理软件 Fleet Rocket TMS 中推出 AI 助手和 MCP 服务器。",
-  "url": "https://www.investing.com/news/company-news/fr8tech-launches-ai-assistant-in-fleet-rocket-tms-with-mcp-server-93CH-5095154",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "8c57d1c4be16",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6464262925874147042,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "aa56da7591492904",
-  "ts": "2026-12-18T22:08:28+08:00",
-  "title": "Black Rock Coffee Bar opens 25th Colorado location in Peyton",
-  "title_zh": "Black Rock Coffee Bar 开业第25家科罗拉多州分店",
-  "body": "",
-  "summary": "Black Rock Coffee Bar 在佩顿开设了第25家门店。",
-  "url": "https://www.investing.com/news/company-news/black-rock-coffee-bar-opens-25th-colorado-location-in-peyton-93CH-5095153",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "854d482af45f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4016390018499622880,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
