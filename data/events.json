@@ -1,5 +1,30 @@
 [
  {
+  "id": "62e6114165067df5",
+  "ts": "2026-12-29T01:36:28+08:00",
+  "title": "Senate Democratic leader Chuck Schumer called for an immediate briefing for all",
+  "title_zh": "参议院民主党领袖舒默要求立即简报",
+  "body": "",
+  "summary": "参议院民主党领袖舒默要求对全体进行紧急简报。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2bdb9-a115-7dd3-b2b0-7ed02df59990",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 4972081217006112164,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "9db572625ebbe984",
   "ts": "2026-12-29T01:33:57+08:00",
   "title": "参议院少数党领袖舒默：民主党将立即提交战争权力决议案",
@@ -86,16 +111,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e6b9ced6d673",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9854206919852049047,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "0819625879025ef3",
@@ -533,6 +559,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=4 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "欧洲国债收益率变动可能影响全球债市情绪，间接影响A股和期货市场。"
+ },
+ {
+  "id": "769b76f0336bddc5",
+  "ts": "2026-12-29T01:10:19+08:00",
+  "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
+  "title_zh": "对冲基金与特朗普官员私下会面，同时押注交易案例",
+  "body": "In offices around Washington in October, senior US officials welcomed a select group of Wall Street investors who place big bets on which corporate deals the government might block or bless.",
+  "summary": "十月在华盛顿，美国高级官员接待了华尔街投资者，这些投资者对政府可能阻止或批准的并购交易进行大额押注。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/hedge-funds-privately-meet-trump-officials-while-betting-on-deals",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "0bb690822e48",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 5051209219529804077,
+  "reason": "tier=80 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响监管政策，对相关行业及公司股价产生影响。"
  },
  {
   "id": "7b3e88b3733aa768",
@@ -506003,55 +506055,5 @@
   "pushed": false,
   "sh": 4352718100935011341,
   "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "2a01a63cc0b0dfbd",
-  "ts": "2026-12-21T06:46:10+08:00",
-  "title": "Dollar General officer sells $628,952 in company stock",
-  "title_zh": "Dollar General 高管出售 62.8 万美元公司股票",
-  "body": "",
-  "summary": "Dollar General 高管出售 62.8 万美元公司股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/dollar-general-officer-sells-628952-in-company-stock-93CH-5097294",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "115c0a5282e4",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10629343879603309524,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c963a146fc992977",
-  "ts": "2026-12-21T06:46:01+08:00",
-  "title": "Robinhood director Meyer Malka acquires $14.9M in stock",
-  "title_zh": "Robinhood董事Meyer Malka收购1490万美元股票",
-  "body": "",
-  "summary": "Robinhood董事Meyer Malka购买价值1490万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/robinhood-director-meyer-malka-acquires-149m-in-stock-93CH-5097293",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "db4db432fe01",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4224431072452966756,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
