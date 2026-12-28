@@ -140,16 +140,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "6aee98f61b21",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11992709065504456806,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=12 op=N spread=2 burst=4"
  },
  {
   "id": "9ca981dc2286f44d",
@@ -429,6 +430,33 @@
   "impact_ai": "东南亚科技股可能受影响"
  },
  {
+  "id": "508bd6cdb99c9e47",
+  "ts": "2026-12-28T08:00:00+08:00",
+  "title": "Iran war live: Tehran to boost defence spending, claims to down US drone",
+  "title_zh": "伊朗称击落美无人机，两油轮在霍尔木兹海峡遇袭起火",
+  "body": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
+  "summary": "伊朗称击落美无人机，两油轮在霍尔木兹海峡遇袭起火",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 76.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "21a4f56c7a4c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 124670678260419598,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=27 sev=0 pct=0 op=N spread=0 burst=4",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中东局势紧张，或影响能源市场"
+ },
+ {
   "id": "c6a15127282552d2",
   "ts": "2026-12-28T07:58:38+08:00",
   "title": "日本央行会议纪要：内阁府代表表示，日本央行必须关注加息对背负抵押贷款的家庭以及无法充分转嫁成本上涨的小企业的影响",
@@ -652,16 +680,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
   "cluster_id": "c82dddbd0317",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6091129572492450012,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "稀土板块或受提振，关注相关公司动态。"
  },
@@ -2722,17 +2751,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "44d39424b854",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 5145097475218326271,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "37b1fe9b9a3fba10",
@@ -503954,29 +503984,5 @@
   "sh": 8073993285815291115,
   "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "7f3a712b329702c3",
-  "ts": "2026-12-18T21:58:13+08:00",
-  "title": "EVN AG 股价下跌 4.4%，为 3 月份以来最低水平",
-  "title_zh": "",
-  "body": "EVN AG 股价下跌 4.4%，为 3 月份以来最低水平。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-18/detail-inkeqkac1246285.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "52e0905cbc94",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10402688952519419731,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
  }
 ]
