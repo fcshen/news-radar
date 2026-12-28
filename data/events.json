@@ -1,5 +1,31 @@
 [
  {
+  "id": "eaf5b00a0f771ec1",
+  "ts": "2026-12-29T00:24:44+08:00",
+  "title": "由于美国国债拍卖结算与假日人员精简的组合限制了可用流动性，从而推高了一般抵押品回购协议的利率，这项与隔夜回购协议挂钩的关",
+  "title_zh": "美国国债拍卖与假日人员精简推高抵押品回购利率",
+  "body": "键利率基准定盘价升至一年多来的最高水平。 据美国纽约联储数据，上个交易日（12月24日）担保隔夜融资利率（SOFR）报4.22%，创2025年10月份以来新高，之前一天报4.19%。这比当前4.15%的准备金余额利率高出7个基点，为12月2日以来的最宽利差。巴克莱预计，在跨年节点前，SOFR可能会开始报出更接近联邦基金利率目标区间（4%-4.25%）上限的水平，而在跨年节点本身（12月31日至1月4日），可能会高出该区间5-7个基点。 上个交易日有效的联邦基金利率报4.14%，之前一天报4.14%。",
+  "summary": "美国SOFR利率上升至一年多新高，预计跨年节点利率将高于联邦基金利率目标区间上限。",
+  "url": "https://wallstreetcn.com/livenews/3221970",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "cff048c63a9b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13266964131164285091,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响隔夜回购成本，间接影响市场流动性。"
+ },
+ {
   "id": "a5954d038dff5e3d",
   "ts": "2026-12-29T00:22:53+08:00",
   "title": "墨西哥总统辛鲍姆：我们拒绝并反对对古巴的这次军事袭击",
@@ -47,6 +73,32 @@
   "sh": 12272571815740381529,
   "reason": "tier=55 ent=1['nato'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "72ce1a78755fccaa",
+  "ts": "2026-12-29T00:22:15+08:00",
+  "title": "Michael Saylor’s Strategy Raises $300 Million, Buys Zero Bitcoin",
+  "title_zh": "MicroStrategy出售普通股筹集3亿美元，大部分用于回购优先股",
+  "body": "The world's largest corporate Bitcoin holder raised $300 million selling common shares last week, spending most of the proceeds on preferred stock buybacks and keeping the rest in cash reserves.",
+  "summary": "MicroStrategy上周通过出售普通股筹集3亿美元，主要用于回购优先股和现金储备。",
+  "url": "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+  "source": "Decrypt",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "b4b036e06b61",
+  "sources": [
+   "Decrypt"
+  ],
+  "pushed": false,
+  "sh": 57795179155375616,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响比特币相关投资情绪"
  },
  {
   "id": "901ee25adff420c4",
@@ -136,16 +188,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6f152aaa71db",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12027309398011544216,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f9cc760857e65c61",
@@ -222,6 +275,30 @@
   "pushed": false,
   "sh": 4152621928466647562,
   "reason": "tier=55 ent=2['俄罗斯', '普京'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "2d4b4d62a9f09c2f",
+  "ts": "2026-12-29T00:17:29+08:00",
+  "title": "全球媒体聚焦 | 澜湄合作迈向2.0 六国共启金色新十年",
+  "title_zh": "",
+  "body": "澜沧江-湄公河合作第五次领导人会议于12月27日至29日在广西桂林举行。28日，会议通过《桂林宣言》等9份成果文件。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756333.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "2a40bf6962be",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 1606413502818083882,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "26f13ee8fa7e0672",
@@ -399,6 +476,31 @@
   "impact_ai": "国际紧张局势可能影响全球金融市场。"
  },
  {
+  "id": "191f921a008aaf84",
+  "ts": "2026-12-29T00:11:51+08:00",
+  "title": "Optimum Faces Preferred Shareholder Suit Over Redemption Takeout",
+  "title_zh": "Optimum 面临优先股股东诉讼",
+  "body": "Preferred equity shareholder Empyrean Investments, LLC filed a lawsuit against Optimum CSC LLC, saying it should be paid more by the bankrupt telecommunication company in relation to its Chapter 11 filing.",
+  "summary": "优先股股东 Empyrean Investments 对破产电信公司 Optimum CSC 提起诉讼，要求在破产重组中支付更多。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-28/optimum-faces-preferred-shareholder-suit-over-redemption-takeout",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "196a4e1f124b",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 17353925933643467864,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "bde8723c4e40e63b",
   "ts": "2026-12-29T00:11:48+08:00",
   "title": "Trump said Cuba had behaved badly for many decades, to an extent few had ever se",
@@ -460,18 +562,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "0b86915fc315",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11727300937727864671,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "天然气供应增加，关注相关能源股动态"
  },
@@ -505888,104 +505991,5 @@
   "sh": 2757054964577041270,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "7a171acb2ca38842",
-  "ts": "2026-12-21T03:32:57+08:00",
-  "title": "Beirut shooting leaves one person dead after Hezbollah rally",
-  "title_zh": "黎巴嫩贝鲁特大选后枪击事件致一人死亡",
-  "body": "Gunfire erupted in Beirut after a mass rally by Hezbollah supporters, leaving one person dead and many others wounded.",
-  "summary": "黎巴嫩贝鲁特大选后，真主党支持者集会后发生枪击，一人死亡，多人受伤。",
-  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "b941cb89532c",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 17539906597029666121,
-  "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f8192e384ef22a19",
-  "ts": "2026-12-21T03:32:46+08:00",
-  "title": "2 Hotel Keihan properties in Japan join Hyatt's network",
-  "title_zh": "日本京都酒店加入洲际酒店集团",
-  "body": "",
-  "summary": "日本京都两家酒店加入洲际酒店集团旗下品牌。",
-  "url": "https://asia.nikkei.com/business/travel-leisure/2-hotel-keihan-properties-in-japan-join-hyatt-s-network",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 29.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "5b8c1a4b8a67",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 4692263369658206725,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4b71758b680c30b6",
-  "ts": "2026-12-21T03:32:23+08:00",
-  "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
-  "title_zh": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
-  "body": "【创新、扩能、强基 现代化产业体系建设“纲举目张”】中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部、中国人民银行等多部门分别召开会议，围绕创新育新、扩能提质、强基增效推出配套举措。",
-  "summary": "中央经济工作会议部署加快现代化产业体系建设，多部门推出配套举措。",
-  "url": "https://finance.eastmoney.com/a/202612213959936893.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "可能推动相关产业板块表现",
-  "cluster_id": "effec9a096a0",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2862813089139854098,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "038ada51abe33362",
-  "ts": "2026-12-21T03:31:05+08:00",
-  "title": "Scale AI的一项新基准测试显示，Anthropic、谷歌和Meta的模型在诚实性、记忆力和社交线索方面表现不佳，即",
-  "title_zh": "",
-  "body": "便是表现最好的模型也仅解决了51.8%的日常通用任务。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkevpfh8755457.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "615df4eef7bb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5557948191583638787,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
