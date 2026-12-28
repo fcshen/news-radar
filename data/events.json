@@ -519,6 +519,32 @@
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
  },
  {
+  "id": "fb5296fa43c27aa1",
+  "ts": "2026-12-28T12:59:02+08:00",
+  "title": "高伟达：公司尚未在金融量子安全领域与客户签署商业合作协议",
+  "title_zh": "高伟达：公司尚未在金融量子安全领域与客户签署商业合作协议",
+  "body": "高伟达在互动平台表示，公司尚未在该领域与客户签署商业合作协议，暂无应披露未披露的事项，具体情况请以公司在巨潮资讯网披露的相关公告为准。",
+  "summary": "高伟达表示未在金融量子安全领域与客户签署商业合作协议。",
+  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhm0260361.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "38a2fb6a8efb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16738684629880800866,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "公司业务合作进展影响股价。"
+ },
+ {
   "id": "a4f856334ca317e5",
   "ts": "2026-12-28T12:57:27+08:00",
   "title": "Guojin Securities: Prioritize insurers with stable dividend support",
@@ -543,6 +569,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "可能提升保险股估值，吸引长期投资者关注。"
+ },
+ {
+  "id": "d791917f3e4cdf49",
+  "ts": "2026-12-28T12:57:21+08:00",
+  "title": "国金证券：保险板块优先关注具备稳定股息支撑的标的",
+  "title_zh": "国金证券：保险板块优先关注具备稳定股息支撑的标的",
+  "body": "金十数据12月28日讯，国金证券发布研报认为，当前保险股PEV估值处于历史低位，已较充分反映投资端的悲观预期。股债行情震荡的背景下，居民风险偏好回落，保险产品相对竞争优势凸显，预计2027年“开门红”表现较好，若后续市场情绪改善，保险股估值有望修复。此外，险资等长期资金对红利股的配置需求较强，红利池扩容背景下，具备稳定股息支撑的非银金融标的具有较高配置性价比，优先推荐基本面稳健、兼具防御属性与估值修复空间的高股息标的。",
+  "summary": "国金证券研报指出保险股PEV估值低，居民风险偏好回落，保险产品竞争优势凸显。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6fb223263bea",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5044599449319426644,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "保险股或受关注，非银金融ETF可能受益"
  },
  {
   "id": "04124126b7d5c351",
@@ -658,7 +710,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "0809882163ef",
@@ -666,11 +718,12 @@
    "新浪财经7×24",
    "财联社电报",
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11899022376196787826,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "航天板块可能受关注。"
  },
@@ -896,7 +949,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "233db0831c0c",
@@ -904,13 +957,40 @@
    "新浪财经7×24",
    "同花顺7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5337795817259659572,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响相关芯片及封装板块公司股价。"
+ },
+ {
+  "id": "0c709ea5315b0490",
+  "ts": "2026-12-28T12:50:19+08:00",
+  "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+  "title_zh": "加密货币遭遇假日黑客攻击，亚洲银行暂停数字银行业务",
+  "body": "At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services.",
+  "summary": "加密项目及平台三天内遭至少13次攻击，亚洲银行暂停数字银行业务。",
+  "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "source": "Cointelegraph",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "58a94e2bdc6e",
+  "sources": [
+   "Cointelegraph"
+  ],
+  "pushed": false,
+  "sh": 18291057015409655590,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "加密货币市场可能受影响，投资者需关注网络安全风险。"
  },
  {
   "id": "bbaa52050a37e798",
@@ -504508,81 +504588,5 @@
   "pushed": false,
   "sh": 1073532878890680952,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "b9db4b1203c22818",
-  "ts": "2026-12-19T03:54:24+08:00",
-  "title": "Nike to limit hiring, travel in cost-cutting push as sales plunge",
-  "title_zh": "耐克限制招聘和旅行以削减成本，销售额暴跌",
-  "body": "",
-  "summary": "耐克实施成本削减措施，限制招聘和旅行，销售额大幅下降。",
-  "url": "https://www.investing.com/news/stock-market-news/nike-plans-to-freeze-hiring-cut-back-on-travel-bloomberg-news-reports-5095425",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "运动服饰行业成本压力增加",
-  "cluster_id": "5c9ffa043a0a",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4662741228378265444,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "e693936715ceca1d",
-  "ts": "2026-12-19T03:54:05+08:00",
-  "title": "US lawmakers press FIFA for details on Netflix World Cup deal",
-  "title_zh": "美国议员要求FIFA提供Netflix世界杯交易详情",
-  "body": "",
-  "summary": "美国议员要求国际足联详细说明与Netflix的世界杯转播合同。",
-  "url": "https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ecaf26972f69",
-  "sources": [
-   "CNA Business",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 6879565929762178294,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "f1995014bdd94731",
-  "ts": "2026-12-19T03:53:15+08:00",
-  "title": "伊朗要求八国外长联合声明正视地区冲突根源",
-  "title_zh": "伊朗要求八国外长联合声明正视地区冲突根源",
-  "body": "金十数据12月19日讯，伊朗外交部发言人巴加埃回应德国、法国、意大利、英国、埃及、巴基斯坦、沙特和土耳其八国外长关于西亚及海湾地区局势的联合声明，批评有关方面无视地区问题的根源，重复单方面论调。他表示，海湾及霍尔木兹海峡当前的不安全局势源于美国和以色列对伊朗发动军事袭击，并指责欧洲及其他国家参与其中，强调解决问题必须首先明确谴责军事行动。此外，巴加埃批评联合声明忽视巴勒斯坦问题，称在以色列持续对加沙采取军事行动的情况下，仅呼吁其尊重巴勒斯坦人权利无法解决问题。他强调，恢复霍尔木兹海峡安全需要美国停止干涉行动和经济恐怖主义，中东地区的稳定则应通过区域国家合作实现，避免外部军事干预。",
-  "summary": "伊朗外交部发言人回应八国外长联合声明，批评其无视地区冲突根源，强调谴责军事行动和解决巴勒斯坦问题。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "中东地区局势影响能源供应，可能影响相关期货价格。",
-  "cluster_id": "9bcea4d81089",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10481739518820306492,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
