@@ -1,5 +1,31 @@
 [
  {
+  "id": "d818c08b63bc1127",
+  "ts": "2026-12-29T10:58:21+08:00",
+  "title": "印度对华手机壳征收反倾销税",
+  "title_zh": "印度对华手机壳征收反倾销税",
+  "body": "财联社12月29日电，据中国贸易救济信息网，2026年12月23日，印度财政部税收局发布第42/2026-Customs(ADD)号通报称，接受印度商工部于2026年9月24日对原产于或进口自中国的手机壳（Mobile Covers）作出的反倾销肯定性终裁建议，决定征收为期5年的反倾销税，生产商东莞强硕科技有限责任公司（Dongguan Qiangshuo Technology Co. Ltd.）、东莞市龙承皮具制品有限公司（Dongguan Longcheng Leatherware Co. Ltd.）均为0，中国其他生产商为72美元/1000件。涉案产品的印度",
+  "summary": "印度决定对原产中国手机壳征收5年反倾销税，东莞强硕、龙承皮具等生产商税率不同。",
+  "url": "https://api3.cls.cn/share/article/2575260?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "cls:2575260",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": true,
+  "sh": 2416620180439581449,
+  "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "手机壳出口企业盈利受影响，关注相关产业链公司业绩变化。"
+ },
+ {
   "id": "c8624b2748a24012",
   "ts": "2026-12-29T10:49:53+08:00",
   "title": "Former Dreame aerospace co-founder Jiang Luye launches new venture",
@@ -23,6 +49,33 @@
   "sh": 12298486898809411224,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "f8bb38b066d82f20",
+  "ts": "2026-12-29T10:49:35+08:00",
+  "title": "华虹宏力盘中涨超5% 美芯片管制法案将自动成法 代工涨价预期升温",
+  "title_zh": "华虹宏力盘中涨超5% 美芯片管制法案将自动成法 代工涨价预期升温",
+  "body": "【华虹宏力盘中涨超5% 美芯片管制法案将自动成法 代工涨价预期升温】12月29日，华虹宏力（01347.HK）盘中涨超5%，截至10时45分，涨5.05%，报66.600港元/股，成交额80532.93万港元。消息面上，华鑫证券发布电子行业周报称特朗普拒签《2026年出口管制现代化法案》但放行，法案预计2027年1月1日自动成法。报告建议关注中芯国际（00981.HK）、华虹宏力等半导体产业链公司。",
+  "summary": "华虹宏力盘中涨超5%，美芯片管制法案将自动成法，代工涨价预期升温。",
+  "url": "https://finance.eastmoney.com/a/202612293966629287.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 75.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "a845df254fa9",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 14276419205458230339,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=31 sev=0 pct=8 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "半导体产业链公司股价可能受影响。"
  },
  {
   "id": "671d7bcc40336d3b",
@@ -423,16 +476,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 37.6,
+  "score": 39.3,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "62cfd9f866e9",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2789635562662376207,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=Y spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "原油进口量减少或影响国际油价"
  },
@@ -4133,16 +4187,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "48caf7e70dc0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 11388331305430563104,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "可能引发对新能源相关板块的关注。"
  },
@@ -506561,55 +506618,5 @@
   "pushed": false,
   "sh": 16485105714688815480,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "ee83ea22fe849fbb",
-  "ts": "2026-12-21T14:52:22+08:00",
-  "title": "惠誉：全球钢铁需求仍有望获得支撑",
-  "title_zh": "惠誉：全球钢铁需求仍有望获得支撑",
-  "body": "金十数据12月21日讯，惠誉评级在一份报告中表示，主要市场的需求增长可能为全球钢铁需求提供支撑。惠誉预计，2027年印度钢铁需求将增长7%至8%，与上一年的增速基本持平。政府基础设施建设计划，以及制造业、住房、汽车和可再生能源领域私人投资的增加，将持续推动钢铁消费增长。欧洲钢铁需求也有望在明年恢复增长，预计增幅为2.3%，而2026年的需求总体基本持平。这主要得益于基础设施建设、国防以及能源转型领域的投资。惠誉评级维持对全球钢铁行业的中性展望，并预计全球钢铁需求将温和复苏，增幅为2%至3%。",
-  "summary": "惠誉预计2027年全球钢铁需求温和复苏，增幅2%-3%，印度和欧洲需求增长。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "全球钢铁行业复苏或提振相关A股、ETF、期货表现。",
-  "cluster_id": "ad168f0a8147",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12539231744397808134,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "23cb38d444d81912",
-  "ts": "2026-12-21T14:51:56+08:00",
-  "title": "陕西首部非常规水利用管理办法明年1月1日起施行",
-  "title_zh": "陕西首部非常规水利用管理办法明年1月1日起施行",
-  "body": "从陕西省水利厅获悉：《陕西省非常规水利用管理办法》（以下简称《办法》）日前印发，自2027年1月1日起施行。这是陕西首部规范非常规水利用管理的制度性文件，标志着全省非常规水利用工作迈入规范化、制度化新阶段。《办法》明确，新建、改建、扩建污水处理厂应当合理布局、配套建设输配水管网等再生水利用设施；城镇新区建设、旧城改造和市政基础设施建设，应当因地制宜规划建设再生水利用设施。鼓励企业内部废污水循环利用，工业园区废水集中处理及再生利用、企业间分质串联梯级用水；推行再生水厂与企业间“点对点”专供；鼓励机关、学校、宾馆饭店、住宅小区等建设再生水利用设施，用于内部杂用和绿化。",
-  "summary": "陕西印发《陕西省非常规水利用管理办法》，规范非常规水利用管理。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewqsy1222849.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "可能影响环保、水务板块公司经营策略",
-  "cluster_id": "cfb37ef64404",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 49618660564835074,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
