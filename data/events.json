@@ -196,18 +196,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "b7120c651d06",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 13992194111244454306,
-  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
-  "impact_ai": "基本金属价格波动或影响相关板块表现"
+  "impact_ai": "基本金属价格波动或影响相关板块表现",
+  "tries": 1
  },
  {
   "id": "9a6be26cc24848d1",
