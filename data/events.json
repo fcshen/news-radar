@@ -112,17 +112,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a3327165180b",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11602976723179635685,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "b6db1ffc641756c4",
@@ -214,17 +215,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "a0c150b9ae17",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 12607634934477955671,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "天然气价格波动可能影响相关能源股及期货价格。"
  },
@@ -1139,6 +1141,31 @@
   "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "鸿星科技相关股票或受影响。"
+ },
+ {
+  "id": "8fae8ebb17b9b7df",
+  "ts": "2026-12-29T15:03:42+08:00",
+  "title": "Parched Indian Village Puts Itself Up for Sale in Bid for Water",
+  "title_zh": "干旱印度村庄出售求水",
+  "body": "When women from a village in western India are berated by residents of neighboring settlements for collecting water there, they return home and vent their anger at their elected leader, Sharad More.",
+  "summary": "印度西部一村庄因缺水出售，村民向当地领导人发泄。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/parched-indian-village-puts-itself-up-for-sale-in-bid-for-water",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 42.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "c076d72fcd2f",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 1370411368526285908,
+  "reason": "tier=80 ent=1['india'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "67f5369e2343924d",
@@ -507022,31 +507049,5 @@
   "pushed": false,
   "sh": 10426658945999854824,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "1e5c1a0effab5d4a",
-  "ts": "2026-12-21T17:23:56+08:00",
-  "title": "希荻微：首次授予907.50万份股票期权",
-  "title_zh": "希荻微：首次授予907.50万份股票期权",
-  "body": "希荻微公告称，公司2026年第二期股票期权激励计划首次授予条件已成就，确定以2026年12月21日为首次授予日，行权价格9.65元/份，向216名激励对象授予907.50万份股票期权，占公司股本总额的2.18%。本次授予的股票期权分四次行权，对应等待期分别为自首次授予之日起16个月、28个月、40个月、52个月，每期可行权比例均为25%。本次授予需摊销的总费用为2814.73万元。",
-  "summary": "希荻微首次授予907.50万份股票期权，行权价格9.65元/份，分四次行权。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "公司股权激励或影响股价波动。",
-  "cluster_id": "3a0bcff7b540",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 6924358835746502088,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary"
  }
 ]
