@@ -1,5 +1,30 @@
 [
  {
+  "id": "c7835bcdea2f2bf1",
+  "ts": "2026-12-29T23:51:43+08:00",
+  "title": "Axios reported, citing two U.S. sources with direct knowledge, that Vice Preside",
+  "title_zh": "Axios报道：引用两名美国知情人士，美国副总统消息",
+  "body": "",
+  "summary": "Axios报道，两名美国知情人士透露美国副总统相关消息。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c280-1895-7dd3-b2c2-b6c74fa4cc27",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 2441875108495595927,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1f1cd189d1755c2c",
   "ts": "2026-12-29T23:49:49+08:00",
   "title": "消息人士：美国副总统万斯预计将于周二（今日）与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题",
@@ -12,16 +37,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 57.2,
+  "score": 62,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "5e49ab1bd6ca",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "同花顺7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8589674543976727722,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "中东地缘政治紧张可能影响能源市场。"
  },
@@ -2374,7 +2403,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2576224",
@@ -2382,11 +2411,12 @@
    "财联社电报",
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 12254338668441857193,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
  },
  {
@@ -154945,31 +154975,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "铁路通车可能促进区域经济发展，影响相关物流和运输行业。"
- },
- {
-  "id": "1aaefc7784be74de",
-  "ts": "2026-12-28T11:38:10+08:00",
-  "title": "开源证券：三重底部构筑食品饮料板块配置窗口",
-  "title_zh": "开源证券：三重底部构筑食品饮料板块配置窗口",
-  "body": "金十数据12月28日讯，开源证券发布研报认为，近期，食品饮料板块跑出超额收益，核心驱动力是资金在市场中的再均衡。食品饮料板块同时具备估值低位、预期低位、筹码结构较好三重特征，边际增量资金一旦进入，股价弹性往往大于基本面本身的变化幅度，这也是当前板块易获资金青睐的关键。当前白酒行业仍在去库存、报表出清过程中，行业处于筑底阶段；原奶价格拐点已现，牧场盈利提升，乳制品加工制造环节盈利能力有望步入修复通道；多数大众品子行业需求处于低位，向下风险已相对有限，需求侧的边际改善有望带来较好弹性。建议当前位置配置食品饮料板块，优先选择份额提升、报表韧性较强的龙头企业。",
-  "summary": "开源证券研报指出，食品饮料板块具备估值低位、预期低位、筹码结构较好三重特征，建议配置。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "6490b6f904df",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1644980221032844218,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "食品饮料板块可能吸引增量资金，相关个股或受益。"
  }
 ]
