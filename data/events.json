@@ -1,5 +1,30 @@
 [
  {
+  "id": "83ee4eaec2104095",
+  "ts": "2026-12-30T02:45:22+08:00",
+  "title": "House Democrats plan to vote on a Cuba war powers resolution on Jan. 5 to condem",
+  "title_zh": "民主党计划于1月5日就古巴战争权力决议进行投票",
+  "body": "",
+  "summary": "美国民主党计划于1月5日对古巴战争权力决议进行投票。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c31f-1234-7dd3-b2c5-0c515ab759be",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 7828219435785553956,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "b955f96c6e9f48b5",
   "ts": "2026-12-30T02:43:16+08:00",
   "title": "纽约期金失守3560美元/盎司，日内跌1.20%",
@@ -24,6 +49,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "55120dbefddeae98",
+  "ts": "2026-12-30T02:43:00+08:00",
+  "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+  "title_zh": "零增长经济？2026年末美国GDP可能零增长——但别被误导",
+  "body": "After ripping off the fastest pace of growth in three years, the U.S. economy appears due for a big letdown in the waning months of 2026: potentially no growth at all.",
+  "summary": "美国经济在2026年后期可能面临大幅放缓，GDP增长可能为零。",
+  "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 59.0,
+  "level": "L1",
+  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
+  "cluster_id": "2c8e144669ff",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 14648244901246410818,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响市场对经济前景的预期，需关注相关行业和资产的表现。"
+ },
+ {
   "id": "c82653ea995ce250",
   "ts": "2026-12-30T02:42:42+08:00",
   "title": "美国众议院民主党计划在1月5日就古巴相关战争权力决议举行投票，以此反对特朗普发起的军事打击",
@@ -36,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f91e29969d56",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10270923411764683820,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "国际关系紧张可能影响全球金融市场。"
  },
@@ -329,18 +381,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "01c8c4717d04",
   "sources": [
    "金十数据",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14048315010138368584,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "自动驾驶概念股可能受提振。"
  },
@@ -464,17 +517,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "7f9100201526",
   "sources": [
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4949002628536011666,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "af5d7c9e2a6f2ce9",
@@ -2086,6 +2140,35 @@
   "impact_ai": "俄油价格下跌可能影响全球能源市场，进而影响相关A股、ETF和期货表现。"
  },
  {
+  "id": "3497b57b85db6b32",
+  "ts": "2026-12-30T01:30:00+08:00",
+  "title": "布伦特原油逼近90美元之际，俄罗斯原油跌破50美元、贴水创纪录",
+  "title_zh": "布伦特原油逼近90美元之际，俄罗斯原油跌破50美元、贴水创纪录",
+  "body": "据Oilprice.com报道，受中东供应恢复及印度减少采购影响，俄罗斯乌拉尔原油交付印度港口相对布伦特原油的贴水扩大至每桶12.85美元（2023年4月以来最宽），部分俄油售价跌破50美元，低于俄2026年预算假设的59美元。路透估算俄2026年油气收入或降至7.94万亿卢布（960亿美元），同比降6%，为2020年以来最低。 🔗 阅读原文 via 金融热榜 · https://finhot.wangdada8208.xyz/items/eu3qtgevl04o2fn4vmc1ua3j6",
+  "summary": "俄罗斯乌拉尔原油贴水扩大，部分售价跌破50美元，俄油气收入预估下降。",
+  "url": "https://finhot.wangdada8208.xyz/items/eu3qtgevl04o2fn4vmc1ua3j6",
+  "source": "FinHot精选",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "437c213054a5",
+  "sources": [
+   "FinHot精选"
+  ],
+  "pushed": false,
+  "sh": 14933749081573794415,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "原油"
+  ],
+  "engine": "primary",
+  "impact_ai": "俄油价格波动可能影响能源类ETF表现。"
+ },
+ {
   "id": "196b31fccd7fa39a",
   "ts": "2026-12-30T01:28:31+08:00",
   "title": "SpaceX seeks approval for 605-satellite lunar communications network",
@@ -2328,7 +2411,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 80.2,
+  "score": 82.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "213e90f7347a",
@@ -2336,11 +2419,12 @@
    "新浪财经7×24",
    "金十数据",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 5585023251001531733,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=15 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=15 pct=0 op=N spread=8 burst=5",
   "quiet_pending": true,
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场及全球经济预期。",
@@ -154871,84 +154955,5 @@
   "pushed": false,
   "sh": 11260151693747389898,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=8 burst=5"
- },
- {
-  "id": "de3dff2642d18699",
-  "ts": "2026-12-28T14:23:32+08:00",
-  "title": "菲律宾央行考虑取消银行债券账面亏损监管豁免措施",
-  "title_zh": "菲律宾央行考虑取消银行债券账面亏损监管豁免措施",
-  "body": "金十数据12月28日讯，据知情人士透露，菲律宾央行计划终止一项监管措施，该措施此前允许银行在计算监管资本时排除部分暂时性债券市场亏损，以避免此类亏损侵蚀银行的监管资本。菲律宾央行于6月推出这项措施，以帮助银行缓冲中东冲突引发的市场波动冲击。该措施允许银行在计算监管资本时，不将部分以菲律宾比索计价的政府证券未实现亏损纳入考量，从而维持银行的放贷能力。知情人士表示，考虑到银行并未申请延长该措施，菲律宾央行将按照原定计划，允许该措施于12月底到期。",
-  "summary": "菲律宾央行计划取消允许银行在计算监管资本时排除部分债券市场亏损的监管措施。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 66.2,
-  "level": "L1",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "b9ba94684d05",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 17438786729462683840,
-  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响菲律宾银行业及债券市场表现。"
- },
- {
-  "id": "0da00bdbcf05d437",
-  "ts": "2026-12-28T14:23:13+08:00",
-  "title": "国盛证券：首予隆鑫通用“买入”评级，品牌与产品升级共振，海外放量正当时",
-  "title_zh": "国盛证券：首予隆鑫通用“买入”评级，品牌与产品升级共振，海外放量正当时",
-  "body": "国盛证券研报指出，隆鑫通用品牌与产品升级共振，海外放量正当时。2026年前三季度摩托车增收明显，海外市场为核心增长来源，且板块盈利优于通机；随着公司持续降本增效，毛利率稳步抬升，费用结构优化，归母净利率突破10%。摩托车出口量价齐升，大排量市场集中度高；聚焦摩托车主业，高端化、全球化持续推进。公司以摩托车整车与摩托车发动机构成的摩托车产品为核心业务，依托无极自主品牌向上突破与全地形车放量，我预计2026-2028年收入209.2/232.6/260.8亿元，同比增9%/11%/12%。归母净利润19.7/24.0/28.5亿元，同比增长20%/22%/19%。对应PE为19/16/13倍。首次覆盖，给予“买入”评级。",
-  "summary": "国盛证券给予隆鑫通用“买入”评级，预计2026-2028年业绩增长。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqf5132551.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "f3ef84790187",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16288473014815886294,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能提振隆鑫通用股价，关注摩托车行业动态。"
- },
- {
-  "id": "46d17ce1d2c01c67",
-  "ts": "2026-12-28T14:23:08+08:00",
-  "title": "米其林拟收购英普瑞格集团，拓展聚合物复合材料解决方案",
-  "title_zh": "米其林拟收购英普瑞格集团，拓展聚合物复合材料解决方案",
-  "body": "米其林集团宣布已签署协议，拟收购英普瑞格集团（IMPREG Group）。该集团专注于非开挖水务管道修复领域的玻璃纤维增强复合材料内衬的研发与制造。此次收购将丰富米其林聚合物复合材料解决方案的业务组合。英普瑞格集团总部位于德国，在全球拥有约350名员工，并在德国、美国及中国设有四个生产基地，2025年销售额约为9,000万欧元。在中国，英普瑞格集团于2015年成立子公司，并于2017年在江苏太仓启用生产基地。",
-  "summary": "米其林拟收购德国英普瑞格集团，专注水务管道修复复合材料。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6026698.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "5b7cf32151be",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14017356812318418807,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响相关复合材料行业公司股价。"
  }
 ]
