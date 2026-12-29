@@ -1,5 +1,31 @@
 [
  {
+  "id": "4fd393f23aeae153",
+  "ts": "2026-12-29T20:40:05+08:00",
+  "title": "粤电力Ａ：董事会审议通过2026年度向特定对象发行A股股票方案，募集资金总额不超过50亿元",
+  "title_zh": "粤电力Ａ：董事会审议通过2026年度向特定对象发行A股股票方案，募集资金总额不超过50亿元",
+  "body": "粤电力Ａ公告，公司第十一届董事会第十八次会议审议通过2026年度向特定对象发行A股股票方案，募集资金总额不超过50亿元，扣除发行费用后拟投入汕尾电厂二期5、6号机组（2×1000MW）扩建工程项目35亿元、补充流动资金15亿元。本次发行股票数量不超过本次发行前公司总股本的30%，且不超过15.75亿股（含本数），发行对象不超过35名。相关议案尚需提交公司股东会审议。",
+  "summary": "粤电力Ａ董事会通过2026年向特定对象发行A股方案，募资不超过50亿元，用于电厂扩建和补充流动资金。",
+  "url": "https://news.10jqka.com.cn/20261229/c683396778.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "8aa49322ef24",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 16520764677529091567,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响粤电力Ａ股价及行业板块表现"
+ },
+ {
   "id": "4bae0430ee0a4fc4",
   "ts": "2026-12-29T20:38:59+08:00",
   "title": "6部门：“十五五”规划建设改造城市道路3万公里 新增城市停车位3000万个",
@@ -8586,16 +8612,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "bbf9f2ba4fed",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14899376508204787434,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=15 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=15 pct=0 op=N spread=2 burst=3",
+  "tries": 1
  },
  {
   "id": "cfafb72dd0332a44",
@@ -155007,31 +155035,5 @@
   "pushed": false,
   "sh": 4943336119645056417,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "2af5cb8344c89c7f",
-  "ts": "2026-12-28T07:50:03+08:00",
-  "title": "Industrial Production Flash (MoM) (Nov)",
-  "title_zh": "工业生产快讯（月度）（11月）",
-  "body": "",
-  "summary": "11月工业生产月度快讯发布，显示环比增长。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2b9e9-4a3b-7dd3-b29d-6e59f9c5a953",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13481633298300482698,
-  "reason": "tier=55 ent=1['ustr'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary"
  }
 ]
