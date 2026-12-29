@@ -12,17 +12,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
   "cluster_id": "b5bee2023c00",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10475132645953356869,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "5c502fda62807ad6",
@@ -138,16 +139,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "63c752cfca40",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 81573093586992047,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "关注相关消费品牌和出口型企业动态"
  },
@@ -218,17 +220,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2575068",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2638622283831806049,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "医药股可能受集采结果影响"
  },
@@ -311,6 +314,31 @@
   "impact_ai": "国际关系紧张可能影响全球金融市场。"
  },
  {
+  "id": "426f6e12cdc34308",
+  "ts": "2026-12-29T08:18:06+08:00",
+  "title": "Trump blames Cuba for funding Black Lives Matter protests",
+  "title_zh": "特朗普指责古巴资助BLM抗议和明尼苏达骚乱",
+  "body": "US President Donald Trump has accused Cuba of funding Black Lives Matter protests and unrest in Minnesota.",
+  "summary": "特朗普指控古巴资助BLM抗议和明尼苏达州骚乱。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "a6c3e2522647",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2005748203185555870,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "18ee4776dcc83e80",
   "ts": "2026-12-29T08:18:03+08:00",
   "title": "蓝佛安：进一步健全完善财会监督体系机制 强化财经纪律约束",
@@ -363,6 +391,32 @@
   "impact_ai": "AI技术发展可能影响相关行业投资。"
  },
  {
+  "id": "8595000117425523",
+  "ts": "2026-12-29T08:18:00+08:00",
+  "title": "重庆钢铁股份：华宝投资拟增持不超2%公司股份",
+  "title_zh": "重庆钢铁股份：华宝投资拟增持不超2%公司股份",
+  "body": "【重庆钢铁股份：华宝投资拟增持不超2%公司股份】重庆钢铁股份（01053.HK）公告，实际控制人的一致行动人华宝投资拟自2026年12月28日起12个月内，通过集中竞价交易方式增持公司股份，占总股本比例不低于1%且不超过2%。本次增持基于对公司长期投资价值的认可以及未来持续稳定发展的信心，增强投资者信心，资金来源为自有资金。本次增持不会导致公司控股股东及实际控制人发生变化。",
+  "summary": "华宝投资拟增持重庆钢铁股份1%-2%，资金来源自有。",
+  "url": "https://finance.eastmoney.com/a/202612293966361439.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "451b4d323cba",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14846856261121509538,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "可能提振重庆钢铁股价，关注相关ETF和期货表现。"
+ },
+ {
   "id": "d4adcd55341dd94a",
   "ts": "2026-12-29T08:16:54+08:00",
   "title": "古巴多地举行集会 民众反对美国对古采取军事行动",
@@ -386,6 +440,32 @@
   "sh": 18427878169840937113,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "efea29b290fd7795",
+  "ts": "2026-12-29T08:16:03+08:00",
+  "title": "Agora CEO Bin Zhao purchases $130,426 in company shares",
+  "title_zh": "Agora CEO Bin Zhao 购买公司股票",
+  "body": "",
+  "summary": "Agora CEO Bin Zhao 购入价值130,426美元的公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/agora-ceo-bin-zhao-purchases-130426-in-company-shares-93CH-5105546",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "85abf923f7a9",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 5982497146421124544,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "可能引发投资者对公司管理层的信心评估。"
  },
  {
   "id": "dc8413608f7d7cf7",
@@ -412,6 +492,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "关注基金公司人事变动对投资策略的影响。"
+ },
+ {
+  "id": "93c164f623becf86",
+  "ts": "2026-12-29T08:15:52+08:00",
+  "title": "Dolphin Entertainment CEO buys nearly $5,000 in company stock",
+  "title_zh": "Dolphin Entertainment CEO 购买近5000美元公司股票",
+  "body": "",
+  "summary": "Dolphin Entertainment CEO 购买近5000美元公司股票。",
+  "url": "https://www.investing.com/news/insider-trading-news/dolphin-entertainment-ceo-buys-nearly-5000-in-company-stock-93CH-5105542",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "4ebfddac01dd",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 10436029636812754552,
+  "reason": "与市场无关",
+  "engine": "primary"
  },
  {
   "id": "c8fa6c09eac1848e",
@@ -826,6 +931,31 @@
   "engine": "primary"
  },
  {
+  "id": "e5f9b6eccb420bd1",
+  "ts": "2026-12-29T08:11:14+08:00",
+  "title": "Morocco’s Israel ties face public opposition over Gaza war",
+  "title_zh": "摩洛哥任命首位以色列大使 遭公众反对",
+  "body": "Zineb Bentahila’s appointment as Morocco’s first ambassador to Israel renews opposition to normalisation amid Gaza war.",
+  "summary": "摩洛哥任命首位以色列大使，引发公众对加沙战争背景下正常化关系的反对。",
+  "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "d386fe60aab4",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2143802055498695752,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "2c0636a3eecd4c60",
   "ts": "2026-12-29T08:11:08+08:00",
   "title": "30年期日本国债收益率上升1.5个基点，至4.045%",
@@ -900,6 +1030,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "财政预算改革可能影响财政支出结构，间接影响相关行业资金流向。"
+ },
+ {
+  "id": "c990a546ebfb5ec3",
+  "ts": "2026-12-29T08:09:28+08:00",
+  "title": "Why did the US attack Cuba?",
+  "title_zh": "美国为何此时攻击古巴？",
+  "body": "Al Jazeera’s Hala Al Shami explains why the US attacked Cuba now.",
+  "summary": "Al Jazeera报道美国攻击古巴原因。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "36c8f5059f77",
+  "sources": [
+   "Al Jazeera",
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 793922635138860754,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "engine": "primary"
  },
  {
   "id": "438cf182b37f1305",
@@ -977,6 +1133,32 @@
   "pushed": false,
   "sh": 6953821807763301018,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=4"
+ },
+ {
+  "id": "5ead6bde910ded0f",
+  "ts": "2026-12-29T08:07:45+08:00",
+  "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
+  "title_zh": "Bloomberg Markets：金价小幅上涨，美元涨势放缓，投资者忽略对古巴的打击",
+  "body": "Gold edged higher, as the dollar pared gains and investors shrugged off the impact of US strikes on Cuba.",
+  "summary": "金价小幅上涨，美元涨势放缓，投资者忽略对古巴的打击。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 58.0,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "ffcfb97cc18c",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 17094188376339024087,
+  "reason": "tier=80 ent=0[] pred=2 conv=0 combo=16 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "金价上涨可能对黄金ETF和期货产生影响。"
  },
  {
   "id": "655363017f30bb87",
@@ -1179,6 +1361,31 @@
   ],
   "pushed": false,
   "sh": 16043977567522663913,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "84ff3ca19052e384",
+  "ts": "2026-12-29T08:04:33+08:00",
+  "title": "SBC Medical acquires Tokyo eye clinic group for $12.8M",
+  "title_zh": "SBC Medical收购东京眼科诊所集团 1280万美元",
+  "body": "",
+  "summary": "SBC Medical以1280万美元收购东京眼科诊所集团。",
+  "url": "https://www.investing.com/news/company-news/sbc-medical-acquires-tokyo-eye-clinic-group-for-128m-93CH-5105518",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "dbd52956193d",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 17297996349102566705,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
@@ -1557,6 +1764,31 @@
   "pushed": false,
   "sh": 13449389388300352929,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "2fa229064f5604c7",
+  "ts": "2026-12-29T08:00:00+08:00",
+  "title": "US strikes Cuba live: Havana slams ‘imperial aggression’, vows to prevail",
+  "title_zh": "美国空袭古巴：哈瓦那斥责“帝国主义侵略”，誓言获胜",
+  "body": "Cuba cuts ties with US as President Miguel Diaz-Canel says his government will not make concessions despite pressure.",
+  "summary": "古巴与美国断绝外交关系，总统表示不会屈服于压力。",
+  "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/us-strikes-cuba-live-havana-slams-imperial-aggression-vows-to-prevail?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "a26288610b5b",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 699400879807168532,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -506099,238 +506331,5 @@
   "pushed": false,
   "sh": 13851726723775525033,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=2 burst=5"
- },
- {
-  "id": "a1a9d99ad7263bd9",
-  "ts": "2026-12-21T11:34:11+08:00",
-  "title": "北京：到2030年，布局建设一批具有影响力的协同创新联合体",
-  "title_zh": "北京：到2030年，布局建设一批具有影响力的协同创新联合体",
-  "body": "金十数据12月21日讯，北京市科学技术委员会、中关村科技园区管理委员会印发《北京市推进京津冀协同创新联合体建设指引》。其中提出，聚焦新一代信息技术、医药健康等优势产业领域，人工智能、绿色低碳等新兴支柱产业领域，集成电路、机器人和智能制造、智能网联汽车、新材料等能级跃升产业领域，未来信息、未来健康、未来制造、未来能源、未来材料、未来空间等未来产业领域，开展联合攻关；推动钢铁、物流、矿山、化工、装备制造、农业等传统产业高端化、智能化、绿色化转型升级。到2030年，布局建设一批具有影响力的协同创新联合体，突破一批制约重点产业发展的关键技术，转化落地一批科技成果，示范应用一批新技术新产品新场景，构建跨区域联动、上下游贯通的产业创新生态，为北京（京津冀）国际科技创新中心建设提供有力支撑。",
-  "summary": "北京市发布指引，聚焦优势产业领域，推动产业高端化、智能化、绿色化转型升级，到2030年建设协同创新联合体。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "可能促进相关产业技术创新，影响相关企业业绩和行业发展趋势。",
-  "cluster_id": "b96a4a8af682",
-  "sources": [
-   "金十数据",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13527867729582766419,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "26b425b8ab118993",
-  "ts": "2026-12-21T11:33:41+08:00",
-  "title": "越南VN指数下跌1%，至1626.77点",
-  "title_zh": "",
-  "body": "越南VN指数下跌1%，至1626.77点。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewece1331929.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "7755bdf9c2b6",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2368682764164249962,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "3e29b9e948d36a0b",
-  "ts": "2026-12-21T11:33:16+08:00",
-  "title": "HKMA Orders Banks to Review Cybersecurity Defenses, Says Report",
-  "title_zh": "香港金管局下令银行审查网络安全，报告称",
-  "body": "The Hong Kong Monetary Authority has ordered banks across the city to immediately carry out fresh cybersecurity checks after a spate of attacks and data breaches, local media outlet Sing Tao Daily reported.",
-  "summary": "香港金管局要求银行进行网络安全审查，因近期攻击和数据泄露。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.9,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "775ab4829e76",
-  "sources": [
-   "Bloomberg Markets",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1200115885238741651,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "33b253333ce11c55",
-  "ts": "2026-12-21T11:33:00+08:00",
-  "title": "元旦出境机票预订量同比增长16% 冰雪游带动部分国内航线",
-  "title_zh": "元旦出境机票预订量同比增长16% 冰雪游带动部分国内航线",
-  "body": "【元旦出境机票预订量同比增长16% 冰雪游带动部分国内航线】距离元旦假期仅10天，民航市场出行预订已呈现不同特点，其中，假期出境航线机票预订量同比增长，国内市场短途出行与冰雪旅游需求并存。数据显示，截至12月18日，元旦假期国内航线机票预订量超过171万张；出境航线预订量超过35万张，同比增长约16%；入境航线预订量超过31万张，同比增长约7%。",
-  "summary": "元旦假期，出境机票预订量同比增长16%，国内航线预订量超171万张，冰雪游推动部分航线增长。",
-  "url": "https://finance.eastmoney.com/a/202612213960090122.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "旅游相关行业可能受益",
-  "cluster_id": "3f0d74f0adcf",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 15278413941827550732,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "052baa6c71ff2627",
-  "ts": "2026-12-21T11:32:47+08:00",
-  "title": "台胞“喜福汇” 共叙两岸情",
-  "title_zh": "台胞“喜福汇” 共叙两岸情",
-  "body": "由北京市台联主办的品牌联谊活动“听 太平洋的风——2026喜福汇 两岸民族歌会”近日在北京举行。近300名在京台胞、台生及台湾艺人相聚台湾会馆，共叙情谊。",
-  "summary": "北京市台联主办“听太平洋的风——2026喜福汇两岸民族歌会”，近300名在京台胞、台生及台湾艺人参加。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752287.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "ff9fff636d3a",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 10036097219143420468,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "9f6699109d22a67c",
-  "ts": "2026-12-21T11:32:43+08:00",
-  "title": "中外青年扬州展示大运河国际传播成果 2027“CANAL PARTNERS”启航",
-  "title_zh": "中外青年扬州展示大运河国际传播成果 2027“CANAL PARTNERS”启航",
-  "body": "中新网扬州12月21日电 (徐珊珊 陈雨欣)12月21日，世界运河历史文化城市合作组织(WCCO)运河城市文化国际宣讲风采展示暨2027“CANAL PARTNERS”启航仪式在扬州举行。活动由WCCO、中共扬州市委社会工作部主办，约100名中外志愿者代表、高校师生参加，集中展示大运河文化对外传播成效，深化校地协同和中外青年交流互鉴。",
-  "summary": "世界运河历史文化城市合作组织在扬州举办活动，展示大运河文化国际传播成果。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752286.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "cf16757356d3",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 1755122307217595276,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b74e23dd80e6a124",
-  "ts": "2026-12-21T11:32:31+08:00",
-  "title": "北京：重点开展关键核心技术、共性技术、前沿技术、颠覆性技术联合攻关",
-  "title_zh": "北京：重点开展关键核心技术、共性技术、前沿技术、颠覆性技术联合攻关",
-  "body": "北京市科学技术委员会、中关村科技园区管理委员会关于印发《北京市推进京津冀协同创新联合体建设指引》的通知，其中提到， 协同创新联合体是跨区域、多主体、体系化、任务型、开放式的协同创新组织，是加强企业主导的产学研融通创新、推动科技创新和产业创新深度融合的重要载体，遵循科技创新与产业发展规律，由领军企业或高水平科研机构牵头，联合产业链上下游相关单位，围绕明确的创新目标和任务共同组建。重点开展关键核心技术、共性技术、前沿技术、颠覆性技术联合攻关，加快科技成果转化和产业化应用，推动创新链产业链资金链人才链深度融合，促进创新要素在京津冀范围内有序流动、高效配置，加快培育和形成新质生产力，提升京津冀协同创新整体效能。",
-  "summary": "北京市科技委发布指引，推动京津冀协同创新，重点攻关关键和前沿技术。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewece1330442.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "可能促进科技创新板块表现",
-  "cluster_id": "15c14338ad60",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 11914716900552395625,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "70084077abebae8f",
-  "ts": "2026-12-21T11:32:10+08:00",
-  "title": "北京：聚焦新一代信息技术、医药健康等优势产业领域，人工智能、绿色低碳等新兴支柱产业领域",
-  "title_zh": "北京：聚焦新一代信息技术、医药健康等优势产业领域，人工智能、绿色低碳等新兴支柱产业领域",
-  "body": "北京市科学技术委员会、中关村科技园区管理委员会关于印发《北京市推进京津冀协同创新联合体建设指引》的通知，其中提到， 聚焦新一代信息技术、医药健康等优势产业领域，人工智能、绿色低碳等新兴支柱产业领域，集成电路、机器人和智能制造、智能网联汽车、新材料等能级跃升产业领域，未来信息、未来健康、未来制造、未来能源、未来材料、未来空间等未来产业领域，开展联合攻关；推动钢铁、物流、矿山、化工、装备制造、农业等传统产业高端化、智能化、绿色化转型升级。到2030年，布局建设一批具有影响力的协同创新联合体，突破一批制约重点产业发展的关键技术，转化落地一批科技成果，示范应用一批新技术新产品新场景，构建跨区域联动、上下游贯通的产业创新生态，为北京（京津冀）国际科技创新中心建设提供有力支撑。",
-  "summary": "北京市发布指引，聚焦新一代信息技术、医药健康等优势产业，推动传统产业转型升级。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkeweay8705562.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "可能推动相关产业公司股价表现，需关注政策对行业影响。",
-  "cluster_id": "5c2fc205c223",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 17462508053919277377,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "31948f4fe0263fe0",
-  "ts": "2026-12-21T11:32:01+08:00",
-  "title": "ETF两市成交额报2414.88亿元，较上一交易日午盘放量60.82亿元",
-  "title_zh": "ETF两市成交额报2414.88亿元，较上一交易日午盘放量60.82亿元",
-  "body": "截至目前，ETF两市成交额报2414.88亿元，较上一交易日午盘放量60.82亿元，分类型来看，股票型ETF成交额907.64亿元，债券型ETF成交额800.52亿元，货币型ETF成交额266.32亿元，商品型ETF成交额39.17亿元，QDII型ETF成交额395.67亿元。其中，成交额最高的非货币型ETF分别是中韩半导体ETF（513310）、科创半导体ETF（588170）、创业板ETF（159915），成交额分别为：85.81亿元、50.33亿元、47.12亿元。",
-  "summary": "ETF两市成交额2414.88亿元，较午盘放量60.82亿元，股票型ETF成交额最高。",
-  "url": "https://news.10jqka.com.cn/20261221/c683083242.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "ETF市场活跃度提升，或反映投资者情绪变化。",
-  "cluster_id": "8e84b97a5bb0",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12046144811613553733,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
