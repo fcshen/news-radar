@@ -1,5 +1,33 @@
 [
  {
+  "id": "a1bdaa8b0931fc2c",
+  "ts": "2026-12-29T19:44:04+08:00",
+  "title": "永信至诚：实际控制人、董事长蔡晶晶被留置",
+  "title_zh": "永信至诚：实际控制人、董事长蔡晶晶被留置",
+  "body": "财联社12月29日电，永信至诚(688244.SH)公告称，公司近日收到相关监察机关通知，公司实际控制人、董事长蔡晶晶被有关监察机关留置。公司控制权未发生变化，其他董事和高级管理人员均正常履职，生产经营管理情况正常，上述事项不会对公司生产经营管理产生重大影响。",
+  "summary": "永信至诚董事长蔡晶晶被留置，公司控制权未变。",
+  "url": "https://api3.cls.cn/share/article/2576052?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 26.2,
+  "level": "L0",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "cls:2576052",
+  "sources": [
+   "财联社电报",
+   "新浪财经7×24",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 15416080850841145069,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "engine": "primary",
+  "impact_ai": "公司经营稳定，短期影响有限。"
+ },
+ {
   "id": "ba0eda00c96c45a8",
   "ts": "2026-12-29T19:42:29+08:00",
   "title": "*ST益通：因涉嫌信披违法违规被证监会立案",
@@ -12,17 +40,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 95.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "0cf8ceb93a5f",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报",
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 16777988577332719162,
-  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=8 burst=3",
   "watch_hits": [
    "证监会"
   ],
@@ -462,7 +493,8 @@
   "cluster_id": "011d2d033ec0",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5912869616282480285,
@@ -1430,17 +1462,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "1c195a9ce762",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14221004370647998876,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响房地产、基础设施建设相关板块。"
  },
@@ -155011,32 +155044,5 @@
   "pushed": false,
   "sh": 582571684122057110,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=15 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5e8393cd703a2121",
-  "ts": "2026-12-28T02:04:05+08:00",
-  "title": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
-  "title_zh": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
-  "body": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。沃达丰12月22日发现，其数字环境的部分区域遭到未授权访问，随即切断受影响服务。公司表示，事发之后未再侦测到可疑活动，已向监管机构与相关部门通报该事件。这是英国近期发生的又一起网络安全事件。英国信息专员办公室上周的数据显示，英国今年网络攻击事件数量或将创下新高，企业与政府机构均受到波及。",
-  "summary": "沃达丰数字业务遭网络攻击，部分客户信息泄露。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreut4933445.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "316f3aeb6b0b",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 8096413260962723934,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响网络安全板块及相关企业股价。"
  }
 ]
