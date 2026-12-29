@@ -1,5 +1,32 @@
 [
  {
+  "id": "fbff1360a15bd799",
+  "ts": "2026-12-30T04:31:27+08:00",
+  "title": "Japan's paper industry fears repeat of steel crisis as China imports surge",
+  "title_zh": "日本纸业担忧重蹈钢铁危机覆辙，中国进口激增",
+  "body": "",
+  "summary": "日本纸业担心中国进口激增导致行业危机重演。",
+  "url": "https://asia.nikkei.com/business/materials/japan-s-paper-industry-fears-repeat-of-steel-crisis-as-china-imports-surge",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 72.0,
+  "level": "L2",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "20895bfd29d7",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 11139486143983999553,
+  "reason": "tier=80 ent=1['ustr'] pred=1 conv=0 combo=26 rel=17 sev=0 pct=0 op=N spread=0 burst=1",
+  "quiet_pending": true,
+  "engine": "primary",
+  "impact_ai": "可能影响纸业相关股票及期货价格。"
+ },
+ {
   "id": "6fa350b5211a37b5",
   "ts": "2026-12-30T04:29:56+08:00",
   "title": "美国联邦航空管理局：哈瓦那飞行情报区航班禁飞令将持续至北京时间12月31日凌晨3:00",
@@ -39,17 +66,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "970370052145",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1900429430065982350,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=1",
   "watch_hits": [
    "原油"
   ],
@@ -154940,30 +154968,6 @@
   ],
   "pushed": false,
   "sh": 659764791325807051,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "d98c6e523ab2033e",
-  "ts": "2026-12-28T15:06:12+08:00",
-  "title": "股市资金流向图：今日沪深两市主力资金净流出147.14亿元，占比1.3%",
-  "title_zh": "",
-  "body": "大单资金净流出104.57亿元，占比0.92%；小单资金净流入158.19亿元，占比1.39%。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "7433028d6285",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10215192586678235853,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
