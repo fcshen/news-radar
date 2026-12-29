@@ -1,5 +1,29 @@
 [
  {
+  "id": "8c615d9ff9fffab0",
+  "ts": "2026-12-30T02:10:00+08:00",
+  "title": "当地州长报告称，乌克兰军方袭击扎波罗热地区一辆巴士，造成2人死亡、12人受伤",
+  "title_zh": "",
+  "body": "当地州长报告称，乌克兰军方袭击扎波罗热地区一辆巴士，造成2人死亡、12人受伤。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "9538e395cce6",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15266919064460406771,
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f28b533479acf46c",
   "ts": "2026-12-30T02:08:35+08:00",
   "title": "Moderna：公司继续积极执行和维护其知识产权组合，包括对辉瑞和BioNTech等其他市场参与者提起主动索赔",
@@ -325,6 +349,32 @@
   "pushed": false,
   "sh": 2740076442031890734,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "38c294f59041a39c",
+  "ts": "2026-12-30T01:58:09+08:00",
+  "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
+  "title_zh": "法院暂停Kalshi、Coinbase和Bitnomial单股永续期货交易",
+  "body": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
+  "summary": "纽约联邦法官暂时禁止在Kalshi、Coinbase和Kraken拥有的Bitnomial进行单股永续期货交易。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "703297d824d0",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 10896771564442073519,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响相关平台交易活跃度"
  },
  {
   "id": "21f5df34d15f8f53",
@@ -2796,6 +2846,36 @@
   "engine": "primary"
  },
  {
+  "id": "0482bdff6fec678b",
+  "ts": "2026-12-30T00:52:16+08:00",
+  "title": "阿联酋央行在其季度经济评估报告中表示，得益于原油产量的增加和天然气项目的推进，阿联酋预计其碳氢化合物（油气）经济明年将扩",
+  "title_zh": "阿联酋央行：碳氢化合物经济明年将扩张近五分之一",
+  "body": "张近五分之一。 该行称，自今年早些时候因战争导致的产量暴跌以来，阿联酋自6月起一直在提高石油产量，天然气产量也在恢复。随着海湾地区的石油供应恢复到冲突前水平，且国际能源署（IEA）预测如果地区敌对行动平息将出现供应过剩，阿联酋对明年进一步扩张的预测也随之出炉。",
+  "summary": "阿联酋央行预测油气经济明年增长近五分之一，原油产量增加，天然气项目推进。",
+  "url": "https://wallstreetcn.com/livenews/3222757",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 59.7,
+  "level": "L1",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "ed1a0e2197bf",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 3575791612325368405,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=Y spread=0 burst=5",
+  "watch_hits": [
+   "央行",
+   "原油"
+  ],
+  "engine": "primary",
+  "impact_ai": "可能影响国际油价及能源类ETF表现"
+ },
+ {
   "id": "53a1310822b7e305",
   "ts": "2026-12-30T00:52:04+08:00",
   "title": "俄罗斯驻联合国代表：华盛顿继续将拉丁美洲视为其“后院”，对主权国家强加新殖民主义指令，并推行“以实力求和平”的理念",
@@ -3355,6 +3435,31 @@
   "watch_hits": [
    "关税"
   ]
+ },
+ {
+  "id": "11fad1e8c74c7ea1",
+  "ts": "2026-12-30T00:35:38+08:00",
+  "title": "Iraq orders 2 armed groups to sever ties with Iran-backed militia: What to know",
+  "title_zh": "伊拉克要求两武装组织与伊朗支持的民兵断绝联系：关键信息",
+  "body": "Iran's top diplomat said there have been \"misunderstandings\" with Iraq as Baghdad steps up efforts to curb the power of militias in the country.",
+  "summary": "伊拉克要求两武装组织与伊朗支持的民兵断绝联系，伊拉克外交官称与伊拉克存在误解。",
+  "url": "https://www.al-monitor.com/originals/2026/12/iraq-orders-2-armed-groups-sever-ties-iran-backed-militia-what-know",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 39.1,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "f8d772b57049",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 2568427058794113045,
+  "reason": "tier=80 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "27568947c2872c2f",
@@ -154811,108 +154916,5 @@
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响AI和私人信贷相关投资领域。"
- },
- {
-  "id": "c5117848f29052a0",
-  "ts": "2026-12-28T13:59:32+08:00",
-  "title": "南京先进制造母基金、工银投资等成立智能制造股权基金",
-  "title_zh": "南京先进制造母基金、工银投资等成立智能制造股权基金",
-  "body": "企查查APP显示，近日，南京工融国信战新智能制造股权投资基金合伙企业（有限合伙）成立，经营范围包含以私募基金从事股权投资、投资管理、资产管理等活动。企查查股权穿透显示，该企业由江苏南京先进制造产业专项母基金（有限合伙）、工银金融资产投资有限公司等共同出资。",
-  "summary": "南京工融国信战新智能制造股权投资基金成立，由南京先进制造母基金、工银投资等出资。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "46a267fb8def",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11874584877690377305,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "智能制造领域投资增加，可能影响相关上市公司股价。"
- },
- {
-  "id": "d7ccfe5674cb945e",
-  "ts": "2026-12-28T13:59:23+08:00",
-  "title": "RBC BlueBay的迈克·贝尔表示，美国在AI领域的支出可持续性面临越来越大的风险，但明年美国经济不太可能陷入衰退",
-  "title_zh": "RBC BlueBay迈克·贝尔：美AI支出风险增，明年经济或无衰退",
-  "body": "RBC BlueBay的迈克·贝尔表示，美国在AI领域的支出可持续性面临越来越大的风险，但明年美国经济不太可能陷入衰退。",
-  "summary": "迈克·贝尔指出美国AI支出面临风险，预计明年经济无衰退。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhn6142581.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "d2755eb1220b",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1904414450327619339,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "AI相关行业投资或受影响，经济预期稳定可能支持市场情绪。"
- },
- {
-  "id": "b260101fc35b2476",
-  "ts": "2026-12-28T13:59:18+08:00",
-  "title": "快手年内回购金额跻身港股公司前五 叠加分红合计金额占市值近7%",
-  "title_zh": "快手年内回购金额跻身港股公司前五 叠加分红合计金额占市值近7%",
-  "body": "【快手年内回购金额跻身港股公司前五 叠加分红合计金额占市值近7%】日前，据第三方机构统计，截至12月21日，快手年内累计回购金额达37.30亿港元，位列港股上市公司第五，仅次于腾讯控股、友邦保险、小米集团及中国宏桥。",
-  "summary": "快手年内累计回购金额37.30亿港元，位列港股第五。",
-  "url": "https://finance.eastmoney.com/a/202612283965539223.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "266bdf0be565",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4995697781917471274,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "快手回购可能影响相关ETF表现。"
- },
- {
-  "id": "3522f3db71bf6b04",
-  "ts": "2026-12-28T13:58:49+08:00",
-  "title": "孟加拉国前总理哈西娜：我寻求国际组织帮助我回国",
-  "title_zh": "",
-  "body": "孟加拉国前总理哈西娜：我寻求国际组织帮助我回国。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhi5248078.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "14705a60f5eb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8842729927188444819,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
