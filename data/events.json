@@ -1,5 +1,36 @@
 [
  {
+  "id": "1eefc8ab1211161c",
+  "ts": "2026-12-30T03:07:07+08:00",
+  "title": "费城半导体指数日内跌2%",
+  "title_zh": "费城半导体指数日内跌2%，英伟达等跌",
+  "body": "费城半导体指数日内跌2.00%，现报9628.46点。英伟达跌1.53%，博通跌1.33%，美光跌4.57%，英特尔跌1.56%，AMD跌1.67%，高通跌1.11%，台积电跌1.52%，阿斯麦跌1.79%。",
+  "summary": "费城半导体指数跌2%，英伟达、博通等半导体股下跌。",
+  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfvxhy1560165.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "c0634b9bde29",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 9234125425197597760,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
+  "watch_hits": [
+   "英伟达",
+   "半导体"
+  ],
+  "engine": "primary",
+  "impact_ai": "半导体板块可能承压"
+ },
+ {
   "id": "c1cfa96c2bdbf9f0",
   "ts": "2026-12-30T03:00:51+08:00",
   "title": "Hang Seng Index futures fell 0.3% in overnight trading to 22,452, at a 44-point",
@@ -38,7 +69,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "ec7122d8afb5",
@@ -46,11 +77,13 @@
    "新浪财经7×24",
    "华尔街见闻",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 216538528008472416,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=1"
  },
  {
   "id": "6b6d4f7aef16f73d",
@@ -75,6 +108,31 @@
   "pushed": false,
   "sh": 16953356653217169559,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "2acd03e09130b1b9",
+  "ts": "2026-12-30T03:00:00+08:00",
+  "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "title_zh": "美联储发布社区再投资法年度资产规模门槛",
+  "body": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+  "summary": "美联储发布社区再投资法下年度资产规模门槛。",
+  "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+  "source": "美联储",
+  "tier": "official",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.0,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "82dce89bc58e",
+  "sources": [
+   "美联储"
+  ],
+  "pushed": false,
+  "sh": 8822306292367586095,
+  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -230,6 +288,31 @@
   "impact_ai": "可能影响美伊关系及中东地区局势，进而影响相关能源价格。"
  },
  {
+  "id": "2ba47f5348bdda9c",
+  "ts": "2026-12-30T02:51:11+08:00",
+  "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+  "title_zh": "印度称孟加拉国前总理哈西娜自愿返国",
+  "body": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
+  "summary": "孟加拉国前总理哈西娜面临死刑，誓言将再次尝试自愿返国，引发全国抗议。",
+  "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.3,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "298abcdd6855",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10488262813870753809,
+  "reason": "tier=55 ent=1['india'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "ca150fb619c93e80",
   "ts": "2026-12-30T02:48:45+08:00",
   "title": "苹果已初步批准三星显示（Samsung Display）专为iPhone 20周年机型开发的下一代OLED材料套装“M1",
@@ -255,6 +338,32 @@
   "reason": "tier=55 ent=3['苹果', '三星'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "三星显示股价可能受影响"
+ },
+ {
+  "id": "179a431ec0ecb608",
+  "ts": "2026-12-30T02:48:27+08:00",
+  "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+  "title_zh": "美国扩大特斯拉门把手调查范围至全国几乎所有车型",
+  "body": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
+  "summary": "美国机构调查特斯拉电子门把手问题，影响近370万辆特斯拉。",
+  "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 53.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "520d8df8a5a9",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 262658816365980401,
+  "reason": "tier=55 ent=1['tesla'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "特斯拉股价波动可能影响相关产业链公司表现。"
  },
  {
   "id": "d181f90ccc77619e",
@@ -305,6 +414,31 @@
   "pushed": false,
   "sh": 7828219435785553956,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6fe5c40def8a72ea",
+  "ts": "2026-12-30T02:43:30+08:00",
+  "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "title_zh": "苏丹达尔富尔地区 RSF 运营监狱一周内至少 69 人死亡",
+  "body": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
+  "summary": "苏丹达尔富尔地区 RSF 运营监狱一周内至少 69 人死亡，医生组织警告疾病蔓延。",
+  "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "74c54bde6c98",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1564353968521570944,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -2420,6 +2554,31 @@
   "quiet_pending": true,
   "engine": "primary",
   "impact_ai": "科技股期权交易活跃，可能影响相关ETF及期货市场情绪。"
+ },
+ {
+  "id": "2c2e37ab6ebfde43",
+  "ts": "2026-12-30T01:34:16+08:00",
+  "title": "What Saudi billionaire Alwaleed’s $2B sell-off reveals about Gulf investing",
+  "title_zh": "沙特亿万富翁Alwaleed抛售20亿美元股票",
+  "body": "Kingdom Holding said Tuesday that it had sold shares worth $2 billion in companies ranging from Uber to Alibaba.",
+  "summary": "沙特王国控股公司周二宣布，已出售价值20亿美元的股票，涉及Uber至阿里巴巴等公司。",
+  "url": "https://www.al-monitor.com/originals/2026/12/what-saudi-billionaire-alwaleeds-2b-sell-reveals-about-gulf-investing",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.0,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "660bd52f1359",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": false,
+  "sh": 5341289691407834929,
+  "reason": "tier=80 ent=1['saudi'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "da1ae0e9af068ec8",
@@ -9782,16 +9941,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "mktnews:01a2",
   "sources": [
-   "MktNews快讯"
+   "MktNews快讯",
+   "Al Jazeera",
+   "SCMP"
   ],
   "pushed": false,
   "sh": 15782574877181470674,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响太空探索和航天相关概念股表现。"
  },
@@ -154795,161 +154956,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "机器人视觉解决方案或影响相关产业链公司业绩。"
- },
- {
-  "id": "db574cd30f15c3b8",
-  "ts": "2026-12-28T14:30:08+08:00",
-  "title": "韩国公平交易委员会委员长驳回针对Coupang的歧视指控",
-  "title_zh": "韩国公平交易委员会委员长驳回针对Coupang的歧视指控",
-  "body": "媒体援引韩国公平交易委员会委员长朱炳基对媒体的表态报道，朱炳基称监管机构针对Coupang的执法并未违反韩美联合情况说明文件，强调处罚只针对企业的违法行为，与企业国籍无关。朱炳基表示，公平交易委员会一名官员上周赴美说明，该机构执行竞争法时不会考量企业国籍。他称目前罚款标准“低得不合理”，计划明年上调罚款上限，对标发达经济体水平，同时修订不必要的刑事处罚条款。朱炳基表示，公平交易委员会将在12月30日全体会议前就 Naver 与 Dunamu 的并购案达成一致意见。",
-  "summary": "韩国公平交易委员会驳回针对Coupang的歧视指控，强调处罚针对违法行为。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0184307.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "330d9cdd008d",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1571226859283168445,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f687ad02e2da4229",
-  "ts": "2026-12-28T14:29:39+08:00",
-  "title": "年终盘点|白酒销售“革命” 直营动了谁的奶酪",
-  "title_zh": "年终盘点|白酒销售“革命” 直营动了谁的奶酪",
-  "body": "【年终盘点|白酒销售“革命” 直营动了谁的奶酪】在i茅台三个季度大卖近600亿之后，越来越多的名酒企业也开始琢磨这条新路。在业内看来，名酒企业纷纷下场直销是被市场深度调整倒逼出来的。过去，名白酒消费的大头来源于商务宴席，如今，是时候重新认识自己的消费者了。",
-  "summary": "i茅台三个季度销售额近600亿，名酒企业纷纷尝试直销模式。",
-  "url": "https://finance.eastmoney.com/a/202612283965549774.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "be31781488b2",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1083508504516331920,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "白酒行业销售模式变化可能影响相关上市公司业绩。"
- },
- {
-  "id": "a4e08094c93fd6a7",
-  "ts": "2026-12-28T14:29:35+08:00",
-  "title": "韩国总统府青瓦台表示，韩国的“全民人工智能”服务并非旨在歧视包括美国在内的全球人工智能服务公司",
-  "title_zh": "韩国总统府青瓦台表示，“全民人工智能”服务非歧视全球AI公司",
-  "body": "韩国总统府青瓦台表示，韩国的“全民人工智能”服务并非旨在歧视包括美国在内的全球人工智能服务公司。",
-  "summary": "青瓦台称韩国“全民人工智能”服务非针对全球AI公司，包括美国。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0184052.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.3,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "159ee236c9c6",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8571896584418150731,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1695d6121f8396f0",
-  "ts": "2026-12-28T14:29:33+08:00",
-  "title": "韩国政府正全力修复“全民人工智能”项目中的错误",
-  "title_zh": "",
-  "body": "韩国政府正全力修复“全民人工智能”项目中的错误。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0184028.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "eecf716574f5",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3541204715413068619,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "fb30e80d6bbacc24",
-  "ts": "2026-12-28T14:29:30+08:00",
-  "title": "韩国正寻求向阿联酋和沙特阿拉伯出口其人工智能技术",
-  "title_zh": "",
-  "body": "韩国正寻求向阿联酋和沙特阿拉伯出口其人工智能技术。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqk6031168.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "da9ee701e563",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "财联社电报",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10490428929719692138,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "093bd0b07907d5dd",
-  "ts": "2026-12-28T14:28:56+08:00",
-  "title": "厘清智能日前发布Litchi World白皮书，披露其面向机器人训练与评估的多尺度物理仿真平台及开源计划",
-  "title_zh": "厘清智能发布Litchi World白皮书，披露多尺度物理仿真平台及开源计划",
-  "body": "该平台覆盖城市导航、空间协作与精细操作三类场景，支持声、光、热、力的物理仿真。白皮书显示，已接入的75项任务中，44项实现物理机制复用。后续，厘清智能将从LitchiCore开始逐步开源该平台。（界面）",
-  "summary": "厘清智能发布白皮书，介绍面向机器人训练的多尺度物理仿真平台，计划逐步开源。",
-  "url": "https://wallstreetcn.com/livenews/3221536",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "f50cdb7b5219",
-  "sources": [
-   "华尔街见闻",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1595154827477064786,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary"
  }
 ]
