@@ -1,5 +1,60 @@
 [
  {
+  "id": "ba0eda00c96c45a8",
+  "ts": "2026-12-29T19:42:29+08:00",
+  "title": "*ST益通：因涉嫌信披违法违规被证监会立案",
+  "title_zh": "*ST益通：因涉嫌信披违法违规被证监会立案",
+  "body": "*ST益通公告称，公司近日收到中国证监会《立案告知书》，因涉嫌信息披露违法违规，中国证监会决定对公司立案。若后续经证监会行政处罚认定的事实触及重大违法强制退市情形，公司股票将被实施重大违法强制退市。立案调查期间，公司将积极配合相关工作并履行信息披露义务。公司2025年度财务报告被出具无法表示意见的审计报告、内部控制有效性被出具否定意见的审计报告，股票已于2026年5月6日起被实施退市风险警示及其他风险警示，若2026年度触及财务类退市情形，股票将被终止上市。",
+  "summary": "*ST益通收证监会立案告知书，涉嫌信披违法违规。",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvack1856297.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 95.2,
+  "level": "L2",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "0cf8ceb93a5f",
+  "sources": [
+   "新浪财经7×24",
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 16777988577332719162,
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=37 sev=8 pct=0 op=N spread=2 burst=3",
+  "watch_hits": [
+   "证监会"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响相关股票交易及投资者情绪。"
+ },
+ {
+  "id": "124bee8d87142e5e",
+  "ts": "2026-12-29T19:42:15+08:00",
+  "title": "上交所发布 关于对骆驼集团股份有限公司出售子公司股权相关事项的问询函",
+  "title_zh": "",
+  "body": "上交所发布 关于对骆驼集团股份有限公司出售子公司股权相关事项的问询函。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvack1856065.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "00274b8b6e70",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9614955744930844354,
+  "reason": "tier=55 ent=1['上交所'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "a2d965abdd3df5f2",
   "ts": "2026-12-29T19:40:53+08:00",
   "title": "Leapmotor founder Zhu Jiangming: 2027 sales target is 1.4 million vehicles",
@@ -129,6 +184,30 @@
   "reason": "tier=55 ent=1['俄罗斯'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响相关电商板块投资情绪"
+ },
+ {
+  "id": "2d68e8e2df305ad7",
+  "ts": "2026-12-29T19:40:10+08:00",
+  "title": "*ST益通(300430)：*ST益通：关于收到中国证券监督管理委员会立案告知书的公告",
+  "title_zh": "",
+  "body": "*ST益通(300430)：*ST益通：关于收到中国证券监督管理委员会立案告知书的公告",
+  "summary": "",
+  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-29/ce967433-6b7e-4cc6-b74d-d9e057fcbcf1.PDF",
+  "source": "深交所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "szse",
+  "score": 64.6,
+  "level": "L1",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "7cbc5c7e395f",
+  "sources": [
+   "深交所公告"
+  ],
+  "pushed": false,
+  "sh": 4151491726143150654,
+  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=3"
  },
  {
   "id": "2caa0eb9bf69c8eb",
@@ -4832,7 +4911,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "e7eb0707c777",
@@ -4840,11 +4919,12 @@
    "同花顺7×24",
    "财联社电报",
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9523609132214010109,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary",
   "impact_ai": "可能刺激相关行业需求，影响相关公司业绩。"
  },
@@ -154958,82 +155038,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响网络安全板块及相关企业股价。"
- },
- {
-  "id": "1708488b7ac7471f",
-  "ts": "2026-12-28T02:01:45+08:00",
-  "title": "Ebola cases soar to 14,000 in DR Congo",
-  "title_zh": "刚果（金）埃博拉病例激增至1.4万例",
-  "body": "A sharp surge from the previous day s numbers and the latest in the country s fastest-growing Ebola outbreak.",
-  "summary": "刚果（金）埃博拉疫情病例激增至14,000例，为该国最快增长的疫情。",
-  "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "a1b77be89eb4",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9420293234312513640,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "cf0ee2c95e9910f7",
-  "ts": "2026-12-28T02:00:00+08:00",
-  "title": "The $10B question: Where is crypto safe after 2026?",
-  "title_zh": "加密货币安全：2026年后何处安放百亿美元？",
-  "body": "A record year of crypto thefts exposed vulnerabilities in exchanges and hardware wallets, while advances in AI are changing both attacks and defenses.",
-  "summary": "加密货币交易所和硬件钱包在2026年前遭遇大量盗窃，AI技术改变攻击与防御方式。",
-  "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
-  "cluster_id": "9bfdde9beeee",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 15180548190991601119,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "加密市场安全担忧可能影响相关投资情绪。"
- },
- {
-  "id": "22b9251d823978eb",
-  "ts": "2026-12-28T01:59:13+08:00",
-  "title": "欧盟在快速支援部队与苏丹武装部队边境冲突升级之际呼吁克制，并重申尊重苏丹与埃塞俄比亚主权的立场",
-  "title_zh": "欧盟呼吁克制苏丹边境冲突，重申主权立场",
-  "body": "欧盟在快速支援部队与苏丹武装部队边境冲突升级之际呼吁克制，并重申尊重苏丹与埃塞俄比亚主权的立场。",
-  "summary": "欧盟就苏丹边境冲突呼吁克制，重申尊重苏丹与埃塞俄比亚主权。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfreux0499642.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "7c0426bcd153",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 16443707815222744283,
-  "reason": "tier=55 ent=1['欧盟'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "地缘政治风险可能影响相关地区投资环境。"
  }
 ]
