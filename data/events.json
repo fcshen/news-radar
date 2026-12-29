@@ -1,5 +1,31 @@
 [
  {
+  "id": "1f1cd189d1755c2c",
+  "ts": "2026-12-29T23:49:49+08:00",
+  "title": "消息人士：美国副总统万斯预计将于周二（今日）与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题",
+  "title_zh": "消息人士：美国副总统万斯预计将于周二（今日）与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题",
+  "body": "消息人士：美国副总统万斯预计将于周二（今日）与以色列国家安全顾问齐希·哈内格比会面，讨论伊朗战争的持续及其他地区问题。",
+  "summary": "美国副总统万斯将与以色列国家安全顾问会面，讨论伊朗战争等议题。",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnta1164411.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "5e49ab1bd6ca",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 8589674543976727722,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "中东地缘政治紧张可能影响能源市场。"
+ },
+ {
   "id": "7f587db89f6b81f7",
   "ts": "2026-12-29T23:48:20+08:00",
   "title": "古巴多地举行游行 谴责美对古军事侵略",
@@ -47,6 +73,32 @@
   "sh": 10417817752654074397,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "b8f9f32bcc02ea57",
+  "ts": "2026-12-29T23:47:40+08:00",
+  "title": "人大常委会｜财政预算事项备案审查工作取得新进展",
+  "title_zh": "人大常委会｜财政预算事项备案审查工作取得新进展",
+  "body": "【人大常委会｜财政预算事项备案审查工作取得新进展】全国人大常委会预算工作委员会关于2026年财政预算事项备案审查工作情况的报告于12月29日提请全国人大常委会会议审议。根据报告，2026年，预算工委持续推动改进备案工作，努力提高备案的及时性和覆盖面，不断提高审查工作质量，推动改进预算管理、完善财税制度和政策措施，备案审查工作取得新进展新成效。",
+  "summary": "全国人大常委会预算工作委员会报告2026年财政预算事项备案审查工作进展。",
+  "url": "https://finance.eastmoney.com/a/202612293967241653.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "acb46e68579a",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 17526521722088210466,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响财政政策和预算分配，间接影响市场预期。"
  },
  {
   "id": "39500e825f97cd05",
@@ -186,17 +238,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 32.5,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2576244",
   "sources": [
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6769109976607681171,
-  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "2e20330e39f11cb9",
@@ -4474,18 +4527,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "dba4e02996e7",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5634208225570891659,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "16fc6efac0a7f2b3",
@@ -154917,55 +154971,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "食品饮料板块可能吸引增量资金，相关个股或受益。"
- },
- {
-  "id": "a2be1d4f80e1e6a7",
-  "ts": "2026-12-28T11:38:05+08:00",
-  "title": "泰国投资委员会批准价值136亿泰铢的新投资项目",
-  "title_zh": "",
-  "body": "泰国投资委员会批准价值136亿泰铢的新投资项目。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfrzyp0321174.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "eba95a5dc9ef",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5394327741213739530,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "094d99ddc3308f30",
-  "ts": "2026-12-28T11:37:40+08:00",
-  "title": "博苑新材(301617)：博苑新材：中泰证券股份有限公司关于山东博苑新材料股份有限公司2027年度日常关联交易预计的核查意见",
-  "title_zh": "博苑新材(301617)：博苑新材：中泰证券股份有限公司关于山东博苑新材料股份有限公司2027年度日常关联交易预计的核查",
-  "body": "博苑新材(301617)：博苑新材：中泰证券股份有限公司关于山东博苑新材料股份有限公司2027年度日常关联交易预计的核查意见",
-  "summary": "中泰证券对博苑新材2027年度日常关联交易预计进行核查。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-28/925ce541-a828-4c35-b50b-d8a051b03f92.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 21.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "8d3823074efc",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 11985188981068095191,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "关联交易可能影响公司财务状况，需关注关联交易的具体内容。"
  }
 ]
