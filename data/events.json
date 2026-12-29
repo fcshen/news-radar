@@ -1,5 +1,32 @@
 [
  {
+  "id": "a2c7a1ced61dc98b",
+  "ts": "2026-12-30T01:23:16+08:00",
+  "title": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击",
+  "title_zh": "胡塞武装称，过去24小时内，沙特对民用设施发动了238次空袭和导弹袭击",
+  "body": "上述袭击已造成数十人伤亡，其中包括妇女和儿童。自冲突升级以来，沙特-美国联军累计发动的空袭和导弹袭击已达10,072次；自2015年侵略开始以来，这一总数为284,374次。",
+  "summary": "胡塞武装称沙特过去24小时对民用设施发动238次空袭和导弹袭击，造成数十人伤亡。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 74.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "213e90f7347a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5585023251001531733,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=27 sev=15 pct=0 op=N spread=0 burst=5",
+  "quiet_pending": true,
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响能源市场及全球经济预期。"
+ },
+ {
   "id": "474648a5deffe19d",
   "ts": "2026-12-30T01:21:15+08:00",
   "title": "巴西国家石油公司表示，梅罗油田的产量已超过每日80万桶",
@@ -12,16 +39,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "986f265cce76",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 4910981352544977250,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
+ },
+ {
+  "id": "38c9a47a19415aa4",
+  "ts": "2026-12-30T01:21:15+08:00",
+  "title": "翻倍“牛股”000888 紧急提示风险",
+  "title_zh": "翻倍“牛股”000888 紧急提示风险",
+  "body": "【翻倍“牛股”000888 紧急提示风险】近期，峨眉山A（000888.SZ，股价23.38元，市值123.19亿元）在二级市场上走出强劲上扬行情。12月29日，公司股票以涨停价收盘，全天成交金额达29.09亿元，换手率为24.70%，股价刷新历史新高。",
+  "summary": "峨眉山A（000888.SZ）股价涨停，成交额29.09亿元，换手率24.70%，刷新历史新高。",
+  "url": "https://finance.eastmoney.com/a/202612303967254223.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "29d010dad232",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 1514505698296201,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "峨眉山A股价波动可能影响相关ETF及期货合约。"
  },
  {
   "id": "eda431f74f6b48a5",
@@ -482,6 +536,32 @@
   ],
   "engine": "primary",
   "impact_ai": "客户对替代方案考虑增加，可能影响英伟达芯片需求。"
+ },
+ {
+  "id": "ed77b4c484c05dd9",
+  "ts": "2026-12-30T01:10:29+08:00",
+  "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+  "title_zh": "古巴相关小盘商品公司股价飙升",
+  "body": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there.",
+  "summary": "美国对古巴打击后，数家小盘商品公司股价上涨。",
+  "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "da6ce9ec2e8f",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": false,
+  "sh": 7708640686061014548,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "古巴相关投资机会受关注。"
  },
  {
   "id": "97b9b344a22bdccb",
@@ -154816,88 +154896,6 @@
   "pushed": false,
   "sh": 63789292635717725,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c24a01a23c14224d",
-  "ts": "2026-12-28T13:17:09+08:00",
-  "title": "韩国首尔综指跌幅扩大至2%，SK海力士跌超3%，三星电子跌超2%",
-  "title_zh": "",
-  "body": "韩国首尔综指跌幅扩大至2%，SK海力士跌超3%，三星电子跌超2%。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3221504",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "d0c2618a7d1c",
-  "sources": [
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 5230608429598149354,
-  "reason": "tier=55 ent=1['三星'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=2 burst=5"
- },
- {
-  "id": "929a2050c3050de5",
-  "ts": "2026-12-28T13:16:34+08:00",
-  "title": "奇安信上线“AI攻击风险雷达”，已监测到超40个AI攻击框架",
-  "title_zh": "奇安信上线“AI攻击风险雷达”，已监测到超40个AI攻击框架",
-  "body": "【奇安信上线“AI攻击风险雷达”，已监测到超40个AI攻击框架】近日，奇安信（688561.SH）威胁情报中心正式上线“AI攻击风险雷达”，对外提供专项AI攻击情报，应对AI攻击从工具辅助向智能体自动化演进带来的安全挑战。奇安信监测数据显示，12月中旬以来，公开披露的AI攻击事件密集增加，近两个月收到的安全事件应急请求已远超今年上半年总和。",
-  "summary": "奇安信上线AI攻击风险雷达，监测超40个AI攻击框架。",
-  "url": "https://finance.eastmoney.com/a/202612283965502143.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "580d2177deef",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "金十数据",
-   "财联社电报",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1957195329469555891,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
-  "engine": "primary",
-  "impact_ai": "网络安全概念股可能受益"
- },
- {
-  "id": "d3d2428e7ad50380",
-  "ts": "2026-12-28T13:14:12+08:00",
-  "title": "SK海力士生产基地发生存储卡盗窃案：员工把赃物藏进劳保鞋多次躲过安检 总价值超85万元 一审被判一年半",
-  "title_zh": "SK海力士生产基地发生存储卡盗窃案：员工把赃物藏进劳保鞋多次躲过安检 总价值超85万元 一审被判一年半",
-  "body": "【SK海力士生产基地发生存储卡盗窃案：员工把赃物藏进劳保鞋多次躲过安检 总价值超85万元 一审被判一年半】当地时间12月28日，据韩国媒体ChosunBiz报道，SK海力士一处生产基地发生存储卡盗窃案。调查显示，一名合作企业员工把存储卡藏在线缆盒、劳保鞋等物品中，三个多月里多次躲过出入安检，被盗存储卡价值约1.7亿韩元（约合人民币85万元）。",
-  "summary": "SK海力士员工盗窃存储卡，总价值约85万元，一审获刑一年半。",
-  "url": "https://finance.eastmoney.com/a/202612283965501868.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "703ef9e71381",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1269086279064444779,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  }
 ]
