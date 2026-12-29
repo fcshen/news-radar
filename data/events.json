@@ -1,5 +1,36 @@
 [
  {
+  "id": "a043c1f2b7cc0d14",
+  "ts": "2026-12-29T20:28:54+08:00",
+  "title": "墨西哥央行最鲜明鹰派即将离任，货币政策立场或进一步转鸽",
+  "title_zh": "墨西哥央行最鲜明鹰派即将离任，货币政策立场或进一步转鸽",
+  "body": "金十数据12月29日讯，正值投资者质疑墨西哥央行决策者将通胀降回目标水平的决心之际，该行立场最为鲜明的鹰派人物即将离任。乔纳森·希思在墨西哥央行理事会的任期将于12月31日届满，这为总统克劳迪娅·辛鲍姆提供了一个机会，使这个由五名成员组成的理事会进一步向鸽派倾斜。墨西哥Base银行经济分析主管加布里埃拉·西勒表示，辛鲍姆“可能倾向于选择一位支持继续降息以提振经济增长的人选”。",
+  "summary": "墨西哥央行鹰派成员乔纳森·希思任期结束，新任行长可能推动货币政策转鸽。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "1837e282fa15",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 3284983913254840756,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "降息",
+   "央行"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响新兴市场货币及大宗商品价格。"
+ },
+ {
   "id": "e5c4fa7fe2d7839a",
   "ts": "2026-12-29T20:25:03+08:00",
   "title": "华尔街2027年融资压力料将持续",
@@ -64,16 +95,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "f1514bb3ff5f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3209114653712928768,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响公司未来业绩及股价表现"
  },
@@ -116,17 +149,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "7b5799971819",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16993364431068367293,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "watch_hits": [
    "稀土"
   ],
@@ -196,16 +231,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c0dccf5ac3fa",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 5053249264444099112,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "393e96ec6a66bc90",
@@ -155012,31 +155048,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "康诺亚-B股价可能受新适应症批准影响。"
- },
- {
-  "id": "379bae0b7b2fae1a",
-  "ts": "2026-12-28T07:22:12+08:00",
-  "title": "古巴外长驳斥美方“导弹无人机”指控 称美国才是威胁",
-  "title_zh": "古巴外长驳斥美方“导弹无人机”指控 称美国才是威胁",
-  "body": "当地时间12月27日，古巴外长罗德里格斯就美国总统特朗普当天称古巴拥有并正在生产导弹和无人机一事作出回应，驳斥美方以“威胁论”为借口推行“肮脏政治”。罗德里格斯指出，美国是全球头号军事、经济和核大国，却把古巴描绘成军事威胁，这种说法危险而虚伪。真正长期威胁古巴的是美国，并加剧对古巴人民的伤害。罗德里格斯强调，古巴是和平国家，是美国人民的伙伴，绝不会侵略或威胁任何国家，但保留捍卫本国人民、主权和独立的合法权利。（央视新闻）",
-  "summary": "古巴外长驳斥美国关于古巴拥有导弹和无人机的指控，称美国才是威胁。",
-  "url": "https://news.10jqka.com.cn/20261228/c683309518.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "d5820b114911",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 1916900407325387871,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=15 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "国际关系紧张可能影响全球金融市场。"
  }
 ]
