@@ -1,5 +1,55 @@
 [
  {
+  "id": "ceac1c88b18fae06",
+  "ts": "2026-12-30T03:17:20+08:00",
+  "title": "财联社12月30日电，FBI据称正在调查谷歌遭受的网络攻击。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2576292?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2576292",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 8590869391016607257,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "bb6ad9d48abc8bfd",
+  "ts": "2026-12-30T03:16:24+08:00",
+  "title": "谢里特国际公司临时首席执行官彼得·汉考克表示，希望华盛顿能“尽快”批准该公司恢复运营古巴最大镍钴矿所需的许可证",
+  "title_zh": "谢里特国际公司临时首席执行官彼得·汉考克表示，希望华盛顿能“尽快”批准该公司恢复运营古巴最大镍钴矿所需的许可证",
+  "body": "此前一天，美国对哈瓦那的一处军事设施发动了袭击。 谢里特公司通过与古巴政府成立的合资企业持有莫阿矿50%的股份，因华盛顿收紧制裁，该公司于5月暂停了在该合资企业中的参与。5月下旬，谢里特公司与一家由美国总统特朗普盟友经营的美国公司签订了一项非约束性协议，拟以折价出售其控股权。 美国东部时间下午1点21分，谢里特公司在多伦多证券交易所的股价上涨67.5%，至34美分，使该公司市值达到2.358亿加元。",
+  "summary": "谢里特公司希望华盛顿尽快批准恢复运营古巴镍钴矿的许可证，此前因制裁暂停运营。",
+  "url": "https://wallstreetcn.com/livenews/3222798",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 36.8,
+  "level": "L0",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "9f24f0a4e5fc",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12820387832117199144,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "古巴镍钴矿恢复运营可能影响相关金属期货价格。"
+ },
+ {
   "id": "59793adaa33173eb",
   "ts": "2026-12-30T03:14:22+08:00",
   "title": "The FBI is investigating the theft of Google’s most advanced AI model, the Finan",
@@ -135,6 +185,32 @@
   "impact_ai": "半导体板块可能承压"
  },
  {
+  "id": "641c350b4bf02109",
+  "ts": "2026-12-30T03:03:10+08:00",
+  "title": "Euronext wheat rises as euro hits 21-month low vs dollar",
+  "title_zh": "Euronext 小麦期货上涨 欧元兑美元触及21个月低点",
+  "body": "",
+  "summary": "Euronext 小麦期货价格上涨，欧元兑美元汇率跌至21个月新低。",
+  "url": "https://www.investing.com/news/commodities-news/euronext-wheat-rises-as-euro-hits-21month-low-vs-dollar-93CH-5106395",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "029080f3fa54",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 8254229013360040254,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响相关农产品期货价格波动"
+ },
+ {
   "id": "c1cfa96c2bdbf9f0",
   "ts": "2026-12-30T03:00:51+08:00",
   "title": "Hang Seng Index futures fell 0.3% in overnight trading to 22,452, at a 44-point",
@@ -159,6 +235,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "或影响港股期货市场情绪"
+ },
+ {
+  "id": "06bf177bb53a53ca",
+  "ts": "2026-12-30T03:00:46+08:00",
+  "title": "FOMC minutes and oil inventories among key data due Wednesday",
+  "title_zh": "FOMC会议纪要及原油库存数据周三公布",
+  "body": "",
+  "summary": "美国联邦公开市场委员会（FOMC）会议纪要及原油库存数据将于周三公布。",
+  "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 25.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "65335dd5c62f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13577866077899654657,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响市场对美联储政策预期及油价走势。"
  },
  {
   "id": "c658708fd0f71aa6",
@@ -154856,105 +154958,5 @@
   "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "公司业绩可能受益于数据中心业务增长。"
- },
- {
-  "id": "a54fecbc91c7999c",
-  "ts": "2026-12-28T14:33:22+08:00",
-  "title": "以色列国防军：昨晚通过观察发现，有人试图利用数个气球从西部边境走私进入以色列境内",
-  "title_zh": "以色列国防军：昨晚通过观察发现，有人试图利用数个气球从西部边境走私进入以色列境内",
-  "body": "以色列国防军部队一直跟踪这些气球，它们最终降落在南部的一处空军基地。气球着陆后，部队立即赶到现场，将其解除。",
-  "summary": "以色列国防军发现有人利用气球走私，气球最终降落在空军基地。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsnqi0186771.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "120d0bbeff56",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 15040052191280418584,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4026e0f3599f2efc",
-  "ts": "2026-12-28T14:33:09+08:00",
-  "title": "South Korea's presidential office said the government is working to fix errors i",
-  "title_zh": "韩国总统办公室：政府正在修复错误",
-  "body": "",
-  "summary": "韩国总统办公室表示政府正在修复错误。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2bb5a-5823-7dd3-b2a0-89d65d2b423f",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 9485988350716282949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "64e827670e6f1650",
-  "ts": "2026-12-28T14:32:45+08:00",
-  "title": "South Korea’s “AI for All” services are not intended to discriminate against glo",
-  "title_zh": "韩国“AI for All”服务无意歧视全球用户",
-  "body": "",
-  "summary": "韩国推出“AI for All”服务，旨在普及人工智能，无歧视全球用户。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2bb59-fbaf-7dd3-b2a0-85c5860072a8",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 1190605076349884449,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "fceedcdf2ac60493",
-  "ts": "2026-12-28T14:32:24+08:00",
-  "title": "South Korea is seeking to export artificial intelligence technology to the UAE a",
-  "title_zh": "韩国寻求向阿联酋出口人工智能技术",
-  "body": "",
-  "summary": "韩国计划向阿联酋出口人工智能技术。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2bb59-aaa2-7dd3-b2a0-79da95d737a1",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 284963191805545525,
-  "reason": "tier=55 ent=1['intel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
