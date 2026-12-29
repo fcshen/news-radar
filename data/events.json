@@ -1,5 +1,29 @@
 [
  {
+  "id": "6142db19303c7912",
+  "ts": "2026-12-29T09:24:03+08:00",
+  "title": "中国央行逆回购操作当日实现净回笼1530亿元",
+  "title_zh": "",
+  "body": "金十数据12月29日讯，中国央行今日开展1030亿元隔夜逆回购和2000亿元7天期逆回购操作，因今日有4000亿元14天期逆回购和560亿元隔夜逆回购到期，当日实现净回笼1530亿元。看公开市场资金流向，到“数据库-中国央行数据”查看>>",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "0b4c4839b5f3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 81004113076164837,
+  "reason": "tier=55 ent=1['央行'] pred=3 conv=0 combo=36 rel=40 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "f83218a21370593d",
   "ts": "2026-12-29T09:22:07+08:00",
   "title": "Hong Kong’s HSI opened up 0.75% at 22,552.16 on Dec. 29. The Hang Seng Tech Inde",
@@ -89,17 +113,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "66db41b8bb3c",
   "sources": [
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9648188819008121765,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "a3fa107361645f22",
@@ -503,18 +528,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "cls:2575105",
   "sources": [
    "财联社电报",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2745078784599853263,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary",
   "impact_ai": "相关芯片概念股可能受关注。"
  },
@@ -4878,17 +4904,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e2db51f90d29",
   "sources": [
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 14538655632621449700,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
  },
  {
   "id": "dfc715b26db8450d",
@@ -506390,30 +506417,6 @@
   ],
   "pushed": false,
   "sh": 11042111283042146280,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "f9bfdfd2d21ddd4a",
-  "ts": "2026-12-21T13:00:00+08:00",
-  "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
-  "title_zh": "",
-  "body": "NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (ACL) and commercial quota. This temporary rule will withhold a portion of the distribution of DWG individual fishing quota (IFQ) allocation on January 1, 2027, to shareholders in the Groupers and Tilefishes IFQ (GT-IFQ) program in the amount equal to the anticipated reduction in the commercial quota.",
-  "summary": "",
-  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "6ea7ede70e91",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 10369587954713854168,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
