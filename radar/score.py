@@ -32,6 +32,20 @@ TIER_LABEL = {
 # 涨跌幅 ≥ 此值视为"有事的行情"，而不是普通波动
 PCT_STRONG = 3.0
 
+# 期货交易所实质公告词：股票公告的 SUBSTANTIVE 完全不覆盖保证金/交割/限仓，
+# 导致四大期货交易所公告一律 substantive=0 被压成 25 分 L0，永远进不了推送。
+FUTURES_SUBSTANTIVE = re.compile(
+    r"保证金|涨跌停板|限仓|交割|手续费|交易限额|套期保值|强行平仓|异常交易|"
+    r"风险控制|新合约|上市交易|暂停交易|恢复交易|交易时间|夜盘|仓单|交割仓库|"
+    r"合约修订|基准价|持仓限额|大户报告|做市商|标准仓单",
+    re.I,
+)
+# 直接影响资金占用与持仓安全的高影响规则
+FUTURES_HIGH = re.compile(
+    r"保证金|涨跌停板|限仓|持仓限额|强行平仓|交易限额|暂停交易|异常交易|风险控制",
+    re.I,
+)
+
 
 def _hits(text, words):
     return lx.hits(text, words)
@@ -117,8 +131,12 @@ def evaluate(ev, cfg, source_count=1):
         return 0.0, "L0", "与市场无关"
 
     # ---------- 交易所公告：走实质词规则 ----------
-    is_notice = channel in ("szse", "sse", "cninfo")
-    substantive = _hits(title, lx.SUBSTANTIVE)
+    # 四大期货交易所公告走 exchange 通道，与沪深交易所公告一样按实质词规则评分，
+    # 否则上期所/中金所/郑商所/大商所的风控与交割公告会被当作普通媒体压成 L0。
+    is_notice = channel in ("szse", "sse", "cninfo", "exchange")
+    is_futures = channel == "exchange"
+    substantive = (1 if FUTURES_SUBSTANTIVE.search(title) else 0) if is_futures \
+        else _hits(title, lx.SUBSTANTIVE)
     routine_hit = _hits(title, lx.ROUTINE) > 0
 
     spread = min(10, max(0, source_count - 1) * 2)
@@ -159,10 +177,13 @@ def evaluate(ev, cfg, source_count=1):
     if is_opinion and conviction == 0 and level in ("L2", "L3"):
         level = "L1"
 
-    # 交易所实质公告保底进摘要，命中烈度词升即时
-    if is_notice and substantive and level == "L0":
-        level = "L1"
-        total = max(total, 52)
+    # 交易所实质公告保底进摘要；期货风控/保证金/限仓类直接影响交易，升即时
+    if is_notice and substantive and (
+        level == "L0" or (is_futures and level == "L1" and FUTURES_HIGH.search(title))
+    ):
+        high = is_futures and bool(FUTURES_HIGH.search(title))
+        level = "L2" if high else "L1"
+        total = max(total, 74 if high else (55 if is_futures else 52))
 
     reason = (f"tier={tier:.0f} ent={ent_n}{ent_list[:2]} pred={pred_n} "
               f"conv={conviction} combo={combo} rel={relevance} sev={severity} "

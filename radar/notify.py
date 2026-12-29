@@ -227,7 +227,8 @@ def deliver(cfg, title, body, url="", level="L2"):
 def push_event(cfg, ev, dry_run=False):
     icon = LEVEL_ICON.get(ev["level"], "")
     hm = ev.get("ts", "")[11:16]
-    title = f"{icon} {hm} {display_title(ev)}"[:90]
+    star = "★" if ev.get("watch_hits") else ""
+    title = f"{icon}{star} {hm} {display_title(ev)}"[:90]
     body = format_message(ev)
     if dry_run:
         print("\n--- [DRY-RUN 推送] ---")
@@ -244,7 +245,7 @@ def push_event(cfg, ev, dry_run=False):
     return ok
 
 
-def push_digest(cfg, events, dry_run=False):
+def push_digest(cfg, events, dry_run=False, title=None):
     if not events:
         return False
     events = sorted(events, key=lambda x: x["ts"])
@@ -253,12 +254,13 @@ def push_digest(cfg, events, dry_run=False):
         hm = ev.get("ts", "")[11:16]
         lines.append(f"{hm} 【{display_title(ev)[:38]}】{ev['source']}")
     body = "\n".join(lines)
+    head = title or f"📋 摘要 {len(events)} 条"
     if dry_run:
         print("\n--- [DRY-RUN 摘要] ---")
+        print(head)
         print(body)
         return True
-    ok, ch, detail = deliver(cfg, f"📋 摘要 {len(events)} 条", body,
-                             board_root(cfg), "L1")
+    ok, ch, detail = deliver(cfg, head, body, board_root(cfg), "L1")
     if not ok:
         print(f"[摘要失败] {detail}")
     elif ch != "bark":

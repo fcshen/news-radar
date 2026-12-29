@@ -2,7 +2,7 @@ name: radar
 
 on:
   schedule:
-    # 每 15 分钟拉起一次，单次只跑 10 分钟。
+    # 每 20 分钟兜底拉起一次，单次只跑 12 分钟。
     #
     # 为什么不再用「6 小时拉起、一次跑 5h50m」：GitHub 的 schedule 在公开仓库上
     # 实测会迟到 2~3 小时（11-26 的 14:05 实际 16:03 才起，11-27 的 02:05 是
@@ -95,7 +95,7 @@ jobs:
             sleep 3
           done
           head -c 300 /tmp/d.txt 2>/dev/null || true
-          echo "（非 204 也不致命：*/10 的 cron 会补位）"
+          echo "（非 204 也不致命：*/20 的 cron 会补位）"
 
       - uses: actions/checkout@v4
 

@@ -17,7 +17,8 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from radar import ai as ai_mod
-from radar import collectors, impact as impact_mod, notify, relevance, translate
+from radar import brief as brief_mod, collectors, impact as impact_mod
+from radar import notify, relevance, translate, watch as watch_mod
 from radar.config import load_config
 from radar.dedupe import fingerprint, simhash, find_cluster_by_title
 from radar.score import apply_score
@@ -97,11 +98,20 @@ def _quote_key(ts):
     return f"{ts[:14]}{bucket}"
 
 
-def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
-    """抓一轮，返回 (新增数, 推送数)。"""
-    srcs = active_sources(cfg)
+def run_round(cfg, store, dry_run=False, verbose=True, ledger=None, due=None):
+    """抓一轮到期源，返回 (新增数, 推送数, 结果, 跳过旧条目数)。
+
+    2026-12-29 发现的核心架构 bug：以前这里无条件 `active_sources(cfg)`，
+    主循环只用 `due` 判断「要不要跑一轮」，却把 44 个源全抓一遍，导致
+    config.yaml 里 30~900 秒的 interval 全部失效——CoinDesk 每 30 秒被打一次
+    必然 429，jina 三家交易所每 30 秒并发打公共代理必然限流，上游压力与
+    非金融 L0 噪音都放大了几十倍。现在只抓真正到期的源。
+    """
+    srcs = list(due) if due is not None else active_sources(cfg)
     ledger = ledger or PushedLedger(store.dir)
     results = []
+    if not srcs:
+        return 0, 0, [], 0
     # 按「谁先抓完先处理」收结果，不再按提交顺序逐个阻塞等：
     # 以前某个 jina 源卡 20~40 秒，会把后面已经抓好的新浪/金十全堵住。
     with ThreadPoolExecutor(max_workers=min(8, max(1, len(srcs)))) as pool:
@@ -179,6 +189,7 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
                     if ev["source"] not in host["sources"]:
                         host["sources"].append(ev["source"])
                     apply_score(host, cfg, source_count=len(host["sources"]))
+                    watch_mod.apply(host, cfg)
                     if (not host.get("pushed") and host["level"] in ("L2", "L3")
                             and host["score"] >= cfg["thresholds"]["push"]
                             and host["id"] not in queued):
@@ -188,6 +199,7 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
 
             ev["cluster_id"] = fp[:12]
             apply_score(ev, cfg, source_count=1)
+            watch_mod.apply(ev, cfg)
 
             # 综合媒体里的刑案/踩踏/娱乐/人物故事，明显与金融市场无关，不进看板
             if relevance.is_noise(ev, cfg):
@@ -209,7 +221,10 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
 
             if ev["level"] in ("L2", "L3"):
                 if in_quiet_hours(cfg) and ev["level"] == "L2":
-                    continue           # 静默时段暂不推；静默结束后由补推兜住
+                    # 打上静默积压标记：07:00 后第一轮无条件补推，不再依赖
+                    # 固定分钟窗口。此前 11 条夜间 L2 就是被 90 分钟窗口漏掉的。
+                    ev["quiet_pending"] = True
+                    continue
                 if ev["id"] not in queued:
                     queued.add(ev["id"])
                     push_queue.append(ev)
@@ -320,9 +335,14 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
 
     # 记录每个源最后一次抓取的结果，供 tools/source_health.py 显示"为什么零产出"。
     # 光统计条目数只能看出"没出东西"，看不出是被墙、还是接口改版、还是 RSS 停了。
+    # interval 生效后每轮只抓部分源，必须合并旧记录，否则状态表会被截成几行。
     try:
-        status = {src["name"]: {"st": str(st)[:80], "n": len(items), "at": iso(now())}
-                  for src, items, st in results}
+        from radar.store import read_json
+        status = read_json(store.dir / "source_status.json", {})
+        if not isinstance(status, dict):
+            status = {}
+        for src, items, st in results:
+            status[src["name"]] = {"st": str(st)[:80], "n": len(items), "at": iso(now())}
         atomic_write(store.dir / "source_status.json", status, compact=True)
     except Exception:
         pass
@@ -332,38 +352,83 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
     return added, pushed, results, skipped_old
 
 
-def sweep_unpushed(cfg, store, dry_run=False, limit=12, ledger=None):
-    """补推兜底：把「推送失败」和「静默时段压住」的 L2/L3 再送一次。
+def _in_quiet_span(ts, cfg):
+    """判断某条事件的时间戳是否落在免打扰区间内。"""
+    q = (cfg.get("notify") or {}).get("quiet_hours") or {}
+    if not q.get("enabled"):
+        return False
+    try:
+        dt = datetime.fromisoformat(str(ts))
+    except (TypeError, ValueError):
+        return False
+    cur = dt.hour * 60 + dt.minute
+    start = _hhmm(q.get("start", "23:30"))
+    end = _hhmm(q.get("end", "07:00"))
+    return (start <= cur or cur < end) if start > end else (start <= cur < end)
 
-    没有这一步，一次网络抖动就会让一条重大事件永久静默——这是「不漏」的洞。
+
+def sweep_unpushed(cfg, store, dry_run=False, limit=12, ledger=None):
+    """补推兜底：把「静压住的」和「推送失败」的 L2/L3 送出去。
 
     2026-12-29 实测发现的洞：静默时段 23:30–07:00 长 7.5 小时，而补推窗口只有
-    90 分钟。07:00 静默结束后回扫 90 分钟，23:30–05:30 被压住的 11 条 L2
-    （含 100 分的「特朗普称美联储为美国最大敌人」）超出窗口，永久漏推且账本无记录。
-    现在把窗口至少放宽到覆盖整段静默 + 30 分钟缓冲，并把单轮上限提到 12 条。
+    90 分钟。07:00 后回扫 90 分钟，23:30–05:30 被压住的 11 条 L2（含 100 分的
+    「特朗普称美联储为美国最大敌人」）超出窗口，永久漏推且账本无记录。
+    现在分两层彻底闭环：
+      ① 静默积压：按 quiet_pending 标记或时间戳是否落在静默区间识别，**不受
+         retry_minutes 限制**。8 小时内的逐条补推；更早的历史遗留合并成一条
+         汇总推送，既补上信息又不刷屏；推完清标记，跨轮推进直到清零。
+      ② 常规失败重试：retry_minutes 窗口内 tries < retry_max 的未送达条目。
     """
     if in_quiet_hours(cfg):
         return 0
     ledger = ledger or PushedLedger(store.dir)
     rt = cfg.get("runtime") or {}
     win = int(rt.get("retry_minutes", 90))
-    qh = (cfg.get("notify") or {}).get("quiet_hours") or {}
-    if qh.get("enabled"):
-        span = (_hhmm(qh.get("end", "07:00")) - _hhmm(qh.get("start", "23:30"))) % 1440
-        win = max(win, span + 30)
     max_tries = int(rt.get("retry_max", 3))
     cutoff = iso(now() - timedelta(minutes=win))
 
+    sent = 0
+
+    # ① 静默积压：完全脱离固定窗口，确保不管采集何时恢复都不会丢
+    quiet = [e for e in store.recent(24 * 60)
+             if e.get("level") in ("L2", "L3")
+             and not e.get("pushed")
+             and (e.get("quiet_pending") or _in_quiet_span(e.get("ts", ""), cfg)
+                  or int(e.get("tries", 0)) == 0)   # 从未尝试推送=漏推，兜住任何原因
+             and not ledger.already(e)]
+    fresh, old = [], []
+    for ev in quiet:
+        try:
+            age_h = (now() - datetime.fromisoformat(ev["ts"])).total_seconds() / 3600
+        except (TypeError, ValueError):
+            age_h = 0
+        (fresh if age_h <= 8 else old).append(ev)
+    fresh.sort(key=lambda x: -(x.get("score") or 0))
+    for ev in fresh[:limit]:
+        ev["tries"] = int(ev.get("tries", 0)) + 1
+        if notify.push_event(cfg, ev, dry_run=dry_run):
+            ev["pushed"] = True
+            ev.pop("quiet_pending", None)
+            ledger.mark(ev)
+            sent += 1
+        else:
+            break                    # 通道整体不通，这一轮别再硬打
+    if old:
+        old.sort(key=lambda x: x["ts"])
+        title = f"📋 重要消息补推 {len(old)} 条"
+        if notify.push_digest(cfg, old, dry_run=dry_run, title=title):
+            for ev in old:
+                ev["pushed"] = True
+                ev.pop("quiet_pending", None)
+            sent += 1
+
+    # ② 常规推送失败重试
     cand = [e for e in store.recent(win)
             if e.get("level") in ("L2", "L3")
             and not e.get("pushed")
             and e.get("ts", "") >= cutoff
             and int(e.get("tries", 0)) < max_tries]
-    if not cand:
-        return 0
     cand.sort(key=lambda x: x["ts"])
-
-    sent = 0
     for ev in cand[:limit]:
         if ledger.already(ev):
             ev["pushed"] = True
@@ -374,9 +439,9 @@ def sweep_unpushed(cfg, store, dry_run=False, limit=12, ledger=None):
             ledger.mark(ev)
             sent += 1
         else:
-            break                    # 通道整体不通，这一轮别再硬打
+            break
     if sent:
-        print(f"  → 补推 {sent} 条（此前未送达）")
+        print(f"  → 补推 {sent} 条（静默积压 / 此前未送达）")
     return sent
 
 
@@ -423,6 +488,8 @@ def run(minutes=0, dry_run=False, data_dir=None, once=False, on_round=None):
     # 回溯：首轮直接跑，后续按间隔
     next_due = {s["name"]: now() for s in active_sources(cfg)}
     last_digest = now()
+    last_sweep = now()
+    last_brief = now()
     rounds = 0
 
     while not STOP:
@@ -437,18 +504,37 @@ def run(minutes=0, dry_run=False, data_dir=None, once=False, on_round=None):
             rounds += 1
             print(f"\n[{cur:%H:%M:%S}] 第 {rounds} 轮 · {len(due)} 个源到期")
             try:
-                added, pushed, _, skipped = run_round(cfg, store, dry_run=dry_run, ledger=ledger)
+                added, pushed, _, skipped = run_round(
+                    cfg, store, dry_run=dry_run, ledger=ledger, due=due)
                 print(f"  → 新增 {added} · 推送 {pushed} · 跳过旧条目 {skipped}")
                 store.save_all()
                 if on_round:
                     on_round(added, pushed, len(store.events))
             except Exception:
                 traceback.print_exc()
+            # 按「轮起点」而不是「轮结束」算下次到期：一轮抓取花 20~40 秒时，
+            # 不该把每个源的间隔顺延成 interval + 轮耗时，否则实际节奏被拉长。
             for s in due:
-                next_due[s["name"]] = now() + timedelta(
+                next_due[s["name"]] = cur + timedelta(
                     seconds=int(s.get("interval", 60)))
+        elif (now() - last_sweep) >= timedelta(seconds=60):
+            # 没有到期源时也要独立扫一次静默积压/失败补推，别让补推跟着源间隔走
+            try:
+                sweep_unpushed(cfg, store, dry_run=dry_run, ledger=ledger)
+                store.save_events()
+            except Exception:
+                traceback.print_exc()
+            last_sweep = now()
 
-        if (now() - last_digest) >= timedelta(hours=1):
+        if (now() - last_brief) >= timedelta(seconds=60):
+            try:
+                brief_mod.maybe_send(cfg, store, dry_run=dry_run)
+            except Exception:
+                traceback.print_exc()
+            last_brief = now()
+
+        if ((cfg.get("notify") or {}).get("brief") or {}).get("hourly_digest", False) \
+                and (now() - last_digest) >= timedelta(hours=1):
             try:
                 send_digest(cfg, store, dry_run=dry_run)
                 store.save_events()

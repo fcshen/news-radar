@@ -3,10 +3,11 @@
    GitHub Pages 的 /<仓库名>/ 子路径下都能用。
    注意：局域网 http://192.168.x.x 属于非安全上下文，浏览器不会注册 SW；
    此时页面照常工作，只是没有离线能力。部署到 https 后自动生效。 */
-/* v21：页面导航改为网络优先（3s 超时回落缓存）。
+/* v22：新增搜索、★关注筛选、已读基线、交易时段与 RSS 入口。
+   v21：页面导航改为网络优先（3s 超时回落缓存）。
    v20 及以前对 "./" 用缓存优先，手机主屏图标打开时可能长期跑旧版 index.html，
    于是前端的数据线路/缓存绕行修复在手机上根本不生效。 */
-const SHELL = "radar-shell-v21";
+const SHELL = "radar-shell-v22";
 const ASSETS = ["./", "./setup.html", "./manifest.webmanifest",
                 "./assets/icon-144.png", "./assets/icon-192.png",
                 "./assets/icon-512.png", "./assets/icon-maskable-512.png",

@@ -152,6 +152,25 @@ def main():
     else:
         print("  活跃源断流 0 ✓")
 
+    # 6. 数据体积与 RSS 输出（events.json 超过 12MB 会拖慢 git 同步与 Actions checkout）
+    ev_path = DATA / "events.json"
+    if ev_path.exists():
+        mb = ev_path.stat().st_size / 1048576
+        print(f"  事件库体积 {mb:.1f} MB")
+        if mb > 12:
+            warn("事件库膨胀", f"events.json 已达 {mb:.1f} MB，检查 keep_days / 上限是否生效")
+            issues += 1
+    if not (DATA / "feed.xml").exists():
+        warn("RSS 未生成", "缺少 feed.xml，RSS 订阅会 404")
+        issues += 1
+
+    # 7. feed 分层：推荐视图（L1/L2/L3）不应被 L0 归档挤掉
+    hi = sum(1 for e in evs if e.get("level") in ("L1", "L2", "L3"))
+    print(f"  推荐视图可用 {hi}/{n} 条")
+    if hi < n * 0.4:
+        warn("feed 分层失效", f"L1/L2/L3 仅占 {hi}/{n}，L0 挤占了推荐窗口")
+        issues += 1
+
     print(f"巡检完成：{issues} 项待查")
     return 0
 

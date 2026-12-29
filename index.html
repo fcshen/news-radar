@@ -39,6 +39,15 @@
   .icon-btn:active{background:var(--panel2)}
   .icon-btn.spin{animation:sp .9s linear infinite}
   @keyframes sp{to{transform:rotate(360deg)}}
+  .searchrow{display:flex;gap:6px;max-width:840px;margin:7px auto 0}
+  #q{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);
+     border-radius:9px;color:var(--text);font-size:13px;padding:7px 11px;outline:none}
+  #q::placeholder{color:var(--faint)}
+  #q:focus{border-color:#3a4457}
+  #qClear{width:32px;height:32px;flex:0 0 auto;border-radius:9px;border:1px solid var(--line);
+          background:var(--panel);color:var(--dim);font-size:13px;cursor:pointer}
+  #qClear[hidden]{display:none}
+  .badge.watch{border-color:#5a4a1a;color:#e8c252}
   .filters{display:flex;gap:6px;overflow-x:auto;max-width:840px;margin:9px auto 0;
            padding-bottom:2px;scrollbar-width:none}
   .filters::-webkit-scrollbar{display:none}
@@ -136,13 +145,19 @@
   <div class="bar">
     <h1>金融事件雷达</h1>
     <span class="meta" id="meta">连接中…</span>
+    <button class="icon-btn" id="readAll" aria-label="全部已读" title="全部已读">✓</button>
     <button class="icon-btn" id="refresh" aria-label="刷新">⟳</button>
+  </div>
+  <div class="searchrow">
+    <input id="q" type="search" placeholder="搜索标题、摘要、影响解读…" autocomplete="off">
+    <button id="qClear" hidden aria-label="清空搜索">✕</button>
   </div>
   <div class="filters" id="filters">
     <button class="chip on" data-f="rec">推荐</button>
     <button class="chip" data-f="L3">强提醒</button>
     <button class="chip" data-f="L2">即时</button>
     <button class="chip" data-f="L1">摘要</button>
+    <button class="chip" data-f="watch">★关注</button>
     <button class="chip" data-f="all">全部</button>
     <button class="chip" data-f="cn">国内</button>
     <button class="chip" data-f="intl">海外</button>
@@ -153,6 +168,8 @@
 
 <footer>
   <span id="stat">—</span>
+  <span id="mkt">—</span>
+  <a href="data/feed.xml">RSS</a>
   <a href="setup.html">推送设置</a>
 </footer>
 
@@ -169,7 +186,7 @@
 const TL={official:"官方",exchange:"交易所",authority:"权威媒体",media:"媒体",unverified:"未证实"};
 const LV={L3:"强提醒",L2:"即时",L1:"摘要",L0:"归档"};
 const POLL=15000;   // 15 秒一轮：紧急推送触发即时提交，轮询快些才能第一时间上屏
-let ALL=[], TOTAL=0, FILTER="rec", LAST_SEEN=Number(localStorage.getItem("lastSeen")||0);
+let ALL=[], TOTAL=0, FILTER="rec", Q="", LAST_SEEN=Number(localStorage.getItem("lastSeen")||0);
 // 展开状态与列表分离：列表每 60 秒重建一次，靠这个集合保住已展开的卡片
 const OPEN=new Set();
 let DEEP=false;          // 推送里的 ?e=<id> 只处理一次
@@ -183,10 +200,37 @@ function rowsFor(f){
   let r=ALL.slice();
   if(f==="rec") r=r.filter(e=>e.level!=="L0");
   else if(f==="all") r=r;
+  else if(f==="watch") r=r.filter(e=>e.watch_hits&&e.watch_hits.length);
   else if(f==="cn"||f==="intl") r=r.filter(e=>e.region===f);
   else r=r.filter(e=>e.level===f);
+  if(Q){
+    const q=Q.toLowerCase();
+    r=r.filter(e=>[(e.title_zh||""),(e.title||""),(e.summary||""),(e.body||""),
+                   (e.impact||""),(e.impact_ai||""),(e.source||""),
+                   (e.watch_hits||[]).join(" ")].join(" ").toLowerCase().includes(q));
+  }
   return r;
 }
+
+function markRead(){
+  const ts=ALL.length?tsNum(ALL[0]):0;
+  if(ts){ LAST_SEEN=ts; try{localStorage.setItem("lastSeen",String(ts));}catch(_){} }
+  render();
+}
+// A 股 / 期货交易时段提示：不用联网，按北京时间判断
+function mktStatus(){
+  const d=new Date(), w=d.getDay(), m=d.getHours()*60+d.getMinutes();
+  let s="休市";
+  if(w>=1&&w<=5){
+    if(m>=570&&m<690) s="A股 交易中";
+    else if(m>=690&&m<780) s="A股 午休";
+    else if(m>=780&&m<900) s="A股 交易中";
+    else if(m>=1260&&m<1380) s="期货 夜盘";
+    else if(m>=555&&m<570) s="集合竞价";
+  }
+  $("mkt").textContent=s;
+}
+mktStatus(); setInterval(mktStatus,30000);
 
 function render(){
   const list=$("list");
@@ -231,6 +275,7 @@ function render(){
     const impAi=e.impact_ai?`<p class="imp ai"><b>AI 研判</b>　${esc(e.impact_ai)}</p>`:"";
     const wait=(e.alts&&e.alts.length)?`<span class="badge">同组 ${e.alts.length}</span>`:"";
     const more=(e.sources&&e.sources.length>1)?`<span class="badge">${e.sources.length} 源</span>`:"";
+    const watch=(e.watch_hits&&e.watch_hits.length)?`<span class="badge watch">★ ${esc(e.watch_hits.join("·"))}</span>`:"";
     const link=e.url?`<a href="${esc(e.url)}" target="_blank" rel="noopener"
        onclick="event.stopPropagation()">原文 ↗</a>`:"";
     return `<article class="item ${cls}${OPEN.has(e.id)?" open":""}" data-id="${esc(e.id)}">
@@ -242,7 +287,7 @@ function render(){
         <div class="foot">
           <span class="src">${esc(e.source)}</span>
           <span class="badge t-${esc(e.tier)}">${TL[e.tier]||e.tier||"媒体"}</span>
-          ${more}${wait}${link}
+          ${watch}${more}${wait}${link}
         </div>
       </div>
     </article>`;
@@ -450,11 +495,21 @@ $("list").addEventListener("click",e=>{
 });
 
 $("refresh").addEventListener("click",()=>load(true));
+$("readAll").addEventListener("click",markRead);
+$("q").addEventListener("input",e=>{
+  Q=e.target.value.trim();
+  $("qClear").hidden=!Q;
+  render();
+});
+$("qClear").addEventListener("click",()=>{
+  Q=""; $("q").value=""; $("qClear").hidden=true; render();
+});
 
-// 切到后台就停轮询，省电；回到前台/点桌面图标进来立刻强制换缓存键回源
+// 切到后台就停轮询，省电；回到前台/点桌面图标进来立刻强制换缓存键回源。
+// 手机切后台很少触发 beforeunload，所以「已读」基线在 hidden 时也要写。
 let timer=setInterval(()=>{if(!document.hidden)load();},POLL);
 document.addEventListener("visibilitychange",()=>{
-  if(document.hidden){clearInterval(timer);}
+  if(document.hidden){clearInterval(timer);markRead();}
   else{timer=setInterval(()=>{if(!document.hidden)load();},POLL);load(true);}
 });
 

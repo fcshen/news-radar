@@ -89,7 +89,7 @@ jobs:
           git config user.name "radar-bot"
           git config user.email "radar-bot@users.noreply.github.com"
 
-          # 8 分钟足够把断档期的消息抓回来（backfill 覆盖最近 60 分钟）
+          # 8 分钟足够把断档期的消息抓回来（backfill 覆盖最近 120 分钟）
           python main.py --minutes 8 || echo "采集异常，仍然尝试提交已有数据"
 
           # 与主任务共用同一套推送逻辑，避免两处各写一份、一处修了另一处没修
