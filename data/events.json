@@ -1,5 +1,29 @@
 [
  {
+  "id": "8e6837454e3b4144",
+  "ts": "2026-12-30T00:18:09+08:00",
+  "title": "伊朗外交部：伊朗外长阿拉格齐与阿联酋外长阿卜杜拉·本·扎耶德·阿勒纳赫扬于今日（星期三）下午举行电话会谈，就伊阿双边议题",
+  "title_zh": "",
+  "body": "及地区最新局势交换意见。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "0019a47c33b4",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 17899357676274231552,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "8167329e7e9da2b0",
   "ts": "2026-12-30T00:16:33+08:00",
   "title": "美国驻联合国代表：有勇敢的古巴人向世界展示了该国正在研发的内容",
@@ -86,17 +110,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 26.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "cls:2576262",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 3103413905068771429,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "可能提升金融交易安全性，降低欺诈风险。"
  },
@@ -409,17 +436,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "777e12bba801",
   "sources": [
    "华尔街见闻",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13672128091334019862,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "国际局势紧张可能影响全球金融市场稳定。"
  },
@@ -662,18 +690,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9ab777028cb6",
   "sources": [
    "金十数据",
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7729316158950053898,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "可能推动航天通信设备需求增长。"
  },
@@ -6621,18 +6650,19 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "3173c3b93e45",
   "sources": [
    "CNA Business",
    "MktNews快讯",
-   "Investing.com"
+   "Investing.com",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 9881324787166678917,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -154913,32 +154943,5 @@
   "reason": "tier=55 ent=1['理想汽车'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "无人驾驶技术发展或受关注，相关产业链公司可能受益。"
- },
- {
-  "id": "cd4a6e30a4d666a3",
-  "ts": "2026-12-28T12:19:47+08:00",
-  "title": "九号公司发布电摩快充方案，拟在苏锡常试点建设补能网络",
-  "title_zh": "九号公司发布电摩快充方案，拟在苏锡常试点建设补能网络",
-  "body": "12月28日消息，界面新闻获悉，九号公司日前在经销商大会暨新品发布会发布SegPower电立方能源方案，涵盖锂电池、快充设备及补能网络。其中，采用电池车身一体化设计的踏板车电池最大容量达12千瓦时，自研的10千瓦充电器支持电摩接入汽车公共充电桩，可在约15分钟内将5千瓦时电池的电量从30%充至80%。九号公司计划整合自建门店快充桩、汽车公共充电站及第三方两轮车充电网点等资源，首批在苏州、无锡、常州的部分门店开展试点，未来将补能网络服务半径缩小至1至3公里。今年1月，九号公司将“电切油”列为三大战略之一，计划用十年时间推动智能电动两轮车替代燃油摩托车。",
-  "summary": "九号公司发布电摩快充方案，计划在苏锡常试点建设补能网络。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfshhm0227618.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "7d680751f717",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 5943536581033617458,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "电动车充电设施建设或影响相关产业链公司业绩。"
  }
 ]
