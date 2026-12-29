@@ -295,54 +295,70 @@ function applyDeepLink(){
 }
 
 let GEN="";              // 数据的生成时刻，直接摆在标题下，一眼看出是不是最新
+let LAST_RESCUE=0, RESCUE_GEN="";
 function paintMeta(){
   const today=new Date().toLocaleDateString("sv");
   const t=ALL.filter(e=>(e.ts||"").slice(0,10)===today).length;
   const hot=ALL.filter(e=>e.level==="L2"||e.level==="L3").length;
-  const hm=GEN? " · 更新 "+GEN.slice(11,16) : "";
-  $("meta").textContent=`今日 ${t} · 待看 ${hot}${hm}`;
-
-  // 数据多久没更新，标红。
-  // 2026-11-27 那次停摆四个半小时，页面看起来一切正常，只是那个时间没动——
-  // 而"没动"这件事只有盯着看才看得出来。所以把"老了"变成颜色，一眼就能发现。
+  // 数据多久没更新，直接写成分钟数并变色。
+  // 2026-11-27 那次停摆四个半小时，页面看起来一切正常，只是时间没动——
+  // 2026-12-29 又发现镜像 CDN 缓存会把一小时前的旧副本当作"最新"返回，
+  // 所以把"老了"变成数字 + 颜色，一眼就能分辨是数据停了还是缓存没穿透。
   const age = GEN ? (Date.now() - Date.parse(GEN)) / 60000 : 0;   // 分钟
+  const ageTxt = GEN ? (age < 1 ? " · 刚刚" : ` · ${Math.round(age)}分钟前`)
+                     : " · 未连接";
+  const hm = GEN ? " · 更新 "+GEN.slice(11,16) : "";
+  $("meta").textContent=`今日 ${t} · 待看 ${hot}${hm}${ageTxt}`;
+
   const el = $("meta");
-  el.classList.toggle("stale", age > 20);
-  el.classList.toggle("very-stale", age > 60);
-  el.title = GEN ? `数据生成于 ${GEN.slice(11,16)}，已 ${Math.round(age)} 分钟`
-                 : "尚未拿到数据";
+  el.classList.toggle("stale", age > 3);
+  el.classList.toggle("very-stale", age > 10);
+  el.title = GEN
+    ? `数据生成于 ${GEN.slice(11,16)}，距今 ${Math.round(age)} 分钟；点右上角 ⟳ 强制回源`
+    : "尚未拿到数据";
 
   $("stat").textContent = (TOTAL>ALL.length)
     ? `近 ${ALL.length} / 共 ${TOTAL} 条`
     : `库内 ${ALL.length} 条`;
-}
 
-// 数据通道：国内直连优先，多线路并发竞速，谁先返回完整且较新的 JSON 就用谁。
-// 2026-12-27 实测（国内无 VPN 直连）：
-//   fcshen.github.io/data/feed.json  10s 以上且常中途截断（367KB 只到 311KB）
-//   gh-proxy / gcore.jsdelivr        2~4s 完整 367KB，带 CORS，分钟级新鲜
-// 所以不再把 GitHub 当唯一出口，国内镜像作为主力，Pages 作为较新数据的补充。
+  // 落后超过 3 分钟自动换缓存键急救一次；若已用唯一键确认远端就是这个时刻，
+  // 说明是采集端暂时没新消息（夜间/周末），不再反复打穿 CDN。
+  if(GEN && age > 3 && GEN !== RESCUE_GEN && Date.now() - LAST_RESCUE > 30000){
+    LAST_RESCUE = Date.now();
+    setTimeout(()=>load(true), 0);
+  }
+}
+setInterval(()=>{ if(GEN && !document.hidden) paintMeta(); }, 10000);
+
+// 数据通道：国内直连优先，多线路并发，按 generated 新鲜度择优。
+// 2026-12-29 实测（国内无 VPN 直连）定位到「一小时前消息」的真正元凶：
+//   gcore.jsdelivr.net / cdn.jsdelivr.net 的 Cache-Control 是
+//   s-maxage=43200（12 小时），且**换 ?b= 查询参数也穿不透**（jsDelivr 按仓库
+//   路径缓存 @main 分支），却常常 1.4 秒就返回——比真新鲜的线路还快。
+//   旧版 Promise.any「谁先到用谁」因此稳定选中缓存最旧（因而最快）的那条，
+//   手机网络下其它线路 3 秒内回不来，就一直显示一小时前甚至更老的副本。
+// 所以：**彻底移除 jsdelivr 系**，只保留实测能穿透缓存的 3 条新鲜通道 + raw 兜底，
+// 并且每条带绕缓存键 + 短窗口择优 + 单调新鲜度保护，绝不拿旧缓存覆盖新数据。
 const PAGES="data/feed.json";
 const RAW="https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json";
 const CHANNELS=[
   "https://gh-proxy.com/https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json",
-  "https://gcore.jsdelivr.net/gh/fcshen/news-radar@main/data/feed.json",
-  "https://cdn.jsdelivr.net/gh/fcshen/news-radar@main/data/feed.json",
   "https://ghproxy.net/https://raw.githubusercontent.com/fcshen/news-radar/main/data/feed.json",
   PAGES,
   RAW
 ];
-
-// 同源 Pages 带秒级 ?t= 强制回源拿最新；镜像平时走 CDN 缓存（更快更稳、不穿透），
-// 只有手动刷新 / 深链重试时才递增 BUST 换键，避免每次 15 秒轮询都打穿镜像缓存。
-function bust(u){
-  const sep = u.indexOf("?")>=0 ? "&" : "?";
-  if(u === PAGES){
-    return u + sep + "t=" + Math.floor(Date.now()/1000) + (BUST ? "." + BUST : "");
-  }
-  return BUST ? u + sep + "b=" + BUST : u;
-}
 let BUST=0;   // 手动刷新/深层链接重试时递增，保证换一个缓存键，不吃回旧副本
+
+// ghproxy.net 有 300 秒缓存，必须每次换毫秒级唯一键；
+// gh-proxy 是 60 秒 s-maxage，用 30 秒桶够新鲜又不过度打穿；
+// 同源 Pages 带毫秒 ?t= 强制回源。
+function bust(u, force){
+  const sep = u.indexOf("?")>=0 ? "&" : "?";
+  if(u === PAGES) return u + sep + "t=" + Date.now();
+  if(u.indexOf("ghproxy.net")>=0) return u + sep + "b=" + Date.now() + "." + (++BUST);
+  const key = force ? Date.now() + "." + (++BUST) : Math.floor(Date.now()/30000);
+  return u + sep + "b=" + key;
+}
 
 function grab(u, signal){
   return fetch(u,{cache:"no-cache",signal})
@@ -356,36 +372,56 @@ function grab(u, signal){
 
 async function load(manual){
   const btn=$("refresh");
-  if(manual) btn.classList.add("spin");
-  if(manual) BUST++;                       // 强制刷新要换缓存键，否则可能又拿回同一份旧数据
+  const resume = (performance.getEntriesByType("navigation")[0]||{}).type === "back_forward";
+  const force = !!(manual || resume);
+  if(force){ btn.classList.add("spin"); BUST++; LAST_RESCUE=Date.now(); }
   const ctl=new AbortController();
   const kill=setTimeout(()=>ctl.abort(),12000);
   try{
-    // 全部线路并发，谁先给出完整 JSON 就用谁；若先到的是过期缓存（>90s），
-    // 再等最多 4 秒从其它线路里挑 generated 最新的一份。
-    // 单线路 12 秒超时：国内镜像正常 2~4 秒，慢线路自动放弃，不拖死整页。
-    const tag = u => grab(bust(u), ctl.signal)
+    const tag = u => grab(bust(u, force), ctl.signal)
       .then(j => ({j, g: Date.parse((j && j.generated) || "") || 0}));
     const reqs = CHANNELS.map(tag);
-    let win = await Promise.any(reqs);
-    // 若先到的是过期缓存（>90s），或跟上次看到的一样旧（镜像缓存未刷新），
-    // 再等最多 3 秒从其它线路里挑 generated 最新的一份，避免一直吃旧副本。
-    const prev = Date.parse(GEN || "") || 0;
-    if(Date.now() - win.g > 90*1000 || (prev && win.g <= prev)){
-      const settled = await Promise.race([
-        Promise.allSettled(reqs),
-        new Promise(r=>setTimeout(()=>r(null),3000))
-      ]);
-      const all = (settled||[]).filter(r => r.status === "fulfilled").map(r => r.value);
-      if(all.length) win = all.reduce((a,b) => (b.g > a.g ? b : a), win);
+    const freshEnough = v => Date.now() - v.g <= 120*1000;
+    let best = null;
+    // 短窗口择优：拿到 2 分钟内的数据即可早停，否则最多再等 2.5 秒比新鲜度。
+    // 绝不再用 Promise.any"先到先用"—— fastest cache 通常也是最旧的 cache。
+    await new Promise(resolve => {
+      let done = false;
+      const finish = () => { if(!done){ done=true; resolve(); } };
+      reqs.forEach(p => p.then(v => {
+        if(!best || v.g > best.g) best = v;
+        if(freshEnough(best)) finish();
+      }).catch(()=>{}));
+      Promise.allSettled(reqs).then(finish);
+      setTimeout(finish, 2500);
+    });
+    // 窗口内只有旧缓存 → 继续等慢线路（手机上 gh-proxy / Pages 可能要 5~10 秒），
+    // 直到 12 秒总超时，再在所有已返回里挑 generated 最新的一份。
+    if(!best || !freshEnough(best)){
+      const all = await Promise.allSettled(reqs);
+      for(const r of all){
+        if(r.status==="fulfilled" && (!best || r.value.g > best.g)) best = r.value;
+      }
     }
-    const j = win.j;
+    if(!best) throw new Error("所有线路都没有返回完整数据");
+
+    const prev = Date.parse(GEN || "") || 0;
+    // 单调新鲜度保护：绝不让旧缓存把页面时间倒退回去。
+    // 若这次是带唯一键的强制回源，且远端确实仍是旧时刻，记下它，避免反复急救。
+    if(prev && best.g <= prev && ALL.length){
+      if(force) RESCUE_GEN = GEN;
+      paintMeta();
+      return;
+    }
+    RESCUE_GEN = "";
+    const j = best.j;
     ALL = Array.isArray(j) ? j : (j.events||[]);
     if(!Array.isArray(j) && j.total) TOTAL=j.total;
     if(!Array.isArray(j) && j.generated) GEN=j.generated;
     ALL.sort((a,b)=>tsNum(b)-tsNum(a));
     paintMeta(); render();
   }catch(err){
+    paintMeta();
     if(!ALL.length){
       const why = err && err.name==="AbortError"
         ? "多条线路暂时都没响应"
@@ -396,7 +432,7 @@ async function load(manual){
     }
   }finally{
     clearTimeout(kill);
-    if(manual) setTimeout(()=>btn.classList.remove("spin"),400);
+    if(force) setTimeout(()=>btn.classList.remove("spin"),400);
   }
 }
 
@@ -415,11 +451,11 @@ $("list").addEventListener("click",e=>{
 
 $("refresh").addEventListener("click",()=>load(true));
 
-// 切到后台就停轮询，省电；回来立刻刷新
+// 切到后台就停轮询，省电；回到前台/点桌面图标进来立刻强制换缓存键回源
 let timer=setInterval(()=>{if(!document.hidden)load();},POLL);
 document.addEventListener("visibilitychange",()=>{
   if(document.hidden){clearInterval(timer);}
-  else{timer=setInterval(()=>{if(!document.hidden)load();},POLL);load();}
+  else{timer=setInterval(()=>{if(!document.hidden)load();},POLL);load(true);}
 });
 
 window.addEventListener("beforeunload",()=>{

@@ -3,7 +3,10 @@
    GitHub Pages 的 /<仓库名>/ 子路径下都能用。
    注意：局域网 http://192.168.x.x 属于非安全上下文，浏览器不会注册 SW；
    此时页面照常工作，只是没有离线能力。部署到 https 后自动生效。 */
-const SHELL = "radar-shell-v20";
+/* v21：页面导航改为网络优先（3s 超时回落缓存）。
+   v20 及以前对 "./" 用缓存优先，手机主屏图标打开时可能长期跑旧版 index.html，
+   于是前端的数据线路/缓存绕行修复在手机上根本不生效。 */
+const SHELL = "radar-shell-v21";
 const ASSETS = ["./", "./setup.html", "./manifest.webmanifest",
                 "./assets/icon-144.png", "./assets/icon-192.png",
                 "./assets/icon-512.png", "./assets/icon-maskable-512.png",
@@ -36,6 +39,24 @@ self.addEventListener("fetch", (e) => {
           return res;
         })
         .catch(() => caches.open(SHELL).then((c) => c.match("./data/_last")))
+    );
+    return;
+  }
+
+  // 页面导航：网络优先，3 秒拿不到才回落缓存。
+  // 保证从桌面图标点开时拿到最新的看板代码，不再被旧 HTML 锁住。
+  if (e.request.mode === "navigate") {
+    e.respondWith(
+      Promise.race([
+        fetch(e.request).then((res) => {
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(SHELL).then((c) => c.put("./", copy));
+          }
+          return res;
+        }).catch(() => caches.match("./")),
+        new Promise((_, rej) => setTimeout(() => rej(new Error("nav timeout")), 3000))
+      ]).catch(() => caches.match("./"))
     );
     return;
   }

@@ -27,7 +27,7 @@ on:
       minutes:
         description: "本次采集时长（分钟）"
         required: false
-        default: "20"
+        default: "12"
   # 代码类改动推送后自动重启，不必再去 Actions 页点按钮。
   # 这里只列代码文件，data/ 的定时提交不会命中，避免自我循环触发。
   push:
@@ -59,7 +59,10 @@ permissions:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # 2026-12-29 实测：--minutes 20 曾出现单次 run 跑满 40 分钟 + 1 个 pending，
+    # 长 run 与排队叠加会让续链空档拉长。缩到 12 分钟采集 / 18 分钟硬超时，
+    # 让接班人更快拿到 runner，数据空档更短。
+    timeout-minutes: 18
     steps:
       # ── 续链：开局就把下一次叫进队列 ──────────────────────────────
       # 官方文档写「用 GITHUB_TOKEN 创建的事件不会触发新工作流（防递归）」，
@@ -86,7 +89,7 @@ jobs:
               -H "X-GitHub-Api-Version: 2022-11-28" \
               -H "Content-Type: application/json" \
               "https://api.github.com/repos/${{ github.repository }}/actions/workflows/radar.yml/dispatches" \
-              -d '{"ref":"main","inputs":{"minutes":"20"}}')
+              -d '{"ref":"main","inputs":{"minutes":"12"}}')
             echo "第 $i 次派发 → HTTP $code"
             if [ "$code" = "204" ]; then break; fi
             sleep 3
@@ -162,7 +165,7 @@ jobs:
               fi
             done
           ) &
-          python main.py --minutes ${{ inputs.minutes || '20' }}
+          python main.py --minutes ${{ inputs.minutes || '12' }}
 
       - name: 推送失败则提醒手机并让本 run 变红
         # 必须 always()：主循环被 timeout 杀掉时这一步也要跑。
