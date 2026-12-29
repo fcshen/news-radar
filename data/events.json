@@ -1,5 +1,32 @@
 [
  {
+  "id": "22965dc38ab688e0",
+  "ts": "2026-12-29T13:08:10+08:00",
+  "title": "沙特王国控股减持花旗、Meta、优步和京东股份 国际投资套现 20 亿美元",
+  "title_zh": "沙特王国控股减持花旗、Meta、优步和京东股份 国际投资套现 20 亿美元",
+  "body": "沙特阿拉伯王国控股公司（Kingdom Holding Co.）已出售部分国际投资，套现规模达 20 亿美元。此次减持的海外资产标的包括花旗集团（Citigroup）、Meta、优步（Uber）以及京东（JD.com）的部分股份。",
+  "summary": "沙特王国控股减持花旗、Meta、优步和京东股份，套现20亿美元。",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfurpn1240510.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 76.2,
+  "level": "L2",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "412058ca31a9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 6807679298422733762,
+  "reason": "tier=55 ent=2['京东', '沙特'] pred=1 conv=0 combo=32 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "国际投资变动可能影响相关公司股价。"
+ },
+ {
   "id": "20d6d4c5e4990d28",
   "ts": "2026-12-29T13:06:28+08:00",
   "title": "Berkshire-backed Mitsui bets on Asia healthcare and nutrition needs",
@@ -24,6 +51,30 @@
   "reason": "tier=80 ent=1['berkshire'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "亚洲医疗和营养行业可能受益，相关A股和ETF可能受关注。"
+ },
+ {
+  "id": "770bcf118291e128",
+  "ts": "2026-12-29T13:06:19+08:00",
+  "title": "特朗普对古巴发动军事打击并非临时起意，而是持续12个月施压行动的最终升级，白宫内部经历多轮博弈",
+  "title_zh": "",
+  "body": "军事打击已经发生，美国却尚未明确提出后续要求。点击查看...",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238729",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "515682cc9c28",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 11172678669403399183,
+  "reason": "tier=55 ent=2['白宫', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "d4816c7f7ea2055c",
@@ -162,16 +213,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "49c0b954e045",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3894557741048026657,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -506737,56 +506789,6 @@
   "pushed": false,
   "sh": 4451756726172261291,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "4eab4e73c3de773e",
-  "ts": "2026-12-21T16:14:41+08:00",
-  "title": "肯尼亚航空业员工将原定罢工推迟至1月8日",
-  "title_zh": "肯尼亚航空业员工将原定罢工推迟至1月8日",
-  "body": "肯尼亚航空工人工会表示，已将原定的罢工推迟至1月8日，使圣诞和新年出行的旅客免受重大航班中断影响。该工会此前发出的七天罢工通知于12月23日到期。此次暂停罢工，使当局有时间审议三份逾期未落实的集体谈判协议，这些协议涵盖2015年7月至2027年6月，此前工人已有十多年未进行过薪资和津贴审议。",
-  "summary": "肯尼亚航空工会推迟罢工至1月8日，以避免圣诞和新年期间航班中断。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewqsu8679449.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "0c57d7e100b7",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12160205698616632275,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "dea7659af53f7fb4",
-  "ts": "2026-12-21T16:14:00+08:00",
-  "title": "Hong Kong banking regulator forms group to tackle quantum computing risks",
-  "title_zh": "香港金管局成立小组应对量子计算风险",
-  "body": "Hong Kong is preparing its banks for a future in which quantum computers could crack the security systems protecting customers' money and personal data.",
-  "summary": "香港金管局成立小组，防范量子计算机破解银行安全系统。",
-  "url": "https://www.channelnewsasia.com/business/hong-kong-banking-regulator-forms-group-tackle-quantum-computing-risks-6729281",
-  "source": "CNA Business",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 53.2,
-  "level": "L1",
-  "impact": "金融机构加强安全投入，或影响相关IT股表现。",
-  "cluster_id": "a109e6484e5e",
-  "sources": [
-   "CNA Business"
-  ],
-  "pushed": false,
-  "sh": 1659002740953836093,
-  "reason": "tier=55 ent=1['putin'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  }
 ]
