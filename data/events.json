@@ -1,5 +1,29 @@
 [
  {
+  "id": "d6c2c662524b2e67",
+  "ts": "2026-12-29T09:19:19+08:00",
+  "title": "菲律宾比索兑美元汇率跌至历史新低",
+  "title_zh": "",
+  "body": "菲律宾比索兑美元汇率跌至历史新低。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "ebf9333dfb76",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15639970062111985957,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "7ec62149ce888d28",
   "ts": "2026-12-29T09:18:11+08:00",
   "title": "Brent crude is up more than 1% on the day at $91.15/bbl.",
@@ -24,6 +48,30 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "能源类ETF或期货价格可能受影响"
+ },
+ {
+  "id": "d3748b1ff8d0c80c",
+  "ts": "2026-12-29T09:18:06+08:00",
+  "title": "布伦特原油日内涨超1.00%，现报91.15美元/桶",
+  "title_zh": "",
+  "body": "布伦特原油日内涨超1.00%，现报91.15美元/桶。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "afe966d5924d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14171216885261367931,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "27ffd8169540dea7",
@@ -217,7 +265,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.2,
+  "score": 31.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "2dcca7dff1c0",
@@ -225,11 +273,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 579206909312561099,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "化妆品行业相关公司可能受新规影响。"
  },
@@ -403,18 +452,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a2a15537acef",
   "sources": [
    "金十数据",
    "财联社电报",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1412038915126835730,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=6 burst=4",
   "engine": "primary",
   "impact_ai": "出口增长可能提振相关行业股价。"
  },
@@ -506352,54 +506402,6 @@
   ],
   "pushed": false,
   "sh": 10071179534779483870,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "cc99f51e0a72e5f2",
-  "ts": "2026-12-21T13:00:00+08:00",
-  "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
-  "title_zh": "",
-  "body": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-  "summary": "",
-  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "2249c53c8fc0",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 2931109097411584656,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "51dd39b42d0258c2",
-  "ts": "2026-12-21T13:00:00+08:00",
-  "title": "Calaveras County Water District; Notice of Intent To File License Application, Filing of Pre-Application Document, Approving Use of the Traditional Licensing Process",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25942/calaveras-county-water-district-notice-of-intent-to-file-license-application-filing-of",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "4e22921b3cdb",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 13542549804323768472,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
