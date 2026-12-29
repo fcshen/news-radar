@@ -1,5 +1,29 @@
 [
  {
+  "id": "040e85b5ea852529",
+  "ts": "2026-12-29T10:37:44+08:00",
+  "title": "市场消息：香港地铁公司寻求通过首次熊猫债发行募资约22亿美元",
+  "title_zh": "",
+  "body": "市场消息：香港地铁公司寻求通过首次熊猫债发行募资约22亿美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuexm4857325.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "7093f5593950",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14107502951398731568,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "25d092074b305375",
   "ts": "2026-12-29T10:34:10+08:00",
   "title": "中国电信集团云网运营部原副总经理许洪接受纪律审查和监察调查",
@@ -12,17 +36,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2575226",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15266932273252146324,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
  },
  {
@@ -166,16 +191,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "c1aa053d4dd4",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5305743162620254675,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "AI技术发展或影响相关企业竞争力。"
  },
@@ -418,18 +444,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "0f292fa33e56",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6415879953215792059,
-  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['委内瑞拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "南美航空股可能受影响"
  },
@@ -3191,7 +3218,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "2641f2d967e2",
@@ -3200,11 +3227,12 @@
    "金十数据",
    "同花顺7×24",
    "财联社电报",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 5798045981834828937,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响相关产品认证和供应链。"
  },
@@ -3842,16 +3870,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "4c0892a6a115",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 5639176612213307697,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响用户交易习惯和数据安全。"
  },
@@ -506567,31 +506596,6 @@
   "pushed": false,
   "sh": 8181884509161704797,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "4cde185bfd36dabd",
-  "ts": "2026-12-21T14:38:22+08:00",
-  "title": "国家能源局发布关于电力市场典型违规案件的通报",
-  "title_zh": "国家能源局发布关于电力市场典型违规案件的通报",
-  "body": "为贯彻落实党中央和国务院关于进一步深化电力体制改革、完善全国统一电力市场体系的决策部署，国家能源局及派出机构持续加大电力市场监管力度，在开展电力领域综合监管以及日常监管过程中依法查处了一批电力市场串通报价、集中报价等违法违规案件，有力维护了公平竞争的电力市场秩序。为充分发挥典型案件警示教育作用，现将6起典型违规案件通报如下。",
-  "summary": "国家能源局通报6起电力市场违规案件，涉及串通报价等行为。",
-  "url": "https://finance.sina.cn/7x24/2026-12-21/detail-inkewqsu8586722.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "电力市场秩序影响可能波及相关企业及行业。",
-  "cluster_id": "09f6de70c95e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 6297720104912841898,
-  "reason": "tier=55 ent=1['能源局'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
