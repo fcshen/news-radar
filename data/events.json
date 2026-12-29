@@ -1,5 +1,31 @@
 [
  {
+  "id": "f83218a21370593d",
+  "ts": "2026-12-29T09:22:07+08:00",
+  "title": "Hong Kong’s HSI opened up 0.75% at 22,552.16 on Dec. 29. The Hang Seng Tech Inde",
+  "title_zh": "香港恒生指数12月29日开盘上涨0.75%，报22,552.16点",
+  "body": "",
+  "summary": "香港恒生指数29日开盘上涨0.75%，报22,552.16点",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2bf63-f035-7dd3-b2b4-bbe0c83dd038",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 10344103211703247401,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "港股开盘上涨可能提振投资者信心"
+ },
+ {
   "id": "f1fb41d70643fc3b",
   "ts": "2026-12-29T09:22:04+08:00",
   "title": "央行公开市场今日净回笼3,530.0亿元人民币",
@@ -88,18 +114,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 99.2,
+  "score": 100.0,
   "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "685fb069a413",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报"
   ],
   "pushed": true,
   "sh": 10226531375766397478,
-  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['央行'] pred=2 conv=0 combo=31 rel=40 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "a9ec3a1b1ba7c0dd",
@@ -506387,30 +506414,6 @@
   ],
   "pushed": false,
   "sh": 10369587954713854168,
-  "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a4cb3bf9c1dae8ef",
-  "ts": "2026-12-21T13:00:00+08:00",
-  "title": "Foreign-Trade Zone (FTZ) 31, Notification of Proposed Production Activity; Traxys North America; (Ferromanganese Briquettes); Granite City, Illinois",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://www.federalregister.gov/documents/2026/12/21/2026-25956/foreign-trade-zone-ftz-31-notification-of-proposed-production-activity-traxys-north-america",
-  "source": "美国OFAC制裁",
-  "tier": "official",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 40.0,
-  "level": "L0",
-  "impact": "",
-  "cluster_id": "17828596a884",
-  "sources": [
-   "美国OFAC制裁"
-  ],
-  "pushed": false,
-  "sh": 9874230186809361432,
   "reason": "tier=100 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
