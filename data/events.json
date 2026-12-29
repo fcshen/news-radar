@@ -139,16 +139,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "07e987db3392",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6540154238032311626,
-  "reason": "tier=55 ent=3['苹果', '三星'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=3['苹果', '三星'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "三星显示股价可能受影响"
  },
