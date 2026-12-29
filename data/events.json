@@ -1,5 +1,82 @@
 [
  {
+  "id": "3311a04aa48ee48b",
+  "ts": "2026-12-30T02:32:20+08:00",
+  "title": "LME期铜跌1.02%，报11882美元/吨",
+  "title_zh": "LME期铜跌1.02%，报11882美元/吨",
+  "body": "LME期铝跌1.18%，报2552美元/吨。 LME期锌跌0.76%，报3633美元/吨。 LME期铅涨0.24%，报1890.50美元/吨。 LME期镍跌1.61%，报14640美元/吨。 LME期锡跌7.29%，报38886美元/吨。",
+  "summary": "LME期铜、铝、锌、镍、锡价格变动",
+  "url": "https://wallstreetcn.com/livenews/3222787",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 68.2,
+  "level": "L1",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "b7120c651d06",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13992194111244454306,
+  "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "基本金属价格波动或影响相关板块表现"
+ },
+ {
+  "id": "9a6be26cc24848d1",
+  "ts": "2026-12-30T02:31:53+08:00",
+  "title": "China's UN envoy rebuts US accusations over Cuba",
+  "title_zh": "中国常驻联合国代表反驳美国对古巴指控",
+  "body": "China's UN ambassador Fu Cong said fabricated claims and smears cannot justify US military action against Cuba, sanctions or an economic blockade, at a Dec. 29 emergency Security Council meeting on US strikes against the island.",
+  "summary": "中国常驻联合国代表在紧急安理会会议上反驳美国对古巴的指控。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c312-bbe0-7dd3-b2c5-035daac2dfd7",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3131649560733158676,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=35 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "5b5b95c4af23fe19",
+  "ts": "2026-12-30T02:31:13+08:00",
+  "title": "Night-session main contracts close lower",
+  "title_zh": "夜盘主力合约收盘价下跌",
+  "body": "As of the 2:30 a.m. close, the most-active Shanghai gold contract fell 1.24% to 766 yuan per gram, Shanghai silver fell 1.55% to 9,840 yuan per kg, and the most-active SC crude oil contract fell 1.24% to 567 yuan per barrel.",
+  "summary": "夜盘收盘，上海黄金、银、原油主力合约分别下跌1.24%、1.55%、1.24%",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c312-1ec3-7dd3-b2c4-f8d1669d20e7",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 45.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 11655387322861490178,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "贵金属和能源类ETF可能承压"
+ },
+ {
   "id": "221c14dd48a9c6f1",
   "ts": "2026-12-30T02:30:27+08:00",
   "title": "Shanghai Gold Exchange gold T+D fell 1.33% to 765.14 yuan/gram in Tuesday evenin",
@@ -151,16 +228,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "1085b55c4dd6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 8253101488983255597,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -154868,84 +154946,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "吉比特股价可能受研报评级影响，关注游戏行业动态。"
- },
- {
-  "id": "9696e61f78436faf",
-  "ts": "2026-12-28T14:13:55+08:00",
-  "title": "爱立信CEO呼吁行业整合应对马斯克星链威胁",
-  "title_zh": "爱立信CEO呼吁行业整合应对马斯克星链威胁",
-  "body": "【爱立信CEO呼吁行业整合应对马斯克星链威胁】12月28日英国《金融时报》报道，爱立信（ERIC.US）首席执行官敦促欧洲电信行业进行整合，以应对马斯克旗下星链等卫星互联网服务商带来的竞争压力。",
-  "summary": "爱立信CEO敦促欧洲电信行业整合，应对星链竞争。",
-  "url": "https://finance.eastmoney.com/a/202612283965543364.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "a1addd79a74a",
-  "sources": [
-   "东方财富7×24",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7698956506127542989,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "欧洲电信行业整合可能影响相关A股公司。"
- },
- {
-  "id": "9864ec627896d66e",
-  "ts": "2026-12-28T14:13:45+08:00",
-  "title": "万斯、贝森特密函邀请伊朗直接对话伊方置之不理",
-  "title_zh": "万斯、贝森特密函邀请伊朗直接对话伊方置之不理",
-  "body": "美国媒体27日爆料，美国副总统万斯和财政部长贝森特本月初曾通过中间方向伊朗传递一封秘密信函，提议“数日内”与伊朗启动直接对话，还留下WhatsApp（一个即时通信应用）号码以便联系，不过伊朗方面并未回应。阿克西奥斯新闻网站以这封信函的副本和知情人士的话为消息源报道，万斯和贝森特联名致信伊朗，声称获得总统特朗普的授权，代表“美国政府的统一立场”与伊朗交涉。两人在信中说，美方已草拟一份推进美伊关系的计划，准备绕过中间人与伊朗代表直接谈判。两人在信中明确表示，不会在谈判前放松对伊朗的经济制裁和海上封锁，但认为直接对话能让双方更好沟通各自立场和意图。美方特别要求伊方说明伊朗政府内哪些官员能代表伊方统一立场。(新华社)",
-  "summary": "美国副总统万斯和财政部长贝森特向伊朗发送密函，提议直接对话，但伊朗未回应。",
-  "url": "https://news.10jqka.com.cn/20261228/c683327846.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "b562207a10f8",
-  "sources": [
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16275519922106630498,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "中东地缘政治紧张，可能影响能源市场。"
- },
- {
-  "id": "0b31c07098517d89",
-  "ts": "2026-12-28T14:11:52+08:00",
-  "title": "美国媒体27日爆料，美国副总统万斯和财政部长贝森特本月初曾通过中间方向伊朗传递一封秘密信函，提议“数日内”与伊朗启动直接",
-  "title_zh": "美国媒体27日爆料，美国副总统万斯和财政部长贝森特本月初曾通过中间方向伊朗传递一封秘密信函，提议“数日内”与伊朗启动直接",
-  "body": "对话，还留下WhatsApp（一个即时通信应用）号码以便联系，不过伊朗方面并未回应。",
-  "summary": "美国副总统和财长向伊朗传递秘密信函，提议对话。",
-  "url": "https://wallstreetcn.com/livenews/3221527",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "88dbaa0062eb",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2801479705584447233,
-  "reason": "tier=55 ent=2['财政部', '伊朗'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
