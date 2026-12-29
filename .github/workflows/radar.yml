@@ -165,7 +165,15 @@ jobs:
               fi
             done
           ) &
+          PUSHER_PID=$!
+          # 主采集结束后必须显式停掉后台提交循环：否则它持有 stdout 管道，
+          # Actions 步骤会一直等到 timeout-minutes: 18 才被强杀，白白占住
+          # concurrency 队列，让续链接班人排队、拉长数据空档。
           python main.py --minutes ${{ inputs.minutes || '12' }}
+          RC=$?
+          kill "$PUSHER_PID" 2>/dev/null || true
+          wait "$PUSHER_PID" 2>/dev/null || true
+          exit "$RC"
 
       - name: 推送失败则提醒手机并让本 run 变红
         # 必须 always()：主循环被 timeout 杀掉时这一步也要跑。
