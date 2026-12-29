@@ -18,7 +18,7 @@ on:
   workflow_dispatch:
     inputs:
       stale_min:
-        description: "临时阈值（分钟），留空用默认 35。设 0 可验证整条链路"
+        description: "临时阈值（分钟），留空用默认 25。设 0 可验证整条链路"
         required: false
         default: ""
   # 改了守护逻辑本身时立刻跑一次，不用等下一个 20 分钟
@@ -26,6 +26,7 @@ on:
     paths:
       - ".github/workflows/watchdog.yml"
       - "tools/healthcheck.py"
+      - "tools/quality_audit.py"
       - "tools/alert.py"
 
 permissions:
@@ -64,6 +65,14 @@ jobs:
       - name: 体检各来源产出
         continue-on-error: true
         run: python tools/source_health.py --days 2
+
+      # 主动找错：不只是"源活不活"，还查 impact 覆盖、重复标题、未来时间戳、
+      # 高分漏推积压、活跃源断流。2026-12-29 就是靠人工做这套检查才抓出
+      # 夜间 11 条 L2 因 90 分钟补推窗口短于 7.5 小时静默而永久漏推；
+      # 现在把这套体检固化为每 20 分钟自动跑，不必等用户来报。
+      - name: 全链路质量巡检
+        continue-on-error: true
+        run: python tools/quality_audit.py
 
       - name: 停摆则自己接管采集
         if: steps.chk.outputs.stale == '1'

@@ -332,16 +332,25 @@ def run_round(cfg, store, dry_run=False, verbose=True, ledger=None):
     return added, pushed, results, skipped_old
 
 
-def sweep_unpushed(cfg, store, dry_run=False, limit=6, ledger=None):
+def sweep_unpushed(cfg, store, dry_run=False, limit=12, ledger=None):
     """补推兜底：把「推送失败」和「静默时段压住」的 L2/L3 再送一次。
 
     没有这一步，一次网络抖动就会让一条重大事件永久静默——这是「不漏」的洞。
+
+    2026-12-29 实测发现的洞：静默时段 23:30–07:00 长 7.5 小时，而补推窗口只有
+    90 分钟。07:00 静默结束后回扫 90 分钟，23:30–05:30 被压住的 11 条 L2
+    （含 100 分的「特朗普称美联储为美国最大敌人」）超出窗口，永久漏推且账本无记录。
+    现在把窗口至少放宽到覆盖整段静默 + 30 分钟缓冲，并把单轮上限提到 12 条。
     """
     if in_quiet_hours(cfg):
         return 0
     ledger = ledger or PushedLedger(store.dir)
     rt = cfg.get("runtime") or {}
     win = int(rt.get("retry_minutes", 90))
+    qh = (cfg.get("notify") or {}).get("quiet_hours") or {}
+    if qh.get("enabled"):
+        span = (_hhmm(qh.get("end", "07:00")) - _hhmm(qh.get("start", "23:30"))) % 1440
+        win = max(win, span + 30)
     max_tries = int(rt.get("retry_max", 3))
     cutoff = iso(now() - timedelta(minutes=win))
 

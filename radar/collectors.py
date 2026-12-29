@@ -6,6 +6,7 @@ import gzip
 import io
 import json
 import re
+import threading
 import time
 from datetime import datetime, timedelta, timezone
 
@@ -419,12 +420,27 @@ def fetch_wscn(src, limit=30):
 # r.jina.ai：免密钥、无需注册的公开网页读取代理，把任意网页转成 Markdown。
 # 只在官网直连失败时才用它，避免第三方服务成为单点。
 _JINA = "https://r.jina.ai/"
+_JINA_LOCK = threading.Lock()
+_JINA_LAST = 0.0
 
 
-def _jina_get(url, timeout=25):
-    """经 jina 代理取网页文本（Markdown）。带重试，抗限流与链路抖动。"""
+def _jina_get(url, timeout=20):
+    """经 jina 代理取网页文本（Markdown）。全局串行节流，抗公共实例 403 限流。
+
+    2026-12-29 实测：中金所/郑商所/大商所三家同时进 8 线程池打 jina 公共实例，
+    全部 0 条（9.2s / 9.1s / 19.8s，4 次重试全被限流）。现在：
+    ① 全局锁保证任意两次 jina 请求间隔 ≥3 秒，避免并发触发 403；
+    ② 失败后把目标 http:// 换成 https:// 再试（部分站点 http 被 WAF 拦）；
+    ③ 重试 4→2 次，避免单源吃光 45 秒总超时、拖慢其它快源。
+    """
+    global _JINA_LAST
     txt = ""
-    for attempt in range(4):
+    for attempt in range(2):
+        with _JINA_LOCK:
+            gap = time.time() - _JINA_LAST
+            if gap < 3.0:
+                time.sleep(3.0 - gap)
+            _JINA_LAST = time.time()
         try:
             # jina 对完整 Chrome UA 会 403，简短 UA 反而稳定通过
             r = requests.get(_JINA + url, timeout=timeout,
@@ -436,25 +452,37 @@ def _jina_get(url, timeout=25):
                 raise ValueError("jina 代理取回错误页")
             return txt
         except Exception:
-            if attempt == 3:
+            if attempt == 1:
                 raise
-            time.sleep(1.5 * (attempt + 1))  # 403 多为限流，退避后重试
+            if url.startswith("http://"):
+                url = "https://" + url[len("http://"):]
+            time.sleep(2.0)
     return txt
 
 
 def _ann_items(pairs, base, limit, prefix=""):
     """把 (标题, 日期字符串, 相对/绝对链接) 列表转成统一条目。"""
     items = []
+    today = datetime.now(TZ).strftime("%Y-%m-%d")
     for title, date_s, link in pairs[:limit]:
         title = clean_text(title)
         if not title:
             continue
         url = link if link.startswith("http") else base.rstrip("/") + "/" + link.lstrip("./")
+        date_s = (date_s or "").strip()
+        ts = _parse_dt(date_s)
+        # 交易所/央行公告页常只给「2026-12-29」不带时刻，_parse_dt 落成当天 00:00；
+        # 傍晚跑时距今已 18 小时，会被 60 分钟回溯窗口全丢——表面「抓到 12 条却零入库」
+        # （2026-12-29 实测上期所就是如此）。当天纯日期条目改用采集时刻当 ts，
+        # 真实日期写进标题，dedupe 按标题/URL 去重，不会重复推送。
+        if re.fullmatch(r"20\d{2}-\d{2}-\d{2}", date_s) and date_s == today:
+            ts = datetime.now(TZ)
+            title = f"{date_s[5:]} {title}"
         items.append({
             "title": (prefix + title)[:200],
             "body": title,
             "url": url,
-            "ts": _parse_dt(date_s),
+            "ts": ts,
             "lang": "zh",
         })
     return items
