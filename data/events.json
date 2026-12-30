@@ -1,5 +1,63 @@
 [
  {
+  "id": "a173fe91a6fe7ac4",
+  "ts": "2026-12-31T03:01:39+08:00",
+  "title": "美联储会议纪要：少数与会者指出，政策立场已足够具有限制性，可实现2%的通胀目标，但这可能与劳动力市场状况走软相关",
+  "title_zh": "美联储会议纪要：少数与会者指出，政策立场已足够具有限制性，可实现2%的通胀目标，但这可能与劳动力市场状况走软相关",
+  "body": "美联储会议纪要：少数与会者指出，政策立场已足够具有限制性，可实现2%的通胀目标，但这可能与劳动力市场状况走软相关。",
+  "summary": "美联储部分与会者认为政策已足够限制性，可实现2%通胀目标，但或与劳动力市场走软有关。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "4aa3f92b5413",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18377600230922792890,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1",
+  "watch_hits": [
+   "美联储"
+  ],
+  "engine": "primary",
+  "impact_ai": "可能影响美联储政策预期，进而影响美元及全球金融市场。"
+ },
+ {
+  "id": "b3c899394c832c01",
+  "ts": "2026-12-31T03:01:10+08:00",
+  "title": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”",
+  "title_zh": "美联储会议纪要：与会者指出，能源价格下跌及人工智能投资放缓对通胀影响存在不确定性",
+  "body": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”。",
+  "summary": "美联储会议纪要显示，能源价格下跌及人工智能投资放缓对通胀影响存在较大不确定性。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "dc7c96190c0d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 6246422860706240107,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1",
+  "watch_hits": [
+   "美联储"
+  ],
+  "engine": "primary",
+  "impact_ai": "可能影响市场对通胀预期及美联储政策走向的判断。"
+ },
+ {
   "id": "0d47a980760af6e6",
   "ts": "2026-12-31T03:01:06+08:00",
   "title": "Fed minutes: A few participants said rate hikes larger than 25 bps could become",
@@ -33,9 +91,9 @@
   "id": "1c26c6d7a32046b7",
   "ts": "2026-12-31T03:00:53+08:00",
   "title": "美联储会议纪要：几位与会者认为，如果通胀未能显示出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适",
-  "title_zh": "",
+  "title_zh": "美联储会议纪要：几位与会者认为，如果通胀未能显示出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适",
   "body": "美联储会议纪要：几位与会者认为，如果通胀未能显示出向2%目标迈进的令人信服的进展，加息幅度超过25个基点可能会变得合适。",
-  "summary": "",
+  "summary": "美联储会议纪要显示，部分与会者认为通胀若未达目标，加息可能超过25个基点。",
   "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1177588.d.html",
   "source": "新浪财经7×24",
   "tier": "media",
@@ -50,13 +108,16 @@
    "新浪财经7×24",
    "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14103963468173524720,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=2 burst=1",
   "watch_hits": [
    "美联储"
   ],
-  "quiet_pending": true
+  "quiet_pending": true,
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "通胀预期影响市场利率预期，可能影响A股、ETF及期货市场。"
  },
  {
   "id": "d3b8c6065e9881e7",
@@ -86,6 +147,62 @@
   ],
   "engine": "primary",
   "impact_ai": "可能影响市场对美联储政策预期，需关注利率变动对金融市场的影响。"
+ },
+ {
+  "id": "95d529f4e10df19e",
+  "ts": "2026-12-31T03:00:46+08:00",
+  "title": "美联储会议纪要：所有与会者均支持在12月会议上提高利率",
+  "title_zh": "",
+  "body": "美联储会议纪要显示，所有与会者均支持在 12 月会议上提高利率。",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2577805?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "cls:2577805",
+  "sources": [
+   "财联社电报",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 750768312244085594,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
+  "watch_hits": [
+   "美联储"
+  ]
+ },
+ {
+  "id": "7352929982f5a057",
+  "ts": "2026-12-31T03:00:43+08:00",
+  "title": "美联储会议纪要：部分与会者上调利率路径预期，较9月预测更为鹰派，理由是经济活动走强、通胀范围更广且更具持续性，以及通胀面",
+  "title_zh": "",
+  "body": "临上行风险。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "ed62e302b3e5",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2287446284063553419,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=2 burst=1",
+  "watch_hits": [
+   "美联储"
+  ]
  },
  {
   "id": "71e59b85c0bf8e96",
@@ -188,7 +305,7 @@
   "sources": [
    "金十数据"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 15227752282103079515,
   "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=Y spread=0 burst=1",
   "watch_hits": [
@@ -196,7 +313,8 @@
   ],
   "quiet_pending": true,
   "engine": "primary",
-  "impact_ai": "可能影响美联储加息预期，进而影响全球金融市场。"
+  "impact_ai": "可能影响美联储加息预期，进而影响全球金融市场。",
+  "tries": 1
  },
  {
   "id": "d53dc1a9f4ba450f",
@@ -156152,105 +156270,5 @@
   "pushed": false,
   "sh": 16006505590833674840,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "bf883b6f640100e8",
-  "ts": "2026-12-29T15:31:12+08:00",
-  "title": "全球瞭望｜俄媒：中国创新发展经验值得借鉴",
-  "title_zh": "全球瞭望｜俄媒：中国创新发展经验值得借鉴",
-  "body": "新华社莫斯科12月29日电 俄罗斯《独立报》日前刊发题为《俄罗斯应借鉴中国的发展思维》的文章认为，中国在科研投入、技术创新和融入国际产业链等方面的经验值得俄罗斯借鉴，俄方应结合自身实际推动产业转型升级。文章摘要如下：",
-  "summary": "俄媒称中国创新发展经验值得借鉴，俄应推动产业转型升级。",
-  "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756565.shtml",
-  "source": "中新网国际",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "332e017bdcd5",
-  "sources": [
-   "中新网国际"
-  ],
-  "pushed": false,
-  "sh": 191804072397531076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "俄借鉴中国创新经验可能影响中企在俄业务。"
- },
- {
-  "id": "80b6bf8871b1b117",
-  "ts": "2026-12-29T15:31:09+08:00",
-  "title": "Shanghai Gold Exchange gold T+D rose 0.19% to 779 yuan/gram at Tuesday's close o",
-  "title_zh": "上海黄金交易所黄金T+D周二收盘价上涨0.19%至779元/克",
-  "body": "",
-  "summary": "上海黄金交易所黄金T+D价格周二收盘上涨0.19%至779元/克。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c0b5-ce1a-7dd3-b2ba-991e37ead6f8",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 4710239111195493147,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "黄金价格上涨可能提振相关黄金ETF和期货价格。"
- },
- {
-  "id": "e6ecd71e5cd14fe7",
-  "ts": "2026-12-29T15:31:06+08:00",
-  "title": "上海黄金交易所黄金T+D 12月29日（周二）收盘上涨0.19%报779.0元/克",
-  "title_zh": "",
-  "body": "上海黄金交易所白银T+D 12月29日（周二）收盘上涨0.79%报10098.0元/千克。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "9d9e7a393e00",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 507969480314111303,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "a01fa6ed617d76c2",
-  "ts": "2026-12-29T15:30:24+08:00",
-  "title": "外交部发言人毛宁主持例行记者会，据报道昨天李强总理出席澜沧江—湄公河合作第五次领导人会议",
-  "title_zh": "",
-  "body": "发言人能否进一步介绍会议情况和取得的成果？",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3222316",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "70c1c688c511",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 11748917844345652989,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
