@@ -329,7 +329,8 @@
   "sources": [
    "财联社电报",
    "同花顺7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13053643141455334248,
@@ -407,22 +408,24 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 58.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "62cbe1c607c0",
   "sources": [
    "新浪财经7×24",
    "金十数据",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 17162839000963871859,
-  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=2['OpenAI', 'openai'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=8 burst=5",
   "watch_hits": [
    "芯片"
-  ]
+  ],
+  "tries": 1
  },
  {
   "id": "022b5aeeea17bc61",
