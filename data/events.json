@@ -1,5 +1,55 @@
 [
  {
+  "id": "183c0ce8f2547e19",
+  "ts": "2026-12-30T13:42:30+08:00",
+  "title": "港股大模型股大幅下挫，MINIMAX-W跌近17%",
+  "title_zh": "",
+  "body": "港股大模型股大幅下挫，MINIMAX-W跌近17%，智谱跌超10%。",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20261230/c683421190.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "f7d5240ca12e",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 8081926306466411594,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5"
+ },
+ {
+  "id": "fda6bb2fd400669d",
+  "ts": "2026-12-30T13:42:14+08:00",
+  "title": "China A-share film and cinema stocks rise, led by Hengdian Entertainment, which",
+  "title_zh": "恒田娱乐领涨中国A股影视股",
+  "body": "",
+  "summary": "恒田娱乐领涨，A股影视股普遍上涨。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c578-701a-7dd3-b2cd-5f45e353c91a",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 10120010239400877360,
+  "reason": "与市场无关",
+  "engine": "primary",
+  "impact_ai": "影视板块可能吸引资金流入。"
+ },
+ {
   "id": "aac178aa6d8d126c",
   "ts": "2026-12-30T13:40:47+08:00",
   "title": "智谱(02513.HK)午后跌幅扩大至10%，MINIMAX-W(00100.HK)现跌17.28%",
@@ -12,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f7ef31a7531b",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 17816765393104315327,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "相关股票波动可能加剧"
  },
@@ -221,17 +272,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "ddadbdbe8763",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 13564826950360454680,
-  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=1['宁德时代'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=4 op=N spread=4 burst=5"
  },
  {
   "id": "e82a456019a702aa",
@@ -155287,57 +155339,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "公司管理层变动或影响公司战略决策。"
- },
- {
-  "id": "746d96dbb7fa7733",
-  "ts": "2026-12-28T19:50:22+08:00",
-  "title": "Zelenskiy said Putin’s large-scale attacks before and after each ceasefire openl",
-  "title_zh": "泽连斯基称普京在每次停火前后的大规模攻击",
-  "body": "",
-  "summary": "乌克兰总统泽连斯基指出普京在每次停火前后的大规模攻击行为。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2bc7c-c402-7dd3-b2a7-dee978f89ba4",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 80.2,
-  "level": "L2",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": true,
-  "sh": 12663234186599846289,
-  "reason": "tier=55 ent=1['putin'] pred=3 conv=0 combo=36 rel=22 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "43609b60d9c7ac0a",
-  "ts": "2026-12-28T19:50:18+08:00",
-  "title": "乌克兰总统泽连斯基：普京在各阶段停火前后发动大规模袭击，是对外交努力以及世界上一切理性力量结束这场战争的愿望的公然嘲弄",
-  "title_zh": "乌克兰总统泽连斯基：普京在各阶段停火前后发动袭击，是对外交努力的嘲弄",
-  "body": "现在需要的是对俄罗斯施加切实且更大的压力，并向乌克兰提供实质性援助，以最终实现局势降级，让我们所有人为和平的到来做好准备，而不是为俄罗斯下一轮袭击和卑劣行径做准备。感谢所有支持乌克兰的人！",
-  "summary": "泽连斯基指责普京在各阶段停火前后发动袭击，称其为对和平愿望的嘲弄。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 85.2,
-  "level": "L2",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3c9f728933f5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 10885255775848992011,
-  "reason": "tier=55 ent=3['乌克兰', '普京'] pred=0 conv=0 combo=8 rel=40 sev=15 pct=0 op=N spread=0 burst=3",
-  "tries": 1,
-  "engine": "primary",
-  "impact_ai": "地缘政治紧张可能影响全球金融市场。"
  }
 ]
