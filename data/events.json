@@ -1,5 +1,33 @@
 [
  {
+  "id": "cae5ee2f089b0812",
+  "ts": "2026-12-30T20:18:33+08:00",
+  "title": "市场押注明年1月加息的概率已达85%",
+  "title_zh": "",
+  "body": "随着AI投资推高短期需求、生产率改善抬升长期增长预期，美联储对美国经济能够承受多高利率的判断也在发生变化。点击查看…",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238910",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 82.2,
+  "level": "L3",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "526a7c96729f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 10354061491127398576,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=12 op=N spread=0 burst=1",
+  "watch_hits": [
+   "美联储"
+  ],
+  "tries": 1
+ },
+ {
   "id": "a177192dab1b67b0",
   "ts": "2026-12-30T20:16:33+08:00",
   "title": "化工ETF南方：12月31日起在深交所上市交易",
@@ -90,16 +118,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "cls:2577560",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14922847954225556986,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响公司股权结构，需关注后续股权变动。"
  },
@@ -193,16 +222,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "70e398141bf3",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9596260686815313552,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "公募基金规模变动或影响市场资金流向。"
  },
@@ -269,16 +299,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "07c7a2b98fca",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4427052199247399766,
-  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "05e44f630c3ff4c7",
@@ -1123,16 +1155,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "cd92410cdd8b",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9298851852086538466,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "8d7c6782f4f947ac",
@@ -11921,16 +11955,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8a4d167a9d47",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6184622392830038641,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "afd08345ab7216b9",
@@ -16618,16 +16653,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 58.0,
+  "score": 60.0,
   "level": "L1",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "5951fdcf5426",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 12348909761690613776,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -156243,31 +156279,5 @@
   "pushed": false,
   "sh": 13572177015979453295,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=4"
- },
- {
-  "id": "95f1f0c2e1791020",
-  "ts": "2026-12-29T09:00:19+08:00",
-  "title": "立讯精密子公司获摩托车生产资质 拟为品牌客户代工电动摩托车",
-  "title_zh": "立讯精密子公司获摩托车生产资质 拟为品牌客户代工电动摩托车",
-  "body": "【立讯精密子公司获摩托车生产资质 拟为品牌客户代工电动摩托车】12月28日晚，立讯精密披露，公司全资子公司湖州立讯精密工业有限公司（简称“湖州立讯”）已取得摩托车生产企业准入资质。公司拟为品牌客户提供电动摩托车研发配套、零部件供应、模组集成及整车制造服务。",
-  "summary": "立讯精密子公司湖州立讯取得摩托车生产企业准入资质，计划为品牌客户代工电动摩托车。",
-  "url": "https://finance.eastmoney.com/a/202612293966407624.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "dc0174ff891d",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 17974265130303363395,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "立讯精密业务拓展，关注相关产业链投资机会。"
  }
 ]
