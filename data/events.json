@@ -1,5 +1,36 @@
 [
  {
+  "id": "91fc9f1b51cf1c6f",
+  "ts": "2026-12-30T17:57:04+08:00",
+  "title": "1. 1月20日，特朗普就关税威胁震动华尔街",
+  "title_zh": "1. 1月20日，特朗普关税威胁震动华尔街",
+  "body": "特朗普威胁称，将对反对其收购格陵兰岛的八个欧洲国家加征关税。受此影响，美国股市创三个月来最大单日跌幅，道指跌870.74点，跌幅1.8%；标普500指数和纳指分别下跌2.1%和2.4%。2. 3月2日，伊朗战争引发油价飙升。2月28日美国和以色列对伊朗发动袭击，伊朗随后展开报复行动。冲突爆发后的首个完整交易日，布油盘中一度飙升13%，WTI原油上涨6.28%，欧股全线下挫，德国DAX指数和法国CAC 40指数跌超2%。3. 3月3日至4日，韩股遭遇史上最严重崩盘。随着市场对中东能源供应长期中断的担忧不断加剧，3月4日，韩国基准股指KOSPI暴跌12.06%，创下历史最大单日跌幅，此前一个交易日已下跌7.24%，KOSPI指数两个交易日累跌超过18%。4. 4月8日，伊朗停火协议引发全球市场反弹。美国和伊朗达成为期两周的停火协议，市场对霍尔木兹海峡航运恢复的希望升温，推动全球股市大幅上涨，原",
+  "summary": "特朗普威胁对八个欧洲国家加征关税，美股市创三个月最大跌幅。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 96.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "add6ea37fb65",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 17936169032812932490,
+  "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=3",
+  "watch_hits": [
+   "原油",
+   "关税"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响全球市场情绪，需关注相关行业和地区投资风险。"
+ },
+ {
   "id": "5af19061e000a504",
   "ts": "2026-12-30T17:56:43+08:00",
   "title": "意大利12月消费者信心意外降至至少三年来最低，企业信心上升",
@@ -155969,31 +156000,5 @@
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "市场波动可能增加，投资者需关注风险控制。"
- },
- {
-  "id": "3872b2e164f27443",
-  "ts": "2026-12-29T02:56:30+08:00",
-  "title": "Users Find 'Spyware' in Claude Desktop. Anthropic Calls It a Test",
-  "title_zh": "Anthropic Claude Desktop被发现含‘间谍软件’",
-  "body": "Claude Desktop could count keystrokes and mouse movements and check whether your antivirus was running. Anthropic says it switched off the “experiment” after developers uncovered the hidden Windows device checks.",
-  "summary": "Anthropic的Claude Desktop被指包含可监控键盘和鼠标的‘间谍软件’功能。",
-  "url": "https://decrypt.co/385700/claude-desktop-spyware-keystrokes-scan-pc-anthropic",
-  "source": "Decrypt",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "ba1bfca36c8a",
-  "sources": [
-   "Decrypt",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 11207172114265220019,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
  }
 ]
