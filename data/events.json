@@ -1,5 +1,33 @@
 [
  {
+  "id": "10b6c0dfc1e0be25",
+  "ts": "2026-12-30T11:03:24+08:00",
+  "title": "市场仍定价2-3次加息，但通胀预期已经抢跑定价",
+  "title_zh": "",
+  "body": "供应冲击的基数影响可能在2027年消退，美联储紧缩的终点将靠什么数据决定？",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238827",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 74.2,
+  "level": "L2",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "88b1a32ddb8d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 14293064041844310033,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=30 sev=8 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "美联储"
+  ],
+  "tries": 1
+ },
+ {
   "id": "d8639eacdefdc672",
   "ts": "2026-12-30T11:02:22+08:00",
   "title": "财政部公布2027—2029年国债承销团成员名单",
@@ -12,21 +40,49 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 76.2,
+  "score": 78.2,
   "level": "L2",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "cls:2576592",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 12336637428651905145,
-  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=36 sev=0 pct=0 op=N spread=2 burst=5",
   "watch_hits": [
    "证监会"
   ],
   "tries": 1,
   "engine": "primary"
+ },
+ {
+  "id": "82f529ddf2099f7b",
+  "ts": "2026-12-30T11:02:19+08:00",
+  "title": "梦网科技回应子公司疑被诈骗2.34亿元案：高管无关联、核心业务人员待核查",
+  "title_zh": "梦网科技回应子公司疑被诈骗2.34亿元案：高管无关联、核心业务人员待核查",
+  "body": "金十数据12月30日讯，“高管、公司相关高层人员和这三家对手之间没有关系。关键业务人员这块还需要等公安最后的侦查结论。”12月30日，梦网科技针对子公司鞍山市云数科技发展有限公司疑被合同诈骗2.34亿元一事表示。12月29日晚，梦网科技公告称，子公司鞍山云数于2026年4月、6月、7月分别与山东民生集团有限公司、联陆智能科技有限公司、天津开发区中环系统电子工程股份有限公司签署设备采购合同，并分别支付预付款1.96亿元、3149万元、711万元，合计约2.34亿元。三家对手方均未按合同约定时间交付设备，鞍山云数已向公安机关报案，鞍山市公安局已出具《立案告知书》，主要内容为：经审查，鞍山云数被合同诈骗案一案有犯罪事实，决定立案侦查。公司回应：2.34亿元预付款为“自有资金”，预付比例不便披露。梦网科技董秘办表示，这笔2.34亿元预付款为自有资金，而至于预付比例，公司则坦言不便透露。事实上，这笔",
+  "summary": "梦网科技子公司鞍山云数疑被诈骗2.34亿元，已向公安机关报案。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "f304c995ebb0",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13864821382293242243,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "impact_ai": "子公司诈骗案可能影响梦网科技财务状况及业绩。"
  },
  {
   "id": "63dfe9ba1c2f4e74",
@@ -2972,6 +3028,35 @@
   "sh": 5604118929709939343,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "399042462f32fb95",
+  "ts": "2026-12-30T10:20:16+08:00",
+  "title": "国资委提出健全央企常态化稳市机制 A股中字头概念股盘中拉升、中铁装配20%涨停",
+  "title_zh": "国资委提出健全央企常态化稳市机制 A股中字头概念股盘中拉升、中铁装配20%涨停",
+  "body": "12月30日盘中A股中字头概念股集体走强，中铁装配直线拉升至20%涨停，中铝国际、中国海诚、中成股份、中国一重等拉升至10%涨停，截至发稿该板块主力资金净流入超10亿元。 🔗 阅读原文 via 金融热榜 · https://finhot.wangdada8208.xyz/items/vf1uyg9sxp4vw57oq5bi5n0fn",
+  "summary": "国资委提出健全央企稳市机制，A股中字头概念股集体上涨，中铁装配涨停。",
+  "url": "https://finhot.wangdada8208.xyz/items/vf1uyg9sxp4vw57oq5bi5n0fn",
+  "source": "FinHot精选",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "2d2d79fdc684",
+  "sources": [
+   "FinHot精选"
+  ],
+  "pushed": false,
+  "sh": 10938106325581860045,
+  "reason": "tier=55 ent=1['国资委'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=0 burst=5",
+  "watch_hits": [
+   "央企"
+  ],
+  "engine": "primary",
+  "impact_ai": "央企稳市机制可能影响相关板块表现。"
  },
  {
   "id": "9552543f898c3855",
@@ -155139,84 +155224,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "AI技术进步可能影响相关产业链公司业绩。"
- },
- {
-  "id": "44cb8219eb1031fe",
-  "ts": "2026-12-28T18:18:32+08:00",
-  "title": "Cubo Markets Announces FSC Investment Dealer Licence in Mauritius",
-  "title_zh": "Cubo Markets 获毛里求斯金融服务委员会投资经销商牌照",
-  "body": "",
-  "summary": "Cubo Markets 在毛里求斯获得金融服务委员会投资经销商牌照。",
-  "url": "https://www.investing.com/news/press-releases/cubo-markets-announces-fsc-investment-dealer-licence-in-mauritius-5104321",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "899fcabb8b3b",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 376037831249671862,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "a97306e03b407efd",
-  "ts": "2026-12-28T18:18:11+08:00",
-  "title": "伊朗：海峡附近两艘油轮爆炸 一艘载有超200万桶原油",
-  "title_zh": "伊朗：海峡附近两艘油轮爆炸 一艘载有超200万桶原油",
-  "body": "金十数据12月28日讯，据伊朗塔斯尼姆通讯社报道，伊朗革命卫队海军公共关系部门表示，12月28日，两艘与美军合作、通过船对船转运（STS）方式运输和走私石油的油轮发生爆炸并起火。其中一艘油轮在霍尔木兹海峡西部海域发生爆炸，该船为一艘长330米的超级油轮，载有超过200万桶原油。另一艘油轮在海塞卜以北海域触碰水雷后发生爆炸并起火。",
-  "summary": "伊朗两艘油轮爆炸，一艘载200万桶原油。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "4fe0c76722a3",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7351370633309610860,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响油轮保险及中东地缘政治风险"
- },
- {
-  "id": "304c6d13d6ac5d5e",
-  "ts": "2026-12-28T18:18:07+08:00",
-  "title": "中煤能源：榆林煤炭深加工基地项目打通全流程进入试生产",
-  "title_zh": "中煤能源：榆林煤炭深加工基地项目打通全流程进入试生产",
-  "body": "中煤能源公告，公司全资子公司中煤陕西榆林能源化工有限公司（现中煤陕西能源化工集团有限公司）投资建设的中煤榆林煤炭深加工基地项目投资总额为人民币238.88亿元。项目设计规模220万吨甲醇/年、90万吨聚烯烃/年，建设1套EVA和3套聚烯烃装置。根据可研报告的财务评价结果，预计项目全投资税前内部收益率为10.60%，资本金税后内部收益率为14.88%。本项目于2024年6月18日正式开工建设，按30个月建设周期推进，截至目前已打通全流程，产出合格产品，进入试生产。",
-  "summary": "中煤能源榆林煤炭深加工基地项目全流程打通，进入试生产。",
-  "url": "https://news.10jqka.com.cn/20261228/c683344172.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 42.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "4fc37f407c78",
-  "sources": [
-   "同花顺7×24",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 1202585436965946149,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=3",
-  "engine": "primary",
-  "impact_ai": "项目试生产可能影响相关化工产品价格。"
  }
 ]
