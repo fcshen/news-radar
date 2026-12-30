@@ -1,5 +1,55 @@
 [
  {
+  "id": "d1701f5f7adcec3f",
+  "ts": "2026-12-31T05:09:19+08:00",
+  "title": "金十图示：2026年12月30日（周三）华尔街恐惧与贪婪指数（美盘后）",
+  "title_zh": "",
+  "body": "金十图示：2026年12月30日（周三）华尔街恐惧与贪婪指数（美盘后）",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "a769cf6ad06d",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16151866229857703979,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "cb9e657af6d51a2e",
+  "ts": "2026-12-31T05:07:20+08:00",
+  "title": "标普500指数的11个板块全线收跌，原材料板块跌1.53%——Steel Dynamics、利安德巴塞尔工业LYB、陶氏",
+  "title_zh": "标普500指数11板块全线下挫，原材料跌1.53%——Steel Dynamics、利安德巴塞尔、陶氏",
+  "body": "、美国雅宝、美国包装公司、纽柯钢铁领跌，电信板块跌1.4%，金融板块跌0.88%，信息技术/科技板块跌0.76%，能源板块跌0.69%。",
+  "summary": "标普500指数11个板块均收跌，原材料板块领跌，电信、金融、信息技术板块跌幅居前。",
+  "url": "https://wallstreetcn.com/livenews/3223783",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "b6f320db8635",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 7396754134543638849,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响相关板块ETF表现，需关注相关行业个股动态。"
+ },
+ {
   "id": "2fa79090b764838a",
   "ts": "2026-12-31T05:05:35+08:00",
   "title": "特朗普召集伊朗议题会议，评估是否发动新一轮打击",
@@ -91,18 +141,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8a65b2a2ae8c",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 8916860727722191385,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=8 burst=1",
   "engine": "primary",
   "impact_ai": "地缘政治风险短期缓解"
  },
@@ -590,6 +642,35 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能引发市场对AI监管和安全的关注。"
+ },
+ {
+  "id": "96b94a7327d9deec",
+  "ts": "2026-12-31T04:50:05+08:00",
+  "title": "US stocks slip after Fed minutes hint at further rate rises",
+  "title_zh": "美联储会议纪要暗示进一步加息，美股下跌",
+  "body": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
+  "summary": "美联储会议纪要显示可能进一步加息，科技股承压。",
+  "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "d84353a937ff",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 7291245086981490899,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "美联储"
+  ],
+  "engine": "primary",
+  "impact_ai": "美债收益率或上升，影响A股估值。"
  },
  {
   "id": "62279c3a2dbd274b",
@@ -156356,82 +156437,5 @@
   "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=32 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "国际油市可能受影响"
- },
- {
-  "id": "0e77a685da2c44da",
-  "ts": "2026-12-29T16:12:36+08:00",
-  "title": "Genesis: New orders remain solid, with AI hardware, new energy and embodied robotics driving growth",
-  "title_zh": "Genesis：新订单稳健，AI硬件、新能源和机器人驱动增长",
-  "body": "Since the start of 2026, demand from emerging downstream industries has continued to grow and domestic substitution has accelerated, Genesis said in an investor-relations briefing. New orders have grown steadily and remain relatively strong, with AI hardware, new energy and embodied robotics among the main growth drivers. Capacity is ramping up and deliveries are on schedule. Full-year orders and operations are generally expected to remain healthy; detailed operating data will be disclosed in the annual report.",
-  "summary": "Genesis表示，自2026年初以来，新订单稳步增长，AI硬件、新能源和机器人是主要增长动力。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c0db-c0b9-7dd3-b2bb-4aadb64e1eac",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 3361880467142691096,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "AI和新能源板块可能受益"
- },
- {
-  "id": "af9d8eee944860b4",
-  "ts": "2026-12-29T16:12:31+08:00",
-  "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
-  "title_zh": "韩国公平交易委员会计划放宽对区块链应用的限制",
-  "body": "South Korea's Fair Trade Commission also announced plans to allow liquidity providers to reduce concentration in large crypto exchanges.",
-  "summary": "韩国公平交易委员会计划放宽对区块链应用的限制，允许流动性提供者减少大型加密交易所的集中度。",
-  "url": "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955",
-  "source": "The Block",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
-  "cluster_id": "e747aa8c4ea0",
-  "sources": [
-   "The Block"
-  ],
-  "pushed": false,
-  "sh": 7059076458063173665,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响加密货币市场流动性，间接影响相关ETF表现。"
- },
- {
-  "id": "76c4fbc286afdb5d",
-  "ts": "2026-12-29T16:12:24+08:00",
-  "title": "Lingyi iTech completes megawatt-scale CDU platform",
-  "title_zh": "凌毅科技完成兆瓦级CDU平台",
-  "body": "Lingyi iTech has completed a megawatt-scale coolant distribution unit (CDU) product platform and independently developed a megawatt-scale control platform at its Lingdao facility in Suzhou. It has also completed a 2MW in-row CDU prototype based on the platform.",
-  "summary": "凌毅科技在苏州灵导基地完成兆瓦级冷却分配单元（CDU）平台及控制平台开发，并完成2MW原型。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c0db-905c-7dd3-b2bb-42b0b8d31727",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 3870276464756591527,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
