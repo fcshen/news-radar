@@ -1,5 +1,32 @@
 [
  {
+  "id": "d50bfdbff98ea9f9",
+  "ts": "2026-12-31T02:53:58+08:00",
+  "title": "欧洲股市连涨九日 有望连续第四年上涨",
+  "title_zh": "欧洲股市连涨九日 有望连续第四年上涨",
+  "body": "财联社12月31日电，欧洲股市在2026年最后一个完整交易日连续第九日上涨，有望连续第四年录得年度涨幅，为十多年来首次。斯托克欧洲600指数收盘上涨0.2%，较早盘涨幅有所收窄，早前该指数一度升穿11月13日创下的纪录高位。旅游股表现最为突出，房地产和零售股表现落后。这一欧洲基准指数已从12月早些时候的跌幅中反弹。目前的连涨行情是2025年5月以来最长的一波。斯托克欧洲600指数今年累计上涨12%，按当地货币计算有望跑赢标普500指数。",
+  "summary": "欧洲股市连续第九日上涨，有望连续四年上涨，旅游股表现突出。",
+  "url": "https://api3.cls.cn/share/article/2577802?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 25.7,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2577802",
+  "sources": [
+   "财联社电报",
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 4112385695053027862,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=1",
+  "engine": "primary",
+  "impact_ai": "外围股市上涨，或影响投资者情绪。"
+ },
+ {
   "id": "96df197071027a71",
   "ts": "2026-12-31T02:51:10+08:00",
   "title": "Lebanese military says no weapons or ammunition found on vehicle hit by Israeli strike",
@@ -23,6 +50,33 @@
   "sh": 8087946090164433797,
   "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "3161aa25ac8b465e",
+  "ts": "2026-12-31T02:50:05+08:00",
+  "title": "提醒：北京时间03:00，美联储将发布会议纪要",
+  "title_zh": "",
+  "body": "提醒：北京时间03:00，美联储将发布会议纪要。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3223747",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "81fa98740dc3",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 14513864910925480114,
+  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "美联储"
+  ]
  },
  {
   "id": "6301c24ec0e0a394",
@@ -483,18 +537,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2577795",
   "sources": [
    "财联社电报",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 4778574858037821367,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -156183,55 +156238,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "医药股可能受集采结果影响，需关注相关企业动态。"
- },
- {
-  "id": "b092df5657f58a54",
-  "ts": "2026-12-29T15:20:57+08:00",
-  "title": "财联社12月29日电，TATA房地产董事会批准三家子公司与本公司合并。",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://api3.cls.cn/share/article/2575622?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2575622",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 7615849844620687802,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "e4e6374fb53ab4ee",
-  "ts": "2026-12-29T15:20:00+08:00",
-  "title": "外交部：美方应当立即停止对古巴一切形式的胁迫施压",
-  "title_zh": "外交部：美方应当立即停止对古巴一切形式的胁迫施压",
-  "body": "财联社12月29日电，外交部发言人毛宁29日在例行记者会上答问时表示，针对美国对古巴发动打击，中方第一时间阐明了严正立场。包括拉美国家在内的许多国家都公开谴责美国动武。美方应当立即停止对古巴的军事行动，停止一切形式的胁迫施压，避免将局势推向更加危险的境地，损害拉美和加勒比的和平区地位。",
-  "summary": "外交部发言人表示，中方反对美国对古巴的军事行动和胁迫施压。",
-  "url": "https://api3.cls.cn/share/article/2575620?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2575620",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 10504648380907506611,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "国际局势紧张可能影响全球金融市场。"
  }
 ]
