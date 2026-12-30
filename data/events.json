@@ -1,5 +1,30 @@
 [
  {
+  "id": "96df197071027a71",
+  "ts": "2026-12-31T02:51:10+08:00",
+  "title": "Lebanese military says no weapons or ammunition found on vehicle hit by Israeli strike",
+  "title_zh": "黎巴嫩军方称以色列空袭车辆未发现武器",
+  "body": "Lebanon’s military said an initial inspection found no weapons or military ammunition on a Syrian civilian bus struck by an Israeli drone in Tripoli, northern Lebanon, on Dec. 30.",
+  "summary": "黎巴嫩军方称，以色列空袭的叙利亚民用车未发现武器或弹药。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c84a-baa5-7dd3-b2dc-501db939c10e",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 49.5,
+  "level": "L0",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 8087946090164433797,
+  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6301c24ec0e0a394",
   "ts": "2026-12-31T02:50:00+08:00",
   "title": "美联储将于十分钟后公布货币政策会议纪要",
@@ -248,18 +273,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2577798",
   "sources": [
    "财联社电报",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14477126615025909840,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=8 burst=1",
   "engine": "primary",
   "impact_ai": "中东地区局势影响相关板块表现。"
  },
@@ -9374,17 +9401,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
   "cluster_id": "bc68e10fbbdc",
   "sources": [
    "CNA Business",
-   "MarketWatch"
+   "MarketWatch",
+   "MktNews快讯"
   ],
   "pushed": false,
   "sh": 289637768302297523,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=20 sev=0 pct=0 op=N spread=4 burst=5",
   "watch_hits": [
    "美联储"
   ],
@@ -156205,29 +156233,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "国际局势紧张可能影响全球金融市场。"
- },
- {
-  "id": "714e3e43d683f975",
-  "ts": "2026-12-29T15:19:59+08:00",
-  "title": "伊朗议长：真主党有权对以色列的杀害行为作出回应",
-  "title_zh": "",
-  "body": "伊朗议长：真主党有权对以色列的杀害行为作出回应。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfurpk5703958.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "685af62e6a03",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 10352622955405126006,
-  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
