@@ -1,5 +1,56 @@
 [
  {
+  "id": "bc11fa6ef375f7c7",
+  "ts": "2026-12-30T21:08:03+08:00",
+  "title": "民调显示，近64%的德国人认为，到2027年，极右翼政党德国选择党（AfD）的支持率将继续上升",
+  "title_zh": "民调显示，近64%德国人预期AfD支持率上升",
+  "body": "民调显示，近64%的德国人认为，到2027年，极右翼政党德国选择党（AfD）的支持率将继续上升。",
+  "summary": "民调显示，近64%德国人预期AfD支持率至2027年将上升。",
+  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0693705.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "aafce95a753b",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2604355257354070405,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "1e39e11cb060254c",
+  "ts": "2026-12-30T21:06:59+08:00",
+  "title": "鸿茅药酒疑似全网下架",
+  "title_zh": "鸿茅药酒疑似全网下架",
+  "body": "记者以“鸿茅药酒”为关键词，分别在多家电商平台、社交平台和即时零售平台上进行搜索，发现页面上鸿茅药酒产品均无法购买，有店铺产品页面显示“已售罄”，也有显示“商品已经下架啦”，个别店铺则不再显示任何产品。",
+  "summary": "鸿茅药酒在电商平台、社交平台和即时零售平台搜索结果显示无法购买，部分页面显示已售罄或已下架。",
+  "url": "https://wallstreetcn.com/livenews/3223618",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6ee3bb09df2d",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12839090136205580719,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响相关公司股价及市场情绪"
+ },
+ {
   "id": "c68f1cb4b5273d2b",
   "ts": "2026-12-30T21:06:36+08:00",
   "title": "The U.S. dollar index (DXY) rose to 107, up 0.19% on the day.",
@@ -91,17 +142,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "469559e07ffc",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻",
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1094058771049693029,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "650ba28ec42550d9",
@@ -168,16 +222,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "71c8d45f7f1b",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 5415967622106014016,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响中小微企业贷款及消费信贷市场，需关注相关板块表现。"
  },
@@ -689,16 +744,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
   "cluster_id": "b0be32651623",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5366712679023990885,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响公司财务状况，需关注后续重整程序进展。"
  },
@@ -815,18 +871,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "acfa18657c90",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11575171484490010645,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -2599,6 +2656,32 @@
    "芯片"
   ],
   "engine": "template"
+ },
+ {
+  "id": "472bb7ffb36ed85b",
+  "ts": "2026-12-30T20:35:41+08:00",
+  "title": "今夜三大利好来袭！中国诚通、中国国新发声 A股公司密集增持回购",
+  "title_zh": "今夜三大利好来袭！中国诚通、中国国新发声 A股公司密集增持回购",
+  "body": "【今夜三大利好来袭！中国诚通、中国国新发声 A股公司密集增持回购】12月30日晚间，A股迎来多则利好消息。“国家队”中国诚通、中国国新发声，表示坚定看好中国资本市场发展前景，将用好用足股票回购增持再贷款政策，积极开展有关股票增持。京东方A、视涯科技、绿通科技等A股公司集体披露增持或回购计划，用真金白银的方式提振市场信心。多家国际机构上调全年中国经济增速预期，跨国企业看好中国的强大制造能力、经济增长潜力和创新科技实力。",
+  "summary": "中国诚通、中国国新发声支持A股，多家公司增持回购，国际机构上调中国经济增速预期。",
+  "url": "https://finance.eastmoney.com/a/202612303968241810.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "c5105afea900",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 13910849340747053796,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=16 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能提振市场信心，利好相关股票和期货合约。"
  },
  {
   "id": "8930535398c935e6",
@@ -156206,83 +156289,5 @@
   "pushed": false,
   "sh": 10475076860747027403,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "5c75852984f02773",
-  "ts": "2026-12-29T10:02:49+08:00",
-  "title": "蚂蚁灵波科技（Robbyant）表示，其在A轮融资中筹集了60亿元人民币，本轮融资吸引了20多家战略和财务投资者",
-  "title_zh": "蚂蚁灵波科技A轮融资60亿，吸引20多家投资者",
-  "body": "蚂蚁灵波科技（Robbyant）表示，其在A轮融资中筹集了60亿元人民币，本轮融资吸引了20多家战略和财务投资者。",
-  "summary": "蚂蚁灵波科技A轮融资60亿，吸引20多家战略和财务投资者",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "82d1dae59bd0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12403261505365896231,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能引发市场对相关科技板块的关注"
- },
- {
-  "id": "cb29198110c7ab71",
-  "ts": "2026-12-29T10:02:48+08:00",
-  "title": "习言道｜习近平：干出实实在在的业绩，力戒形式主义和官僚主义",
-  "title_zh": "",
-  "body": "中新网12月29日电 题：(中国共产党的KPI)习近平：干出实实在在的业绩，力戒形式主义和官僚主义",
-  "summary": "",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756390.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "b400084f3ed1",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 880954279678327999,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "68304f72f4666c03",
-  "ts": "2026-12-29T10:02:32+08:00",
-  "title": "上海：加快推动三级（L3）、四级（L4）自动驾驶汽车量产应用 支持打造智能出租、智能重卡、智能公交等应用场景",
-  "title_zh": "上海：加快推动三级（L3）、四级（L4）自动驾驶汽车量产应用 支持打造智能出租、智能重卡、智能公交等应用场景",
-  "body": "财联社12月29日电，上海市人民政府办公厅印发《上海市关于深入推进“模塑申城”加快智能经济发展的实施方案》。其中提到，提升自动驾驶产品落地能力。推进智能辅助驾驶大模型核心技术攻关，布局软硬集成的智能座舱系统，推动智能底盘控制技术迭代。完善智能汽车芯片“设计—制造—检测—应用”全链条产业生态，加快关键芯片规模量产。提升自动驾驶运营效率和安全性，有序推进智能网联汽车道路测试与示范应用。加快推动三级（L3）、四级（L4）自动驾驶汽车量产应用，支持打造智能出租、智能重卡、智能公交等应用场景。",
-  "summary": "上海市推动L3、L4级自动驾驶量产，支持智能出租车等应用场景。",
-  "url": "https://api3.cls.cn/share/article/2575172?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "cls:2575172",
-  "sources": [
-   "财联社电报",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4210175293392078155,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary",
-  "impact_ai": "智能汽车产业链相关公司受益"
  }
 ]
