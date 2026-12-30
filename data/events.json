@@ -1,5 +1,60 @@
 [
  {
+  "id": "62592ae07afbdcf6",
+  "ts": "2026-12-31T03:07:06+08:00",
+  "title": "乌克兰总统泽连斯基：如果你反对战争，那就诚实、始终如一地反对一切战争，而不只是在对你来说更容易的时候才反对",
+  "title_zh": "乌克兰总统泽连斯基：诚实反对所有战争",
+  "body": "乌克兰总统泽连斯基：如果你反对战争，那就诚实、始终如一地反对一切战争，而不只是在对你来说更容易的时候才反对。",
+  "summary": "乌克兰总统泽连斯基呼吁诚实、始终如一地反对所有战争。",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9125948.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 63.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "0a4f53a06394",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11071106056291090439,
+  "reason": "tier=55 ent=2['乌克兰', '泽连斯基'] pred=0 conv=0 combo=8 rel=27 sev=8 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "43b160feaa30ec81",
+  "ts": "2026-12-31T03:06:55+08:00",
+  "title": "美联储12月会议纪要：通胀回落停滞，加息预期进一步抬升",
+  "title_zh": "美联储12月会议纪要：通胀回落停滞，加息预期进一步抬升",
+  "body": "美联储公布12月议息会议纪要，与会者一致同意加息25个基点，联邦基金利率目标区间上调至4%-4.25%。纪要显示，通胀近三个月持续超预期，涨价范围扩大，数据中心投资、能源、关税共同带来通胀压力，通胀风险向上。美国经济动能强劲，消费与企业资本开支支撑增长，劳动力市场接近充分就业。多数委员上调中性利率判断，认为需要更高利率形成限制性政策。金融条件虽有所收紧，但尚未压制总需求。几乎所有委员的基准预测都支持后续继续加息，通胀若无明显改善，单次加息幅度可能加大。美联储计划进行100亿美元准备金购买以维持充足流动性，政策决策将取决于后续全部经济数据与风险变化。",
+  "summary": "美联储加息25个基点，通胀持续超预期，经济动能强劲。",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafy1179740.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 94.2,
+  "level": "L3",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "bf285117fdeb",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 4844606970942293784,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "美联储",
+   "关税"
+  ],
+  "engine": "primary",
+  "impact_ai": "美元走强，或影响A股、ETF、期货表现。"
+ },
+ {
   "id": "d80730b392f48ef7",
   "ts": "2026-12-31T03:04:49+08:00",
   "title": "Fed minutes show strong bias toward further rate hikes as inflation concerns deepen",
@@ -974,16 +1029,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "4237cc0a4209",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 2237581483250319852,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "97d296e1ca7d1095",
@@ -156268,55 +156324,5 @@
   "pushed": false,
   "sh": 14708603075489458380,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1"
- },
- {
-  "id": "8da59b83036c5ee2",
-  "ts": "2026-12-29T15:38:09+08:00",
-  "title": "总台羊年春晚分会场发布",
-  "title_zh": "",
-  "body": "中央广播电视总台《2027年春节联欢晚会》分会场分别为：山西太原、江西南昌、广东广州、甘肃敦煌。（央视新闻）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvk1216514.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "b7385118d78f",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 3486474493319760145,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c5b8c24131581099",
-  "ts": "2026-12-29T15:37:34+08:00",
-  "title": "South Korea seeks quick U.S. nuclear submarine fuel deal - report",
-  "title_zh": "韩国寻求快速达成美核潜艇燃料协议 - 报道",
-  "body": "",
-  "summary": "韩国寻求与美国迅速达成核潜艇燃料供应协议。",
-  "url": "https://www.investing.com/news/economy-news/south-korea-seeks-quick-us-nuclear-submarine-fuel-deal--report-5105788",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cc1f6866c580",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8790453552052253954,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
