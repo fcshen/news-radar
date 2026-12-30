@@ -102,6 +102,31 @@
   "impact_ai": "或影响投资者情绪，需关注相关市场动态"
  },
  {
+  "id": "be75707c2642a5e5",
+  "ts": "2026-12-30T23:32:19+08:00",
+  "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+  "title_zh": "Meta AI负责人道歉：使用侮辱性语言",
+  "body": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+  "summary": "Meta AI负责人王力行就使用侮辱性语言道歉，称言论被断章取义。",
+  "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "231e9e4d2283",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 14501992090816620754,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c6be80e8eaedc1c0",
   "ts": "2026-12-30T23:31:59+08:00",
   "title": "财联社12月30日电，SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型。",
@@ -314,6 +339,31 @@
   ],
   "engine": "primary",
   "impact_ai": "原油需求下降或影响油价及能源股表现。"
+ },
+ {
+  "id": "88539cbd876ae12d",
+  "ts": "2026-12-30T23:30:19+08:00",
+  "title": "Soros plans family office oversight shift to philanthropic network, FT reports",
+  "title_zh": "索罗斯计划将家族办公室监管权转移至慈善网络，FT 报道",
+  "body": "",
+  "summary": "索罗斯计划将家族办公室监管权转移至其慈善网络。",
+  "url": "https://www.investing.com/news/stock-market-news/soros-plans-family-office-oversight-shift-to-philanthropic-network-ft-reports-5107527",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "aed427971dc5",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 659305682880679196,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "391cf10b8e5b4e6a",
@@ -18291,16 +18341,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "mktnews:01a2",
   "sources": [
-   "MktNews快讯"
+   "MktNews快讯",
+   "Investing.com"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 5176646615197665863,
-  "reason": "tier=55 ent=2['nio', 'iran'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['nio', 'iran'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary"
  },
  {
@@ -156227,55 +156278,5 @@
   "pushed": false,
   "sh": 16933737041824217034,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "ef660448ccad25f2",
-  "ts": "2026-12-29T13:00:26+08:00",
-  "title": "White House says Trump to meet leaders of several Latin American countries",
-  "title_zh": "白宫称特朗普将与美国“美洲盾牌”计划多国领导人会面",
-  "body": "After the U.S. military strike on Cuba, the White House said Trump will meet leaders of countries in the U.S.-led “Shield of the Americas” initiative in Palm Beach, Florida, at 6:30 p.m. ET on March 29, followed by a dinner.",
-  "summary": "特朗普将于3月29日与“美洲盾牌”计划多国领导人会面并共进晚餐。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c02b-d1db-7dd3-b2b8-47fec52aaef0",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 39.3,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 5517657331170576917,
-  "reason": "tier=55 ent=2['white house', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b32e5854ae391c4f",
-  "ts": "2026-12-29T13:00:21+08:00",
-  "title": "The ‘Netanyahu Intifada’",
-  "title_zh": "“内塔尼亚胡起义”：以色列新政府面临国内危机",
-  "body": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
-  "summary": "以色列新政府面临前总理内塔尼亚胡引发的国内危机。",
-  "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 46.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "9899e587428a",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 9211242695188029935,
-  "reason": "tier=80 ent=1['netanyahu'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
