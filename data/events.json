@@ -1,5 +1,32 @@
 [
  {
+  "id": "f955f9b7fc933823",
+  "ts": "2026-12-30T15:54:24+08:00",
+  "title": "今日投资舆情热点",
+  "title_zh": "",
+  "body": "1）网络安全：Cloudflare称，12月1日以来，其应急响应团队REACT收到的网络安全求助数量激增3000%。 2）新能源电池：国家发展改革委、财政部公布2027年“两新”政策，符合条件的个人直接新购新能源乘用车或新能源皮卡，可获车价6%的补贴，单车最高1.3万元。 3）中字头：国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》。 4）谷歌TPU：谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平；Meta近日已同意租下Crux AI在2027年可提供的大部分TPU算力。",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2577111?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "cls:2577111",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 13466174048681599509,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "央企"
+  ]
+ },
+ {
   "id": "4826557f14fba91e",
   "ts": "2026-12-30T15:51:31+08:00",
   "title": "乌克兰空军表示，首批巡航导弹已进入乌克兰境内",
@@ -12,16 +39,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 35.9,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "25f8eec573cb",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 15038496673618591952,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=1"
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=2 burst=1"
  },
  {
   "id": "2962a3ec0aa441e4",
@@ -62,17 +90,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 18.9,
+  "score": 22.3,
   "level": "L0",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "cf1f2e7ea6df",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 7935767671376017434,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=6 burst=1"
  },
  {
   "id": "b02c8c024c2965d6",
@@ -190,16 +220,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2577106",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13301082603153826585,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "4b2c7579e2b733b7",
@@ -801,18 +832,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 69.2,
-  "level": "L1",
+  "score": 71.2,
+  "level": "L2",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "cls:2577096",
   "sources": [
    "财联社电报",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9678320915074283292,
-  "reason": "tier=55 ent=1['商务部'] pred=2 conv=0 combo=31 rel=6 sev=8 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['商务部'] pred=2 conv=0 combo=31 rel=6 sev=8 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响相关行业出口和贸易格局。"
  },
@@ -10910,16 +10942,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
   "cluster_id": "8a29451244a5",
   "sources": [
-   "Investing.com"
+   "Investing.com",
+   "CNBC Top"
   ],
   "pushed": false,
   "sh": 9398380119554263570,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "watch_hits": [
    "美联储"
   ],
@@ -11617,16 +11650,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 52.9,
+  "score": 54.6,
   "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "8b854b42a3bb",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 9263213768987985947,
-  "reason": "tier=55 ent=1['trump'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['trump'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -155675,30 +155709,5 @@
   "pushed": false,
   "sh": 2402850180477507128,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "85b00749d037e6b2",
-  "ts": "2026-12-28T21:45:33+08:00",
-  "title": "Alpha Tau的Alpha Dart®获以色列批准用于局部晚期或转移性胰腺癌的市场推广",
-  "title_zh": "Alpha Tau的Alpha Dart®获以色列批准",
-  "body": "Alpha Tau的Alpha Dart®获以色列批准用于局部晚期或转移性胰腺癌的市场推广。",
-  "summary": "Alpha Tau的Alpha Dart®在以色列获批准用于胰腺癌市场推广。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkftcna5983540.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "f5a072450166",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3393236478589034024,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
