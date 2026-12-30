@@ -1,5 +1,34 @@
 [
  {
+  "id": "0babe8586ed50656",
+  "ts": "2026-12-30T11:12:09+08:00",
+  "title": "美元迈向2024年以来最佳年度表现 投资者押注进一步走强",
+  "title_zh": "美元迈向2024年以来最佳年度表现 投资者押注进一步走强",
+  "body": "财联社12月30日电，美元正迈向自2024年以来表现最佳的一年，在美联储维持鹰派立场、美国经济增长强劲的背景下，投资者押注美元将进一步走强。",
+  "summary": "美元表现强劲，投资者预期将进一步走强。",
+  "url": "https://api3.cls.cn/share/article/2576657?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "cls:2576657",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 16984225807963213513,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "美联储"
+  ],
+  "engine": "primary",
+  "impact_ai": "美元走强可能影响人民币汇率，进而影响A股、ETF和期货市场。"
+ },
+ {
   "id": "05da3cce6b34aff3",
   "ts": "2026-12-30T11:10:28+08:00",
   "title": "国台办：坚决反对建交国同中国台湾地区进行任何形式的官方往来",
@@ -12,16 +41,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "48967a3440bd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17343700887408150947,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "template"
  },
  {
@@ -535,6 +566,31 @@
   "impact_ai": "可能影响农产品期货价格，需关注天气变化及农业政策。"
  },
  {
+  "id": "4da13dff416982a8",
+  "ts": "2026-12-30T11:02:04+08:00",
+  "title": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
+  "title_zh": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
+  "body": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，歌手吴克群近期出资协助高雄刘姓里长，护送一位住在台湾抗日老兵骨灰回大陆老家，他在机场下跪将老兵骨灰交给其家人表达尊重。陆委会副主委沈有忠却发文称，“膝盖软成这样，戏子就是戏子”，引发岛内舆论哗然，纷纷批评沈有忠傲慢无礼，请问对此有何评论？",
+  "summary": "台陆委会副主委沈有忠称吴克群为“戏子”，引发岛内舆论哗然。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757099.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 48.0,
+  "level": "L0",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "b7e4b4ccb4d9",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 191984212396547373,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "eb3057c39fe9807f",
   "ts": "2026-12-30T11:01:59+08:00",
   "title": "India extends free e-visas to all visitors from ASEAN countries",
@@ -819,6 +875,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张局势可能影响相关市场情绪。"
+ },
+ {
+  "id": "19c98bee646d6df3",
+  "ts": "2026-12-30T10:59:50+08:00",
+  "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
+  "title_zh": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
+  "body": "新华社北京12月29日电#8195;题：包容增长，让发展成果更多更公平惠及各国人民——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四",
+  "summary": "新华社述评习近平主席在二十国集团领导人峰会上的讲话，强调包容增长的重要性。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757085.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "30a1cf492946",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 5812031361653345009,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响全球经济增长预期，需关注政策导向变化。"
  },
  {
   "id": "5dfabcb8b5b3004b",
@@ -2104,7 +2186,8 @@
    "金十数据",
    "东方财富7×24",
    "同花顺7×24",
-   "中新网财经"
+   "中新网财经",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 10686685701663150714,
@@ -2202,16 +2285,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e4c2e61f185a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 18361714818496621836,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "template"
  },
  {
@@ -155157,84 +155241,5 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "公司财务状况受影响，可能影响投资者信心。"
- },
- {
-  "id": "4f12d9bb1e9b1570",
-  "ts": "2026-12-28T18:23:55+08:00",
-  "title": "墨西哥呼吁立即停止在古巴的军事行动",
-  "title_zh": "",
-  "body": "墨西哥呼吁立即停止在古巴的军事行动。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "0c15547ead98",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报",
-   "东方财富7×24",
-   "同花顺7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 15826670597585364995,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=3"
- },
- {
-  "id": "c37c2ebc3fab4701",
-  "ts": "2026-12-28T18:23:47+08:00",
-  "title": "侨银股份：预中标约5328万元新兴县城区市容环境卫生保洁作业服务采购项目",
-  "title_zh": "侨银股份：预中标约5328万元新兴县城区市容环境卫生保洁作业服务采购项目",
-  "body": "侨银股份公告，公司近日预中标广东省云浮市新兴县城区市容环境卫生保洁作业服务采购项目（2027年—2029年），中标标包为合同包2（北片区），中标（成交）金额为5328.35万元/3年，服务期限自合同生效之日起三年。供应商为新兴县保安服务公司（联合体牵头人）与公司（联合体成员）。截至目前，公司尚未取得《中标通知书》，能否取得仍存在不确定性。",
-  "summary": "侨银股份预中标新兴县城区市容环境卫生保洁服务项目，中标金额5328.35万元，服务期限三年。",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfsswf0254770.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "b0a9e648de79",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12960384872459791472,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary",
-  "impact_ai": "公司业绩或受项目中标影响"
- },
- {
-  "id": "2166df5354ef7995",
-  "ts": "2026-12-28T18:23:26+08:00",
-  "title": "市场消息：墨西哥拒绝军事攻击古巴",
-  "title_zh": "",
-  "body": "市场消息：墨西哥拒绝军事攻击古巴。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-28/detail-inkfssvz4618771.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cc27779a8386",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1234453081258229265,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
