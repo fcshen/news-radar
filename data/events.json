@@ -1,5 +1,29 @@
 [
  {
+  "id": "0bf30df3074ac9a2",
+  "ts": "2026-12-31T00:08:06+08:00",
+  "title": "沙特主导的联军：相关部门已抵达现场评估损失",
+  "title_zh": "",
+  "body": "沙特主导的联军：相关部门已抵达现场评估损失。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfxvxw5034701.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "b81e310abaa0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 70180581142211780,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "e46637662995903e",
   "ts": "2026-12-31T00:06:38+08:00",
   "title": "The Saudi-led coalition said a Houthi shell landed in Al-Muwassam, Jizan. Author",
@@ -49,6 +73,31 @@
   "pushed": false,
   "sh": 14232206779152590114,
   "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
+  "id": "e0f79e2348686a10",
+  "ts": "2026-12-31T00:06:33+08:00",
+  "title": "沙特联军：胡塞武装向吉赞地区阿尔穆萨姆（Al-Muwassam）发射的一枚炮弹坠落",
+  "title_zh": "",
+  "body": "有关部门已赶赴现场，评估潜在损失。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "17e050c1b4a7",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9250917020776600974,
+  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "232f0de3b49f12d6",
@@ -103,6 +152,31 @@
   "quiet_pending": true,
   "engine": "primary",
   "impact_ai": "数据公布可能影响市场情绪和预期，需关注相关行业和板块表现。"
+ },
+ {
+  "id": "cf1a240634aa51d4",
+  "ts": "2026-12-31T00:04:00+08:00",
+  "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+  "title_zh": "互联网接入是生活‘必需工具’——但成本让老年人离线并处于风险中 ——MarketWatch",
+  "body": "One in three older adults lack internet access as affordability becomes the biggest obstacle to getting connected — at a time when more services, from Social Security to banking to medical care, are carried out online.",
+  "summary": "三分之一的老年人缺乏互联网接入，费用成为连接的主要障碍。",
+  "url": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "876a4430914f",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 9697711953149506035,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "a89241faa6ac0d45",
@@ -487,17 +561,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2577765",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14452847472061109032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "3c858d21f5af1472",
@@ -2360,17 +2435,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "85891ce1c77f",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 12433461581867367275,
-  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['乌克兰'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "国际局势影响市场情绪，可能影响相关板块表现。"
  },
@@ -156206,82 +156282,5 @@
   "sh": 17490035590306273442,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary"
- },
- {
-  "id": "f834db6b42f42b7d",
-  "ts": "2026-12-29T13:38:28+08:00",
-  "title": "引江济淮工程（河南段）通过竣工验收",
-  "title_zh": "引江济淮工程（河南段）通过竣工验收",
-  "body": "据水利部消息，12月29日，引江济淮工程（河南段）通过水利部、河南省人民政府联合主持的竣工验收。引江济淮工程（河南段）通过竣工验收，标志着工程进入全面发挥效益的新阶段。下一步，项目运营单位将进一步推进数字化能力提升，完善安全监测体系，实现设备工况、运行风险动态监控，夯实供水安全保障基础；建立健全省际、市际运行调度协调机制，规范引水调水程序，做到有序引水、精准配水、合理调蓄；做好输水沿线水质监测和污染防控，加强水质管控，加快相关市县配套工程建设，把“一渠清水”安全送到千家万户，确保长江水引得来、蓄得住、用得上、效益好。",
-  "summary": "引江济淮工程河南段通过竣工验收，进入效益发挥新阶段。",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfurph9783195.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "9b778cda61c2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2828878621941193224,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "水利设施建设进展可能影响相关水利板块公司业绩。"
- },
- {
-  "id": "44594bd1c4cb9a87",
-  "ts": "2026-12-29T13:38:25+08:00",
-  "title": "1-year probation for man who hit special needs stepson, 8, with cane",
-  "title_zh": "香港男子因用竹杖打8岁特殊需求继子被判一年缓刑",
-  "body": "A Hong Kong man has been placed on probation for a year after he admitted to hitting his eight-year-old stepson with a cane after the boy refused to go to school. In Tuen Mun Court on Tuesday, Acting Principal Magistrate Jason Wan Siu-ming imposed a probation order on the 34-year-old defendant, who earlier pleaded guilty to assaulting the boy in their Yuen Long flat in April. The magistrate also stressed that the defendant ought to be “more forgiving” to a child with special needs. The...",
-  "summary": "香港一男子因用竹杖打8岁特殊需求继子，被判一年缓刑。",
-  "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379645/1-year-probation-man-who-hit-special-needs-stepson-8-cane",
-  "source": "SCMP",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 33.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "f7c609c42c85",
-  "sources": [
-   "SCMP"
-  ],
-  "pushed": false,
-  "sh": 9351197726806323095,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "65d08cc0dd3cb3b7",
-  "ts": "2026-12-29T13:37:49+08:00",
-  "title": "再获权威认可！中国银行高质量发展成色更足",
-  "title_zh": "再获权威认可！中国银行高质量发展成色更足",
-  "body": "近日，中国银行荣获国际知名财经媒体《银行家》(The Banker)杂志2026中国年度银行(Bank of the Year China2026)大奖。这是中国银行继2003年首次获奖后，第四次斩获这一被誉为“银行业奥斯卡”的国际权威奖项。",
-  "summary": "中国银行第四次获得《银行家》杂志中国年度银行大奖。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756509.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "8039d97d7fa8",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 8158368279808121673,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能提升投资者对中国银行的信心，间接影响相关金融产品表现。"
  }
 ]
