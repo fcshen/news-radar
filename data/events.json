@@ -1,5 +1,56 @@
 [
  {
+  "id": "1e6d732e00abf3f8",
+  "ts": "2026-12-31T02:34:37+08:00",
+  "title": "LVMH has reached a settlement with Hermès heir Nicolas Puech.",
+  "title_zh": "LVMH与Hermès继承人Nicolas Puech达成和解",
+  "body": "",
+  "summary": "LVMH与Hermès继承人Nicolas Puech就争议达成和解。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c83b-9361-7dd3-b2dc-2a4ea3a1e49a",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3729373762396223896,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "6ce09f978d91ef16",
+  "ts": "2026-12-31T02:34:27+08:00",
+  "title": "报道：Anthropic遭遇类似谷歌AI的网络攻击，但黑客并未得逞",
+  "title_zh": "报道：Anthropic遭遇类似谷歌AI的网络攻击，但黑客并未得逞",
+  "body": "据媒体报道，Anthropic检测并挫败了 针对其系统的入侵企图，这些企图与谷歌周二披露的事件类似。Anthropic 目前没有迹象表明有任何数据被窃取。Anthropic未发现源代码、客户和员工数据、模型或模型权重受到任何影响。",
+  "summary": "Anthropic系统遭网络攻击，未发现数据泄露。",
+  "url": "https://wallstreetcn.com/livenews/3223745",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "a792a47df7fa",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 8933434560600833627,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响网络安全板块表现。"
+ },
+ {
   "id": "518af340aec5422f",
   "ts": "2026-12-31T02:34:26+08:00",
   "title": "LVMH与爱马仕继承人尼古拉·皮埃什达成和解",
@@ -12,16 +63,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cba6aadf119b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1574113661212705518,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "59de7447ea571fda",
@@ -88,17 +141,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c8833a62af38",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 6153384974660695832,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "222f34f3904c85bc",
@@ -544,6 +598,32 @@
   "reason": "tier=55 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "AI行业动态，可能影响相关科技股表现。"
+ },
+ {
+  "id": "d3d40978942e578b",
+  "ts": "2026-12-31T02:20:21+08:00",
+  "title": "马斯克：Anthropic编程样本对Grok训练影响微不足道 是我主动叫停其服务",
+  "title_zh": "马斯克：Anthropic编程样本对Grok训练影响微不足道 是我主动叫停其服务",
+  "body": "金十数据12月31日讯，马斯克发文驳斥《纽约时报》相关报道，称其充斥半真半假的信息和谎言。他表示，Grok使用约130万亿Token进行训练，Anthropic(ANT.O)提供的少量编程示例并不重要。马斯克还澄清，近期是他因所谓“数据污染”争议，短暂暂停SpaceX(SPCX.O)和特斯拉使用Anthropic服务，而非Anthropic主动切断合作。他认为，企业使用Anthropic、OpenAI或谷歌的AI工具处理数据，不应因此丧失对相关数据及知识产权的所有权，否则将导致企业数据无法正常使用。马斯克称，双方已迅速解决争议，他在几天内恢复了服务权限，特斯拉上周也与Anthropic签署了长期使用协议，目前双方合作关系良好。",
+  "summary": "马斯克称Anthropic编程样本对Grok训练影响微，主动暂停SpaceX和特斯拉使用其服务。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "c297c042b768",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5541750150663410252,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "AI行业动态可能影响相关公司股价。"
  },
  {
   "id": "c0422c081f0ddec5",
@@ -156138,85 +156218,5 @@
   "sh": 191139570455347362,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "51ecb91566cdebb5",
-  "ts": "2026-12-29T15:14:04+08:00",
-  "title": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
-  "title_zh": "美团：2027年为骑手提供更多社保补贴，减轻骑手参保负担",
-  "body": "12月29日，美团宣布2027年将进一步升级骑手养老保险缴费服务机制，扩大补贴覆盖范围，向更多骑手提供更高比例的社保补贴，进一步减轻骑手个人缴费负担。美团同时披露了骑手保障工作的最新数据：2026年1月至11月，近14万名骑手领取了美团养老保险补贴，预计全年将发放养老保险补贴超过100万笔。自2022年参与新就业形态人员职业伤害保障试点以来，美团已累计为超过2400万名骑手按单缴纳职业伤害保障费用，全额缴费超过42亿元。在医疗保障方面，美团“骑手大病关怀计划”已累计帮扶超过9000个骑手家庭，发放关怀金超过2.4亿元，其中超七成关怀金用于骑手家属。（界面新闻）",
-  "summary": "美团宣布2027年将扩大骑手社保补贴范围，预计全年发放养老保险补贴超过100万笔。",
-  "url": "https://news.10jqka.com.cn/20261229/c683375749.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "7fd80110cd66",
-  "sources": [
-   "同花顺7×24",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 11185315093787624977,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary",
-  "impact_ai": "骑手保障政策可能影响美团成本和盈利预期。"
- },
- {
-  "id": "f13f04299271698a",
-  "ts": "2026-12-29T15:13:25+08:00",
-  "title": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
-  "title_zh": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
-  "body": "据报道，英伟达依然将重心牢牢锁定在“开放权重”模型上。明年，该公司预计将把行业标准推向新高——其预训练研究员George Grigorev提前剧透了一款庞大的全新旗舰级AI模型，该模型预计将于明年晚些时候发布。在近期的一次采访中，Grigorev证实，一款总参数量约达2万亿、激活参数量达1000亿的“前沿级”模型目前正在开发中。尽管这款2万亿参数的AI模型采用了稀疏架构，但作为一款前沿级大语言模型，其对显存的需求依然将极其庞大。",
-  "summary": "英伟达正在开发一款2万亿参数的AI模型Nemotron，预计2027年发布。",
-  "url": "https://wallstreetcn.com/livenews/3222308",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "af2d82816b2a",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 3117300962658881544,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "AI技术发展可能影响相关科技股表现。"
- },
- {
-  "id": "c4de92897861cf20",
-  "ts": "2026-12-29T15:13:08+08:00",
-  "title": "冲突与干旱推高运价，油轮利润飙升冲突与干旱推高运价，油轮利润飙升",
-  "title_zh": "冲突与干旱推高运价，油轮利润飙升",
-  "body": "全球冲突导致运价飙升，大型上市油轮公司有望在 2026 年实现利润翻倍，船东由此获得历史性财富。据分析市场情报平台 AlphaSense 的数据，2026 年前九个月，全球前 20 家上市油轮公司净利润超过 270 亿美元，较 2025 年同期增加近 150 亿美元。Capital Tankers 首席执行官杰里·卡洛吉拉托斯表示：“这是独一无二的一年，没有人见过这样的情况。即使让人虚构航运市场的故事，也没人会想到霍尔木兹海峡关闭，或红海、沙特、黑海等地发生袭击。”除运价高企外，由于贸易商急于寻找可迅速部署至中东的船舶，油轮价格也飙升至历史高位，帮助船东通过买卖船舶获得巨额利润。一艘船龄五年的超大型油轮价值从 1 月的 1.14 亿美元几乎翻倍至 10 月的 2.2 亿美元。Dynacom 于 9 月以 2 亿美元出售一艘最新建造的船舶，获利约 8000 万美元。",
-  "summary": "全球冲突推高运价，油轮公司2026年前九个月净利润超270亿美元，船东获利丰厚。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 51.2,
-  "level": "L1",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "f2695929e179",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7161120955529161103,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "油轮股可能受益，关注航运相关ETF表现。"
  }
 ]
