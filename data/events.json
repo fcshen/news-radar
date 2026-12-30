@@ -1,5 +1,30 @@
 [
  {
+  "id": "e1a413f582883cac",
+  "ts": "2026-12-31T05:15:12+08:00",
+  "title": "富时A50期指连续夜盘收跌0.43%，报12840点",
+  "title_zh": "",
+  "body": "富时A50期指连续夜盘收跌0.43%，报12840点。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3223788",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "a98bc4ccc198",
+  "sources": [
+   "华尔街见闻",
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 2300918161838524246,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
   "id": "08f6eb7064e471c3",
   "ts": "2026-12-31T05:12:27+08:00",
   "title": "墨西哥11月预算赤字1.141万亿墨西哥比索",
@@ -85,17 +110,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "2bc050241c89",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报",
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 10103029806322825888,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=1"
  },
  {
   "id": "dafd804f33bc5a2a",
@@ -502,16 +530,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "4e8c0eecec9f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 10240188200637566748,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "旅游相关板块可能受益"
  },
@@ -659,17 +688,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "d6f65682f987",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14638042598511571583,
-  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "f5008233f704784e",
@@ -823,6 +853,31 @@
   "pushed": false,
   "sh": 712668694661122129,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "ed89b02c9ef6eb12",
+  "ts": "2026-12-31T04:55:39+08:00",
+  "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+  "title_zh": "议员呼吁以色列释放美国公民哈特姆·莫哈塞布",
+  "body": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+  "summary": "美国民主党议员要求以色列释放无指控拘留的美国公民。",
+  "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "bcea8e3551ab",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 270150914332929151,
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -156388,57 +156443,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "水泥行业环保投资或影响相关产业链。"
- },
- {
-  "id": "a57f280bef447dba",
-  "ts": "2026-12-29T16:14:36+08:00",
-  "title": "中触媒：拟以2350万元增资嘉泰海富",
-  "title_zh": "中触媒：拟以2350万元增资嘉泰海富",
-  "body": "中触媒12月29日公告，公司拟以自有资金2350万元通过现金支付的方式向四川嘉泰海富新材料有限公司（简称“嘉泰海富”）进行增资。本次增资完成后，公司持有嘉泰海富13.66%的股权。因扬州栖港是嘉泰海富控股股东，其中中触媒集团有限公司（系公司控股股东）占扬州栖港出资比例为45%，基于谨慎性原则，扬州栖港、嘉泰海富确认为公司的关联企业，本次交易构成关联交易，但未构成重大资产重组。",
-  "summary": "中触媒拟以2350万元现金增资嘉泰海富，持有其13.66%股权。",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfuvvn1828097.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "a3d15df16454",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2316364322658017493,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响中触媒及关联企业股价。"
- },
- {
-  "id": "c8cf5bbd4163e9db",
-  "ts": "2026-12-29T16:14:33+08:00",
-  "title": "Italy's foreign minister: U.S. concerns must be addressed in accordance with int",
-  "title_zh": "意大利外长：须按国际法解决美关切",
-  "body": "",
-  "summary": "意大利外长表示，美国关切需根据国际法解决。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c0dd-8bbc-7dd3-b2bb-6a5802616f9a",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 3740169834334640384,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
