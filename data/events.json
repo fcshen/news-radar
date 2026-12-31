@@ -1,5 +1,61 @@
 [
  {
+  "id": "fc225c113e39e746",
+  "ts": "2026-12-31T19:07:29+08:00",
+  "title": "上交所：本周对*ST航图等退市风险警示股票进行重点监控",
+  "title_zh": "",
+  "body": "上交所：本周对*ST航图等退市风险警示股票进行重点监控。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3224297",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 84.2,
+  "level": "L2",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "219e973f3ab7",
+  "sources": [
+   "华尔街见闻",
+   "同花顺7×24"
+  ],
+  "pushed": true,
+  "sh": 6336214835924494034,
+  "reason": "tier=55 ent=1['上交所'] pred=2 conv=0 combo=31 rel=14 sev=15 pct=0 op=N spread=2 burst=3",
+  "tries": 1
+ },
+ {
+  "id": "80efffa6372f3b06",
+  "ts": "2026-12-31T19:06:10+08:00",
+  "title": "上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施",
+  "title_zh": "上交所对79起拉抬打压、虚假申报等证券异常交易行为采取自律监管措施",
+  "body": "上交所：2026年12月28日至2026年12月31日，上交所对79起拉抬打压、虚假申报等证券异常交易行为采取了自律监管措施，对*ST航图等退市风险警示股票进行重点监控，对16起上市公司重大事项等进行专项核查，向证监会上报涉嫌违法违规案件线索1起。",
+  "summary": "上交所对79起异常交易行为采取自律监管，包括对退市风险警示股票监控和重大事项核查。",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0368466.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 77.2,
+  "level": "L2",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "0981f3c1aa32",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 6414772264623667122,
+  "reason": "tier=55 ent=1['上交所'] pred=1 conv=0 combo=26 rel=29 sev=0 pct=0 op=N spread=0 burst=3",
+  "watch_hits": [
+   "证监会"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响相关股票交易秩序，需关注监管动态。"
+ },
+ {
   "id": "ab79bdb6832162c7",
   "ts": "2026-12-31T19:03:37+08:00",
   "title": "深交所发布LOF终止上市新规 明确商品期货LOF、QDII LOF应当终止上市",
@@ -12,16 +68,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2578805",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 6189217021346227318,
-  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响相关LOF流动性及投资者情绪。"
  },
@@ -117,17 +174,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 47.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7900f075b5ab",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 4690282101537252224,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响保险资管公司业务和风险偏好，进而影响相关投资产品表现。"
  },
@@ -170,18 +229,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b812beb527f4",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18292553714483935632,
-  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
+  "reason": "tier=55 ent=1['深交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=3"
  },
  {
   "id": "4746e81bd4a7460b",
@@ -399,18 +459,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "051e5bd304f5",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15340056552012344010,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary",
   "impact_ai": "新能源车销量可能增加，相关产业链受益。"
  },
@@ -1172,18 +1233,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a1fe2036a07b",
   "sources": [
    "新浪财经7×24",
    "中新网时政",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 304114237869025728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
  },
  {
   "id": "104fb87d15d63f86",
@@ -8147,11 +8209,12 @@
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "901319e8483b",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Investing.com"
   ],
   "pushed": false,
   "sh": 694294736618167607,
-  "reason": "tier=80 ent=2['russia', 'turkey'] pred=1 conv=0 combo=32 rel=40 sev=0 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=80 ent=2['russia', 'turkey'] pred=1 conv=0 combo=32 rel=40 sev=0 pct=0 op=Y spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响土耳其与美国的关系，进而影响两国在军事和贸易领域的合作。"
  },
@@ -157115,56 +157178,5 @@
   "reason": "tier=55 ent=1['纳斯达克'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响FFAI股价及衍生品交易。"
- },
- {
-  "id": "df186056c9a9630b",
-  "ts": "2026-12-30T07:58:02+08:00",
-  "title": "永兴银楼拍卖后仍在正常开放 后续或将翻新改造",
-  "title_zh": "永兴银楼拍卖后仍在正常开放 后续或将翻新改造",
-  "body": "【永兴银楼拍卖后仍在正常开放 后续或将翻新改造】12月28日下午，永兴银楼景区里没有排队检票的人群，只有附近几名游客零星走进景区。当地居民告诉记者，旅游旺季会有大巴车停在门口，很多旅游团来景区，但是最近天冷人比较少。附近商户也表示，夏季5-6月来银楼的游客较多，商店生意也比较好，冬季游客相对较少，生意也一般。",
-  "summary": "永兴银楼拍卖后继续营业，考虑翻新改造。",
-  "url": "https://finance.eastmoney.com/a/202612293967221528.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 30.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "a058a7928ace",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 13069315173944247918,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=Y spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "4d251075135fb664",
-  "ts": "2026-12-30T07:57:28+08:00",
-  "title": "FFAI今日宣布，公司对每股面值均为0.0001美元的A类普通股和B类普通股实施80合1反向拆股",
-  "title_zh": "FFAI宣布实施80合1反向拆股",
-  "body": "FFAI今日宣布，公司对每股面值均为0.0001美元的A类普通股和B类普通股实施80合1反向拆股。",
-  "summary": "FFAI宣布对A类和B类普通股实施80合1反向拆股。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiws0854054.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "5cc2f48349fe",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5975554794581940079,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "可能影响股价及交易量。"
  }
 ]
