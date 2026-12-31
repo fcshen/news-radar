@@ -230,6 +230,36 @@
   "engine": "primary"
  },
  {
+  "id": "af4b54dd1dd2aeef",
+  "ts": "2027-01-01T04:28:52+08:00",
+  "title": "Freeport-McMoRan stock backed by Goldman Sachs on copper tariff gains",
+  "title_zh": "自由港麦克莫兰股票获高盛支持，铜关税收益",
+  "body": "",
+  "summary": "高盛看好自由港麦克莫兰股票，因铜关税收益",
+  "url": "https://www.investing.com/news/analyst-ratings/freeportmcmoran-stock-backed-by-goldman-sachs-on-copper-tariff-gains-93CH-5109069",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 78.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "ce119054e976",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 13702563628407095973,
+  "reason": "tier=55 ent=1['goldman'] pred=1 conv=0 combo=26 rel=32 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "关税"
+  ],
+  "quiet_pending": true,
+  "engine": "primary",
+  "impact_ai": "铜价或受关税影响，相关期货和ETF可能波动"
+ },
+ {
   "id": "e1996f39ab7cd443",
   "ts": "2027-01-01T04:28:41+08:00",
   "title": "周四（12月31日）纽约尾盘，ICE美元指数涨0.44%，报107.468点，逼近2025年2月28日顶部107.661",
@@ -156818,31 +156848,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响期货市场合约供应。"
- },
- {
-  "id": "b8f927aa559c3750",
-  "ts": "2026-12-30T15:18:18+08:00",
-  "title": "国家卫生健康委今天（12月30日）举行新闻发布会，介绍2026年为民服务实事进展成效",
-  "title_zh": "国家卫生健康委介绍2026年为民服务进展",
-  "body": "国家卫生健康委医政司副司长李大川介绍，在2025年已有1500余个县提供心理门诊服务的基础上，国家卫生健康委进一步推动县级公立医院开设心理门诊，着力提高县域心理健康服务能力。在大家的共同努力下，全国又新增194个县提供心理门诊服务，县级心理门诊覆盖率已超过90%，新增的心理门诊已累计服务群众20余万人次，让人民群众在家门口就能享受优质、便捷、连续的心理健康服务。下一步，国家卫生健康委将持续推动各级公立精神专科建设，提升心理门诊医疗服务水平，为人民群众提供均衡普惠、优质高效的心理健康和精神卫生服务。（央视新闻）",
-  "summary": "国家卫生健康委推动县级公立医院开设心理门诊，新增194个县提供服务，覆盖率超90%，累计服务超20万人次。",
-  "url": "https://wallstreetcn.com/livenews/3223109",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "75f02b3df76a",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 82072853705533731,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能提升心理健康相关医疗概念股关注度"
  }
 ]
