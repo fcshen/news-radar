@@ -1,5 +1,55 @@
 [
  {
+  "id": "ffec9fabb7ca68d1",
+  "ts": "2026-12-31T23:02:14+08:00",
+  "title": "Drone strike near Zaporizhzhia nuclear plant kills worker, injures several others",
+  "title_zh": "扎波罗热核电站附近无人机袭击致一人死亡，多人受伤",
+  "body": "A drone strike near Ukraine’s Zaporizhzhia nuclear plant on Dec. 30 killed one plant worker and injured several others, the International Atomic Energy Agency said on Dec. 31. Director General Grossi urged Russia and Ukraine to keep military activity from jeopardizing nuclear safety, warning that activity near nuclear facilities raises the risk of an accident caused by miscalculation or error, whe",
+  "summary": "乌克兰扎波罗热核电站附近发生无人机袭击，造成一名工人死亡，多人受伤。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cc9f-813e-7dd3-b2ec-eca043e95bea",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": true,
+  "sh": 11277201956248935079,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "17943f424a6142d4",
+  "ts": "2026-12-31T23:02:08+08:00",
+  "title": "美国财政部拍卖四周期国债，得标利率4.18%，投标倍数2.99",
+  "title_zh": "",
+  "body": "拍卖八周期国债，得标利率4.29%，投标倍数2.73。",
+  "summary": "",
+  "url": "https://wallstreetcn.com/livenews/3224432",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 87.2,
+  "level": "L2",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "f1aef60570ee",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 7358080633320060906,
+  "reason": "tier=55 ent=2['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=4 op=N spread=0 burst=5",
+  "tries": 1
+ },
+ {
   "id": "a21b6fa3b653d0e9",
   "ts": "2026-12-31T23:00:23+08:00",
   "title": "美国牵头财团拟收购卢克石油100亿美元海外资产，交易不向俄政府支付现金",
@@ -146,17 +196,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.5,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "221f52ccadf2",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3914657634125150148,
-  "reason": "tier=55 ent=1['土耳其'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=2 burst=5"
+  "reason": "tier=55 ent=1['土耳其'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=Y spread=4 burst=5"
  },
  {
   "id": "b6cb3ec7f3addb1e",
@@ -272,17 +323,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "2e624f756d06",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7216264461336724105,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "刚果（金）安全局势影响当地矿业活动，可能影响相关中资企业投资和运营。"
  },
@@ -156926,66 +156978,5 @@
   "pushed": false,
   "sh": 14187412423528276734,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "e0d31226903c6e00",
-  "ts": "2026-12-30T12:11:27+08:00",
-  "title": "两家中国芯片供应商上市首日股价大涨",
-  "title_zh": "芯天下、曦华科技上市首日股价大涨",
-  "body": "周三登陆港交所的存储芯片制造商芯天下和AI芯片设计公司曦华科技分别一度飙升105%及110%，两公司之前分别通过IPO筹集了5.2202亿港元和4.511亿港元资金。此外，功率半导体以及音频芯片制造商瑶芯微周二上市首日收涨94%。",
-  "summary": "芯天下、曦华科技上市首日股价分别上涨105%、110%，瑶芯微上涨94%。",
-  "url": "https://wallstreetcn.com/livenews/3223006",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "d768cbd1ef4b",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1447034445355822404,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "半导体",
-   "芯片"
-  ],
-  "engine": "primary",
-  "impact_ai": "芯片行业关注度提升"
- },
- {
-  "id": "2de8159a8f0ec153",
-  "ts": "2026-12-30T12:10:28+08:00",
-  "title": "财联社12月30日电，WTI原油期货价格跌1.05%，报78.100美元/桶；布伦特原油期货价格跌1.12%，报86.2",
-  "title_zh": "财联社12月30日电，WTI原油期货价格跌1.05%，报78.100美元/桶；布伦特原油期货价格跌1.12%，报86.2",
-  "body": "财联社12月30日电，WTI原油期货价格跌1.05%，报78.100美元/桶；布伦特原油期货价格跌1.12%，报86.207美元/桶。",
-  "summary": "WTI和布伦特原油期货价格下跌，WTI报78.100美元/桶，布伦特报86.2美元/桶。",
-  "url": "https://api3.cls.cn/share/article/2576709?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "cls:2576709",
-  "sources": [
-   "财联社电报",
-   "金十数据",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 14274797805830075306,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
-  "watch_hits": [
-   "原油"
-  ],
-  "engine": "primary",
-  "impact_ai": "能源股可能承压"
  }
 ]
