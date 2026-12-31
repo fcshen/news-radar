@@ -41,16 +41,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a1fe2036a07b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 304114237869025728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "104fb87d15d63f86",
@@ -91,7 +92,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "345babbdc8e7",
@@ -99,11 +100,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9254552635783775034,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary",
   "impact_ai": "相关投资者需关注退市板块交易规则变化。"
  },
@@ -196,16 +198,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 49.2,
-  "level": "L0",
+  "score": 53.2,
+  "level": "L1",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "cls:2578781",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2026732008460263140,
-  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
   "watch_hits": [
    "证监会"
   ],
@@ -299,16 +303,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6e431e3356fd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 10089277200115436183,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "e4a22b89f92760d2",
@@ -2129,16 +2134,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 70.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "7f916ffab94c",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": true,
   "sh": 13599835848901256479,
-  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=4 burst=3",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响全球金融市场。"
@@ -6903,6 +6910,33 @@
   "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
+ },
+ {
+  "id": "2804cad9e3707f87",
+  "ts": "2026-12-31T17:46:30+08:00",
+  "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+  "title_zh": "伊朗警告：准备重返战争，特朗普考虑恢复打击",
+  "body": "DUBAI, Dec 31 (Reuters) - Iran warned on Thursday that it was ready for a return to open warfare after US President Donald Trump met top security officials to discuss next steps in the conflict including a possible resumption of military action.\"Do not threaten us. We are ready for war, more ready than any time before,\" said Foreign Minister Abbas Araqchi, 10 months after the war began with US and",
+  "summary": "伊朗警告准备重返战争，特朗普考虑恢复军事行动。",
+  "url": "https://www.al-monitor.com/originals/2026/12/iran-warns-it-ready-return-war-trump-said-mull-resuming-strikes",
+  "source": "中东观察AlMonitor",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 92.0,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "0c27ac92c71f",
+  "sources": [
+   "中东观察AlMonitor"
+  ],
+  "pushed": true,
+  "sh": 11796268357009016887,
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=3",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张，可能影响能源市场及全球股市。"
  },
  {
   "id": "06d7fdb291a82779",
@@ -157131,31 +157165,5 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "险资权益配置变化可能影响股市资金流向。"
- },
- {
-  "id": "81a4521966ddcd3d",
-  "ts": "2026-12-30T07:39:11+08:00",
-  "title": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
-  "title_zh": "冰雪游、跨境游持续升温 中转组合航线机票或有“捡漏”机会",
-  "body": "北方冰雪季如约而至，深圳机场迎来大批“追雪旅客”。不少市民打包好羽绒服、雪地靴，奔赴哈尔滨、雪乡、长白山、崇礼、阿勒泰等冰雪目的地，冰雪航线成为近期航司运营亮点之一。",
-  "summary": "深圳机场迎来追雪旅客，冰雪航线成为航司运营亮点。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756966.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "6d93ae116e74",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 17321607894168406443,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "旅游相关股票可能受益"
  }
 ]
