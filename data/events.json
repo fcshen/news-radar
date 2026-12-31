@@ -1,5 +1,31 @@
 [
  {
+  "id": "4dd9b47c2a6a3e8e",
+  "ts": "2027-01-01T02:51:09+08:00",
+  "title": "美国国债在月末延续跌势 期货成交量巨大",
+  "title_zh": "美国国债在月末延续跌势 期货成交量巨大",
+  "body": "财联社1月1日电，在月末临近提前收盘之际，各期限美国国债收益率进一步攀升，日内涨幅均达到至少10个基点，国债期货成交量显著放大。2027年3月到期的10年期美国国债期货在纽约时间12:57至13:02期间成交约39.2万份合约，相当于过去一个月日均成交量约165万份的近四分之一。",
+  "summary": "美国国债收益率攀升，期货成交量放大，10年期国债期货交易活跃。",
+  "url": "https://api3.cls.cn/share/article/2579061?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "cls:2579061",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 13775530475582002991,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "美债走弱可能影响全球市场情绪，需关注其对A股、ETF及期货市场的影响。"
+ },
+ {
   "id": "71dbe92a36487f5f",
   "ts": "2027-01-01T02:46:25+08:00",
   "title": "MSNBC reports that Trump said Cuban drones pose no danger if the U.S. is aware o",
@@ -38,16 +64,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e5898baa26fe",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3665427481906211885,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "d9c959d06a0055f8",
@@ -156864,32 +156891,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响日本经济政策及市场预期。"
- },
- {
-  "id": "87032e06cdd164d4",
-  "ts": "2026-12-30T14:40:51+08:00",
-  "title": "商务部公布2027年度符合申领汽车、摩托车、非公路用两轮摩托车和全地形车出口许可证条件企业名单",
-  "title_zh": "商务部公布2027年度汽车等出口许可证企业名单",
-  "body": "商务部公布2027年度符合申领汽车、摩托车、非公路用两轮摩托车和全地形车出口许可证条件企业名单。",
-  "summary": "商务部发布2027年汽车、摩托车等出口许可证企业名单。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyue9304394.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "34fcd3f65118",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9077544691887068941,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary",
-  "impact_ai": "出口企业名单可能影响相关行业公司股价。"
  }
 ]
