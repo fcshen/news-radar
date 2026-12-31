@@ -1,5 +1,55 @@
 [
  {
+  "id": "74f07b9cd37ad03f",
+  "ts": "2026-12-31T23:37:28+08:00",
+  "title": "Subaru to end Japan sales of Impreza after 35-year run, pivoting to SUVs",
+  "title_zh": "斯巴鲁结束Impreza在日本销售，转向SUV",
+  "body": "",
+  "summary": "斯巴鲁宣布结束35年Impreza在日本的销售，专注于SUV市场。",
+  "url": "https://asia.nikkei.com/business/automobiles/subaru-to-end-japan-sales-of-impreza-after-35-year-run-pivoting-to-suvs",
+  "source": "Nikkei Asia",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "454996ff7b3d",
+  "sources": [
+   "Nikkei Asia"
+  ],
+  "pushed": false,
+  "sh": 115547682528168213,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "汽车行业调整或影响相关零部件供应商"
+ },
+ {
+  "id": "6554b7439595e87b",
+  "ts": "2026-12-31T23:36:35+08:00",
+  "title": "2至5年期美国国债收益率延续攀升势头，触及日内高点",
+  "title_zh": "",
+  "body": "2至5年期美国国债收益率延续攀升势头，触及日内高点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzywu8809149.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "4fee705722d6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16399878692667000769,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "8e7c38a6fc576773",
   "ts": "2026-12-31T23:35:12+08:00",
   "title": "央行：本次中国人民银行法修改健全了货币政策和宏观审慎政策双支柱调控框架",
@@ -152,7 +202,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2578999",
@@ -160,11 +210,12 @@
    "财联社电报",
    "金十数据",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18341618696938908578,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "天然气价格波动可能影响相关能源股及期货价格。"
  },
@@ -3448,7 +3499,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c5c3300cd199",
@@ -3457,11 +3508,12 @@
    "华尔街见闻",
    "财联社电报",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 12968334315450958651,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=8 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=10 burst=5"
  },
  {
   "id": "07a1dff45af786f4",
@@ -156945,57 +156997,5 @@
   "pushed": false,
   "sh": 10132447006647782081,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a147ee6504a885c1",
-  "ts": "2026-12-30T12:59:02+08:00",
-  "title": "公司的大股东在解禁后有无减持计划？博盈特焊回应",
-  "title_zh": "公司的大股东在解禁后有无减持计划？博盈特焊回应",
-  "body": "有投资者向博盈特焊（301468.SZ）提问，2026年公司股价跌了44%，2027年1月25日公司四成的股票将解禁，公司的大股东在解禁后有无减持计划，有无维护股价的方案？12月30日，公司回答表示，截至目前，公司未收到大股东的减持计划。",
-  "summary": "博盈特焊回应投资者提问，称未收到大股东减持计划。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunq1427424.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "386eadb19ad2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2341145600988714349,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能引发投资者关注公司股价走势。"
- },
- {
-  "id": "31b8886406c51fe0",
-  "ts": "2026-12-30T12:58:37+08:00",
-  "title": "元旦临近上海G40长江隧道将迎出城高峰，预计明日14时起出现缓行",
-  "title_zh": "元旦临近上海G40长江隧道将迎出城高峰，预计明日14时起出现缓行",
-  "body": "2027年元旦小长假临近，作为连接上海市区与崇明、启东方向的重要交通枢纽，G40长江隧道以及周边的G1503高东收费站、S20外环高速、五洲大道等沿线关键道路及节点，也将迎来出行高峰。12月30日，记者从上海市公安局浦东分局获悉，2026年12月31日至2027年1月3日，G40长江隧道进出总车流量预计将达到34万辆次，较2026年上涨3.03%。其中，出城总流量约17.3万辆次，出城流量最高日为12月31日，当日流量约5.7万辆次；进城总流量约16.7万辆次，进城流量最高日为1月3日，当日流量约5.5万辆次。（澎湃）",
-  "summary": "元旦假期临近，上海G40长江隧道预计12月31日迎来出城高峰，出现缓行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwunk5220614.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "5d925153f011",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 811649382143007258,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "交通拥堵可能影响部分物流公司业绩"
  }
 ]
