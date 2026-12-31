@@ -93,18 +93,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "8515e48ae262",
   "sources": [
    "同花顺7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 7651914836618035233,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "汇率变动可能影响跨境投资和贸易"
  },
@@ -228,16 +229,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "c63dcbde6c74",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11940444930446520742,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=4",
   "watch_hits": [
    "证监会"
   ],
@@ -2560,17 +2562,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 38.5,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "79cdd40d16d8",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 4947441593436302783,
-  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=4",
+  "reason": "tier=55 ent=3['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -10988,17 +10991,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 60.2,
+  "score": 62.2,
   "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "f59939c8fd34",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 8085932565438473090,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，影响风险资产表现。"
  },
