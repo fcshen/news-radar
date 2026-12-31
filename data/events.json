@@ -1,5 +1,55 @@
 [
  {
+  "id": "b316066ed16e2387",
+  "ts": "2026-12-31T19:13:24+08:00",
+  "title": "印度各邦将786亿卢比的短期票据置换为期限更长的票据",
+  "title_zh": "",
+  "body": "印度各邦将786亿卢比的短期票据置换为期限更长的票据。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqie0374466.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6d31922c355e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13992169881830777656,
+  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "f22de698ce19d7e1",
+  "ts": "2026-12-31T19:13:05+08:00",
+  "title": "习近平：当今世界变乱交织",
+  "title_zh": "习近平：当今世界变乱交织",
+  "body": "中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。我们在上合、金砖、G20等国际场合阐发中国主张，四大全球倡议汇聚广泛共识。国际上的新朋老友纷至沓来，亚太经合组织深圳会议发出共促繁荣的时代强音。汉字的“人”，是一个相互支撑的形状。中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。（央视新闻）",
+  "summary": "习近平强调国际形势复杂，中俄美三国元首会晤，中国在国际场合发表主张，推动全球稳定。",
+  "url": "https://wallstreetcn.com/livenews/3224310",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "489d89fd1797",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1918709915322076684,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "国际关系变化可能影响全球金融市场稳定。"
+ },
+ {
   "id": "8a45bcbf882890c8",
   "ts": "2026-12-31T19:12:46+08:00",
   "title": "习近平：中华儿女无论身在何方 血脉始终相连",
@@ -380,18 +430,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "cls:2578814",
   "sources": [
    "财联社电报",
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 938648756892786806,
-  "reason": "tier=55 ent=1['上交所'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=1['上交所'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=3",
   "watch_hits": [
    "证监会"
   ],
@@ -2292,7 +2343,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a1fe2036a07b",
@@ -2300,11 +2351,14 @@
    "新浪财经7×24",
    "中新网时政",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "财联社电报",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 304114237869025728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=3"
  },
  {
   "id": "104fb87d15d63f86",
@@ -157110,55 +157164,5 @@
   "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "小鹏汽车股价可能受此消息影响波动。"
- },
- {
-  "id": "cebfd35667768c3b",
-  "ts": "2026-12-30T08:12:52+08:00",
-  "title": "别被“死亡交叉”吓到，更别被表面反弹骗到，市场广度仍弱，股债联动才是下一阶段的暗线",
-  "title_zh": "",
-  "body": "点击查看...",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/238805",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3143e1e5d0c3",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10371255589861717175,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
- },
- {
-  "id": "43511dd4e3e769ed",
-  "ts": "2026-12-30T08:12:49+08:00",
-  "title": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
-  "title_zh": "四类贷款贴息政策优化调整，惠及企业和居民",
-  "body": "财政金融协同促内需政策，是今年创新宏观调控、扩大有效需求的重要举措。财政部、国家发展改革委等六部门昨天(29日)发布通知，明确自明年1月1日起，延续并优化实施财政金融协同促内需政策。根据通知，中小微企业、设备更新、服务业经营主体和个人消费等四类贷款贴息政策延续实施到明年12月31日。同时，增加经办机构，并拓展政策支持范围。持续优化的一揽子举措，将如何惠及企业和居民？",
-  "summary": "财政部等六部门发布通知，延续并优化四类贷款贴息政策，支持中小微企业、设备更新、服务业和个人消费。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "c557250fe884",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 11819331407582721304,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "可能提振相关行业企业融资，影响相关ETF和期货市场。"
  }
 ]
