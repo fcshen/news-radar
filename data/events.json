@@ -1,5 +1,30 @@
 [
  {
+  "id": "0bbe17a9685d2557",
+  "ts": "2027-01-01T06:35:16+08:00",
+  "title": "Ukrainian President Zelenskiy: We will work to make ballistic missile use routin",
+  "title_zh": "乌克兰总统泽连斯基：我们将使弹道导弹使用常规化",
+  "body": "",
+  "summary": "乌克兰总统泽连斯基表示，将努力使弹道导弹使用常规化。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2ce3e-4333-7772-a641-e3bfc59b7da9",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 2951528066637453571,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "de3101c8adc82f2b",
   "ts": "2027-01-01T06:34:52+08:00",
   "title": "一张图看懂2026年环球资产表现：油气价格飙升、美元强势回归、黄金黯然失色",
@@ -103,6 +128,32 @@
   "sh": 14162995308700772512,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=Y spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "d2e32eabb57276cd",
+  "ts": "2027-01-01T06:32:13+08:00",
+  "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+  "title_zh": "The Block：加密货币风险投资2026年下降40%，交易规模更大",
+  "body": "Prediction markets accounted for 27% of crypto venture funding in 2026, according to The Block Pro data dashboard.",
+  "summary": "2026年加密货币风险投资下降40%，交易规模扩大。",
+  "url": "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118",
+  "source": "The Block",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
+  "cluster_id": "61206800de5e",
+  "sources": [
+   "The Block"
+  ],
+  "pushed": false,
+  "sh": 5136799096900562348,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响加密货币市场情绪，间接影响相关ETF表现。"
  },
  {
   "id": "75c3c0ea48b48a47",
@@ -1318,16 +1369,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e35a367977b2",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9426024863722279268,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "eb3e938c81de3dfd",
@@ -156837,55 +156889,5 @@
   "pushed": false,
   "sh": 2867050170336712974,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=1"
- },
- {
-  "id": "0cd287b13ef9ba74",
-  "ts": "2026-12-30T15:52:20+08:00",
-  "title": "ST嘉应：内控整改推进中 或面临退市风险警示",
-  "title_zh": "ST嘉应：内控整改推进中 或面临退市风险警示",
-  "body": "ST嘉应公告称，因2025年度内部控制审计报告被出具否定意见，公司股票已被实施其他风险警示。若下一个会计年度财务报告内部控制仍被出具无法表示意见或者否定意见的审计报告，公司股票将会被实施退市风险警示。目前公司正推进内控整改工作，生产经营一切正常，将至少每月披露一次相关进展及风险提示公告，直至相应情形消除或被实施退市风险警示，敬请投资者注意投资风险。",
-  "summary": "ST嘉应内部控制审计报告被出具否定意见，股票实施其他风险警示。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyue9370849.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "a38974ab8861",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 5976006842002200094,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=8 sev=15 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "ST嘉应退市风险增加，投资者需关注相关股票及ETF表现。"
- },
- {
-  "id": "fe10d5129bd0a73a",
-  "ts": "2026-12-30T15:52:00+08:00",
-  "title": "国家卫生健康委：全国三级公立综合医院均已提供健康体重管理门诊服务",
-  "title_zh": "",
-  "body": "国家卫生健康委今天（30日）举行新闻发布会，介绍2026年为民服务实事进展成效。国家卫生健康委医政司副司长李大川介绍，推进医疗机构提供健康体重管理门诊服务，是减少慢性病发生发展、提高人民群众健康水平的重要举措。国家卫生健康委将提供健康体重管理门诊服务纳入卫生健康系统为民服务实事项目，持续优化群众就医体验。截至2026年11月，全国三级公立综合医院均已提供健康体重管理门诊服务，服务内容包括提供健康咨询服务，开展膳食、运动、精神心理支持等生活方式干预，以及药物治疗和手术干预等。各地落实国家卫生健康委部署要求，结合实际采取有力措施推进健康体重管理门诊建设与管理工作。例如，上海市制定体重管理门诊建设与管理指引，推动体重管理规范化、标准化、同质化。甘肃省在公立三级综合医院全面设置健康体重管理门诊的基础上，组织全省216家二级以上公立医院设置健康体重管理门诊，实现二、三级公立综合医院全覆盖。据统计，截",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261230/c683424001.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "2bc206311843",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 190071239167027040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
