@@ -38,16 +38,46 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f56cd1387581",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 9253781971501185720,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
+ },
+ {
+  "id": "8ab6d944eb499c68",
+  "ts": "2026-12-31T20:52:18+08:00",
+  "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+  "title_zh": "特朗普对精炼铜进口征税，铜价飙升",
+  "body": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
+  "summary": "特朗普自1月1日起对精炼铜进口征收15%关税，2028年增至30%，铜期货价格上涨。",
+  "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+  "source": "CNBC Top",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "79dbdca32fa6",
+  "sources": [
+   "CNBC Top"
+  ],
+  "pushed": true,
+  "sh": 17990025084960169773,
+  "reason": "tier=80 ent=1['trump'] pred=3 conv=0 combo=36 rel=27 sev=0 pct=12 op=N spread=0 burst=1",
+  "watch_hits": [
+   "关税"
+  ],
+  "engine": "primary",
+  "impact_ai": "可能影响铜相关产业链公司股价及期货价格。"
  },
  {
   "id": "dee9250e704cfd07",
@@ -157044,32 +157074,6 @@
   "pushed": false,
   "sh": 2346032929675838542,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "03795e4185caddaf",
-  "ts": "2026-12-30T10:19:38+08:00",
-  "title": "国台办回应民进党歪曲抹黑“一国两制”：绝不允许",
-  "title_zh": "国台办回应民进党歪曲抹黑“一国两制”：绝不允许",
-  "body": "国务院台办今天（30日）举行例行新闻发布会。针对台陆委会近日就“一国两制”发布的有关言论，发言人朱凤莲表示，民进党当局歪曲抹黑“一国两制”，为的是推行“台独”分裂，欺骗台湾民众，煽动“反中抗中”有关言论，完全是危言耸听、混淆视听。香港回归祖国29年、澳门回归祖国27年来，“一国两制”实践取得了举世公认的成功。对外交往和国际影响持续扩大，充分彰显出“一国两制”的显著制度优势和强大的生命力。“和平统一、一国两制”是解决台湾问题的基本方针，也是实现国家统一的最佳方式。“一国两制”在台湾的具体实现形式会充分考虑台湾的现实情况，充分照顾台湾同胞的利益和感情。需要强调的是制度不同不是统一的障碍，更不是分裂的借口。我们愿意为和平统一创造广阔的空间，但绝不允许任何人、任何势力打着所谓“民主自由”的幌子分裂国家。",
-  "summary": "国台办发言人表示，民进党歪曲“一国两制”，称其为危言耸听。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwqek9378105.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 41.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "7d22207c3af6",
-  "sources": [
-   "新浪财经7×24",
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 5691904437020577117,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  }
 ]
