@@ -250,16 +250,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2577933",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5076194642036048171,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4",
   "watch_hits": [
    "原油"
   ]
@@ -277,18 +278,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9a2fca93f44a",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14126631494588375938,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "df14249020aa1c6f",
@@ -328,16 +330,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "19167b5fefcd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12649217916469511297,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=4",
   "engine": "primary"
  },
  {
@@ -546,6 +550,33 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "公司薪酬结构或影响业绩预期。"
+ },
+ {
+  "id": "e3c4fee73d12d53c",
+  "ts": "2026-12-31T08:59:00+08:00",
+  "title": "主动ETF减持京东方A、中国重汽、立讯精密",
+  "title_zh": "主动ETF减持京东方A、中国重汽、立讯精密",
+  "body": "【主动ETF减持京东方A、中国重汽、立讯精密】今日共18只主动ETF披露申购赎回清单（PCF）。根据上述ETF申赎清单整理，12月30日，本期遭主动ETF减持的个股共480只，包括京东方A、中国重汽、立讯精密、赛轮轮胎、招商轮船、渝农商行、唐山港、青岛银行、水晶光电、帝尔激光等。减仓力度居首的是京东方A。",
+  "summary": "主动ETF减持京东方A、中国重汽、立讯精密等个股。",
+  "url": "https://finance.eastmoney.com/a/202612313968848731.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 71.2,
+  "level": "L2",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "8bb0471e3d79",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": true,
+  "sh": 349425769743649164,
+  "reason": "tier=55 ent=1['京东'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "相关个股股价可能受影响。"
  },
  {
   "id": "53b17c215cd22749",
@@ -1349,17 +1380,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "1ba63d729778",
   "sources": [
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 11900948336259300545,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "公募基金权益配置意愿增强，或影响股市资金流向。"
  },
@@ -156532,29 +156564,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响公司重整进程及股价波动"
- },
- {
-  "id": "14390e09b240c957",
-  "ts": "2026-12-29T18:07:13+08:00",
-  "title": "阿布扎比房地产中心与ADGM推出新的指数化框架，自2027年1月1日起生效",
-  "title_zh": "",
-  "body": "阿布扎比房地产中心与ADGM推出新的指数化框架，自2027年1月1日起生效。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvaca9731328.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "6132ca204a34",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 9394761953911023490,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
