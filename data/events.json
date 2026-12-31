@@ -1,5 +1,35 @@
 [
  {
+  "id": "27322ae69cf0dcd7",
+  "ts": "2026-12-31T15:15:10+08:00",
+  "title": "精炼铜关税落地触发金属联动，国际现货黄金短线修复并非趋势反转，白银空头陷阱条件具备但信号未现，美联储过度紧缩风险已在上升",
+  "title_zh": "",
+  "body": "......",
+  "summary": "",
+  "url": "https://xnews.jin10.com/details/238963",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 94.2,
+  "level": "L2",
+  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
+  "cluster_id": "90c50e4ec49f",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 205874677498417710,
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=40 sev=8 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "美联储",
+   "黄金",
+   "关税"
+  ],
+  "tries": 1
+ },
+ {
   "id": "2c0b15e66589a972",
   "ts": "2026-12-31T15:13:31+08:00",
   "title": "商务部发布关于印发《2027年甘草及甘草制品出口配额第一次招标中标企业名单及其额度表》的通知",
@@ -62,16 +92,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c06fac03fc54",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 12146841645167395688,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -398,18 +429,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f17e3be001b3",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6088259921037502816,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "可能加强金融监管，影响市场稳定性"
  },
@@ -1446,20 +1478,22 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2578378",
   "sources": [
    "财联社电报",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 10526602373071147589,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
-  "impact_ai": "期货市场涨势可能影响相关产业链股票表现。"
+  "impact_ai": "期货市场涨势可能影响相关产业链股票表现。",
+  "tries": 1
  },
  {
   "id": "5fc2a5e580b645b9",
@@ -156937,31 +156971,5 @@
   "pushed": false,
   "sh": 9955999071215314232,
   "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "dfffab9bdb367ca3",
-  "ts": "2026-12-29T22:22:12+08:00",
-  "title": "美国总统特朗普表示，最后1400名战俘将在白俄罗斯进行交换",
-  "title_zh": "",
-  "body": "美国总统特朗普表示，最后1400名战俘将在白俄罗斯进行交换。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnsy5490297.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 41.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3c1e2b22c28a",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 6187474055301469530,
-  "reason": "tier=55 ent=2['俄罗斯', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=4 burst=5"
  }
 ]
