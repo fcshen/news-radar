@@ -1,5 +1,31 @@
 [
  {
+  "id": "8b08372b42bd57d6",
+  "ts": "2026-12-31T19:11:05+08:00",
+  "title": "The Shanghai Futures Exchange said recent volatility in international conditions",
+  "title_zh": "上海期货交易所：国际条件近期波动",
+  "body": "",
+  "summary": "上海期货交易所指出，近期国际市场波动较大。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cbcb-e23a-7dd3-b2e9-b0a419c1db8b",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 9509236990233633891,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "可能影响市场情绪，需关注相关品种波动。"
+ },
+ {
   "id": "0fc4ff51d66c5941",
   "ts": "2026-12-31T19:10:40+08:00",
   "title": "海川智能：郑锦康9.13%股份表决权恢复",
@@ -105,6 +131,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "国际关系影响可能间接影响金融市场情绪。"
+ },
+ {
+  "id": "6329a4110cb76422",
+  "ts": "2026-12-31T19:10:13+08:00",
+  "title": "12月31日上午，上海市交通委会同市公安局、市市场监管局等部门，约谈滴滴、享道、T3、曹操、高德等10家重点网约车、聚合",
+  "title_zh": "12月31日上午，上海市交通委会同市公安局、市市场监管局等部门，约谈滴滴、享道、T3、曹操、高德等10家重点网约车、聚合平台",
+  "body": "平台。会上，市交通委通报了近期运行情况，市公安局、市市场监管局分别通报了交通管理、价格监管等有关情况。",
+  "summary": "上海市交通委等部门约谈10家网约车平台，通报运行及监管情况。",
+  "url": "https://wallstreetcn.com/livenews/3224302",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "666a10687ecf",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 13883709724152725652,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "可能影响相关网约车公司股价及行业监管政策预期。"
  },
  {
   "id": "ce2a9ed20f992588",
@@ -245,7 +297,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 88.2,
+  "score": 90.2,
   "level": "L2",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "219e973f3ab7",
@@ -253,11 +305,12 @@
    "华尔街见闻",
    "同花顺7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 6336214835924494034,
-  "reason": "tier=55 ent=1['上交所'] pred=2 conv=0 combo=31 rel=14 sev=15 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=1['上交所'] pred=2 conv=0 combo=31 rel=14 sev=15 pct=0 op=N spread=8 burst=3",
   "tries": 1
  },
  {
@@ -273,17 +326,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6bf88352729a",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 6601243917928378741,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响相关网约车和聚合平台股价表现。"
  },
@@ -917,7 +971,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7900f075b5ab",
@@ -925,11 +979,12 @@
    "金十数据",
    "新浪财经7×24",
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4690282101537252224,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=23 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary",
   "impact_ai": "可能影响保险资管公司业务和风险偏好，进而影响相关投资产品表现。"
  },
@@ -157104,57 +157159,5 @@
   "sh": 3524882875730516501,
   "reason": "tier=55 ent=1['hezbollah'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
- },
- {
-  "id": "7a37187eebc96fa4",
-  "ts": "2026-12-30T08:06:52+08:00",
-  "title": "伊拉克真主旅称，伊拉克总理与该组织秘书长的会晤“挫败了制造不和的企图”",
-  "title_zh": "",
-  "body": "伊拉克真主旅称，伊拉克总理与该组织秘书长的会晤“挫败了制造不和的企图”。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwiwu1442702.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "f601e6f03ccd",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 8856960065499360850,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
- },
- {
-  "id": "786f19203b75fd5b",
-  "ts": "2026-12-30T08:06:00+08:00",
-  "title": "减轻骑手参保负担 美团宣布加大社保补贴",
-  "title_zh": "减轻骑手参保负担 美团宣布加大社保补贴",
-  "body": "【减轻骑手参保负担 美团宣布加大社保补贴】12月29日，美团公布2026年骑手保障工作进展及2027年保障计划。2027年，美团将进一步拓展“骑手大病关怀计划”的医疗保障范围，覆盖肿瘤、失聪、严重慢性肾衰竭、新生儿疾病等近200种急慢性病症。",
-  "summary": "美团宣布2027年扩大骑手医疗保障范围，覆盖近200种病症。",
-  "url": "https://finance.eastmoney.com/a/202612293967212290.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "1a8c6f9ec9bd",
-  "sources": [
-   "东方财富7×24",
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 9330986173323519937,
-  "reason": "tier=55 ent=1['美团'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
-  "engine": "primary",
-  "impact_ai": "骑手保障计划或影响美团成本及盈利预期。"
  }
 ]
