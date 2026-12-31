@@ -1,5 +1,58 @@
 [
  {
+  "id": "b75eaa5705c110a5",
+  "ts": "2027-01-01T06:17:27+08:00",
+  "title": "美国能源信息署数据显示，10月份美国成品油出口总量降至每日362万桶，9月份为每日369万桶",
+  "title_zh": "美国能源信息署：10月美成品油出口降",
+  "body": "美国能源信息署数据显示，10月份美国成品油出口总量降至每日362万桶，9月份为每日369万桶。",
+  "summary": "美国10月成品油出口量环比下降7万桶/日。",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharus0064569.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "76037426510c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 396417686302396341,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响国际油价及能源类ETF表现。"
+ },
+ {
+  "id": "e560ba5fb2584afc",
+  "ts": "2027-01-01T06:16:11+08:00",
+  "title": "据华尔街日报：加拿大央行行长建议民众储备应急现金，随后引发创纪录的银行取现潮",
+  "title_zh": "",
+  "body": "据华尔街日报：加拿大央行行长建议民众储备应急现金，随后引发创纪录的银行取现潮。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 47.2,
+  "level": "L0",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "7dbcb342f086",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14926711013088992744,
+  "reason": "tier=55 ent=1['央行'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=1",
+  "watch_hits": [
+   "央行"
+  ]
+ },
+ {
   "id": "adfb6a28264d8c37",
   "ts": "2027-01-01T06:14:19+08:00",
   "title": "EIA: U.S. crude oil production rose by 288,000 b/d in October to 13.64 mln b/d,",
@@ -41,17 +94,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "64b8c5fc0807",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15117486121789596477,
-  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['EIA', 'eia'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=N spread=4 burst=1",
   "watch_hits": [
    "原油"
   ],
@@ -205,16 +259,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "b9d5c15dcb65",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6370751947394619184,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -156797,55 +156852,5 @@
   "pushed": false,
   "sh": 8088346781846633952,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "ca55a01bcaeb8b28",
-  "ts": "2026-12-30T15:48:08+08:00",
-  "title": "汉桑科技(301491)：汉桑科技：关于更换持续督导保荐代表人的公告",
-  "title_zh": "",
-  "body": "汉桑科技(301491)：汉桑科技：关于更换持续督导保荐代表人的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-30/2545cd1d-fe93-4d09-99fa-739047ecea93.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "bc15feddb812",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 1213299777422127176,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "1031f67b126eb417",
-  "ts": "2026-12-30T15:48:05+08:00",
-  "title": "绿康生化：旧厂区将于12月31日全面停产搬迁",
-  "title_zh": "绿康生化：旧厂区将于12月31日全面停产搬迁",
-  "body": "【绿康生化：旧厂区将于12月31日全面停产搬迁】绿康生化(002868.SZ)公告称，公司旧厂区将于2026年12月31日实施全面关停，相关产能将迁移至浦潭厂区并同步开展设备与设施升级改造。此前公司已审议通过土地收储及搬迁技改项目，收储价款为1.87亿元。",
-  "summary": "绿康生化旧厂区将于12月31日停产搬迁，产能转移至浦潭厂区。",
-  "url": "https://finance.eastmoney.com/a/202612303967971318.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "a9aef624ed03",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 9370497012283642024,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响公司短期业绩及产能布局。"
  }
 ]
