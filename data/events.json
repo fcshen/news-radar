@@ -1,5 +1,30 @@
 [
  {
+  "id": "fb3b4c70fbe791e1",
+  "ts": "2026-12-31T15:25:23+08:00",
+  "title": "截至12月31日，上海市新增14款已完成登记的生成式人工智能服务，累计已完成302款生成式人工智能服务登记",
+  "title_zh": "截至12月31日，上海市新增14款已完成登记的生成式人工智能服务，累计已完成302款生成式人工智能服务登记",
+  "body": "截至12月31日，上海市新增14款已完成登记的生成式人工智能服务，累计已完成302款生成式人工智能服务登记。",
+  "summary": "上海市新增14款生成式AI服务登记，累计302款。",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfziza8836638.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "862736e4bf50",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16496365091730609529,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "1e0c93b6a519273d",
   "ts": "2026-12-31T15:24:47+08:00",
   "title": "国防部：中方支持古巴捍卫国家主权",
@@ -24,6 +49,58 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "国际关系紧张可能影响全球市场情绪。"
+ },
+ {
+  "id": "cacb3f5ccbe95556",
+  "ts": "2026-12-31T15:24:47+08:00",
+  "title": "China's Ministry of Industry and Information Technology warned of attacks that t",
+  "title_zh": "中国工信部警告网络攻击",
+  "body": "",
+  "summary": "中国工业和信息化部警告网络攻击风险。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cafc-b179-7dd3-b2e5-9f068c33f794",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 78.2,
+  "level": "L2",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": true,
+  "sh": 10087163673157322768,
+  "reason": "tier=55 ent=1['ustr'] pred=2 conv=0 combo=31 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响网络安全相关板块表现。"
+ },
+ {
+  "id": "5f13c9f372948497",
+  "ts": "2026-12-31T15:24:23+08:00",
+  "title": "Who can hold the US accountable for the Havana strike?",
+  "title_zh": "谁可以问责美国对哈瓦那袭击？",
+  "body": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+  "summary": "联合国不应允许安理会常任理事国以否决权作为免罪许可证。",
+  "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "2b2838c9c1bc",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1104543453059509781,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "6375432cbd91bc79",
@@ -142,18 +219,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "cls:2578432",
   "sources": [
    "财联社电报",
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15030325442788675922,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "AI治理政策可能影响相关行业监管和投资环境"
  },
@@ -670,6 +748,31 @@
   "tries": 1
  },
  {
+  "id": "411a91cd97db1f3f",
+  "ts": "2026-12-31T15:14:10+08:00",
+  "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+  "title_zh": "苏丹街头，2027年战争临近，统一希望破灭",
+  "body": "Sudanese families want to return home, reopen businesses, and get their children back to school.",
+  "summary": "苏丹民众渴望回归家园，恢复生意，孩子重返校园。",
+  "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "95c193161f3d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 10049839794348966424,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "2c0b15e66589a972",
   "ts": "2026-12-31T15:13:31+08:00",
   "title": "商务部发布关于印发《2027年甘草及甘草制品出口配额第一次招标中标企业名单及其额度表》的通知",
@@ -944,17 +1047,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "eb5aa010fa49",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 6878402338904469915,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "航空股或受影响"
  },
@@ -1013,6 +1117,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "航运指数上涨，可能影响相关航运股及港口股表现。"
+ },
+ {
+  "id": "011f1df8eb2af605",
+  "ts": "2026-12-31T15:10:20+08:00",
+  "title": "Man United end year on a high as confidence returns with back-to-back wins",
+  "title_zh": "曼联连续两场胜利信心回升，排名升至第15",
+  "body": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
+  "summary": "曼联连续战胜桑德兰和诺丁汉森林，排名上升至第15位。",
+  "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "8b2d00201a48",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 987319773442488221,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "0d4fa9d98d70e9a7",
@@ -1228,6 +1357,31 @@
   "pushed": false,
   "sh": 850556561822892419,
   "reason": "tier=55 ent=1['congress'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "7681ed79eded2ab7",
+  "ts": "2026-12-31T15:07:48+08:00",
+  "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
+  "title_zh": "秘鲁萨满呼吁和平，警告2027年将发生自然灾害",
+  "body": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
+  "summary": "秘鲁萨满团体呼吁美古和平，并预测2027年可能发生自然灾害。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "1e63622a7d9d",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2010566324743253504,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
  },
  {
@@ -156848,163 +157002,5 @@
   ],
   "engine": "primary",
   "impact_ai": "航空、半导体、网络股相关ETF可能受影响，需关注相关板块波动。"
- },
- {
-  "id": "8f5a2a24fbf7bd73",
-  "ts": "2026-12-29T22:35:42+08:00",
-  "title": "U.S. stocks open mixed as Dow gains, S&P 500 slips amid Cuba, China chip concerns",
-  "title_zh": "美国股市开盘涨跌互现：道指上涨，标普500指数下跌，受古巴和中国芯片担忧影响",
-  "body": "",
-  "summary": "美国股市开盘涨跌不一，道琼斯指数上涨，标普500指数下跌，受古巴和中国芯片相关担忧影响。",
-  "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "070b9c1b0895",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5460553184982714625,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "芯片"
-  ],
-  "engine": "primary",
-  "impact_ai": "关注相关芯片股表现，可能影响科技板块走势。"
- },
- {
-  "id": "b5520f57a5033727",
-  "ts": "2026-12-29T22:34:56+08:00",
-  "title": "财联社12月29日电，量子计算公司IonQ将被纳入标普中型股400指数，该公司股价上涨12.4%。",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://api3.cls.cn/share/article/2576214?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2576214",
-  "sources": [
-   "财联社电报",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 2388566550213522362,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=5"
- },
- {
-  "id": "70bfbefd9082de60",
-  "ts": "2026-12-29T22:33:54+08:00",
-  "title": "【电报解读】该细分领域是人形机器人的“能力之巅，量产之关”，随着产品持续迭代及产业链配套体系逐步完善，产业化进程有望加速，这家公司已具备规模化量产的基本条件",
-  "title_zh": "【电报解读】人形机器人细分领域：能力之巅，量产之关，产业化加速",
-  "body": "该细分领域是人形机器人的“能力之巅，量产之关”，随着产品持续迭代及产业链配套体系逐步完善，产业化进程有望加速，这家公司已具备规模化量产的基本条件，另一家已获得部分客户的小批量订单。",
-  "summary": "人形机器人细分领域产品迭代，产业链完善，一家公司具备规模化量产条件，另一家获小批量订单。",
-  "url": "https://api3.cls.cn/share/article/2576205?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "cls:2576205",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 17307694322342674380,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "相关概念股或受提振"
- },
- {
-  "id": "3063751976d5cec4",
-  "ts": "2026-12-29T22:33:19+08:00",
-  "title": "Cloudflare stock hits all-time high at 400.86 USD",
-  "title_zh": "Cloudflare股价创历史新高 400.86美元",
-  "body": "",
-  "summary": "Cloudflare股价触及400.86美元历史最高点。",
-  "url": "https://www.investing.com/news/company-news/cloudflare-stock-hits-alltime-high-at-40086-usd-93CH-5106139",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "a0a5ae0fd827",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 38316891766856458,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "科技股表现可能提振市场情绪。"
- },
- {
-  "id": "66aeb05ebca1243a",
-  "ts": "2026-12-29T22:32:46+08:00",
-  "title": "财联社12月29日电，新能源汽车中概股走高，小鹏集团涨超7%，理想汽车涨超4%，蔚来涨超3%。",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://api3.cls.cn/share/article/2576213?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 64.2,
-  "level": "L1",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "cls:2576213",
-  "sources": [
-   "财联社电报",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3356994987280090646,
-  "reason": "tier=55 ent=3['蔚来', '小鹏'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=8 op=N spread=4 burst=5"
- },
- {
-  "id": "210cb03c184aca9a",
-  "ts": "2026-12-29T22:32:42+08:00",
-  "title": "Alphabet reports cyber intrusion affecting Gemini AI model code",
-  "title_zh": "Alphabet 报告 Gemini AI 模型代码遭网络入侵",
-  "body": "",
-  "summary": "Alphabet 报告其 Gemini AI 模型代码遭网络入侵。",
-  "url": "https://www.investing.com/news/sec-filings/alphabet-reports-cyber-intrusion-affecting-gemini-ai-model-code-93CH-5106135",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "c9275a2d1b98",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 5201750410388291675,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
