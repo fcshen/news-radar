@@ -1,5 +1,33 @@
 [
  {
+  "id": "588cb3020594f30e",
+  "ts": "2026-12-31T11:19:47+08:00",
+  "title": "特朗普将美国和以色列农产品关税协定延长至2027年12月31日",
+  "title_zh": "",
+  "body": "特朗普将美国和以色列农产品关税协定延长至2027年12月31日。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyxmn0389181.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 91.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "363a02b484e0",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 9375046102324953916,
+  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=1 conv=0 combo=32 rel=27 sev=8 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "关税"
+  ],
+  "tries": 1
+ },
+ {
   "id": "86a5b9c7c324a54d",
   "ts": "2026-12-31T11:18:07+08:00",
   "title": "特朗普终止卢旺达和南非的《非洲增长与机会法案》待遇",
@@ -338,6 +366,32 @@
   "pushed": false,
   "sh": 9712302545812457343,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=8 pct=12 op=N spread=2 burst=5"
+ },
+ {
+  "id": "0ba29cc9628717a8",
+  "ts": "2026-12-31T11:12:26+08:00",
+  "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+  "title_zh": "特朗普签署法案禁止至少至2042年进口中国汽车",
+  "body": "",
+  "summary": "美国总统特朗普签署法案，禁止至少至2042年进口中国汽车。",
+  "url": "https://www.investing.com/news/stock-market-news/trump-signs-legislation-to-ban-chinese-cars-through-at-least-2042-5108445",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 57.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "c903e169c0f3",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 7670749627106914877,
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "汽车行业受影响，相关产业链可能波动。"
  },
  {
   "id": "5e3a8a166f7156fc",
@@ -976,6 +1030,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "短期资金成本上升，可能影响市场流动性。"
+ },
+ {
+  "id": "aeb75493c090aaa7",
+  "ts": "2026-12-31T11:03:33+08:00",
+  "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+  "title_zh": "古特雷斯赞扬黎巴嫩联合国部队任务，任期结束",
+  "body": "Despite the end of its mandate, UNIFIL will complete its withdrawal from Lebanon by the end of 2027.",
+  "summary": "联合国部队在黎巴嫩的任务结束，预计将于2027年底完成撤军。",
+  "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "c6549dc81cc1",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 3595220914062383076,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "26c4672ad9631e6e",
@@ -156648,85 +156727,5 @@
   "reason": "与市场无关",
   "engine": "primary",
   "impact_ai": "可能影响能源和交通相关行业"
- },
- {
-  "id": "e731469ab77a3c94",
-  "ts": "2026-12-29T19:31:13+08:00",
-  "title": "全球加息央行家数逼近三十年周期极值，紧缩边际空间收窄",
-  "title_zh": "",
-  "body": "美国经济明年料增长2.2%，但增长成本将进一步上升？",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/238733",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 92.2,
-  "level": "L3",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "c3487ce94563",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 4294115313136513051,
-  "reason": "tier=55 ent=1['央行'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=0 op=N spread=0 burst=3",
-  "watch_hits": [
-   "央行"
-  ],
-  "tries": 1
- },
- {
-  "id": "fa93249a598fd68f",
-  "ts": "2026-12-29T19:31:10+08:00",
-  "title": "Guggenheim reiterates Verastem stock Buy on VS-7375 program update",
-  "title_zh": "高盛重申Verastem股票买入评级，基于VS-7375项目更新",
-  "body": "",
-  "summary": "高盛重申Verastem股票买入评级，因VS-7375项目更新。",
-  "url": "https://www.investing.com/news/analyst-ratings/guggenheim-reiterates-verastem-stock-buy-on-vs7375-program-update-93CH-5105895",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "4963864cb9fb",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9637914868145504727,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "生物科技股可能受关注。"
- },
- {
-  "id": "bf731a77e7631796",
-  "ts": "2026-12-29T19:30:59+08:00",
-  "title": "BTIG cuts Coinbase stock price target to $170 on lower valuation",
-  "title_zh": "BTIG下调Coinbase股价目标至170美元",
-  "body": "",
-  "summary": "BTIG将Coinbase股价目标从更高水平下调至170美元。",
-  "url": "https://www.investing.com/news/analyst-ratings/btig-cuts-coinbase-stock-price-target-to-170-on-lower-valuation-93CH-5105893",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：属市场观点与资金情绪，短线影响风险偏好，不构成基本面事件｜基金：资金流向与情绪变化可能放大宽基及主题 ETF 的日内波动｜期货：仅通过风险偏好间接传导，商品定价仍以供需与库存为主",
-  "cluster_id": "e2fc5abe581e",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10424411481863281361,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响加密货币相关ETF和期货价格预期。"
  }
 ]
