@@ -1,5 +1,81 @@
 [
  {
+  "id": "8ddf548c47743c13",
+  "ts": "2026-12-31T11:04:25+08:00",
+  "title": "美国铜关税消息推动南方铜业和自由港股价美股夜盘大涨，南方铜业上涨5.3%，自由港上涨9.9%",
+  "title_zh": "",
+  "body": "美国铜关税消息推动南方铜业和自由港股价美股夜盘大涨，南方铜业上涨5.3%，自由港上涨9.9%。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "5ff1f0586c74",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7213812290827577241,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=23 sev=8 pct=12 op=N spread=0 burst=5",
+  "watch_hits": [
+   "关税"
+  ]
+ },
+ {
+  "id": "5c427018a0235eed",
+  "ts": "2026-12-31T11:03:27+08:00",
+  "title": "纽约期铜直线拉升，日内一度大涨超12%，现回落至6.0415美元/磅",
+  "title_zh": "",
+  "body": "纽约期铜直线拉升，日内一度大涨超12%，现回落至6.0415美元/磅。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "61ba44c2aec2",
+  "sources": [
+   "金十数据",
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 1625308593326944088,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=12 op=N spread=2 burst=5"
+ },
+ {
+  "id": "8b009b582500bae1",
+  "ts": "2026-12-31T11:02:52+08:00",
+  "title": "巴基斯坦财政部预计，12月通胀率将在9.5%至10.5%之间",
+  "title_zh": "",
+  "body": "巴基斯坦财政部预计，12月通胀率将在9.5%至10.5%之间。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyxmk4750250.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 53.8,
+  "level": "L1",
+  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
+  "cluster_id": "c67c2846c1a7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11961587885952213825,
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=12 op=Y spread=0 burst=5"
+ },
+ {
   "id": "41e88a662028b792",
   "ts": "2026-12-31T11:00:39+08:00",
   "title": "创业板指、科创50双双涨逾1% 网络安全方向持续领涨",
@@ -38,16 +114,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "a4cc1306eed8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10452866180654401699,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响认证机构及产品安全，需关注相关行业政策变化。"
  },
@@ -104,6 +182,32 @@
   "impact_ai": "网络安全、AI相关板块可能受关注。"
  },
  {
+  "id": "ffc38c7d6c6b8832",
+  "ts": "2026-12-31T11:00:15+08:00",
+  "title": "China is the world’s factory. Can it put more of that industrial might to military use?",
+  "title_zh": "中国国防科技大学展示超过100项创新成果",
+  "body": "China’s top defence tech university has showcased more than 100 innovations to prospective manufacturers and investors at a new conference aiming to answer Beijing’s call to get more military research out of the lab and into production. The December 22-23 event was hosted by the People’s Liberation Army National University of Defence Technology (NUDT) in the central city of Changsha, where it is b",
+  "summary": "中国国防科技大学在长沙举办新会议，展示超过100项创新成果，旨在将更多军事研究转化为生产。",
+  "url": "https://www.scmp.com/news/china/military/article/3379795/china-worlds-factory-can-it-put-more-industrial-might-military-use",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.0,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "23c88fce9e84",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": false,
+  "sh": 10230187304957641490,
+  "reason": "tier=80 ent=1['ustr'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "军工企业可能受益"
+ },
+ {
   "id": "a51b8ab5c742fb4b",
   "ts": "2026-12-31T11:00:08+08:00",
   "title": "上海市新增14款已完成备案的生成式人工智能服务",
@@ -116,17 +220,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 26.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "02b6e3e5fab8",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16496202301984329848,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "AI技术发展可能影响相关行业公司业绩。"
  },
@@ -236,6 +341,32 @@
   "pushed": false,
   "sh": 5487186055139195491,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f51f9f2edb417500",
+  "ts": "2026-12-31T10:59:13+08:00",
+  "title": "资金越跌越买，机器人ETF天弘标的指数昨日收盘跌超2.7%，净申购近3000万份为深市同标的第一",
+  "title_zh": "资金越跌越买，机器人ETF天弘标的指数昨日收盘跌超2.7%，净申购近3000万份为深市同标的第一",
+  "body": "【资金越跌越买，机器人ETF天弘标的指数昨日收盘跌超2.7%，净申购近3000万份为深市同标的第一】12月30日，两市低开翻红，机器人概念下跌。相关ETF方面，机器人ETF天弘（159770）标的指数收盘跌2.73%，净申购达2850万份，为深市同标的第一；成交额达1.29亿元；换手率达2.4%。成分股中，巨轮智能、步科股份、昊志机电、科力尔、拓邦股份跌超5%，新时达、中大力德、拓斯达等多股跟跌。",
+  "summary": "机器人ETF天弘标的指数昨日收盘跌超2.7%，净申购近3000万份，成交额1.29亿元，换手率2.4%，成分股多股跌超5%。",
+  "url": "https://finance.eastmoney.com/a/202612313969027480.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "27554c10b9aa",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 11691737730465279249,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "机器人ETF资金流入，或反映市场对行业长期看好。"
  },
  {
   "id": "1334caad76bdfe8a",
@@ -564,7 +695,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "cls:2578117",
@@ -572,12 +703,37 @@
    "财联社电报",
    "金十数据",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 1757479335980102698,
-  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=1['商务部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "a61a98ab58d432b8",
+  "ts": "2026-12-31T10:53:54+08:00",
+  "title": "以“轻”零迎轻盈 青岛轻干「清零·重启站」陪你奔赴2027",
+  "title_zh": "",
+  "body": "每到年末，人们总想做一件事：把不要的东西清出去。",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757765.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "4ac974b9daa8",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 9940910706814761779,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "a047bf92eeeae8ba",
@@ -1815,11 +1971,12 @@
   "cluster_id": "8b1b103e7e2c",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "FinHot精选"
   ],
   "pushed": true,
   "sh": 3378493889650590474,
-  "reason": "tier=55 ent=1['白宫'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=12 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=1['白宫'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=12 op=Y spread=4 burst=5",
   "watch_hits": [
    "关税"
   ],
@@ -4365,7 +4522,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "349d0ede6f5f",
@@ -4373,11 +4530,12 @@
    "金十数据",
    "新浪财经7×24",
    "财联社电报",
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 9376684101226566287,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响高速公路相关行业公司运营效率和服务质量。"
  },
@@ -156562,161 +156720,5 @@
   "sh": 3141203487720308877,
   "reason": "tier=55 ent=1['shein'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "b2ea074dba9f224c",
-  "ts": "2026-12-29T19:20:30+08:00",
-  "title": "Tofutti Brands shareholders elect directors and approve auditor at annual meeting",
-  "title_zh": "Tofutti Brands 股东大会选举董事和批准审计师",
-  "body": "",
-  "summary": "Tofutti Brands 股东大会选举董事，并通过审计师任命。",
-  "url": "https://www.investing.com/news/sec-filings/tofutti-brands-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5105883",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "d83c5ad1ac0f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9034152223981763499,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "8ca0f6d51e447e5f",
-  "ts": "2026-12-29T19:20:20+08:00",
-  "title": "古巴主席：与墨西哥总统辛鲍姆通了电话",
-  "title_zh": "",
-  "body": "古巴主席：与墨西哥总统辛鲍姆通了电话。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvace5633784.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "5241c0c1b2ed",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11498231066256270977,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "3b373521f6b86d9f",
-  "ts": "2026-12-29T19:20:05+08:00",
-  "title": "*ST西旅：重整计划执行完毕，转增3.46亿股股票已全部完成",
-  "title_zh": "*ST西旅：重整计划执行完毕，转增3.46亿股股票已全部完成",
-  "body": "*ST西旅公告，公司此前披露西安中院裁定受理公司重整并批准《重整计划》。截至本公告披露日，《重整计划》已执行完毕，公司已向管理人出具《关于重整计划执行情况的报告》，管理人出具监督报告，陕西丰瑞律师事务所出具法律意见书。2026年12月25日，公司为执行《重整计划》实施的资本公积金转增3.46亿股股票已全部转增完毕，总股本由2.37亿股增至5.82亿股。公司已向深圳证券交易所申请撤销因被法院裁定受理重整而触及的退市风险警示。",
-  "summary": "*ST西旅重整计划执行完毕，资本公积金转增3.46亿股，总股本增至5.82亿股。",
-  "url": "https://news.10jqka.com.cn/20261229/c683392993.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "9c35a395bba3",
-  "sources": [
-   "同花顺7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 17757869313893114694,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响公司股价及投资者信心。"
- },
- {
-  "id": "d141e8d5ef9af362",
-  "ts": "2026-12-29T19:20:02+08:00",
-  "title": "本周，2026年迎来收官，公募排排网数据显示，按认购起始日统计，本周（12月28日-12月31日）全市场共计有26只新基",
-  "title_zh": "",
-  "body": "开启认购，FOF发行延续热潮，科技主题基金集中发行。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3222559",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "9c96abad4c3a",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 73048468919029629,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "0122f72ec4dee327",
-  "ts": "2026-12-29T19:19:59+08:00",
-  "title": "中科海讯：拟275万元转让海南海讯50.00%股权，持股比例由70%降至20%",
-  "title_zh": "中科海讯：拟275万元转让海南海讯50.00%股权，持股比例由70%降至20%",
-  "body": "中科海讯公告，公司拟通过协议转让方式，将控股子公司海南中科海讯智能装备有限公司50.00%股权转让给李红兵，交易价款275万元。本次交易完成后，公司持有海南海讯的股权比例由70%减少至20%，海南海讯不再纳入公司合并报表范围。本次转让事项在董事会审批权限内，无需提交股东会审议，不构成关联交易，亦不构成重大资产重组。",
-  "summary": "中科海讯拟以275万元转让海南海讯50%股权，持股比例降至20%，不再纳入合并报表。",
-  "url": "https://news.10jqka.com.cn/20261229/c683392991.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 54.2,
-  "level": "L1",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "32f91415cbdc",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 12718805441169977797,
-  "reason": "tier=55 ent=1['南海'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=12 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "子公司股权变动或影响公司业绩预期。"
- },
- {
-  "id": "c1f5b0fa051503da",
-  "ts": "2026-12-29T19:19:53+08:00",
-  "title": "中兵红箭：参与投资者交流活动 回应金刚石业务相关问题",
-  "title_zh": "中兵红箭：参与投资者交流活动 回应金刚石业务相关问题",
-  "body": "中兵红箭公告称，公司参与走进兵器工业2026年上市公司投资者集中交流活动，就金刚石业务相关问题作出回应：中南钻石有限公司是公司利润的重要支撑；公司有CVD相关技术储备，待市场成熟可快速补全设备及产能，扩产计划基于对行业的判断；目前可稳定生产15-20mm的金刚石单晶；功能性金刚石产品处于与客户共同研发、试验阶段；培育钻石市场随渗透率增长稳定向好，工业金刚石价格稳定；金刚石铜产品主要用于算力芯片、3C、服务器等领域，正配合下游客户打样测试。本次交流不涉及未公开重大信息。",
-  "summary": "中兵红箭回应金刚石业务，强调中南钻石利润支撑，具备CVD技术储备，扩产计划基于行业判断。",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvace5633508.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "a5ac4e3d85a1",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2341260906114805131,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
-  "watch_hits": [
-   "芯片"
-  ],
-  "engine": "primary",
-  "impact_ai": "金刚石业务表现或影响公司股价及行业相关ETF表现。"
  }
 ]
