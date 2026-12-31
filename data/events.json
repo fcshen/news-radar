@@ -1,5 +1,57 @@
 [
  {
+  "id": "bd5eb375bb84c9dd",
+  "ts": "2026-12-31T22:12:45+08:00",
+  "title": "3.33万余名投资者获赔约14.92亿元，美尚生态特别代表人诉讼一审判决落地",
+  "title_zh": "3.33万余名投资者获赔约14.92亿元，美尚生态特别代表人诉讼一审判决落地",
+  "body": "此次案件是中证中小投资者服务中心有限责任公司代表原告陈卫福等投资者起诉20名被告。 这20名被告分别为美尚生态及其实控人王迎燕、徐晶，美尚生态时任董监高，子公司重庆金点园林有限公司时任三名高管，中介机构广发证券、东兴证券、天衡会计师事务所、中天运会计师事务所、上海市锦天城律师事务所、北京金诚同达律师事务所及相关责任人陈晓龙、俞啸军、许中华。",
+  "summary": "美尚生态投资者诉讼一审判决，投资者获赔约14.92亿元。",
+  "url": "https://wallstreetcn.com/livenews/3224408",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "70cbd6926aab",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 12133569004410795381,
+  "reason": "tier=55 ent=0[] pred=1 conv=1 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能影响投资者对美尚生态及相关机构的信心。"
+ },
+ {
+  "id": "b9b394c40e33c6a9",
+  "ts": "2026-12-31T22:11:01+08:00",
+  "title": "2026年港股IPO外资机构榜：摩根士丹利和利弗莫尔分列保荐人和承销商第一",
+  "title_zh": "2026年港股IPO外资机构榜：摩根士丹利和利弗莫尔分列保荐人和承销商第一",
+  "body": "财联社12月31日电，据港交所数据，2026年全年港股IPO募资金额超4100亿港元，位居全球第二，较2025年大幅度增长。全年港股IPO外资机构榜单排名落定，保荐人方面，摩根士丹利亚洲以全年保荐7家港股IPO排名第一，承销商方面，利弗莫尔证券以全年承销17家港股IPO排名第一，律师事务所方面，高伟绅以全年参与28家港股IPO排名第一，会计师事务所方面，安永以全年参与61家港股IPO排名第一。",
+  "summary": "2026年港股IPO募资超4100亿港元，摩根士丹利和利弗莫尔分别位列保荐人和承销商第一。",
+  "url": "https://api3.cls.cn/share/article/2578968?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "cls:2578968",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 12305400226496571675,
+  "reason": "tier=55 ent=1['摩根士丹利'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "外资机构港股IPO活跃，或影响相关行业估值。"
+ },
+ {
   "id": "8fc82669d53e02ab",
   "ts": "2026-12-31T22:10:21+08:00",
   "title": "现货黄金站上3580美元/盎司",
@@ -12,16 +64,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "2c6850a0fe54",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 35834946312766120,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
   "watch_hits": [
    "黄金"
   ]
@@ -186,17 +239,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "cls:2578964",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7609136837467923950,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=4 burst=5",
   "watch_hits": [
    "证监会"
   ],
@@ -242,16 +296,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 24.2,
+  "score": 28.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2578959",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4778269628246425404,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "航天板块可能受关注"
  },
@@ -372,17 +428,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "0bdc5b1ec94b",
   "sources": [
    "同花顺7×24",
-   "深交所公告"
+   "深交所公告",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11580403290046541709,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响公司声誉及投资者信心。"
  },
@@ -926,8 +983,8 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "01db09ce2e1f",
   "sources": [
@@ -935,11 +992,12 @@
    "华尔街见闻",
    "财联社电报",
    "东方财富7×24",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 61449444478251660,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=8 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=8 op=N spread=10 burst=5"
  },
  {
   "id": "e418dcc946f470fe",
@@ -3975,17 +4033,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "15c6e8ed0a3f",
   "sources": [
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 4181236990610118205,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=4 burst=5",
   "watch_hits": [
    "证监会"
   ],
@@ -4590,16 +4649,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "c3e8dbf8616c",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 1083909157407969153,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响金融法规和交易所规则，需关注相关法规实施对市场的影响。"
  },
@@ -20263,7 +20323,7 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 58.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "mktnews:01a2",
@@ -20272,7 +20332,7 @@
   ],
   "pushed": false,
   "sh": 903168850287945738,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=20 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "深圳楼市活跃或提振相关地产股及家居用品股。"
  },
@@ -156954,55 +157014,5 @@
   "pushed": false,
   "sh": 17686383399082912883,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "014b7220589010ed",
-  "ts": "2026-12-30T11:31:27+08:00",
-  "title": "【掘金行业龙头】核聚变+高端装备，产品填补了国内空白，供货ITER、BEST等热核聚变堆，服务堆型包括二、三、四代，这家公司压力容器通过壳牌、神华、中海油等供应商资格",
-  "title_zh": "",
-  "body": "核聚变+高端装备，产品填补了国内空白，供货ITER、BEST等热核聚变堆，服务堆型包括二、三、四代，压力容器通过壳牌、神华、中海油等供应商资格，这家公司多次承接超大型、高难度国际工程项目。",
-  "summary": "",
-  "url": "https://api3.cls.cn/share/article/2576568?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2576568",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 12844753948993954724,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "34ae07f2a42ed3f4",
-  "ts": "2026-12-30T11:31:19+08:00",
-  "title": "Hong Kong Tech Stocks Tumble as Year-Old IPO Lockups Expire",
-  "title_zh": "香港科技股因限售股解禁大跌",
-  "body": "A wave of lockup expirations triggered steep selloffs in three Hong Kong-listed technology stocks on Tuesday, when early backers gained the right to cash out roughly a year after their initial public offerings.",
-  "summary": "香港三只科技股周二因限售股解禁而大幅下跌，早期投资者获得现金选择权。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-30/hong-kong-tech-stocks-tumble-as-year-old-ipo-lockups-expire",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 45.0,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "3a69ff8f4398",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": false,
-  "sh": 11300063023000312439,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "科技板块波动可能影响相关ETF表现"
  }
 ]
