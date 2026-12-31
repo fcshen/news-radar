@@ -1,5 +1,30 @@
 [
  {
+  "id": "60f85d720cb46dcd",
+  "ts": "2026-12-31T13:49:02+08:00",
+  "title": "Saudi government data showed net foreign direct investment inflows rose 0.9% in",
+  "title_zh": "沙特政府数据：净外国直接投资流入增长0.9%",
+  "body": "",
+  "summary": "沙特净外国直接投资流入增长0.9%",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2caa5-08a7-7dd3-b2e3-e85537fe550d",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 5542020362135680267,
+  "reason": "tier=55 ent=1['saudi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "49c9e9e5bbf14c31",
   "ts": "2026-12-31T13:47:58+08:00",
   "title": "沙特第三季度外国直接投资净流入增长0.9%",
@@ -12,16 +37,43 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9dae49c7ec87",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 7208007815049342117,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "370e3dbd9791d07b",
+  "ts": "2026-12-31T13:47:21+08:00",
+  "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
+  "title_zh": "美国航空公司请求特朗普不要对巴西飞机征收关税",
+  "body": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
+  "summary": "美国多家航空公司及行业组织反对对巴西飞机征收10%关税，担心影响运营和票价。",
+  "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 81.0,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "90cd040f73ff",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": true,
+  "sh": 5130658303307815085,
+  "reason": "tier=80 ent=1['trump'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary"
  },
  {
   "id": "b00df72dae5a2206",
@@ -62,16 +114,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "20dc232d2f60",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17543097441473986116,
-  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['台积电'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "台积电股价表现可能影响相关产业链投资。"
  },
@@ -100,6 +153,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=32 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "AI安全概念相关个股可能受益，关注相关ETF表现。"
+ },
+ {
+  "id": "2a4d407d92bf0606",
+  "ts": "2026-12-31T13:41:12+08:00",
+  "title": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
+  "title_zh": "回望2026年搜索“中国AI”会看到什么？四个答案见证技术创新“加速度”",
+  "body": "央视网消息：2026年，人工智能正在以前所未有的速度重塑全球科技、经济和社会发展格局。机器能干的活越来越多，但人还在场，谁说了算？此外，2026年，全球范围内遭受AI网络攻击的事件频发，为各国拉响了安全警报，AI越来越聪明，安全边界将被推向哪儿？",
+  "summary": "2026年AI技术快速发展，全球AI网络攻击事件频发。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757857.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "2c35406307ef",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 13922190509020316397,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "AI技术发展可能影响相关产业链投资。"
  },
  {
   "id": "679505f3bc603885",
@@ -156734,80 +156813,5 @@
   ],
   "engine": "primary",
   "impact_ai": "存储芯片业务可能影响公司股价及行业板块表现。"
- },
- {
-  "id": "3ca76ce8a1b517dd",
-  "ts": "2026-12-29T20:57:53+08:00",
-  "title": "麦格米特：沈楚春辞任首席技术官",
-  "title_zh": "",
-  "body": "金十数据12月29日讯，麦格米特公告，沈楚春因个人身体健康原因辞任首席技术官职务，辞任后将继续在公司任职，担任研发技术专家。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "662f8dc9a4ab",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5179126155478896618,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "370baff1e6483e3e",
-  "ts": "2026-12-29T20:57:23+08:00",
-  "title": "印度外交部就孟加拉国局势表示，哈西娜非常渴望回国，这一结果也是孟加拉国方面一直寻求的",
-  "title_zh": "",
-  "body": "印度外交部就孟加拉国局势表示，哈西娜非常渴望回国，这一结果也是孟加拉国方面一直寻求的。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvhma5570425.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "ac5ce335c514",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 8709233810050152092,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
- },
- {
-  "id": "b27503b8dd9e3398",
-  "ts": "2026-12-29T20:56:49+08:00",
-  "title": "北京今年涉宅用地出让收官：全年土地出让金1095.5亿元",
-  "title_zh": "北京今年涉宅用地出让收官：全年土地出让金1095.5亿元",
-  "body": "财联社12月29日电，北京城市副中心0902街区FZX-0902-6005、6007地块落槌成交，中建玖合发展集团有限公司以底价34.6亿元竞得地块。随着上述地块落槌，2026年北京宅地出让就此收官。根据中指研究院统计，北京全年实现涉宅用地出让金1095.5亿元，同比下降23%；平均溢价率8.08%，较去年抬升约1.5个百分点。公开信息显示，今年北京成交住宅（含涉宅）用地合计48宗，较去年增加8宗。",
-  "summary": "北京今年涉宅用地出让金1095.5亿元，同比下降23%，平均溢价率8.08%，较去年抬升约1.5个百分点。",
-  "url": "https://api3.cls.cn/share/article/2576130?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2576130",
-  "sources": [
-   "财联社电报",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2373908209392415684,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响房地产相关板块表现"
  }
 ]
