@@ -1,5 +1,59 @@
 [
  {
+  "id": "a777f62c335a48b8",
+  "ts": "2026-12-31T11:22:22+08:00",
+  "title": "美国宣布对铜进口加征关税后，铜价大幅飙升",
+  "title_zh": "美国宣布对铜进口加征关税后，铜价大幅飙升",
+  "body": "金十数据12月31日讯，美国宣布自1月1日起对精炼铜进口征收15%的关税后，铜价大幅上涨。伦敦金属交易所（LME）铜价一度上涨8.1%，至每吨12,974.50美元，随后回吐部分涨幅。纽约期铜日内暴涨16%，报6.3595美元/磅。根据白宫公布的政策，美国还将自2028年1月1日起对精炼铜征收30%的关税。此次措施涵盖铜合金，美国商务部将在未来几周提出进一步扩大征税范围的方案，将铜衍生产品纳入其中。美国此次关税措施旨在扶持本土铜冶炼产业。此前，关税威胁已令铜市场经历动荡的一年，大量铜资源被吸引至美国，导致其他地区供应受到挤压。",
+  "summary": "美国对精炼铜进口加征15%关税，伦敦金属交易所和纽约期铜价格大幅上涨。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 71.2,
+  "level": "L2",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "cb78d1ffcb15",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 2058433133053846533,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=23 sev=8 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "关税"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "铜价上涨可能影响相关产业链公司业绩和期货价格。"
+ },
+ {
+  "id": "5ec28c0b113ede74",
+  "ts": "2026-12-31T11:22:18+08:00",
+  "title": "香港隔夜离岸人民币同业拆息利率升至3.86273%，为2025年2月10日以来最高水平",
+  "title_zh": "",
+  "body": "香港隔夜离岸人民币同业拆息利率升至3.86273%，为2025年2月10日以来最高水平。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyxmn0391203.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "66ba62593fa7",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 11638415836728558699,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=4 op=N spread=0 burst=5"
+ },
+ {
   "id": "34ae637556167ca3",
   "ts": "2026-12-31T11:21:39+08:00",
   "title": "2026全球民营商业航天发射排名：四家中国企业跻身前十",
@@ -12,16 +66,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2578136",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14141839406686341728,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "民营航天企业表现或影响相关产业链投资。"
  },
@@ -273,16 +328,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6514b499fb6e",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2499692579813127040,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能促进相关行业改革，影响相关板块表现。"
  },
@@ -2108,16 +2164,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 75.0,
+  "score": 77.0,
   "level": "L2",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "db243338c8db",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "MktNews快讯"
   ],
   "pushed": true,
   "sh": 12658226020991233565,
-  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=20 sev=0 pct=0 op=N spread=2 burst=5",
   "watch_hits": [
    "关税"
   ],
@@ -156685,55 +156742,5 @@
   "sh": 1519096342990194708,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "98de7bbebd954c1f",
-  "ts": "2026-12-29T19:32:57+08:00",
-  "title": "COMEX铝期货涨超2%",
-  "title_zh": "",
-  "body": "COMEX铝期货涨超2%，现报2618.25美元/公吨。",
-  "summary": "",
-  "url": "https://news.10jqka.com.cn/20261229/c683393306.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "86ea66654c23",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4942523019930896160,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
- },
- {
-  "id": "63e91bae403f150b",
-  "ts": "2026-12-29T19:32:54+08:00",
-  "title": "Germany's 10-year bond yield rose to 3.321%, its highest in nearly four weeks.",
-  "title_zh": "德国10年期国债收益率升至3.321%，近四周最高",
-  "body": "",
-  "summary": "德国10年期国债收益率上升至3.321%，为近四周最高水平。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c193-1ff9-7dd3-b2be-574e4fa862d9",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 10147039775141659165,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响欧元区经济预期，间接影响全球金融市场。"
  }
 ]
