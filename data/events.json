@@ -1,5 +1,30 @@
 [
  {
+  "id": "e9aac2208d3aeda2",
+  "ts": "2026-12-31T18:02:19+08:00",
+  "title": "上期所：12-31 上海国际能源交易中心发布关于暂免收取交割手续费等相关费用的通知",
+  "title_zh": "",
+  "body": "12-31 上海国际能源交易中心发布关于暂免收取交割手续费等相关费用的通知",
+  "summary": "",
+  "url": "https://www.shfe.com.cn/publicnotice/notice/202612/t20261231_834778.html",
+  "source": "上期所公告",
+  "tier": "exchange",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "exchange",
+  "score": 73.6,
+  "level": "L2",
+  "impact": "股市：相关标的现货波动与资金占用可能变化，交易所风控趋严时活跃度或下降｜基金：挂钩对应品种的商品 ETF 与结构化产品跟随调整，杠杆产品需留意｜期货：期货合约保证金、持仓限额与交割规则直接改变资金成本与博弈结构",
+  "cluster_id": "984e9ef8344a",
+  "sources": [
+   "上期所公告"
+  ],
+  "pushed": true,
+  "sh": 15081425803811385394,
+  "reason": "tier=96 ent=1['上期所'] pred=2 conv=0 combo=31 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
+  "tries": 1
+ },
+ {
   "id": "bc91f1e967894b92",
   "ts": "2026-12-31T18:01:03+08:00",
   "title": "印度Nifty指数初步收盘上涨0.7%，报25,260.40点",
@@ -48,6 +73,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
  },
  {
+  "id": "0f59eff400b7d693",
+  "ts": "2026-12-31T18:00:47+08:00",
+  "title": "China to implement national standard for unique identification codes for civil unmanned aircraft",
+  "title_zh": "中国实施民用无人机唯一识别码国家标准",
+  "body": "China’s mandatory national standard for unique product identification codes for civil unmanned aircraft takes effect on Jan. 1, 2027. It requires a 20-character code: manufacturer-built drones will use a four-character manufacturer code, four-character model code and 12-character serial number; personally assembled drones will use the fixed code DY00 followed by a 16-character serial number genera",
+  "summary": "2027年1月1日起，中国民用无人机须使用20位唯一识别码，包括制造商代码、型号代码和序列号。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cb8b-8401-7dd3-b2e8-9e837e7e88a8",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 27.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 5780194896893185271,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "26f0b9ab566c3ffe",
   "ts": "2026-12-31T18:00:45+08:00",
   "title": "民用无人驾驶航空器唯一产品识别码国家标准将实施",
@@ -60,18 +110,46 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 22.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "408ea40f1e9d",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17479934983443135567,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "无人机产业链相关公司可能受影响"
+ },
+ {
+  "id": "1b38d1d2c860249c",
+  "ts": "2026-12-31T18:00:45+08:00",
+  "title": "Iran army chief says country will press ahead with defense efforts and not back down",
+  "title_zh": "伊朗陆军总司令：将继续国防努力，不退让",
+  "body": "Iranian Army Chief Hatami said the “Strong Iran” strategy had become the “Stronger Iran” strategy, adding that adversaries had misjudged Iran’s capabilities. Military and economic pressure, including a naval blockade, would not force Iranians to yield, he said. Despite casualties, the country would continue its efforts to serve and defend Iran.",
+  "summary": "伊朗陆军总司令表示，将继续国防努力，不会因军事和经济压力而退让。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cb8b-7c94-7dd3-b2e8-92b443a58bb2",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 30.0,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 7938150005712780793,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "中东地区紧张局势可能影响能源市场。"
  },
  {
   "id": "3e874e6cb04cb8f8",
@@ -126,6 +204,32 @@
   "impact_ai": "中东地区地缘政治紧张可能影响能源市场。"
  },
  {
+  "id": "af4acd6ad24f7788",
+  "ts": "2026-12-31T18:00:41+08:00",
+  "title": "Singapore’s economic growth has been at least 5% for three consecutive years. Th",
+  "title_zh": "新加坡经济连续三年增长至少5%",
+  "body": "",
+  "summary": "新加坡经济连续三年实现至少5%的增长。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cb8b-6c9c-7dd3-b2e8-886c69de1b04",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 6144294744446601379,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "可能提振亚洲市场信心，对相关出口型ETF和期货有所影响。"
+ },
+ {
   "id": "0c040762cfdd61ff",
   "ts": "2026-12-31T18:00:36+08:00",
   "title": "新加坡总理，网络风险不应阻碍人工智能的应用",
@@ -172,6 +276,31 @@
   "pushed": false,
   "sh": 9037201691062014737,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=3"
+ },
+ {
+  "id": "221d36e30a1752d2",
+  "ts": "2026-12-31T18:00:24+08:00",
+  "title": "Singapore's economy has performed better than expected despite headwinds, and th",
+  "title_zh": "新加坡经济表现超出预期 尽管面临逆风",
+  "body": "",
+  "summary": "新加坡经济表现超出预期，尽管面临挑战。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cb8b-2b55-7dd3-b2e8-85405de6de4b",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 1243277884186072169,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "bfacf652619a1053",
@@ -157045,132 +157174,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能反映公司管理层对前景的信心。"
- },
- {
-  "id": "e47f69e4a45e6782",
-  "ts": "2026-12-30T05:45:55+08:00",
-  "title": "Palo Alto Networks CFO sells shares worth $3.72M",
-  "title_zh": "Palo Alto Networks CFO 股东套现 372 万美元",
-  "body": "",
-  "summary": "Palo Alto Networks 首席财务官出售价值 372 万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/palo-alto-networks-cfo-sells-shares-worth-372m-93CH-5106669",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "79f6db599318",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 13443608201047759830,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "7132b5879c19ab6b",
-  "ts": "2026-12-30T05:45:28+08:00",
-  "title": "Bessent: The U.S. Treasury worked with Thai officials to halt flights, leaving I",
-  "title_zh": "Bessent：美国财政部与泰国官员合作暂停航班",
-  "body": "",
-  "summary": "美国财政部与泰国官员合作，暂停部分航班。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c3c3-f37f-7dd3-b2c6-e23e6196e74c",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 150112121537118305,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "c466e8929519b129",
-  "ts": "2026-12-30T05:45:23+08:00",
-  "title": "美国财长贝森特：美国财政部与泰国官员合作叫停相关航班，使得在泰国普吉岛度假的伊朗伊斯兰革命卫队成员、家属及协助者滞留当地",
-  "title_zh": "美国财长贝森特：美国财政部与泰国官员合作叫停相关航班",
-  "body": "美国财长贝森特：美国财政部与泰国官员合作叫停相关航班，使得在泰国普吉岛度假的伊朗伊斯兰革命卫队成员、家属及协助者滞留当地。",
-  "summary": "美国财政部与泰国合作叫停航班，导致伊朗伊斯兰革命卫队成员等滞留普吉岛。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 79.2,
-  "level": "L2",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "c3553c3d1708",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 9096574164609900931,
-  "reason": "tier=55 ent=3['财政部', '美国财政部'] pred=1 conv=0 combo=32 rel=27 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "tries": 1
- },
- {
-  "id": "cd4357e9fff37c18",
-  "ts": "2026-12-30T05:44:57+08:00",
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "title_zh": "古巴可能启用“全民战争”理论？",
-  "body": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-  "summary": "美国对哈瓦那打击后，古巴恢复全民防御政策。",
-  "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "b876ca327ec7",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 848937105913118747,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "6336097e799a1973",
-  "ts": "2026-12-30T05:44:43+08:00",
-  "title": "冲突情况：1. 以色列国防军：已消灭5名哈马斯恐怖分子",
-  "title_zh": "冲突情况：以色列国防军消灭5名哈马斯恐怖分子",
-  "body": "2. 沙特联军：摧毁胡塞武装用于支持军事行动的弹道导弹和无人机组件装配车间及化学品生产设施。3. 据伊朗媒体Fars News：伊朗革命卫队称约一小时前，一艘违规油轮在霍尔木兹海峡东部触雷后起火。4. 也门胡塞武装：在过去24小时内，沙特空军对也门首都萨那等地的民用目标进行了238次空袭和导弹攻击。自冲突升级以来，沙特和美国的空袭总数已达到284374次。5. 也门胡塞武装称袭击了沙特奈季兰和吉赞的储能设施；袭击了延布以东的沙特阿美泵站；袭击了阿卜哈国际机场，打击直接命中，导致机场空中交通中断。和平谈判：1. 特朗普：民主党内耗正阻碍协议达成，美伊谈判只差临门一脚，伊朗被打得只剩通胀。海峡情况：1. 韩国国会批准延长海军部队部署期限，并将行动区域扩大至更靠近霍尔木兹海峡一带。2. 卡塔尔天然气运输公司：确认公司液化天然气运输船“BU SAMRA”号于12月28日（周一）过境霍尔木兹海峡时遭",
-  "summary": "以色列国防军称消灭5名哈马斯恐怖分子，沙特联军摧毁胡塞武装设施，伊朗油轮触雷起火。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
-  "cluster_id": "c4f189bc683d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7176656124011610818,
-  "reason": "tier=55 ent=2['以色列', '哈马斯'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "中东地区冲突可能影响能源供应，需关注相关能源股及期货价格波动。"
  }
 ]
