@@ -54,6 +54,31 @@
   ]
  },
  {
+  "id": "236edc614c9c52a6",
+  "ts": "2026-12-31T13:50:27+08:00",
+  "title": "内塔尼亚胡公开“首相官邸”内部：仅有65平方米 大小如学生公寓 十分简朴",
+  "title_zh": "内塔尼亚胡公开“首相官邸”内部：仅有65平方米 大小如学生公寓 十分简朴",
+  "body": "【内塔尼亚胡公开“首相官邸”内部：仅有65平方米 大小如学生公寓 十分简朴】当地时间12月30日，以色列反对党利库德集团发布一段视频，展示了前总理内塔尼亚胡及其妻子目前居住的耶路撒冷一处简朴公寓的内部情况，以此反驳艾森科特政府散布的有关这对夫妇居住在“豪华公寓”的“误导性信息”。",
+  "summary": "以色列前总理内塔尼亚胡公开其65平方米的简朴公寓，反驳豪华公寓说法。",
+  "url": "https://finance.eastmoney.com/a/202612313969097955.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "fb322d9ee3d1",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 6116266833013748816,
+  "reason": "tier=55 ent=1['内塔尼亚胡'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "60f85d720cb46dcd",
   "ts": "2026-12-31T13:49:02+08:00",
   "title": "Saudi government data showed net foreign direct investment inflows rose 0.9% in",
@@ -9212,16 +9237,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cd6e07131efe",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 5487186055139195491,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "f51f9f2edb417500",
@@ -13590,17 +13616,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b0d4320f4c41",
   "sources": [
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1447797743473436944,
-  "reason": "tier=55 ent=1['网易'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['网易'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响相关公司股价及投资者信心。"
  },
@@ -14026,16 +14053,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "mktnews:01a2",
   "sources": [
-   "MktNews快讯"
+   "MktNews快讯",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9503011899168623625,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "数字货币板块可能吸引资金流入，关注相关个股表现。"
  },
@@ -156782,33 +156810,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响区域房地产市场及相关股票表现"
- },
- {
-  "id": "0f0350e13fc1c738",
-  "ts": "2026-12-29T20:59:51+08:00",
-  "title": "江苏省房地产投资说明会举办 刘小涛会见部分房地产企业负责人",
-  "title_zh": "江苏省房地产投资说明会举办 刘小涛会见部分房地产企业负责人",
-  "body": "金十数据12月29日讯，据“微讯江苏”消息，12月28日下午，江苏省房地产投资说明会在南京举办。省长刘小涛会见部分房地产企业负责人，面对面听取意见建议。刘小涛在会见时说，江苏认真落实中央经济工作会议部署，坚定不移控增量、分类施策去库存，完善住房需求支持政策，稳妥有序盘活用好存量房地产用地，结合城市更新扎实推进“好房子”建设，努力稳住房地产市场。我们将持续打造一流营商环境，加强项目全生命周期服务，及时解决企业合理诉求。房地产企业负责人表示，将立足自身优势，深耕江苏市场，加强盘活存量和做优增量联动，用心打造高品质产品，更好满足居民多样化住房需求。",
-  "summary": "江苏省举办房地产投资说明会，省长刘小涛会见企业负责人，讨论稳住房地产市场。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "f1d8efd0bd0b",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 16500912901211315534,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响房地产相关股票及ETF表现"
  }
 ]
