@@ -1,5 +1,34 @@
 [
  {
+  "id": "cee1d08b617350b3",
+  "ts": "2026-12-31T10:51:59+08:00",
+  "title": "Spot gold is up more than 1% intraday at $3,561.36/oz.",
+  "title_zh": "现货金价日内上涨超1%，报每盎司3,561.36美元",
+  "body": "",
+  "summary": "现货金价日内上涨超1%，报每盎司3,561.36美元",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2ca02-f021-7dd3-b2e2-0791853ac66d",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 7262917164744354218,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "watch_hits": [
+   "黄金"
+  ],
+  "engine": "primary",
+  "impact_ai": "黄金价格波动可能影响相关黄金ETF和期货合约价格"
+ },
+ {
   "id": "8a2e16a1032f34d2",
   "ts": "2026-12-31T10:51:56+08:00",
   "title": "深成指涨逾1% 上涨个股超4300只",
@@ -12,16 +41,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2578090",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1630868612066062340,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "市场情绪可能受到提振，相关板块ETF表现可能活跃。"
  },
@@ -82,6 +112,36 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "银价上涨可能影响相关ETF和期货价格。"
+ },
+ {
+  "id": "f996308e8dddda00",
+  "ts": "2026-12-31T10:51:33+08:00",
+  "title": "国务院关税税则委员会：继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关",
+  "title_zh": "国务院关税税则委员会：继续不加征对原产于加拿大的油渣饼、豌豆加征的100%关税以及对原产于加拿大的龙虾、蟹加征的25%关税",
+  "body": "税，不加征对原产于加拿大的海参、象拔蚌等软体动物、部分小虾及对虾、部分猪肉、部分鱼加征的25%关税。",
+  "summary": "国务院关税税则委员会决定继续对加拿大部分农产品加征关税。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 90.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "6ca695382316",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": true,
+  "sh": 4452782780995442576,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=30 sev=8 pct=12 op=N spread=0 burst=5",
+  "watch_hits": [
+   "关税"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "可能影响相关农产品进口企业及农产品相关ETF表现。"
  },
  {
   "id": "34df423c4d26d196",
@@ -404,17 +464,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7029fb5d8530",
   "sources": [
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "行情异动"
   ],
   "pushed": false,
   "sh": 7992983396157244966,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=24 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "市场情绪可能受提振，相关板块ETF可能受益"
  },
@@ -156639,56 +156700,5 @@
   "sh": 1202821763494487695,
   "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "eda622dbfb9191dd",
-  "ts": "2026-12-29T19:14:04+08:00",
-  "title": "波兰总理图斯克表示，他担心俄罗斯试图分化北约成员国",
-  "title_zh": "",
-  "body": "波兰总理图斯克表示，他担心俄罗斯试图分化北约成员国。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvaca9783002.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 37.6,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "6888fd218585",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 13678953788060794800,
-  "reason": "tier=55 ent=2['俄罗斯', '北约'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=2 burst=3"
- },
- {
-  "id": "8fcf1b4a1f0be914",
-  "ts": "2026-12-29T19:13:28+08:00",
-  "title": "福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化",
-  "title_zh": "福建试点进口台湾家用电器及微型计算机产品认证结果采信便利化",
-  "body": "中新社福州12月29日电 (记者 闫旭)记者从29日于福州举行的新闻发布会上获悉，福建试点实施进口台湾家用电器及微型计算机产品认证结果采信便利化措施，支持台湾企业在平潭综合实验区对台小额商品交易市场销售优势产品。",
-  "summary": "福建试点实施对台湾家用电器及微型计算机产品认证结果采信便利化措施。",
-  "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756784.shtml",
-  "source": "中新网时政",
-  "tier": "authority",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 31.0,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "fda083af2ca6",
-  "sources": [
-   "中新网时政"
-  ],
-  "pushed": false,
-  "sh": 12724105054836531858,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "台企产品在福建市场流通可能增加。"
  }
 ]
