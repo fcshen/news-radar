@@ -1,5 +1,62 @@
 [
  {
+  "id": "123a8a4853fd80e4",
+  "ts": "2026-12-31T11:12:56+08:00",
+  "title": "12月28日，美国商务部公布对华晶硅光伏电池及组件反倾销行政复审终裁，将列名主体分为三档现金保证金率：越南VSUN系5家",
+  "title_zh": "12月28日，美国商务部公布对华晶硅光伏电池及组件反倾销行政复审终裁，将列名主体分为三档现金保证金率：越南VSUN系5家",
+  "body": "适用6.25%；比亚迪香港公司、晶澳越南公司、隆基马来西亚公司、晶科马来西亚公司等10家适用20.71%；阿特斯系14家适用25.43%。与6月24日初裁相比，阿特斯税率下调0.68个百分点，VSUN上调4.19个百分点，其余获单独税率企业上调0.7个百分点。另有5家企业未获单独税率资格，适用238.95%的中国普遍税率。12月31日，上述列名企业中，一位不愿具名的相关负责人表示，本轮属于常规年度行政复审，税率随核算年份正常浮动，短期内对企业正常经营冲击有限，“全球化贸易壁垒是行业共同面临的挑战”。（界面新闻）",
+  "summary": "美国商务部对华光伏电池及组件反倾销复审终裁，VSUN系等企业税率调整。",
+  "url": "https://wallstreetcn.com/livenews/3223903",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 97.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "93f31ab5ef08",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 11673209663097843981,
+  "reason": "tier=55 ent=2['商务部', '美国商务部'] pred=2 conv=0 combo=37 rel=28 sev=8 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "光伏行业相关企业成本或受影响。"
+ },
+ {
+  "id": "bd7851e78093ff4a",
+  "ts": "2026-12-31T11:11:54+08:00",
+  "title": "美国铜业股在夜间交易时段上涨，Southern Copper涨5.3%，Freeport涨9.9%，之前美国加征铜关税",
+  "title_zh": "美国铜业股上涨，Southern Copper涨5.3%，Freeport涨9.9%，美加征铜关税",
+  "body": "美国铜业股在夜间交易时段上涨，Southern Copper涨5.3%，Freeport涨9.9%，之前美国加征铜关税。",
+  "summary": "美国铜业股夜间交易上涨，Southern Copper涨5.3%，Freeport涨9.9%，此前美国加征铜关税。",
+  "url": "https://wallstreetcn.com/livenews/3223902",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 83.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "253b0caad89c",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": true,
+  "sh": 13026761491481458597,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=23 sev=8 pct=12 op=N spread=0 burst=5",
+  "watch_hits": [
+   "关税"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "铜价波动可能影响相关ETF和期货价格。"
+ },
+ {
   "id": "5c3bdf39a81d5073",
   "ts": "2026-12-31T11:09:38+08:00",
   "title": "Qwen-Audio-4 系列模型正式发布",
@@ -141,16 +198,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a70612403044",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 14132292805793681449,
-  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['工信部'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响石化化工行业相关企业合规和竞争力。"
  },
@@ -4607,16 +4665,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "011b71016205",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 4936866788520232864,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "16b287684dad6e77",
@@ -8203,16 +8262,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e1ffb12f7b04",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 4765042067020088330,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "65ed6b430b94702a",
@@ -15188,8 +15248,8 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 50.2,
-  "level": "L1",
+  "score": 35.2,
+  "level": "L0",
   "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
   "cluster_id": "mktnews:01a2",
   "sources": [
@@ -15197,7 +15257,7 @@
   ],
   "pushed": false,
   "sh": 1316699218999692034,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  },
  {
@@ -156660,58 +156720,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary",
   "impact_ai": "做市业务规范或影响做市商成本及效率。"
- },
- {
-  "id": "5006cb884bd82338",
-  "ts": "2026-12-29T19:24:25+08:00",
-  "title": "南风股份：拟斥5000万-1亿元回购股份用于注销",
-  "title_zh": "南风股份：拟斥5000万-1亿元回购股份用于注销",
-  "body": "南风股份公告称，公司拟使用自有资金以集中竞价方式回购A股非限售股份，回购资金总额不低于5000万元且不超过1亿元，回购价格不超过9.41元/股。按回购金额上限测算，预计回购1062.70万股，约占总股本2.21%；按下限测算，预计回购531.35万股，约占总股本1.11%。回购股份将全部注销并减少注册资本，回购期限自股东会审议通过之日起12个月内。截至公告披露日，未收到持股5%以上股东及董监高在回购期间的减持计划。本次回购存在股价超上限、经营变化等导致方案无法或部分实施的风险。",
-  "summary": "南风股份拟用5000万-1亿元回购A股非限售股份，回购价格不超过9.41元/股，回购股份将全部注销。",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvace5636921.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 52.2,
-  "level": "L1",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "063e5ad6bf96",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 161744069687516705,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能提振股价，关注回购进展。"
- },
- {
-  "id": "78f7a6b39a2bfc88",
-  "ts": "2026-12-29T19:23:28+08:00",
-  "title": "Holiday-thinned trading may amplify dollar swings; rate-hike expectations support near-term outlook",
-  "title_zh": "MktNews：假日交易清淡美元易受影响，加息预期支撑短期前景",
-  "body": "Market analyst Simon-Peter Massabni said in a report that thin holiday trading leaves the dollar prone to overreacting to geopolitical news and year-end positioning. But even sharp swings are unlikely to develop into a sustained trend, he said. A more significant test will come as liquidity returns and investors digest the Fed minutes due Wednesday. Until then, rate-hike expectations, elevated Tre",
-  "summary": "假日交易清淡，美元易受地缘政治新闻和年末头寸影响，但短期趋势不大可能持续。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c18a-7f9b-7dd3-b2be-289803770417",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 10505808624089832144,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=25 sev=0 pct=0 op=Y spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "美元波动可能影响相关资产价格"
  }
 ]
