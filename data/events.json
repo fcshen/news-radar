@@ -1,5 +1,31 @@
 [
  {
+  "id": "f60b3f4667dfa39d",
+  "ts": "2026-12-31T22:52:59+08:00",
+  "title": "山鹰国际：股票触及终止上市情形 1月4日起停牌",
+  "title_zh": "山鹰国际：股票触及终止上市情形 1月4日起停牌",
+  "body": "山鹰国际公告称，截至2026年12月31日，公司股票已连续20个交易日每日收盘价均低于1元，触及终止上市情形。公司股票自2027年1月4日开市起停牌，上交所上市委员会将在相关期限届满或听证程序结束后15个交易日内，审议是否终止公司股票上市。公司已收到上交所下发的终止上市相关事项监管工作函，需尽快聘请主办券商，确保股票摘牌之日起45个交易日内可在全国中小企业股份转让系统挂牌转让。",
+  "summary": "山鹰国际股票连续20个交易日收盘价低于1元，触及终止上市条件，自1月4日起停牌。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "466e25885174",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4646667395386656646,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能引发市场对相关行业股票的关注。"
+ },
+ {
   "id": "f7da72b5223e0418",
   "ts": "2026-12-31T22:51:05+08:00",
   "title": "中国驻刚果（金）使馆紧急提醒：在南基伍省瓦伦古等地采金的中国公民立即撤离矿区",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "2e624f756d06",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 7216264461336724105,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "刚果（金）安全局势影响当地矿业活动，可能影响相关中资企业投资和运营。"
  },
@@ -115,18 +142,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 83.2,
+  "score": 85.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "4a74ac613c66",
   "sources": [
    "华尔街见闻",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 6494253318923462313,
-  "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['印度'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=0 op=N spread=6 burst=5",
   "watch_hits": [
    "关税"
   ],
@@ -156967,29 +156995,5 @@
   ],
   "engine": "primary",
   "impact_ai": "芯片行业关注度提升"
- },
- {
-  "id": "a51db993e154b38a",
-  "ts": "2026-12-30T12:04:18+08:00",
-  "title": "承诺结束“没完没了的战争”，却一年连打三仗",
-  "title_zh": "",
-  "body": "《金融时报》炮轰特朗普：别拿古巴当美伊战争的遮羞布……",
-  "summary": "",
-  "url": "https://xnews.jin10.com/details/238833",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "259121337668",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 1720849929115518469,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=5"
  }
 ]
