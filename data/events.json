@@ -1,5 +1,29 @@
 [
  {
+  "id": "7bf2fc074f506d11",
+  "ts": "2026-12-31T15:28:01+08:00",
+  "title": "沙特阿美公司将1月份丙烷价格定为每吨700美元，丁烷价格定为每吨750美元",
+  "title_zh": "",
+  "body": "沙特阿美公司将1月份丙烷价格定为每吨700美元，丁烷价格定为每吨750美元。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzizk0893232.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "dc144a211a80",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9751649830228582019,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d8f38e5384dccf30",
   "ts": "2026-12-31T15:25:52+08:00",
   "title": "West African stocks rise more than 40% in 2026, biggest annual gain in 19 years",
@@ -38,22 +62,49 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 72.2,
+  "score": 74.2,
   "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "1c12f64db3b3",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": true,
   "sh": 1801485760340224077,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=12 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=30 sev=0 pct=12 op=N spread=2 burst=1",
   "watch_hits": [
    "美联储"
   ],
   "tries": 1,
   "engine": "primary",
   "impact_ai": "可能影响全球新兴市场投资情绪。"
+ },
+ {
+  "id": "94480b6d5f3cb49e",
+  "ts": "2026-12-31T15:25:44+08:00",
+  "title": "近日，工业和信息化部网络安全威胁和漏洞信息共享平台（NVDB）监测发现，有攻击者借助人工智能等攻击工具，利用暴露在公共互",
+  "title_zh": "工业和信息化部监测发现网络攻击事件",
+  "body": "联网的办公系统、财务系统、银企直联系统及基础软件等高危漏洞，以及相关系统API接口无认证或弱鉴权等缺陷实施网络攻击，伪造付款指令并通过银企直联通道盗转企业和机构账户资金，危害严重。",
+  "summary": "监测发现网络攻击，利用高危漏洞盗转资金。",
+  "url": "https://wallstreetcn.com/livenews/3223995",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "0c5fcc87306a",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 11656992428056811073,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响相关企业财务安全，需关注相关风险"
  },
  {
   "id": "fb3b4c70fbe791e1",
@@ -68,16 +119,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "862736e4bf50",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16496365091730609529,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary"
  },
  {
@@ -159,6 +211,35 @@
   "engine": "primary"
  },
  {
+  "id": "a8b88ac76038f5db",
+  "ts": "2026-12-31T15:24:21+08:00",
+  "title": "Trump imposes 15% import duty on refined copper from January 1",
+  "title_zh": "特朗普自1月1日起对精炼铜征收15%进口关税",
+  "body": "",
+  "summary": "美国总统特朗普宣布自2023年1月1日起对从中国进口的精炼铜征收15%的进口关税。",
+  "url": "https://www.investing.com/news/forex-news/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1-5108443",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "acc48c305311",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": true,
+  "sh": 13964354544795884393,
+  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=12 op=N spread=0 burst=1",
+  "watch_hits": [
+   "关税"
+  ],
+  "engine": "primary",
+  "impact_ai": "或影响国内精炼铜价格及铜相关产业链。"
+ },
+ {
   "id": "6375432cbd91bc79",
   "ts": "2026-12-31T15:23:57+08:00",
   "title": "工信部发布关于防范攻击篡改银企直联支付指令实施资金盗转的风险提示",
@@ -171,19 +252,46 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 54.2,
+  "score": 56.2,
   "level": "L1",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "0414f564a3e1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 12093830846948591065,
-  "reason": "tier=55 ent=1['工信部'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['工信部'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "金融机构需加强系统安全，可能影响交易稳定性"
+ },
+ {
+  "id": "a8de7f1990efa54c",
+  "ts": "2026-12-31T15:23:57+08:00",
+  "title": "定调！2027，内蒙古经济工作这么干！",
+  "title_zh": "定调！2027，内蒙古经济工作这么干！",
+  "body": "中新网呼和浩特12月31日电 (记者 尚虹波 刘文华)12月30日，内蒙古自治区党委经济工作会议在呼和浩特市召开。会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作。",
+  "summary": "内蒙古自治区党委经济工作会议召开，总结2026年经济工作，部署2027年经济工作。",
+  "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757928.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "27eaf92183c5",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 16143592703774442040,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "内蒙古经济政策或影响相关行业及企业业绩。"
  },
  {
   "id": "64681f207c8bd2c1",
@@ -374,6 +482,57 @@
   "impact_ai": "沪铜期货价格波动可能影响相关ETF和A股市值，需关注库存变化和地区性供需预期。"
  },
  {
+  "id": "eff2b4588922731a",
+  "ts": "2026-12-31T15:20:55+08:00",
+  "title": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+  "title_zh": "“友谊之桥·岁和中柬”2027新年联欢晚会在金边举行",
+  "body": "中新网金边12月31日电 (张安琪 杨强)当地时间12月30日，“友谊之桥·岁和中柬”2027新年联欢晚会在柬埔寨国立理工学院举行。来自中柬两国文化教育界、民间机构代表，以及青年志愿者和当地学校师生等欢聚一堂，用丰富多彩的文艺节目共同迎接新年。",
+  "summary": "中柬两国代表在柬埔寨国立理工学院举办2027新年联欢晚会。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757920.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "24e14d3e0508",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 15808793068115755812,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "398fe2bcf783957f",
+  "ts": "2026-12-31T15:20:27+08:00",
+  "title": "南非2026：政坛“悬峙”、治安承压与国际角力",
+  "title_zh": "南非2026：政坛“悬峙”、治安承压与国际角力",
+  "body": "中新网约翰内斯堡12月31日电 (记者 孙翔)回望2026年，南非经历了一场政治、安全与外交多重交织的“压力测试”，“彩虹之国”正站在检验治理能力与提升经济韧性的十字路口。",
+  "summary": "南非2026年政坛动荡，治安压力增大，面临国际关系挑战。",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757915.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "c2bd0718870e",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 13911945007391340870,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "南非政治不稳定可能影响其经济和投资环境。"
+ },
+ {
   "id": "247eab86504bff76",
   "ts": "2026-12-31T15:19:58+08:00",
   "title": "美国驻古巴大使馆12月30日在官网发布安全警报，建议美国公民离开古巴",
@@ -400,6 +559,31 @@
   "impact_ai": "古巴局势影响美资企业投资，可能影响相关股票及期货表现。"
  },
  {
+  "id": "3dd24903ec3cc932",
+  "ts": "2026-12-31T15:19:39+08:00",
+  "title": "雅万高铁在圣诞新年假期期间发送外籍旅客逾1.5万人次",
+  "title_zh": "雅万高铁在圣诞新年假期期间发送外籍旅客逾1.5万人次",
+  "body": "中新网雅加达12月31日电 (记者 李志全)印尼中国高速铁路有限公司(KCIC)数据显示，2026年圣诞节及2027年新年假期运输期间，乘坐雅万高铁的外籍旅客数量显著增长。2026年12月17日至28日，雅万高铁累计发送外籍旅客15645人次，较去年同期增长20%。",
+  "summary": "雅万高铁圣诞新年假期发送外籍旅客15645人次，同比增长20%",
+  "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757904.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "e7b1fc901b7b",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 313591660858712836,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "5596f631d4a931a9",
   "ts": "2026-12-31T15:19:19+08:00",
   "title": "马斯克发文称赞特斯拉上海超级工厂",
@@ -424,6 +608,31 @@
   "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "特斯拉股价可能受正面影响"
+ },
+ {
+  "id": "c823377660a32b46",
+  "ts": "2026-12-31T15:18:55+08:00",
+  "title": "Syncona secures £75 mln revolving credit facility with Metro Bank",
+  "title_zh": "Syncona 与 Metro Bank 签署 7500 万英镑循环信贷协议",
+  "body": "",
+  "summary": "Syncona 与英国银行 Metro Bank 签署了 7500 万英镑的循环信贷协议。",
+  "url": "https://www.investing.com/news/stock-market-news/syncona-secures-75-mln-revolving-credit-facility-with-metro-bank-5108498",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
+  "cluster_id": "5a36ff0f1a9f",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 2777509945076293812,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "a4eb4ea75d89a00d",
@@ -502,6 +711,32 @@
   "reason": "tier=55 ent=1['土耳其'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响新兴市场货币及风险资产表现。"
+ },
+ {
+  "id": "159342f7e9b1e4d3",
+  "ts": "2026-12-31T15:17:57+08:00",
+  "title": "澜湄合作铸就区域合作的“金色样板”",
+  "title_zh": "澜湄合作铸就区域合作的“金色样板”",
+  "body": "2026年，澜沧江—湄公河合作机制迈过成果丰硕的“金色十年”，正式踏上2.0新征程。在2026年11月举行的澜湄合作第十一次外长会上，中共中央政治局委员、外交部长王毅指出，澜湄合作已成为最具活力和最具潜力的区域合作“金色样板”。第五次澜湄领导人会议更是广受瞩目，澜湄合作的“金色样板”备受期待。这进一步表明，面对当前国际地区多重挑战，六国领导人持续聚焦共建和平、安宁、繁荣、美丽、友好的澜湄家园，携手为人类命运共同体建设贡献澜湄力量。",
+  "summary": "澜湄合作机制迈过金色十年，外长会称其为区域合作样板。",
+  "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757919.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 44.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "3e15036242a9",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 14005913745541353437,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "区域合作加强可能影响相关国家贸易和投资。"
  },
  {
   "id": "5334243e605e4b5c",
@@ -686,7 +921,8 @@
    "新浪财经7×24",
    "华尔街见闻",
    "东方财富7×24",
-   "FinHot精选"
+   "FinHot精选",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 10812194121013978091,
@@ -156768,243 +157004,5 @@
   "pushed": false,
   "sh": 12166359845095827257,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=4 op=N spread=0 burst=5"
- },
- {
-  "id": "2518de71cd992543",
-  "ts": "2026-12-29T22:39:42+08:00",
-  "title": "美国财长贝森特表示：公共资金和免税地位要求公开问责",
-  "title_zh": "美国财长贝森特表示：公共资金和免税地位要求公开问责",
-  "body": "财政部和美国国税局正持续提高透明度、加强税收征管，并就参与财政赞助安排的免税组织活动提供更清晰的报告。今日公布的拟议规则有助于防止非营利地位被用于助长或掩盖欺诈、滥用及非法极端主义活动。",
-  "summary": "美国财长提出提高免税组织透明度，加强税收征管。",
-  "url": "https://finance.sina.cn/7x24/2026-12-29/detail-inkfvnte1711274.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 33.4,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "1670b69fcf4c",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1635324679095659011,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响免税组织投资行为，间接影响相关行业资金流向。"
- },
- {
-  "id": "2a5d38201b002c0f",
-  "ts": "2026-12-29T22:39:27+08:00",
-  "title": "South Africa beat England by 191 runs in second Test to level the series",
-  "title_zh": "南非以191分击败英格兰，平局系列赛",
-  "body": "South Africa s fast-bowling duo of Anrich Nortje and Kagiso Rabada led South Africa to victory in Centurion.",
-  "summary": "南非在第二场测试中以191分击败英格兰，系列赛平局。",
-  "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "754ede4a26d8",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 9919501475533517543,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "58e11e69be361501",
-  "ts": "2026-12-29T22:39:09+08:00",
-  "title": "华尔街一边倒看空油价 Energy Aspects警告做空交易恐非坦途",
-  "title_zh": "华尔街一边倒看空油价 Energy Aspects警告做空交易恐非坦途",
-  "body": "Energy Aspects Ltd.的Amrita Sen警告称，进入2027年之际华尔街对原油走势近乎一致看空，这样的共识是危险地一边倒，可能引发新一轮波动的风险。“说清楚一点，我们并不看涨原油，”Sen周二表示。“但我们想说的是，这个市场不会是一个轻松做空的对象，价格不会就此暴跌。”咨询公司Energy Aspects联合创始人兼研究总监Sen阐述了她对风险的看法，当前布伦特原油已连续两个月全面下跌。周一每桶90.15美元的价格，更接近战前72.49美元的水平，而非2026年118.03美元的峰值。但她表示，鉴于地缘政治风险持续存在、供应中断仍在继续，全球预计每日有逾400万桶的供应过剩，不会催生简单、持久的做空交易。",
-  "summary": "Energy Aspects警告，华尔街看空油价，但做空交易风险高。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 59.2,
-  "level": "L1",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "c0ae9454d8c5",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 10670242138788503306,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=31 sev=0 pct=0 op=N spread=4 burst=5",
-  "watch_hits": [
-   "原油"
-  ],
-  "engine": "primary",
-  "impact_ai": "原油价格波动可能影响相关ETF和期货产品表现。"
- },
- {
-  "id": "ecbf0d3d1f394789",
-  "ts": "2026-12-29T22:37:43+08:00",
-  "title": "现货黄金失守3580美元/盎司，日内跌0.40%",
-  "title_zh": "",
-  "body": "现货黄金失守3580美元/盎司，日内跌0.40%。",
-  "summary": "",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "1c2565877d2d",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24",
-   "金十数据",
-   "财联社电报",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 238666410033605549,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=8 burst=5",
-  "watch_hits": [
-   "黄金"
-  ]
- },
- {
-  "id": "2811c07386456814",
-  "ts": "2026-12-29T22:37:36+08:00",
-  "title": "第三届中华全国新闻工作者协会新闻道德委员会成立",
-  "title_zh": "第三届中华全国新闻工作者协会新闻道德委员会成立",
-  "body": "第三届中华全国新闻工作者协会（中国记协）新闻道德委员会会议12月29日在京召开，听取第二届新闻道德委员会工作报告、第三届新闻道德委员会工作安排。会议期间，参会委员推举第三届中国记协新闻道德委员会主任委员、副主任委员、秘书长。崔士鑫当选主任委员，殷陆君、赵伟、蔡晓宇、李亮、刘晓东当选副主任委员，王同英当选秘书长。会上通报了第三届新闻道德委员会委员共42人名单，其中新闻行业代表20人，社会各界代表22人，社会各界代表数量比上一届增加。2015年12月，全国新闻行业加强职业道德建设的自律机构——中国记协新闻道德委员会成立。第三届新闻道德委员会将聚焦党和国家工作大局，回应人民群众的普遍关切，推进新闻职业道德建设和新闻队伍建设，着力提升新闻队伍素质和新闻工作者形象，推动行业自律与依法管理、社会监督、行政管理更好结合，为主流媒体系统性变革和新闻事业高质量发展注入新动能。(新华社)",
-  "summary": "第三届新闻道德委员会成立，崔士鑫任主任委员。",
-  "url": "https://news.10jqka.com.cn/20261229/c683399176.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "56de1819f6a8",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 1160264507298166076,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "1ac4baece79ba910",
-  "ts": "2026-12-29T22:36:40+08:00",
-  "title": "AIM ImmunoTech exchanges $1.6 million note for Series C preferred stock",
-  "title_zh": "AIM ImmunoTech 交换160万美元票据为C轮优先股",
-  "body": "",
-  "summary": "AIM ImmunoTech以160万美元票据交换C轮优先股。",
-  "url": "https://www.investing.com/news/sec-filings/aim-immunotech-exchanges-16-million-note-for-series-c-preferred-stock-93CH-5106144",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "2389599471f5",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 14035470026098239330,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "10ae3a22a912e7b3",
-  "ts": "2026-12-29T22:36:28+08:00",
-  "title": "金十图示：2026年12月29日（周二）美盘市场行情一览",
-  "title_zh": "",
-  "body": "金十图示：2026年12月29日（周二）美盘市场行情一览",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "8903af57b985",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 4625137244134235550,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "57720947728abb16",
-  "ts": "2026-12-29T22:36:22+08:00",
-  "title": "OLB Group unit to fund 80 MW power study at Tennessee site",
-  "title_zh": "OLB集团子公司将在田纳西州投资80兆瓦电力研究",
-  "body": "",
-  "summary": "OLB集团子公司计划在田纳西州投资建设80兆瓦电力项目。",
-  "url": "https://www.investing.com/news/company-news/olb-group-unit-to-fund-80-mw-power-study-at-tennessee-site-93CH-5106143",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "544736204cd2",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4041883092056362625,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "aa4eff5eee1e67dc",
-  "ts": "2026-12-29T22:36:13+08:00",
-  "title": "The Dow opened down 0.48 point, or 0.00%, at 50,481.44 on Tuesday, Dec. 29. The",
-  "title_zh": "道琼斯指数周二开盘下跌0.48点，跌幅0.00%，报50,481.44点",
-  "body": "",
-  "summary": "道琼斯指数周二开盘微跌，报50,481.44点",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c23a-f4f9-7dd3-b2c1-fca659e85fa2",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 18216258874105479167,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响投资者情绪，需关注相关市场反应"
  }
 ]
