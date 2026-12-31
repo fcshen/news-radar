@@ -1,5 +1,35 @@
 [
  {
+  "id": "4cbd6ba5aa6aa7e2",
+  "ts": "2026-12-31T19:20:47+08:00",
+  "title": "*ST益通：股价连续三个交易日跌幅偏离值累计超30%，近日收到中国证监会立案告知书",
+  "title_zh": "*ST益通：股价连续三个交易日跌幅偏离值累计超30%，近日收到中国证监会立案告知书",
+  "body": "*ST益通公告，公司股票于2026年12月29日、2026年12月30日、2026年12月31日连续三个交易日收盘价跌幅偏离值累计超过30%，属于股票交易异常波动情形。公司近日已披露收到中国证券监督管理委员会《立案告知书》，在立案调查期间，公司将积极配合中国证监会的相关工作。公司目前经营情况正常，近期公司经营情况及内外部经营环境未发生重大变化。",
+  "summary": "*ST益通股价连续三交易日跌幅超30%，收证监会立案告知书。",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzqhy8905825.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 97.2,
+  "level": "L2",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "47a28397a867",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 10760538435705147960,
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=29 sev=8 pct=12 op=N spread=0 burst=3",
+  "watch_hits": [
+   "证监会"
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "需关注公司财务及合规风险，可能影响相关股票及ETF表现。"
+ },
+ {
   "id": "aef0ed336d72a248",
   "ts": "2026-12-31T19:17:11+08:00",
   "title": "证监会同意浙江胜华波电器股份有限公司首次公开发行股票注册",
@@ -12,16 +42,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 84.2,
+  "score": 88.2,
   "level": "L2",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "7659b01f2f91",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 11842188930096073924,
-  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=36 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['证监会'] pred=1 conv=0 combo=26 rel=36 sev=0 pct=0 op=N spread=4 burst=3",
   "watch_hits": [
    "证监会"
   ],
@@ -68,16 +100,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "2eea97b5e6b1",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10889728195694809509,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=15 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=15 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场及全球经济。"
  },
@@ -597,17 +630,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "224a3b73a889",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17490166317272723359,
-  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['上期所'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "98fa591f9536d474",
@@ -1630,16 +1664,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
   "cluster_id": "de8153f4f3ac",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "深交所公告"
   ],
   "pushed": false,
   "sh": 9366155313375967031,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "需关注公司业绩及市场情绪对相关投资品种的影响。"
  },
@@ -3147,16 +3182,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "b095fe10d7a4",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 13975055775887960999,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "可能引发市场对控股股东增持意图的讨论。"
  },
@@ -4931,11 +4967,12 @@
   "cluster_id": "586972f5ff48",
   "sources": [
    "深交所公告",
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 252003700362277078,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "bbcf14cfa087a6bf",
@@ -9888,18 +9925,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "18a402ca2a9a",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "深交所公告"
   ],
   "pushed": false,
   "sh": 683886797866087773,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=6 burst=3",
   "engine": "primary",
   "impact_ai": "公司风险事件持续，投资者需关注风险警示进展。"
  },
@@ -10714,16 +10752,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 46.0,
+  "score": 48.0,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e91e954eaf2d",
   "sources": [
-   "中新网时政"
+   "中新网时政",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 10531680981090833458,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3"
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=3"
  },
  {
   "id": "646c15767fe22a98",
@@ -14409,16 +14448,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "dc14513ed0f0",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "深交所公告"
   ],
   "pushed": false,
   "sh": 13824821974965296324,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "华锐精密股价波动可能受交易进展影响。"
  },
@@ -157134,31 +157174,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=Y spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "汽车板块及新能源汽车相关ETF可能受益"
- },
- {
-  "id": "c3b7c67494008d7a",
-  "ts": "2026-12-30T08:14:07+08:00",
-  "title": "中信证券：看好乘用车内需企稳与盈利修复带来的板块性机会",
-  "title_zh": "中信证券：看好乘用车内需企稳与盈利修复带来的板块性机会",
-  "body": "金十数据12月30日讯，中信证券研报称，12月29日，国家发改委、财政部发布2027年“两新”政策，在维持新能源汽车报废及置换更新补贴力度的基础上，新增新能源汽车新购补贴，单车最高补贴1.3万元。中信证券认为，此次政策由存量更新向新增消费延伸，有望激活潜在首购及增购需求，进一步提升财政资金的撬动效应。看好乘用车内需企稳与盈利修复带来的板块性机会，推荐新能源布局领先、产品覆盖全价格带的头部车企，此外客群相对年轻的造车新势力也有望受益。",
-  "summary": "中信证券研报称，看好乘用车内需企稳与盈利修复，推荐新能源车企。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 61.2,
-  "level": "L1",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "704283c8c413",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5585602077367799192,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=38 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "新能源汽车补贴政策或提振相关板块表现。"
  }
 ]
