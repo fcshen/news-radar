@@ -1,5 +1,29 @@
 [
  {
+  "id": "7456fe283f531eb5",
+  "ts": "2026-12-31T12:58:28+08:00",
+  "title": "中国奥园将境内债务重组方案启动时间推迟至2027年",
+  "title_zh": "",
+  "body": "中国奥园将境内债务重组方案启动时间推迟至2027年。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfzctn0912358.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "7aed38525371",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 12551789617134442501,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "a151ce1df71b9c51",
   "ts": "2026-12-31T12:57:03+08:00",
   "title": "12月31日， 中国互联网金融协会发布金融产品网络营销违规活动自律通报（第3期），对网易严选、东方购物、海尔商城、转转、",
@@ -284,6 +308,33 @@
   "reason": "tier=55 ent=1['腾讯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "腾讯相关股票或受影响。"
+ },
+ {
+  "id": "8d2a547170b2a546",
+  "ts": "2026-12-31T12:47:44+08:00",
+  "title": "Oil rises on fears of fresh Iran attack",
+  "title_zh": "伊朗袭击担忧推动油价上涨",
+  "body": "Trump reported to be seriously weighing return to major military strikes",
+  "summary": "特朗普考虑重启对伊朗的大规模军事打击，油价上涨。",
+  "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "3944c4e10686",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": true,
+  "sh": 14783642210323417096,
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响能源板块表现。"
  },
  {
   "id": "0d41873b9857a71b",
@@ -156798,58 +156849,5 @@
   "sh": 4127500857737693578,
   "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "09165ae634339baf",
-  "ts": "2026-12-29T20:29:01+08:00",
-  "title": "伊朗外长阿拉格齐：美国对古巴的袭击理应受到国际社会的谴责",
-  "title_zh": "",
-  "body": "伊朗外长阿拉格齐：美国对古巴的袭击理应受到国际社会的谴责。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "7c17d11a596d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 18170795811888590256,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "b942f4c33e7bcb3d",
-  "ts": "2026-12-29T20:28:59+08:00",
-  "title": "Mexico central bank’s most hawkish member set to depart, potentially tilting policy further dovish",
-  "title_zh": "墨西哥央行最鹰派成员将离职，政策可能进一步转向鸽派",
-  "body": "As investors question policymakers’ resolve to bring inf back to target, Jonathan Heath, the most hawkish member of Mexico’s central bank board, is set to leave when his term expires on Dec. 31. His departure gives President Claudia Sheinbaum an opportunity to tilt the five-member board further dovish. Gabriela Siller, head of economic analysis at Banco Base, said Sheinbaum may favor a nominee who",
-  "summary": "墨西哥央行最鹰派成员Jonathan Heath将于12月31日离职，可能使央行政策转向鸽派。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c1c6-7c41-7dd3-b2bf-1d9dc173ba57",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 17774272035625329270,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "watch_hits": [
-   "央行"
-  ],
-  "engine": "primary",
-  "impact_ai": "可能影响墨西哥货币及金融市场，需关注政策变动。"
  }
 ]
