@@ -1,5 +1,32 @@
 [
  {
+  "id": "a6273f3d0fbf8792",
+  "ts": "2026-12-31T19:40:15+08:00",
+  "title": "土耳其央行数据显示，截至12月25日，土耳其央行外汇储备总额为603.8亿美元，较前一周的570.8亿美元有所增加",
+  "title_zh": "",
+  "body": "土耳其央行数据显示，截至12月25日，土耳其央行外汇储备总额为603.8亿美元，较前一周的570.8亿美元有所增加。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 70.2,
+  "level": "L2",
+  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
+  "cluster_id": "004af3515cb3",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 14511940532611147611,
+  "reason": "tier=55 ent=2['央行', '土耳其'] pred=0 conv=0 combo=8 rel=40 sev=0 pct=0 op=N spread=0 burst=3",
+  "watch_hits": [
+   "央行"
+  ]
+ },
+ {
   "id": "87b75aadcf26c3ce",
   "ts": "2026-12-31T19:39:24+08:00",
   "title": "天华新能公告，宁德时代与望千领鑫合计以14.95亿元认购天华时代新增注册资本14亿元，其中关联方宁德时代以6.94亿元认",
@@ -564,16 +591,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "469f9bf6d83b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11596890018621507903,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "氢氧化锂市场供需或受影响，关注相关产业链公司动态。"
  },
@@ -644,7 +672,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 24.0,
+  "score": 25.7,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "76183c25967b",
@@ -652,11 +680,12 @@
    "同花顺7×24",
    "财联社电报",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 13865980473785643778,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=8 burst=3",
   "engine": "primary",
   "impact_ai": "子公司存货异常或影响公司业绩，需关注财务报告及后续进展。"
  },
@@ -11553,7 +11582,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "fcd1e22297a1",
@@ -11561,11 +11590,12 @@
    "新浪财经7×24",
    "同花顺7×24",
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 5563436149430628466,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=8 burst=3",
   "engine": "primary",
   "impact_ai": "商业航天板块关注度可能提升。"
  },
@@ -157128,34 +157158,5 @@
   "pushed": false,
   "sh": 12577920680146888120,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=10 burst=4"
- },
- {
-  "id": "3583cd1e5d238b1a",
-  "ts": "2026-12-30T09:00:19+08:00",
-  "title": "上海黄金交易所黄金T+D 12月30日（周三）早盘盘初下跌1.33%报765.14元/克",
-  "title_zh": "上海黄金交易所黄金T+D 12月30日（周三）早盘盘初下跌1.33%报765.14元/克",
-  "body": "上海黄金交易所白银T+D 12月30日（周三）早盘盘初下跌2.17%报9810.0元/千克。",
-  "summary": "上海黄金交易所黄金T+D 12月30日开盘下跌1.33%，报765.14元/克；白银T+D下跌2.17%，报9810.0元/千克。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "ab0848d93be5",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 3345423779268594,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
-  "watch_hits": [
-   "黄金"
-  ],
-  "engine": "primary",
-  "impact_ai": "黄金价格下跌可能影响相关ETF和期货产品表现。"
  }
 ]
