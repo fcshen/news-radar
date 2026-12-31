@@ -1,5 +1,55 @@
 [
  {
+  "id": "24cfe4e7da62b502",
+  "ts": "2026-12-31T09:28:16+08:00",
+  "title": "PTA连续主力合约日内涨2%，现报6012.00元",
+  "title_zh": "",
+  "body": "PTA连续主力合约日内涨2%，现报6012.00元。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "04dd3721b7c9",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14702078530310376043,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "d12c9e11ec20c8b1",
+  "ts": "2026-12-31T09:28:14+08:00",
+  "title": "China’s A-share data security sector opened higher and stayed active. Zhongxin S",
+  "title_zh": "中国 A 股数据安全板块开盘走高，保持活跃 Zhongxin S",
+  "body": "",
+  "summary": "中国 A 股数据安全板块开盘上涨，交易活跃。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2c9b6-4465-7dd3-b2e0-47f4892707da",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 9963749770154335936,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=10 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "数据安全板块可能吸引资金流入，关注相关个股表现。"
+ },
+ {
   "id": "70cd44478214e59c",
   "ts": "2026-12-31T09:27:12+08:00",
   "title": "华泰期货：美联储纪要显示美联储内部对于未来货币政策紧缩的一致性，白银价格预计维持震荡格局",
@@ -198,16 +248,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9dd89cafed24",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9488803579360810088,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=40 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "市场情绪可能受影响，需关注个股及板块表现。"
  },
@@ -2264,16 +2315,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "b1d79d4d5813",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2470795053976865022,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响相关行业投资情绪。"
  },
@@ -9973,17 +10025,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "176043e2f447",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14167873908217207535,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=4",
   "watch_hits": [
    "原油"
   ]
@@ -156589,57 +156642,6 @@
   "pushed": false,
   "sh": 291855526354960329,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary"
- },
- {
-  "id": "17631e108e495715",
-  "ts": "2026-12-29T18:25:26+08:00",
-  "title": "久日新材：截至12月28日累计回购330.5万股，占总股本2.05%",
-  "title_zh": "久日新材：截至12月28日累计回购330.5万股，占总股本2.05%",
-  "body": "久日新材公告，截至2026年12月28日，公司通过集中竞价交易方式累计回购公司股份330.5万股，占公司总股本1.61亿股的比例为2.05%，回购成交最高价为21.15元/股、最低价为19.16元/股，支付资金总额为人民币6744.94万元（不含印花税、交易佣金等交易费用）。此前公司于2026年11月23日召开董事会审议通过回购方案，由控股股东、实际控制人、董事长赵国锋提议，拟使用自有资金和/或自筹资金以集中竞价交易方式回购股份，回购资金总额不低于1.5亿元（含）、不超过2.5亿元（含），回购价格不超过30元/股（含），回购期限自董事会审议通过本次回购方案之日起3个月内，回购股份将全部用于维护公司价值及股东权益。",
-  "summary": "久日新材累计回购330.5万股，占总股本2.05%，回购资金总额6744.94万元。",
-  "url": "https://news.10jqka.com.cn/20261229/c683391589.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "0edd87c7800f",
-  "sources": [
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 17471283744983511899,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "公司回购可能影响股价稳定预期。"
- },
- {
-  "id": "ace49ef49f8e9c71",
-  "ts": "2026-12-29T18:24:17+08:00",
-  "title": "Telsey visits sporting goods stores ahead of Christmas holiday",
-  "title_zh": "Telsey 前往体育用品店圣诞前调研",
-  "body": "",
-  "summary": "Telsey 在圣诞节前访问体育用品店进行调研。",
-  "url": "https://www.investing.com/news/stock-market-news/telsey-visits-sporting-goods-stores-ahead-of-christmas-holiday-93CH-5105833",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3efdfa4e9b0a",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 4169644685853395025,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
  }
 ]
