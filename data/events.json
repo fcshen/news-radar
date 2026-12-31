@@ -1,5 +1,30 @@
 [
  {
+  "id": "ae44c199d8b971d8",
+  "ts": "2027-01-01T05:20:39+08:00",
+  "title": "受天气影响，原定于2027年元旦举行的加利福尼亚州玫瑰花车游行改期至1月2日星期六，这是该活动首次从元旦推迟",
+  "title_zh": "加利福尼亚州玫瑰花车游行因天气改期",
+  "body": "受天气影响，原定于2027年元旦举行的加利福尼亚州玫瑰花车游行改期至1月2日星期六，这是该活动首次从元旦推迟。",
+  "summary": "2027年元旦玫瑰花车游行因天气推迟至1月2日。",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkharuu0618635.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 0.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "2d702ce4890c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10107821616090587656,
+  "reason": "与市场无关",
+  "engine": "primary"
+ },
+ {
   "id": "d85fa739a2008596",
   "ts": "2027-01-01T05:18:02+08:00",
   "title": "The White House is tightening measures on U.S. imports of automobiles and parts.",
@@ -26,6 +51,30 @@
   "impact_ai": "汽车股及相关产业链可能受影响。"
  },
  {
+  "id": "0c3e5e5a92f6eae0",
+  "ts": "2027-01-01T05:17:58+08:00",
+  "title": "白宫：加强对美国进口汽车及零部件调整措施",
+  "title_zh": "",
+  "body": "白宫：加强对美国进口汽车及零部件调整措施。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cb01e78e8889",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 4340432256050988719,
+  "reason": "tier=55 ent=1['白宫'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "e0705476e826f982",
   "ts": "2027-01-01T05:17:30+08:00",
   "title": "美国总统特朗普将加拿大汽车关税设定为35%",
@@ -45,13 +94,14 @@
   "sources": [
    "新浪财经7×24"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1080320846343291138,
   "reason": "tier=55 ent=1['特朗普'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=12 op=N spread=0 burst=1",
   "watch_hits": [
    "关税"
   ],
-  "quiet_pending": true
+  "quiet_pending": true,
+  "tries": 1
  },
  {
   "id": "54ad22cc1621a8ee",
@@ -66,17 +116,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 89.2,
+  "score": 91.2,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "c2a1d300fb1d",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 2255808973680530186,
-  "reason": "tier=55 ent=1['白宫'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=12 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=1['白宫'] pred=1 conv=0 combo=26 rel=21 sev=8 pct=12 op=N spread=4 burst=1",
   "watch_hits": [
    "关税"
   ],
@@ -156778,56 +156829,5 @@
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "国电电力资产规模扩大，可能影响公司股价及行业地位。"
- },
- {
-  "id": "5714dd94e8860999",
-  "ts": "2026-12-30T15:33:16+08:00",
-  "title": "元旦假期上海口岸出入境客流预计将达32.8万人次，同比增长13.9%",
-  "title_zh": "元旦假期上海口岸出入境客流预计将达32.8万人次，同比增长13.9%",
-  "body": "财联社12月30日电，2027年元旦假期将至，跨境旅游、探亲访友等出行需求集中释放，上海口岸将迎来新一轮出入境客流高峰。据上海边检总站预测，元旦假期（1月1日至3日），上海口岸出入境旅客将达32.8万人次，日均10.9万人次，较去年元旦假期增长13.9%。",
-  "summary": "上海口岸元旦假期预计出入境客流32.8万人次，同比增长13.9%",
-  "url": "https://api3.cls.cn/share/article/2577067?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 27.4,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2577067",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 5284127268287332110,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=Y spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响旅游相关行业表现"
- },
- {
-  "id": "3089327f27a50ce8",
-  "ts": "2026-12-30T15:33:11+08:00",
-  "title": "China's role in Russia-inflicted chaos in Europe: 4 things to know",
-  "title_zh": "中国与俄罗斯对欧洲的影响：4个要点",
-  "body": "",
-  "summary": "中国在欧洲面临俄罗斯引发的混乱中扮演关键角色。",
-  "url": "https://asia.nikkei.com/politics/international-relations/china-s-role-in-russia-inflicted-chaos-in-europe-4-things-to-know",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 47.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3a215b5cc392",
-  "sources": [
-   "Nikkei Asia"
-  ],
-  "pushed": false,
-  "sh": 808391603595414900,
-  "reason": "tier=80 ent=1['russia'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
