@@ -1,5 +1,31 @@
 [
  {
+  "id": "a0e7a63cca6e806e",
+  "ts": "2027-01-01T06:07:17+08:00",
+  "title": "SpaceX(SPCX.O)：在SpaceX AI业务方面，我们的超级计算设施已成为全球最先进的人工智能训练集群之一",
+  "title_zh": "SpaceX(SPCX.O)：在SpaceX AI业务方面，我们的超级计算设施已成为全球最先进的人工智能训练集群之一",
+  "body": "Grok推出了多次重大模型更新，Grok 5目前已具备与前沿模型竞争的能力；Starmind则获得美国联邦通信委员会批准，可将人工智能计算能力部署至轨道。",
+  "summary": "SpaceX AI业务超级计算设施全球领先，Grok模型更新，Starmind获美联邦通信委员会批准。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "1b0d640cd592",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15268272199214941579,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "可能影响科技股表现，需关注相关产业链动态。"
+ },
+ {
   "id": "755b9245279f4d32",
   "ts": "2027-01-01T06:06:55+08:00",
   "title": "SpaceX: The team completed 136 Falcon-family rocket launches and five Starship f",
@@ -2425,17 +2451,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 29.1,
+  "score": 30.8,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "af91daad3050",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 15428445931516331526,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=1"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=4 burst=1"
  },
  {
   "id": "83e0afb22684b941",
@@ -156805,35 +156832,5 @@
   "reason": "tier=55 ent=1['阿里'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "云计算成本管理工具更新，可能影响相关企业成本控制。"
- },
- {
-  "id": "5e6145989a84a5f8",
-  "ts": "2026-12-30T15:46:42+08:00",
-  "title": "英伟达股价明年还会翻倍？分析师：仍是AI芯片首选股 博通与之完美互补！",
-  "title_zh": "英伟达股价明年或翻倍？分析师：AI芯片首选股，博通互补",
-  "body": "【英伟达股价明年还会翻倍？分析师：仍是AI芯片首选股 博通与之完美互补！】尽管英伟达股价近期承压，但据美国投研机构Main Street Research首席投资官James Demmert称，该股仍是2027年人工智能（AI）芯片领域的最佳投资标的。他表示，即使营收增长大幅放缓，英伟达股价仍有可能从当前水平翻一番。",
-  "summary": "分析师James Demmert认为英伟达明年股价可能翻倍，仍为AI芯片首选股。",
-  "url": "https://finance.eastmoney.com/a/202612303967969038.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "026dcd30b5f8",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4400267958415687785,
-  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=Y spread=0 burst=1",
-  "watch_hits": [
-   "英伟达",
-   "芯片"
-  ],
-  "engine": "primary",
-  "impact_ai": "英伟达股价波动可能影响相关产业链投资。"
  }
 ]
