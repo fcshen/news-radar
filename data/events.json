@@ -1,5 +1,32 @@
 [
  {
+  "id": "a0660468cd518a76",
+  "ts": "2026-12-31T19:31:53+08:00",
+  "title": "Trump’s repeated Taiwan assertions stoke island’s concerns over US defence: analysts",
+  "title_zh": "特朗普反复声明台湾是中国一部分引发岛内对美防御担忧",
+  "body": "US President Donald Trump’s repeated assertions that Taiwan is part of China have stoked concerns on the island over Washington’s willingness to defend it amid an escalating US-China chip war, analysts said. They said Trump’s efforts to reassure Beijing of his desire to avoid confrontation could paradoxically increase the risk of a cross-strait war, raising questions about the reliability of Taiwa",
+  "summary": "特朗普多次声明台湾是中国一部分，引发台湾对美防御意愿的担忧。",
+  "url": "https://www.scmp.com/news/china/military/article/3379969/trumps-repeated-taiwan-assertions-stoke-islands-concerns-over-us-defence-analysts",
+  "source": "SCMP",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 78.0,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "f641fc0eb808",
+  "sources": [
+   "SCMP"
+  ],
+  "pushed": true,
+  "sh": 231823866874682368,
+  "reason": "tier=80 ent=2['taiwan', 'trump'] pred=0 conv=0 combo=8 rel=39 sev=0 pct=0 op=N spread=0 burst=3",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中美关系紧张可能影响相关产业链和科技股表现。"
+ },
+ {
   "id": "42b8beae698ba683",
   "ts": "2026-12-31T19:31:39+08:00",
   "title": "厦门国贸：子公司出售浮式储油轮成交价5536万美元，溢价107.19%",
@@ -117,16 +144,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 18.9,
+  "score": 22.3,
   "level": "L0",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "76183c25967b",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13865980473785643778,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "子公司存货异常或影响公司业绩，需关注财务报告及后续进展。"
  },
@@ -977,11 +1006,12 @@
   "cluster_id": "9886b6641b45",
   "sources": [
    "深交所公告",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14172451548040685892,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "7e65a27ee5da7fb6",
@@ -10871,18 +10901,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "fcd1e22297a1",
   "sources": [
    "新浪财经7×24",
    "同花顺7×24",
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 5563436149430628466,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=6 burst=3",
   "engine": "primary",
   "impact_ai": "商业航天板块关注度可能提升。"
  },
@@ -18002,11 +18033,12 @@
    "Al Jazeera",
    "Financial Times",
    "Investing.com",
-   "OilPrice"
+   "OilPrice",
+   "中东观察AlMonitor"
   ],
   "pushed": true,
   "sh": 17127009909792590637,
-  "reason": "tier=80 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=34 sev=0 pct=0 op=N spread=8 burst=1",
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=34 sev=0 pct=0 op=N spread=10 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响地缘政治风险，需关注相关能源股及期货价格波动。"
  },
@@ -157120,31 +157152,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "ETF流入增加可能影响市场稳定性和指数表现。"
- },
- {
-  "id": "baf8e29c8a139f57",
-  "ts": "2026-12-30T08:48:54+08:00",
-  "title": "Pacific Gas and Electric: The storm could cause widespread outages, with gusts o",
-  "title_zh": "太平洋天然气和电力公司：风暴可能引发大规模停电",
-  "body": "",
-  "summary": "太平洋天然气和电力公司警告，风暴可能导致大规模停电。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c46b-e3f8-7dd3-b2c8-54e4a0b4b352",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 12989509893584888049,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary",
-  "impact_ai": "可能影响能源相关股票及期货价格。"
  }
 ]
