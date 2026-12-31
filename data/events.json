@@ -1,5 +1,81 @@
 [
  {
+  "id": "755b9245279f4d32",
+  "ts": "2027-01-01T06:06:55+08:00",
+  "title": "SpaceX: The team completed 136 Falcon-family rocket launches and five Starship f",
+  "title_zh": "SpaceX：完成136次猎鹰系列火箭及5次星船发射",
+  "body": "",
+  "summary": "SpaceX完成136次猎鹰系列火箭和5次星船发射任务。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2ce24-4e76-7772-a641-9549d5da6fa5",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 12289560364292993691,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "44c26ed0462456f8",
+  "ts": "2027-01-01T06:06:51+08:00",
+  "title": "SpaceX(SPCX.O)：SpaceX整个团队在2026年完成136次猎鹰系列火箭发射任务和5次星舰飞行任务",
+  "title_zh": "SpaceX(SPCX.O)：SpaceX 2026年完成136次猎鹰火箭发射及5次星舰飞行",
+  "body": "SpaceX(SPCX.O)：SpaceX整个团队在2026年完成136次猎鹰系列火箭发射任务和5次星舰飞行任务。",
+  "summary": "SpaceX 2026年完成136次猎鹰火箭发射和5次星舰飞行任务。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "132a7a8bca73",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 5046556501171514240,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "SpaceX发射任务增加可能影响航天产业链相关公司业绩预期。"
+ },
+ {
+  "id": "5ff94a9406ae429f",
+  "ts": "2027-01-01T06:05:28+08:00",
+  "title": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74",
+  "title_zh": "周四（12月31日）纽约尾盘（周五北京时间05:59），离岸人民币（CNH）兑美元报6.6691元，较周三纽约尾盘跌74点",
+  "body": "点，日内整体交投于6.6575-6.6764元区间。 12月份，离岸人民币累计下跌大约0.25%，四季度累涨0.59%，2026年全年累涨超4.39%，延续2025年涨超4.93%的表现（之前连续三年走低）。",
+  "summary": "离岸人民币兑美元下跌74点，交投于6.6575-6.6764元区间。",
+  "url": "https://wallstreetcn.com/livenews/3224541",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
+  "cluster_id": "b9d5c15dcb65",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 6370751947394619184,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "71e5b9b1749bf99b",
   "ts": "2027-01-01T06:04:32+08:00",
   "title": "The Mexican peso fell 10% against the U.S. dollar in 2026, closing at 20.0140 pe",
@@ -119,11 +195,12 @@
   "sources": [
    "金十数据",
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": true,
   "sh": 9509702582678979251,
-  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=1['美联储'] pred=1 conv=0 combo=26 rel=36 sev=8 pct=12 op=N spread=6 burst=1",
   "watch_hits": [
    "美联储"
   ],
@@ -210,6 +287,31 @@
   "quiet_pending": true,
   "engine": "primary",
   "impact_ai": "北美汽车业受影响，或影响相关产业链公司业绩。"
+ },
+ {
+  "id": "54cc02e15fd3fff0",
+  "ts": "2027-01-01T06:00:00+08:00",
+  "title": "Commentary: Will keeping your savings under the mattress protect you from cyberattacks? Think again",
+  "title_zh": "CNA Business：将储蓄放在床垫下能保护你免受网络攻击？再想想",
+  "body": "The theft of our personal information can leave us vulnerable long after a data breach, says cybersecurity expert Steven Ng.",
+  "summary": "网络安全专家表示，数据泄露后个人信息被盗可能长期受影响。",
+  "url": "https://www.channelnewsasia.com/commentary/cyberattack-bank-money-safe-data-breach-scams-6744481",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 30.8,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "8a2034888f03",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 4795210248474936578,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "f84a6f394b81e21a",
@@ -156733,109 +156835,5 @@
   ],
   "engine": "primary",
   "impact_ai": "英伟达股价波动可能影响相关产业链投资。"
- },
- {
-  "id": "aa252c6dcc6bad05",
-  "ts": "2026-12-30T15:46:36+08:00",
-  "title": "MOFCOM notice on anti-dumping and countervailing measures expiring in H2 2027",
-  "title_zh": "MOFCOM关于2027年下半年反倾销和反补贴措施到期通知",
-  "body": "Under China’s Anti-Dumping Regulations, anti-dumping duties and price undertakings may remain in force for no more than five years, but the period may be extended if a sunset review finds that ending the measures could lead to the continuation or recurrence of dumping and injury. For measures due to expire from July 1 to Dec. 31, 2027, domestic industries or their representatives may file a writte",
-  "summary": "中国商务部规定，反倾销税和价格承诺最长五年，如日落审查认为终止措施可能导致倾销或补贴持续，可延长。2027年7月1日至12月31日到期措施，国内产业或代表可提前60天申请日落审查。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c5ea-5113-7dd3-b2cf-805066c93b31",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 17241675001578155489,
-  "reason": "tier=55 ent=1['mof'] pred=0 conv=0 combo=6 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响相关行业出口和贸易政策"
- },
- {
-  "id": "95a529d54677d5ef",
-  "ts": "2026-12-30T15:46:27+08:00",
-  "title": "宏达电子(300726)：宏达电子：关于使用部分闲置募集资金购买理财产品到期赎回的进展公告",
-  "title_zh": "宏达电子(300726)：关于使用部分闲置募集资金购买理财产品到期赎回的进展公告",
-  "body": "宏达电子(300726)：宏达电子：关于使用部分闲置募集资金购买理财产品到期赎回的进展公告",
-  "summary": "宏达电子使用部分闲置募集资金购买理财产品，到期赎回进展公告。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-30/7380565a-9cb9-46f9-bbf7-db2af3b13b00.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "2bd67894af63",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 13038665921793448094,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响公司短期现金流及投资收益预期。"
- },
- {
-  "id": "5022ddfea566fc9f",
-  "ts": "2026-12-30T15:46:24+08:00",
-  "title": "大名城：控股股东办理1.20亿股股份质押",
-  "title_zh": "大名城：控股股东办理1.20亿股股份质押",
-  "body": "大名城公告称，公司控股股东名城控股集团有限公司办理股份质押，质押股数119,798,179股，占其所持公司股份的50.85%，占公司总股本的5.15%，质权人为浙商银行股份有限公司福州分行，质押起始日为2026年12月29日，到期日为2031年8月27日，资金用途为融资。截至本公告日，控股股东及其一致行动人累计质押股份344,316,358股，占其所持公司股份的37.20%，占公司总股本的14.81%。本次质押后，名城控股集团不存在未来半年和一年内到期的质押情况，不存在平仓风险。",
-  "summary": "大名城控股股东名城控股集团质押1.20亿股，占其持股50.85%，占公司总股本5.15%，质权人为浙商银行福州分行。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyue9364994.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "c70385e90126",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4819057408420645125,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能引发市场对控股股东资金状况的关注。"
- },
- {
-  "id": "d42e7e7b987c03a4",
-  "ts": "2026-12-30T15:46:21+08:00",
-  "title": "天原股份：完成注销下属子公司天港物流",
-  "title_zh": "天原股份：完成注销下属子公司天港物流",
-  "body": "天原股份公告称，公司下属子公司宜宾天港物流有限责任公司于2026年12月29日完成工商注销手续。天港物流注册资本1000万元，由宜宾天畅物流有限责任公司持股60%、重庆轮船（集团）有限公司持股40%。本次注销系公司基于整体战略规划及经营发展需要，为聚焦资源、落实国资国企改革优化要求、降低管理成本而实施。天港物流注销完成后不再纳入公司合并财务报表范围，不会对公司财务及经营状况产生重大影响，不存在损害公司及股东利益的情形。",
-  "summary": "天原股份注销子公司天港物流，注册资本1000万元，注销不影响公司财务及经营。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5212107.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "afcc93bdb2fc",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4681607835999564179,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "子公司注销或影响公司战略布局。"
  }
 ]
