@@ -1,5 +1,54 @@
 [
  {
+  "id": "afdf223f715b920f",
+  "ts": "2027-01-01T08:22:40+08:00",
+  "title": "NewsNation reported that a CENTCOM source said U.S. forces had not attacked Iran",
+  "title_zh": "NewsNation报道：美中央司令部消息来源称美军未攻击伊朗",
+  "body": "",
+  "summary": "美中央司令部消息来源称美军未对伊朗发动攻击。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cea0-9848-7772-a642-dba94caaa358",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 507008420240767489,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "796dff2e8a8c0084",
+  "ts": "2027-01-01T08:22:36+08:00",
+  "title": "金十数据1月1日讯，据NewsNation：针对伊朗传出爆炸声的相关报道，一名美国中央司令部消息人士称，美军没有对伊朗发",
+  "title_zh": "",
+  "body": "动袭击。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "c16fd89d0f27",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 9573059758415422915,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "3a47034a6a805557",
   "ts": "2027-01-01T08:19:52+08:00",
   "title": "芯片业景气推动韩国2026年出口额创纪录 达1.193万亿美元",
@@ -12,17 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 41.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "f62a4c8fd5de",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 4678051673933141991,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=4",
   "watch_hits": [
    "半导体",
    "芯片"
@@ -43,16 +93,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2579108",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 16809946428228041679,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=2 burst=4",
   "watch_hits": [
    "原油"
   ],
@@ -355,7 +406,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "570c33faab83",
@@ -363,11 +414,12 @@
    "金十数据",
    "同花顺7×24",
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 619272309015044103,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响外汇市场稳定和跨境资金流动，需关注政策变化对相关投资的影响。"
  },
@@ -1268,16 +1320,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f32ba01e4795",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 697097632471451154,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "ba059cd87fc462a3",
@@ -156874,54 +156927,6 @@
   ],
   "pushed": false,
   "sh": 16143201427159509344,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "5f40b8294696b163",
-  "ts": "2026-12-30T16:13:09+08:00",
-  "title": "消息人士：特朗普看到以色列情报显示古巴存在威胁",
-  "title_zh": "",
-  "body": "消息人士：特朗普看到以色列情报显示古巴存在威胁。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyuh5238377.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "1c6569ffb4f9",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 18211962860213791384,
-  "reason": "tier=55 ent=2['以色列', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "0e7b9e251f9f058c",
-  "ts": "2026-12-30T16:12:59+08:00",
-  "title": "广东证监局：对上海立信资产评估有限公司及相关人员采取出具警示函措施",
-  "title_zh": "",
-  "body": "广东证监局：对上海立信资产评估有限公司及相关人员采取出具警示函措施。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfwyue9391028.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "3f1885c97885",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 7368427820038100674,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
