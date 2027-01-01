@@ -1,5 +1,30 @@
 [
  {
+  "id": "2ec2adb32efe8326",
+  "ts": "2027-01-01T09:41:05+08:00",
+  "title": "国家统计局今年将继续组织开展劳动力调查",
+  "title_zh": "国家统计局今年将继续组织开展劳动力调查",
+  "body": "今天，国家统计局发布公告。为真实准确地监测和反映我国的就业状况，为党和政府制定就业政策、完善就业服务、保障和改善民生提供基础依据，根据国家统计调查制度安排，国家统计局今年将继续组织开展劳动力调查。现将有关事项公告如下：一、调查范围：我国31个省（自治区、直辖市）的城镇和乡村地域。二、调查登记对象：国家统计局按照抽样方法抽中的本社区（村）家庭户和集体户。应在被抽中户中登记的人：（一）调查时点居住在本户的人；（二）本户户籍人口中，外出不满半年的人。三、调查时间：一般为每月10—16日，如受法定节假日影响，调查时间作适当调整。四、调查方式：由县级以上人民政府统计机构派调查员到本社区（村）被抽中的住户家中进行登记。调查员入户登记时，应当出示县级以上人民政府统计机构颁发的工作证件。",
+  "summary": "国家统计局将开展全国31省劳动力调查，调查对象为抽样家庭户和集体户。",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcakq0512955.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 64.2,
+  "level": "L1",
+  "impact": "股市：海外就业与政策影响全球风险偏好，外资敏感板块与出口链或波动｜基金：海外市场相关 QDII 与全球配置基金受扰动，黄金 ETF 关注避险需求｜期货：美元与利率路径变化传导至贵金属、原油及外盘定价商品",
+  "cluster_id": "b3c75a64276d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 7430472801009444246,
+  "reason": "tier=55 ent=1['统计局'] pred=1 conv=0 combo=26 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6b776c97e5e0dcec",
   "ts": "2027-01-01T09:38:45+08:00",
   "title": "新年迎新舰！九江舰官宣 舷号111",
@@ -63,17 +88,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "bda3f9ccc516",
   "sources": [
    "金十数据",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 3533927215916424811,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "上海港跨境电商业务增长，可能影响相关物流、港口行业公司业绩。"
  },
@@ -245,18 +271,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "961a7f32d2cd",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14208973881358885648,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary"
  },
  {
@@ -156934,29 +156961,5 @@
   "pushed": false,
   "sh": 3026701561252096064,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
- },
- {
-  "id": "c2b32be495b22e52",
-  "ts": "2026-12-30T16:33:17+08:00",
-  "title": "荣昌生物：拟与关联方签署泛RAS抑制剂许可协议",
-  "title_zh": "",
-  "body": "荣昌生物公告称，公司拟与关联方烟台荣昌制药股份有限公司签署《许可协议》，获得其泛RAS(ON)小分子抑制剂及相关产品全球范围独占、不可撤销、可多层级分许可的研发、生产、商业化等权利。公司需支付首付款5000万元、最高48.70亿元里程碑付款，并按许可产品年度净销售额的3%-7%支付特许权使用费。本次交易构成关联交易，尚需公司股东会审议通过。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfae5124966.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "96a0796ea97e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 17881734603244910956,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
