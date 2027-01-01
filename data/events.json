@@ -1,5 +1,29 @@
 [
  {
+  "id": "4ee5285ad0b00e73",
+  "ts": "2027-01-01T18:52:19+08:00",
+  "title": "丰田基洛斯卡汽车公司2026年销量为391,308辆",
+  "title_zh": "",
+  "body": "丰田基洛斯卡汽车公司2026年销量为391,308辆。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9712897.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "1269e345b42c",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10696817676942393550,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "3ef8f93347415028",
   "ts": "2027-01-01T18:50:56+08:00",
   "title": "伊朗否认向古巴提供无人机和进攻性武器",
@@ -563,16 +587,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
   "cluster_id": "2c00dcf6749b",
   "sources": [
-   "中新网财经"
+   "中新网财经",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 12450363627740342949,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "国际航线增加或影响航空股及物流股。"
  },
@@ -156940,34 +156965,5 @@
   "sh": 15399636281638095330,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary"
- },
- {
-  "id": "7763beb4c05cc424",
-  "ts": "2026-12-30T18:43:04+08:00",
-  "title": "印度央行：黄金抵押贷款正越来越多地被用于满足消费支出的资金需求",
-  "title_zh": "",
-  "body": "印度央行：黄金抵押贷款正越来越多地被用于满足消费支出的资金需求。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 75.2,
-  "level": "L2",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "1360e01282b3",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": true,
-  "sh": 11947542064498495224,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=0 conv=0 combo=8 rel=35 sev=0 pct=0 op=N spread=0 burst=3",
-  "watch_hits": [
-   "央行",
-   "黄金"
-  ],
-  "tries": 1
  }
 ]
