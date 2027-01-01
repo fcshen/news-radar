@@ -1,5 +1,30 @@
 [
  {
+  "id": "9a813047425d5f08",
+  "ts": "2027-01-02T07:26:19+08:00",
+  "title": "Iranian armed forces launch missiles at enemy targets",
+  "title_zh": "伊朗军队向敌方目标发射导弹",
+  "body": "Iranian state TV reported on Jan. 2 that the armed forces had fired missiles at enemy targets. The Health Ministry said all hospitals and medical centers were on high alert, with staff, medicines and equipment prepared and services continuing.",
+  "summary": "伊朗军队发射导弹攻击敌方目标，医疗系统处于高度戒备状态。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d393-5c29-7772-a64a-df6fcd47ff67",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3171998697163942086,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "7340aa2b91826f81",
   "ts": "2027-01-02T07:23:37+08:00",
   "title": "伊媒：伊朗武装部队“向目标开火”以回应美以袭击",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cb3b04f2e36f",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 10389900146111661253,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，可能影响能源市场及风险偏好。"
  },
@@ -150,6 +176,33 @@
   "sh": 3110395191409671782,
   "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
+ },
+ {
+  "id": "de15c74798ac6d8b",
+  "ts": "2027-01-02T07:20:26+08:00",
+  "title": "特朗普发文确认袭击伊朗： 规模在现代军事史上都十分罕见",
+  "title_zh": "特朗普发文确认袭击伊朗： 规模在现代军事史上都十分罕见",
+  "body": "特朗普发声明：今晚，美国对伊朗伊斯兰共和国发动导弹、战机与无人机联合打击，其规模在现代军事史上都十分罕见。往届总统早就应该采取行动，但没有人具备这样的勇气与决心！伊朗持续针对美国以及其他国家发动袭击，时间长达47年。 近几个月来，伊朗的行为愈发肆无忌惮：策划大量致命刺杀行动，目标包括总统、内阁成员、美国国会议员及其家属、美军人员；快速研发化学武器，甚至计划向人口密集区域投放气溶胶芬太尼；持续升级针对全球航运与国际贸易的袭击，包括在霍尔木兹海峡布设水雷、封锁海峡，试图造成全球石油与能源短缺；重启核武器研发；计划利用分布在西方各地的圣战组织发动恐怖袭击；谋求能够打击西方各国首都的远程导弹；研发攻击型无人机，交由全球各地恐怖分子使用；就在最近，已有7.5万名伊朗抗议者遇害，还有更多人遭到残酷、不公的关押。 我呼吁国会与全世界审阅我近期解密的相关情报。看完之后所有人都会明白，我有绝对的责任采取行动",
+  "summary": "特朗普宣布对伊朗发动大规模军事打击，列举伊朗多项行为。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9970748.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 61.2,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "70a1a946aede",
+  "sources": [
+   "新浪财经7×24",
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 17884735838598982666,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=20 sev=8 pct=0 op=N spread=2 burst=4",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张，可能影响能源市场及全球股市。"
  },
  {
   "id": "d801c5c848fd6acb",
@@ -1157,8 +1210,8 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "3ca4315997d8",
   "sources": [
@@ -1166,11 +1219,12 @@
    "财联社电报",
    "中新网国际",
    "东方财富7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 159898077754377797,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=8 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=10 burst=1"
  },
  {
   "id": "9fb4da6d4395836a",
@@ -1258,16 +1312,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 75.0,
+  "score": 77.0,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "06c3e5795e65",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "MktNews快讯"
   ],
   "pushed": true,
   "sh": 4469079743677148246,
-  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "中东局势紧张，可能影响能源市场。"
@@ -156694,59 +156749,5 @@
   "pushed": false,
   "sh": 16013502622131170078,
   "reason": "tier=55 ent=1['以色列'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
- },
- {
-  "id": "dc25008c7253a1a4",
-  "ts": "2026-12-30T21:02:21+08:00",
-  "title": "国家邮政局：加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展",
-  "title_zh": "国家邮政局：加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展",
-  "body": "12月30日，国家邮政局召开局长办公会议。会议强调，要强化责任意识，结合岁末年初行业运行特点，认真做好元旦春节期间寄递服务保障工作。加强值班值守，强化风险防范和应对，开展重大风险隐患排查和消防隐患整治，严格落实寄递安全“三项制度”，严防烟花爆竹等各类禁寄物品流入寄递渠道，坚决防范遏制重特大事故发生。扎实做好快递员群体合法权益保障工作。要持续做好正风肃纪工作，营造风清气正节日氛围。会议要求，要加快发展新质生产力，加强新技术新产品研发和布局应用，适应和引领寄递新业态新模式发展，推动科技创新和产业创新深度融合，建设现代寄递物流体系。要强化企业科技创新主体地位，促进产学研合作，加强行业技术人才队伍建设，推动创新成果加快转化为现实生产力。（人民财讯）",
-  "summary": "国家邮政局强调加强新技术新产品研发，推动寄递新业态发展。",
-  "url": "https://news.10jqka.com.cn/20261230/c683445454.shtml",
-  "source": "同花顺7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "ths",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "ea4a5696bdd7",
-  "sources": [
-   "同花顺7×24",
-   "财联社电报",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 16962879488595168323,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能促进快递行业技术创新，影响相关上市公司业绩。"
- },
- {
-  "id": "1287453c2a8e0e18",
-  "ts": "2026-12-30T21:02:19+08:00",
-  "title": "亚马逊、Xometry、Wayfair和Airbnb入选券商Rosenblatt的2027年最佳个股榜单",
-  "title_zh": "亚马逊、Xometry、Wayfair和Airbnb入选券商Rosenblatt的2027年最佳个股榜单",
-  "body": "亚马逊、Xometry、Wayfair和Airbnb入选券商Rosenblatt的2027年最佳个股榜单。",
-  "summary": "Rosenblatt将亚马逊、Xometry、Wayfair和Airbnb列入2027年最佳个股名单。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrry5063397.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "e7162c00a9e2",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 1234590987824425987,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "相关公司股价可能受关注，投资者可关注相关行业动态。"
  }
 ]
