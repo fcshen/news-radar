@@ -1,5 +1,30 @@
 [
  {
+  "id": "94219371ab94076b",
+  "ts": "2027-01-01T23:31:04+08:00",
+  "title": "A declassified U.S. intelligence assessment says Cuba has likely been testing un",
+  "title_zh": "美国情报评估：古巴可能进行未公开测试",
+  "body": "",
+  "summary": "美国情报机构评估称，古巴可能进行了未公开的测试。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d1e0-41b8-7772-a649-3791313690ba",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 31.7,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 442694854401018049,
+  "reason": "tier=55 ent=1['intel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "42a809897a848dda",
   "ts": "2027-01-01T23:30:43+08:00",
   "title": "美国方面评估称，情报显示古巴很可能已测试无人水面艇和无人潜航器超过一年",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "41d22bdf270d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6629850093029587841,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "1dd3020b98c362c0",
@@ -156784,31 +156810,5 @@
   "sh": 11934555609544476420,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "8649d189b7f3141f",
-  "ts": "2026-12-30T19:57:36+08:00",
-  "title": "万向钱潮：拟10亿元增资全资孙公司泰国公司",
-  "title_zh": "万向钱潮：拟10亿元增资全资孙公司泰国公司",
-  "body": "万向钱潮公告称，公司拟以自有资金和贷款资金向全资子公司美洲公司增资10.00亿元，用于美洲公司增资其子公司泰国公司，增资资金将用于泰国公司新增产线及配套工程、购买土地和建设厂房。本次增资完成后，公司对美洲公司持股比例仍为100%，美洲公司持有泰国公司股权比例由97.86%变更为99.64%。本次增资事项已经公司董事会审议通过，无需提交股东会审议，不构成关联交易及重大资产重组。",
-  "summary": "万向钱潮拟向全资子公司美洲公司增资10亿元，用于泰国公司产线建设。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmiy9302034.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "1f5a1cb79b28",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4935218436192097931,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "万向钱潮投资增加，可能影响公司业绩预期。"
  }
 ]
