@@ -1,5 +1,61 @@
 [
  {
+  "id": "3e4fd8df37e2898a",
+  "ts": "2027-01-01T08:26:03+08:00",
+  "title": "The United States has not carried out any strikes inside Iran, and the official",
+  "title_zh": "美国未在伊朗境内实施打击",
+  "body": "",
+  "summary": "美国官方表示未对伊朗境内进行军事打击。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cea3-b04f-7772-a642-e6b40622584c",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 56.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 13189183095365526777,
+  "reason": "tier=55 ent=1['iran'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "49078c11a3173385",
+  "ts": "2027-01-01T08:23:26+08:00",
+  "title": "“掏空公司卖人才”？Groq反击前员工诉讼 力保英伟达200亿美元交易",
+  "title_zh": "“掏空公司卖人才”？Groq反击前员工诉讼 力保英伟达200亿美元交易",
+  "body": "【“掏空公司卖人才”？Groq反击前员工诉讼 力保英伟达200亿美元交易】北京时间1月1日，据《金融时报》报道，半导体创业公司Groq驳斥了两名前员工提出的指控。这两人称，Groq与英伟达达成的价值200亿美元的芯片技术授权交易违反了公司法。这起诉讼将检验相关交易规则，即企业能否通过交易招揽和吸纳其他公司的员工，而不必收购整家公司。",
+  "summary": "Groq反驳前员工指控，称与英伟达的交易未违反公司法。",
+  "url": "https://finance.eastmoney.com/a/202701013969807789.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
+  "cluster_id": "bfe8865cd9b3",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14886303950455505448,
+  "reason": "tier=55 ent=1['英伟达'] pred=0 conv=0 combo=6 rel=22 sev=0 pct=0 op=N spread=0 burst=4",
+  "watch_hits": [
+   "英伟达",
+   "半导体",
+   "芯片"
+  ],
+  "engine": "primary",
+  "impact_ai": "英伟达与Groq交易可能影响相关半导体公司股价。"
+ },
+ {
   "id": "afdf223f715b920f",
   "ts": "2027-01-01T08:22:40+08:00",
   "title": "NewsNation reported that a CENTCOM source said U.S. forces had not attacked Iran",
@@ -37,16 +93,42 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 55.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c16fd89d0f27",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9573059758415422915,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=4"
+ },
+ {
+  "id": "12526a3b5355ed69",
+  "ts": "2027-01-01T08:21:39+08:00",
+  "title": "千亿消费补贴“续费”，如何释放更大效能？",
+  "title_zh": "",
+  "body": "以旧换新撬动万亿销售，新一年政策实施将进一步优化",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758298.shtml",
+  "source": "中新网财经",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "28d6d4bf5ff8",
+  "sources": [
+   "中新网财经"
+  ],
+  "pushed": false,
+  "sh": 582265643058280080,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
   "id": "3a47034a6a805557",
@@ -61,18 +143,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "f62a4c8fd5de",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 4678051673933141991,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=6 burst=4",
   "watch_hits": [
    "半导体",
    "芯片"
@@ -93,17 +176,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 53.2,
+  "score": 55.2,
   "level": "L1",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2579108",
   "sources": [
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 16809946428228041679,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=12 op=N spread=4 burst=4",
   "watch_hits": [
    "原油"
   ],
@@ -594,7 +678,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 84.2,
+  "score": 86.2,
   "level": "L2",
   "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
   "cluster_id": "d531f009282b",
@@ -603,11 +687,12 @@
    "东方财富7×24",
    "华尔街见闻",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24"
   ],
   "pushed": true,
   "sh": 5105962255398327547,
-  "reason": "tier=55 ent=1['恒大'] pred=2 conv=1 combo=39 rel=6 sev=8 pct=0 op=N spread=8 burst=4",
+  "reason": "tier=55 ent=1['恒大'] pred=2 conv=1 combo=39 rel=6 sev=8 pct=0 op=N spread=10 burst=4",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "恒大系股票波动，相关债券风险上升。"
@@ -156850,83 +156935,6 @@
   ],
   "pushed": false,
   "sh": 9737404184898698109,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "744bb3e952a56943",
-  "ts": "2026-12-30T16:15:03+08:00",
-  "title": "ST加加：收到独立董事督促函 督促追偿关联方6725万元损失赔偿款",
-  "title_zh": "ST加加：收到独立董事督促函 督促追偿关联方6725万元损失赔偿款",
-  "body": "财联社12月30日电，ST加加(002650.SZ)公告称，公司董事会收到三位独立董事提交的督促函，就关联方损失赔偿款追偿等事项进行督促。全资子公司加加(宁夏)因乙方生产味精未达约定产量标准，累计造成损失约6724.68万元，乙方及杨振承诺赔偿但至今已逾一年未支付任何款项及利息，已实质形成资金占用风险。独立董事督促杨振及乙方尽快筹措资金履行赔偿义务，并督促公司立即评估提起诉讼或仲裁及财产保全的可行性，尽快取得新的书面还款承诺或对账确认以中断诉讼时效。",
-  "summary": "ST加加独立董事督促追偿关联方约6725万元损失赔偿款。",
-  "url": "https://api3.cls.cn/share/article/2577178?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "cls:2577178",
-  "sources": [
-   "财联社电报",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 3465735677894834244,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "关联方追偿或影响公司财务状况。"
- },
- {
-  "id": "95987a06a09c744e",
-  "ts": "2026-12-30T16:15:00+08:00",
-  "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
-  "title_zh": "特朗普袭击古巴后，两艘LNG运输船改道",
-  "body": "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic. The re-routing took place after the United States’ attack on Cuba on Monday, with President Trump citing security concerns. Analysts have questioned the motive for the strikes, but the change of direction of the two",
-  "summary": "特朗普袭击古巴后，两艘前往佛罗里达海峡的LNG运输船改道至尤卡坦海峡。",
-  "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
-  "source": "OilPrice",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "eb04edc601c6",
-  "sources": [
-   "OilPrice"
-  ],
-  "pushed": false,
-  "sh": 2524626365509191693,
-  "reason": "tier=55 ent=1['trump'] pred=2 conv=0 combo=31 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "古巴附近海域安全担忧可能影响能源运输。"
- },
- {
-  "id": "368dfa17fecd98f6",
-  "ts": "2026-12-30T16:14:57+08:00",
-  "title": "Saipem stock edges higher after $3B EPCI contract win in Africa",
-  "title_zh": "赛班在非洲赢得30亿美元EPCI合同后，股价小幅上涨",
-  "body": "",
-  "summary": "",
-  "url": "https://www.investing.com/news/stock-market-news/saipem-stock-edges-higher-after-3b-epci-contract-win-in-africa-93CH-5107132",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "aac9d4ceade5",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 16143201427159509344,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
