@@ -38,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
   "cluster_id": "b40af0733a68",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 13730584680130770205,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能增加投资者对A股和美债组合的兴趣。"
  },
@@ -434,6 +435,31 @@
   "engine": "primary"
  },
  {
+  "id": "54bbbb4a8439438a",
+  "ts": "2027-01-01T10:47:11+08:00",
+  "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+  "title_zh": "金正恩敦促古巴捍卫主权 美国空袭后支持哈瓦那",
+  "body": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+  "summary": "朝鲜领导人金正恩在美对古巴空袭后支持古巴，并称赞平壤导弹防御能力提升。",
+  "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "8308b859a55f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 2968019815484361497,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "1219c08cfe1b76e3",
   "ts": "2027-01-01T10:46:00+08:00",
   "title": "Chinese President Xi Jinping congratulated Swiss President Ignazio Cassis on his",
@@ -508,6 +534,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "公司高管减持或引发市场对管理层信心的关注。"
+ },
+ {
+  "id": "6d30906414ed795b",
+  "ts": "2027-01-01T10:45:44+08:00",
+  "title": "Gaza families live in dire conditions as world ushers in New Year",
+  "title_zh": "加沙地带家庭生活困苦 新年将至",
+  "body": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+  "summary": "数千巴勒斯坦家庭在加沙地带生活条件极度恶劣。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "27bf07a40364",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1583557230162371542,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "c0b2e406465cd0de",
@@ -628,16 +679,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "df0636922e07",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 16358928113583337090,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "社区医疗服务升级或影响医疗相关上市公司业绩"
  },
@@ -776,18 +828,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "5584feb4c503",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 9229005186749962822,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "国际航线拓展，可能影响航空股及旅游相关ETF表现。"
  },
@@ -906,16 +959,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：海外就业与政策影响全球风险偏好，外资敏感板块与出口链或波动｜基金：海外市场相关 QDII 与全球配置基金受扰动，黄金 ETF 关注避险需求｜期货：美元与利率路径变化传导至贵金属、原油及外盘定价商品",
   "cluster_id": "7a2e8bc2d952",
   "sources": [
-   "中新网财经"
+   "中新网财经",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17340957630213771481,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "可能促进两岸经济合作，影响相关行业投资。"
  },
@@ -156963,60 +157017,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "公司研发新型灭火装置，可能影响消防设备行业相关股票表现。"
- },
- {
-  "id": "cff1778f211b9ef3",
-  "ts": "2026-12-30T16:58:16+08:00",
-  "title": "古井贡酒：朱家峰辞任公司董事会秘书职务",
-  "title_zh": "古井贡酒：朱家峰辞任公司董事会秘书职务",
-  "body": "古井贡酒12月30日公告，公司董事会近日收到公司董事会秘书朱家峰的书面辞职报告。为落实《上市公司董事会秘书监管规则》中关于“董事会秘书不得兼任经理、分管经营业务的副经理、财务负责人”的相关要求。朱家峰申请辞去公司董事会秘书的职务（其原定任期至公司第十一届董事会届满之日止），辞职后仍担任公司副总经理、总会计师。根据相关法律法规和《公司章程》的有关规定，朱家峰的辞职报告自送达公司董事会时生效。在公司董事会秘书空缺期间，暂由董事长梁金辉代行董事会秘书职责，公司将尽快按照法定程序完成新任董事会秘书的聘任工作。",
-  "summary": "古井贡酒董事会秘书朱家峰辞职，原定任期至公司第十一届董事会届满。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfae5147670.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "f4e25efdd4fa",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4893289113005381933,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "公司治理变动，或影响投资者信心。"
- },
- {
-  "id": "1d0b299cf9aaea9e",
-  "ts": "2026-12-30T16:57:45+08:00",
-  "title": "三友化工：子公司拟投资25.43亿元建设18万吨/年莱赛尔项目",
-  "title_zh": "三友化工：子公司拟投资25.43亿元建设18万吨/年莱赛尔项目",
-  "body": "三友化工公告，公司全资子公司兴达化纤计划总投资25.43亿元（报批总投资245988.58万元）建设36万吨/年莱赛尔绿色纤维素纤维一期18万吨/年项目，其中约59%为银行贷款，其余为自有资金。该事项已经公司2026年第四次临时董事会会议审议通过，尚需提交公司股东会审议批准。项目达产后预计年营业收入20.79亿元（不含税），年均净利润2.07亿元，预计投资回收期（税后）为9.86年（含建设期），总投资收益率10.08%。",
-  "summary": "三友化工子公司兴达化纤计划投资25.43亿元建设莱赛尔项目，项目达产后预计年营业收入20.79亿元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfaa9300203.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 26.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "792dbb14da83",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报",
-   "金十数据",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8350862242995330946,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响公司业绩及行业竞争力"
  }
 ]
