@@ -174,6 +174,30 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
  },
  {
+  "id": "8f450f11e4f680ad",
+  "ts": "2027-01-02T07:02:04+08:00",
+  "title": "Explosions rock Tehran and other Iranian cities",
+  "title_zh": "爆炸震撼德黑兰和其他伊朗城市",
+  "body": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+  "summary": "",
+  "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+  "source": "Financial Times",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 70.0,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "ba1b6c72b0bd",
+  "sources": [
+   "Financial Times"
+  ],
+  "pushed": false,
+  "sh": 4060896764301753960,
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "e6e3c48ede49f6d1",
   "ts": "2027-01-02T07:01:16+08:00",
   "title": "以色列军方：以色列全境响起警报",
@@ -223,6 +247,31 @@
   "pushed": false,
   "sh": 18314136433654844505,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+ },
+ {
+  "id": "7b42cce8033dcaea",
+  "ts": "2027-01-02T07:01:04+08:00",
+  "title": "美国纽约曼哈顿一货车爆炸致8人受伤",
+  "title_zh": "美国纽约曼哈顿一货车爆炸致8人受伤",
+  "body": "中新社纽约1月1日电 美国纽约曼哈顿当地时间1月1日发生一起货车爆炸事件，造成8人受伤。警方在现场发现一台便携式丙烷炉具，并已拘留使用该炉具的人员。",
+  "summary": "纽约曼哈顿货车爆炸，8人受伤，警方拘留相关人员。",
+  "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758797.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "1d5c728c28ac",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 1293898593781457316,
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "66a8a6491799da6e",
@@ -544,18 +593,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "37858f09ea88",
   "sources": [
    "东方财富7×24",
    "新浪财经7×24",
-   "中新网国际"
+   "中新网国际",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 5783255359697915369,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=6 burst=1"
  },
  {
   "id": "ea0e926e36aef2f8",
@@ -156710,56 +156760,6 @@
   ],
   "pushed": false,
   "sh": 2815180496247140348,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "7655b48efd051720",
-  "ts": "2026-12-30T20:52:56+08:00",
-  "title": "Why is Zscaler stock climbing today?",
-  "title_zh": "Zscaler 股价今日攀升原因",
-  "body": "",
-  "summary": "Zscaler 股价今日上涨，市场对其业绩预期乐观。",
-  "url": "https://www.investing.com/news/stock-market-news/why-is-zscaler-stock-climbing-today-93CH-5107306",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "339672dde191",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 9261249801575481858,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "科技股可能受提振"
- },
- {
-  "id": "332dec1876054aa3",
-  "ts": "2026-12-30T20:52:41+08:00",
-  "title": "标普500指数期货延续涨势，触及0.2%",
-  "title_zh": "",
-  "body": "标普500指数期货延续涨势，触及0.2%。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmiy9341215.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "219c51f5009f",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14340939165511075655,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
