@@ -1,5 +1,56 @@
 [
  {
+  "id": "1b249e00882ecc36",
+  "ts": "2027-01-01T09:58:00+08:00",
+  "title": "Xpeng: December deliveries reach 60,252 vehicles, up 61% YoY",
+  "title_zh": "小鹏汽车：12月交付量达60,252辆，同比增长61%",
+  "body": "Xpeng Group delivered 60,252 vehicles in December 2026, up 61% YoY. Deliveries topped 60,000 for a second consecutive month, set a monthly record for a third consecutive month and rose MoM for a fifth consecutive month. Fourth-quarter deliveries totaled 170,530 vehicles, bringing full-year deliveries to 454,897. Monthly, quarterly and full-year deliveries all reached record highs.",
+  "summary": "小鹏汽车12月交付量同比增长61%，连续五个月环比增长，创历史新高。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cef7-e21d-7772-a643-69f9e857bbb9",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 5090080130362380440,
+  "reason": "tier=55 ent=1['xpeng'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=12 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "新能源汽车行业景气度提升，相关产业链公司受益。"
+ },
+ {
+  "id": "d33c450740d8c185",
+  "ts": "2027-01-01T09:57:12+08:00",
+  "title": "U.S. President Trump: Canada has been taking advantage of the United States for",
+  "title_zh": "特朗普：加拿大一直在利用美国",
+  "body": "",
+  "summary": "美国总统特朗普表示加拿大长期利用美国。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2cef7-22da-7772-a643-619f06e83cb1",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 202878225810573465,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "0c4bbe6d89d191b0",
   "ts": "2027-01-01T09:57:02+08:00",
   "title": "Asian chain restaurants in Germany see room for growth",
@@ -63,16 +114,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b7ec0f8c1826",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15774407858087469512,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "1bc4a7038fcc9ace",
@@ -112,16 +165,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 52.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7243a4de5cbd",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9385783245003919502,
-  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['小鹏'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "新能源汽车销量增长，或影响相关产业链公司业绩预期。"
  },
@@ -156913,58 +156968,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "公司重整影响股价，需关注终止上市风险。"
- },
- {
-  "id": "ae2ef85d3b9972f1",
-  "ts": "2026-12-30T16:36:58+08:00",
-  "title": "胜利股份：披露发行股份及支付现金购买资产暨关联交易草案",
-  "title_zh": "胜利股份：披露发行股份及支付现金购买资产暨关联交易草案",
-  "body": "胜利股份公告称，公司拟通过发行股份及支付现金相结合的方式，购买中油燃气投资集团有限公司持有的中油燃气（珠海横琴）有限公司100%股权、天达利通新能源（珠海）有限公司持有的天达胜通新能源（珠海）有限公司100%股权、中油中泰燃气投资集团有限公司持有的南通中油燃气有限责任公司51%股权及青海中油甘河工业园区燃气有限公司40%股权，同时向不超过35名符合条件的特定投资者发行股份募集配套资金。本次交易构成关联交易及重大资产重组，尚需履行相关审批程序，存在不确定性。",
-  "summary": "胜利股份拟发行股份及支付现金购买多家公司股权，交易构成关联交易及重大资产重组。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfah0754119.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 50.2,
-  "level": "L1",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "dbf498d28665",
-  "sources": [
-   "新浪财经7×24",
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 530725266117778573,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=16 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "交易审批及资产整合影响公司未来业绩预期。"
- },
- {
-  "id": "d05ade8947389714",
-  "ts": "2026-12-30T16:36:36+08:00",
-  "title": "金房能源：首次回购股份 成交金额999.93万元",
-  "title_zh": "金房能源：首次回购股份 成交金额999.93万元",
-  "body": "金房能源公告称，公司2026年度回购股份方案总金额不低于4000万元、不超过8000万元，回购价格不超过30.30元/股，回购期限为董事会审议通过之日起12个月内，回购股份将用于员工持股计划或股权激励。2026年12月29日，公司首次以集中竞价方式实施股份回购，回购股份数量为56.16万股，占公司总股本的0.26%，最高成交价18.00元/股，最低成交价17.44元/股，成交总金额为999.93万元（不含交易费用），回购价格未超方案上限。公司后续将根据市场情况在回购期限内继续实施本次回购计划。",
-  "summary": "金房能源启动回购计划，首日回购56.16万股，成交999.93万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfak1334434.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "a720f1aaf945",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2365772300914986944,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "公司回购可能提振股价，关注后续回购进展。"
  }
 ]
