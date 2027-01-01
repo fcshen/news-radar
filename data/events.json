@@ -1,5 +1,31 @@
 [
  {
+  "id": "35102189953e9c51",
+  "ts": "2027-01-01T18:37:28+08:00",
+  "title": "泽连斯基：遗憾的是，在这些停火的前一天和后一天，俄罗斯为所欲为地发动袭击，因为它不想要和平",
+  "title_zh": "泽连斯基：遗憾的是，在这些停火的前一天和后一天，俄罗斯为所欲为地发动袭击，因为它不想要和平",
+  "body": "泽连斯基：遗憾的是，在这些停火的前一天和后一天，俄罗斯为所欲为地发动袭击，因为它不想要和平。",
+  "summary": "泽连斯基表示，俄罗斯在停火前后发动袭击，不寻求和平。",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhcxpz9703993.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 72.2,
+  "level": "L2",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "52dfab0b862d",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 15745468806017573619,
+  "reason": "tier=55 ent=2['俄罗斯', '泽连斯基'] pred=0 conv=0 combo=8 rel=27 sev=15 pct=0 op=N spread=0 burst=3",
+  "tries": 1,
+  "engine": "primary"
+ },
+ {
   "id": "c85d5de3c765a32c",
   "ts": "2027-01-01T18:36:33+08:00",
   "title": "泽连斯基：我感谢美国人、乌克兰人和欧洲人——所有谈判团队——以及我们在中东和圣座的伙伴",
@@ -215,17 +241,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
   "cluster_id": "f13d6e993ff3",
   "sources": [
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 3963512323435485204,
-  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['蔚来'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "蔚来股价可能受关注，新能源汽车板块波动可能加大。"
  },
@@ -156959,30 +156986,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "新能源板块或受关注"
- },
- {
-  "id": "0aaa7e69e5c4c349",
-  "ts": "2026-12-30T18:38:27+08:00",
-  "title": "保加利亚计划斥资4800万欧元采购无人机系统",
-  "title_zh": "",
-  "body": "保加利亚计划斥资4800万欧元采购无人机系统",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfaa9380493.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "750cf4e7ada4",
-  "sources": [
-   "新浪财经7×24",
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 759161600826708807,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=3"
  }
 ]
