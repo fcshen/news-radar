@@ -1,5 +1,31 @@
 [
  {
+  "id": "7f610dd9f9e10e2d",
+  "ts": "2027-01-02T02:07:04+08:00",
+  "title": "Israeli strikes on Gaza kill 20; Palestinian vice president condemns attacks",
+  "title_zh": "以色列空袭加沙致20死；巴勒斯坦副总统谴责袭击",
+  "body": "A fresh Israeli drone strike on Deir al-Balah in central Gaza late on Jan. 1 killed one person and wounded several others, bringing the death toll across Gaza since dawn to 20, according to Palestinian reports. Palestinian Vice President Hussein al-Sheikh condemned the ongoing strikes and urged the Eisenkot-led Israeli government to comply with the ceasefire, warning that continued killings would ",
+  "summary": "以色列空袭加沙地带，造成20人死亡，巴勒斯坦副总统谴责袭击。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d26f-15d1-7772-a649-b9a5b0e916de",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 97.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 13975575126079817344,
+  "reason": "tier=55 ent=1['israel'] pred=3 conv=0 combo=36 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
+  "quiet_pending": true,
+  "engine": "primary"
+ },
+ {
   "id": "2f4860e5210a4b7e",
   "ts": "2027-01-02T02:05:31+08:00",
   "title": "以军空袭加沙已致20人死亡 巴勒斯坦副总统发声谴责",
@@ -12,18 +38,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.2,
+  "score": 49.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "3b8edc83328a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2499874395001400429,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响相关能源价格。"
+ },
+ {
+  "id": "b595690e36087fa5",
+  "ts": "2027-01-02T02:04:00+08:00",
+  "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+  "title_zh": "MarketWatch：丈夫有650,000美元401(k)，孩子应否分得一份？",
+  "body": "“After we married, we both started saving for retirement.”",
+  "summary": "夫妻婚后共同为退休储蓄，丈夫有650,000美元401(k)。",
+  "url": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+  "source": "MarketWatch",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 45.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "8cc5f00ac4ea",
+  "sources": [
+   "MarketWatch"
+  ],
+  "pushed": false,
+  "sh": 9286757842304729314,
+  "reason": "tier=80 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "f4b3289a0b164a44",
@@ -310,6 +362,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "南美农产品价格波动可能影响相关出口企业。"
+ },
+ {
+  "id": "a5690b4248939e85",
+  "ts": "2027-01-02T01:42:13+08:00",
+  "title": "Cuba relying on China to develop drones, US intel assessment claims",
+  "title_zh": "古巴与中国合作发展无人机，据美国情报评估",
+  "body": "The new report reveals Havana s growing military ties with Beijing amid growing questions over the US attack.",
+  "summary": "美国情报机构称，古巴正与中国合作发展无人机技术。",
+  "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 62.2,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "f51e6c892e3c",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 702261524788281887,
+  "reason": "tier=55 ent=1['intel'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "f3b40d73da148c92",
@@ -156720,82 +156797,5 @@
   "reason": "tier=55 ent=1['深交所'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能增加化工板块ETF投资选择。"
- },
- {
-  "id": "33110bd727c15596",
-  "ts": "2026-12-30T20:16:24+08:00",
-  "title": "科拓生物：终止与华润江中益生菌新药联合开发合作",
-  "title_zh": "科拓生物：终止与华润江中益生菌新药联合开发合作",
-  "body": "科拓生物公告称，公司与华润江中药业股份有限公司签署《技术开发(合作)合同终止协议》，终止双方关于治疗肠易激综合征、炎症性肠病的益生菌新药联合技术开发合作。本次终止因项目研究进展及双方业务规划调整，公司应向华润江中返还672万元；项目所涉菌株及相关专利、专利申请权等知识产权权益全部转回公司，由公司单独享有。本次终止不会对公司正常生产经营及当期经营业绩造成重大不利影响，公司其他相关研发项目仍按计划推进。",
-  "summary": "科拓生物终止与华润江中益生菌新药合作，返还672万元，知识产权归公司。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxmka5161773.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "72970f8c61fe",
-  "sources": [
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 4549060211766009637,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "研发合作变动，关注科拓生物研发进展。"
- },
- {
-  "id": "8bd5b09ddee531a4",
-  "ts": "2026-12-30T20:16:08+08:00",
-  "title": "恒工精密(301261)：恒工精密：关于选举职工代表董事的公告",
-  "title_zh": "",
-  "body": "恒工精密(301261)：恒工精密：关于选举职工代表董事的公告",
-  "summary": "",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-30/42ed8d45-9eaf-4670-8064-515a70277268.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "8a033a1db3e9",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 16236568709148257000,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "f93412204eca9751",
-  "ts": "2026-12-30T20:15:52+08:00",
-  "title": "Perma-Fix director Kerry Duggan sells $87,857 in stock",
-  "title_zh": "Perma-Fix董事Kerry Duggan出售价值8.78万美元的股票",
-  "body": "",
-  "summary": "Perma-Fix董事Kerry Duggan出售了价值8.78万美元的股票。",
-  "url": "https://www.investing.com/news/insider-trading-news/permafix-director-kerry-duggan-sells-87857-in-stock-93CH-5107264",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "22b2d7d91f99",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10425974069083130500,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能引发市场对公司治理的讨论。"
  }
 ]
