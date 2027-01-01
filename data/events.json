@@ -1,5 +1,31 @@
 [
  {
+  "id": "43317951410decc1",
+  "ts": "2027-01-01T13:41:41+08:00",
+  "title": "美国总统特朗普的举动已经彻底抛弃了过去40年美国历任总统单方面动武的最后一层遮羞布，即“迫在眉睫的威胁”",
+  "title_zh": "美国总统特朗普抛弃动武遮羞布",
+  "body": "美国总统特朗普的举动已经彻底抛弃了过去40年美国历任总统单方面动武的最后一层遮羞布，即“迫在眉睫的威胁”。",
+  "summary": "特朗普抛弃过去40年美国动武‘迫在眉睫’的借口。",
+  "url": "https://xnews.jin10.com/details/239046",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "919cbd9b9102",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 8817566771454627097,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "国际局势不确定性增加"
+ },
+ {
   "id": "44f972807fd5e0de",
   "ts": "2027-01-01T13:39:13+08:00",
   "title": "印度马恒达集团：2026年12月汽车总销量为110,940辆",
@@ -36,16 +62,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e0c6b6035ddd",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 9544757815762364079,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "汽车产业链相关股票可能受影响"
  },
@@ -157092,29 +157119,5 @@
   "sh": 17870701514123191504,
   "reason": "tier=80 ent=1['white house'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "5c76c028e9c9d242",
-  "ts": "2026-12-30T17:18:59+08:00",
-  "title": "ST明诚：拟出资4080万元设立合资公司 构成关联交易",
-  "title_zh": "",
-  "body": "ST明诚公告称，公司拟与关联方湖北现代化工有限公司共同出资设立湖北联宜资源有限公司（暂定名），合资公司注册资本8000万元，其中公司认缴出资4080万元，持股51%；现代化工认缴出资3920万元，持股49%。本次交易构成关联交易，不构成重大资产重组，已经公司董事会审议通过，可免于提交股东会审议。本次设立合资公司尚需经市场监督管理部门等审批机关核准，存在审批不确定性。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfak1369747.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "58914b5dcceb",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3728072919362066755,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=3"
  }
 ]
