@@ -1,5 +1,30 @@
 [
  {
+  "id": "bb9e8573b2862905",
+  "ts": "2027-01-01T16:22:17+08:00",
+  "title": "卢卡申科宣布2027年为白俄罗斯“爱之年”",
+  "title_zh": "卢卡申科宣布2027年为白俄罗斯“爱之年”",
+  "body": "白俄罗斯总统官网消息，当地时间12月31日，白俄罗斯总统卢卡申科发表新年致辞，宣布将2027年定为白俄罗斯“爱之年”。据了解，2026年是白俄罗斯官方确定的“女性年”，该国在全年围绕女性权益、女性发展、家庭扶持等推出系列配套活动。不少民众希望这份对女性的关注延续到2027年，继续设立“女性年”。卢卡申科没有沿用同一名称，而是升级为“爱之年”，把对女性的尊重、家庭温情、社会和睦的内涵一并纳入，“爱之年”也被视作送给女性的延续性礼物。（中新社）",
+  "summary": "白俄罗斯总统卢卡申科宣布2027年为“爱之年”，延续对女性关注。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "b20557bf923f",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 285870678995033921,
+  "reason": "tier=55 ent=1['俄罗斯'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "97a6501f1e2acc8a",
   "ts": "2027-01-01T16:19:56+08:00",
   "title": "Iran says two oil tankers struck sea mines and caught fire east of Strait of Hormuz",
@@ -38,17 +63,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "09af9e430914",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 1356931467658813729,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响能源市场情绪，需关注后续调查结果。"
  },
@@ -157072,30 +157098,5 @@
   "sh": 15352674618401353937,
   "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "a1783cabd804d15a",
-  "ts": "2026-12-30T18:01:06+08:00",
-  "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-  "title_zh": "Bittensor因疑似加密货币漏洞攻击而停止生成区块",
-  "body": "About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%.",
-  "summary": "在区块生产停止之前，约有价值3900万美元的TAO从五个Bittensor账户中流出，而Wrapped TAO则暴跌77%。",
-  "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
-  "cluster_id": "758910d8eac8",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 5162699400282940133,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "template"
  }
 ]
