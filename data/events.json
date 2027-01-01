@@ -12,16 +12,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "cf43ed9a9943",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9409322581873478173,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "清洁能源板块或受关注"
  },
@@ -249,11 +250,12 @@
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "7a7115def8c6",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 12979043545424116784,
-  "reason": "tier=55 ent=2['央行', '印度'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['央行', '印度'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "watch_hits": [
    "央行"
   ],
@@ -333,6 +335,31 @@
   "pushed": false,
   "sh": 13520369514945137248,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f540e046a693a522",
+  "ts": "2027-01-01T11:14:23+08:00",
+  "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+  "title_zh": "Anthropic数据实践与供应商关系将接受审计",
+  "body": "",
+  "summary": "Anthropic因隐私事件将审计数据实践和供应商关系。",
+  "url": "https://www.channelnewsasia.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-6745566",
+  "source": "CNA Business",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cded6ae17daf",
+  "sources": [
+   "CNA Business"
+  ],
+  "pushed": false,
+  "sh": 2676933761559928532,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "eda5b90ef858454b",
@@ -425,17 +452,22 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 62,
-  "level": "L1",
+  "score": 72.0,
+  "level": "L2",
   "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
   "cluster_id": "5458841c4989",
   "sources": [
-   "Bloomberg Markets"
+   "Bloomberg Markets",
+   "MktNews快讯"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 114105600919767044,
-  "reason": "tier=80 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary"
+  "reason": "tier=80 ent=1['india'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=Y spread=2 burst=5",
+  "engine": "primary",
+  "watch_hits": [
+   "央行"
+  ],
+  "tries": 1
  },
  {
   "id": "0cda0dd06f343d37",
@@ -157000,31 +157032,5 @@
   "sh": 4193620648330905603,
   "reason": "tier=55 ent=2['LME', 'lme'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "bad2802c4b08125d",
-  "ts": "2026-12-30T17:00:24+08:00",
-  "title": "近期，工业和信息化部会同市场监管总局，组织第三方机构专家赴比亚迪、赛力斯、上汽集团、欣旺达、中创新航等企业，现场开展推动",
-  "title_zh": "工业和信息化部等赴比亚迪等企业督导账款支付",
-  "body": "重点企业优化账期管理专题督导调研，调查企业货款支付方式、管理机制、实际付款周期等情况，督促企业严格落实《保障中小企业款项支付条例》，规范支付行为、及时支付供应商账款，切实维护公平竞争市场秩序、营造产业链供应链良性发展生态。下一步，工业和信息化部将会同有关部门建立监督检查机制，常态化推动优化账期工作。按照“企业报送、专班核查、专家评议、公开发布”工作思路，开展好汽车、动力电池企业账款支付情况调研评估，督促相关企业全面排查供应商账款支付情况，建章立制，规范账款支付行为，以实际行动促进产业健康发展。",
-  "summary": "工信部等赴比亚迪等企业调研账款支付，督促落实支付条例。",
-  "url": "https://wallstreetcn.com/livenews/3223240",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "d746133cd7ac",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1267697985928483604,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响相关企业供应链和财务状况。"
  }
 ]
