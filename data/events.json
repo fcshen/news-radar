@@ -1,5 +1,30 @@
 [
  {
+  "id": "1ec1dd53fc427e17",
+  "ts": "2027-01-02T04:15:22+08:00",
+  "title": "Bus crash in Bolivia kills 10",
+  "title_zh": "玻利维亚发生巴士坠谷事故 致10死5伤",
+  "body": "A minibus plunged into a ravine in northern La Paz department in the early hours of Jan. 1, killing 10 people and injuring five, Bolivian media reported.",
+  "summary": "玻利维亚北部拉巴斯省一辆小型巴士坠入山谷，造成10人死亡，5人受伤。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d2e4-88f4-7772-a64a-360cc1efae2f",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 15175050366287751692,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "e87a00422e2f983a",
   "ts": "2027-01-02T04:12:10+08:00",
   "title": "英国海军称，一艘油轮在霍尔木兹海峡被炮弹击中",
@@ -36,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 22.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "df3371b24f6d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4872296544950701619,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "52e7b52f151d6f19",
@@ -156774,32 +156800,5 @@
   ],
   "engine": "primary",
   "impact_ai": "央企增持或提振相关板块，合作项目关注业绩增长预期。"
- },
- {
-  "id": "0b14b6873a9166f0",
-  "ts": "2026-12-30T20:26:21+08:00",
-  "title": "云煤能源：拟公开挂牌转让大西洋焊接45%股权",
-  "title_zh": "云煤能源：拟公开挂牌转让大西洋焊接45%股权",
-  "body": "云煤能源公告称，公司拟公开挂牌转让持有的云南大西洋焊接材料有限公司45%股权，以2026年6月30日为评估基准日，该部分股权对应评估值7290.00万元，以此作为挂牌转让底价，最终交易价格及交易对手以公开挂牌结果为准。另一股东四川大西洋焊接材料股份有限公司已明确放弃优先购买权，本次交易已完成评估备案及国资审批，无需提交股东会审议。交易完成后公司不再持有大西洋焊接股权，本次转让能否成功存在不确定性。",
-  "summary": "云煤能源拟挂牌转让大西洋焊接45%股权，评估值7290万元，另一股东放弃优先购买权。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 34.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "e629d324e022",
-  "sources": [
-   "新浪财经7×24",
-   "同花顺7×24"
-  ],
-  "pushed": false,
-  "sh": 4360057292652074099,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "公司股权变动可能影响股价。"
  }
 ]
