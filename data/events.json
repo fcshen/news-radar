@@ -1,5 +1,29 @@
 [
  {
+  "id": "1e99c503c1e0623c",
+  "ts": "2027-01-01T08:07:37+08:00",
+  "title": "伊朗媒体报道：霍尔木兹甘省省长办公室称，阿巴斯港、锡里克和格什姆未报告有人员伤亡",
+  "title_zh": "",
+  "body": "伊朗媒体报道：霍尔木兹甘省省长办公室称，阿巴斯港、锡里克和格什姆未报告有人员伤亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhawan4374937.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 43.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "3f7b8b05eb23",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16139219075097783412,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+ },
+ {
   "id": "5d7d28e904446209",
   "ts": "2027-01-01T08:05:04+08:00",
   "title": "法院裁定：恒大地产集团破产",
@@ -111,16 +135,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 35.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579105",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 9785798697371050890,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=4 burst=4"
  },
  {
   "id": "463d984b261cec64",
@@ -288,17 +314,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 25.2,
+  "score": 27.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b17f7957c296",
   "sources": [
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 5062773187203621725,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "韩国贸易状况影响出口相关板块表现。"
  },
@@ -156877,31 +156904,5 @@
   "sh": 11499824816105473493,
   "reason": "tier=55 ent=1['saudi'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "26e622188e507990",
-  "ts": "2026-12-30T16:09:52+08:00",
-  "title": "SK Hynix plans to buy $6.94 bln worth of DUV lithography machines from ASML over",
-  "title_zh": "SK海力士计划从ASML购买694亿美元DUV光刻机",
-  "body": "",
-  "summary": "SK海力士拟向ASML采购价值694亿美元的DUV光刻机。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c5ff-9ba7-7dd3-b2d0-87a85b4d9457",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 33.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 1292815670930768896,
-  "reason": "tier=55 ent=1['asml'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "半导体设备需求增加，可能影响相关设备制造商股价。"
  }
 ]
