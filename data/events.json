@@ -347,6 +347,33 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  },
  {
+  "id": "5c3dae27d79b5515",
+  "ts": "2027-01-02T06:49:36+08:00",
+  "title": "US, Israel Launch Fresh Air Strikes in Iran, Axios Reports",
+  "title_zh": "美以对伊朗发动空袭 Axios 报道",
+  "body": "The US and Israel launched strikes against multiple targets in Iran, Axios reported Friday, plunging the US back into a conflict that has failed to force the government in Tehran to capitulate after nearly a year and remains deeply unpopular at home.",
+  "summary": "美国和以色列对伊朗多个目标发动空袭。",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-01/us-israel-launch-major-strikes-against-iran-axios",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 75.0,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "06c3e5795e65",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 4469079743677148246,
+  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中东局势紧张，可能影响能源市场。"
+ },
+ {
   "id": "6409cc4f593a2175",
   "ts": "2027-01-02T06:47:16+08:00",
   "title": "Bitcoin kicks off 2027 with losses as new year heralds more rate pain",
@@ -156734,30 +156761,5 @@
   "watch_hits": [
    "美联储"
   ]
- },
- {
-  "id": "fbf583283df205c3",
-  "ts": "2026-12-30T20:49:36+08:00",
-  "title": "German police suspect Leverkusen explosion that killed eight was deliberate",
-  "title_zh": "德国莱茵勒沃库森爆炸案疑为故意",
-  "body": "A 56-year-old suspect was seriously injured during the incident and remains in a critical condition.",
-  "summary": "德国莱茵勒沃库森发生爆炸，致8死，56岁嫌疑人重伤。",
-  "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "8685bdb6bd31",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 2727260014195245079,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
