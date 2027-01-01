@@ -60,16 +60,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "5e8d8245bfe1",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9077820440650623568,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响相关能源及军工板块。"
  },
@@ -177,9 +179,9 @@
   "id": "8f450f11e4f680ad",
   "ts": "2027-01-02T07:02:04+08:00",
   "title": "Explosions rock Tehran and other Iranian cities",
-  "title_zh": "爆炸震撼德黑兰和其他伊朗城市",
+  "title_zh": "德黑兰及其他伊朗城市发生爆炸，油价预期因美新攻击而上涨",
   "body": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
-  "summary": "",
+  "summary": "伊朗多城发生爆炸，油价因预期美新攻击而上涨。",
   "url": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
   "source": "Financial Times",
   "tier": "authority",
@@ -193,9 +195,12 @@
   "sources": [
    "Financial Times"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 4060896764301753960,
-  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "伊朗地缘政治紧张，可能影响原油市场。"
  },
  {
   "id": "e6e3c48ede49f6d1",
@@ -235,18 +240,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 27.2,
+  "score": 29.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f50a5d72540b",
   "sources": [
    "新浪财经7×24",
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 18314136433654844505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
  },
  {
   "id": "7b42cce8033dcaea",
