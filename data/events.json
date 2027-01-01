@@ -1,5 +1,31 @@
 [
  {
+  "id": "97a6501f1e2acc8a",
+  "ts": "2027-01-01T16:19:56+08:00",
+  "title": "Iran says two oil tankers struck sea mines and caught fire east of Strait of Hormuz",
+  "title_zh": "伊朗：两油轮在霍尔木兹海峡东部触雷起火",
+  "body": "Iran’s Islamic Revolutionary Guard Corps Navy said two oil tankers entered a restricted zone east of the Strait of Hormuz early today with their AIS transponders off and without coordinating with Iranian armed forces. The vessels struck sea mines and caught fire, it said. The IRGC warned shipowners to comply with its rules and coordinate with Iranian forces, saying vessels that do not face serious",
+  "summary": "伊朗伊斯兰革命卫队海军称两油轮未经协调进入限制区域，触雷起火。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d055-89d9-7772-a645-e2f1009f4fea",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 62,
+  "level": "L1",
+  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 9316088714664955409,
+  "reason": "tier=55 ent=2['iran', 'hormuz'] pred=2 conv=0 combo=37 rel=34 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "中东地区地缘政治风险上升，可能影响能源市场。"
+ },
+ {
   "id": "babf09ed743f9876",
   "ts": "2027-01-01T16:18:47+08:00",
   "title": "一油轮在阿曼苏哈尔港以北海域遭袭发生爆炸",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "09af9e430914",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 1356931467658813729,
-  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响能源市场情绪，需关注后续调查结果。"
  },
@@ -137,16 +164,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "cls:2579226",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 998277493830279016,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=2 burst=1",
   "watch_hits": [
    "黄金"
   ]
@@ -238,18 +266,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "eb992d78cc6c",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 3825558019285358540,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary"
  },
  {
@@ -157068,31 +157097,5 @@
   "sh": 5162699400282940133,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "template"
- },
- {
-  "id": "13d35fade979db89",
-  "ts": "2026-12-30T18:01:04+08:00",
-  "title": "北芯生命：调整介入类医疗器械研发募投项目结构并延期",
-  "title_zh": "北芯生命：调整介入类医疗器械研发募投项目结构并延期",
-  "body": "北芯生命公告称，公司拟调整首次公开发行募投项目“介入类医疗器械研发项目”内部投资结构，项目投资总额及拟投入募集资金均为4.70亿元，保持不变；其中研发人员薪酬拟调增8296.63万元，测试及材料费用等拟相应调减。该项目达到预定可使用状态时间由2026年12月延期至2028年12月，延期2年。截至2026年11月30日，该项目累计投入募集资金约2.19亿元，投入进度约46.51%。本次调整不改变项目投资方向，无需提交股东会审议，保荐机构无异议。",
-  "summary": "北芯生命调整介入类医疗器械研发募投项目结构，延期2年，累计投入进度约46.51%。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfaa9349503.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "bd61501a167e",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3091533069974288931,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "项目延期可能影响公司短期业绩预期。"
  }
 ]
