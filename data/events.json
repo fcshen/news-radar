@@ -1,5 +1,57 @@
 [
  {
+  "id": "c20b36e2f0879f00",
+  "ts": "2027-01-01T17:25:10+08:00",
+  "title": "伊朗外交部：以色列虽已更换政府 但本性难移",
+  "title_zh": "伊朗外交部：以色列虽已更换政府 但本性难移",
+  "body": "金十数据1月1日讯，伊朗外交部：遗憾的是，过去两三周以来，我们看到一些欧洲国家及其他方面试图为以色列政权洗白，试图让外界相信其新一届领导层与前任有所不同。但请看看实际数据：加沙的遇难者人数、针对黎巴嫩的侵略行动，以及各类暗杀事件，将这些情况放在一起考察，就会发现相关暗杀事件的数量和统计数据实际上都在增加。这说明，以色列政权的本质就是追求扩张和支配，其本质具有种族主义倾向，并且始终试图破坏地区国家的和平与稳定。我们必须将这一问题视为整个地区乃至更广泛范围内各国共同面临的担忧和威胁。",
+  "summary": "伊朗外交部指出，以色列政权本质追求扩张，种族主义倾向明显，暗杀事件增加。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 42.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "788617126587",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3531316785714968698,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "中东地区地缘政治紧张，影响相关能源价格及市场情绪。"
+ },
+ {
+  "id": "efe760330cf9a342",
+  "ts": "2027-01-01T17:24:42+08:00",
+  "title": "Warning people will struggle to pay as energy bills rise",
+  "title_zh": "BBC Business 警告：能源账单上涨致支付困难",
+  "body": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+  "summary": "能源账单上涨26%，逾2000万户家庭将获一次性100英镑补贴。",
+  "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+  "source": "BBC Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 46.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "3ec0bfc74ee9",
+  "sources": [
+   "BBC Business"
+  ],
+  "pushed": false,
+  "sh": 1198735071501254691,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary",
+  "impact_ai": "能源成本上升或影响相关行业盈利预期。"
+ },
+ {
   "id": "7d11513203e154e8",
   "ts": "2027-01-01T17:24:23+08:00",
   "title": "Iran says regional countries know who genuinely seeks peace and diplomacy",
@@ -502,16 +554,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 46.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "61c1d6b2e47a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 15921234298154588677,
-  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['比亚迪'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=12 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "比亚迪销量增长或提振新能源汽车板块"
  },
@@ -156986,57 +157040,5 @@
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "公司激励计划可能影响股价及员工持股预期。"
- },
- {
-  "id": "5ecf7159dc91c2a6",
-  "ts": "2026-12-30T18:22:24+08:00",
-  "title": "亚联发展：涉中兴技术诉讼二审维持原判 终审结案",
-  "title_zh": "亚联发展：涉中兴技术诉讼二审维持原判 终审结案",
-  "body": "亚联发展公告称，公司与中兴技术的长沙市轨道交通3号线一期工程通信部分子系统采购及集成服务项目合同纠纷诉讼，收到广东省深圳市中级人民法院二审判决，驳回双方上诉、维持原判，本判决为终审判决。涉案金额为1429.01万元及逾期付款损失，公司前期已将相应款项计入应付账款，本期需承担一审案件受理费等11.5万元，将减少本年度归母净利润11.5万元。此外，公司及控股子公司其他未达披露标准的诉讼涉诉金额合计约420.74万元。",
-  "summary": "亚联发展与中兴技术诉讼二审维持原判，涉案金额1429.01万元。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxfaa9367467.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 22.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "49f9dd790281",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 2602245644887269993,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "公司财务受影响，可能影响股价表现。"
- },
- {
-  "id": "2bdcb4e9a3595e40",
-  "ts": "2026-12-30T18:22:10+08:00",
-  "title": "锦盛新材(300849)：锦盛新材：关于控股股东、实际控制人及其一致行动人协议转让部分股份进展暨取得深圳证券交易所确认书的公告",
-  "title_zh": "锦盛新材(300849)：锦盛新材：关于控股股东、实际控制人及其一致行动人协议转让部分股份进展暨取得深圳证券交易所确认书",
-  "body": "锦盛新材(300849)：锦盛新材：关于控股股东、实际控制人及其一致行动人协议转让部分股份进展暨取得深圳证券交易所确认书的公告",
-  "summary": "锦盛新材控股股东及一致行动人协议转让部分股份，已获深交所确认。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-30/579e1a75-a76a-4ede-b92d-e6dfce629765.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 25,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "c15aa052f49b",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 9845076104936065030,
-  "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
-  "engine": "primary",
-  "impact_ai": "可能影响公司股权结构和股价波动"
  }
 ]
