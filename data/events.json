@@ -1,5 +1,30 @@
 [
  {
+  "id": "8c0ec18735554bd6",
+  "ts": "2027-01-01T09:30:33+08:00",
+  "title": "劳尔卡斯特罗发表新年致辞",
+  "title_zh": "劳尔卡斯特罗发表新年致辞",
+  "body": "当地时间2026年12月31日，古巴革命领导人劳尔·卡斯特罗发表简短致辞，祝贺古巴人民新年快乐以及革命胜利68周年。劳尔·卡斯特罗在讲话中表达了古巴能够克服困难的信心，表示坚信团结的古巴将继续前进并克服一切障碍。",
+  "summary": "古巴领导人劳尔·卡斯特罗发表新年致辞，祝贺革命胜利68周年。",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "961a7f32d2cd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 14208973881358885648,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f5a3d6c0b467dd4f",
   "ts": "2027-01-01T09:29:53+08:00",
   "title": "Editor's Choice: My predictions for Asia in 2027",
@@ -37,18 +62,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e1506095fa99",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "华尔街见闻"
+   "华尔街见闻",
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17886065064974303254,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "142ccbd166c31187",
@@ -156929,31 +156956,5 @@
   "sh": 1086653468071495313,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "f0e9b5fa9ee53440",
-  "ts": "2026-12-30T16:30:05+08:00",
-  "title": "公司在数据中心电源的产品HVDC的性能指标如何？道通科技回应",
-  "title_zh": "道通科技回应：数据中心电源产品HVDC性能指标",
-  "body": "有投资者向道通科技（688208.SH）提问，公司在数据中心电源的产品HVDC的性能指标？验证和导入情况？12月30日，公司回答表示，HVDC样机已可稳定正常运行，电能转化效率约98%，样机功率因数达到0.99，样机配备数据面板，可实时展示变压运转过程，具备智能化软件能力，支持远程OTA（空中下载）升级，可实现控制策略与功能的持续迭代优化。具体业务进展情况请关注公司后续披露的定期报告。该项目目前仍处于研发阶段，后续研发进展、产品落地及市场推广均存在不确定性，项目短期内不会对公司业绩产生重大影响。请投资者理性看待在研项目，注意投资风险。",
-  "summary": "道通科技HVDC样机运行稳定，效率约98%，功率因数0.99，支持远程升级。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：属市场观点与资金情绪，短线影响风险偏好，不构成基本面事件｜基金：资金流向与情绪变化可能放大宽基及主题 ETF 的日内波动｜期货：仅通过风险偏好间接传导，商品定价仍以供需与库存为主",
-  "cluster_id": "d750dba2ca78",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 4661733645060347311,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "道通科技研发进展影响公司业绩预期。"
  }
 ]
