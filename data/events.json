@@ -1,5 +1,35 @@
 [
  {
+  "id": "1e837d7b4c3c9977",
+  "ts": "2027-01-01T22:38:06+08:00",
+  "title": "观点：英伟达丑闻或引发特朗普第三次遭弹劾",
+  "title_zh": "观点：英伟达丑闻或引发特朗普第三次遭弹劾",
+  "body": "科技行业记者阿布拉姆·布朗（ Abram Brown ）在2027年展望中预测，随着民主党掌控国会并进一步调查英伟达相关丑闻，美国总统特朗普可能面临其任内第三次弹劾。去年11月，黄仁勋短暂失去英伟达首席执行官职位期间，特朗普曾指派副总统万斯向英伟达董事会施压，并亲自通过电话参加董事会会议，推动黄仁勋复职。布朗认为，若国会调查发现特朗普政府曾阻挠相关调查、故意放任违规芯片出口或在黄仁勋安全许可问题上存在不当行为，均可能成为民主党推动弹劾的理由。不过，即便民主党能够在众议院通过弹劾案，仍需争取超过10名共和党参议员支持才能罢免特朗普。因此，布朗预计，第三次弹劾即便发生，也很可能最终在参议院被否决。",
+  "summary": "科技记者预测，英伟达丑闻可能导致特朗普第三次遭弹劾。",
+  "url": "https://finance.sina.cn/7x24/2027-01-01/detail-inkhecwa0272783.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "c79593445a83",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13416307009779406274,
+  "reason": "tier=55 ent=2['英伟达', '特朗普'] pred=0 conv=0 combo=8 rel=20 sev=0 pct=0 op=Y spread=0 burst=5",
+  "watch_hits": [
+   "英伟达",
+   "芯片"
+  ],
+  "engine": "primary",
+  "impact_ai": "可能影响政治稳定性，间接影响相关行业政策预期。"
+ },
+ {
   "id": "4a457e3509731c2f",
   "ts": "2027-01-01T22:36:01+08:00",
   "title": "印度12月汽油销量同比增长9% 液化石油气销量大降14.2%",
@@ -151,6 +181,30 @@
   "engine": "primary"
  },
  {
+  "id": "bd0c17b291e3a0b8",
+  "ts": "2027-01-01T22:27:06+08:00",
+  "title": "习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+  "title_zh": "",
+  "body": "中新网1月1日电 题：习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年",
+  "summary": "",
+  "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml",
+  "source": "中新网时政",
+  "tier": "authority",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 33.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "b63e7130c3f5",
+  "sources": [
+   "中新网时政"
+  ],
+  "pushed": false,
+  "sh": 6787444170232194090,
+  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "fc350c348c8e1d96",
   "ts": "2027-01-01T22:22:25+08:00",
   "title": "Five U.S. states declare emergencies over cyberattacks",
@@ -265,18 +319,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "dd11f9a84760",
   "sources": [
    "金十数据",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 8951655412876766280,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "f8f5e65e73258b82",
@@ -156762,60 +156817,5 @@
   "sh": 12780456196195645428,
   "reason": "tier=55 ent=1['russia'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
   "engine": "primary"
- },
- {
-  "id": "ea89d0cec5280d9f",
-  "ts": "2026-12-30T19:49:57+08:00",
-  "title": "据白俄罗斯媒体报道，白俄罗斯、俄罗斯和乌克兰三方代表已在新古塔开始谈判",
-  "title_zh": "",
-  "body": "据白俄罗斯媒体报道，白俄罗斯、俄罗斯和乌克兰三方代表已在新古塔开始谈判。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "aace18a28315",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 431188836960750145,
-  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=3"
- },
- {
-  "id": "80f771569bc2087d",
-  "ts": "2026-12-30T19:49:46+08:00",
-  "title": "行云科技：签订2亿元CPU服务器配件销售合同",
-  "title_zh": "行云科技：签订2亿元CPU服务器配件销售合同",
-  "body": "金十数据12月30日讯，行云科技公告，公司与VL客户签署《服务器配件销售合同》，向对方提供CPU等服务器配件，合同含税总金额为2亿元。截至公告披露日，合同项下服务器配件已全部交付完成，公司已全额收到货款。",
-  "summary": "行云科技与VL客户签订2亿元CPU服务器配件销售合同，已全部交付并收到货款。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.2,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "14eec4e01d8b",
-  "sources": [
-   "金十数据",
-   "财联社电报",
-   "新浪财经7×24",
-   "华尔街见闻",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7574282310615316603,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=3",
-  "engine": "primary",
-  "impact_ai": "公司业绩可能提升，关注相关产业链表现。"
  }
 ]
