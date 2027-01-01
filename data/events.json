@@ -211,20 +211,22 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 68.2,
-  "level": "L1",
+  "score": 70.2,
+  "level": "L2",
   "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
   "cluster_id": "cls:2579279",
   "sources": [
    "财联社电报",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 6661585716304205143,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
-  "impact_ai": "可能影响加密货币市场情绪。"
+  "impact_ai": "可能影响加密货币市场情绪。",
+  "tries": 1
  },
  {
   "id": "f8f8954537c1555e",
