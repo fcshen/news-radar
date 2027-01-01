@@ -38,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "f8a95e74140f",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15930730159491199459,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "医药ETF或受影响"
  },
@@ -293,17 +294,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 22.3,
+  "score": 24.0,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "e0c6b6035ddd",
   "sources": [
    "华尔街见闻",
-   "中新网财经"
+   "中新网财经",
+   "中新网时政"
   ],
   "pushed": false,
   "sh": 9544757815762364079,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "汽车产业链相关股票可能受影响"
  },
