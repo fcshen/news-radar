@@ -102,6 +102,31 @@
   "impact_ai": "中东地区紧张局势可能影响相关能源价格。"
  },
  {
+  "id": "95426002f222071b",
+  "ts": "2027-01-02T02:04:32+08:00",
+  "title": "TechCreate Group names Susan Lim as financial controller",
+  "title_zh": "TechCreate Group任命Susan Lim为财务总监",
+  "body": "",
+  "summary": "TechCreate Group宣布任命Susan Lim为公司财务总监。",
+  "url": "https://www.investing.com/news/company-news/techcreate-group-names-susan-lim-as-financial-controller-93CH-5109710",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "17d8e058f374",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 16790554373886382657,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "b595690e36087fa5",
   "ts": "2027-01-02T02:04:00+08:00",
   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
@@ -398,17 +423,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "520230b4aa20",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 1776200624435521825,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "南美农产品价格波动可能影响相关出口企业。"
  },
@@ -156768,29 +156794,5 @@
   "sh": 14201416503337949893,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
- },
- {
-  "id": "3068aa484505cde1",
-  "ts": "2026-12-30T20:17:14+08:00",
-  "title": "乌克兰官员：由于多个地区发生大范围停电，克里维里赫和基洛沃格勒州的矿井电力供应中断，事发时有300多名矿工正在地下465",
-  "title_zh": "",
-  "body": "至1135米深处作业。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
-  "cluster_id": "d9742e276107",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12019789946074890565,
-  "reason": "tier=55 ent=1['乌克兰'] pred=1 conv=0 combo=26 rel=14 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
