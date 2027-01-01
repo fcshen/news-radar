@@ -1,5 +1,54 @@
 [
  {
+  "id": "4506e4f2f1db013c",
+  "ts": "2027-01-01T09:22:43+08:00",
+  "title": "2026红绿榜：全球金融市场年度行情盘点",
+  "title_zh": "",
+  "body": "2026红绿榜：全球金融市场年度行情盘点",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6013a44ce908",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15343645202609660887,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "218229a986de0094",
+  "ts": "2027-01-01T09:22:24+08:00",
+  "title": "China's Medical Security Law takes effect",
+  "title_zh": "中国医疗保障法正式实施",
+  "body": "China's first comprehensive law governing medical security took effect today, codifying the country's existing medical insurance system, setting out citizens' rights and obligations to join basic medical insurance, strengthening the multi-tier healthcare security system and providing a legal basis for long-term care insurance.",
+  "summary": "中国首部医疗保障综合性法律正式生效，明确公民基本医疗保险权利义务。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2ced7-461e-7772-a643-1dc78f341fdc",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 29.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 12348684259950200902,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "f8fc8dfd4adbfd62",
   "ts": "2027-01-01T09:21:19+08:00",
   "title": "2026深圳市人工智能生态大会举行 深圳模力营新主营启用",
@@ -53,6 +102,32 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "脑机接口相关企业或受关注"
+ },
+ {
+  "id": "c38bb7b53795c5bb",
+  "ts": "2027-01-01T09:20:14+08:00",
+  "title": "北交所将启动市值配售规则 网上申购设1万元市值门槛",
+  "title_zh": "北交所将启动市值配售规则 网上申购设1万元市值门槛",
+  "body": "【北交所将启动市值配售规则 网上申购设1万元市值门槛】投资者申购新股时，需持有北交所非限售股票及经北交所认可的其他非限售股票市值，其他非限售股票的范围由北交所另行规定。投资者参与网上申购，需持有1万元及以上市值，每持有2500元市值可申购一个单位（500股）的新股，申购股数不得超过网上初始发行量的1%；网下投资者管理的配售对象参与询价，在满足证券业协会相关要求的基础上，需持有100万元及以上的市值。",
+  "summary": "北交所实施市值配售规则，网上申购需1万元市值，每2500元可申购500股。",
+  "url": "https://finance.eastmoney.com/a/202701013969811246.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "973da17716a5",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 10875238154285308017,
+  "reason": "tier=55 ent=1['北交所'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "可能提高北交所新股申购门槛，影响投资者参与度。"
  },
  {
   "id": "c147f3428ff8e693",
@@ -118,17 +193,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "3695b62928ca",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9261180679046143364,
-  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "特斯拉机器人技术进展可能影响相关产业链公司股价。"
  },
@@ -456,7 +532,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 29.2,
+  "score": 33.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "053b55c01790",
@@ -464,11 +540,13 @@
    "同花顺7×24",
    "中新网时政",
    "FinHot精选",
-   "华尔街见闻"
+   "华尔街见闻",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2612193722215269648,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=10 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响长期护理保险相关行业及政策预期。"
  },
@@ -156882,87 +156960,5 @@
   ],
   "engine": "primary",
   "impact_ai": "稀土相关股票价格可能受影响"
- },
- {
-  "id": "b609beef506a0ef6",
-  "ts": "2026-12-30T16:29:11+08:00",
-  "title": "印度卢比连跌10日，或创25年来最长连跌纪录",
-  "title_zh": "印度卢比连跌10日，或创25年来最长连跌纪录",
-  "body": "金十数据12月30日讯，印度卢比周三连续第10个交易日走弱，跌至93.68卢比兑1美元，正迈向2001年9月以来最长连跌纪录。主要原因是印度国有炼油企业恢复从公开外汇市场购买美元，加上其他进口商年末购汇需求增加，令卢比承压。印度两大国有炼油商目前已通过公开市场满足全部原油进口美元需求，此前它们主要通过印度央行10月推出的紧急美元融资机制购汇。分析人士估计，国有炼油商每月美元需求约为80亿至90亿美元，其中大部分重新回流外汇市场，而外资流入同步放缓。本月印度股市外资净流入约25亿美元，远低于11月创纪录的173亿美元。不过，尽管近期走弱，卢比本季度仍是亚洲表现最好的货币。",
-  "summary": "印度卢比连续10日下跌，逼近25年最长连跌纪录。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 55.2,
-  "level": "L1",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "50df22d482da",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14641614797521617922,
-  "reason": "tier=55 ent=1['印度'] pred=0 conv=0 combo=6 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "watch_hits": [
-   "央行",
-   "原油"
-  ],
-  "engine": "primary",
-  "impact_ai": "外资流入放缓，可能影响相关资产表现。"
- },
- {
-  "id": "a4f37708ac3f8311",
-  "ts": "2026-12-30T16:28:30+08:00",
-  "title": "江特电机：参与投资的合伙企业完成对绿发中科增资",
-  "title_zh": "江特电机：参与投资的合伙企业完成对绿发中科增资",
-  "body": "江特电机公告称，公司此前以2650万元认缴嘉兴先行远航创业投资合伙企业（有限合伙）出资，占比55.1738%，该合伙企业为专项投资绿发中科的基金。目前合伙企业认缴总额增至4803万元，新增3名合伙人，公司认缴额不变。合伙企业已获确认参与绿发中科增资，投资4610万元，认购新增注册资本2061.7173万元，对应持股比例5.5517%。公司控股股东江特电气亦参与本次增资，投资1000万元，对应持股1.2043%，属关联方，未增加公司关联交易金额。",
-  "summary": "江特电机参与投资的合伙企业对绿发中科增资4610万元，持股比例5.5517%。",
-  "url": "https://finance.sina.com.cn/7x24/",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "d1d71a257800",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14732951626766967307,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响相关公司股价及市场对相关行业投资预期。"
- },
- {
-  "id": "096713c1fec1b114",
-  "ts": "2026-12-30T16:28:27+08:00",
-  "title": "肯特股份(301591)：肯特股份：关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
-  "title_zh": "肯特股份(301591)：关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
-  "body": "肯特股份(301591)：肯特股份：关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告",
-  "summary": "肯特股份发布回购股份公告，披露前十名股东及无限售条件股东持股情况。",
-  "url": "https://disc.szse.cn/download/disc/disk03/finalpage/2026-12-30/383e94d4-f72a-45d8-9c75-af56ce336168.PDF",
-  "source": "深交所公告",
-  "tier": "exchange",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "szse",
-  "score": 54.6,
-  "level": "L1",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "deb90f2e8083",
-  "sources": [
-   "深交所公告"
-  ],
-  "pushed": false,
-  "sh": 5656127401017752008,
-  "reason": "tier=96 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响公司股价及投资者对公司未来发展的预期。"
  }
 ]
