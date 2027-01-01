@@ -1,5 +1,29 @@
 [
  {
+  "id": "6ab29348779dacf7",
+  "ts": "2027-01-02T06:14:32+08:00",
+  "title": "市场消息：伊朗马什哈德传出爆炸声",
+  "title_zh": "",
+  "body": "市场消息：伊朗马什哈德传出爆炸声。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkheyzr9940422.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 52.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "eb4f48113cc6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13148301047115564129,
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d354bc702e618c67",
   "ts": "2027-01-02T06:05:17+08:00",
   "title": "U.S. European Command spokesman: As we approach the Jan. 6-7 ceasefire and ultim",
@@ -316,18 +340,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "27daabb8492b",
   "sources": [
    "金十数据",
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12863127733278948530,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响法国电力和交通行业，需关注相关行业股票动态。"
  },
@@ -156748,30 +156773,5 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能影响公司股价及市场对其未来发展预期。"
- },
- {
-  "id": "7a3326e169048cd9",
-  "ts": "2026-12-30T20:43:07+08:00",
-  "title": "Newton Golf Company shareholders elect directors and approve auditor at annual meeting",
-  "title_zh": "牛顿高尔夫公司股东年会选举董事和批准审计师",
-  "body": "",
-  "summary": "牛顿高尔夫公司股东年会选举董事，批准审计师。",
-  "url": "https://www.investing.com/news/sec-filings/newton-golf-company-shareholders-elect-directors-and-approve-auditor-at-annual-meeting-93CH-5107293",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "bc9589b2f152",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 8416981419948783784,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
