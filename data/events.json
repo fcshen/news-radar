@@ -1,5 +1,54 @@
 [
  {
+  "id": "61b727f3edc6ea74",
+  "ts": "2027-01-02T14:33:46+08:00",
+  "title": "The UAE Interior Ministry issued an alert warning of a missile threat targeting",
+  "title_zh": "阿联酋内政部发布导弹威胁警报",
+  "body": "",
+  "summary": "阿联酋内政部发布导弹威胁警报，提醒民众注意。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d51a-b587-7772-a655-6944865261cf",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 55.2,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3092255419010463386,
+  "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "052686593520d07e",
+  "ts": "2027-01-02T14:32:53+08:00",
+  "title": "财联社1月2日电，伊朗总统称政府服务仍在继续。",
+  "title_zh": "",
+  "body": "",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2579471?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2579471",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 2397870198797427080,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "1b8d76ea2ea9f47c",
   "ts": "2027-01-02T14:31:38+08:00",
   "title": "Iranian President Pezeshkian said Iran’s response to aggressors would be severe.",
@@ -257,7 +306,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 42.2,
+  "score": 44.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b81bbcc463fe",
@@ -265,11 +314,12 @@
    "新浪财经7×24",
    "财联社电报",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 1594791282579352328,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响能源价格及市场情绪。"
  },
@@ -2321,18 +2371,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 28.2,
+  "score": 30.2,
   "level": "L0",
   "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
   "cluster_id": "0758cb1375b6",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15037321517657031149,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "中东地区股市波动可能影响相关投资情绪。"
  },
@@ -156683,63 +156734,5 @@
   ],
   "engine": "primary",
   "impact_ai": "可能引发市场对通胀担忧，影响货币政策预期。"
- },
- {
-  "id": "5baca0e2e7c1c909",
-  "ts": "2026-12-31T03:01:13+08:00",
-  "title": "Fed minutes: Participants saw considerable uncertainty over how much lower energ",
-  "title_zh": "美联储会议纪要：与会者对能源价格下跌幅度存在较大不确定性",
-  "body": "",
-  "summary": "美联储会议纪要显示，与会者对能源价格未来下跌幅度存在较大不确定性。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c853-ef6b-7dd3-b2dc-843da41b3659",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2402868917487799343,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "watch_hits": [
-   "美联储"
-  ],
-  "engine": "primary",
-  "impact_ai": "能源价格预期波动可能影响相关行业投资。"
- },
- {
-  "id": "b3c899394c832c01",
-  "ts": "2026-12-31T03:01:10+08:00",
-  "title": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”",
-  "title_zh": "美联储会议纪要：与会者指出，能源价格下跌及人工智能投资放缓对通胀影响存在不确定性",
-  "body": "美联储会议纪要：与会者指出，能源价格下跌以及人工智能投资放缓能在多大程度上有助于降低通胀，存在“相当大的不确定性”。",
-  "summary": "美联储会议纪要显示，能源价格下跌及人工智能投资放缓对通胀影响存在较大不确定性。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 40.2,
-  "level": "L0",
-  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
-  "cluster_id": "dc7c96190c0d",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6246422860706240107,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=Y spread=0 burst=1",
-  "watch_hits": [
-   "美联储"
-  ],
-  "engine": "primary",
-  "impact_ai": "可能影响市场对通胀预期及美联储政策走向的判断。"
  }
 ]
