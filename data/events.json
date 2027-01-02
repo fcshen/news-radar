@@ -1,5 +1,32 @@
 [
  {
+  "id": "9286c7d3e47e6ba3",
+  "ts": "2027-01-02T08:51:15+08:00",
+  "title": "美国《纽约时报》1月1日援引两名伊朗官员和一名革命卫队成员消息报道称，美以对伊朗袭击目标包括第一副总统穆罕默德·礼萨·阿",
+  "title_zh": "美国《纽约时报》1月1日报道：美以或袭击伊朗高官住宅",
+  "body": "雷夫、议长卡利巴夫以及司法部长和内政部长等高官的住宅。（新华社）",
+  "summary": "美以可能袭击伊朗第一副总统等高官住宅。",
+  "url": "https://wallstreetcn.com/livenews/3224732",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 45.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "7a57a530ef02",
+  "sources": [
+   "华尔街见闻",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 934569569037823261,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=4",
+  "engine": "primary",
+  "impact_ai": "中东地缘政治紧张，影响能源市场及全球股市。"
+ },
+ {
   "id": "67f90cc72a13b0d5",
   "ts": "2027-01-02T08:50:26+08:00",
   "title": "伊朗宣布启动“光明胜利”行动，首轮对美以目标发动导弹和无人机打击",
@@ -12,16 +39,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 65.2,
+  "score": 67.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "d9cbd16b5217",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9444049253833862300,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=15 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=15 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势加剧，可能影响全球能源市场。"
  },
@@ -63,16 +91,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6f1ded7d0284",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 7606722206550125505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4"
  },
  {
   "id": "3b320ea05d30b571",
@@ -475,7 +504,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 64.2,
+  "score": 66.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "38a319b36f6c",
@@ -483,11 +512,12 @@
    "同花顺7×24",
    "财联社电报",
    "华尔街见闻",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 14851836381099869309,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=8 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -3788,11 +3818,12 @@
   "cluster_id": "2b0cba207a6d",
   "sources": [
    "中东观察AlMonitor",
-   "SCMP"
+   "SCMP",
+   "MktNews快讯"
   ],
   "pushed": false,
   "sh": 3057268769405303746,
-  "reason": "tier=80 ent=2['iran', 'trump'] pred=3 conv=0 combo=42 rel=29 sev=0 pct=0 op=Y spread=2 burst=4",
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=3 conv=0 combo=42 rel=29 sev=0 pct=0 op=Y spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -156772,31 +156803,5 @@
   "sh": 649926378138193411,
   "reason": "tier=55 ent=1['ukraine'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "80c01e18217008f0",
-  "ts": "2026-12-30T22:04:46+08:00",
-  "title": "Rafael Holdings stock drops 32% on $12M rights offering plan",
-  "title_zh": "Rafael Holdings 股价下跌32%，推出1.2亿美元认股权证计划",
-  "body": "",
-  "summary": "Rafael Holdings 股价因1.2亿美元认股权证计划下跌32%",
-  "url": "https://www.investing.com/news/stock-market-news/rafael-holdings-stock-drops-32-on-12m-rights-offering-plan-5107414",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "5979f72ae5fd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 369805343674632883,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=12 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能引发市场对相关行业公司融资活动的关注"
  }
 ]
