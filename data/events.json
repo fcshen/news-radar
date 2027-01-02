@@ -1,5 +1,54 @@
 [
  {
+  "id": "06aed98e92b50298",
+  "ts": "2027-01-02T09:25:18+08:00",
+  "title": "消息人士：目前尚未解密任何与美以对伊朗打击行动相关的情报",
+  "title_zh": "",
+  "body": "消息人士：目前尚未解密任何与美以对伊朗打击行动相关的情报。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffit0805476.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "026d9e609a92",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1053850562312233096,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "22bfaf5fa1149619",
+  "ts": "2027-01-02T09:25:12+08:00",
+  "title": "Trump: Joint Chiefs Chairman Gen. Caine, Defense Secretary Hegseth, CIA Director",
+  "title_zh": "特朗普会见联合参谋长委员会主席凯恩、国防部长赫格塞特、CIA局长",
+  "body": "",
+  "summary": "美国总统特朗普会见了联合参谋长委员会主席凯恩、国防部长赫格塞特和中央情报局（CIA）局长。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d400-34ba-7772-a64e-1395fd912b25",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 2008562642698557237,
+  "reason": "tier=55 ent=1['trump'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "c3ce95239a108700",
   "ts": "2027-01-02T09:24:45+08:00",
   "title": "特朗普：凯恩将军、皮特·赫格塞思、中央情报局局长约翰·拉特克利夫和国家情报总监杰伊·克莱顿将讨论并记录对伊朗的袭击",
@@ -12,16 +61,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "71e7bd234c28",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10138010134931530053,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -63,16 +113,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "aef7d8d16453",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报",
+   "金十数据",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 9942145762074583498,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "5cbe34493f7a38cc",
@@ -255,6 +308,32 @@
   "sh": 2404439224989603843,
   "reason": "tier=55 ent=3['iran', 'israel'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "847fe65e79f60001",
+  "ts": "2027-01-02T09:18:57+08:00",
+  "title": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
+  "title_zh": "以色列总理发声明 警告“以色列的敌人不要重蹈覆辙”",
+  "body": "中新网1月2日电 综合外媒2日报道，以色列新任总理艾森科特表示，美国和以色列对伊朗的最新打击可能是一场“持久战，但我们决心已定”。",
+  "summary": "以色列总理艾森科特警告伊朗，表示美以对伊打击可能持久。",
+  "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758829.shtml",
+  "source": "中新网国际",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "rss",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "2eb837a589b3",
+  "sources": [
+   "中新网国际"
+  ],
+  "pushed": false,
+  "sh": 6098146265764995879,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "中东局势影响能源价格，可能影响相关行业及期货市场。"
  },
  {
   "id": "2b54c5b6ff9dd46c",
@@ -651,16 +730,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 23.2,
+  "score": 25.2,
   "level": "L0",
   "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
   "cluster_id": "03ed50431a35",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 12398078175305254409,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "可能刺激消费贷款需求，影响相关金融产品表现。"
  },
@@ -1697,16 +1777,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "de020759ca5a",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 2053028601899502601,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，可能影响能源市场及全球股市。"
  },
@@ -156748,87 +156829,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "就业政策或影响相关行业招聘及人力成本"
- },
- {
-  "id": "632b93f44a2955b0",
-  "ts": "2026-12-30T22:26:40+08:00",
-  "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-  "title_zh": "特朗普关税‘彻底失败’：专家",
-  "body": "After nearly two years of tariffs, none of the stated goals of more manufacturing, jobs and tax revenue have come true.",
-  "summary": "特朗普关税实施近两年，未实现增加制造业、就业和税收目标。",
-  "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "df1e68492586",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": true,
-  "sh": 297670290798188201,
-  "reason": "tier=55 ent=1['trump'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "关税"
-  ],
-  "tries": 1,
-  "engine": "primary",
-  "impact_ai": "关税政策不确定性影响市场情绪。"
- },
- {
-  "id": "c6cbf444a0f6245d",
-  "ts": "2026-12-30T22:24:57+08:00",
-  "title": "Banks tighten cyber defences amid wave of year-end attacks",
-  "title_zh": "银行加强网络安全防御应对年末攻击潮",
-  "body": "",
-  "summary": "银行加强网络安全防御，应对年末网络攻击增加。",
-  "url": "https://www.investing.com/news/stock-market-news/banks-tighten-cyber-defences-amid-wave-of-yearend-attacks-5107437",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "b2cc63e8665f",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7696676417025886517,
-  "reason": "tier=55 ent=0[] pred=3 conv=0 combo=20 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能影响金融机构IT系统稳定性"
- },
- {
-  "id": "51e53734e0362ff0",
-  "ts": "2026-12-30T22:24:35+08:00",
-  "title": "以榜样力量汇聚发展动能 2026“十大重庆经济年度人物”揭晓",
-  "title_zh": "以榜样力量汇聚发展动能 2026“十大重庆经济年度人物”揭晓",
-  "body": "中新网重庆12月30日电(记者 肖江川)30日下午，2026“十大重庆经济年度人物”评选颁奖典礼在重庆市两江新区举行。一批扎根实业、勇于创新的企业家登台领奖，展现重庆企业向新、向优、向好的奋进力量。",
-  "summary": "2026年重庆经济年度人物评选颁奖典礼在两江新区举行，表彰一批实业企业家。",
-  "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757582.shtml",
-  "source": "中新网财经",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "821b27ca7b77",
-  "sources": [
-   "中新网财经"
-  ],
-  "pushed": false,
-  "sh": 12588151645383720112,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能提升重庆相关行业及企业股价预期"
  }
 ]
