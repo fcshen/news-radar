@@ -1,5 +1,56 @@
 [
  {
+  "id": "a1136d8156fbc4f9",
+  "ts": "2027-01-02T12:03:20+08:00",
+  "title": "New York mayor condemns U.S.-Israeli strikes on Iran, saying Americans do not want another Middle East war",
+  "title_zh": "纽约市长谴责美以对伊朗打击，称美国人不愿再中东开战",
+  "body": "New York City Mayor Zohran Mamdani condemned the latest U.S. and Israeli strikes on Iran as a “disastrous escalation,” Fox News reported. He said the federal government should focus on lowering living costs and making housing more affordable.",
+  "summary": "纽约市长谴责美以对伊朗打击，称其为灾难性升级。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d490-fbf0-7772-a652-73b0316fc6f1",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 96.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": true,
+  "sh": 16369409258348181921,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "0f1e187bda250708",
+  "ts": "2027-01-02T12:02:12+08:00",
+  "title": "美以空袭切断伊朗关键交通干线",
+  "title_zh": "美以空袭切断伊朗关键交通干线",
+  "body": "伊朗有关部门表示，美以空袭切断了该国与伊拉克和阿富汗相连的边境地区公路和铁路。据伊朗伊斯兰共和国铁路公司称，服务于伊朗东北部靠近阿富汗边境城市马什哈德的铁路线，因在袭击中受损现已停运。",
+  "summary": "美以空袭致伊朗与伊拉克、阿富汗边境交通线中断，铁路停运。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmri9275519.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "fc616bf147e5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 9351111578762153306,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "中东地区地缘政治紧张，可能影响相关能源价格及地缘板块投资。"
+ },
+ {
   "id": "49038133cdc361b9",
   "ts": "2027-01-02T12:01:00+08:00",
   "title": "CENTCOM: U.S. Navy carrier strike groups led by the Theodore Roosevelt (CVN 71)",
@@ -112,16 +163,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8bbcaa7a7333",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 115231686212889850,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "b5cddd1c1207287f",
@@ -291,18 +343,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "fe15c2713e78",
   "sources": [
    "新浪财经7×24",
    "财联社电报",
-   "金十数据"
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 2324023246119888141,
-  "reason": "tier=55 ent=2['阿里', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['阿里', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "f638c5cdb362ef28",
@@ -854,17 +907,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 46.2,
+  "score": 48.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "73592b898bc7",
   "sources": [
    "华尔街见闻",
-   "中新网国际"
+   "中新网国际",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 9560093592916951863,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "196d9a1182167968",
@@ -156748,56 +156802,5 @@
   "reason": "tier=80 ent=1['byd'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "比亚迪股价可能受技术升级消息影响"
- },
- {
-  "id": "8ca4377ce1b1faa1",
-  "ts": "2026-12-31T00:23:27+08:00",
-  "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
-  "title_zh": "韩国监管机构阻止Naver 110亿美元收购加密交易所",
-  "body": "The deal would have given Naver control over the issuance, distribution and payments of stablecoins, the regulator said.",
-  "summary": "韩国监管机构阻止Naver以110亿美元收购加密交易所，涉及稳定币发行和支付。",
-  "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
-  "source": "Al Jazeera",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：券商与主板蓝筹对交易制度和资金面变化较敏感，市场活跃度或受影响｜基金：宽基与红利 ETF 受制度导向和资金结构影响，产品供给可能增加｜期货：股指期货受现货情绪与基差传导，金融期货持仓结构或随制度调整",
-  "cluster_id": "562cbc53b670",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "pushed": false,
-  "sh": 10802330384925236265,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "0722f29026696966",
-  "ts": "2026-12-31T00:22:50+08:00",
-  "title": "Freedom Broker initiates Cameco stock with Buy rating, $81 target",
-  "title_zh": "Freedom Broker给予Cameco股票买入评级，目标价81美元",
-  "body": "",
-  "summary": "Freedom Broker对Cameco股票给予买入评级，目标价设为81美元。",
-  "url": "https://www.investing.com/news/analyst-ratings/freedom-broker-initiates-cameco-stock-with-buy-rating-81-target-93CH-5107600",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "d379c13304c9",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 47783862805614545,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "可能提振相关资源股表现。"
  }
 ]
