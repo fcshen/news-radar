@@ -12,18 +12,44 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 35.2,
+  "score": 37.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "28df6bf05556",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 10561286930761543705,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=2 burst=1",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势加剧，可能影响相关能源价格及地缘政治风险。"
+ },
+ {
+  "id": "b8cdde6f8a2d9f26",
+  "ts": "2027-01-02T16:37:02+08:00",
+  "title": "Iranians take to streets in show of defiance following US-Israel strikes",
+  "title_zh": "伊朗民众街头集会 表达对美国以色列袭击的反抗",
+  "body": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+  "summary": "伊朗民众周六凌晨在街头集会，表达对美国以色列袭击的反抗。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 66.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "d09aad126abf",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 82497424239701028,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
  },
  {
   "id": "94c9ec616db89290",
@@ -164,16 +190,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 32.2,
+  "score": 34.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "c21cd200c04c",
   "sources": [
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 12610979491446940757,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
  },
  {
   "id": "0148c401528c5879",
@@ -225,6 +252,32 @@
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响能源市场。"
+ },
+ {
+  "id": "c5a0c278bae00e2b",
+  "ts": "2027-01-02T16:32:40+08:00",
+  "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+  "title_zh": "美国新任参议员抨击特朗普伊朗军事行动，呼吁结束战争",
+  "body": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+  "summary": "美国新任参议员El-Sayed批评特朗普政府对伊朗的军事行动。",
+  "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 81.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "d2796a44fdf0",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": true,
+  "sh": 7242724524095588890,
+  "reason": "tier=55 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
+  "tries": 1,
+  "engine": "primary"
  },
  {
   "id": "331865836091a721",
@@ -5942,18 +5995,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9ad10fe1cb92",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15976750894122207251,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "cc64f38bef908522",
@@ -156529,55 +156583,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "公司高管减持可能引发市场对管理层信心的担忧。"
- },
- {
-  "id": "b996e788d4e42461",
-  "ts": "2026-12-31T05:31:04+08:00",
-  "title": "DexCom officer Sadie Stern sells $209,355 in stock",
-  "title_zh": "DexCom高管Sadie Stern出售价值209,355美元的股票",
-  "body": "",
-  "summary": "DexCom高管Sadie Stern出售股票，金额达209,355美元。",
-  "url": "https://www.investing.com/news/insider-trading-news/dexcom-officer-sadie-stern-sells-209355-in-stock-93CH-5107980",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "1b14ce31da68",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 10636526472877361746,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "2bdd0a61f552dd1b",
-  "ts": "2026-12-31T05:30:57+08:00",
-  "title": "Vitesse Energy CFO buys $131,700 in common stock",
-  "title_zh": "Vitesse Energy CFO 购买 13.17 万美元普通股",
-  "body": "",
-  "summary": "Vitesse Energy 首席财务官购买 13.17 万美元公司普通股。",
-  "url": "https://www.investing.com/news/insider-trading-news/vitesse-energy-cfo-buys-131700-in-common-stock-93CH-5107977",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "8e824290b6cd",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 1358029529670252073,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary"
  }
 ]
