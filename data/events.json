@@ -1,5 +1,29 @@
 [
  {
+  "id": "d6ae58c2a5cb0d47",
+  "ts": "2027-01-02T10:43:31+08:00",
+  "title": "卡塔尔呼吁民众留在安全地点",
+  "title_zh": "",
+  "body": "卡塔尔呼吁民众留在安全地点。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0717478.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "24a5fb75dd0e",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 13706828834958849610,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "4ff139b1e182598e",
   "ts": "2027-01-02T10:41:56+08:00",
   "title": "Fox News: U.S. officials confirmed the military’s GBU-43 “Mother of All Bombs” s",
@@ -10916,17 +10940,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 72.0,
+  "score": 74.0,
   "level": "L2",
   "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
   "cluster_id": "ba1b6c72b0bd",
   "sources": [
    "Financial Times",
-   "Al Jazeera"
+   "Al Jazeera",
+   "MktNews快讯"
   ],
   "pushed": true,
   "sh": 4060896764301753960,
-  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=80 ent=1['iran'] pred=1 conv=0 combo=26 rel=12 sev=0 pct=0 op=N spread=4 burst=4",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "伊朗地缘政治紧张，可能影响原油市场。"
@@ -156796,35 +156821,5 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "新兴市场资产波动可能增加，需关注相关投资风险。"
- },
- {
-  "id": "58126719b205c437",
-  "ts": "2026-12-30T23:19:04+08:00",
-  "title": "美国股市早盘走势平稳 投资者等待美联储会议纪要",
-  "title_zh": "美国股市早盘走势平稳 投资者等待美联储会议纪要",
-  "body": "美股在年内倒数第二个交易日早盘表现平稳，投资者等待晚些时候公布的美联储12月政策会议纪要，以寻找有关美国利率前景的线索。纽约时间9:32，标普500指数和道指基本持平，纳斯达克100指数上涨0.3%。10年期美国国债收益率小幅升至5.08%，一项美元指标上涨，美元有望迎来自2024年以来表现最好的一年。交易员将仔细研读美联储会议纪要，以判断政策制定者1月是否会再次加息以遏制顽固的通胀，还是会暂停紧缩行动。市场定价显示，1月加息25个基点的可能性接近90%，到年中最多还会再加息两次。债券收益率走高可能威胁科技股的高估值和人工智能交易，这一前景削弱了押注年末最后时刻出现强劲上涨行情的情绪。",
-  "summary": "美股早盘平稳，投资者关注美联储会议纪要，市场预期1月加息可能性高。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxvxy0643290.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 70.2,
-  "level": "L2",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "f25c4295dc04",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 14672608030598179538,
-  "reason": "tier=55 ent=1['美联储'] pred=0 conv=0 combo=6 rel=40 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "美联储"
-  ],
-  "tries": 1,
-  "engine": "primary",
-  "impact_ai": "美联储政策影响全球市场，需关注其对A股、ETF、期货的影响。"
  }
 ]
