@@ -1,5 +1,30 @@
 [
  {
+  "id": "bdcc6d977d535633",
+  "ts": "2027-01-02T14:58:29+08:00",
+  "title": "Tehran metro, bus services operating normally",
+  "title_zh": "德黑兰地铁、公交正常运行",
+  "body": "Tehran’s metro and bus services are operating normally, and free public transport and municipal support programs will continue, the city government spokesperson told ILNA. The city is prepared to provide temporary shelter to residents affected by war-related attacks.",
+  "summary": "德黑兰地铁和公交服务正常，免费公共交通和市政支持计划将继续。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d531-5629-7772-a656-32c4b41fcedc",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 39.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 1192610156120188938,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "679fe8a9c96a0b4c",
   "ts": "2027-01-02T14:53:33+08:00",
   "title": "商业客机被目击从以色列机场起飞",
@@ -367,17 +392,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 38.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "2d9651d8a1c1",
   "sources": [
    "新浪财经7×24",
-   "金十数据"
+   "金十数据",
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4463102065123600151,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响相关能源类ETF表现。"
  },
@@ -3143,16 +3170,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.6,
+  "score": 22.3,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "81be383a302d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13559995060601328700,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=5"
  },
  {
   "id": "4446421c313633ea",
@@ -156630,31 +156658,5 @@
   ],
   "engine": "primary",
   "impact_ai": "半导体板块可能受影响"
- },
- {
-  "id": "701e5cedeea66744",
-  "ts": "2026-12-31T03:29:36+08:00",
-  "title": "Ex-WilmerHale Lawyer Probed Over Chinese Espionage Allegation",
-  "title_zh": "前威尔默律师事务所律师因涉嫌中国间谍活动受到调查",
-  "body": "Federal prosecutors are investigating a former WilmerHale lawyer for an alleged role in Chinese espionage efforts targeting US officials, according to a person briefed on the case.",
-  "summary": "据一名了解该案的人士透露，联邦检察官正在调查一名威尔默·黑利律师事务所（WilmerHale）的前律师，其涉嫌参与针对美国官员的中国间谍活动。",
-  "url": "https://www.bloomberg.com/news/articles/2026-12-30/ex-wilmerhale-lawyer-probed-over-chinese-espionage-allegation",
-  "source": "Bloomberg Markets",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 77.0,
-  "level": "L2",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "164393549ff5",
-  "sources": [
-   "Bloomberg Markets"
-  ],
-  "pushed": true,
-  "sh": 1764648090173717588,
-  "reason": "tier=80 ent=1['lme'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "template",
-  "tries": 1
  }
 ]
