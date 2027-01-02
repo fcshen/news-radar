@@ -1,5 +1,56 @@
 [
  {
+  "id": "3bda22a36dfdad74",
+  "ts": "2027-01-02T08:59:49+08:00",
+  "title": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+  "title_zh": "美提醒公民“切勿前往”沙特、卡塔尔和阿联酋",
+  "body": "财联社1月2日电，美国国务院1月1日在美国与以色列再次对伊朗发动打击后升级旅行警告，建议美国公民不要前往沙特阿拉伯、卡塔尔和阿联酋。据美国媒体报道，针对这三个国家的旅行建议当天均被上调至最高的第4级，即“切勿前往”。",
+  "summary": "美国国务院建议公民勿前往沙特、卡塔尔和阿联酋，旅行警告升级至最高级。",
+  "url": "https://api3.cls.cn/share/article/2579366?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 50.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2579366",
+  "sources": [
+   "财联社电报"
+  ],
+  "pushed": false,
+  "sh": 5995244087408333393,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "地缘政治风险增加，可能影响相关国家资产表现。"
+ },
+ {
+  "id": "f7d91746c731fe50",
+  "ts": "2027-01-02T08:59:35+08:00",
+  "title": "Iran fires more than 30 ballistic missiles at Israel",
+  "title_zh": "伊朗向以色列发射30多枚弹道导弹",
+  "body": "Israel’s Home Front Command said early Jan. 2 that residents in areas under alert could leave shelters but should remain nearby, after air-raid sirens sounded for more than an hour following an Iranian missile launch. The Times of Israel, citing an Israeli military source, reported that Iran fired more than 30 ballistic missiles at Israel in quick succession. No direct casualties or significant da",
+  "summary": "伊朗向以色列发射超过30枚弹道导弹，未造成直接伤亡或重大损害。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d3e8-bdd4-7772-a64d-ad2f7e1475ec",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 69.2,
+  "level": "L1",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3825724474163559049,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
   "id": "79a4153b0b065543",
   "ts": "2027-01-02T08:57:45+08:00",
   "title": "1月2日，伊朗再次遭受军事打击，当地安全形势极为严峻复杂",
@@ -87,18 +138,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 39.2,
+  "score": 43.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579362",
   "sources": [
    "财联社电报",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9559612202846528652,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，可能影响相关地区资产价格。"
  },
@@ -403,7 +456,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 29.2,
+  "score": 31.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6f1ded7d0284",
@@ -411,11 +464,12 @@
    "金十数据",
    "财联社电报",
    "华尔街见闻",
-   "东方财富7×24"
+   "东方财富7×24",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 7606722206550125505,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=4"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=4"
  },
  {
   "id": "3b320ea05d30b571",
@@ -5511,16 +5565,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 93.0,
+  "score": 95.0,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "bec742c64401",
   "sources": [
-   "Financial Times"
+   "Financial Times",
+   "MarketWatch"
   ],
   "pushed": true,
   "sh": 7496754903441533501,
-  "reason": "tier=80 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=80 ent=2['iran', 'trump'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=2 burst=4",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "中东局势紧张，可能影响能源市场及全球金融市场。"
@@ -6093,16 +6148,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.8,
+  "score": 38.5,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8818fd07909d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 8613361440304007255,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=0 burst=4"
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=Y spread=2 burst=4"
  },
  {
   "id": "1fc5764e55230360",
@@ -156773,56 +156829,5 @@
   "sh": 15064964757433751765,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "d5811cb47ffdf60e",
-  "ts": "2026-12-30T22:08:42+08:00",
-  "title": "Omani copilot of Israel-bound FlyDubai flight faces terror charges in UAE",
-  "title_zh": "阿曼籍飞行员涉嫌劫机阴谋在阿联酋面临恐怖主义指控",
-  "body": "The UAE’s attorney general has ordered the Omani co-pilot accused of hijacking a Tel Aviv-bound FlyDubai flight to face criminal trial over an alleged premeditated terrorist plot.",
-  "summary": "阿曼籍飞行员被控涉嫌劫机阴谋，面临阿联酋刑事审判。",
-  "url": "https://www.al-monitor.com/originals/2026/12/omani-copilot-israel-bound-flydubai-flight-faces-terror-charges-uae",
-  "source": "中东观察AlMonitor",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 66.0,
-  "level": "L1",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "96fe826ef87f",
-  "sources": [
-   "中东观察AlMonitor"
-  ],
-  "pushed": false,
-  "sh": 13519983836865310364,
-  "reason": "tier=80 ent=1['israel'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "a3ea67ac79bcc58b",
-  "ts": "2026-12-30T22:08:38+08:00",
-  "title": "【公告全知道】网络安全+华为鲲鹏+量子科技+数字货币+商业航天！公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品",
-  "title_zh": "【公告全知道】网络安全+华为鲲鹏+量子科技+数字货币+商业航天！公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品",
-  "body": "①网络安全+华为鲲鹏+量子科技+数字货币+商业航天！这家公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品；②液冷+人形机器人+数据中心+新能源车+储能！这家公司通过核心客户资质认证并拿下机器人关节执行器定点项目；③算力+新能源汽车+大飞机！公司签署合计约31亿元算力大单。",
-  "summary": "公司推出抗量子安全身份认证网关等系列产品，涉及网络安全、量子科技等领域。",
-  "url": "https://api3.cls.cn/share/article/2577684?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 60.2,
-  "level": "L1",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "cls:2577684",
-  "sources": [
-   "财联社电报"
-  ],
-  "pushed": false,
-  "sh": 14785862716687653751,
-  "reason": "tier=55 ent=1['华为'] pred=0 conv=0 combo=6 rel=30 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "相关概念股可能受关注"
  }
 ]
