@@ -1,5 +1,80 @@
 [
  {
+  "id": "fc38a8bdeef6aa6d",
+  "ts": "2027-01-02T12:07:10+08:00",
+  "title": "伊朗西南部胡齐斯坦省负责安全和执法事务的副省长瓦利奥拉·哈亚提1月2日表示，美国和以色列当天再次发动袭击，该省首府阿瓦士",
+  "title_zh": "伊朗西南部胡齐斯坦省副省长称美以袭击阿瓦士",
+  "body": "市周边多处地点被导弹击中。伊朗东阿塞拜疆省危机管理部门2日表示，该省首府大不里士市马尔兹达兰地区一栋居民楼和哈菲兹地区一处军事区域遭到袭击，造成3人死亡。（央视新闻）",
+  "summary": "伊朗胡齐斯坦省副省长称美以发动袭击，阿瓦士市及周边多处被导弹击中，东阿塞拜疆省首府遭袭致3死。",
+  "url": "https://wallstreetcn.com/livenews/3224799",
+  "source": "华尔街见闻",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "wscn",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "9de8a97a034b",
+  "sources": [
+   "华尔街见闻"
+  ],
+  "pushed": false,
+  "sh": 1575470738200663445,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "中东地区紧张局势可能影响能源市场。"
+ },
+ {
+  "id": "58617401add4275c",
+  "ts": "2027-01-02T12:06:47+08:00",
+  "title": "伊朗时间目前已是1月2日白天，据在德黑兰的总台记者李健南拍摄视频显示，德黑兰遭美以空袭地点仍在冒出滚滚浓烟",
+  "title_zh": "",
+  "body": "（CCTV国际时讯）",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "47280a69f4bf",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15008060213577992149,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "3520226c0b73d9ce",
+  "ts": "2027-01-02T12:06:42+08:00",
+  "title": "Iran’s government will remain united with other state institutions, the armed fo",
+  "title_zh": "伊朗政府与其他国家机构保持团结",
+  "body": "",
+  "summary": "伊朗政府承诺与其他国家机构保持团结。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d494-10e1-7772-a652-8b61f87f0de4",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3369120414434163736,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "9a7d174637b34424",
   "ts": "2027-01-02T12:05:23+08:00",
   "title": "U.S., Israeli missile strikes hit multiple sites near Iran’s Ahvaz",
@@ -473,7 +548,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "fe15c2713e78",
@@ -481,11 +556,12 @@
    "新浪财经7×24",
    "财联社电报",
    "金十数据",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2324023246119888141,
-  "reason": "tier=55 ent=2['阿里', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=5"
+  "reason": "tier=55 ent=2['阿里', '伊朗'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=5"
  },
  {
   "id": "f638c5cdb362ef28",
@@ -1491,16 +1567,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 79.0,
+  "score": 81.0,
   "level": "L2",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "2f708968b974",
   "sources": [
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": true,
   "sh": 3712115298737596968,
-  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=80 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -156729,79 +156806,5 @@
   "sh": 18224436722123982999,
   "reason": "tier=55 ent=0[] pred=2 conv=0 combo=16 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "4f41c942fdd8ebf1",
-  "ts": "2026-12-31T00:28:38+08:00",
-  "title": "The number of people wounded in a Ukrainian attack on Lgov in Russia’s Kursk reg",
-  "title_zh": "乌克兰对俄罗斯库尔斯克地区洛格沃德发起攻击 伤者人数40-70",
-  "body": "",
-  "summary": "乌克兰袭击俄罗斯库尔斯克地区洛格沃德，造成40-70人受伤。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7c8-3f24-7dd3-b2da-123e52a33cbf",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 57.2,
-  "level": "L1",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 1433284640710853352,
-  "reason": "tier=55 ent=1['russia'] pred=1 conv=0 combo=26 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "444fc68f2a6f9b07",
-  "ts": "2026-12-31T00:27:47+08:00",
-  "title": "Iranian Foreign Ministry spokesman Baghaei said British officials’ interventioni",
-  "title_zh": "伊朗外长发言人：英国官员干预",
-  "body": "",
-  "summary": "伊朗外长发言人表示英国官员进行干预。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7c7-7807-7dd3-b2da-0b0e62b58663",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2602378410675170154,
-  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "580c851e4595765d",
-  "ts": "2026-12-31T00:27:42+08:00",
-  "title": "伊朗外交部发言人巴加埃：英国官员每次发表针对伊朗的干涉主义言论，都会让人重新想起英国过去的干涉行径和罪行",
-  "title_zh": "",
-  "body": "伊朗人民不会被英国虚伪的表演蒙骗，也不会对外部干涉势力的恶意行径置之不理。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "1b1632080dce",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 12006031165131129934,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
