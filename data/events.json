@@ -1,5 +1,55 @@
 [
  {
+  "id": "86d15f0592654665",
+  "ts": "2027-01-02T13:48:32+08:00",
+  "title": "市场消息：沙特阿拉伯拦截了两枚针对海尔季的伊朗导弹",
+  "title_zh": "",
+  "body": "市场消息：沙特阿拉伯拦截了两枚针对海尔季的伊朗导弹。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfrxf9197721.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "dd008aebd120",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 12934293469146577020,
+  "reason": "tier=55 ent=2['伊朗', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
+  "id": "307ea66e36f1b71b",
+  "ts": "2027-01-02T13:48:28+08:00",
+  "title": "Saudi Arabia intercepted two Iranian ballistic missiles headed toward Al-Kharj,",
+  "title_zh": "沙特拦截两枚伊朗弹道导弹",
+  "body": "",
+  "summary": "沙特成功拦截两枚向阿勒卡赫杰发射的伊朗弹道导弹。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d4f1-3b5d-7772-a654-40844fcdac56",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 85.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": true,
+  "sh": 3756326648557169508,
+  "reason": "tier=55 ent=2['iran', 'saudi'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "237a199f0707d377",
   "ts": "2027-01-02T13:46:35+08:00",
   "title": "Coinbase正在调查VARA发送和接收延迟问题；买入、卖出及法币交易不受影响",
@@ -47,6 +97,30 @@
   "sh": 281920938247469075,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
+ },
+ {
+  "id": "7cf45b2c4de46edc",
+  "ts": "2027-01-02T13:46:19+08:00",
+  "title": "据伊朗塔斯尼姆通讯社：有消息称，伊拉克北部库尔德自治区首府埃尔比勒遭到无人机袭击",
+  "title_zh": "",
+  "body": "据伊朗塔斯尼姆通讯社：有消息称，伊拉克北部库尔德自治区首府埃尔比勒遭到无人机袭击。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "6c5c112fc65e",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 18311529968803032005,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "938f7bd31125f6cc",
@@ -872,18 +946,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cef19d2c7969",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 17850959644736648535,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "3346a251d8b89368",
@@ -156752,78 +156827,5 @@
   "pushed": false,
   "sh": 13989315491006533252,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=8 burst=5"
- },
- {
-  "id": "23c0c6a074c87e51",
-  "ts": "2026-12-31T02:13:34+08:00",
-  "title": "美国联邦航空管理局（FAA）禁止美国航空公司飞入古巴东部空域，禁令有效期至美国东部时间 1 月 1 日 14 时，即格林",
-  "title_zh": "",
-  "body": "尼治标准时间 19 时。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyafs9109002.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 38.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cf8f264e20b3",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 384136940768497618,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
- },
- {
-  "id": "fe7eec879db86b2a",
-  "ts": "2026-12-31T02:12:46+08:00",
-  "title": "金十图示：贝克休斯油服钻井数据亮点一览",
-  "title_zh": "",
-  "body": "金十图示：贝克休斯油服钻井数据亮点一览",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "c40723ea5cfd",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 6155234272850406231,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "550e0a37945465e4",
-  "ts": "2026-12-31T02:11:33+08:00",
-  "title": "哥伦比亚De La Espriella下令打击非法矿业活动",
-  "title_zh": "",
-  "body": "哥伦比亚De La Espriella下令打击非法矿业活动。",
-  "summary": "",
-  "url": "https://wallstreetcn.com/livenews/3223738",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "4bc13c3819d7",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 9955454540667006984,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
