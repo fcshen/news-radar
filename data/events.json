@@ -1,5 +1,30 @@
 [
  {
+  "id": "98a77bf9bb4cfd4e",
+  "ts": "2027-01-02T19:10:19+08:00",
+  "title": "The IAEA said Iran separately informed the agency that the Isfahan nuclear compl",
+  "title_zh": "伊朗向IAEA通报伊斯法罕核设施情况",
+  "body": "",
+  "summary": "伊朗向国际原子能机构（IAEA）通报了伊斯法罕核设施的相关信息。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d617-e622-7772-a65a-4b3b3cfc0f31",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 3406178636661352051,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
+ },
+ {
   "id": "08e74e70d18dc69b",
   "ts": "2027-01-02T19:09:25+08:00",
   "title": "国际原子能机构：已另行收到伊朗通知，称伊斯法罕核设施在当地时间今日凌晨也“遭到了空袭和导弹袭击”",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "5d3c963e7c8b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 3693423634822418619,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -38,17 +64,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579547",
   "sources": [
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 17375784065709366610,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "52b3c88a600c34e9",
@@ -461,7 +488,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "0fd34b0eafb7",
@@ -469,11 +496,12 @@
    "新浪财经7×24",
    "金十数据",
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 1344609365946065939,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=6 burst=3"
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=8 burst=3"
  },
  {
   "id": "e5dca0d74b7876e2",
@@ -818,17 +846,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "rss",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "c37cc050ab95",
   "sources": [
    "中新网国际",
-   "东方财富7×24"
+   "东方财富7×24",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 10922190291471126063,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "8052335e02619fbc",
@@ -156499,31 +156528,6 @@
   "pushed": false,
   "sh": 4713917014430238080,
   "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
- },
- {
-  "id": "6a0527c1d2ce165d",
-  "ts": "2026-12-31T07:28:33+08:00",
-  "title": "Signature Resources closes C$702,000 private placement",
-  "title_zh": "Signature Resources完成C$702,000私募融资",
-  "body": "",
-  "summary": "Signature Resources完成一笔价值C$702,000的私募融资。",
-  "url": "https://www.investing.com/news/company-news/signature-resources-closes-c702000-private-placement-93CH-5108338",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 23.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "7773147d12ef",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 297308700962628663,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary"
  }
 ]
