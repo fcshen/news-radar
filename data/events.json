@@ -1,5 +1,56 @@
 [
  {
+  "id": "2fe6aead8552f10f",
+  "ts": "2027-01-02T10:33:27+08:00",
+  "title": "Saudi outlet Alhadath, citing Iranian media, reported that Ali Bagheri, deputy s",
+  "title_zh": "沙特媒体Alhadath引述伊朗媒体：Ali Bagheri",
+  "body": "",
+  "summary": "沙特媒体Alhadath引述伊朗媒体报道，Ali Bagheri的消息。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d43e-af96-7772-a650-0a1c8dd1c944",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 34626336931514880,
+  "reason": "tier=55 ent=2['iran', 'saudi'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "e36d018b5546786f",
+  "ts": "2027-01-02T10:32:39+08:00",
+  "title": "美国情报文件称伊朗具备将化学武器搭载于导弹的能力",
+  "title_zh": "美国情报文件称伊朗具备将化学武器搭载于导弹的能力",
+  "body": "美国媒体获取的、2026年12月初新近解密的美国情报评估显示，伊朗可在数周内集齐足够化学与生物原料，为“至少一枚导弹”装填相关药剂。这份周五解密的文件大量内容被涂黑，其中写道，袭击造成的破坏程度取决于“毒剂种类、所用武器、天气以及人口密度”。特朗普总统以伊朗的化学战威胁为由，联合以色列重启对伊朗空袭。国家情报总监杰伊·克莱顿负责解密这份情报。",
+  "summary": "美国情报评估显示，伊朗可数周内为导弹装填化学药剂。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0712166.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "302c0b0410dd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2444851697700286423,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响能源市场。"
+ },
+ {
   "id": "a6e73810d8f59a6f",
   "ts": "2027-01-02T10:30:31+08:00",
   "title": "三部门联合印发《网络交易小程序平台合规经营指引》",
@@ -24,6 +75,30 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响网络交易小程序平台运营，间接影响相关行业合规性。"
+ },
+ {
+  "id": "c63c04179003f20b",
+  "ts": "2027-01-02T10:30:24+08:00",
+  "title": "美以袭击已造成阿巴斯港4名平民遇难",
+  "title_zh": "",
+  "body": "【美以袭击已造成阿巴斯港4名平民遇难】伊朗媒体2日报道称，美以袭击该国阿巴斯港一处居民区，已造成4名平民遇难。",
+  "summary": "",
+  "url": "https://finance.eastmoney.com/a/202701023969943538.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "5cce65f0b358",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14593952283832141957,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
  },
  {
   "id": "e53aca908a500acf",
@@ -3508,7 +3583,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "75e00e089d48",
@@ -3517,11 +3592,12 @@
    "财联社电报",
    "东方财富7×24",
    "华尔街见闻",
-   "中新网国际"
+   "中新网国际",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 17071550429257344261,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=10 burst=5",
   "engine": "primary"
  },
  {
@@ -5341,7 +5417,8 @@
    "新浪财经7×24",
    "东方财富7×24",
    "中新网国际",
-   "FinHot精选"
+   "FinHot精选",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 14851836381099869309,
@@ -156739,82 +156816,6 @@
   "pushed": false,
   "sh": 144983623962383937,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "38ddf2908c65387b",
-  "ts": "2026-12-30T23:11:10+08:00",
-  "title": "Ushakov: Putin gave Trump what he called an objective assessment of the situatio",
-  "title_zh": "乌沙科夫：普京向特朗普提供客观评估",
-  "body": "",
-  "summary": "乌沙科夫称普京向特朗普提供了对当前局势的客观评估。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c781-5023-7dd3-b2d8-3b52c8b22428",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 743243874933468949,
-  "reason": "tier=55 ent=2['putin', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "df16cf1e4112a001",
-  "ts": "2026-12-30T23:11:00+08:00",
-  "title": "俄罗斯总统助理乌沙科夫：特朗普在与普京通话时强调，希望尽快解决乌克兰冲突",
-  "title_zh": "",
-  "body": "俄罗斯总统助理乌沙科夫：特朗普在与普京通话时强调，希望尽快解决乌克兰冲突。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 63.2,
-  "level": "L1",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "026709732542",
-  "sources": [
-   "金十数据",
-   "新浪财经7×24",
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 1125396946123054155,
-  "reason": "tier=55 ent=4['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "80fc81b2d80a2bf1",
-  "ts": "2026-12-30T23:10:59+08:00",
-  "title": "Ushakov: Putin highly praised the Trump administration’s efforts to seek a resol",
-  "title_zh": "乌沙科夫：普京高度评价特朗普政府寻求解决方案的努力",
-  "body": "",
-  "summary": "普京对特朗普政府寻求解决国际问题的努力表示高度赞扬。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c781-2916-7dd3-b2d8-2b991e1f6469",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2803332712233302588,
-  "reason": "tier=55 ent=2['putin', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
