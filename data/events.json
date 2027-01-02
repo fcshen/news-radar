@@ -1,5 +1,29 @@
 [
  {
+  "id": "1ec1e1920e9853c5",
+  "ts": "2027-01-02T15:57:42+08:00",
+  "title": "俄罗斯国防部称其部队在黑海袭击了一艘运载乌克兰军事货物的船只",
+  "title_zh": "",
+  "body": "俄罗斯国防部称其部队在黑海袭击了一艘运载乌克兰军事货物的船只。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfm0614222.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 48.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "c86f67b8b1d1",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4611744114203921024,
+  "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "ae6e77a042780a68",
   "ts": "2027-01-02T15:56:43+08:00",
   "title": "伊拉克军方称，美国驻巴格达大使馆周六上午遭到五次无人机袭击",
@@ -542,6 +566,33 @@
   "sh": 4225329030802833478,
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=8 pct=0 op=N spread=0 burst=1",
   "engine": "primary"
+ },
+ {
+  "id": "69899b884a837948",
+  "ts": "2027-01-02T15:44:37+08:00",
+  "title": "US Suspends Hormuz Transit Support as Iran Conflict Reignites",
+  "title_zh": "美国暂停霍尔木兹海峡护航支持",
+  "body": "The US military informed shipping companies on Saturday that it had suspended security support for vessels seeking to cross the Strait of Hormuz after Washington launched fresh airstrikes against Iran.",
+  "summary": "美国对伊朗发动空袭后，暂停对穿越霍尔木兹海峡船只的安全支持。",
+  "url": "https://www.bloomberg.com/news/articles/2027-01-02/us-suspends-hormuz-transit-support-as-iran-conflict-reignites",
+  "source": "Bloomberg Markets",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 71.0,
+  "level": "L2",
+  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
+  "cluster_id": "f2ef142e71a7",
+  "sources": [
+   "Bloomberg Markets"
+  ],
+  "pushed": true,
+  "sh": 15657664975681186381,
+  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=0 burst=1",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中东地区紧张局势加剧，可能影响能源市场。"
  },
  {
   "id": "62ee8340542e85c2",
@@ -25949,10 +26000,9 @@
   "sources": [
    "MktNews快讯"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 12488310570359543248,
   "reason": "tier=55 ent=2['russia', 'ukraine'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=N spread=0 burst=1",
-  "quiet_pending": true,
   "engine": "primary",
   "impact_ai": "地缘政治风险上升"
  },
@@ -27510,10 +27560,9 @@
   "sources": [
    "MktNews快讯"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 13975575126079817344,
   "reason": "tier=55 ent=1['israel'] pred=3 conv=0 combo=36 rel=37 sev=0 pct=0 op=N spread=0 burst=5",
-  "quiet_pending": true,
   "engine": "primary"
  },
  {
@@ -156545,63 +156594,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能引发市场对AI监管和安全的关注。"
- },
- {
-  "id": "96b94a7327d9deec",
-  "ts": "2026-12-31T04:50:05+08:00",
-  "title": "US stocks slip after Fed minutes hint at further rate rises",
-  "title_zh": "美联储会议纪要暗示进一步加息，美股下跌",
-  "body": "Tech shares come under selling pressure as worries over high borrowing costs prevail in thin year-end trading",
-  "summary": "美联储会议纪要显示可能进一步加息，科技股承压。",
-  "url": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "股市：银行、地产与高股息板块对流动性变化较敏感，资金面宽松或改善估值支撑｜基金：债券型与货币基金受益于资金面变化，宽基 ETF 情绪可能随流动性边际调整｜期货：国债期货对政策利率预期最直接，短端合约反应通常快于长端",
-  "cluster_id": "d84353a937ff",
-  "sources": [
-   "Financial Times"
-  ],
-  "pushed": false,
-  "sh": 7291245086981490899,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "watch_hits": [
-   "美联储"
-  ],
-  "engine": "primary",
-  "impact_ai": "美债收益率或上升，影响A股估值。"
- },
- {
-  "id": "62279c3a2dbd274b",
-  "ts": "2026-12-31T04:48:13+08:00",
-  "title": "TSX falls amid slide in base metal and battery metal stocks, hawkish Fed minutes",
-  "title_zh": "多伦多证券交易所受基础金属和电池金属股下跌影响下跌，美联储会议纪要偏鹰派",
-  "body": "",
-  "summary": "多伦多证券交易所（TSX）下跌，基础金属和电池金属股走低，美联储会议纪要偏鹰派。",
-  "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-  "source": "Investing.com",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
-  "cluster_id": "f866ce15c989",
-  "sources": [
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 7133086177248677,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
-  "watch_hits": [
-   "美联储"
-  ],
-  "engine": "primary",
-  "impact_ai": "基础金属相关股票可能承压，美联储加息预期或影响市场情绪。"
  }
 ]
