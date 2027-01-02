@@ -1,5 +1,30 @@
 [
  {
+  "id": "62ee8340542e85c2",
+  "ts": "2027-01-02T15:42:41+08:00",
+  "title": "以色列前国防部长卡茨周六表示，他在离任前已监督了数月的美以联合打击伊朗的准备工作",
+  "title_zh": "以色列前国防部长卡茨：监督美以联合打击伊朗准备",
+  "body": "卡茨在X平台上发文称，此次行动对于应对他所称的伊朗化学武器威胁迅速发展和进一步削弱德黑兰核计划是必要的。他表示，以色列军方是在与美国中央司令部充分协调下筹备此次行动的。",
+  "summary": "以色列前国防部长卡茨表示，已监督美以联合打击伊朗准备工作数月。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9124454.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
+  "cluster_id": "3d14f8f7a6b2",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2025593165772688912,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=Y spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
   "id": "6ca233d4399a4922",
   "ts": "2027-01-02T15:41:42+08:00",
   "title": "伊拉克宣布临时关闭全境领空24小时",
@@ -36,17 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 50.2,
+  "score": 52.2,
   "level": "L1",
   "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
   "cluster_id": "1d1c31dbc03a",
   "sources": [
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 15073638293921383706,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -63,17 +89,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "b6c619ecb4ee",
   "sources": [
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 4611853976209729310,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
   "impact_ai": "旅客出行增加可能带动旅游相关板块"
  },
@@ -114,17 +141,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "ths",
-  "score": 34.2,
+  "score": 36.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "5c8e98152c12",
   "sources": [
    "同花顺7×24",
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9291401124190555265,
-  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=1"
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "dc6c0feb2efff5da",
@@ -6972,18 +7000,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "a4a22855ffff",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 16909258596192796759,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "0a58af728d07b2ca",
@@ -156571,31 +156600,5 @@
   "pushed": false,
   "sh": 10443352098540365403,
   "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "4387fb38deed8258",
-  "ts": "2026-12-31T04:30:57+08:00",
-  "title": "The CFTC said speculators increased net long positions in COMEX copper by 4,862",
-  "title_zh": "美国商品期货交易委员会：投机者COMEX铜净多头头寸增加4,862",
-  "body": "",
-  "summary": "美国商品期货交易委员会报告，投机者COMEX铜净多头头寸增加4,862手。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c8a6-1880-7dd3-b2dd-95921b3d5fc6",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 47.2,
-  "level": "L0",
-  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 493996185699248007,
-  "reason": "tier=55 ent=2['FTC', 'ftc'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "可能影响铜期货价格波动。"
  }
 ]
