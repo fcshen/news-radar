@@ -1,5 +1,30 @@
 [
  {
+  "id": "4ff139b1e182598e",
+  "ts": "2027-01-02T10:41:56+08:00",
+  "title": "Fox News: U.S. officials confirmed the military’s GBU-43 “Mother of All Bombs” s",
+  "title_zh": "Fox News：美国官员确认使用GBU-43“炸弹之母”",
+  "body": "",
+  "summary": "美国官员确认使用GBU-43“炸弹之母”进行军事行动。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d446-744d-7772-a650-5267968226c1",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 272327473415412809,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "6afafcd543d8ad7b",
   "ts": "2027-01-02T10:39:40+08:00",
   "title": "Israel's defense minister: The era of empty talk is over; now is the time to act",
@@ -193,11 +218,12 @@
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "8d385d511e10",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": true,
   "sh": 4060789103700692462,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=1 conv=0 combo=32 rel=40 sev=8 pct=0 op=N spread=2 burst=5",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "地缘政治风险可能影响能源市场。"
@@ -499,16 +525,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 58.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "fad031a7a079",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 13182694901019903429,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "c6f7a18b780b92d9",
@@ -156799,30 +156826,5 @@
   "tries": 1,
   "engine": "primary",
   "impact_ai": "美联储政策影响全球市场，需关注其对A股、ETF、期货的影响。"
- },
- {
-  "id": "d8e197d4f4142558",
-  "ts": "2026-12-30T23:19:00+08:00",
-  "title": "世纪互联：Triata Capital Ltd持股8564.04万股，占比5.1%",
-  "title_zh": "世纪互联：Triata Capital Ltd持股8564.04万股，占比5.1%",
-  "body": "【世纪互联：Triata Capital Ltd持股8564.04万股，占比5.1%】世纪互联（VNETGroup,Inc.，纳斯达克：VNET）向SEC提交了Schedule13G被动大股东持股声明文件。文件显示，截至当地时间12月23日，申报人Triata Capital Ltd合计持有公司8564.04万股A类普通股，占已发行普通股约5.1%；该等股份以1427.34万份美国存托股份（ADS）形式持有，每份美国存托股份代表6股A类普通股。",
-  "summary": "Triata Capital Ltd持有世纪互联8564.04万股A类普通股，占比5.1%，以ADS形式持有。",
-  "url": "https://finance.eastmoney.com/a/202612303968434176.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 32.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "44b5063af26e",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 7208138819982886080,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=8 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
