@@ -1,5 +1,56 @@
 [
  {
+  "id": "bf25941cffe2cbed",
+  "ts": "2027-01-02T08:32:30+08:00",
+  "title": "CNN: Airstrikes hit homes of several senior Iranian officials and Supreme Leader’s underground bunker in Mashhad",
+  "title_zh": "CNN：马什哈德袭击伊朗高级官员住所和地下掩体",
+  "body": "Two senior Iranian officials and an Islamic Revolutionary Guard Corps member told CNN that airstrikes on Tehran hit residences belonging to First Vice President Mohammad Reza Aref, parliament speaker Mohammad Bagher Ghalibaf, Justice Minister Gholam-Hossein Mohseni-Ejei and Interior Minister Eskandar Momeni. The three sources also said the Supreme Leader’s underground bunker in Mashhad was struck ",
+  "summary": "CNN报道，伊朗高级官员住所和地下掩体遭空袭",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d3cf-f45a-7772-a64c-f4fe46f781ae",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 74.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": true,
+  "sh": 13587787808364460655,
+  "reason": "tier=55 ent=2['nio', 'iran'] pred=2 conv=0 combo=37 rel=14 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
+ },
+ {
+  "id": "f01af31dec32c5a6",
+  "ts": "2027-01-02T08:31:14+08:00",
+  "title": "Israeli PM says strikes on Iran could last for an extended period",
+  "title_zh": "以色列总理：对伊朗的打击可能持续很长时间",
+  "body": "Israeli Prime Minister Eisenkot said Israel and the United States had launched a high-intensity, targeted joint military operation against Iran to inflict lasting damage on its nuclear and military capabilities. After months of talks, Washington concluded that diplomatic options on Iran had been exhausted, he said. The two militaries would coordinate to turn military gains into long-term strategic",
+  "summary": "以色列总理表示，以色列和美国已对伊朗进行高强度、有针对性的联合军事行动，以造成伊朗核和军事能力的长期损害。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d3ce-ced0-7772-a64c-eb11d647bb8a",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 62,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 15000461508092979713,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=29 sev=0 pct=0 op=Y spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响能源市场及全球股市。"
+ },
+ {
   "id": "38ab9e1552a6fca4",
   "ts": "2027-01-02T08:30:58+08:00",
   "title": "伊朗安全委员会誓言对敌人发动跨境战争",
@@ -36,16 +87,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.0,
+  "score": 31.7,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "05fe0438b25a",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2132550094093002649,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=4"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=2 burst=4"
  },
  {
   "id": "10285433c96f5d77",
@@ -160,17 +212,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 37.2,
+  "score": 39.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579349",
   "sources": [
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 17985181623621403852,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响市场情绪，需关注相关政治风险。"
  },
@@ -463,17 +516,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 45.2,
+  "score": 47.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "cls:2579347",
   "sources": [
    "财联社电报",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 4422561819442184469,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张或影响能源市场，需关注相关板块波动。"
  },
@@ -765,16 +819,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "1569e41422c5",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "FinHot精选"
   ],
   "pushed": false,
   "sh": 17056489711782127911,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，可能影响能源市场。"
  },
@@ -2029,19 +2084,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "3a1c33501f6b",
   "sources": [
    "新浪财经7×24",
    "金十数据",
    "同花顺7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 15949559980714871779,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响能源市场。"
  },
@@ -3728,16 +3784,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 51.2,
+  "score": 53.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "931da0774b09",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 9212629202332419902,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响能源市场。"
  },
@@ -156720,57 +156777,5 @@
   "sh": 1381706644445622054,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
- },
- {
-  "id": "bd8019aa4ac56b9c",
-  "ts": "2026-12-30T21:58:39+08:00",
-  "title": "贝伦贝格银行表示，尽管当前对AI的狂热可能与其他以崩盘告终的繁荣时期相似，但这一次的经济后果可能更接近互联网泡沫破裂后的",
-  "title_zh": "贝伦贝格银行：AI狂热或类似互联网泡沫，后果或温和衰退",
-  "body": "温和衰退，而非1929年和2008年之后的萧条。 这家德国银行认为，美国AI热潮具备最终将破裂的泡沫的许多特征，例如投资加速、估值高企以及因复杂的交叉持股导致的风险分配不透明。",
-  "summary": "贝伦贝格银行认为美国AI投资泡沫特征明显，后果可能温和衰退。",
-  "url": "https://wallstreetcn.com/livenews/3223658",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 20.6,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "ccd4a9665ebd",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 8712285645367169286,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "AI相关投资或受影响，需关注相关公司业绩及市场情绪。"
- },
- {
-  "id": "ca3d09167838a3bf",
-  "ts": "2026-12-30T21:58:32+08:00",
-  "title": "12月30日，贵州茅台股价一路拉升，收盘报1568元/股，涨幅为2.35%，创下近两年新高，总市值攀升至1.96万亿元",
-  "title_zh": "12月30日，贵州茅台股价一路拉升，收盘报1568元/股，涨幅为2.35%，创下近两年新高，总市值攀升至1.96万亿元",
-  "body": "股价上涨的背后，是近期在茅粉微信群、股吧等社交平台发酵的一则传闻——有消息称，飞天茅台近期或将提价，价格有望上调至1819元/瓶。 针对这一市场传闻，记者于12月30日以投资者身份致电贵州茅台。公司相关工作人员明确表示：“网上谣传不可信，请以官方消息为准。” 上海茅台酒贸易商罗女士表示：“不要听信小道消息，一切要以官方实际公布的信息为准。”（上证报）",
-  "summary": "贵州茅台股价上涨，收盘报1568元/股，涨幅2.35%，总市值达1.96万亿元。",
-  "url": "https://wallstreetcn.com/livenews/3223657",
-  "source": "华尔街见闻",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "wscn",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "ade9c995bbc5",
-  "sources": [
-   "华尔街见闻"
-  ],
-  "pushed": false,
-  "sh": 2629099494428502344,
-  "reason": "tier=55 ent=1['贵州茅台'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "贵州茅台股价上涨可能带动相关白酒股表现。"
  }
 ]
