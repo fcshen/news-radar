@@ -1,5 +1,56 @@
 [
  {
+  "id": "241e58c1de941314",
+  "ts": "2027-01-02T08:39:11+08:00",
+  "title": "伊拉克称，人民动员部队位于绿区的总部遭到袭击",
+  "title_zh": "",
+  "body": "伊拉克称，人民动员部队位于绿区的总部遭到袭击。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffit0779820.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 31.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "d7b3ef06c2d5",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 16105645237038684292,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=4"
+ },
+ {
+  "id": "a0ade3c37dc4bee8",
+  "ts": "2027-01-02T08:39:04+08:00",
+  "title": "民主党沃伦抨击特朗普袭击伊朗",
+  "title_zh": "民主党沃伦抨击特朗普袭击伊朗",
+  "body": "美国参议员沃伦：2027年首日，特朗普再度对伊朗实施非法打击。特朗普不断在全球各地升级冲突，一次次背叛美国民众，将我们置于危险之中，推高物价。美国民众的态度十分明确：不再要无休止的战争。国会将采取行动，终结这些战事。",
+  "summary": "美国参议员沃伦批评特朗普对伊朗实施非法打击，称其背叛民众，推高物价。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffit0779753.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 79.2,
+  "level": "L2",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "b2cd6f32cb40",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": true,
+  "sh": 15576615129911904874,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=40 sev=8 pct=0 op=N spread=0 burst=4",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张，或影响能源价格及市场情绪。"
+ },
+ {
   "id": "3b8a6d0d2b124477",
   "ts": "2027-01-02T08:37:43+08:00",
   "title": "伊朗最高国家安全委员会秘书处就美以对伊袭击发表声明",
@@ -39,17 +90,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579351",
   "sources": [
    "财联社电报",
-   "同花顺7×24"
+   "同花顺7×24",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 14281471294398063671,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=2 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
   "engine": "primary",
   "impact_ai": "中东地缘政治紧张，可能影响能源市场及全球股市。"
  },
@@ -644,18 +696,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579349",
   "sources": [
    "财联社电报",
    "华尔街见闻",
-   "同花顺7×24"
+   "同花顺7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 17985181623621403852,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=4",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=4",
   "engine": "primary",
   "impact_ai": "可能影响市场情绪，需关注相关政治风险。"
  },
@@ -156721,54 +156774,5 @@
   "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=8 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "公司回购可能影响股价短期波动。"
- },
- {
-  "id": "37b8fbc3f845d9a1",
-  "ts": "2026-12-30T22:02:09+08:00",
-  "title": "Snap will introduce stricter age verification for teen users and strengthen pare",
-  "title_zh": "Snap将加强青少年用户年龄验证",
-  "body": "",
-  "summary": "Snap计划对青少年用户实施更严格的年龄验证措施。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c742-2291-7dd3-b2d7-03ab262c7f23",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 9071741872526921211,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "c3cc30773ac87ecd",
-  "ts": "2026-12-30T22:02:06+08:00",
-  "title": "Snap(SNAP.N)：将针对青少年用户实施更严格的年龄核验机制，并强化家长控制功能",
-  "title_zh": "",
-  "body": "Snap(SNAP.N)：将针对青少年用户实施更严格的年龄核验机制，并强化家长控制功能。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "b0b0e7d5d377",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 14297184614099658852,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
