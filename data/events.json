@@ -1,5 +1,31 @@
 [
  {
+  "id": "1f0efc6ec53dadd9",
+  "ts": "2027-01-02T12:58:16+08:00",
+  "title": "Iran’s Revolutionary Guard said it had banned tankers from docking at oil termin",
+  "title_zh": "伊朗革命卫队禁止油轮停靠",
+  "body": "",
+  "summary": "伊朗革命卫队宣布禁止油轮在石油终端停靠。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d4c3-469d-7772-a653-6da1babc80f9",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 67.2,
+  "level": "L1",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 938650706928814722,
+  "reason": "tier=55 ent=1['iran'] pred=2 conv=0 combo=31 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "国际油市供应可能受影响"
+ },
+ {
   "id": "e0977648dfa29c80",
   "ts": "2027-01-02T12:57:21+08:00",
   "title": "伊朗革命卫队：自德黑兰时间1405年12月12日（伊朗历）17时起，禁止油轮在波斯湾和阿曼海的石油码头停靠",
@@ -12,16 +38,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "6c66a75b6911",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 2332253947536442649,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "国际油价可能波动"
  },
@@ -112,16 +139,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579437",
   "sources": [
-   "财联社电报"
+   "财联社电报",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 144291775474567172,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "da9ac06dbe1e4a45",
@@ -162,18 +190,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 40.2,
+  "score": 42.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "898d4b9030e4",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 14875128676072178726,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "3e8fb0fee71a29b0",
@@ -3207,16 +3236,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "1ce6bc0858d8",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 15618231462684252542,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治紧张可能影响全球金融市场。"
  },
@@ -156790,31 +156820,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "消费贷政策延续可能影响相关金融板块表现。"
- },
- {
-  "id": "36103fc56d9c4a76",
-  "ts": "2026-12-31T01:09:54+08:00",
-  "title": "美情报机构评估：特朗普政府施压逾一年，古巴政权仍根基稳固",
-  "title_zh": "美情报机构评估：特朗普政府施压逾一年，古巴政权仍根基稳固",
-  "body": "金十数据12月31日讯，据CNN援引知情人士报道，美国情报机构评估认为，尽管特朗普政府持续施加经济和军事压力逾一年，古巴政权依然根基稳固，尚无濒临垮台的迹象。古巴领导层相信能够撑过特朗普任期，美军本周对哈瓦那一处海军设施的打击也不太可能促成政权更迭。部分美国官员和专家认为，即使扩大军事干预，甚至抓捕古巴高层领导人，也难以复制委内瑞拉模式。古巴经过数十年的权力巩固，已形成庞大且意识形态一致的行政和军事领导队伍。美国国务卿鲁比奥也承认，古巴国内缺乏替代现政权的权力体系。美方仍试图通过古巴现有领导层推动政治变革，鲁比奥在空袭后曾与劳尔·卡斯特罗的孙子通话，但此前的接触尚未取得外交突破。部分美方官员担忧，有限军事打击可能适得其反，强化古巴领导层的对美强硬立场，并提升其国内支持度。",
-  "summary": "美国情报机构评估，特朗普政府压力下，古巴政权稳固，无垮台迹象。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "922286d064af",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 11276153644428783194,
-  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "古巴政治稳定性影响其经济及与美关系，可能间接影响相关投资情绪。"
  }
 ]
