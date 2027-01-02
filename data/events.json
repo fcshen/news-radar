@@ -1101,9 +1101,9 @@
   "id": "25dab66c08b4d81d",
   "ts": "2027-01-02T12:26:00+08:00",
   "title": "中东冲突引发加密货币跳水 比特币24小时跌4.86%、全网9.35万人爆仓",
-  "title_zh": "",
+  "title_zh": "中东冲突引发加密货币跳水 比特币24小时跌4.86%、全网9.35万人爆仓",
   "body": "1月2日盘中加密货币市场集体跳水，比特币24小时内下跌4.86%、价格跌破4.7万美元关口，狗狗币跌超5%，BNB跌超4%，以太坊、Solana跌超3.80%。 🔗 阅读原文 via 金融热榜 · https://finhot.wangdada8208.xyz/items/h9wugomvbsxpj650lodaz22mj",
-  "summary": "",
+  "summary": "加密货币市场集体跳水，比特币24小时跌4.86%，价格跌破4.7万美元，狗狗币等主流币种跌幅超5%。",
   "url": "https://finhot.wangdada8208.xyz/items/h9wugomvbsxpj650lodaz22mj",
   "source": "FinHot精选",
   "tier": "media",
@@ -1117,12 +1117,15 @@
   "sources": [
    "FinHot精选"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 1265543197521711379,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=39 sev=0 pct=4 op=N spread=0 burst=5",
   "watch_hits": [
    "比特币"
-  ]
+  ],
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "市场波动可能影响相关投资情绪。"
  },
  {
   "id": "891d38374ddc0890",
@@ -1890,18 +1893,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 47.8,
+  "score": 49.5,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9de8a97a034b",
   "sources": [
    "华尔街见闻",
    "新浪财经7×24",
-   "同花顺7×24"
+   "同花顺7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 1575470738200663445,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=4 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响能源市场。"
  },
