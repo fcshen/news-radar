@@ -1,5 +1,80 @@
 [
  {
+  "id": "8d990debad0b7e16",
+  "ts": "2027-01-02T15:30:21+08:00",
+  "title": "特朗普表示，美国周六袭击伊朗时投下了其武器库中威力最强的非核武器，被称为“炸弹之母”",
+  "title_zh": "",
+  "body": "特朗普表示，美国周六袭击伊朗时投下了其武器库中威力最强的非核武器，被称为“炸弹之母”。",
+  "summary": "",
+  "url": "https://finance.sina.com.cn/7x24/",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 41.0,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "827b23a5c9fc",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 18264226839094304203,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=0 burst=1"
+ },
+ {
+  "id": "333c5abbc70d7f12",
+  "ts": "2027-01-02T15:29:25+08:00",
+  "title": "Oman and Qatar report damage at multiple sites",
+  "title_zh": "阿曼和卡塔尔报告多地点受损",
+  "body": "Multiple sites in Oman were hit by falling debris and projectiles amid an escalation in regional tensions, the Oman News Agency reported early Saturday, citing a security source. The source of the projectiles was not identified. Oman has mediated between Washington and Tehran but was hit by Iranian attacks several times last year. Qatar’s Interior Ministry said a drone struck a facility in the Wad",
+  "summary": "阿曼多地点遭坠物和弹片袭击，卡塔尔一设施遭无人机袭击致财产损失。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d54d-a687-7772-a657-06b92a2c7396",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 35.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 18162242212692065177,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "db955fab1c61adcb",
+  "ts": "2027-01-02T15:29:20+08:00",
+  "title": "阿曼和卡塔尔报告多处地点受损",
+  "title_zh": "阿曼和卡塔尔报告多处地点受损",
+  "body": "金十数据1月2日讯，阿曼国家通讯社周六凌晨报道称，受“当前地区局势升级”影响，阿曼境内多个地点遭到“坠落碎片和投射物”袭击。阿曼通讯社援引一名安全部门消息人士的话称：“阿曼苏丹国确认，正在采取一切必要措施，应对任何可能危及国家及其居民安全的情况。”报道没有说明这些投射物来自何处。阿曼此前一直在华盛顿和德黑兰之间发挥斡旋作用，但去年曾多次遭到伊朗袭击。与此同时，卡塔尔内政部表示，一架无人机袭击了瓦迪阿巴萨利勒物流区内的一处设施，造成“财产损失”。内政部补充称，袭击未造成人员受伤，但没有说明无人机来自何处。",
+  "summary": "阿曼和卡塔尔报告多处地点遭袭击受损。",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 20.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "53dbc17667ed",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 3932891352637177459,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "中东地区局势影响能源供应，或对相关期货价格产生影响。"
+ },
+ {
   "id": "6b001b99c277f2df",
   "ts": "2027-01-02T15:27:15+08:00",
   "title": "美以军事行动持续 伊朗称将展开毁灭性回击",
@@ -655,6 +730,32 @@
   "pushed": false,
   "sh": 16693911840407863493,
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=1"
+ },
+ {
+  "id": "b8e031dadde5c8d9",
+  "ts": "2027-01-02T15:12:15+08:00",
+  "title": "锂电行业首张年度成绩单成色如何？规模猛进、利润承压、市值回撤",
+  "title_zh": "锂电行业首张年度成绩单：亿纬锂能预增，营收超千亿",
+  "body": "【锂电行业首张年度成绩单成色如何？规模猛进、利润承压、市值回撤】2026年最后一天，亿纬锂能（300014.SZ）以一份预增公告为全年收官。该公司也是锂电上市公司中率先亮出全年业绩的一家。亿纬锂能预计，2026年实现归母净利润60.36亿元-64.50亿元，同比增长46%-56%；扣非净利润43.34亿元-49.53亿元，同比增长40%-60%。公司预计全年销售收入超过1000亿元，首次站上千亿营收台阶，上年度则为614.79亿元。",
+  "summary": "亿纬锂能预增，归母净利润60.36-64.50亿元，同比增长46%-56%，营收超千亿。",
+  "url": "https://finance.eastmoney.com/a/202701023969971245.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 28.2,
+  "level": "L0",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "f2cd87786725",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 14461094730477714852,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary",
+  "impact_ai": "锂电板块业绩预期提升，关注相关个股表现。"
  },
  {
   "id": "46230a7dab5dea62",
@@ -2426,18 +2527,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 55.2,
+  "score": 57.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579472",
   "sources": [
    "财联社电报",
    "东方财富7×24",
-   "中新网国际"
+   "中新网国际",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 2257733440212875536,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=4 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=6 burst=5",
   "engine": "primary",
   "impact_ai": "中东局势紧张，可能影响能源价格及地缘政治相关ETF表现。"
  },
@@ -6141,18 +6243,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579445",
   "sources": [
    "财联社电报",
    "新浪财经7×24",
-   "东方财富7×24"
+   "东方财富7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 11975353033875492245,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "60c0c5b2e880d75d",
@@ -10361,16 +10464,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "mktnews:01a2",
   "sources": [
-   "MktNews快讯"
+   "MktNews快讯",
+   "CNA Business"
   ],
   "pushed": false,
   "sh": 3838485286723747311,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -156504,112 +156608,5 @@
   "pushed": false,
   "sh": 7248945544134091146,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=2 burst=1"
- },
- {
-  "id": "c05ba80141144a2f",
-  "ts": "2026-12-31T04:18:11+08:00",
-  "title": "富士通计划为行业打造本土技术基础",
-  "title_zh": "",
-  "body": "富士通计划为行业打造本土技术基础。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpu0490044.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "26fd61d4d6e0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 3034289316004134824,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "8100ead9b1076ff1",
-  "ts": "2026-12-31T04:18:04+08:00",
-  "title": "富士通社长表示，公司计划从2027财年起五年内向量子计算领域投资3000亿日元",
-  "title_zh": "",
-  "body": "富士通社长表示，公司计划从2027财年起五年内向量子计算领域投资3000亿日元。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhps4863913.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 25.7,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "665378aff652",
-  "sources": [
-   "新浪财经7×24",
-   "华尔街见闻",
-   "金十数据",
-   "财联社电报",
-   "同花顺7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 12329163106610794379,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=10 burst=1"
- },
- {
-  "id": "fcde0a3b024b7603",
-  "ts": "2026-12-31T04:17:56+08:00",
-  "title": "Fujitsu plans $1.8bn quantum computing build-up in Japan",
-  "title_zh": "富士通计划在日本投资18亿美元建设量子计算机",
-  "body": "",
-  "summary": "富士通计划在日本投资18亿美元用于量子计算机建设。",
-  "url": "https://asia.nikkei.com/business/technology/fujitsu-plans-1.8bn-quantum-computing-build-up-in-japan",
-  "source": "Nikkei Asia",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 44.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "d7af3ac18fd4",
-  "sources": [
-   "Nikkei Asia",
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 6179738895620057616,
-  "reason": "tier=80 ent=1['putin'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "9be5cdd9b1958ed4",
-  "ts": "2026-12-31T04:17:37+08:00",
-  "title": "伊朗海军宣布，又一艘油轮在霍尔木兹海峡以东触雷起火，过去24小时内该区域起火油轮总数由此达到六艘",
-  "title_zh": "伊朗海军宣布，又一艘油轮在霍尔木兹海峡以东触雷起火，过去24小时内该区域起火油轮总数由此达到六艘",
-  "body": "伊朗海军宣布，又一艘油轮在霍尔木兹海峡以东触雷起火，过去24小时内该区域起火油轮总数由此达到六艘。",
-  "summary": "霍尔木兹海峡附近24小时内六艘油轮起火。",
-  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfyhpw1070531.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 73.2,
-  "level": "L2",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "620d68494b18",
-  "sources": [
-   "新浪财经7×24",
-   "金十数据",
-   "FinHot精选"
-  ],
-  "pushed": true,
-  "sh": 9558263802212676834,
-  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=2 conv=0 combo=37 rel=12 sev=0 pct=0 op=N spread=4 burst=1",
-  "engine": "primary",
-  "impact_ai": "中东地区地缘政治风险上升，可能影响能源市场。"
  }
 ]
