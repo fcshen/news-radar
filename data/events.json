@@ -1,5 +1,81 @@
 [
  {
+  "id": "b571a412dde790cb",
+  "ts": "2027-01-02T11:36:28+08:00",
+  "title": "卡塔尔方面称袭击未造成任何损失",
+  "title_zh": "",
+  "body": "卡塔尔方面称袭击未造成任何损失",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmrr0744285.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 32.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "5be7af946919",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 5778282151663277257,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "f6c562c6a40cb9d0",
+  "ts": "2027-01-02T11:36:15+08:00",
+  "title": "特朗普称解密情报数百页：涉针对两党议员暗杀阴谋",
+  "title_zh": "特朗普称解密情报数百页：涉针对两党议员暗杀阴谋",
+  "body": "据报道，白宫表示，今晚公布的解密情报只是第一批材料，未来几天还将陆续向公众公布更多内容。媒体就这份情报询问了美国总统特朗普。他表示，相关材料多达数百页，其中详细披露了针对民主、共和两党国会议员的暗杀阴谋，涉及国会参众两院议员。特朗普表示：“当你们看到这份情报时，你们会发现……情况真的非常糟糕。他们想杀害民主党人，也想杀害共和党人。他们想杀害参议员，也想杀害众议员。当你们看到这份报告时，就会认为这些人实在是邪恶至极。而这还只是其中一个方面，甚至还没有涉及核问题，也没有涉及毒气问题。”",
+  "summary": "特朗普公布数百页解密情报，揭露针对两党议员的暗杀阴谋。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmri9261288.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 38.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "7a084ed0d3f0",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 1183427389774652776,
+  "reason": "tier=55 ent=1['特朗普'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "engine": "primary",
+  "impact_ai": "政治不确定性增加，可能影响市场情绪。"
+ },
+ {
+  "id": "161f1c34615beb60",
+  "ts": "2027-01-02T11:35:18+08:00",
+  "title": "Trump says hundreds of pages of declassified intelligence detail plots to assassinate lawmakers from both parties",
+  "title_zh": "特朗普称解密情报显示针对两党议员的暗杀阴谋",
+  "body": "The White House said tonight’s release was the first tranche of declassified intelligence, with more material to be made public over the coming days. Trump told Fox News the documents run to hundreds of pages and detail plots to assassinate Democratic and Republican members of Congress in both chambers. He said the material had yet to address nuclear or poison-gas issues.",
+  "summary": "特朗普表示，数百页解密情报详细描述了针对两党议员的暗杀阴谋。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d477-501e-7772-a651-e6f07d8184ad",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 39.3,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 9509533180573599825,
+  "reason": "tier=55 ent=2['intel', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "8998fb274749cc0d",
   "ts": "2027-01-02T11:34:10+08:00",
   "title": "中国航信自主可控离港平台在首都机场顺利启用",
@@ -164,17 +240,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579411",
   "sources": [
    "财联社电报",
-   "华尔街见闻"
+   "华尔街见闻",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7261008110186103555,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
+  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
  },
  {
   "id": "73c3cf0cbc8e5e18",
@@ -156716,86 +156793,5 @@
   "pushed": false,
   "sh": 10066487317195481346,
   "reason": "tier=96 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "a89433ae5efec013",
-  "ts": "2026-12-30T23:59:20+08:00",
-  "title": "财联社12月30日电，罗素2000指数跌至逾一周低点，最新下跌1%。",
-  "title_zh": "",
-  "body": "",
-  "summary": "",
-  "url": "https://api3.cls.cn/share/article/2577765?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 28.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "cls:2577765",
-  "sources": [
-   "财联社电报",
-   "新浪财经7×24",
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 14452847472061109032,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=5"
- },
- {
-  "id": "3c858d21f5af1472",
-  "ts": "2026-12-30T23:59:01+08:00",
-  "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-  "title_zh": "比特币价格测试49000美元，市场为美联储会议纪要做准备",
-  "body": "Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.",
-  "summary": "比特币价格上涨，投资者权衡2027年初货币紧缩前景。",
-  "url": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "source": "Cointelegraph",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "股市：外资风险偏好与成长股估值可能受美债利率扰动，A 股外资重仓股联动较明显｜基金：QDII 与跨境 ETF 受美元利率与汇率双重影响，美股相关基金波动或加大｜期货：贵金属、原油与美债期货对利率预期敏感，美元走强常压制商品定价",
-  "cluster_id": "37c1c1586f44",
-  "sources": [
-   "Cointelegraph"
-  ],
-  "pushed": false,
-  "sh": 15860385137601545303,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "美联储",
-   "比特币"
-  ],
-  "engine": "primary",
-  "impact_ai": "可能影响加密货币市场情绪。"
- },
- {
-  "id": "7515021c50562c1c",
-  "ts": "2026-12-30T23:56:58+08:00",
-  "title": "Ukrainian President Zelenskiy: I signed a decree today to raise salaries for doc",
-  "title_zh": "乌克兰总统泽连斯基：今日签署法令提高医生薪资",
-  "body": "",
-  "summary": "乌克兰总统泽连斯基签署法令，提高医生薪资。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7ab-4354-7dd3-b2d9-caa5676eae98",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 9566166406818816682,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
