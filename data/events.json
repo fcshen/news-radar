@@ -1,5 +1,31 @@
 [
  {
+  "id": "efca5d2a3c2e8695",
+  "ts": "2027-01-02T09:05:01+08:00",
+  "title": "美媒：特朗普新年前夜已决定袭击伊朗，同日放出“烟雾弹”",
+  "title_zh": "美媒：特朗普新年前夜决定袭击伊朗，同日放烟雾弹",
+  "body": "据美国有线电视新闻网报道，三名知情人士称，美国总统特朗普当地时间2026年12月31日晚已决定重启对伊朗大规模军事打击，并于2027年1月1日向军方下达了最终指令。值得注意的是，特朗普12月31日当晚在佛罗里达州海湖庄园参加跨年派对时还对媒体说：“如果我准备采取行动，我是不会提前告诉你们的……目前没有什么迫在眉睫的行动……”报道还提到，特朗普12月30日晚在佛罗里达州会见多位国家安全高级顾问，并在1月1日袭击开始前几个小时再次会见了他的团队。（环球网）",
+  "summary": "特朗普新年前夜决定袭击伊朗，同日放烟雾弹，与军方下达指令。",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffip9891390.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "ced8914e5fc6",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 1836563947493128260,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=4",
+  "engine": "primary",
+  "impact_ai": "地缘政治紧张可能影响全球金融市场。"
+ },
+ {
   "id": "bd9f7f03c6e4d359",
   "ts": "2027-01-02T09:04:09+08:00",
   "title": "私自上传用户未提交代码？OpenAI回应",
@@ -383,6 +409,31 @@
   "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，可能影响相关地区资产价格。"
+ },
+ {
+  "id": "1e82e67fba2b519a",
+  "ts": "2027-01-02T08:55:24+08:00",
+  "title": "Uganda’s Mount Elgon families fight to keep their land",
+  "title_zh": "乌干达埃尔贡山居民抗辩土地征用",
+  "body": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+  "summary": "乌干达埃尔贡山居民面临因山体滑坡风险被驱逐，称政府赔偿过低。",
+  "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 23.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "b14c5baf422f",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 1280893917270401027,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
+  "engine": "primary"
  },
  {
   "id": "7ad912ebd5dff248",
@@ -3231,19 +3282,20 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 49.2,
-  "level": "L0",
+  "score": 51.2,
+  "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "f811b6a89737",
   "sources": [
    "金十数据",
    "东方财富7×24",
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 6139884236620669993,
-  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=6 burst=4",
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治紧张，或影响相关能源类ETF表现。"
  },
@@ -156773,61 +156825,5 @@
   "reason": "tier=55 ent=1['特斯拉'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "特斯拉服务调整可能影响其市场形象和用户接受度。"
- },
- {
-  "id": "d1a238bb1042bb3b",
-  "ts": "2026-12-30T22:11:53+08:00",
-  "title": "英特尔 CEO 谈及一项初创公司收购，或助力扭转 CPU 颓势",
-  "title_zh": "英特尔CEO谈初创公司收购，助扭转CPU颓势",
-  "body": "英特尔首席执行官陈立武上月在一场活动中接受投资者加文・贝克采访时，谈到一家尚未公开名称、已发展至 141 人的半导体初创公司。他暗示，英特尔最终可能收购该公司，以追赶竞争对手。陈立武表示：“有时候，收购一家初创公司是件好事 —— 它们发展快得多，之后再将其整合进来。”陈立武的描述与近期成立的芯片公司 RosaicLabs 高度吻合。该公司与英特尔有着广泛联系。知情人士称，英特尔此前曾讨论投资 RosaicLabs；该公司正在为数据中心开发高性能中央处理器。他们表示，英特尔计划向这家初创公司开放部分底层技术，以推动其芯片研发。RosaicLabs 首席执行官阿马尔吉特・吉尔是陈立武的长期好友兼投资伙伴。陈立武的大量精力集中在提升英特尔制造能力，并最终启动面向外部客户生产芯片的业务，即代工业务。英特尔下一代芯片制造工艺 14A 有望缩小与台积电的能力差距，但预计要到 2028 年才能量产。",
-  "summary": "英特尔CEO陈立武暗示可能收购一家半导体初创公司，以追赶竞争对手。",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrsa0731000.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 72.2,
-  "level": "L2",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "9f02b79f2d05",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": true,
-  "sh": 6075695886133262248,
-  "reason": "tier=55 ent=1['英特尔'] pred=1 conv=0 combo=26 rel=22 sev=0 pct=0 op=N spread=0 burst=5",
-  "watch_hits": [
-   "半导体",
-   "芯片"
-  ],
-  "tries": 1,
-  "engine": "primary",
-  "impact_ai": "英特尔收购可能影响芯片行业竞争格局。"
- },
- {
-  "id": "87e2d67427bf69ec",
-  "ts": "2026-12-30T22:11:07+08:00",
-  "title": "NewsNation cited a senior Trump administration official as saying photos of dron",
-  "title_zh": "NewsNation引用特朗普政府高级官员言论",
-  "body": "",
-  "summary": "特朗普政府高级官员发表评论。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c74a-577f-7dd3-b2d7-483aa61a99c0",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 46.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 14324142284585850917,
-  "reason": "tier=55 ent=2['nio', 'trump'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
