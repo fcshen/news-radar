@@ -1,5 +1,30 @@
 [
  {
+  "id": "8dbe5df5f95a7df8",
+  "ts": "2027-01-02T09:37:34+08:00",
+  "title": "The Wall Street Journal reports that Israeli officials say the operation in Iran",
+  "title_zh": "华尔街日报：以色列官员称伊朗行动",
+  "body": "",
+  "summary": "以色列官员透露对伊朗的军事行动。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d40b-8615-7772-a64e-775210cb0ec8",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 46.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 12611272398589624283,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=0 conv=0 combo=8 rel=14 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "26d796c14d5eeb2b",
   "ts": "2027-01-02T09:36:02+08:00",
   "title": "以色列官员：本次行动不以推翻伊朗政权为目标",
@@ -12,16 +37,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "6c2b41bb39fa",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 6571150561044057463,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "中东局势影响能源价格，可能影响相关行业及期货市场。"
  },
@@ -112,18 +138,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 47.0,
+  "score": 48.7,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "eb9ccfdb4e93",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "财联社电报"
+   "财联社电报",
+   "华尔街见闻"
   ],
   "pushed": false,
   "sh": 17145595629230770271,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=Y spread=4 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=15 pct=0 op=Y spread=6 burst=5"
  },
  {
   "id": "d14864e08f3cedeb",
@@ -421,16 +448,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 24.2,
+  "score": 26.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "ef9901041289",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 783802396886882384,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5"
  },
  {
   "id": "d7bd9b5772f72297",
@@ -928,6 +956,31 @@
   "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "中东局势影响能源价格，可能影响相关行业及期货市场。"
+ },
+ {
+  "id": "bf69f9ead520ad08",
+  "ts": "2027-01-02T09:18:42+08:00",
+  "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
+  "title_zh": "朝鲜经济受中俄支持，但收益不均",
+  "body": "",
+  "summary": "朝鲜经济得益于与俄罗斯和中国的紧密关系，但增长不均衡。",
+  "url": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
+  "source": "Investing.com",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 51.2,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "508265659f1a",
+  "sources": [
+   "Investing.com"
+  ],
+  "pushed": false,
+  "sh": 11321307490459487316,
+  "reason": "tier=55 ent=2['russia', 'north korea'] pred=0 conv=0 combo=8 rel=19 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
  },
  {
   "id": "2b54c5b6ff9dd46c",
@@ -156775,54 +156828,5 @@
   "pushed": false,
   "sh": 14328804464200941571,
   "reason": "tier=55 ent=2['俄罗斯', '乌克兰'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "57f26fc47fa9dc64",
-  "ts": "2026-12-30T22:33:42+08:00",
-  "title": "招商证券： 市场开始逐渐交易本轮TMT抱团达到阶段性底部区间，但筹码和产业端存在的问题不容忽视",
-  "title_zh": "",
-  "body": "招商证券发布研报指出。当下，市场开始逐渐交易本轮TMT抱团达到阶段性底部区间，但筹码和产业端存在的问题不容忽视。估值：满足底部区间条件。当下估值较顶部回落近半，总体回归正常区间，在估值层面已初步具备阶段性筑底及反弹的条件。资金和筹码：公募基金筹码情况有待验证，杠杆出清明显。当前杠杆资金已一定程度出清，TMT融资余额已经回落至2025年9月水平；主动偏股公募基金方面，截至Q3末的TMT筹码压力远没有出清；固收+公募基金方面，2026Q4或释放了部分筹码压力。政策：底部逐渐明朗。近期稳市政策持续落地，当前A股政策底进一步明确。产业：当下AI产业面临叙事挑战，静待新一轮增长催化。当前AI产业面临三大核心问题：应用端商业化放量不及预期、表外义务持续扩张带来的潜在信用风险、政策不确定性上升。",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-30/detail-inkfxrrw9270949.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "16cdc71307b0",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 14182962683782815094,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5"
- },
- {
-  "id": "bd8db1229b8c69bf",
-  "ts": "2026-12-30T22:32:52+08:00",
-  "title": "Thailand's foreign-exchange reserves were $263.35 bln on Dec. 25, up from $262.4",
-  "title_zh": "泰国外汇储备12月25日为2633.5亿美元",
-  "body": "",
-  "summary": "泰国外汇储备12月25日达到2633.5亿美元，较前一日增加。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c75e-419c-7dd3-b2d7-78a310f98a45",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：汇率影响出口型与进口依赖型板块的利润折算，外资流向或随之调整｜基金：QDII 基金存在汇兑损益，宽基 ETF 受外资情绪间接影响｜期货：外汇期货与贵金属、铜等美元计价品种联动，关注内外盘价差",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 867836077643194377,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
  }
 ]
