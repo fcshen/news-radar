@@ -1,5 +1,29 @@
 [
  {
+  "id": "502381ae02e94f1d",
+  "ts": "2027-01-02T17:38:05+08:00",
+  "title": "韩国财政部：若金融市场波动大幅加剧，将迅速采取一切必要措施",
+  "title_zh": "",
+  "body": "韩国财政部：若金融市场波动大幅加剧，将迅速采取一切必要措施。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapf4688392.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 49.2,
+  "level": "L0",
+  "impact": "股市：基建、建材与内需相关板块可能获得政策预期支撑，落地下游订单是关键｜基金：主题 ETF（基建、消费、高端制造）与政策方向相关度较高，宽基偏温和｜期货：螺纹钢、铁矿石、铜等基建链条品种受需求预期影响，需看实际开工",
+  "cluster_id": "3d6b1df98822",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 2314877892218611833,
+  "reason": "tier=55 ent=1['财政部'] pred=0 conv=0 combo=6 rel=21 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "79f4b72ab34465db",
   "ts": "2027-01-02T17:35:03+08:00",
   "title": "卡塔尔航空取消了周六和周日的更多航班，其中包括部分飞往伦敦希思罗机场、曼彻斯特、巴黎、圣保罗和达拉斯的航班",
@@ -3741,19 +3765,21 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 69.0,
-  "level": "L1",
+  "score": 71.0,
+  "level": "L2",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "400ac3b36f04",
   "sources": [
    "NYT Business",
-   "CNBC Top"
+   "CNBC Top",
+   "Bloomberg Markets"
   ],
-  "pushed": false,
+  "pushed": true,
   "sh": 14351419795340609608,
-  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=1['iran'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary",
-  "impact_ai": "区域冲突可能影响能源供应，进而影响相关股票和期货价格。"
+  "impact_ai": "区域冲突可能影响能源供应，进而影响相关股票和期货价格。",
+  "tries": 1
  },
  {
   "id": "150f19a3e3b430ca",
@@ -156541,29 +156567,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1",
   "engine": "primary",
   "impact_ai": "可能引发对多元资产配置和投顾服务的关注。"
- },
- {
-  "id": "08941a3e6cf75dbb",
-  "ts": "2026-12-31T06:28:01+08:00",
-  "title": "南非民众举行集会抗议美国军事打击古巴",
-  "title_zh": "",
-  "body": "南非民众12月30日在美国驻约翰内斯堡总领馆外举行抗议集会，谴责美国对古巴实施军事打击，反对美国干涉和霸凌他国。（新华社）",
-  "summary": "",
-  "url": "https://finance.sina.cn/7x24/2026-12-31/detail-inkfynvn8944946.d.html",
-  "source": "新浪财经7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "sina",
-  "score": 20.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "f0deeef31e11",
-  "sources": [
-   "新浪财经7×24"
-  ],
-  "pushed": false,
-  "sh": 12397797172104061456,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
  }
 ]
