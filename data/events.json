@@ -1,5 +1,29 @@
 [
  {
+  "id": "ed1599e53c750820",
+  "ts": "2027-01-02T17:51:11+08:00",
+  "title": "阿联酋萨迈哈地区无人机被拦截后一人受伤",
+  "title_zh": "",
+  "body": "阿联酋萨迈哈地区无人机被拦截后一人受伤。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhanz9060480.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 30.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "d3e9e297cd9a",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 4264040510533690131,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=8 pct=0 op=N spread=0 burst=3"
+ },
+ {
   "id": "76a99ba6fa4e2e4c",
   "ts": "2027-01-02T17:47:32+08:00",
   "title": "约旦国家危机管理中心表示，未来几分钟内，约旦东部和南部地区可能会受到坠落残骸或碎片的影响",
@@ -37,17 +61,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 44.2,
+  "score": 46.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579525",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 7437908133976967956,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=3",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=3",
   "engine": "primary",
   "impact_ai": "中东地缘政治紧张或影响能源市场。"
  },
@@ -455,6 +480,31 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "中东地区航班取消可能影响相关航空股及旅游相关ETF表现。"
+ },
+ {
+  "id": "4897026b8ae92ab1",
+  "ts": "2027-01-02T17:32:50+08:00",
+  "title": "Brighton vs Manchester United LIVE: Premier League",
+  "title_zh": "Brighton vs Manchester United 直播：英超联赛",
+  "body": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+  "summary": "阿尔贾泽拉报道，英超联赛Brighton与Manchester United比赛即将开始，Bruno Fernandes领衔。",
+  "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+  "source": "Al Jazeera",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 22.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "b961aefd8305",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "pushed": false,
+  "sh": 5888642649826346332,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=3",
+  "engine": "primary"
  },
  {
   "id": "fc3e3ebc5b43ebc1",
@@ -4523,17 +4573,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "rss",
-  "score": 73.0,
+  "score": 75.0,
   "level": "L2",
   "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
   "cluster_id": "f2ef142e71a7",
   "sources": [
    "Bloomberg Markets",
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Financial Times"
   ],
   "pushed": true,
   "sh": 15657664975681186381,
-  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=0 conv=0 combo=8 rel=34 sev=0 pct=0 op=N spread=4 burst=1",
   "tries": 1,
   "engine": "primary",
   "impact_ai": "中东地区紧张局势加剧，可能影响能源市场。"
@@ -9771,16 +9822,17 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 31.7,
+  "score": 33.4,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "mktnews:01a2",
   "sources": [
-   "MktNews快讯"
+   "MktNews快讯",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 2300341828060524515,
-  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=0 burst=5",
+  "reason": "tier=55 ent=1['israel'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=Y spread=2 burst=5",
   "engine": "primary"
  },
  {
@@ -156515,57 +156567,5 @@
   "pushed": false,
   "sh": 13784241841308471497,
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
- },
- {
-  "id": "9624cd97ff391afe",
-  "ts": "2026-12-31T06:37:08+08:00",
-  "title": "Saudi outlet Al Hadath reported that Houthi forces fired a ballistic missile tow",
-  "title_zh": "沙特媒体报道胡塞武装发射弹道导弹",
-  "body": "",
-  "summary": "沙特媒体报道胡塞武装发射弹道导弹。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c919-9ff1-7dd3-b2de-77fc74a6457e",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 68.2,
-  "level": "L1",
-  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 3205742853433053957,
-  "reason": "tier=55 ent=2['saudi', 'houthi'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=N spread=2 burst=1",
-  "engine": "primary"
- },
- {
-  "id": "177d51811f175c6b",
-  "ts": "2026-12-31T06:37:05+08:00",
-  "title": "据沙特媒体哈达斯（Alhadath）：胡塞武装从也门南部达利阿省以北的哈沙地区向塔伊兹方向发射了一枚弹道导弹",
-  "title_zh": "沙特媒体：胡塞武装发射弹道导弹",
-  "body": "据沙特媒体哈达斯（Alhadath）：胡塞武装从也门南部达利阿省以北的哈沙地区向塔伊兹方向发射了一枚弹道导弹。",
-  "summary": "胡塞武装从也门哈沙地区向塔伊兹发射弹道导弹。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 48.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "294ec6ce2a5c",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 5927248402873151812,
-  "reason": "tier=55 ent=2['沙特', '胡塞'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=1",
-  "engine": "primary",
-  "impact_ai": "中东地区局势紧张可能影响能源市场。"
  }
 ]
