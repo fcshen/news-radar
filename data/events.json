@@ -1,5 +1,54 @@
 [
  {
+  "id": "f6bc77788c020ffd",
+  "ts": "2027-01-02T19:30:10+08:00",
+  "title": "以色列总理：行动已进行12个小时，以色列国防军——尤其是空军和情报局——他们与美国伙伴共同取得了重大战略成果，未来几小时",
+  "title_zh": "",
+  "body": "和几天内还会有更多消息。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhhapc9689792.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 34.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "d48fc0bbeb13",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 15974786306212309535,
+  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=3"
+ },
+ {
+  "id": "2bb35618d83b6794",
+  "ts": "2027-01-02T19:29:59+08:00",
+  "title": "色列国防军表示，已识别到从伊朗向以色列发射的导弹",
+  "title_zh": "",
+  "body": "色列国防军表示，已识别到从伊朗向以色列发射的导弹。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 44.4,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "395d71fe383a",
+  "sources": [
+   "金十数据",
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 3582829635710884702,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=Y spread=2 burst=3"
+ },
+ {
   "id": "69a8f20c8baee258",
   "ts": "2027-01-02T19:28:33+08:00",
   "title": "The Saudi and Pakistani foreign ministers discussed regional security in a phone",
@@ -61,17 +110,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 39.2,
+  "score": 41.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cbf7d2a63ade",
   "sources": [
    "新浪财经7×24",
-   "华尔街见闻"
+   "华尔街见闻",
+   "同花顺7×24"
   ],
   "pushed": false,
   "sh": 2166606910442997634,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=2 burst=3"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=15 pct=0 op=N spread=4 burst=3"
  },
  {
   "id": "d7437b5bb3906e88",
@@ -5237,16 +5287,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 57.2,
+  "score": 59.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "7cae92605564",
   "sources": [
-   "华尔街见闻"
+   "华尔街见闻",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 7966650898825259479,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=0 burst=3",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=27 sev=0 pct=0 op=N spread=2 burst=3",
   "engine": "primary",
   "impact_ai": "中东局势紧张可能影响能源价格及地缘政治风险。"
  },
@@ -8140,17 +8191,18 @@
   "region": "intl",
   "lang": "en",
   "channel": "mktnews",
-  "score": 22.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
   "cluster_id": "mktnews:01a2",
   "sources": [
    "MktNews快讯",
-   "中东观察AlMonitor"
+   "中东观察AlMonitor",
+   "Al Jazeera"
   ],
   "pushed": false,
   "sh": 10215295873106077402,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=1",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1",
   "engine": "primary"
  },
  {
@@ -156469,57 +156521,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
   "engine": "primary",
   "impact_ai": "港股市场关注企业质量，可能影响A股、ETF、期货投资策略。"
- },
- {
-  "id": "06396b34023af045",
-  "ts": "2026-12-31T07:36:47+08:00",
-  "title": "金十数据整理：每日科技要闻速递（12月23日）",
-  "title_zh": "金十数据整理：每日科技要闻速递（12月23日）",
-  "body": "人工智能：1. Seedance ARR近45亿美元？字节跳动回应：与实际差距较大。2. 马斯克否认Anthropic封锁SpaceX与特斯拉，称是其主动停用，双方关系非常良好。3. 玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布。 网络安全：1. 美国政府再次敦促企业加快向后量子密码迁移。2. 美官员：攻击部分较弱加密技术所需的资源“相当有限”。3. 360与金蝶将组建专项联合工作组。4. 澳大利亚最大连锁超市称网络攻击导致销售额损失10亿澳元。5. 网络安全风险上升，巴基斯坦金融机构或暂停部分线上服务。6. 谷歌遭黑客入侵，据悉Anthropic也曾遭遇类似攻击但未被攻破。7. 法国总理：法国遭遇空前规模的网络攻击，将借助AI加强防御。8. 支付清算协会回应黑客借AI攻击银企直连账户：支付机构未接入银企直连付款通道，全面排查风险隐患。其他：1. 甲骨文借款",
-  "summary": "字节跳动回应Seedance估值，马斯克否认封锁SpaceX，国产大模型适配芯片，美国敦促企业迁移后量子密码，360与金蝶合作，澳大利亚超市网络攻击，巴基斯坦金融机构线上服务暂停，谷歌遭黑客入侵，法国加强AI防御，支付清算协会排查AI攻击风险，甲骨文购买OpenAI芯片，SK海力士采购光刻机，富士通投资量子计算，全球物理AI设备出货量预测，华为2026年销售目标。",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "股市：A 股相关概念多为情绪传导，与币价联动不稳定，注意区分实际业务占比｜基金：暂无境内合规现货加密 ETF，相关海外基金与 QDII 风险偏好受波及｜期货：传统商品期货无直接关联，主要体现为跨市场风险偏好变化",
-  "cluster_id": "918c807c5fef",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 2351675560630568789,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=16 sev=0 pct=0 op=N spread=0 burst=4",
-  "watch_hits": [
-   "芯片"
-  ],
-  "engine": "primary"
- },
- {
-  "id": "da4727aeff3ca53e",
-  "ts": "2026-12-31T07:36:33+08:00",
-  "title": "现货价格",
-  "title_zh": "",
-  "body": "2026年12月31日讯，今日全国内三元生猪价格涨跌情况一览",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 31.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "fca9d46f97c2",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 792591668768919722,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=N spread=0 burst=4"
  }
 ]
