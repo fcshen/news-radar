@@ -1,5 +1,54 @@
 [
  {
+  "id": "19d86cbe282354f9",
+  "ts": "2027-01-02T20:33:03+08:00",
+  "title": "Iran's Mehr News Agency reports that a vessel violating regulations was struck i",
+  "title_zh": "伊朗 Mehr 新闻社：违规船只遭撞击",
+  "body": "",
+  "summary": "伊朗 Mehr 新闻社报道，一艘违规船只遭撞击。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d663-a158-7772-a65c-3792591a26ba",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 33.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 886388447740701187,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=1",
+  "engine": "primary"
+ },
+ {
+  "id": "35c4dc24a445a0c9",
+  "ts": "2027-01-02T20:33:00+08:00",
+  "title": "据伊朗迈赫尔通讯社：一艘违规船只在霍尔木兹海峡遭到打击",
+  "title_zh": "",
+  "body": "据伊朗迈赫尔通讯社：一艘违规船只在霍尔木兹海峡遭到打击。",
+  "summary": "",
+  "url": "https://www.jin10.com/",
+  "source": "金十数据",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "jin10",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
+  "cluster_id": "2fc79849babd",
+  "sources": [
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 16451315715166689049,
+  "reason": "tier=55 ent=2['伊朗', '霍尔木兹'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=1"
+ },
+ {
   "id": "d7896b0019679069",
   "ts": "2027-01-02T20:32:34+08:00",
   "title": "美以伊战火重燃，油价剑指100美元？亚洲市场开盘难逃一跌，民主党已酝酿“反战风暴”",
@@ -156452,61 +156501,5 @@
   ],
   "engine": "primary",
   "impact_ai": "AI产业链及互联网板块相关公司可能受益，关注业绩及估值变化。"
- },
- {
-  "id": "ee53762d04a334ce",
-  "ts": "2026-12-31T08:13:00+08:00",
-  "title": "【九点特供】近期就会有好消息发布！智谱等国产大模型正推进国产芯片适配，分析师看好“国模+国芯”的产业趋势有望延续；两家国有资本运营公司相继表态将加大力度支持央企科技上市公司",
-  "title_zh": "【九点特供】近期就会有好消息发布！智谱等国产大模型正推进国产芯片适配，分析师看好“国模+国芯”的产业趋势有望延续；两家国有资本运营公司相继表态将加大力度支持央企科技上市公司",
-  "body": "①近期就会有好消息发布！智谱等国产大模型正推进国产芯片适配，分析师看好“国模+国芯”的产业趋势有望延续，这家公司产品完成两万卡单体智算集群全部交付并上架点亮； ②两家国有资本运营公司相继表态将加大力度支持央企科技上市公司，资本市场投资正向循环有望推动央企实现盈利端和估值端的向好演绎，这家公司是中国电子旗下从事网信事业的核心力量； ③美股网络安全概念普涨，CrowdStrike和派拓网络股价均创下历史新高。",
-  "summary": "智谱等国产大模型适配国产芯片，分析师看好“国模+国芯”趋势；两家国有资本运营公司支持央企科技上市公司。",
-  "url": "https://api3.cls.cn/share/article/2577738?os=web&sv=7.7.5&app=",
-  "source": "财联社电报",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "cls",
-  "score": 28.3,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "cls:2577738",
-  "sources": [
-   "财联社电报",
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 9147514012120093930,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=8 sev=0 pct=0 op=Y spread=2 burst=4",
-  "watch_hits": [
-   "芯片",
-   "央企"
-  ],
-  "engine": "primary",
-  "impact_ai": "可能提振科技板块，关注相关上市公司动态。"
- },
- {
-  "id": "566f732cc5a106c9",
-  "ts": "2026-12-31T08:12:48+08:00",
-  "title": "About 30 Italian financial institutions reportedly hit by cyberattack",
-  "title_zh": "意大利30家金融机构遭网络攻击",
-  "body": "Dozens of Italian financial institutions were hit months ago in a cyberattack targeting Xchanging Italy, a provider of shared IT services, according to people familiar with the matter and company documents. The attack affected about 30 institutions, one of them said. The institutions only recently notified customers that their data had been stolen. Affected businesses include Deutsche Bank’s Itali",
-  "summary": "意大利Xchanging Italy提供IT服务的30家金融机构遭网络攻击，数据被盗。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c971-3517-7dd3-b2df-2bd989a87888",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 35.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 7361002266223512087,
-  "reason": "tier=55 ent=0[] pred=1 conv=0 combo=12 rel=0 sev=0 pct=0 op=N spread=0 burst=4",
-  "engine": "primary"
  }
 ]
