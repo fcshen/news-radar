@@ -1,5 +1,55 @@
 [
  {
+  "id": "a245cae07331fb85",
+  "ts": "2027-01-02T12:14:03+08:00",
+  "title": "特朗普谈伊朗： 他们想杀死民主党人",
+  "title_zh": "",
+  "body": "他们想杀死共和党人。 他们想杀死参议员。他们想杀死众议员。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfmri9284288.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "227f3641eafd",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 10963503296119719944,
+  "reason": "tier=55 ent=2['伊朗', '特朗普'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=0 burst=5"
+ },
+ {
+  "id": "94c8667b0308661d",
+  "ts": "2027-01-02T12:13:16+08:00",
+  "title": "美军称两艘航母对伊朗开展军事行动",
+  "title_zh": "",
+  "body": "财联社1月2日电，美军中央司令部1日在社交媒体上说，美军“罗斯福”号和“布什”号航母打击群在对伊朗军事行动期间出动战斗机，发射了“战斧”导弹。",
+  "summary": "",
+  "url": "https://api3.cls.cn/share/article/2579429?os=web&sv=7.7.5&app=",
+  "source": "财联社电报",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "cls",
+  "score": 40.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "cls:2579429",
+  "sources": [
+   "财联社电报",
+   "华尔街见闻",
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 7570999621298776213,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5"
+ },
+ {
   "id": "6b8f5037dde910b7",
   "ts": "2027-01-02T12:12:18+08:00",
   "title": "Iran's Revolutionary Guard says it has launched a fourth wave of attacks.",
@@ -1193,7 +1243,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "wscn",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "0978ccf0f38a",
@@ -1202,11 +1252,12 @@
    "东方财富7×24",
    "中新网国际",
    "新浪财经7×24",
-   "财联社电报"
+   "财联社电报",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 9737585803172612923,
-  "reason": "tier=55 ent=2['伊朗', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=8 burst=5"
+  "reason": "tier=55 ent=2['伊朗', '沙特'] pred=0 conv=0 combo=8 rel=12 sev=0 pct=0 op=N spread=10 burst=5"
  },
  {
   "id": "eeb9d49174360997",
@@ -4227,7 +4278,7 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 30.2,
+  "score": 32.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8e5dec779c63",
@@ -4235,11 +4286,12 @@
    "新浪财经7×24",
    "东方财富7×24",
    "华尔街见闻",
-   "财联社电报"
+   "财联社电报",
+   "中新网财经"
   ],
   "pushed": false,
   "sh": 3376763926281552240,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=6 burst=5",
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=8 burst=5",
   "engine": "primary",
   "impact_ai": "可能影响网络交易小程序平台运营，间接影响相关行业合规性。"
  },
@@ -156750,56 +156802,6 @@
   "pushed": false,
   "sh": 15476243460979974560,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "b999380ea3de0581",
-  "ts": "2026-12-31T00:32:26+08:00",
-  "title": "The U.S. 4-month Treasury bill auction bid-cover ratio was 3.15, up from 2.96.",
-  "title_zh": "美国4个月期国库券拍卖投标倍数升至3.15",
-  "body": "",
-  "summary": "美国4个月期国库券拍卖投标倍数从2.96升至3.15。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7cb-b8de-7dd3-b2da-49eb6706994f",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 24.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 13891174297458221130,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f001eb06ac0ce340",
-  "ts": "2026-12-31T00:32:21+08:00",
-  "title": "U.S. 4-month Treasury bill auction on Dec. 30: percentage awarded at the high yi",
-  "title_zh": "美国12月30日4个月期国库券拍卖：中标比例创高点",
-  "body": "",
-  "summary": "美国12月30日进行4个月期国库券拍卖，中标比例达到高点。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7cb-a493-7dd3-b2da-38a03b93383d",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 39.2,
-  "level": "L0",
-  "impact": "股市：个股与所属板块受事件驱动，需结合体量与基本面判断，对指数影响通常有限｜基金：重仓该标的的主动基金与行业 ETF 净值受扰动，分散度高的宽基影响较小｜期货：一般无直接传导，除非涉及大宗商品供需或产业链上下游定价",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 1254109700396630665,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=15 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary"
  }
 ]
