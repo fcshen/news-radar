@@ -1,5 +1,55 @@
 [
  {
+  "id": "29bfa6121d497038",
+  "ts": "2027-01-02T10:00:08+08:00",
+  "title": "Kuwait’s state news agency reports that alarms sounded in Kuwait.",
+  "title_zh": "科威特国家通讯社报道：科威特响起警报",
+  "body": "",
+  "summary": "科威特国家通讯社报道，科威特响起警报。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d420-3258-7772-a64e-dcdaeab2b280",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 24.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 1264935816849734245,
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "bafeef2febc55637",
+  "ts": "2027-01-02T09:59:08+08:00",
+  "title": "伊朗称，前首席核谈判代表赛义德·贾利利在美国和以色列的袭击中身亡",
+  "title_zh": "",
+  "body": "伊朗称，前首席核谈判代表赛义德·贾利利在美国和以色列的袭击中身亡。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhffim9340192.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 54.2,
+  "level": "L1",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "7d6682be5e57",
+  "sources": [
+   "新浪财经7×24",
+   "金十数据"
+  ],
+  "pushed": false,
+  "sh": 15904540253744890021,
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5"
+ },
+ {
   "id": "2f0ce92ec43b9f24",
   "ts": "2027-01-02T09:58:13+08:00",
   "title": "北京链家研究院提供的数据显示，2026年北京市二手住宅网签量约18.1万套，与2025年相比增长4.0%，年度交易规模为",
@@ -156777,54 +156827,5 @@
   "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "可能促进两岸旅游、商务交流，影响相关行业"
- },
- {
-  "id": "686c94c8d5c5ab89",
-  "ts": "2026-12-30T22:44:35+08:00",
-  "title": "The Israel Defense Forces said it had just carried out strikes in northern Leban",
-  "title_zh": "以色列国防军称在黎巴嫩北部发动袭击",
-  "body": "",
-  "summary": "以色列国防军称在黎巴嫩北部执行了军事打击行动。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c768-fc47-7dd3-b2d7-b6777c80e3bf",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 62.2,
-  "level": "L1",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2712311333186003542,
-  "reason": "tier=55 ent=1['israel'] pred=2 conv=0 combo=31 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "f7e6930435d537e7",
-  "ts": "2026-12-30T22:44:33+08:00",
-  "title": "以色列国防军：我们刚刚在黎巴嫩北部发动了攻击",
-  "title_zh": "",
-  "body": "以色列国防军：我们刚刚在黎巴嫩北部发动了攻击。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 36.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "66a5d21ccb08",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 7149621209839962626,
-  "reason": "tier=55 ent=1['以色列'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5"
  }
 ]
