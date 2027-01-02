@@ -1,5 +1,55 @@
 [
  {
+  "id": "0869e1eb3957393c",
+  "ts": "2027-01-02T13:07:05+08:00",
+  "title": "Iran's Supreme National Security Council secretary Rezaei said Iran would delive",
+  "title_zh": "伊朗国家安全委员会秘书：伊朗将交付",
+  "body": "",
+  "summary": "伊朗国家安全委员会秘书表示伊朗将交付某物。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d4cb-570a-7772-a653-837e6272d4ed",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 37.2,
+  "level": "L0",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 16828369886518008201,
+  "reason": "tier=55 ent=1['iran'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
+  "id": "46f527a17ac40fba",
+  "ts": "2027-01-02T13:06:12+08:00",
+  "title": "Iranian parliament says retaliation against US and Israel will have no geographic limits",
+  "title_zh": "伊朗议会：对美以及任何相关方报复无地理限制",
+  "body": "Iran’s parliament said Iranian forces would retaliate against the US, Israel and any parties involved in or aiding the attacks, with no geographic limits. It said the military was prepared, with resources, infrastructure and plans in place, after strikes on Iranian cities and facilities and the killing of Iranian officials.",
+  "summary": "伊朗议会称将对美、以及任何参与或援助攻击的方进行报复，无地理限制。",
+  "url": "https://mktnews.net/flashDetail.html?id=01a2d4ca-8792-7772-a653-7823959ddf3a",
+  "source": "MktNews快讯",
+  "tier": "media",
+  "region": "intl",
+  "lang": "en",
+  "channel": "mktnews",
+  "score": 59.7,
+  "level": "L1",
+  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
+  "cluster_id": "mktnews:01a2",
+  "sources": [
+   "MktNews快讯"
+  ],
+  "pushed": false,
+  "sh": 4549116365337867498,
+  "reason": "tier=55 ent=2['iran', 'israel'] pred=1 conv=0 combo=32 rel=14 sev=0 pct=0 op=Y spread=0 burst=5",
+  "engine": "primary"
+ },
+ {
   "id": "cfb42b632a26dc69",
   "ts": "2027-01-02T13:06:03+08:00",
   "title": "伊朗议会称对美以反击将不受地理界限限制",
@@ -12,17 +62,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "cls",
-  "score": 38.2,
+  "score": 40.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "cls:2579441",
   "sources": [
    "财联社电报",
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据"
   ],
   "pushed": false,
   "sh": 12569547578242491945,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "地缘政治风险上升，可能影响相关市场情绪。"
  },
@@ -64,16 +115,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 36.2,
+  "score": 38.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "171787a6cd8d",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 11613330086967619041,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "中东地区紧张局势可能影响能源供应和地缘政治风险。"
  },
@@ -152,6 +204,33 @@
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=5 sev=0 pct=0 op=N spread=0 burst=5",
   "engine": "primary",
   "impact_ai": "汽车行业技术创新可能影响相关产业链。"
+ },
+ {
+  "id": "ed9aef466988f187",
+  "ts": "2027-01-02T13:00:04+08:00",
+  "title": "The New Hormuz: Oil Is Getting Out, but Iran Is Still Attacking Ships",
+  "title_zh": "霍尔木兹海峡新局势：石油出口恢复，伊朗仍袭船",
+  "body": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
+  "summary": "霍尔木兹海峡战争初停石油出口，现恢复，区域能源贸易剧变。",
+  "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/iran-war-strait-of-hormuz",
+  "source": "NYT Business",
+  "tier": "authority",
+  "region": "intl",
+  "lang": "en",
+  "channel": "rss",
+  "score": 100.0,
+  "level": "L2",
+  "impact": "股市：上游资源与周期板块受商品价格传导，成本端变化影响中下游毛利｜基金：商品主题 ETF 与资源类基金波动加大，黄金 ETF 兼具避险属性｜期货：对应商品期货为直接定价场，关注库存、升贴水与供需边际变化",
+  "cluster_id": "e99d5c200fe4",
+  "sources": [
+   "NYT Business"
+  ],
+  "pushed": true,
+  "sh": 14377026884445212235,
+  "reason": "tier=80 ent=2['iran', 'hormuz'] pred=1 conv=0 combo=32 rel=39 sev=0 pct=0 op=N spread=0 burst=5",
+  "tries": 1,
+  "engine": "primary",
+  "impact_ai": "中东地缘政治风险影响能源价格。"
  },
  {
   "id": "1f0efc6ec53dadd9",
@@ -156746,80 +156825,5 @@
   "sh": 9768920707753699011,
   "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=Y spread=0 burst=5",
   "engine": "primary"
- },
- {
-  "id": "3522ba9f32d280b3",
-  "ts": "2026-12-31T01:20:13+08:00",
-  "title": "Yemen’s government forces said they shelled Houthi positions and gathering point",
-  "title_zh": "也门政府军炮击胡塞武装阵地和集结点",
-  "body": "",
-  "summary": "也门政府军对胡塞武装阵地和集结点进行炮击。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7f7-77d3-7dd3-b2db-1854236b8f09",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：对应题材板块受产业催化与景气预期驱动，分化往往大于指数整体｜基金：主题 ETF 与行业基金弹性较高，宽基影响取决于权重与资金拥挤度｜期货：工业金属与能源品种仅在上游需求确认后间接受益，短线多为情绪联动",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2312387482360437269,
-  "reason": "tier=55 ent=1['houthi'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary"
- },
- {
-  "id": "d5a4103b4742f0d7",
-  "ts": "2026-12-31T01:20:09+08:00",
-  "title": "据半岛电视台：也门政府军表示，对马里布省南部战线的胡塞武装阵地和集结点进行了炮击",
-  "title_zh": "",
-  "body": "据半岛电视台：也门政府军表示，对马里布省南部战线的胡塞武装阵地和集结点进行了炮击。",
-  "summary": "",
-  "url": "https://www.jin10.com/",
-  "source": "金十数据",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "jin10",
-  "score": 30.8,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "5989f2838d47",
-  "sources": [
-   "金十数据"
-  ],
-  "pushed": false,
-  "sh": 10007523003476596947,
-  "reason": "tier=55 ent=1['胡塞'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=5"
- },
- {
-  "id": "3fdcc3d46b1f6e38",
-  "ts": "2026-12-31T01:19:43+08:00",
-  "title": "Musk: Tesla is to other cars what a smartphone is to a flip phone.",
-  "title_zh": "马斯克：特斯拉如同智能手机对比翻盖手机",
-  "body": "",
-  "summary": "马斯克表示特斯拉对其他汽车的影响，如同智能手机对比翻盖手机。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c7f7-0325-7dd3-b2db-1322a632bb2d",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 37.2,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯"
-  ],
-  "pushed": false,
-  "sh": 2352128219283620000,
-  "reason": "tier=55 ent=1['tesla'] pred=0 conv=0 combo=6 rel=7 sev=0 pct=0 op=N spread=0 burst=5",
-  "engine": "primary",
-  "impact_ai": "特斯拉股价波动可能影响相关产业链ETF表现。"
  }
 ]
