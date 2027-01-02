@@ -1,5 +1,29 @@
 [
  {
+  "id": "045990a89f40e439",
+  "ts": "2027-01-02T10:05:14+08:00",
+  "title": "伊朗媒体报道：伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美以袭击中死亡",
+  "title_zh": "",
+  "body": "据伊朗媒体报道，伊斯兰革命领袖高级顾问赛义德·贾利利及其家人在美国和以色列的袭击中死亡。（新华社）",
+  "summary": "",
+  "url": "https://news.10jqka.com.cn/20270102/c683508976.shtml",
+  "source": "同花顺7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "ths",
+  "score": 44.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "ca0e787231e0",
+  "sources": [
+   "同花顺7×24"
+  ],
+  "pushed": false,
+  "sh": 15416140476982872105,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=5"
+ },
+ {
   "id": "ccc9be0c7f2fbb8b",
   "ts": "2027-01-02T10:02:56+08:00",
   "title": "以色列正在评估伊朗最高领袖是否在首轮袭击中身亡",
@@ -12,18 +36,45 @@
   "region": "cn",
   "lang": "zh",
   "channel": "jin10",
-  "score": 52.2,
+  "score": 54.2,
   "level": "L1",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "ae9149b1ca53",
   "sources": [
-   "金十数据"
+   "金十数据",
+   "新浪财经7×24"
   ],
   "pushed": false,
   "sh": 6319626699853662519,
-  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=2['伊朗', '以色列'] pred=0 conv=0 combo=8 rel=12 sev=8 pct=0 op=N spread=2 burst=5",
   "engine": "primary",
   "impact_ai": "中东局势不确定性增加"
+ },
+ {
+  "id": "a7787e8e4a80adc4",
+  "ts": "2027-01-02T10:02:32+08:00",
+  "title": "以媒：美以领导人在海湖庄园会晤期间商定打击伊朗",
+  "title_zh": "以媒：美以领导人在海湖庄园会晤商定打击伊朗",
+  "body": "【以媒：美以领导人在海湖庄园会晤期间商定打击伊朗】《以色列时报》2日援引以知情人士消息报道，美国总统特朗普和以色列总理艾森科特日前在美国海湖庄园会晤期间，商定了对伊朗进行联合军事打击。报道称，美以双方有关打击伊朗的讨论在艾森科特政府上台前两周便已开始。",
+  "summary": "美国总统特朗普与以色列总理艾森科特在海湖庄园会晤，商定对伊朗进行联合军事打击。",
+  "url": "https://finance.eastmoney.com/a/202701023969940722.html",
+  "source": "东方财富7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "em",
+  "score": 36.2,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "9f349e92806b",
+  "sources": [
+   "东方财富7×24"
+  ],
+  "pushed": false,
+  "sh": 479730870936086025,
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "engine": "primary",
+  "impact_ai": "中东地区紧张局势可能影响全球能源市场。"
  },
  {
   "id": "04bddfca7d451097",
@@ -291,16 +342,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 56.2,
+  "score": 60.2,
   "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "97ed3ab9a0ea",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "东方财富7×24"
   ],
   "pushed": false,
   "sh": 11250099844791632975,
-  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=0 burst=5",
+  "reason": "tier=55 ent=1['伊朗'] pred=1 conv=0 combo=26 rel=6 sev=0 pct=0 op=N spread=4 burst=5",
   "engine": "primary",
   "impact_ai": "中东地缘政治紧张，影响能源市场。"
  },
@@ -860,18 +913,19 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 48.2,
-  "level": "L0",
+  "score": 50.2,
+  "level": "L1",
   "impact": "股市：出口链、航运与避险板块可能分化，外部不确定性抬升风险溢价｜基金：跨境 QDII 与黄金 ETF 波动或加大，宽基以情绪扰动为主｜期货：原油、黄金与航运相关品种对供应中断预期敏感，溢价可能快速回落",
   "cluster_id": "255e15570d12",
   "sources": [
    "新浪财经7×24",
    "金十数据",
-   "同花顺7×24"
+   "同花顺7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 13236872748265484090,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=4 burst=5"
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=6 burst=5"
  },
  {
   "id": "fcb55276b94c8470",
@@ -4517,16 +4571,17 @@
   "region": "cn",
   "lang": "zh",
   "channel": "em",
-  "score": 43.2,
+  "score": 45.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "9f09b4291376",
   "sources": [
-   "东方财富7×24"
+   "东方财富7×24",
+   "中新网国际"
   ],
   "pushed": false,
   "sh": 11997889459716203121,
-  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=0 burst=4",
+  "reason": "tier=55 ent=1['伊朗'] pred=0 conv=0 combo=6 rel=6 sev=8 pct=0 op=N spread=2 burst=4",
   "engine": "primary",
   "impact_ai": "地缘政治风险上升，可能影响相关能源股及避险资产表现。"
  },
@@ -156775,57 +156830,5 @@
   "reason": "与市场无关",
   "engine": "primary",
   "impact_ai": "核能相关板块波动可能增加"
- },
- {
-  "id": "92d8f28285cb0514",
-  "ts": "2026-12-30T22:46:18+08:00",
-  "title": "16股特大单净流入超2亿元",
-  "title_zh": "16股特大单净流入超2亿元",
-  "body": "【16股特大单净流入超2亿元】数据宝统计，两市全天特大单净流出66.63亿元，其中16股特大单净流入超2亿元，启明星辰特大单净流入9.10亿元，特大单净流入资金居首。宁德时代特大单净流入资金7.89亿元，位列第二；净流入资金居前的还有比亚迪、榕基软件、恩捷股份等。特大单净流出股中，中际旭创特大单净流出资金7.91亿元，净流出资金最多；新易盛、强一股份特大单净流出资金分别为7.02亿元、5.55亿元，净流出资金规模位列第二、第三。",
-  "summary": "16股特大单净流入超2亿，启明星辰、宁德时代流入最多。",
-  "url": "https://stock.eastmoney.com/a/202612303968414872.html",
-  "source": "东方财富7×24",
-  "tier": "media",
-  "region": "cn",
-  "lang": "zh",
-  "channel": "em",
-  "score": 0.0,
-  "level": "L0",
-  "impact": "股市：以个股信息披露与所属行业情绪为主，通常不改变指数运行方向｜基金：仅对重仓该标的的主动基金或对应行业 ETF 产生小幅净值扰动｜期货：与商品期货无直接传导，除非涉及上下游产能或原料采购变化",
-  "cluster_id": "3b781763b481",
-  "sources": [
-   "东方财富7×24"
-  ],
-  "pushed": false,
-  "sh": 8219028496790353262,
-  "reason": "与市场无关",
-  "engine": "primary",
-  "impact_ai": "部分个股资金流入，可能影响相关股票短期表现。"
- },
- {
-  "id": "81361b970ad5dacb",
-  "ts": "2026-12-30T22:46:18+08:00",
-  "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
-  "title_zh": "Kering CEO 对 Gucci 客户描述道歉",
-  "body": "Luca de Meo releases video saying he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’",
-  "summary": "Kering 首席执行官卢卡·德·梅奥在视频中表示对将 Gucci 客户称为“待挤奶的牛”一事深感抱歉。",
-  "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
-  "source": "Financial Times",
-  "tier": "authority",
-  "region": "intl",
-  "lang": "en",
-  "channel": "rss",
-  "score": 35.0,
-  "level": "L0",
-  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
-  "cluster_id": "6776dbeacb31",
-  "sources": [
-   "Financial Times",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2387879869430872569,
-  "reason": "tier=80 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=2 burst=5",
-  "engine": "primary"
  }
 ]
