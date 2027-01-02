@@ -1,5 +1,29 @@
 [
  {
+  "id": "130bae86fb81613b",
+  "ts": "2027-01-02T15:50:35+08:00",
+  "title": "沙特表示，阿尔卡吉的危险已经过去",
+  "title_zh": "",
+  "body": "沙特表示，阿尔卡吉的危险已经过去。",
+  "summary": "",
+  "url": "https://finance.sina.cn/7x24/2027-01-02/detail-inkhfwfc9128618.d.html",
+  "source": "新浪财经7×24",
+  "tier": "media",
+  "region": "cn",
+  "lang": "zh",
+  "channel": "sina",
+  "score": 27.4,
+  "level": "L0",
+  "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
+  "cluster_id": "124b5804cf37",
+  "sources": [
+   "新浪财经7×24"
+  ],
+  "pushed": false,
+  "sh": 6191430598738578881,
+  "reason": "tier=55 ent=1['沙特'] pred=0 conv=0 combo=6 rel=6 sev=0 pct=0 op=Y spread=0 burst=1"
+ },
+ {
   "id": "248bd2fd81df9f8d",
   "ts": "2027-01-02T15:49:37+08:00",
   "title": "乌克兰多地遭空袭 基辅拉响防空警报",
@@ -118,16 +142,18 @@
   "region": "cn",
   "lang": "zh",
   "channel": "sina",
-  "score": 20.2,
+  "score": 24.2,
   "level": "L0",
   "impact": "股市：对 A 股整体无直接指向，主要可能影响相关板块的情绪与风险偏好｜基金：宽基 ETF 影响有限，主题基金随所属板块波动｜期货：暂未见直接供需变化，以宏观风险偏好间接传导为主",
   "cluster_id": "8c75e523708b",
   "sources": [
-   "新浪财经7×24"
+   "新浪财经7×24",
+   "金十数据",
+   "财联社电报"
   ],
   "pushed": false,
   "sh": 14123555340845724942,
-  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=0 burst=1"
+  "reason": "tier=55 ent=0[] pred=0 conv=0 combo=0 rel=0 sev=0 pct=0 op=N spread=4 burst=1"
  },
  {
   "id": "5627cad52093a231",
@@ -156580,32 +156606,5 @@
   ],
   "engine": "primary",
   "impact_ai": "黄金价格波动可能影响相关ETF和期货产品。"
- },
- {
-  "id": "92e0abb60a5e1a8e",
-  "ts": "2026-12-31T04:36:59+08:00",
-  "title": "Iran says six tankers caught fire east of Strait of Hormuz in past 24 hours",
-  "title_zh": "伊朗：过去24小时东霍尔木兹海峡发生六起油轮起火事件",
-  "body": "Iran’s navy said another tanker struck a mine and caught fire east of the Strait of Hormuz on the evening of the 30th, bringing the 24-hour total to six. It warned tanker owners that Iran directly oversees shipping lanes on both sides of the strait and that vessels must coordinate passage with Iranian armed forces.",
-  "summary": "伊朗海军表示，过去24小时东霍尔木兹海峡东部发生六起油轮起火事件，其中一艘油轮触雷起火。",
-  "url": "https://mktnews.net/flashDetail.html?id=01a2c8ab-9da6-7dd3-b2dd-c38b67d8afab",
-  "source": "MktNews快讯",
-  "tier": "media",
-  "region": "intl",
-  "lang": "en",
-  "channel": "mktnews",
-  "score": 62,
-  "level": "L1",
-  "impact": "股市：数据超预期或不及预期会影响周期与消费板块的盈利预期，指数或呈分化｜基金：宽基 ETF 跟随整体基本面预期调整，债基则受名义增长与通胀预期牵动｜期货：黑色系、有色与化工期货对需求与价格数据反应较快，关注成色验证",
-  "cluster_id": "mktnews:01a2",
-  "sources": [
-   "MktNews快讯",
-   "Investing.com"
-  ],
-  "pushed": false,
-  "sh": 2587825221077633664,
-  "reason": "tier=55 ent=2['iran', 'hormuz'] pred=2 conv=0 combo=37 rel=40 sev=0 pct=0 op=Y spread=2 burst=1",
-  "engine": "primary",
-  "impact_ai": "中东地区航运风险增加"
  }
 ]
